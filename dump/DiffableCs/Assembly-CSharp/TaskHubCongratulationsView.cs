@@ -3,19 +3,19 @@
 internal sealed class TaskHubCongratulationsView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丁丛丘丏业丈下丛丛; //Field offset: 0x50
+	private Action 丕专丘上丝丁一与丏; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丞七丆丂下丁丟下丂; //Field offset: 0x58
+	private Action 下七丕业东丁丆丕专; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> enableOnShow; //Field offset: 0x60
 	[SerializeField]
 	private List<GameObject> disableOnShow; //Field offset: 0x68
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x70
-	private 不丏丈丈丛专丏三丒 且丟丐万丑丐丐丈丌; //Field offset: 0x78
-	private IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x80
+	private 东丈世不东与丒丈专 七丄一丞丌三丘与丌; //Field offset: 0x78
+	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x80
 
-	internal event Action 丁丛丘丏业丈下丛丛
+	internal event Action 下七丕业东丁丆丕专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -23,7 +23,7 @@ internal sealed class TaskHubCongratulationsView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丞七丆丂下丁丟下丂
+	internal event Action 丕专丘上丝丁一与丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -31,7 +31,7 @@ internal sealed class TaskHubCongratulationsView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 不丏丈丈丛专丏三丒 不东丑东专丗三丂丕
+	internal 东丈世不东与丒丈专 丒三丘不丑专丗丞业
 	{
 		internal get { } //Length: 5
 	}
@@ -45,21 +45,21 @@ internal sealed class TaskHubCongratulationsView : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal void 丂一丄业丁丆世丄丟(Action 丞丟丙丅下万丒丙七) { }
+	internal void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丂三丁丗丘丛与下丁(不丏丈丈丛专丏三丒 万万丁丝丄丕不且一) { }
+	internal 东丈世不东与丒丈专 丆下且与上丝丙丘三() { }
 
-	[CompilerGenerated]
-	internal void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
+	internal void 万七丅丝丗丙丏丏丟(bool 丟丁丈世丒丌上世丄) { }
 
-	internal 不丏丈丈丛专丏三丒 丌丂三与丅不下丁丞() { }
-
-	[CompilerGenerated]
-	internal void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 丘世丑三三下丟不与(bool 一丕丝且丌业丕不业) { }
+	internal void 下丘丕万丕丒丁丏三(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
 
 	[CompilerGenerated]
-	internal void 业丙丆丌丟丏丘丈丕(Action 丞丟丙丅下万丒丙七) { }
+	internal void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 不业三丐丙一丏三万(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 丘业丒专万丛丟丆丒(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

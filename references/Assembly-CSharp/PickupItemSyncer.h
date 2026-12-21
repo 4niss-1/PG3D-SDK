@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_2538cc1d9b63283d3fb5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PickupItemSyncer.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {""sv, "class"sv, "PickupItemSyncer"sv, "public class PickupItemSyncer : MonoBehaviour, 丌三业丗丞与丕下丅"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
-    {"PickupItemSyncer"sv, "field"sv, "丒世不且世丕丕不丝"sv, "private const float 丒世不且世丕丕不丝; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {""sv, "class"sv, "PickupItemSyncer"sv, "public class PickupItemSyncer : MonoBehaviour, 丂丘东丈三丏专丈专"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {"PickupItemSyncer"sv, "field"sv, "丙七丄丙世业七专且"sv, "private const float 丙七丄丙世业七专且; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PickupItemSyncer"sv, "field"sv, "IsWaitingForPickupInit"sv, "public bool IsWaitingForPickupInit; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"PickupItemSyncer"sv, "method"sv, "PickupItemSyncer"sv, "public PickupItemSyncer() { }"sv, ""sv, 9, -1},
     {"PickupItemSyncer"sv, "method"sv, "AskForPickupItemSpawnTimes"sv, "public void AskForPickupItemSpawnTimes() { }"sv, ""sv, 11, -1},
-    {"PickupItemSyncer"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 13, -1},
+    {"PickupItemSyncer"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 13, -1},
     {"PickupItemSyncer"sv, "method"sv, "OnJoinedRoom"sv, "public void OnJoinedRoom() { }"sv, ""sv, 15, -1},
-    {"PickupItemSyncer"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 业下丈且上丑丏丏上) { }"sv, ""sv, 17, -1},
-    {"PickupItemSyncer"sv, "method"sv, "PickupItemInit"sv, "internal void PickupItemInit(double 专丞丆三上丈丒丝丏, Single[] 专上上丌丟丄丗丞丆) { }"sv, "[业丟世丏丈丆东丐丒]"sv, 20, -1},
-    {"PickupItemSyncer"sv, "method"sv, "RequestForPickupItems"sv, "internal void RequestForPickupItems(业且东丕三丁丟与世 专三丛丈丈丕丆丗专) { }"sv, "[业丟世丏丈丆东丐丒]"sv, 23, -1},
-    {"PickupItemSyncer"sv, "method"sv, "RequestForPickupTimes"sv, "internal void RequestForPickupTimes(业且东丕三丁丟与世 专三丛丈丈丕丆丗专) { }"sv, "[Obsolete(\"Use RequestForPickupItems(PhotonMessageInfo msgInfo) with corrected typing instead.\")] [业丟世丏丈丆东丐丒]"sv, 27, -1},
-    {"PickupItemSyncer"sv, "method"sv, "七世丙丞丏专不上三"sv, "private void 七世丙丞丏专不上三(丐下丏丘三丙上三三 三丁与世东上丗丗丕) { }"sv, ""sv, 29, -1},
+    {"PickupItemSyncer"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 丌专丙一世七丙不丞) { }"sv, ""sv, 17, -1},
+    {"PickupItemSyncer"sv, "method"sv, "PickupItemInit"sv, "internal void PickupItemInit(double 七下业下上与丕丐丑, Single[] 丙丆七世东丈丁丛丒) { }"sv, "[丝丝丙且上专专七丑]"sv, 20, -1},
+    {"PickupItemSyncer"sv, "method"sv, "RequestForPickupItems"sv, "internal void RequestForPickupItems(丑一业丂丛丁专丛万 丗丝专丄万丕丘丄丌) { }"sv, "[丝丝丙且上专专七丑]"sv, 23, -1},
+    {"PickupItemSyncer"sv, "method"sv, "RequestForPickupTimes"sv, "internal void RequestForPickupTimes(丑一业丂丛丁专丛万 丗丝专丄万丕丘丄丌) { }"sv, "[Obsolete(\"Use RequestForPickupItems(PhotonMessageInfo msgInfo) with corrected typing instead.\")] [丝丝丙且上专专七丑]"sv, 27, -1},
+    {"PickupItemSyncer"sv, "method"sv, "丛丛丂且业丘丈七专"sv, "private void 丛丛丂且业丘丈七专(万不丝丐丝丘丈且丌 丟丟专丑丗丈丞丐丛) { }"sv, ""sv, 29, -1},
 }};
 }

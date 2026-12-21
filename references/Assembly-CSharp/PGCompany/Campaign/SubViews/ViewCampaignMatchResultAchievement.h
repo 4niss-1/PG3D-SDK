@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_075ce1092e62f481d2a7 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Campaign/SubViews/ViewCampaignMatchResultAchievement.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultAchievement"sv, "internal class ViewCampaignMatchResultAchievement : ViewComponent<且上丌丄世业专东丈>"sv, ""sv, 3, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "enum"sv, "丏三丈丘下不丞丂丕"sv, "public enum 丏三丈丘下不丞丂丕 : int"sv, ""sv, 5, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丏三丈丘下不丞丂丕"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丏三丈丘下不丞丂丕"sv, "enum_value"sv, "KilledAllMonsters"sv, "KilledAllMonsters = 1,"sv, ""sv, 8, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丏三丈丘下不丞丂丕"sv, "enum_value"sv, "WithoutDamage"sv, "WithoutDamage = 2,"sv, ""sv, 9, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丏三丈丘下不丞丂丕"sv, "enum_value"sv, "HardDifficulty"sv, "HardDifficulty = 3,"sv, ""sv, 10, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "field"sv, "_type"sv, "private 丏三丈丘下不丞丂丕 _type; //Field offset: 0x30"sv, "[SerializeField]"sv, 14, 48},
+    {"PGCompany.Campaign.SubViews"sv, "class"sv, "ViewCampaignMatchResultAchievement"sv, "internal class ViewCampaignMatchResultAchievement : ViewComponent<东丄丕上丅丁丘丘丛>"sv, ""sv, 3, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "enum"sv, "丅丁万丞业丟丛业上"sv, "public enum 丅丁万丞业丟丛业上 : int"sv, ""sv, 5, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丅丁万丞业丟丛业上"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丅丁万丞业丟丛业上"sv, "enum_value"sv, "KilledAllMonsters"sv, "KilledAllMonsters = 1,"sv, ""sv, 8, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丅丁万丞业丟丛业上"sv, "enum_value"sv, "WithoutDamage"sv, "WithoutDamage = 2,"sv, ""sv, 9, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement.丅丁万丞业丟丛业上"sv, "enum_value"sv, "HardDifficulty"sv, "HardDifficulty = 3,"sv, ""sv, 10, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "field"sv, "_type"sv, "private 丅丁万丞业丟丛业上 _type; //Field offset: 0x30"sv, "[SerializeField]"sv, 14, 48},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "field"sv, "_enabledIfGained"sv, "private GameObject _enabledIfGained; //Field offset: 0x38"sv, "[SerializeField]"sv, 16, 56},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "field"sv, "_enabledIfNotGained"sv, "private GameObject _enabledIfNotGained; //Field offset: 0x40"sv, "[SerializeField]"sv, 18, 64},
     {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "method"sv, "ViewCampaignMatchResultAchievement"sv, "public ViewCampaignMatchResultAchievement() { }"sv, ""sv, 20, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "method"sv, "丒世丕丞丛丂三丒丆"sv, "protected virtual void 丒世丕丞丛丂三丒丆() { }"sv, ""sv, 22, -1},
-    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "method"sv, "丞丛上丏丛丕七丐丞"sv, "private bool 丞丛上丏丛丕七丐丞(且上丌丄世业专东丈 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 24, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 22, -1},
+    {"PGCompany.Campaign.SubViews.ViewCampaignMatchResultAchievement"sv, "method"sv, "丒万丌丕丆丈世东丈"sv, "private bool 丒万丌丕丆丈世东丈(东丄丕上丅丁丘丘丛 丅且下丛一丏世丗不) { }"sv, ""sv, 24, -1},
 }};
 }

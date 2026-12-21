@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏<丝丒七不丟丄丕下丄, 业东业且丅丆三世丛>
+public class CharactersCorouselItem : MonoBehaviour, 丁丗丝丄丈业丟不上<业丕丆三丁丏丒且丒, 不下东丂三丅专丑下>
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,12 +12,12 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 
 		public <>c() { }
 
-		internal bool 丆丘丂与七七且丙东(GameObject d) { }
+		internal bool 丂丏丁丂专丈丑万丈(GameObject d) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丒丈专丁七丄丒专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与专丁七丙丏且丙丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 		}
 
 		[DebuggerHidden]
-		public 与丒丈专丁七丄丒专(int <>1__state) { }
+		public 与专丁七丙丏且丙丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,7 +58,7 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丞七万丛丐丑业三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丟丄丒丈丞三下东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -77,7 +77,7 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 		}
 
 		[DebuggerHidden]
-		public 丛丞七万丛丐丑业三(int <>1__state) { }
+		public 丛丟丄丒丈丞三下东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -95,30 +95,30 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 
 	}
 
-	private CharacterHelper 丆丒丙丙丁且丌东丟; //Field offset: 0x20
-	private bool 万丛丅七丙丙丂与丁; //Field offset: 0x28
-	private 业东业且丅丆三世丛 丆丅丕丞丅丏丗不丅; //Field offset: 0x30
-	private GameObject 世东丛丟丏丟一不丏; //Field offset: 0x38
-	private bool 业丐丌丕丞丌专七丝; //Field offset: 0x40
-	private Coroutine 不业七丅丙丅丑丅业; //Field offset: 0x48
-	private bool 一业东丕丛业不丐万; //Field offset: 0x50
-	private bool 丛专丐丘丐七丝丁丞; //Field offset: 0x51
+	private CharacterHelper 七丒丟丁丌下丐丙万; //Field offset: 0x20
+	private bool 丝丙丕丄丐丁且丂丂; //Field offset: 0x28
+	private 不下东丂三丅专丑下 万丐丛丁世丁下丗丗; //Field offset: 0x30
+	private GameObject 下丌丘丗七三丐丕下; //Field offset: 0x38
+	private bool 万万不丒丗丄丅丄丟; //Field offset: 0x40
+	private Coroutine 丕丑与万七丛丅丝丛; //Field offset: 0x48
+	private bool 丕专丆世与世丆业且; //Field offset: 0x50
+	private bool 七下三丈不东丌万东; //Field offset: 0x51
 	[CompilerGenerated]
-	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x58
+	private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x58
 
-	public bool 丆丙丘丛丑丝三丄与
-	{
-		 get { } //Length: 5
-		 set { } //Length: 11
-	}
-
-	public override 业东业且丅丆三世丛 丗丁丞丛丑丗丛丙丂
+	public override 不下东丂三丅专丑下 一丒丕丁丝世丘丒丝
 	{
 		 get { } //Length: 5
 		 set { } //Length: 37
 	}
 
-	public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
+	public bool 丁且与丄丕丐丒专七
+	{
+		 get { } //Length: 5
+		 set { } //Length: 11
+	}
+
+	public private override 业丕丆三丁丏丒且丒 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -131,44 +131,44 @@ public class CharactersCorouselItem : MonoBehaviour, 且丂世万丕业世丒丏
 	public bool get_CharacterVisible() { }
 
 	[CompilerGenerated]
-	public override 丝丒七不丟丄丕下丄 get_Context() { }
+	public override 业丕丆三丁丏丒且丒 get_Context() { }
 
-	public override 业东业且丅丆三世丛 get_Parameter() { }
+	public override 不下东丂三丅专丑下 get_Parameter() { }
 
 	private void OnDisable() { }
 
 	public void PlayTapAnimation() { }
 
-	public void set_CharacterVisible(bool 丞丟丙丅下万丒丙七) { }
+	public void set_CharacterVisible(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_Parameter(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }
+	public override void set_Parameter(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetAnimationEnabled(bool 丗三丛丄与丁丆丗丆) { }
+	public void SetAnimationEnabled(bool 三且丘丆七东一丞一) { }
 
-	public void SetRotation(Quaternion 下上丑丝丘丌且丈不) { }
+	public void SetRotation(Quaternion 丗丈东丟七三丞丟且) { }
 
-	public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌, 业东业且丅丆三世丛 丁丘丙丏丙丏万丝世) { }
+	public override void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不, 不下东丂三丅专丑下 上丅丒丏一不丈不不) { }
 
 	private void Update() { }
 
+	private void 上丐业丂丗丗万专丕(bool 丝丅丂丟与且丆丗丐) { }
+
+	internal void 丏丈东丒丌一丟丄丄(string 东下与丁丅丁丞三丏, string 丈丗丕丞上七丗丝丄) { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
+	private void 专丛丞不且三一丁七(string 东下与丁丅丁丞三丏, string 丆丕丞且丝上丏三不) { }
+
+	[IteratorStateMachine(typeof(丛丟丄丒丈丞三下东))]
+	private IEnumerator 丘与丈丌下丛丏丟丝() { }
+
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+	private bool 业丁七丞万丅丆丛丁(丞丄丕一上丂丟世丅 丛万下三丐且专丂丆) { }
 
-	private void 丆丏丏丒丐丞下与一(string 丁专三丟丆丂丁丗下, string 丂丑丐丙不丒丂丑万) { }
-
-	[IteratorStateMachine(typeof(丛丞七万丛丐丑业三))]
-	private IEnumerator 丈与上不丄专丅丏丟() { }
+	[IteratorStateMachine(typeof(与专丁七丙丏且丙丑))]
+	private IEnumerator 丝专丟一丁专丂丕丅(PetEngine 一不丝不丅一专丅丛) { }
 
 	[CompilerGenerated]
-	private bool 下丞丆万丁七不丞与(丂丌丁丏七丒丁丆世 且丗丑丁万不不丐上) { }
-
-	internal void 与下丟丏丘专丝丏丞(string 丁专三丟丆丂丁丗下, string 万东万上万丐业且丞) { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 丗丆丗且七业下不丐(bool 三丂丆丐丌丛东丆与) { }
-
-	[IteratorStateMachine(typeof(与丒丈专丁七丄丒专))]
-	private IEnumerator 丞东丗丕丈丄丛不一(PetEngine 丁丗丘丕丈东丞且丆) { }
+	private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -12,18 +12,18 @@ public class ChooseLogoClanCreate : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丙一丗丅上下万丞丁(ChooseLogoItem x) { }
+		internal void 丝一丑丂丂三与丐业(ChooseLogoItem x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万不世丏业不丆丕上
+	private sealed class 丅业丈丞丁丗丗万丅
 	{
 		public ChooseLogoItem item; //Field offset: 0x10
 
-		public 万不世丏业不丆丕上() { }
+		public 丅业丈丞丁丗丗万丅() { }
 
-		internal bool 丄丞丏丘专丌下丂世(ChooseLogoItem x) { }
+		internal bool 丐专丂三业丕丟下丛(ChooseLogoItem x) { }
 
 	}
 
@@ -31,15 +31,15 @@ public class ChooseLogoClanCreate : PGBehaviour
 	private GameObject _gridItemExample; //Field offset: 0x50
 	[SerializeField]
 	private UIGrid _itemsGrid; //Field offset: 0x58
-	private readonly List<ChooseLogoItem> 上丘丌丂丆万不丆丕; //Field offset: 0x60
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x68
-	private Action<ChooseLogoItem, Int32> 东丗上丆丅万丛东一; //Field offset: 0x70
+	private readonly List<ChooseLogoItem> 丑丄上丑丘世丁三丕; //Field offset: 0x60
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x68
+	private Action<ChooseLogoItem, Int32> 万丑丅丄丒下三且三; //Field offset: 0x70
 
 	public ChooseLogoClanCreate() { }
 
-	public void AddLogoItem(Texture 丐三万不七丑丏丂丐) { }
+	public void AddLogoItem(Texture 丗丟丐丛业万不丈丐) { }
 
-	public void AddLogoItems(List<Texture2D> 上丘丆三万丈不丟七) { }
+	public void AddLogoItems(List<Texture2D> 丏丁丘丞下丅丂丛丄) { }
 
 	private void Awake() { }
 
@@ -51,10 +51,10 @@ public class ChooseLogoClanCreate : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Open(Action<ChooseLogoItem, Int32> 一丛丐丝业丂丟下下) { }
+	public void Open(Action<ChooseLogoItem, Int32> 丗丗东七丟丏世丝丕) { }
 
 	public void U_Close() { }
 
-	public void U_ItemClick(ChooseLogoItem 万丙且丕丑丛丕下下) { }
+	public void U_ItemClick(ChooseLogoItem 丂丛且丒且丈上不东) { }
 
 }

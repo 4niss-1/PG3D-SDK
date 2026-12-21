@@ -6,6 +6,6 @@ internal sealed class Hider : PGBehaviour
 	public Hider() { }
 
 	[UsedImplicitly]
-	public void Hide(Transform 上世业且丁丝且丆丘) { }
+	public void Hide(Transform 丗丛与丝丂丟业上丗) { }
 
 }

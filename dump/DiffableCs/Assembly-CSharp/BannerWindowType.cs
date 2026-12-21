@@ -181,5 +181,6 @@ public enum BannerWindowType : int
 	UniversalRewardBanner_TemporaryWeapon = 176,
 	PixelPassTokenWarning = 177,
 	PixelPassTokenConversion = 178,
+	DefendTheTowerStartBanner = 179,
 	None = 99999,
 }

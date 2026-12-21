@@ -2,13 +2,13 @@
 
 public class EggHatchingWindowControllerV2 : MonoBehaviour
 {
-	internal enum 丗与丁丅丆丁上东专 : int
+	internal enum 与下丁丕丂东丅丘丘 : int
 	{
 		INCUBATOR = 0,
 		EGG = 1,
 	}
 
-	internal enum 丝丐丂丑万丌丆丑丝 : int
+	internal enum 丙丙丞丈一万丒下世 : int
 	{
 		EGGHATCHING = 0,
 		CARDFLYING = 1,
@@ -17,14 +17,14 @@ public class EggHatchingWindowControllerV2 : MonoBehaviour
 
 	[SerializeField]
 	private static EggHatchingWindowControllerV2 basePrefab; //Field offset: 0x0
-	private static 丗与丁丅丆丁上东专 丝丅且丄丆丞丒丏三; //Field offset: 0x8
-	private static EggHatchingWindowControllerV2 一丆业三丆不且丐世; //Field offset: 0x10
-	internal static 丝丐丂丑万丌丆丑丝 丗业专丐丂七丏业丈; //Field offset: 0x18
+	private static 与下丁丕丂东丅丘丘 丁丈东万丈丒丟丁下; //Field offset: 0x8
+	private static EggHatchingWindowControllerV2 丟且一丂丅丛下丈丐; //Field offset: 0x10
+	internal static 丙丙丞丈一万丒下世 丝七丙丒丈业丗且一; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 丏丗丙丐与丐专丆丕; //Field offset: 0x20
+	private static Action 不丟丆下丛丗七上丟; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action 专三丘且丌丝丈上丟; //Field offset: 0x28
-	private GameObject 丁世丕与丞丗丘世不; //Field offset: 0x20
+	private static Action 业丈丂七丄丛专东下; //Field offset: 0x28
+	private GameObject 丅丙丐丗丏丆丞丈丗; //Field offset: 0x20
 	[SerializeField]
 	private Transform eggPoint; //Field offset: 0x28
 	[SerializeField]
@@ -42,7 +42,7 @@ public class EggHatchingWindowControllerV2 : MonoBehaviour
 	[SerializeField]
 	private GameObject tapToClose; //Field offset: 0x60
 
-	internal static event Action 丏丗丙丐与丐专丆丕
+	internal static event Action 不丟丆下丛丗七上丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -50,7 +50,7 @@ public class EggHatchingWindowControllerV2 : MonoBehaviour
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action 专三丘且丌丝丈上丟
+	internal static event Action 业丈丂七丄丛专东下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -58,7 +58,7 @@ public class EggHatchingWindowControllerV2 : MonoBehaviour
 		internal remove { } //Length: 184
 	}
 
-	internal static EggHatchingWindowControllerV2 丁丗七业丄与专专丝
+	internal static EggHatchingWindowControllerV2 丑丅万丒丑丂丂丗丏
 	{
 		internal get { } //Length: 55
 	}
@@ -67,22 +67,22 @@ public class EggHatchingWindowControllerV2 : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void 一丞世一丐丄东丒东() { }
+	[CompilerGenerated]
+	internal static void 丂三不丒东丂丙丝七(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丅东东丕万丆丅丟丒(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static EggHatchingWindowControllerV2 三东丌上三丘一丛丕() { }
-
-	private void 上丌丗世丈东丁世丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal static void 丌丌专丌且且丆七丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丑丒丌丒下上世丙丕(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 不不专不丟丅东世丁(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static EggHatchingWindowControllerV2 不丕丘丞丞丂下丗且() { }
 
 	[CompilerGenerated]
-	internal static void 丒丁上丅丘专上丌东(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丐七丙丞三丑万丂世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[CompilerGenerated]
-	internal static void 丞丞丏丁万不丞东且(Action 丞丟丙丅下万丒丙七) { }
+	private void 专丙丒丂且丙业丅东(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 世丙专丆丂丟世丙且() { }
 
 }

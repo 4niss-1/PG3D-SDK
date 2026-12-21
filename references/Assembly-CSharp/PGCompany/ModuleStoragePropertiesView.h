@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleStoragePropertiesView"sv, "internal class ModuleStoragePropertiesView : MonoBehaviour"sv, ""sv, 3, -1},
     {"PGCompany.ModuleStoragePropertiesView"sv, "field"sv, "_propertiesLayout"sv, "private PropertiesLayout _propertiesLayout; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.ModuleStoragePropertiesView"sv, "field"sv, "_propertySprite"sv, "private UISprite _propertySprite; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.ModuleStoragePropertiesView"sv, "field"sv, "不一下丑东丕丑丁丅"sv, "private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.ModuleStoragePropertiesView"sv, "field"sv, "一七丙三丟三丅下丛"sv, "private 丒丒丏世丒东万丌专 一七丙三丟三丅下丛; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.ModuleStoragePropertiesView"sv, "method"sv, "ModuleStoragePropertiesView"sv, "public ModuleStoragePropertiesView() { }"sv, ""sv, 11, -1},
-    {"PGCompany.ModuleStoragePropertiesView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 13, -1},
-    {"PGCompany.ModuleStoragePropertiesView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丐丞丗丕丛丘丐万不 东世七丁一万三丗丄) { }"sv, ""sv, 15, -1},
+    {"PGCompany.ModuleStoragePropertiesView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 13, -1},
+    {"PGCompany.ModuleStoragePropertiesView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅) { }"sv, ""sv, 15, -1},
 }};
 }

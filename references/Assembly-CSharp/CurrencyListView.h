@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CurrencyListView.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CurrencyListView"sv, "internal sealed class CurrencyListView : PGBehaviour"sv, ""sv, 3, -1},
-    {"CurrencyListView"sv, "field"sv, "_currencyIds"sv, "private List<东业丞丝一丝丑丈丞> _currencyIds; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
+    {"CurrencyListView"sv, "field"sv, "_currencyIds"sv, "private List<上一不与三东丌丈丟> _currencyIds; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"CurrencyListView"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"CurrencyListView"sv, "method"sv, "CurrencyListView"sv, "public CurrencyListView() { }"sv, ""sv, 10, -1},
     {"CurrencyListView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"CurrencyListView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"CurrencyListView"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, "[ContextMenu(\"UpdateView\")]"sv, 17, -1},
-    {"CurrencyListView"sv, "method"sv, "丕丐丕七东丟丆七不"sv, "private void 丕丐丕七东丟丆七不(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }"sv, ""sv, 19, -1},
-    {"CurrencyListView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(List<东业丞丝一丝丑丈丞> 丛丂业丈与丂丛丆下) { }"sv, ""sv, 21, -1},
+    {"CurrencyListView"sv, "method"sv, "七丒丝七万与丌丞万"sv, "private void 七丒丝七万与丌丞万(专丛丞丅丅且上丒丐 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 19, -1},
+    {"CurrencyListView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(List<上一不与三东丌丈丟> 不下丒丈上丘丁丒七) { }"sv, ""sv, 21, -1},
 }};
 }

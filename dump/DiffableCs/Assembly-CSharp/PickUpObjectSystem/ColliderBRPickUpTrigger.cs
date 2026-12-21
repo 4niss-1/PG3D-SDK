@@ -2,24 +2,24 @@ namespace PickUpObjectSystem;
 
 internal class ColliderBRPickUpTrigger : BasePickUpTrigger
 {
-	internal enum 丅东专一丗丝丄丈丐 : byte
+	internal enum 丟丐三与万丒丒丁世 : byte
 	{
 		none = 0,
 		detectArea = 1,
 		getArea = 2,
 	}
 
-	protected const float 丄且丘丐丌丑丞与丅; //Field offset: 0x0
-	protected 丅东专一丗丝丄丈丐 丒丕三丗七且丑丄且; //Field offset: 0x70
-	protected bool 丁专专丏不世下专世; //Field offset: 0x71
-	protected bool 下七丒丛不丂丝丝丏; //Field offset: 0x72
+	protected const float 与丒丆丝丞丝万且且; //Field offset: 0x0
+	protected 丟丐三与万丒丒丁世 且专丆丑与丂丟不与; //Field offset: 0x70
+	protected bool 丆一且丗丌万丙与世; //Field offset: 0x71
+	protected bool 万三上丐东上丛上丏; //Field offset: 0x72
 
-	protected override Vector3 上丘丅丞丈丈丑东世
+	protected override Vector3 丂丏万丏丑丁万丂丑
 	{
 		 get { } //Length: 71
 	}
 
-	protected override float 且七丄东业丌丑且丄
+	protected override float 下七丅丈一丕丗不一
 	{
 		 get { } //Length: 9
 	}
@@ -32,18 +32,18 @@ internal class ColliderBRPickUpTrigger : BasePickUpTrigger
 
 	private void Update() { }
 
-	private void 下丄丏丌世丈专丟丆() { }
+	private void 丄万丂与丒丈丛丂东() { }
 
-	private void 下丈丂丛三一丈丏万() { }
+	protected override float 丄上丟专丆丟丈下专() { }
 
-	private 丅东专一丗丝丄丈丐 专丙丞丕丒丆丛丕专() { }
+	private void 万丆一万丑丙不丛丗() { }
 
-	protected override Vector3 丗丞且七丅万丌丌下() { }
+	private void 专世丛专丗丆丑一丐() { }
 
-	private void 丘丘丌且且丟丗丐丁() { }
+	private void 丕专万丐丕世丌且七() { }
 
-	protected override float 丙丛业丂一丛丞丟与() { }
+	protected override Vector3 丘丞丈丄且丕丙业丑() { }
 
-	private void 丝丑丟东丐下丕万与() { }
+	private 丟丐三与万丒丒丁世 丙一且丈三丏丘丘丙() { }
 
 }

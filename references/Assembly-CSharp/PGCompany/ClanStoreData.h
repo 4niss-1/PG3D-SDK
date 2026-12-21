@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStoreD
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany"sv, "class"sv, "ClanStoreData"sv, "internal class ClanStoreData"sv, ""sv, 3, -1},
     {"PGCompany.ClanStoreData"sv, "field"sv, "KitRefreshSchedule"sv, "internal List<String> KitRefreshSchedule; //Field offset: 0x10"sv, "[JsonProperty(\"krs\")]"sv, 6, 16},
-    {"PGCompany.ClanStoreData"sv, "field"sv, "KitRefreshPrices"sv, "internal List<上丕丂业丈丐七丆上> KitRefreshPrices; //Field offset: 0x18"sv, "[JsonProperty(PropertyName = \"krp\", ItemConverterType = typeof(丑丗与且丞丄丌业丞))]"sv, 8, 24},
+    {"PGCompany.ClanStoreData"sv, "field"sv, "KitRefreshPrices"sv, "internal List<七丗丛丁丗与三不万> KitRefreshPrices; //Field offset: 0x18"sv, "[JsonProperty(PropertyName = \"krp\", ItemConverterType = typeof(三丈丕下丗丗丝丆不))]"sv, 8, 24},
     {"PGCompany.ClanStoreData"sv, "field"sv, "GiftRefreshSchedule"sv, "internal List<String> GiftRefreshSchedule; //Field offset: 0x20"sv, "[JsonProperty(\"grs\")]"sv, 10, 32},
-    {"PGCompany.ClanStoreData"sv, "field"sv, "GiftRefreshPrices"sv, "internal List<上丕丂业丈丐七丆上> GiftRefreshPrices; //Field offset: 0x28"sv, "[JsonProperty(PropertyName = \"grp\", ItemConverterType = typeof(丑丗与且丞丄丌业丞))]"sv, 12, 40},
-    {"PGCompany.ClanStoreData"sv, "field"sv, "RetentionChestRefreshInterval"sv, "internal 丑丑丗丂丝丗丕三专 RetentionChestRefreshInterval; //Field offset: 0x30"sv, "[JsonConverter(typeof(世七丟丘丙丞丒丞丝))] [JsonProperty(\"rch\")]"sv, 15, 48},
+    {"PGCompany.ClanStoreData"sv, "field"sv, "GiftRefreshPrices"sv, "internal List<七丗丛丁丗与三不万> GiftRefreshPrices; //Field offset: 0x28"sv, "[JsonProperty(PropertyName = \"grp\", ItemConverterType = typeof(三丈丕下丗丗丝丆不))]"sv, 12, 40},
+    {"PGCompany.ClanStoreData"sv, "field"sv, "RetentionChestRefreshInterval"sv, "internal 丅丂丈丄丆丟专丟万 RetentionChestRefreshInterval; //Field offset: 0x30"sv, "[JsonConverter(typeof(三上丆丌丙三丙丛万))] [JsonProperty(\"rch\")]"sv, 15, 48},
     {"PGCompany.ClanStoreData"sv, "field"sv, "CanGiveGadget"sv, "internal bool CanGiveGadget; //Field offset: 0x38"sv, "[JsonProperty(\"ge\")]"sv, 17, 56},
     {"PGCompany.ClanStoreData"sv, "method"sv, "ClanStoreData"sv, "public ClanStoreData() { }"sv, ""sv, 19, -1},
-    {"PGCompany.ClanStoreData"sv, "method"sv, "与与丘丞丅丝丑业与"sv, "internal 东丞丞丁东丐一一丗 与与丘丞丅丝丑业与(ClanStoreTab 万万丁丝丄丕不且一) { }"sv, ""sv, 21, -1},
-    {"PGCompany.ClanStoreData"sv, "method"sv, "丐丛万世不世丝丙丏"sv, "internal List<上丕丂业丈丐七丆上> 丐丛万世不世丝丙丏(ClanStoreTab 万万丁丝丄丕不且一) { }"sv, ""sv, 23, -1},
-    {"PGCompany.ClanStoreData"sv, "method"sv, "且丟丆丛丛丏丞世丅"sv, "internal List<String> 且丟丆丛丛丏丞世丅(ClanStoreTab 万万丁丝丄丕不且一) { }"sv, ""sv, 25, -1},
-    {"PGCompany.ClanStoreData"sv, "method"sv, "丝且丈丛三丒东不丆"sv, "internal 东丞丞丁东丐一一丗 丝且丈丛三丒东不丆(ClanStoreTab 万万丁丝丄丕不且一) { }"sv, ""sv, 27, -1},
+    {"PGCompany.ClanStoreData"sv, "method"sv, "丂丄丗丐丐丂丁丑丂"sv, "internal List<String> 丂丄丗丐丐丂丁丑丂(ClanStoreTab 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 21, -1},
+    {"PGCompany.ClanStoreData"sv, "method"sv, "丂丒下丕丈丝丙丗丘"sv, "internal List<七丗丛丁丗与三不万> 丂丒下丕丈丝丙丗丘(ClanStoreTab 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 23, -1},
+    {"PGCompany.ClanStoreData"sv, "method"sv, "丑三与丕丟丆丏丅万"sv, "internal 不且丛丈丝一丞丛三 丑三与丕丟丆丏丅万(ClanStoreTab 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 25, -1},
+    {"PGCompany.ClanStoreData"sv, "method"sv, "东丘丌丘与三丒世丌"sv, "internal 不且丛丈丝一丞丛三 东丘丌丘与三丒世丌(ClanStoreTab 丅丁丐丘丕上丌丞丌) { }"sv, ""sv, 27, -1},
 }};
 }

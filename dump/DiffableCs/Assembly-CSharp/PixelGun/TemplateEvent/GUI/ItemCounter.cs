@@ -13,8 +13,8 @@ internal class ItemCounter : MonoBehaviour
 
 	public ItemCounter() { }
 
-	internal void 专丆丝丛与上且丌一(上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }
+	internal void 丌丟丆万丅丁一丒不(七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }
 
-	internal void 丕丒丒丁丈丝业丏丞(丟下丏丌丅丆与丈专 丐且丏丐丗丈丐丄丟) { }
+	internal void 丏丟且丗下丒丆丂与(丌丏专丕与专不丙东 万丞丏丁丕丏不且上) { }
 
 }

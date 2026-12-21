@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "EventCenterEntryViewComponentGroup"sv, "internal sealed class EventCenterEntryViewComponentGroup : EventCenterEntryViewComponentBase"sv, ""sv, 3, -1},
     {"EventCenterEntryViewComponentGroup"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"EventCenterEntryViewComponentGroup"sv, "field"sv, "entryGroupView"sv, "private EventCenterEntryGroupView entryGroupView; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"EventCenterEntryViewComponentGroup"sv, "field"sv, "丕专丅丟丏不丞丂丂"sv, "private 丛七丗万不丂丝丕丐 丕专丅丟丏不丞丂丂; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"EventCenterEntryViewComponentGroup"sv, "field"sv, "下丌专丗业丄世丆七"sv, "private 三丐丏上七丅丗丗下 下丌专丗业丄世丆七; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"EventCenterEntryViewComponentGroup"sv, "method"sv, "EventCenterEntryViewComponentGroup"sv, "public EventCenterEntryViewComponentGroup() { }"sv, ""sv, 11, -1},
-    {"EventCenterEntryViewComponentGroup"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 13, -1},
+    {"EventCenterEntryViewComponentGroup"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -3,7 +3,7 @@
 public class TurnOnEffectController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丐丈丗丆丘三丑不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丏三与丙丒三不下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class TurnOnEffectController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丐丈丗丆丘三丑不(int <>1__state) { }
+		public 丘丏三与丙丒三不下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -59,9 +59,9 @@ public class TurnOnEffectController : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丕丐丈丗丆丘三丑不))]
-	private IEnumerator 丁丞业丕丒丈与丌丛() { }
+	private void 丏下丂七东一丌与丑() { }
 
-	private void 世丝七丝专上丕世丏() { }
+	[IteratorStateMachine(typeof(丘丏三与丙丒三不下))]
+	private IEnumerator 丕专与不丛三丝丗丏() { }
 
 }

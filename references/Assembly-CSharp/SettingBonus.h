@@ -8,14 +8,14 @@ namespace pg3d::sdk_reference::file_dbd47bdc85386ce7e665 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SettingBonus.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
-    {""sv, "class"sv, "SettingBonus"sv, "internal sealed class SettingBonus : MonoBehaviour, 丌三业丗丞与丕下丅"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "SettingBonus"sv, "internal sealed class SettingBonus : MonoBehaviour, 丂丘东丈三丏专丈专"sv, ""sv, 3, -1},
     {"SettingBonus"sv, "field"sv, "numberSpawnZone"sv, "public int numberSpawnZone; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"SettingBonus"sv, "field"sv, "typeOfMass"sv, "public int typeOfMass; //Field offset: 0x2C"sv, ""sv, 6, 44},
     {"SettingBonus"sv, "method"sv, "SettingBonus"sv, "public SettingBonus() { }"sv, ""sv, 8, -1},
     {"SettingBonus"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 10, -1},
-    {"SettingBonus"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 12, -1},
-    {"SettingBonus"sv, "method"sv, "SetNumberSpawnZone"sv, "public void SetNumberSpawnZone(int 丄丗与东丈丝丁丏不) { }"sv, ""sv, 14, -1},
+    {"SettingBonus"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 12, -1},
+    {"SettingBonus"sv, "method"sv, "SetNumberSpawnZone"sv, "public void SetNumberSpawnZone(int 丙丂丐丘下业丒下丄) { }"sv, ""sv, 14, -1},
     {"SettingBonus"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},
-    {"SettingBonus"sv, "method"sv, "丅万丒丈七丙不与丐"sv, "private void 丅万丒丈七丙不与丐(int 丄丗与东丈丝丁丏不) { }"sv, ""sv, 18, -1},
+    {"SettingBonus"sv, "method"sv, "丙丅丑与七万丅丈丐"sv, "private void 丙丅丑与七万丅丈丐(int 丙丂丐丘下业丒下丄) { }"sv, ""sv, 18, -1},
 }};
 }

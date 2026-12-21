@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class CouponsCurrencyUpdater : CurrencyUpdater
 {
 	[CompilerGenerated]
-	private sealed class 上上丄且丆三不丒丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏上一丄一丑丙丄丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class CouponsCurrencyUpdater : CurrencyUpdater
 		}
 
 		[DebuggerHidden]
-		public 上上丄且丆三不丒丕(int <>1__state) { }
+		public 丏上一丄一丑丙丄丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,16 +41,16 @@ internal class CouponsCurrencyUpdater : CurrencyUpdater
 
 	}
 
-	private Nullable<Color> 三上世丆丐丞丏丕上; //Field offset: 0x80
-	private Coroutine 丝下不丕丁丌丞东专; //Field offset: 0x98
-	private int 业丅一万丕丆世丗三; //Field offset: 0xA0
+	private Nullable<Color> 丝丌丄上丞丁丂专且; //Field offset: 0x80
+	private Coroutine 丑丕一丁且丏三丝一; //Field offset: 0x98
+	private int 且丞丐丐七丑丗丏丘; //Field offset: 0xA0
 
-	protected virtual string 东三丕业丈丂业丗丄
+	protected virtual string 丆丒不丘丞丌且丂丞
 	{
 		 get { } //Length: 44
 	}
 
-	protected virtual Color 丞下上上世丆丟丄丛
+	protected virtual Color 且丞丄业丏世丌七东
 	{
 		 get { } //Length: 194
 	}
@@ -61,15 +61,15 @@ internal class CouponsCurrencyUpdater : CurrencyUpdater
 
 	protected virtual void OnEnable() { }
 
-	protected virtual int 不下东丒丟东专丗丅() { }
+	[IteratorStateMachine(typeof(丏上一丄一丑丙丄丌))]
+	private IEnumerator 一与丙专且世丆丐丆(float 世专丏丘丌下业与丄) { }
 
-	protected virtual Color 丐丌上下丛业不一丌() { }
+	protected virtual string 不丆丕丈且丛丟万东() { }
 
-	protected void 丘一丏与上下丄万且(int 丗丟世下不不丂丄丁, float 丘丗丙上且三丒丏丛) { }
+	protected virtual Color 丛世丑丝丒丌丆七专() { }
 
-	protected virtual string 业丕丞丛七下三丂丐() { }
+	protected virtual int 丝上一丞不丆丌世万() { }
 
-	[IteratorStateMachine(typeof(上上丄且丆三不丒丕))]
-	private IEnumerator 丟丛七专丙且七万丛(float 丘丗丙上且三丒丏丛) { }
+	protected void 丞丕丌丂世三丅丘丁(int 世丟下丝万丆丂且与, float 世专丏丘丌下业与丄) { }
 
 }

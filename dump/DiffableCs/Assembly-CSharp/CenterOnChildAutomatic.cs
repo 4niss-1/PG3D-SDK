@@ -3,7 +3,7 @@
 internal sealed class CenterOnChildAutomatic : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一不丕丗丘下丕东丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅且丅丙业与丘不下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class CenterOnChildAutomatic : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一不丕丗丘下丕东丛(int <>1__state) { }
+		public 丅且丅丙业与丘不下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,20 +47,20 @@ internal sealed class CenterOnChildAutomatic : PGBehaviour
 	internal UIScrollView scrollView; //Field offset: 0x58
 	[SerializeField]
 	internal float recenterTime; //Field offset: 0x60
-	internal float 丗业丑东丟世丁与丆; //Field offset: 0x64
-	private Coroutine 专不丆丂丙丗丑一上; //Field offset: 0x68
+	internal float 丕七下丙丅丈丂丝丆; //Field offset: 0x64
+	private Coroutine 三三专三下业丈丟万; //Field offset: 0x68
 
 	public CenterOnChildAutomatic() { }
 
 	private void OnEnable() { }
 
-	private void 丆且且丁丘且丈上专(int 东三丑丗丟丟丑丘与) { }
+	[IteratorStateMachine(typeof(丅且丅丙业与丘不下))]
+	private IEnumerator 丁丁业丕丅丌丝三丛(float 丆丁丐丐专丘专万丏) { }
 
-	[IteratorStateMachine(typeof(一不丕丗丘下丕东丛))]
-	private IEnumerator 丌丌且丛丞不丝一丗(float 丝下丅丗丛丄不万且) { }
+	private void 丆丞世三三丛世上丑(int 丄三东丂丘丅丅丄一) { }
 
-	private void 丐上东丗万世丅丙东() { }
+	private void 丈丐丆丄丆丅万丌丐() { }
 
-	private void 世专万业不丝丕三丌() { }
+	private void 丘丕不丂与丂丌丘万() { }
 
 }

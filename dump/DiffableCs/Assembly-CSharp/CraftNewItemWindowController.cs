@@ -3,22 +3,22 @@
 public class CraftNewItemWindowController : BaseWindowController
 {
 	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
+	private sealed class 丅丗丙丗专丘三下丕
 	{
 		public string itemId; //Field offset: 0x10
 		public CategoryNames category; //Field offset: 0x18
 		public Texture texture; //Field offset: 0x20
 
-		public 丄上世丙一丝丟丗东() { }
+		public 丅丗丙丗专丘三下丕() { }
 
-		internal void 丁专七上丛不上丌万(ParticleSystem p) { }
+		internal void 丛丅东丟丙丕丅且丄(ParticleSystem p) { }
 
-		internal void 与丗且丆东丈丏下三(UILabel l) { }
+		internal void 丟专业业丏不三丙七(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丟专业业丄七丆丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万下丆丟丙七专丁一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ public class CraftNewItemWindowController : BaseWindowController
 		}
 
 		[DebuggerHidden]
-		public 丅丟专业业丄七丆丝(int <>1__state) { }
+		public 万下丆丟丙七专丁一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,16 +56,16 @@ public class CraftNewItemWindowController : BaseWindowController
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
+	private sealed class 上东下七上丛丏一东
 	{
-		public 丟七世丄一世一丘上 itemBase; //Field offset: 0x10
+		public 一丟丙与丝丛不丈且 itemBase; //Field offset: 0x10
 		public Texture texture; //Field offset: 0x18
 
-		public 丆世丂丒东丙丙上丄() { }
+		public 上东下七上丛丏一东() { }
 
-		internal void 丁专七上丛不上丌万(ParticleSystem p) { }
+		internal void 丛丅东丟丙丕丅且丄(ParticleSystem p) { }
 
-		internal void 与丗且丆东丈丏下三(UILabel l) { }
+		internal void 丟专业业丏不三丙七(UILabel l) { }
 
 	}
 
@@ -80,13 +80,13 @@ public class CraftNewItemWindowController : BaseWindowController
 
 	protected virtual void Awake() { }
 
-	public void Setup(string 丂不七丄世万丁丆世, CategoryNames 丗一专丁不丘下丞东) { }
+	public void Setup(string 丅丅丈东三丈且东世, CategoryNames 丌丌下一丒不丒丌业) { }
 
-	internal static CraftNewItemWindowController 丂三丁丗丘丛与下丁(丟七世丄一世一丘上 一丒不万丕丟丞丆丆, Transform 不丘丗世丛丗丈不丏, string 丒丑万一专丁丑丐丐, int 东丈丂下丞世世丕三 = 100500) { }
+	[IteratorStateMachine(typeof(万下丆丟丙七专丁一))]
+	private IEnumerator 下丌丑丌丅专且专丒(float 世专丏丘丌下业与丄) { }
 
-	internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+	internal static CraftNewItemWindowController 下丘丕万丕丒丁丏三(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业, Transform 上丈丛丕丙三丆下丙, string 世丗丈三丒七丛丕下, int 丒丑三且下万丂三丆 = 100500) { }
 
-	[IteratorStateMachine(typeof(丅丟专业业丄七丆丝))]
-	private IEnumerator 丟东且丏上专丐世丗(float 丘丗丙上且三丒丏丛) { }
+	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
 
 }

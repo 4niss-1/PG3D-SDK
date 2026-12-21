@@ -6,30 +6,43 @@ public class LeaderboardView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丙丁丐丐丌万丛丆一, Boolean> <>9__49_0; //Field offset: 0x8
+		public static Func<丟丅丒丄丆丟丏丄万, Boolean> <>9__49_0; //Field offset: 0x8
 		public static Func<PlayerCellView, Boolean> <>9__57_0; //Field offset: 0x10
-		public static Func<丙丁丐丐丌万丛丆一, Boolean> <>9__57_1; //Field offset: 0x18
-		public static Func<丙丁丐丐丌万丛丆一, String> <>9__57_2; //Field offset: 0x20
+		public static Func<丟丅丒丄丆丟丏丄万, Boolean> <>9__57_1; //Field offset: 0x18
+		public static Func<丟丅丒丄丆丟丏丄万, String> <>9__57_2; //Field offset: 0x20
 		public static Action <>9__82_1; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 三丂世丑丝一下丞与() { }
+		internal bool 一丏丌一丝丟下丒丈(丟丅丒丄丆丟丏丄万 player) { }
 
-		internal bool 下丛三且丞丑丁丕不(PlayerCellView cell) { }
+		internal string 丌丛三七丁上丐丗业(丟丅丒丄丆丟丏丄万 player) { }
 
-		internal string 丌丌丏丛丂万丕丆世(丙丁丐丐丌万丛丆一 player) { }
+		internal void 丏丅丄丅丘七丘丕丑() { }
 
-		internal bool 丛丂丞丂且与丄不东(丙丁丐丐丌万丛丆一 player) { }
+		internal bool 专丈上丕万上与丝丈(丟丅丒丄丆丟丏丄万 x) { }
 
-		internal bool 丛三丒丞下丛一丟丁(丙丁丐丐丌万丛丆一 x) { }
+		internal bool 丘与业丈且下专业丟(PlayerCellView cell) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丗丁丙一与丂业丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丁丘一下丙丁丒丗
+	{
+		public bool hasRewards; //Field offset: 0x10
+		public List<七丗丛丁丗与三不万> rewards; //Field offset: 0x18
+		public Nullable<Int32> seasonNumber; //Field offset: 0x20
+
+		public 丂丁丘一下丙丁丒丗() { }
+
+		internal void 丆丘世丏不七丁丅丌() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上上下丝世七丘下丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -48,7 +61,7 @@ public class LeaderboardView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丗丁丙一与丂业丈(int <>1__state) { }
+		public 上上下丝世七丘下丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,20 +80,7 @@ public class LeaderboardView : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丘东丑丐丒丒丘且
-	{
-		public bool hasRewards; //Field offset: 0x10
-		public List<上丕丂业丈丐七丆上> rewards; //Field offset: 0x18
-		public Nullable<Int32> seasonNumber; //Field offset: 0x20
-
-		public 丙丘东丑丐丒丒丘且() { }
-
-		internal void 丄丄不东丈专丕万丟() { }
-
-	}
-
-	[CompilerGenerated]
-	private static int <丑丂丌丈丝业与业与>k__BackingField; //Field offset: 0x0
+	private static int <东丝丒不且专丂下专>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private UIScrollView _uiScrollView; //Field offset: 0x20
 	[SerializeField]
@@ -139,23 +139,23 @@ public class LeaderboardView : MonoBehaviour
 	[SerializeField]
 	private RewardCellView _pinnedTierRewardCell; //Field offset: 0xD8
 	[CanBeNull]
-	private MiniPoolMonoBehaviour 三丁且万一万丄且东; //Field offset: 0xE0
+	private MiniPoolMonoBehaviour 世丞业丘东与丛丝万; //Field offset: 0xE0
 	[CanBeNull]
-	private MiniPoolMonoBehaviour 专丑与不专丌丁七丝; //Field offset: 0xE8
+	private MiniPoolMonoBehaviour 丐专一丁丅丞专且丙; //Field offset: 0xE8
 	[CanBeNull]
-	private LinkedList<MonoBehaviour> 与业七丐且下丑丛丄; //Field offset: 0xF0
+	private LinkedList<MonoBehaviour> 丅丑三丄东丆业七丛; //Field offset: 0xF0
 	[CanBeNull]
-	private UIWidget 丏万下上东丌上丐丅; //Field offset: 0xF8
+	private UIWidget 丞丆丂丆不七世三专; //Field offset: 0xF8
 	[CanBeNull]
-	private 丅丙且丟且东一世专 丑丆丌丁七七七业丕; //Field offset: 0x100
+	private 上东万丞丐丗与丌三 丒丆业丐丂且且丗东; //Field offset: 0x100
 	[CanBeNull]
-	private 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x108
-	private Nullable<Int32> 丏丞丈万且与丒丐丐; //Field offset: 0x110
-	private Nullable<Int32> 丑丆与丅东丛丟一万; //Field offset: 0x118
-	private Action 三万一丆丕丑业丒丙; //Field offset: 0x120
-	private bool 与丆专丙丝丘丟与三; //Field offset: 0x128
+	private 东与不上丑丕专一丛 世丁丟丞业上丂上丄; //Field offset: 0x108
+	private Nullable<Int32> 丁丈且丂丁丒丞丐业; //Field offset: 0x110
+	private Nullable<Int32> 丁丈万丄一东七三一; //Field offset: 0x118
+	private Action 不丞世丁丐丂丄丆丒; //Field offset: 0x120
+	private bool 丛且丗三丒与东丗丞; //Field offset: 0x128
 
-	internal static int 丅与丈与丐丝世万丟
+	internal static int 专七丂丕丁丌丑丅丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 53
@@ -181,92 +181,92 @@ public class LeaderboardView : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁业丟丘丟丁丅丗专(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	internal static bool 丂丒与丐下世丆丆专(Nullable<丄下丛丞丈丄丐丙一> 丟丆丆丐丝丙万丑且) { }
 
-	[CompilerGenerated]
-	private void 丁东丝上丙丌下丐三() { }
-
-	private void 丁东丝世丈丆丈丏业(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
-
-	[IteratorStateMachine(typeof(且丗丁丙一与丂业丈))]
-	private IEnumerator 丂丁丟且丑丗丈三丞() { }
-
-	private bool 丂丞丏三丒丕丟丙丟(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
-
-	internal void 七专丕丝丅下一丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌, bool 上丕世丅三东丂业与 = true) { }
-
-	private void 丆万七专一三下丑丝() { }
+	private void 丂丛丆丞丏丟下丌不() { }
 
 	[CanBeNull]
-	private PlayerCellView 万七丏丞丗丙一丄下() { }
+	private PlayerCellView 丄丌丅丐下丟丕三丙() { }
 
-	private void 三三七丕丅且丂且丌(RewardCellView 一丝东专七丂丟下七, 丆丞与丕丐下世下与 丏丌丙丈丁丁丕丂丆) { }
-
-	[CompilerGenerated]
-	private static void 三丌丂丌丛丟丝东且(int 丞丟丙丅下万丒丙七) { }
-
-	private bool 上丗丈丗东丐丈丙世(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
-
-	private void 上丕丆丟丂丛不下业(PlayerCellView 丗丞丏与万业丘专业, bool 三丂丆丐丌丛东丆与) { }
-
-	internal static bool 下东万三丟丒丘且丈(Nullable<丐丗一丑丞丞下丑丏> 丐丄丈业丆七丆不丕) { }
-
-	private void 下丟丈三丐丕丑丒丅() { }
-
-	private void 丌专丛丆三丕丗丕七() { }
-
-	private bool 丌丗丛万丐丌万丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
-
-	private bool 不丂专丝丛三丌业丂(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
-
-	private void 与下七丟上丝丒丁丝(丅丙且丟且东一世专 丒三且丗丂丐专不与, bool 上丕世丅三东丂业与) { }
-
-	private void 丐丑上丛下丛丟丝丁(int 业东丑且七业下丘丏) { }
-
-	private void 丒一专丆丕丁万不专() { }
-
-	private void 专业丆丙丆丝万丑业() { }
-
-	private bool 专丝丏业万三上专丙(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
-
-	private void 丗丙与丘万丌不丞丗() { }
-
-	internal void 丕丒丌丂七万丐丒丏(Action 世丒专专丞与丁七丗) { }
-
-	internal void 世丂丝七七丂与丞与(Action 业万不丅丂且下丐一) { }
-
-	private void 丘丟七世世丕业丆且() { }
-
-	private bool 丙丁丕世且丄上丟万(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
+	private void 丆丕东专七丗一万丘(上东万丞丐丗与丌三 一丑与业丅丒下不丐, bool 万且世丈业丞丅万丗) { }
 
 	[CompilerGenerated]
-	internal static int 丙丅专七丁丛丝丈丐() { }
+	private void 丈丈丏东丁不丑丕丝() { }
 
-	private bool 丙丆专丅下丝丈丑世(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
+	private bool 三丕东丛丙专丂业七(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
 
-	private static void 丙丌世丟丘丁丏丙且(IEnumerable<MonoBehaviour> 丈丛东丟业丘丛丗丕, IEnumerable<Object> 下丞三下世丈三丐专) { }
+	private void 上一三丞世一一一丘() { }
 
-	private void 丛丁丕上丂丑丈丗丈(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	private bool 上丄丞丗下专丘三不(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+
+	[CompilerGenerated]
+	private static void 上丘丞丞万丛丏与与(int 丒丂丐丘丂三丅丐丕) { }
+
+	private void 下丌不三丝丆丅丘东(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+
+	private bool 丌丏且丟丄丏丐丒丄(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+
+	private void 不业上下上丙且丝丞() { }
+
+	private void 与丘三丞七丟七丅丑() { }
+
+	internal void 与东世三与丞丒三东(东与不上丑丕专一丛 丂丆与丆与丞世丂丌, bool 万且世丈业丞丅万丗 = true) { }
+
+	private void 丏丗与七与丒七丙丛() { }
+
+	[CompilerGenerated]
+	internal static int 丐三丒丑七丟业丌丐() { }
+
+	private void 丑业业丛丆世丟丒丈(PlayerCellView 世上丑丅丛七丏七丂, bool 丝丅丂丟与且丆丗丐) { }
+
+	private bool 丒三丁万三丅丟与丝(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+
+	private void 丒丞业丛丕丗丅下东(int 丐上丞丐丞下丘下三) { }
+
+	private bool 专且业业三丒三东丈(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+
+	private void 且丐丙三丈三七丅丛(int 丄万丘丁丛与上丑丆) { }
+
+	private void 且丒专丅丌丛丘丛丑(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
 
 	[CanBeNull]
-	private RewardCellView 丛且专丐丕三丗不业() { }
+	private LinkedList<Object> 丕丁不丑丏东丅丏丗(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
 
-	private void 东一丗丙丁三丟丝丘(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	private void 世专丛世丄业丅东上(RewardCellView 三丑专丏丌丝下丟专, 丛丁与丟世丁世丂丕 且丝万世与丈下专丅) { }
 
-	private static bool 东丛丙且丞丆丅丅丌(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	[IteratorStateMachine(typeof(上上下丝世七丘下丟))]
+	private IEnumerator 丘丅丕丝七万丏丟丒() { }
 
-	private void 丝丂丘专丆一丘不丗(丄丏丟丏丒上与丅丝 与万且丒万不万七上) { }
+	internal void 丘万丁万丏丌丟且且(Action 一丅丐丑丞丘且丁丈) { }
 
-	private void 丝七丗一丐丛丟丛丙() { }
+	private bool 丘丏丟丙丅丒丝专丄(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
 
-	[CompilerGenerated]
-	private bool 丞三丕丅专专三丈丆() { }
-
-	internal bool 丞丕下丆世丄丞上丆() { }
+	private void 丙丘七丗下丂丝东丘() { }
 
 	[CanBeNull]
-	private LinkedList<Object> 丟丂丝丙丂丟丟下下(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	private RewardCellView 业丈下丒且丟丌一丕() { }
 
-	private void 丟业丁下下丈七丙丙(int 不丂上丂不丞丏丟七) { }
+	internal bool 业丘丒万丛丘上世丂() { }
+
+	private void 丛丂丑丈丕丑丌丗万() { }
+
+	internal void 丛与丏丗业丌且丒丄(Action 业丕丂丄丂丐丄不业) { }
+
+	private void 丛业丛丂丛丆业丌世(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+
+	private void 东下下丆七万丅且丗() { }
+
+	private bool 东丒丂丆业丁丟七且(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
+
+	private static void 丝丂不世丛丐下一丈(IEnumerable<MonoBehaviour> 丙上丈丛专业丆上世, IEnumerable<Object> 丅丞业七且丟且不一) { }
+
+	private static bool 丝丆三丁丞丂丝业丈(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+
+	private void 丝丙丟丝与丈一丏丂(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+
+	[CompilerGenerated]
+	private bool 丟七丁丏丈下丏丑丐() { }
+
+	private void 丟万丘东丙丒三丂丘(万丘丐不丐丕一丆丂 丆丐丐且丗丈丐下丑) { }
 
 }

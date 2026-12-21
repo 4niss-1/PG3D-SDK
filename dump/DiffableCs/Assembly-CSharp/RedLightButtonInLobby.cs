@@ -2,7 +2,7 @@
 
 internal sealed class RedLightButtonInLobby : MonoBehaviour
 {
-	private static RedLightButtonInLobby 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static RedLightButtonInLobby 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject holder; //Field offset: 0x20
 
@@ -14,10 +14,10 @@ internal sealed class RedLightButtonInLobby : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal static void 一东丏丂丝且丅与丆() { }
+	private void 万丈丘丛丕丞与专丘() { }
 
-	private void 丆丁丙下万丛且丟一() { }
+	internal static void 上丂世丝且丟丗丁丒() { }
 
-	private bool 不七丕上丐丒丂丂丅() { }
+	private bool 丏专三丁三丟丅丂丝() { }
 
 }

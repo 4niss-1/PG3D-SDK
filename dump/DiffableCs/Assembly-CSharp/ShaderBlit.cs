@@ -4,11 +4,11 @@ internal sealed class ShaderBlit : PGBehaviour
 {
 	[SerializeField]
 	private Shader shader; //Field offset: 0x50
-	private Material 丈丝丁业东一丘丙与; //Field offset: 0x58
+	private Material 丆丏丘业一且丝丘丕; //Field offset: 0x58
 
 	public ShaderBlit() { }
 
-	private void OnRenderImage(RenderTexture 丕七且丕丛丐丑与与, RenderTexture 丆丝业七丂丂丄丌一) { }
+	private void OnRenderImage(RenderTexture 七不丏丙丐丟丑上业, RenderTexture 不丞丌七丛世丞丅丅) { }
 
 	private void Start() { }
 

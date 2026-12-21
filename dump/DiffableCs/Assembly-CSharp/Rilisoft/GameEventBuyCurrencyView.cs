@@ -1,18 +1,18 @@
 namespace Rilisoft;
 
-public class GameEventBuyCurrencyView : MonoBehaviour, 丕世丆丐万丆三业丒<丝丒七不丟丄丕下丄>, 丛丘不丐丑丆丒专下
+public class GameEventBuyCurrencyView : MonoBehaviour, 丟丛一丙丁上丗丛丕<业丕丆三丁丏丒且丒>, 丐一丟丅丞三下与丌
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x28
+	private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28
 	[SerializeField]
 	private List<GameEventCurrencyView> _views; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action 丝世丑丝不丝且一丏; //Field offset: 0x38
+	private Action 东下七丑不一七一丞; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<GameCurrencyData> 七丐丑丆丘丅丕不丁; //Field offset: 0x40
+	private Action<GameCurrencyData> 丗丙丒下丒丟丗丌丐; //Field offset: 0x40
 
-	public event Action<GameCurrencyData> 七丐丑丆丘丅丕不丁
+	public event Action<GameCurrencyData> 丗丙丒下丒丟丗丌丐
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -20,7 +20,7 @@ public class GameEventBuyCurrencyView : MonoBehaviour, 丕世丆丐万丆三业�
 		 remove { } //Length: 172
 	}
 
-	public event Action 丝世丑丝不丝且一丏
+	public event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -28,7 +28,12 @@ public class GameEventBuyCurrencyView : MonoBehaviour, 丕世丆丐万丆三业�
 		 remove { } //Length: 158
 	}
 
-	public private override 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
+	public override bool 丁丘东丑丅丙丒丂丘
+	{
+		 get { } //Length: 35
+	}
+
+	public private override 业丕丆三丁丏丒且丒 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,23 +41,18 @@ public class GameEventBuyCurrencyView : MonoBehaviour, 丕世丆丐万丆三业�
 		private set { } //Length: 13
 	}
 
-	public override bool 丝丈丌丞一丆下丄丑
-	{
-		 get { } //Length: 35
-	}
-
 	public GameEventBuyCurrencyView() { }
 
 	[CompilerGenerated]
-	public void add_OnHide(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void add_OnPurchaseSelected(Action<GameCurrencyData> 丞丟丙丅下万丒丙七) { }
+	public void add_OnPurchaseSelected(Action<GameCurrencyData> 丒丂丐丘丂三丅丐丕) { }
 
 	public override bool get___InterfaceEnabled() { }
 
 	[CompilerGenerated]
-	public override 丝丒七不丟丄丕下丄 get_Context() { }
+	public override 业丕丆三丁丏丒且丒 get_Context() { }
 
 	public void Hide() { }
 
@@ -61,20 +61,20 @@ public class GameEventBuyCurrencyView : MonoBehaviour, 丕世丆丐万丆三业�
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnHide(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void remove_OnPurchaseSelected(Action<GameCurrencyData> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnPurchaseSelected(Action<GameCurrencyData> 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(丝丒七不丟丄丕下丄 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(业丕丆三丁丏丒且丒 丅且下丛一丏世丗不) { }
 
-	public void Show(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	public void Show(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
 	public void U_Hide() { }
 
-	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+	private void 丒丆丁世不丞丅丄丞(GameEventCurrencyView 丂丏丁丑丂丙丗丞丙) { }
 
-	private void 东丄丌丝丏万世业东(GameEventCurrencyView 丅丙丒丞七下丑业万) { }
+	[CompilerGenerated]
+	private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"FpsItemUi"sv, "field"sv, "avgMinFpsLabel"sv, "private UILabel avgMinFpsLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"FpsItemUi"sv, "field"sv, "dropCountFpsLabel"sv, "private UILabel dropCountFpsLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"FpsItemUi"sv, "method"sv, "FpsItemUi"sv, "public FpsItemUi() { }"sv, ""sv, 14, -1},
-    {"FpsItemUi"sv, "method"sv, "下丟丌丆下丛东一丛"sv, "private void 下丟丌丆下丛东一丛(float 专丌丞一丌丞丌丟下, float 丗丌三东不七丁丙三, float 丞丗下丝丒上丌丄万, int 丞上丄丝丛不丞万丑) { }"sv, ""sv, 16, -1},
+    {"FpsItemUi"sv, "method"sv, "丑世丒丌丒三丆丄丅"sv, "private void 丑世丒丌丒三丆丄丅(float 丁丁丑丏丟丘丟丏丘, float 万一业丑东丅丛丂七, float 世丐上且丂丂万丗丆, int 且丑丟丛丂丈专丘丒) { }"sv, ""sv, 16, -1},
 }};
 }

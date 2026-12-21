@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.UIKitButton"sv, "field"sv, "colorApplier"sv, "public UIKitButtonColorApplier colorApplier; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PGCompany.UIKitButton"sv, "field"sv, "sizeApplier"sv, "public UIKitButtonSizeApplier sizeApplier; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PGCompany.UIKitButton"sv, "method"sv, "UIKitButton"sv, "public UIKitButton() { }"sv, ""sv, 9, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 丗丏七丝不丏万七丗) { }"sv, ""sv, 11, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 13, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 三丂丆丐丌丛东丆与, string 丘业丑丕丕丅丙与不 = null) { }"sv, ""sv, 15, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 丆下世丕丞丅丘丏丒) { }"sv, ""sv, 17, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 19, -1},
-    {"PGCompany.UIKitButton"sv, "method"sv, "丂丙丙三丞上丏丏丈"sv, "private Transform 丂丙丙三丞上丏丏丈(string 一丏丞丈丘不东丐丁) { }"sv, ""sv, 21, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetInteractable"sv, "public void SetInteractable(bool 一丑丆与丛丘丝丌丌) { }"sv, ""sv, 11, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetLabel"sv, "public void SetLabel(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 13, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetNotification"sv, "public void SetNotification(bool 丝丅丂丟与且丆丗丐, string 丁业丞万丌丄丘丕上 = null) { }"sv, ""sv, 15, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetPrice"sv, "public void SetPrice(int 丕业丕丄三丏丗七专, bool 丈丟丅丆丆丙丄丝丑) { }"sv, ""sv, 17, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "SetTimer"sv, "public void SetTimer(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 19, -1},
+    {"PGCompany.UIKitButton"sv, "method"sv, "专丈丝下丆丅三丙丈"sv, "private Transform 专丈丝下丆丅三丙丈(string 东东丑丂上东丟丄七) { }"sv, ""sv, 21, -1},
 }};
 }

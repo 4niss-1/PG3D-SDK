@@ -3,21 +3,21 @@
 public class LeaderboardsTopClansWrapGridItem : DynamicWrapGridItem
 {
 	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
+	private sealed class 丐不业丗七丐且丛上
 	{
 		public Action backHandler; //Field offset: 0x10
 		public LeaderboardsTopClansWrapGridItem <>4__this; //Field offset: 0x18
 
-		public 业丟丐世万丌一下丑() { }
+		public 丐不业丗七丐且丛上() { }
 
-		internal void 丗丛丝丅丗丝丁且世() { }
+		internal void 且三七丘丒丏丘丂丗() { }
 
 	}
 
-	private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30
+	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30
 	[SerializeField]
 	private UILabel capacityLabel; //Field offset: 0x38
-	private 不专丛丑上不丞上东 丁丟丕七丌万丘业丆; //Field offset: 0x40
+	private 丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不; //Field offset: 0x40
 	[SerializeField]
 	private UILabel currencyLabel; //Field offset: 0x48
 	[SerializeField]
@@ -51,8 +51,8 @@ public class LeaderboardsTopClansWrapGridItem : DynamicWrapGridItem
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
-	private GameObject 丆不丘丒且上一丗丕() { }
+	private GameObject 丘下丄七丏丞丕丕东() { }
 
 }

@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class DroneController : VTableHolder, 丌三业丗丞与丕下丅
+internal class DroneController : VTableHolder, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 丁且丞丗丝七与世丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟与丌丁丒与丟丛丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal class DroneController : VTableHolder, 丌三业丗丞与丕下丅
 		}
 
 		[DebuggerHidden]
-		public 丁且丞丗丝七与世丏(int <>1__state) { }
+		public 丟与丌丁丒与丟丛丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal class DroneController : VTableHolder, 丌三业丗丞与丕下丅
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -53,29 +53,29 @@ internal class DroneController : VTableHolder, 丌三业丗丞与丕下丅
 	[SerializeField]
 	internal Player_move_c owner; //Field offset: 0x50
 	public Transform target; //Field offset: 0x58
-	private 下七丈丑业万一丛丟 三丁世丆丆丌丝业且; //Field offset: 0x60
+	private 万丕三下丞丛世丄丑 业丂与丕丕丛且专一; //Field offset: 0x60
 	public float maxSpeed; //Field offset: 0x68
 	public float acceleration; //Field offset: 0x6C
 	public float rotationSpeed; //Field offset: 0x70
 	public float maxRadiusScanTarget; //Field offset: 0x74
 	public float maxTimerScanTargetIdle; //Field offset: 0x78
 	public float maxTimerShot; //Field offset: 0x7C
-	private float 丟业上东七业万丐下; //Field offset: 0x80
-	private float 丆丕丒世丙丌丈万丛; //Field offset: 0x84
+	private float 与上丝上丌丑丂丝上; //Field offset: 0x80
+	private float 上东专丆丑上七丝业; //Field offset: 0x84
 	public AudioClip shotClip; //Field offset: 0x88
-	private bool 万业丐东不丆丞世丘; //Field offset: 0x90
-	private GameObject 丐丐丁丅且丏专丑三; //Field offset: 0x98
-	private float 丛东丁业丅一东七丐; //Field offset: 0xA0
-	private string 丗丌丒丛丝丏上丘丕; //Field offset: 0xA8
-	private bool 丐丆丄丝丏丗丝与丑; //Field offset: 0xB0
-	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0xB8
-	private float 丌丏丛丐丆与丄丄与; //Field offset: 0xC0
-	private Vector3 丑丏东丏丐丂与丁丆; //Field offset: 0xC4
-	private bool 万丕丄丁丑且丝丐丏; //Field offset: 0xD0
-	private Vector3 丅丛下下与七三丄与; //Field offset: 0xD4
-	private Quaternion 丈丞三丕丑三万一丝; //Field offset: 0xE0
+	private bool 丛世万丏丅与上丕丐; //Field offset: 0x90
+	private GameObject 丞丅丆丆丅丟丌万业; //Field offset: 0x98
+	private float 丟丄丒万专丙且丄丙; //Field offset: 0xA0
+	private string 丌三丝丂丅丘丗丂丙; //Field offset: 0xA8
+	private bool 东一上丆丑丙丛不丕; //Field offset: 0xB0
+	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0xB8
+	private float 丐丂丝与万七丞丁丂; //Field offset: 0xC0
+	private Vector3 丞丟一丞丘与丒丐丙; //Field offset: 0xC4
+	private bool 丛丂丄专丆上上三丑; //Field offset: 0xD0
+	private Vector3 丁东丙丈业下七一业; //Field offset: 0xD4
+	private Quaternion 万丘丞丘丑丕丛丆丑; //Field offset: 0xE0
 
-	public bool 丘丌三丝丆丙一专丈
+	public bool 专丗丆丈丏三丆丝丏
 	{
 		 get { } //Length: 152
 	}
@@ -94,27 +94,27 @@ internal class DroneController : VTableHolder, 丌三业丗丞与丕下丅
 
 	private void OnDisable() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
+	private void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
 
-	public void SetParameters(下七丈丑业万一丛丟 丄丞专且世丞丗丘万) { }
+	public void SetParameters(万丕三下丞丛世丄丑 丏丟丈不下一丏三丘) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private bool 丁丌丝丘丈丑丑一且(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	[IteratorStateMachine(typeof(丟与丌丁丒与丟丛丛))]
+	private IEnumerator 丁丘且丐上丟东丒丏() { }
 
-	private void 三丟丟丄丅专与业丕() { }
+	private void 上丕丕三丈丌与七丄(Vector3 丈丁丑丐丛丘丆一东) { }
 
-	[IteratorStateMachine(typeof(丁且丞丗丝七与世丏))]
-	private IEnumerator 上丟丂丏丕七七丏七() { }
+	internal void 不七丄专丆上业上万() { }
 
-	private void 与丂三丌丕东丈丘丘(Vector3 丐丏世丝丑丌丐万丙) { }
+	private bool 丏上丄丒业丑丂丕丒(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
 
-	internal void 与丝丅丘丕上丘丂世() { }
+	private void 丐上丐丘世丘丄丞丆() { }
 
-	private void 东世万业七丂万七丆() { }
+	private void 东专丛丛下丏丅三丂() { }
 
 }

@@ -7,9 +7,9 @@ internal sealed class BuffData
 	[JsonProperty("id")]
 	internal string Id; //Field offset: 0x18
 	[JsonProperty("sid")]
-	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x20
+	private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x20
 	[JsonProperty("p")]
-	internal List<丟丕丆丑丞丏世丂万> Properties; //Field offset: 0x28
+	internal List<丅七丑业与一丟一三> Properties; //Field offset: 0x28
 
 	internal int Index
 	{
@@ -21,6 +21,6 @@ internal sealed class BuffData
 
 	internal int get_Index() { }
 
-	internal void set_Index(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }
 
 }

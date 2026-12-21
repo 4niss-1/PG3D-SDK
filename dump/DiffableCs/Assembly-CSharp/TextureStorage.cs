@@ -34,10 +34,10 @@ internal sealed class TextureStorage : ScriptableObject
 
 	internal static TextureStorage get_Instance() { }
 
-	internal static Texture 一丘丁丝丗不丅丟丙(string 丞七专万丞丐一三丒) { }
+	internal static bool 丂丐下丁下一丞东丘(string 丆万丘丑七专丆七且) { }
 
-	internal static bool 丂丝业丁丝丞丌上丗(string 丞七专万丞丐一三丒) { }
+	public void 上丗丛丛一与丂丏三() { }
 
-	public void 丞丞与下与东世下下() { }
+	internal static Texture 丘不丟丏丈业丗专丗(string 丆万丘丑七专丆七且) { }
 
 }

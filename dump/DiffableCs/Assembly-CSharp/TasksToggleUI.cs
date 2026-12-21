@@ -2,7 +2,7 @@
 
 internal sealed class TasksToggleUI : PGBehaviour
 {
-	private bool 丐丗丐丄不丈世且下; //Field offset: 0x50
+	private bool 丆且上丂七业丅丙丑; //Field offset: 0x50
 	[SerializeField]
 	private GameObject tasksMain; //Field offset: 0x58
 	[SerializeField]
@@ -10,7 +10,7 @@ internal sealed class TasksToggleUI : PGBehaviour
 	[SerializeField]
 	private GameObject arrowFold; //Field offset: 0x68
 
-	internal bool 上三丅丌丐丛丂丅丘
+	internal bool 丒七丗上丂不丗丒丈
 	{
 		internal get { } //Length: 5
 	}
@@ -23,6 +23,6 @@ internal sealed class TasksToggleUI : PGBehaviour
 
 	public void Show() { }
 
-	internal bool 丝丁下丏下丙下七下() { }
+	internal bool 丛专丅丐丝丁丗丒丝() { }
 
 }

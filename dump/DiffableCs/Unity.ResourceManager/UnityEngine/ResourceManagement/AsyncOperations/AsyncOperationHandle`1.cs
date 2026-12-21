@@ -40,7 +40,7 @@ public struct AsyncOperationHandle : IEnumerator, IEquatable<AsyncOperationHandl
 
 	public string DebugName
 	{
-		 get { } //Length: 238
+		 get { } //Length: 342
 	}
 
 	internal AsyncOperationBase<TObject> InternalOp

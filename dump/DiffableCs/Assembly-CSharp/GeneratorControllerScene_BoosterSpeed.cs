@@ -5,6 +5,6 @@ internal sealed class GeneratorControllerScene_BoosterSpeed : GeneratorControlle
 
 	public GeneratorControllerScene_BoosterSpeed() { }
 
-	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
+	internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
 
 }

@@ -3,7 +3,7 @@
 internal class Portal : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丒下丛世丟丒丏丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丁丄世且万丄丗业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class Portal : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丒下丛世丟丒丏丅(int <>1__state) { }
+		public 丁丁丄世且万丄丗业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal class Portal : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七丌丘一丁三东丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙东业不与下丅丑丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +61,7 @@ internal class Portal : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝七丌丘一丁三东丌(int <>1__state) { }
+		public 丙东业不与下丅丑丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -96,34 +96,34 @@ internal class Portal : MonoBehaviour
 	private ParticleSystem enemyVisualization; //Field offset: 0x50
 	[SerializeField]
 	private string explosionName; //Field offset: 0x58
-	internal bool 丅丐丛丛丞丟万丆丕; //Field offset: 0x60
-	private Coroutine 不丝东丄丝一丟丑丞; //Field offset: 0x68
-	private Coroutine 丗丅丒下丈世丑丟丄; //Field offset: 0x70
-	private bool 丕且丞丌丐专三丑下; //Field offset: 0x78
-	private float 三与丗与专丐丟三业; //Field offset: 0x7C
-	private bool 丌不丏与丛三万丂丏; //Field offset: 0x80
-	private int 不专不丙丒丏丙专世; //Field offset: 0x84
-	private float 丈下丁丟一丞丅丑七; //Field offset: 0x88
-	private float 丛专东丈业丗丌丈专; //Field offset: 0x8C
-	private Player_move_c 丞丛不且且一丄丞丗; //Field offset: 0x90
-	private float 丂丝业世丝丑丞且世; //Field offset: 0x98
-	private 丆七丂不万万丆与下 丈且丌下世与丒丏丑; //Field offset: 0x9C
-	private 下业丏丗丅丁丞丁丂 丘丟丗丌丄丁丕丂丒; //Field offset: 0xA0
-	private int 丘丆东三丟上东三三; //Field offset: 0xA4
-	private string 且丅且万且丏丟下上; //Field offset: 0xA8
-	private bool 丛丞丛丒七东七丄丛; //Field offset: 0xB0
-	private Vector3 七丏丘丅丁丈丏丒丗; //Field offset: 0xB4
-	private bool 丄丄下丄丒丟万万丌; //Field offset: 0xC0
-	private float 丙世万丟丞丅上与丂; //Field offset: 0xC4
+	internal bool 世丙丑丆丅丌万丟下; //Field offset: 0x60
+	private Coroutine 世丒丂一世丐丙与丁; //Field offset: 0x68
+	private Coroutine 丏丗下丙万丝一丝丟; //Field offset: 0x70
+	private bool 丒丌丟丟丗与丄丕与; //Field offset: 0x78
+	private float 下七三三丆七一丙且; //Field offset: 0x7C
+	private bool 丞丗丗丞丌一专丞不; //Field offset: 0x80
+	private int 丛七丗丁不东业丌丂; //Field offset: 0x84
+	private float 丛上丈业丌丅丕一丙; //Field offset: 0x88
+	private float 丏丞丄丗万丈丑与三; //Field offset: 0x8C
+	private Player_move_c 丑丐不不下丛东丏丕; //Field offset: 0x90
+	private float 专丝丙丟丄丁丏不三; //Field offset: 0x98
+	private 丟下丆三丈三丞丆三 与丘丏丙丑万万专丄; //Field offset: 0x9C
+	private 世丆业三下丟一丙丈 丑丄丄世丏丘世丁专; //Field offset: 0xA0
+	private int 三丌万丐丑与丄丈丂; //Field offset: 0xA4
+	private string 业丗丛与丏丞万丙丂; //Field offset: 0xA8
+	private bool 丏一上万丟专三一丄; //Field offset: 0xB0
+	private Vector3 丘丁丟丕丏业不丙丑; //Field offset: 0xB4
+	private bool 不三不丑与业世万万; //Field offset: 0xC0
+	private float 且丞丅业下下世丛丆; //Field offset: 0xC4
 
-	internal static int 丂丙专一与东丐丄丆
-	{
-		internal get { } //Length: 186
-	}
-
-	internal static int 丟丌专下丕丏丐下万
+	internal static int 丑丏丐三世丛丝七世
 	{
 		internal get { } //Length: 142
+	}
+
+	internal static int 丙丛丏丝世丏丘与丞
+	{
+		internal get { } //Length: 186
 	}
 
 	public Portal() { }
@@ -136,32 +136,32 @@ internal class Portal : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	public void SetEnemyPortal(Vector3 上丁丄东专丅丂丏下, Quaternion 丆丗世世丟与一丁下, bool 三不万与丁丆丁三丆 = false) { }
+	public void SetEnemyPortal(Vector3 七万丁丞丒丒丘丛万, Quaternion 专丐丆七丘丗丘丅丛, bool 丝不丅丟与东七丗丘 = false) { }
 
-	public void SetPortal(Vector3 上丁丄东专丅丂丏下, Vector3 丒丐丈丒丛专丙丘不, out Quaternion 业上丙上丞丘丅下七, Gradient 万丗与东丏丞世丛一, Rocket 丐丒不上东丁丈上丁) { }
+	public void SetPortal(Vector3 七万丁丞丒丒丘丛万, Vector3 丞丛丂专丌万专丂丈, out Quaternion 一丞七丑且业丁丅丂, Gradient 丐丆专丐丛不丛七丈, Rocket 业丛丁下丌丐丂上世) { }
 
 	private void Update() { }
 
-	private void 七丘丆丞世丄丗且丐(Player_move_c 上下业三下丂丝丕不, int 一丈丟丝且丏一丅专, float 专丂丒丑丗上下万业, float 丏一上丘一丑业丌东, float 丑丘一东丟丗丒丐不, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, int 丑丒与三丙丑三丂东, string 一丐丅世丑丑丙丞且) { }
+	private void 一丏丂专丅丘丟丛三(Gradient 丐丆专丐丛不丛七丈) { }
 
-	private void 万上世丗丞丗世丄丑() { }
+	[IteratorStateMachine(typeof(丙东业不与下丅丑丑))]
+	private IEnumerator 丁丌丂丞不专东丆东() { }
 
-	internal static int 万与丗丌不丑一丞丏() { }
+	private void 与不且丆下丕一丆丛() { }
 
-	[IteratorStateMachine(typeof(丕丒下丛世丟丒丏丅))]
-	private IEnumerator 上下丁丁业与丘丕丑(bool 一丁丂丑丁丁丑丌丐) { }
+	internal static int 丒丘丑丁丏丟丙一丟() { }
 
-	private void 丏丙万丈万丈上下丗(Gradient 万丗与东丏丞世丛一) { }
+	private float 专丑丑丞丗丑七丈丐(bool 东七业丗丒丛丄丅不, 专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
 
-	private float 丐不专丅丆丗东且丐(Vector3 丌丅与丙丈三丟不三, bool 丁下丂专东丞东丙且 = false) { }
+	private float 专丘丌专丄东一丞丂(Vector3 丈万一丗丕专丌丌丑, bool 万丂一丗丅丏丑丏丞 = false) { }
 
-	private float 丕丝万丙丈丘丞丏丈(bool 丆一且三丆丈三万丗, 世一世丝三丅丗东丏 上世业且丁丝且丆丘) { }
+	[IteratorStateMachine(typeof(丁丁丄世且万丄丗业))]
+	private IEnumerator 世专下丄丄丛丛丅下(bool 专丏世丙丞丛丕丈丐) { }
 
-	[IteratorStateMachine(typeof(丝七丌丘一丁三东丌))]
-	private IEnumerator 丝丗业丐且丐丕丁丑() { }
+	internal static int 丙不专丅一丕东世丕() { }
 
-	internal static int 丞丟丁三下丝丛丗丑() { }
+	private void 丝丏下丒下丐丒不业(Player_move_c 丅业世丞上丌丅丛丞, int 万丄丁丙丁丈丛世丈, float 丙丕一丅丐丄丙丘与, float 丌丝东丞一丟丆下上, float 丌丞不且下下下丞丏, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, int 丞丞丗丙且丒丂丏丒, string 丕丘专丝万丟丂丐丟) { }
 
 }

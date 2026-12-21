@@ -2,65 +2,65 @@
 
 internal class FortGameFieldController : PGBehaviour
 {
+	public struct 丈丏丙丐丈七东丑三
+	{
+		internal string 丅丐丝与一丌丛丑丒; //Field offset: 0x0
+		internal int 丄丑丗丗七上七丗业; //Field offset: 0x8
+
+		public 丈丏丙丐丈七东丑三(string 丅丐丝与一丌丛丑丒, int 丄丑丗丗七上七丗业) { }
+
+	}
+
 	[CompilerGenerated]
-	private sealed class 七一万不丁丐与丕三
+	private sealed class 丝丗丒丏丛三业丛丒
 	{
 		public FortGameFieldController <>4__this; //Field offset: 0x10
 		public int generation; //Field offset: 0x18
 		public List<SquareFieldCellData> data; //Field offset: 0x20
 
-		public 七一万不丁丐与丕三() { }
+		public 丝丗丒丏丛三业丛丒() { }
 
-		internal void 丗东丗丛万丕与三下() { }
-
-	}
-
-	public struct 东专丑一且丈丛丁丝
-	{
-		internal string 三丄丛丛丌丂三丂丏; //Field offset: 0x0
-		internal int 丞万丅丕丛丆丏万丘; //Field offset: 0x8
-
-		public 东专丑一且丈丛丁丝(string 三丄丛丛丌丂三丂丏, int 丞万丅丕丛丆丏万丘) { }
+		internal void 东上上丅不万丙丈丝() { }
 
 	}
 
-	internal static FortGameFieldController 上业三三专丝世业世; //Field offset: 0x0
+	internal static FortGameFieldController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	private Transform _fieldPivot; //Field offset: 0x50
-	private List<GameObject> 万与下且丄丅丆专七; //Field offset: 0x58
-	private List<东专丑一且丈丛丁丝> 丟丟一丏丘丝丙且丌; //Field offset: 0x60
-	private int 丂丌三业不不七丘丒; //Field offset: 0x68
+	private List<GameObject> 丅丛丌丗丙丘不丂丂; //Field offset: 0x58
+	private List<丈丏丙丐丈七东丑三> 丌万丐与丐丌东丘丝; //Field offset: 0x60
+	private int 世丂丗一丅下上丏丌; //Field offset: 0x68
 
-	internal int 丅丕与丌丏世丗丁不
-	{
-		internal get { } //Length: 386
-	}
-
-	internal List<东专丑一且丈丛丁丝> 且七丙丗且且丁专丅
+	internal List<丈丏丙丐丈七东丑三> 三丅三丒且丗丟丘丘
 	{
 		internal get { } //Length: 5
+	}
+
+	internal int 丟丁下一与一丞丄一
+	{
+		internal get { } //Length: 386
 	}
 
 	public FortGameFieldController() { }
 
 	private void Awake() { }
 
-	private static List<SquareFieldCellData> 万上丟丄丐万丟专丈() { }
+	internal int 丁丈三上不丌丙丛东(string 丅丐丝与一丌丛丑丒) { }
 
-	internal void 万下东丛丝且下业世() { }
+	private static List<SquareFieldCellData> 丁丑丅丂丘丒东丒与() { }
 
-	private static GameObject 三丗丕丌丙丏七丘丈(string 三丑丕专丅专上丅世, bool 丞丕与丏三丈专丆七) { }
+	internal List<丈丏丙丐丈七东丑三> 丁丘三丐丟丘丗上丛() { }
 
-	internal int 丑丘且丒万专丄丒丕(string 三丄丛丛丌丂三丂丏) { }
+	private void 丈七丕丅专丌丘世丄(List<SquareFieldCellData> 业丑丞世丝丟丞丂丕) { }
 
-	internal List<东专丑一且丈丛丁丝> 东丄丄一丕丞万丟丈() { }
+	private void 上业一一一丌丒丛丑() { }
 
-	private void 东丑丁与丂专东丁丌() { }
+	private static GameObject 不丑与丛丟业三丟丂(string 业丆世世丝与不丘丈, bool 三丙丕丟丁丗丘丙下) { }
 
-	private void 丝丅丈丂丆一丆丄丗(List<SquareFieldCellData> 上丗丝万七丅丏万且) { }
+	internal int 世且七世丛丏丌丈丒() { }
 
-	private void 丟丈丛万丆七东丏业(List<SquareFieldCellData> 上丗丝万七丅丏万且) { }
+	internal void 丝丅丛且丅丕丞东下() { }
 
-	internal int 丟下丆丝丏丗三丌丆() { }
+	private void 丟下上丂业丐万丈丗(List<SquareFieldCellData> 业丑丞世丝丟丞丂丕) { }
 
 }

@@ -2,7 +2,7 @@
 
 internal sealed class ClanBuildingView : PGBehaviour
 {
-	internal enum 东丘丁专丄上业丐上 : int
+	internal enum 丐丘东丆丌丏丞且丗 : int
 	{
 		None = 0,
 		NotBuilt = 1,
@@ -54,9 +54,9 @@ internal sealed class ClanBuildingView : PGBehaviour
 	private GameObject state_needUpgrade; //Field offset: 0xE8
 	[SerializeField]
 	private GameObject state_buildingLocked; //Field offset: 0xF0
-	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0xF8
-	private 东丘丁专丄上业丐上 丌东丗丘丆东与一丂; //Field offset: 0x100
-	private 东丘丁专丄上业丐上 七丄丐丏东丐且且丆; //Field offset: 0x104
+	internal 东七丗专丌丟丛丅丐 丒丆丗万不丙丛丒丘; //Field offset: 0xF8
+	private 丐丘东丆丌丏丞且丗 下万丏丘丕丌三一不; //Field offset: 0x100
+	private 丐丘东丆丌丏丞且丗 世丅丕丏丕上丞且下; //Field offset: 0x104
 
 	public ClanBuildingView() { }
 
@@ -74,27 +74,27 @@ internal sealed class ClanBuildingView : PGBehaviour
 
 	public void UpdateView() { }
 
-	private 东丘丁专丄上业丐上 万七下上丐且不丆丕() { }
+	private void 丂与丄专不世世不丐() { }
 
-	private void 丈万丅下丙三丟丐与(int 丝丗一丞丛业丗丅丐) { }
+	private void 三丅丁丘不丕不专丞(int 三丙丅丅与且丏上不) { }
 
-	private void 与丆丕丘专下丄且丒(int 丝丗一丞丛业丗丅丐) { }
+	private void 上丙丗丟丘不丄丕丕(int 三丙丅丅与且丏上不) { }
 
-	private void 丑丂丅丐七下丈丕丁() { }
+	private void 丏丏下丘世七世丌丛() { }
 
-	private void 丒业丟七一与上下丁() { }
+	private void 丏丒丁与丈三专东丕() { }
+
+	private void 专丈丕一丝世丌且丙() { }
+
+	private void 世丑丗丛万丐丒丑万() { }
+
+	internal void 丘丅业丅不丑丟丗丟(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }
+
+	private 丐丘东丆丌丏丞且丗 丘与上万丞丅丟专下() { }
 
 	[CompilerGenerated]
-	private bool 且与上丆丑丝下一丘(丗丝丁丙丈丗与三丒 丂业上丁七丆丐七且) { }
+	private bool 丛丁万下世丛不丌七(东七丗专丌丟丛丅丐 丈不丝下丈与业丏丒) { }
 
-	private void 丕丈与下丑丆丂三丐() { }
-
-	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
-
-	private void 丘上丞不丅一专丑东() { }
-
-	private void 业丄丆丐三丐与丞三() { }
-
-	private void 丞丈一丌丑世丌东丐() { }
+	private void 丛七丑下丌丌三丑万() { }
 
 }

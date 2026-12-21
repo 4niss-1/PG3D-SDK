@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Gui/PlayerDamagesIndication.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.Gui"sv, "class"sv, "PlayerDamagesIndication"sv, "internal abstract class PlayerDamagesIndication : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "field"sv, "丟上丞丈且业下与丐"sv, "protected 丕丏丞与三丝丟三丙 丟上丞丈且业下与丐; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "field"sv, "丛丅丛丐丟丈丅一丈"sv, "private bool 丛丅丛丐丟丈丅一丈; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "property"sv, "一东丂丒一下丁丘业"sv, "internal bool 一东丂丒一下丁丘业"sv, ""sv, 8, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication.一东丂丒一下丁丘业"sv, "accessor"sv, "get"sv, "internal get { } //Length: 14"sv, ""sv, 10, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "field"sv, "丂丏世与一丟丌东丐"sv, "protected 东丛东丁世丈丒万与 丂丏世与一丟丌东丐; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "field"sv, "丂丏专三专丘与丝丛"sv, "private bool 丂丏专三专丘与丝丛; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "property"sv, "丟丂不丐丛专丆丌丈"sv, "internal bool 丟丂不丐丛专丆丌丈"sv, ""sv, 8, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication.丟丂不丐丛专丆丌丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 14"sv, ""sv, 10, -1},
     {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "PlayerDamagesIndication"sv, "protected PlayerDamagesIndication() { }"sv, ""sv, 13, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "丄不丛丅业东丂丈东"sv, "internal void 丄不丛丅业东丂丈东() { }"sv, ""sv, 15, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "三世丌丝不一业丄世"sv, "internal bool 三世丌丝不一业丄世(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }"sv, ""sv, 17, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal override void 上上与丛专丏丒丆业(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }"sv, ""sv, 19, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "专丙专丌丈丌丌丁万"sv, "internal bool 专丙专丌丈丌丌丁万() { }"sv, ""sv, 21, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "世丞一丆丕一丝丐三"sv, "internal void 世丞一丆丕一丝丐三() { }"sv, ""sv, 23, -1},
-    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "东丆丙丄七丘上专丂"sv, "internal override void 东丆丙丄七丘上专丂(丈丞丑丕丄丟专丐丁 丄丞专且世丞丗丘万) { }"sv, ""sv, 25, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "丄丞丒丂不丞丌丑丞"sv, "internal bool 丄丞丒丂不丞丌丑丞() { }"sv, ""sv, 15, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "万丄东东丟一丒丈丕"sv, "internal bool 万丄东东丟一丒丈丕(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }"sv, ""sv, 17, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "不丁丑三丆丈丟世丑"sv, "internal void 不丁丑三丆丈丟世丑() { }"sv, ""sv, 19, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "丐下丌丝三丅上世且"sv, "internal override void 丐下丌丝三丅上世且(丂万丐丐上丒一丌丈 丏丟丈不下一丏三丘) { }"sv, ""sv, 21, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "丑一世丒专东丛丐丒"sv, "internal void 丑一世丒专东丛丐丒() { }"sv, ""sv, 23, -1},
+    {"PGCompany.Gui.PlayerDamagesIndication"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal override void 丒丙丝上世丟丙丏丑(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }"sv, ""sv, 25, -1},
 }};
 }

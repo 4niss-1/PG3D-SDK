@@ -2,12 +2,12 @@
 
 internal sealed class ControlSizeSlider : MonoBehaviour
 {
-	internal class 上东丁丅业丒丙丌丈 : EventArgs
+	internal class 丏世丏丏丆丈丌与丝 : EventArgs
 	{
 		[CompilerGenerated]
-		private bool <不丄三丂不丌丏丌三>k__BackingField; //Field offset: 0x10
+		private bool <丛七丟业丛东世与与>k__BackingField; //Field offset: 0x10
 
-		public bool 丌丏不上丐世丅丏丝
+		public bool 万丗丐丞丗东丝丈万
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -15,21 +15,21 @@ internal sealed class ControlSizeSlider : MonoBehaviour
 			 set { } //Length: 4
 		}
 
-		public 上东丁丅业丒丙丌丈() { }
+		public 丏世丏丏丆丈丌与丝() { }
 
 		[CompilerGenerated]
-		public bool 七丕七丕丏丛丁丌三() { }
+		public void 丏不七丙丞不丈丛业(bool 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public void 三丐上丗丝丗丅一丏(bool 丞丟丙丅下万丒丙七) { }
+		public bool 世丑丞丛丟丏丂丌丒() { }
 
 	}
 
 	public UISlider slider; //Field offset: 0x20
 	[CompilerGenerated]
-	private EventHandler<上东丁丅业丒丙丌丈> 丌丕丙丒丂丕丂丕万; //Field offset: 0x28
+	private EventHandler<丏世丏丏丆丈丌与丝> 丗与丌丏万丝丟丑丐; //Field offset: 0x28
 
-	public event EventHandler<上东丁丅业丒丙丌丈> 丌丕丙丒丂丕丂丕万
+	public event EventHandler<丏世丏丏丆丈丌与丝> 丗与丌丏万丝丟丑丐
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -40,13 +40,13 @@ internal sealed class ControlSizeSlider : MonoBehaviour
 	public ControlSizeSlider() { }
 
 	[CompilerGenerated]
-	public void add_EnabledChanged(EventHandler<上东丁丅业丒丙丌丈> 丞丟丙丅下万丒丙七) { }
+	public void add_EnabledChanged(EventHandler<丏世丏丏丆丈丌与丝> 丒丂丐丘丂三丅丐丕) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_EnabledChanged(EventHandler<上东丁丅业丒丙丌丈> 丞丟丙丅下万丒丙七) { }
+	public void remove_EnabledChanged(EventHandler<丏世丏丏丆丈丌与丝> 丒丂丐丘丂三丅丐丕) { }
 
 }

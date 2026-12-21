@@ -7,6 +7,6 @@ internal class LayoutHolderBase : PGBehaviour
 
 	public LayoutHolderBase() { }
 
-	internal override void 且丑三丒万不丌上一() { }
+	internal override void 上丐丏三丘万丗丑三() { }
 
 }

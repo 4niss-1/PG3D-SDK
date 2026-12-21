@@ -2,13 +2,13 @@ namespace Rilisoft;
 
 internal sealed class MemoryLimitMonitor : MonoBehaviour
 {
-	private int 丈专且一专不三丛丟; //Field offset: 0x20
-	private long 且丒丛世一丗丒下丈; //Field offset: 0x28
-	private long 一丘且丏丟万丝专业; //Field offset: 0x30
-	private string 丐东业世丆丆与七业; //Field offset: 0x38
+	private int 丘万丑丈一与丗丒丘; //Field offset: 0x20
+	private long 下丗丟七下七万与且; //Field offset: 0x28
+	private long 丑丘丆东丆丁东丙丟; //Field offset: 0x30
+	private string 世丅丄万不丑丑丕不; //Field offset: 0x38
 
 	public MemoryLimitMonitor() { }
 
-	private static int 世丕丑丁丆丁丙与一(TextureFormat 丗三丌丄业下丄丑不) { }
+	private static int 丈丈专丝丟丛丛专丙(TextureFormat 三世上丌且丂丑世一) { }
 
 }

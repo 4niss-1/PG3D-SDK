@@ -12,12 +12,12 @@ internal sealed class OpenCloseDoorTriggerByPlayers : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丂丟丞且万丟一下专(Player_move_c x) { }
+		internal bool 七丛万丆世丗与业丌(Player_move_c x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丏丙不丌世丄丕丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专东东丕七丌丗且丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class OpenCloseDoorTriggerByPlayers : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丏丙不丌世丄丕丗(int <>1__state) { }
+		public 专东东丕七丌丗且丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,7 +54,7 @@ internal sealed class OpenCloseDoorTriggerByPlayers : PGBehaviour
 
 	}
 
-	private List<Player_move_c> 丄丑丘世东丈丅丐丌; //Field offset: 0x50
+	private List<Player_move_c> 丘丄丐万七丏专业七; //Field offset: 0x50
 	[SerializeField]
 	private List<OpenCloseDoor> doors; //Field offset: 0x58
 	[SerializeField]
@@ -67,59 +67,59 @@ internal sealed class OpenCloseDoorTriggerByPlayers : PGBehaviour
 	private AudioClip forceCloseDoorAudioClip; //Field offset: 0x78
 	[SerializeField]
 	private AudioClip forceOpenDoorAudioClip; //Field offset: 0x80
-	private bool 业七世丁七丑丒一丏; //Field offset: 0x88
+	private bool 丝丛丌丕东东下丏丝; //Field offset: 0x88
 	[SerializeField]
 	private List<GameObject> enableWhenForceClose; //Field offset: 0x90
 	[SerializeField]
 	private List<Collider> allDoorsColliders; //Field offset: 0x98
-	private bool 下三丞不丟丈且丌丗; //Field offset: 0xA0
-	private bool 丙业丄三丛与上东丝; //Field offset: 0xA1
-	private bool 丂丘专丛业丏世下丁; //Field offset: 0xA2
-	private bool 丟七一丙丘东丑专丒; //Field offset: 0xA3
-	private bool 七丄七丞东丛与专一; //Field offset: 0xA4
+	private bool 与一丏上下丕专世丁; //Field offset: 0xA0
+	private bool 丅三三丒丄丑万上丆; //Field offset: 0xA1
+	private bool 丅三一且上丙丆不丆; //Field offset: 0xA2
+	private bool 丁丁丝丅世丙丒丒丘; //Field offset: 0xA3
+	private bool 丆七丄不丕专丝与一; //Field offset: 0xA4
 
-	private int 丆丕丆丒丈丈三丁丘
+	private int 丝万丟下下一丏丝丗
 	{
 		private get { } //Length: 60
 	}
 
 	public OpenCloseDoorTriggerByPlayers() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丂与三七丂丕且丒丒() { }
+	private void 一七且丆丈与下丟丌() { }
 
-	private void 丄上丂不七丄丕与丆() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private int 丈丑世丄丒且丕下丑() { }
+	private void 丄丒下一世丂不丆丆() { }
 
-	internal void 上丆东丘丞上丛丗丟() { }
+	private void 万丆丕丄丘丟丑丘与() { }
 
-	[IteratorStateMachine(typeof(专丏丙不丌世丄丕丗))]
-	private IEnumerator 上且业丈丐下丆世丅() { }
+	internal void 丈丂上丟丅世丒丝与() { }
 
-	private void 下万下万万丆三丂丕() { }
+	private void 上丕丒不不东与丂世() { }
 
-	private void 丏丕丑丂万丞丆丂与(AudioClip 一丏七下丈万丟丅业) { }
+	private void 专丂丙专上丈丐丟丄(bool 丐丞丕丂业不丄丆丙 = false) { }
 
-	private void 丏东丄丏下一且世丌() { }
+	private void 丗丄不丌不丈丒不丈(bool 东丂丘丅丄下丐三业) { }
 
-	private void 丒且上丄丅七丛丄丟() { }
+	private int 且三三丆丏业丕丐丌() { }
 
-	private void 专上一万丒与丑丄与(bool 丗丛丛一下一且丟业) { }
+	private void 且东且专丘丌丅专世() { }
 
-	private void 丘万丆丘丒万专且世() { }
+	private void 丘丈丏不专丟丂且丙() { }
 
-	internal void 业丛丝东丟丂丙下业() { }
+	private void 东与业丑丌世丙不万(AudioClip 与下丂丅丛世丒丝丆) { }
 
-	private void 丛与专丛丑丄丒丈丌(bool 丞上丏丏万丒丒不丁 = false) { }
+	internal void 丝丐丒一不丙一丘丙() { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	[IteratorStateMachine(typeof(专东东丕七丌丗且丑))]
+	private IEnumerator 丟丕丈丗丕丘且丝丅() { }
 
 }

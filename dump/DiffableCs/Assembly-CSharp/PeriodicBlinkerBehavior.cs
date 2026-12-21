@@ -18,10 +18,10 @@ public class PeriodicBlinkerBehavior : PGBehaviour
 
 	}
 
-	private static readonly int 丗丕东丅上专丈丑丟; //Field offset: 0x0
+	private static readonly int 专丑丑丘丆世丙丟丕; //Field offset: 0x0
 	[SerializeField]
 	private ColoringParams[] transforms; //Field offset: 0x50
-	private Single[] 丈与七业七丏丞丌业; //Field offset: 0x58
+	private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58
 
 	private static PeriodicBlinkerBehavior() { }
 
@@ -33,6 +33,6 @@ public class PeriodicBlinkerBehavior : PGBehaviour
 
 	private void Update() { }
 
-	private void 丒专丅世七丛丁丟丝() { }
+	private void 专丙丗东东业丛丛丌() { }
 
 }

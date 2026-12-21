@@ -2,7 +2,7 @@
 
 internal sealed class SettingsSpawnMobWave : PGBehaviour
 {
-	internal const string 丄三丆东丐丙上东丁; //Field offset: 0x0
+	internal const string 丗丅丂丝丞与丛丕丙; //Field offset: 0x0
 	[SerializeField]
 	private int _numberSpawnPoint; //Field offset: 0x50
 	[SerializeField]
@@ -16,24 +16,24 @@ internal sealed class SettingsSpawnMobWave : PGBehaviour
 	[SerializeField]
 	private FortPointSpawnInfo _fortWaveInfo; //Field offset: 0x78
 
-	internal FortPointSpawnInfo 丁丟丑丏丐丛丕万业
+	internal bool 丒业专丌上且丆丐七
 	{
-		internal set { } //Length: 18
+		internal get { } //Length: 294
 	}
 
-	internal int 七且丁丈丌七丗专丒
+	internal int 丕丁与丕丗与不与丐
 	{
 		internal get { } //Length: 4
 	}
 
-	internal List<Vector3> 丒业丗丙上专丐丆七
+	internal List<Vector3> 丙丞上丘丕东下一丌
 	{
 		internal get { } //Length: 180
 	}
 
-	internal bool 丛丟丌且东丂三丐与
+	internal FortPointSpawnInfo 丞丏丒丟丈丟丏丑东
 	{
-		internal get { } //Length: 294
+		internal set { } //Length: 18
 	}
 
 	public SettingsSpawnMobWave() { }
@@ -42,26 +42,26 @@ internal sealed class SettingsSpawnMobWave : PGBehaviour
 
 	private void OnDestroy() { }
 
-	internal bool 丅丝万上业丆丐丏丌() { }
+	internal List<Vector3> 一丂丙丏丑业丏丗专() { }
 
-	internal int 丆丞丛丛丂不丕丁下() { }
+	private void 丂且丕业且丟丟世丈(string 丐专丕丟丟一丞丌万, Transform 丟上下不一业东万上, Object[] 业丑丞世丝丟丞丂丕) { }
 
-	internal void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟, int 丟一丐丙丛世专丅丄, 不丝丈丐丝丗丌专丏 专且下业丞丟丝且丛, 丛七丘丁丕且丕丁丘 丐丄丈业丆七丆不丕) { }
+	internal void 七且丑丈丌不丆且丞(FortPointSpawnInfo 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟, int 丟一丐丙丛世专丅丄) { }
+	internal int 丅丈专丑丄下丂七丁() { }
 
-	private void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟, Object[] 上丗丝万七丅丏万且) { }
+	internal void 三丒东专下万丗丘与(float 业丘七业专丝东丕丏) { }
 
-	internal Vector3 下三七世丄三丒丛业() { }
+	internal Vector3 丏丌丞丕东上一丛万() { }
 
-	private void 下丑丕丒丁丈七不丅(string 世丅上东东下丒万丟, Transform 上丅丟丂丌东丛下丝, Object[] 上丗丝万七丅丏万且) { }
+	internal void 丑丞丛业一丒丁丐丑(string 丐专丕丟丟一丞丌万, int 一专专世丞万丙一丞, 业丁丗丙不丛不丞一 丆丒七丈丅东且丛业, 丝丝三丄下上上丑不 丟丆丆丐丝丙万丑且) { }
 
-	internal void 与丈丐世东七上且丆(float 丟丂丞业业下丅东不) { }
+	internal void 丑丞丛业一丒丁丐丑(string 丐专丕丟丟一丞丌万, int 一专专世丞万丙一丞) { }
 
-	internal void 丐下下上丈丐丞丅丈(FortPointSpawnInfo 丞丟丙丅下万丒丙七) { }
+	private void 丑丞丛业一丒丁丐丑(string 丐专丕丟丟一丞丌万, Object[] 业丑丞世丝丟丞丂丕) { }
 
-	private void 丑丝丝丑丂下丈三丟(BotAiController 与丐一丏丌丄业丄一) { }
+	private void 丒丙丟世丘丛丟丛万(BotAiController 上丗丞丂万一丞丑丗) { }
 
-	internal List<Vector3> 丞上丝丟丂专上丂丛() { }
+	internal bool 且丁丏丌丝丛与丈专() { }
 
 }

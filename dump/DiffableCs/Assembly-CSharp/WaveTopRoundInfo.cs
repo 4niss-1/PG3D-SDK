@@ -1,12 +1,12 @@
 //Type is in global namespace
 
-internal sealed class WaveTopRoundInfo : PGBehaviour, 世丁上与丂万业东丌
+internal sealed class WaveTopRoundInfo : PGBehaviour, 一丕丗丈世丆丘万丒
 {
-	private string 业一万丟丄下丆丙上; //Field offset: 0x50
-	private FortDefenceController 丟与一丝一丆丏丒丁; //Field offset: 0x58
+	private string 丕丞东专不东不且丐; //Field offset: 0x50
+	private FortDefenceController 七三专丙七不丌上丙; //Field offset: 0x58
 	[SerializeField]
 	private string _iconName; //Field offset: 0x60
-	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x68
+	private int 丗上丌世丗丛丅丈东; //Field offset: 0x68
 
 	public WaveTopRoundInfo() { }
 
@@ -16,12 +16,12 @@ internal sealed class WaveTopRoundInfo : PGBehaviour, 世丁上与丂万业东�
 
 	public override string GetNameSprite() { }
 
-	public void OnChangeInfo(int 丝丏万丂丗丞丆丛丕) { }
+	public void OnChangeInfo(int 专丅丞一丟上丁丆丐) { }
 
 	private void OnDestroy() { }
 
-	public override void SetIndexMiniPool(int 东三丑丗丟丟丑丘与) { }
+	public override void SetIndexMiniPool(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 上上与丛专丏丒丆业() { }
+	internal void 丒丙丝上世丟丙丏丑() { }
 
 }

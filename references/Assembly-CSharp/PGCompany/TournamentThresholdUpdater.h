@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TournamentThresholdUpdater.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "TournamentThresholdUpdater"sv, "internal sealed class TournamentThresholdUpdater : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.TournamentThresholdUpdater"sv, "field"sv, "下东东丁上丟丄业丒"sv, "private bool 下东东丁上丟丄业丒; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.TournamentThresholdUpdater"sv, "field"sv, "三一丑七一且东丌丒"sv, "private bool 三一丑七一且东丌丒; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.TournamentThresholdUpdater"sv, "field"sv, "_labels"sv, "private UILabel[] _labels; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"PGCompany.TournamentThresholdUpdater"sv, "field"sv, "_localizationKey"sv, "private string _localizationKey; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "TournamentThresholdUpdater"sv, "public TournamentThresholdUpdater() { }"sv, ""sv, 11, -1},
     {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
     {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
-    {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "丂丄业一与一丒丞一"sv, "private void 丂丄业一与一丒丞一() { }"sv, ""sv, 19, -1},
-    {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "丑丁万三不丆丄丈丘"sv, "private void 丑丁万三不丆丄丈丘() { }"sv, ""sv, 21, -1},
+    {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "下世丄三丂丒三世丈"sv, "private void 下世丄三丂丒三世丈() { }"sv, ""sv, 19, -1},
+    {"PGCompany.TournamentThresholdUpdater"sv, "method"sv, "丌丑与丅丙与丄丗丙"sv, "private void 丌丑与丅丙与丄丗丙() { }"sv, ""sv, 21, -1},
 }};
 }

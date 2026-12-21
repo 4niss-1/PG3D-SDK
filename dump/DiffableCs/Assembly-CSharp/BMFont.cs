@@ -85,22 +85,22 @@ public class BMFont
 
 	public int get_texWidth() { }
 
-	public void set_baseOffset(int 丞丟丙丅下万丒丙七) { }
+	public void set_baseOffset(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_charSize(int 丞丟丙丅下万丒丙七) { }
+	public void set_charSize(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_spriteName(string 丞丟丙丅下万丒丙七) { }
+	public void set_spriteName(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_texHeight(int 丞丟丙丅下万丒丙七) { }
+	public void set_texHeight(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_texWidth(int 丞丟丙丅下万丒丙七) { }
+	public void set_texWidth(int 丒丂丐丘丂三丅丐丕) { }
 
-	public BMGlyph 上丅丐丆丝丛一万丒(int 东三丑丗丟丟丑丘与, bool 丄丟丑丐东不丈丝上) { }
+	public void 丄丂丒丞丟丑丕不丌(int 七三丙丆丌丘丂东上, int 丙与三东丗丄丝丘丟, int 业丏万七三丄东丗专, int 丛一丆与丒丙三丙丘) { }
 
-	public BMGlyph 上丅丐丆丝丛一万丒(int 东三丑丗丟丟丑丘与) { }
+	public void 丌不丁丏丂丟不丌下() { }
 
-	public void 专丞丁东与专不丄丏() { }
+	public BMGlyph 丙丟丟丅丄世东下丒(int 丄三东丂丘丅丅丄一, bool 七丄丌丐丄专万丂丌) { }
 
-	public void 东丒丞丁丘丈且丒丏(int 上丙不三丆不丆七丅, int 丁不丁万丄丗下丝世, int 上丆上与丟丛丒不丐, int 丁丄丑丐丕东三丛丙) { }
+	public BMGlyph 丙丟丟丅丄世东下丒(int 丄三东丂丘丅丅丄一) { }
 
 }

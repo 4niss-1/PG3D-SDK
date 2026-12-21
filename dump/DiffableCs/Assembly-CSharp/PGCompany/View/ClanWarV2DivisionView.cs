@@ -11,6 +11,6 @@ internal class ClanWarV2DivisionView : PGBehaviour
 
 	public ClanWarV2DivisionView() { }
 
-	internal void 世丅专与且万丌丗七(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
+	internal void 丘丅业丅不丑丟丗丟(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
 
 }

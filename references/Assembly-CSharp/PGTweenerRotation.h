@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGTweenerRotation"sv, "field"sv, "fromRotation"sv, "private Vector3 fromRotation; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGTweenerRotation"sv, "field"sv, "toRotation"sv, "private Vector3 toRotation; //Field offset: 0x5C"sv, "[SerializeField]"sv, 8, 92},
     {"PGTweenerRotation"sv, "method"sv, "PGTweenerRotation"sv, "public PGTweenerRotation() { }"sv, ""sv, 10, -1},
-    {"PGTweenerRotation"sv, "method"sv, "丂且丑与东七丒东不"sv, "protected virtual void 丂且丑与东七丒东不() { }"sv, ""sv, 12, -1},
-    {"PGTweenerRotation"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 14, -1},
-    {"PGTweenerRotation"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 16, -1},
-    {"PGTweenerRotation"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, bool 三上丂丛丅丈丂专丝, AnimationCurve 丈三丗万不丙丙一丝 = null) { }"sv, ""sv, 18, -1},
+    {"PGTweenerRotation"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 12, -1},
+    {"PGTweenerRotation"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 14, -1},
+    {"PGTweenerRotation"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 16, -1},
+    {"PGTweenerRotation"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, bool 丕丟丟下七丁丁丕丈, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShuttleController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ShuttleController"sv, "public class ShuttleController : PGBehaviour"sv, ""sv, 3, -1},
-    {"ShuttleController"sv, "field"sv, "专下丌丟七丁丞丂万"sv, "private Transform 专下丌丟七丁丞丂万; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"ShuttleController"sv, "field"sv, "丂世下丗丅万丛世与"sv, "private float 丂世下丗丅万丛世与; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"ShuttleController"sv, "field"sv, "七丒万世万丅丐丞丄"sv, "private Transform 七丒万世万丅丐丞丄; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ShuttleController"sv, "field"sv, "丘不下丁上丈世丈丌"sv, "private float 丘不下丁上丈世丈丌; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"ShuttleController"sv, "field"sv, "inShuttle"sv, "public bool inShuttle; //Field offset: 0x5C"sv, ""sv, 7, 92},
     {"ShuttleController"sv, "field"sv, "speedEmptyShuttle"sv, "public float speedEmptyShuttle; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"ShuttleController"sv, "method"sv, "ShuttleController"sv, "public ShuttleController() { }"sv, ""sv, 10, -1},

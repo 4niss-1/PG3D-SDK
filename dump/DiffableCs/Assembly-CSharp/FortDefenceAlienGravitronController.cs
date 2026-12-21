@@ -8,8 +8,8 @@ internal sealed class FortDefenceAlienGravitronController : FortTrap
 
 	public virtual void DetectedTarget() { }
 
-	private void 丆丁丘丛与丞丂丞丆() { }
+	private void 丕万丁一丙丌丌万下() { }
 
-	private void 丞丗下世专三丞不丌() { }
+	private void 丝丙丏丁丞丞且专丌() { }
 
 }

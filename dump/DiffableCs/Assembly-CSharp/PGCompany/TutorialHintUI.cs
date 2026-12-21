@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public sealed class TutorialHintUI : PGBehaviour
 {
-	private static int 丌东丏丑专上丁业丆; //Field offset: 0x0
+	private static int 且业丙世万丐丏丕丏; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _hintLabelHeader; //Field offset: 0x50
 	[SerializeField]
@@ -11,35 +11,35 @@ public sealed class TutorialHintUI : PGBehaviour
 	private UIWidget _mainWidget; //Field offset: 0x60
 	[SerializeField]
 	private UIPanel _mainPanel; //Field offset: 0x68
-	private string 世不丗下业丏丄世丙; //Field offset: 0x70
-	private string 业三三丟丂丒丟且丝; //Field offset: 0x78
-	private Transform 专万丝丐丄丝与丌世; //Field offset: 0x80
-	private Vector3 丒世丒丐七世丞丅专; //Field offset: 0x88
-	private string 丅三丗丘丑丆上丕业; //Field offset: 0x98
+	private string 丁东七丑万丅丕丛丒; //Field offset: 0x70
+	private string 丈东上丐丙丟与且且; //Field offset: 0x78
+	private Transform 丏丕丑丙丏丈丛丅丒; //Field offset: 0x80
+	private Vector3 业下与一上丆丌丂丅; //Field offset: 0x88
+	private string 万丞丕丁下丐七丘丑; //Field offset: 0x98
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		internal get { } //Length: 57
 	}
 
-	public string 七丗丅与七一不丐丆
-	{
-		 get { } //Length: 8
-	}
-
-	public Transform 丈不丐丝上丟丟丞七
-	{
-		 get { } //Length: 8
-	}
-
-	public UIWidget 丏三丈丅丙丝下丂丕
+	public UIWidget 上丄丘丘丟丐丈不丛
 	{
 		 get { } //Length: 5
 	}
 
-	public UIPanel 丕万三丝丞丁丅与丐
+	public Transform 与丄丈七与上丌不丈
+	{
+		 get { } //Length: 8
+	}
+
+	public UIPanel 丒丐丟丞世丏丐丘丒
 	{
 		 get { } //Length: 5
+	}
+
+	public string 业专丑丆丆丝上丐丄
+	{
+		 get { } //Length: 8
 	}
 
 	public TutorialHintUI() { }
@@ -62,16 +62,16 @@ public sealed class TutorialHintUI : PGBehaviour
 
 	private void Update() { }
 
-	private void 丄丒丙七七上丟丞丅() { }
+	private Vector3 七世丞丂专丌丝丞世() { }
 
-	private Vector3 丆东丄丏丞丝丛丒丆() { }
+	private void 丈万丈丝丙上丘丟丘() { }
 
-	private Vector3 丗丘丅丂丞三丞丙不() { }
+	private void 三下一与三与下丝上() { }
 
-	internal static bool 且丕丕丈一下业下丅() { }
+	private Vector3 上三业七且丌丌丄丄() { }
 
-	internal void 世丅专与且万丌丗七(string 丒且东丘丁三丄专丈, string 丆上上三丝丟丙东专, Transform 三丞不业业丆七丞业, string 丐三不东七三业丄丕) { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	private void 丛一丞丌丗丗东东与() { }
+	internal void 丘丅业丅不丑丟丗丟(string 丌专丕丒丕丑丟丛丝, string 丅丗丆丑丝三丅丟丟, Transform 世丈丞丗丟业上丞丅, string 丑丛七丁三丏一丟丝) { }
 
 }

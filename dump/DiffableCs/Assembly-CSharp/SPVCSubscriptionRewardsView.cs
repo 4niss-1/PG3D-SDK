@@ -2,7 +2,7 @@
 
 internal sealed class SPVCSubscriptionRewardsView : SPViewComponentBase
 {
-	private enum 丝丈世与丄丝丐不丅 : int
+	private enum 业丕东丙业业一不丄 : int
 	{
 		None = 0,
 		OnBuy = 1,
@@ -12,7 +12,7 @@ internal sealed class SPVCSubscriptionRewardsView : SPViewComponentBase
 	}
 
 	[SerializeField]
-	private 丝丈世与丄丝丐不丅 _rewardsToShow; //Field offset: 0x58
+	private 业丕东丙业业一不丄 _rewardsToShow; //Field offset: 0x58
 	[SerializeField]
 	private ItemListUI itemListUI; //Field offset: 0x60
 	[SerializeField]
@@ -21,18 +21,18 @@ internal sealed class SPVCSubscriptionRewardsView : SPViewComponentBase
 	private List<UIRect> rectsToUpdate; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> rewardsContainer; //Field offset: 0x78
-	private 丞不丈万丞丗丏丐专 丈丙丐丞丏丟丁丝丟; //Field offset: 0x80
-	private UIScrollView 且丄丗丏丅丗万丌丙; //Field offset: 0x88
-	private List<UIDragScrollView> 丞丌丆丂丆一丄丟丝; //Field offset: 0x90
+	private 丕且与三丘丄且丌专 丙丄东专下丑丅丗不; //Field offset: 0x80
+	private UIScrollView 丝万业丌七与一下丘; //Field offset: 0x88
+	private List<UIDragScrollView> 上丂丂三丄丑丐一且; //Field offset: 0x90
 
 	public SPVCSubscriptionRewardsView() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private List<上丕丂业丈丐七丆上> 丂丈丙丘世丄一丞丈(丝丈世与丄丝丐不丅 丅下丒丘丕上丟世三) { }
+	private List<七丗丛丁丗与三不万> 一丒丅业不丂丗丌丈(业丕东丙业业一不丄 一丆丄丟丙丗一丘丟) { }
 
-	private void 上丄不丌丈一丅丟丁() { }
+	private void 丄丂丒丄丆丑丄与世() { }
 
-	private void 下丛丙丑丌丏业业三() { }
+	private void 丌上丑世丐丐世专七() { }
 
 }

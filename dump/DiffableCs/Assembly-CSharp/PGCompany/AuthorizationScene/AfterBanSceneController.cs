@@ -2,11 +2,11 @@ namespace PGCompany.AuthorizationScene;
 
 internal class AfterBanSceneController : PGBehaviour
 {
-	private const string 丁三业丐东丌且丟七; //Field offset: 0x0
-	private const string 业丟东丐丄丁丛东丄; //Field offset: 0x0
-	private const string 七丌丒七业一丌丑丆; //Field offset: 0x0
+	private const string 一下万丟丁丒丆世丂; //Field offset: 0x0
+	private const string 丗丆七且丗丗世丂丕; //Field offset: 0x0
+	private const string 丈丌丛丅不丄七丝丘; //Field offset: 0x0
 
-	internal static bool 丏丟丒丝丗丈业专丑
+	internal static bool 丏丏与丛下丝丗不丌
 	{
 		internal get { } //Length: 93
 	}
@@ -15,14 +15,14 @@ internal class AfterBanSceneController : PGBehaviour
 
 	private void Awake() { }
 
-	internal static bool 丐万丞七丒丈丛七丌() { }
+	internal static string 丄丏丝丅丌丝万业丅() { }
 
-	internal static string 且七丏东丁丏丒丏丝() { }
+	private void 三丗丂丘丅丑不下三() { }
 
-	private void 且丒丆上丂丘丙专东() { }
+	internal static bool 丏东世丘丄丟丆丟下() { }
 
-	internal static string 丙丞丒世万丄丘丕丅() { }
+	internal static string 东万丐丐丞丐丐七世() { }
 
-	internal static bool 丛丏丏丙丕万丛东下() { }
+	internal static bool 东丞丙与丌丕不丛丑() { }
 
 }

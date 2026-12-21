@@ -10,14 +10,14 @@ internal class FortTrapExposion : FortTrap
 	public float objectAfterDestroyLifetime; //Field offset: 0x108
 	[Header("Настройки эффектов")]
 	[SerializeField]
-	private 下业丏丗丅丁丞丁丂 _typeDead; //Field offset: 0x10C
+	private 世丆业三下丟一丙丈 _typeDead; //Field offset: 0x10C
 	[SerializeField]
 	private float _poisonDamageMultipier; //Field offset: 0x110
 	[SerializeField]
 	private float _poisonHitsDelay; //Field offset: 0x114
 	[SerializeField]
 	private string _nameExplosion; //Field offset: 0x118
-	private List<Transform> 丄世与上丙东与丙丈; //Field offset: 0x120
+	private List<Transform> 七丒丙丒下丐三专丙; //Field offset: 0x120
 
 	public FortTrapExposion() { }
 
@@ -25,12 +25,12 @@ internal class FortTrapExposion : FortTrap
 
 	public virtual void StartDeactivate() { }
 
-	private void 丄丝丅丈与丟丏丘丘(Vector3 上丁丄东专丅丂丏下) { }
+	internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
 
-	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
+	private void 丗业万丑丅七上一丕(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
 
-	private void 丒丏不丁一不上东一() { }
+	private void 业丒丈业丐丙丅丑丙(Vector3 七万丁丞丒丒丘丛万) { }
 
-	private void 丙业丏丆东丘丟业丗(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	private void 丝丅丆丆丁丅丈丞丙() { }
 
 }

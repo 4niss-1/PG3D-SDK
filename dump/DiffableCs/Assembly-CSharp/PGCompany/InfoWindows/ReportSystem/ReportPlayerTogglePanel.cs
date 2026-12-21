@@ -2,13 +2,13 @@ namespace PGCompany.InfoWindows.ReportSystem;
 
 internal sealed class ReportPlayerTogglePanel : MonoBehaviour
 {
-	public class 丈丄丐业一下丝一且
+	public class 丅世丗丈东丌丏丑丛
 	{
-		public readonly string 丏丝丙不丄与下丞专; //Field offset: 0x10
-		public readonly string 不丏业丂业不丈且下; //Field offset: 0x18
-		public readonly string 一丄丘三上丒丅丏东; //Field offset: 0x20
+		public readonly string 与丆三丗丑三七下丙; //Field offset: 0x10
+		public readonly string 万且东丕丞万专专下; //Field offset: 0x18
+		public readonly string 丕不世下万且丄下丅; //Field offset: 0x20
 
-		public 丈丄丐业一下丝一且(string 丐丄丈业丆七丆不丕, string 丕专且七东丝丅万且, string 丌不三且世丘丒上丈) { }
+		public 丅世丗丈东丌丏丑丛(string 丟丆丆丐丝丙万丑且, string 丂丘三丁不丆丛丈业, string 丛东丑上一且一丗丆) { }
 
 	}
 
@@ -18,21 +18,21 @@ internal sealed class ReportPlayerTogglePanel : MonoBehaviour
 	private UILabel nameText; //Field offset: 0x28
 	[SerializeField]
 	private UILabel descriptionText; //Field offset: 0x30
-	private Action<Boolean> 万丅三万丟丂上丆丛; //Field offset: 0x38
+	private Action<Boolean> 业一丑下一丒丒不万; //Field offset: 0x38
 	[CompilerGenerated]
-	private string <丕三万丞丁丂上丂丒>k__BackingField; //Field offset: 0x40
+	private string <不丅世上丈万丝丁不>k__BackingField; //Field offset: 0x40
 
-	public bool 丏业世丒不丛万丈三
-	{
-		 get { } //Length: 29
-	}
-
-	public private string 丐丏下不丗专三丐丙
+	public private string 丂丄丆东七丐丅丁丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	public bool 万上丂丅丛丁丈万丌
+	{
+		 get { } //Length: 29
 	}
 
 	public ReportPlayerTogglePanel() { }
@@ -42,11 +42,11 @@ internal sealed class ReportPlayerTogglePanel : MonoBehaviour
 
 	public bool get_IsChecked() { }
 
-	public void SetData(丈丄丐业一下丝一且 上丗丝万七丅丏万且, Action<Boolean> 一丗且丞万丒丗上丟) { }
+	public void SetData(丅世丗丈东丌丏丑丛 业丑丞世丝丟丞丂丕, Action<Boolean> 丟丆丐丁丕丄丟丕丂) { }
+
+	private void 一丆丘东与丒丒丌七() { }
 
 	[CompilerGenerated]
-	private void 丟三七与专丛丟万丐(string 丞丟丙丅下万丒丙七) { }
-
-	private void 丟丘三且一下一七七() { }
+	private void 丕丘丏丗丑丛下丕且(string 丒丂丐丘丂三丅丐丕) { }
 
 }

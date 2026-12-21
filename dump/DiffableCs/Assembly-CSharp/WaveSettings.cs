@@ -2,48 +2,48 @@
 
 internal sealed class WaveSettings
 {
-	public struct 丅万丐丐丆业丝丁三
+	public struct 丈丗丐丐一丁丈丗七
 	{
-		internal string 且丕丝丌丑丗丈丑三; //Field offset: 0x0
-		internal float 丏三专丛一丙丏且下; //Field offset: 0x8
-		internal int 与丂七不丄丙与一世; //Field offset: 0xC
-		internal List<不丑丈丂万丝不丒七> 与业丑丝一与且丏丂; //Field offset: 0x10
-		internal 丒丙世丕一专丕三丕 且且东业东丐丂丞七; //Field offset: 0x18
+		internal string 丂丘丗丌业丒且丝丛; //Field offset: 0x0
+		internal float 丙与丐一上丛七丅丑; //Field offset: 0x8
+		internal int 丛丙不丏世丈且丅丒; //Field offset: 0xC
+		internal List<不丝下世下业七丆丙> 东七丛与丐丞丛专丁; //Field offset: 0x10
+		internal 丐丏丗世丞东三上丄 丈丕与万丗三丁上世; //Field offset: 0x18
 
 	}
 
-	public struct 不丑丈丂万丝不丒七
+	public struct 不丝下世下业七丆丙
 	{
-		internal float 万丟丂丒丕丘丐丂三; //Field offset: 0x0
-		internal float 一专丙丘丂业丏丈丌; //Field offset: 0x4
-		internal int 专丁东丞丘万丄丅下; //Field offset: 0x8
-		internal int 与丂七不丄丙与一世; //Field offset: 0xC
-		internal int 一丏丗丐丑丞业与丒; //Field offset: 0x10
-		internal List<丙丙丌丗丘下七业丆> 七不专丁专七丟与丘; //Field offset: 0x18
+		internal float 丘丛万丅丑丏丐丅丅; //Field offset: 0x0
+		internal float 三与丛丂不丕丒世丄; //Field offset: 0x4
+		internal int 业上丛丈丏世东上东; //Field offset: 0x8
+		internal int 丛丙不丏世丈且丅丒; //Field offset: 0xC
+		internal int 丕丂且世丂丘三丙丅; //Field offset: 0x10
+		internal List<丆世专专丒万丙丕一> 与丑且丟丙丟业丅丙; //Field offset: 0x18
 
 	}
 
-	internal struct 丒丒东世丙下丑上丌
+	internal struct 专不丟业一丙三下丁
 	{
-		public float 万丟丂丒丕丘丐丂三; //Field offset: 0x0
-		public int 与丂七不丄丙与一世; //Field offset: 0x4
-		public int 一丏丗丐丑丞业与丒; //Field offset: 0x8
-		public List<专丕丞丐东丅东丞东> 七不专丁专七丟与丘; //Field offset: 0x10
+		public float 丙与丐一上丛七丅丑; //Field offset: 0x0
+		public int 丛丙不丏世丈且丅丒; //Field offset: 0x4
+		public List<世与世丟三上丂世丗> 东七丛与丐丞丛专丁; //Field offset: 0x8
 
 	}
 
-	internal struct 专丕丞丐东丅东丞东
+	internal struct 世与世丟三上丂世丗
 	{
-		public string 七丟下丝丐丒丁一丅; //Field offset: 0x0
-		public int 丗丟世下不不丂丄丁; //Field offset: 0x8
+		public float 丘丛万丅丑丏丐丅丅; //Field offset: 0x0
+		public int 丛丙不丏世丈且丅丒; //Field offset: 0x4
+		public int 丕丂且世丂丘三丙丅; //Field offset: 0x8
+		public List<业丟丕丐丘丗七丟丆> 与丑且丟丙丟业丅丙; //Field offset: 0x10
 
 	}
 
-	internal struct 专丛丑丛丂一丒上三
+	internal struct 业丟丕丐丘丗七丟丆
 	{
-		public float 丏三专丛一丙丏且下; //Field offset: 0x0
-		public int 与丂七不丄丙与一世; //Field offset: 0x4
-		public List<丒丒东世丙下丑上丌> 与业丑丝一与且丏丂; //Field offset: 0x8
+		public string 丗丂与丁丛丄丙丒丏; //Field offset: 0x0
+		public int 世丟下丝万丆丂且与; //Field offset: 0x8
 
 	}
 
@@ -57,12 +57,12 @@ internal sealed class WaveSettings
 
 	public WaveSettings() { }
 
-	public static List<专丛丑丛丂一丒上三> 丄丟丗丟丟丄丅丄一(Dictionary<String, Object> 丅丅丏丆丁与丝上丕) { }
+	public static WaveSettings 丈上不丌丝丟下丌与(WaveSettings 丄丏丌一三丛丁世不, List<专不丟业一丙三下丁> 丑丛丁丝丞丂丄专丁, int 下丅丂业丗东东丝七) { }
 
-	public static WaveSettings 丅丆丒丗丐丅东七丑(WaveSettings 万丟一丟丞世丝七丛, List<专丛丑丛丂一丒上三> 丞丗丁丏丕世万丁丆, int 且丅世丝万上丁丞专) { }
+	public int 且专丙且丘上一丝东() { }
 
-	public int 丕三下东丘七丗不丛() { }
+	public int 丙万丙七三上丟业丁(int 上丑不丗不丙七丏丟) { }
 
-	public int 丞丌丌丈业丂专丑丗(int 万一丝丞丐专丅丒丛) { }
+	public static List<专不丟业一丙三下丁> 东丄丅丂上专丕丁丒(Dictionary<String, Object> 且丈丏丛丙下七丛丟) { }
 
 }

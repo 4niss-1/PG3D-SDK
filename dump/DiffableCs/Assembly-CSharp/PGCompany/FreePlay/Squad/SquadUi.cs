@@ -3,10 +3,10 @@ namespace PGCompany.FreePlay.Squad;
 public class SquadUi : PGBehaviour
 {
 	[CompilerGenerated]
-	private 丂上丟一丆不三丑丒 <丐与业且一丘丟丄世>k__BackingField; //Field offset: 0x50
+	private 七万丞下一丐三丞三 <与不丑三丟业丘丈丕>k__BackingField; //Field offset: 0x50
 	public Action CloseClicked; //Field offset: 0x58
 	public Action LeaveSquadClicked; //Field offset: 0x60
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x68
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x68
 	[SerializeField]
 	private UILabel _squadCountLabel; //Field offset: 0x70
 	[SerializeField]
@@ -21,10 +21,10 @@ public class SquadUi : PGBehaviour
 	private UIScrollView _playerListScrollView; //Field offset: 0x98
 	[SerializeField]
 	private DialogWindowController _leaveSquadDialog; //Field offset: 0xA0
-	private List<PlayerUi> 且下丟丕丞上下丕丝; //Field offset: 0xA8
-	private List<String> 丛丑业专丞丗丌丝丙; //Field offset: 0xB0
+	private List<PlayerUi> 丝丂丝专丕丏丗不上; //Field offset: 0xA8
+	private List<String> 丁丂丏丑七丈丒三丄; //Field offset: 0xB0
 
-	public 丂上丟一丆不三丑丒 丂上丟一丆不三丑丒
+	public 七万丞下一丐三丞三 七万丞下一丐三丞三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,7 +35,7 @@ public class SquadUi : PGBehaviour
 	public SquadUi() { }
 
 	[CompilerGenerated]
-	public 丂上丟一丆不三丑丒 get_SquadUiController() { }
+	public 七万丞下一丐三丞三 get_SquadUiController() { }
 
 	private void OnDisable() { }
 
@@ -44,31 +44,31 @@ public class SquadUi : PGBehaviour
 	public void RepositionList() { }
 
 	[CompilerGenerated]
-	public void set_SquadUiController(丂上丟一丆不三丑丒 丞丟丙丅下万丒丙七) { }
+	public void set_SquadUiController(七万丞下一丐三丞三 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetBottomView(bool 不丁丟丙丗丒丘丁万) { }
+	public void SetBottomView(bool 丁不丆丒丂丗丕丝丄) { }
 
-	public void SetSquadCount(int 丗丟世下不不丂丄丁, int 与丘不丟丅丈丅丆一) { }
+	public void SetSquadCount(int 世丟下丝万丆丂且与, int 丞不丌丘三下世丈世) { }
 
 	public void U_Close() { }
 
 	public void U_LeaveSquad() { }
 
-	public void UpdatePlayerList(List<String> 丕下东丁业丂不丂丌) { }
+	public void UpdatePlayerList(List<String> 丐且丂丛不七万丄丙) { }
 
-	private bool 七丘与不丅七丂丆世(丟丟丛丆下丒丕丗丆 业与丂七东丏丏专丅) { }
-
-	private void 七丞丐丅丗丈东丛东(int 丗丟世下不不丂丄丁) { }
-
-	private int 上下与丅丛丆丑丄三(string 丈专业丅丝七丄丘三, string 丆丑世业丁丒丄上东) { }
-
-	private void 丌七与丕七三丐三丗(PlayerUi 丏东丄丙万丏上丅丈, string 丙丁丆专丘丆与丌上) { }
+	private void 丈丅专下丂丂丛丗丝(string 世丐上丗丌丅丞丈丘) { }
 
 	[CompilerGenerated]
-	private void 不上丞东丟丝上下丄() { }
+	private void 三且与丌一三丈丘丒() { }
 
-	private void 且丁丒世世丞丞丕丕(string 丒万丛丆与与世丌不) { }
+	private void 丌且丑丁丄业丁东丙(List<String> 丐且丂丛不七万丄丙) { }
 
-	private void 业丞丁丞万丙且下丏(List<String> 丕下东丁业丂不丂丌) { }
+	private void 丑丙丒且与丞世世丅(int 世丟下丝万丆丂且与) { }
+
+	private bool 丒丁丆世业丆与丏东(七丆丁丟丐一三一不 且丐丐丒下专专丙七) { }
+
+	private int 业下丞丟万与丂七丝(string 丐不上丏丈下丝丞万, string 丐丄丞丛与丘三下丁) { }
+
+	private void 丛下且丗丆丐与丒丟(PlayerUi 上丝丐下丈世丞七丈, string 丝丑七丌万丁丆七丏) { }
 
 }

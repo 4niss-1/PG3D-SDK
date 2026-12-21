@@ -3,7 +3,7 @@
 internal sealed class BionicShield : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丑业丏丆丌丑不东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄专丄世业丝丗丈丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class BionicShield : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丑业丏丆丌丑不东(int <>1__state) { }
+		public 丄专丄世业丝丗丈丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,13 +44,13 @@ internal sealed class BionicShield : PGBehaviour
 
 	public BionicShield() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
-	internal void 上丟丘丝丅不丌丁丙() { }
+	internal void 上与丁不丅上上业丗() { }
 
-	[IteratorStateMachine(typeof(丌丑业丏丆丌丑不东))]
-	private IEnumerator 丝丙万丗丛丑丈丌丗(float 丘丗丙上且三丒丏丛) { }
+	[IteratorStateMachine(typeof(丄专丄世业丝丗丈丛))]
+	private IEnumerator 业丌一丏丅专丐业丂(float 世专丏丘丌下业与丄) { }
 
 }

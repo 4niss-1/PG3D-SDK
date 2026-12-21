@@ -2,9 +2,9 @@
 
 internal sealed class LocContextScope : MonoBehaviour
 {
-	private 丙丐丐丈七丟丄丑丒 丒丕与丞上世与且丕; //Field offset: 0x20
+	private 丒丛丛丕世七丈丌丂 丕丏丈丘不下丝丆与; //Field offset: 0x20
 
-	internal 丙丐丐丈七丟丄丑丒 东三丕东丟万世专丆
+	internal 丒丛丛丕世七丈丌丂 业三下丁不丌丏且东
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 114
@@ -12,10 +12,10 @@ internal sealed class LocContextScope : MonoBehaviour
 
 	public LocContextScope() { }
 
-	internal void 丁丘丈丝丐丗下七丕(丙丐丐丈七丟丄丑丒 丞丟丙丅下万丒丙七) { }
+	internal static void 万下丈丈丈丕丒七与(GameObject 丗丛与丝丂丟业上丗, 丒丛丛丕世七丈丌丂 丅且下丛一丏世丗不) { }
 
-	internal static void 丈不万丟东专丟业丒(GameObject 上世业且丁丝且丆丘, 丙丐丐丈七丟丄丑丒 丁丝七丟丅丑丁丛丌) { }
+	internal 丒丛丛丕世七丈丌丂 丝丏丏丟丟丂丆丂丂() { }
 
-	internal 丙丐丐丈七丟丄丑丒 业丝下三丝万丐丈万() { }
+	internal void 丝丛万一一专丛丐一(丒丛丛丕世七丈丌丂 丒丂丐丘丂三丅丐丕) { }
 
 }

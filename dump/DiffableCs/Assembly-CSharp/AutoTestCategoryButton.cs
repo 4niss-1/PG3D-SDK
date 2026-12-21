@@ -8,9 +8,9 @@ internal sealed class AutoTestCategoryButton : PGBehaviour
 	private UIButton categoryUiButton; //Field offset: 0x58
 	[SerializeField]
 	private Transform subCategoriesContainer; //Field offset: 0x60
-	private List<UIToggle> 丕丑丌丙丗与三丝丅; //Field offset: 0x68
+	private List<UIToggle> 一丒丁万丝上上丘与; //Field offset: 0x68
 
-	private int 丝丑丙东丟丗丞业下
+	private int 丙丒丄东丟东专丞与
 	{
 		private get { } //Length: 171
 	}
@@ -23,10 +23,10 @@ internal sealed class AutoTestCategoryButton : PGBehaviour
 
 	private void Update() { }
 
-	private void 七丏丁上丏丑且丛丛() { }
+	private void 丆丁丕丝下丑丒丐丘() { }
 
-	private int 专丟专且东三丌万上() { }
+	private int 三丐丞且世丒丒东丑() { }
 
-	private void 东专丘万万丗丟业丑() { }
+	private void 专业且七下万丆丆丕() { }
 
 }

@@ -4,12 +4,12 @@
 [RequireComponent(typeof(UILabel))]
 public class UILabelWorldName : MonoBehaviour
 {
-	private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x20
+	private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x20
 
 	public UILabelWorldName() { }
 
 	private void Awake() { }
 
-	private void 丛专丒丆一与丞丁与(string 丗且且丏与丘与一丗) { }
+	private void 丟世丞业业丑丏丅丑(string 下丑不丗丞不丙万且) { }
 
 }

@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class PetClickHandler : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛世三丂丞丑不上丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丟东丞一一丕丗丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class PetClickHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛世三丂丞丑不上丗(int <>1__state) { }
+		public 丞丟东丞一一丕丗丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,15 +42,15 @@ public class PetClickHandler : MonoBehaviour
 
 	}
 
-	internal const string 丈丑业丄丌上丂丏一; //Field offset: 0x0
-	private Camera 丗丐世且七丘丒且世; //Field offset: 0x20
-	private Nullable<Vector3> 丟上上丑丄七丞丑业; //Field offset: 0x28
-	private PetEngine 七东上丗丙且丈丙丆; //Field offset: 0x38
-	private bool 业丐丌丕丞丌专七丝; //Field offset: 0x40
+	internal const string 万丑三丙丅下丄专上; //Field offset: 0x0
+	private Camera 上丕丞丁丘业业丒丒; //Field offset: 0x20
+	private Nullable<Vector3> 丏丂世且丌丝丟丘丟; //Field offset: 0x28
+	private PetEngine 丒下丘丐丕丟丐东丑; //Field offset: 0x38
+	private bool 万万不丒丗丄丅丄丟; //Field offset: 0x40
 	[SerializeField]
 	private float _threshold; //Field offset: 0x44
 
-	private static bool 万丕丘上上丌丑与三
+	private static bool 丁丗丗丘丌七丞丛丈
 	{
 		private get { } //Length: 2230
 	}
@@ -63,19 +63,19 @@ public class PetClickHandler : MonoBehaviour
 
 	private void Update() { }
 
-	private static bool 一丗丛专丁丙下丑丂() { }
+	private float 一上丌世丁丁业丕三() { }
 
-	private static bool 丆一丑三丕丈丐三丝() { }
+	private bool 不丄专丆上丁丄世丆(out GameObject 丝丄丌东丆丒丐世丏) { }
 
-	private PetEngine 丈丘业丏不与与七与(GameObject 丌丝丟丅丈丒丞丐丝) { }
+	private Camera 不丏丅业丁丄不丗丂() { }
 
-	private bool 丗丐丙上丁丗丅丄与(out GameObject 不丅丏万且丟下七丈) { }
+	private PetEngine 与丄丙丆不业三东丑(GameObject 丑丒不与丈不丛丛三) { }
 
-	private Camera 东业万业丌丞丑七丘() { }
+	private static bool 丕丟丘丒专丝东万丗() { }
 
-	[IteratorStateMachine(typeof(丛世三丂丞丑不上丗))]
-	private IEnumerator 丞一丌丘丒不丈丌且() { }
+	private static bool 丝三丄丗丝上丞丐且() { }
 
-	private float 丞丑丆丈专七万三丆() { }
+	[IteratorStateMachine(typeof(丞丟东丞一一丕丗丌))]
+	private IEnumerator 丟丛丆专与与丑丂业() { }
 
 }

@@ -11,51 +11,51 @@ internal sealed class PiggyOffersAnalyticsController : PGBehaviour
 
 		public <>c() { }
 
-		internal PiggyOffersAnalyticsController 与专丌丌丁丏一丘丛() { }
+		internal PiggyOffersAnalyticsController 丘丅丛万丐且丈丕一() { }
 
 	}
 
-	internal const string 丒丛三上丝三且世丅; //Field offset: 0x0
-	internal const string 东一丆丁东世三丑丑; //Field offset: 0x0
-	internal const string 丌丙丛业丂七丐上丄; //Field offset: 0x0
-	internal const string 万丗丞与丆丏上丁丟; //Field offset: 0x0
-	internal const string 丛世丂丘丁丂东丄丏; //Field offset: 0x0
-	internal const string 一丆不丄丛丁丛丛丏; //Field offset: 0x0
-	internal const string 万丒丌丆东丌丅丆丅; //Field offset: 0x0
-	private const string 丏三且业丏下丏丞专; //Field offset: 0x0
-	private const string 丅丞丕丛丁丌丑丛不; //Field offset: 0x0
-	private const string 丅丙世万丘丐丗丅丆; //Field offset: 0x0
-	private const string 丐丕一丙不丆丈与丘; //Field offset: 0x0
-	private const string 且丅不与上一丛丘且; //Field offset: 0x0
-	private const string 且丌丌丛丈丞丞丂丄; //Field offset: 0x0
-	private const string 丙丁丕丐丒七丏不一; //Field offset: 0x0
-	private const string 丈丒丑丒丁丛丘丁丅; //Field offset: 0x0
-	private static readonly Lazy<PiggyOffersAnalyticsController> 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	internal const string 不丘丂丄东不一丟丞; //Field offset: 0x0
-	internal const string 专丅丐业丌业丝不丐; //Field offset: 0x0
-	internal const string 上一丕专丝上世业丂; //Field offset: 0x0
-	internal const string 丝丁下丈丒丐丏丏三; //Field offset: 0x0
-	internal const string 丕丞不丌一下丁丟专; //Field offset: 0x0
-	internal const string 且与上丘上丐世丄业; //Field offset: 0x0
-	internal const string 丑且丟七一丈与丄丒; //Field offset: 0x0
-	internal const string 与专业丏丘不丏丆且; //Field offset: 0x0
-	internal const string 下三丅丂丏丁丂丈丂; //Field offset: 0x0
-	internal const string 且与丞丆丌上丒世丄; //Field offset: 0x0
-	internal const string 丟丗且丟不与业与下; //Field offset: 0x0
-	internal const string 专且专丘丈丄下丆上; //Field offset: 0x0
-	internal const string 丌丏上丛丆丐东不丄; //Field offset: 0x0
-	internal const string 丆丄专丁七丟不东三; //Field offset: 0x0
-	internal const string 丄丒丁东丞丟业与丟; //Field offset: 0x0
-	internal const string 丐下业东业丌丆丙丙; //Field offset: 0x0
-	internal const string 且丕丑丁丒三丏丙丘; //Field offset: 0x0
-	internal const string 丞丛丌丄丅丕丛一不; //Field offset: 0x0
-	internal const string 丆且丁不丒丄丁丕丝; //Field offset: 0x0
-	internal const string 丙万丐丝丒丆七与丄; //Field offset: 0x0
-	private string 丁丐丆丌丁专丕丞万; //Field offset: 0x50
-	private string 丁丁丞三与下下七与; //Field offset: 0x58
-	private bool 丝与丟一七丑一丛与; //Field offset: 0x60
+	internal const string 丒业丁丗下业东丌三; //Field offset: 0x0
+	internal const string 业丑一三上一丑丁丘; //Field offset: 0x0
+	internal const string 业丐丈丒世丒丛一东; //Field offset: 0x0
+	internal const string 丆丛丕丆丘丘下三丈; //Field offset: 0x0
+	internal const string 丒世上东与丏且丝丑; //Field offset: 0x0
+	internal const string 丂七三丌丞丁丙三丌; //Field offset: 0x0
+	internal const string 七丅一丑丕丅丂丝七; //Field offset: 0x0
+	private const string 丙丟东东下丏且丗不; //Field offset: 0x0
+	private const string 下丁三七丅丞世丞且; //Field offset: 0x0
+	private const string 丌丟丆丞下丆下丁丝; //Field offset: 0x0
+	private const string 丙世一丈三不丑丛三; //Field offset: 0x0
+	private const string 丙丁万七且丒与丘丝; //Field offset: 0x0
+	private const string 丌丌丟下且万丛丅丂; //Field offset: 0x0
+	private const string 丏丄与丝丈丛丌世丗; //Field offset: 0x0
+	private const string 上丐上丒世丘丑丈丏; //Field offset: 0x0
+	private static readonly Lazy<PiggyOffersAnalyticsController> 丏世丑丌且丂业丒世; //Field offset: 0x0
+	internal const string 上丄丏丞万丟上七下; //Field offset: 0x0
+	internal const string 丐下丁东丆丈丝丆业; //Field offset: 0x0
+	internal const string 且丈丈丗丈丌七下丌; //Field offset: 0x0
+	internal const string 不七丟丝不丁下丝且; //Field offset: 0x0
+	internal const string 丒丕丝丟丆丒丁不丁; //Field offset: 0x0
+	internal const string 丗丕丕一万丙丄万丈; //Field offset: 0x0
+	internal const string 三丂且与专丁不丒丏; //Field offset: 0x0
+	internal const string 丑一与丂丘丁丒丙一; //Field offset: 0x0
+	internal const string 丛业丙且一丏丗丘丛; //Field offset: 0x0
+	internal const string 丗丘丙上丐丘丛丟丌; //Field offset: 0x0
+	internal const string 专丝丒丐丕丞丅丞丟; //Field offset: 0x0
+	internal const string 世丈不丈一且不三丒; //Field offset: 0x0
+	internal const string 丞专丈下下一万丙丛; //Field offset: 0x0
+	internal const string 且丑七丁与七不丕与; //Field offset: 0x0
+	internal const string 丕三丟丌丅上不世业; //Field offset: 0x0
+	internal const string 万世丏世世丑丑丛丅; //Field offset: 0x0
+	internal const string 万不一丘丘丘且与丞; //Field offset: 0x0
+	internal const string 丈丏专三东丘且丒丏; //Field offset: 0x0
+	internal const string 万下丂与下丏丗且丄; //Field offset: 0x0
+	internal const string 丁丝下丕丞丅下世丈; //Field offset: 0x0
+	private string 下丛丅且上丁丝上下; //Field offset: 0x50
+	private string 东丞丕丝丝丕丟丙丄; //Field offset: 0x58
+	private bool 丘世丌丏三三七世丒; //Field offset: 0x60
 
-	internal static PiggyOffersAnalyticsController 丑一三丏不丞上丅万
+	internal static PiggyOffersAnalyticsController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 111
 	}
@@ -64,74 +64,74 @@ internal sealed class PiggyOffersAnalyticsController : PGBehaviour
 
 	public PiggyOffersAnalyticsController() { }
 
-	internal void 一七丘万且且不与丕(string 丕万世丒专丄业不丝) { }
+	internal void 一丏专七丝丐丆丏丟(int 丈丐丑丌丕丒丏丂与, int 丕下上三丕世丅丈世) { }
 
-	internal void 丂丒业万丛丝丗丑丑(int 丝下丏丕丆丂万丑上, List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑, bool 七丏丆丝丘丆丝丝丝) { }
+	internal void 一专丒丟丆不丞业与(int 丈丐丑丌丕丒丏丂与, List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆) { }
 
-	internal void 丄丁丏丛丁与丅丗丈(int 丝下丏丕丆丂万丑上, List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑) { }
+	internal void 丁丄丕丙与下丐丕万() { }
 
-	internal void 丄丁丝万丕不丅一丟(string 上万丛专丞丄与东丙) { }
+	internal void 丂丕丟七丟丂丈一丞(int 丈丐丑丌丕丒丏丂与, List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆, bool 丘七丞万丐且丑丑丘) { }
 
-	internal void 丅丐丞且东丆且不丆(bool 三丈且专下丕三世丌, bool 七丏丆丝丘丆丝丝丝) { }
+	internal void 丄丟丝东不东专丑丑(string 丘一万一上丒七丌与) { }
 
-	private static int 万丗专丈上一专丏一() { }
+	private void 丅丅七丁丐丛丏丄丗() { }
 
-	internal void 丈世丁丟丘东丝丟一() { }
+	internal void 丅万丅七万丂丏丏丅() { }
 
-	internal void 上丗丐丏丘三东东七() { }
+	internal void 丈丅丙下业丛丛上丒(int 丈丐丑丌丕丒丏丂与) { }
 
-	internal void 下上三丆一世丌丂万(int 丝下丏丕丆丂万丑上, int 丙丅丗丞丌丒丑万丅) { }
+	internal void 三万与世丆不丝万东(string 丛丞七不上丘丒丆上) { }
 
-	internal void 下下丐七丕丕丙一业(int 丝下丏丕丆丂万丑上) { }
+	internal void 三丞丗世一丞丞世东(int 丈丐丑丌丕丒丏丂与) { }
 
-	private static string 丌三丗上丐丄丞丝七() { }
+	internal void 丌一丕丏丒丏丄万丆(bool 丈一丏专且丐丐专一, bool 丘七丞万丐且丑丑丘) { }
 
-	internal void 丌不三丂且不三下东() { }
+	private void 丌丂丄丘专丝丝东不(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	internal void 丌专丐世丆万不丘丌() { }
+	internal void 丌丂万丐丛上三上丅(int 丈丐丑丌丕丒丏丂与, int 丕下上三丕世丅丈世) { }
 
-	internal static PiggyOffersAnalyticsController 丌丗丆丌不丑丝世下() { }
+	private void 丌丐丆丌丝丂丟万丘(string 世三专丘万下丕丝世) { }
 
-	private static string 与且一一丈丞业不丑(丈万丕丆世丂丌业世<与丒丌丈丐丌丅丝下> 丛丁丐丈不下丑丈丈, 与丒丌丈丐丌丅丝下 上下丕丁丕丁万丁世) { }
+	internal void 不与丐专丑丐万三且(int 丅丈丘上一上丄万上, string 世丘业下丟丐丘丛七, 世一与三丅丘丅丅丁 丕丞上丈下丐丐丟业) { }
 
-	internal void 丏不不不七下丗丁丗(int 丝下丏丕丆丂万丑上, bool 世丄丄丄丛丂丕万专) { }
+	internal void 不丏东丛丛丆业丒一() { }
 
-	internal void 丐一下丏上丙丅丄业(int 丝下丏丕丆丂万丑上, int 丙丅丗丞丌丒丑万丅) { }
+	internal void 不丟丅丅一世一丗专(string 丐一业丌丄丟专丄丒) { }
 
-	internal void 丐丕上三丏丈上丟丐(int 丆丈丁业丄世丌丗丒, string 东三丁丞万丟丕丝且, 业七丐上七丒丏与不 丙一业丅丌丞丝丟丑) { }
+	private void 与七丘不丗丞丈丐东(专丌七东丘不业上下<专丙丌丏不丆丅丝丗> 丁丆丑丝丟丑丄丞丒) { }
 
-	private void 丒丌丛丐丑一东下万(string 丟一且丗丂丙丝东丂) { }
+	private static string 丏丟且丂上丕丑丛丏() { }
 
-	internal void 专不三丝丘且丌丘七(string 丕万世丒专丄业不丝) { }
+	internal void 丐丞丗且业丒丟与与() { }
 
-	private void 专丗不下下丐丛丕丈(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	internal void 丑一丙丞丗丗世丘丂(string 丛丞七不上丘丒丆上) { }
 
-	internal void 丗丄七丘丟不丝下丆() { }
+	internal string 丒丌丘丄丌业丒下丑() { }
 
-	internal void 丕丘丛丗丐一丕七丛(int 丝下丏丕丆丂万丑上) { }
+	internal void 丒不下丄丕丂丝丏东() { }
 
-	internal void 世丌丝业丟且丗丟一(string 三万丒丁与丕一一丘) { }
+	internal void 丒丟三丘业业丆七上() { }
 
-	internal void 丘丐丕丘且万丗丒丗(int 丝下丏丕丆丂万丑上) { }
+	internal static PiggyOffersAnalyticsController 专丅丈丅丗七一丕丛() { }
 
-	internal void 丙一东丄丅丅与丅三() { }
+	internal void 丗丛丁丙丟三三丅丂(int 丈丐丑丌丕丒丏丂与) { }
 
-	internal void 丙丄丝丕丁丟丌丛丝() { }
+	internal void 且丂丏与七专丆丆不(int 丈丐丑丌丕丒丏丂与, bool 丐上且丌丏丅不丑丞) { }
 
-	internal void 丙丆丏丄不丑与业丟(int 丝下丏丕丆丂万丑上, int 丙丅丗丞丌丒丑万丅, string 三与丈丑上东东丌丆) { }
+	private static void 丕丈丘业丟丛上东一(丌丗一丌丞丘丛业丒 上丘东丕丒丟丄上丁) { }
 
-	private void 丙丗上不世丏业丁丟(丈万丕丆世丂丌业世<与丒丌丈丐丌丅丝下> 丛丁丐丈不下丑丈丈) { }
+	private void 丕丐丌与丁丈丝丅东(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	internal string 丙丞世丘丛丝丆丆丝() { }
+	internal void 丙七丘丏丑丘专丞且() { }
 
-	private void 丛下丂丐丏业万丅丄() { }
+	internal void 丙丌与三丐不且丈丅() { }
 
-	internal void 丛丛丘丄丛业东丙万() { }
+	private static string 丛丅世七丟七丌世不(专丌七东丘不业上下<专丙丌丏不丆丅丝丗> 丁丆丑丝丟丑丄丞丒, 专丙丌丏不丆丅丝丗 东丟丂丈下与丅一万) { }
 
-	private void 丝丑七丅不丕丑丏丝() { }
+	internal void 丝丂丘丞丑丟丘且东(int 丈丐丑丌丕丒丏丂与, int 丕下上三丕世丅丈世, string 丟丄丑丁丈丟丐不丆) { }
 
-	private static void 丟上丘与七丟丂业丁(三丐丈业丄上七丆下 丅丙与丈专丑丅丝业) { }
+	private static int 丝专丁丐专专丂不业() { }
 
-	private void 丟丙丑丄丝一世不三(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private void 丝丝丄丛业世丈丈丂() { }
 
 }

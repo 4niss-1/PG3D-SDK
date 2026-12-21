@@ -3,7 +3,7 @@
 internal sealed class WheelSpinnerGacha : WheelSpinnerBase
 {
 	[CompilerGenerated]
-	private sealed class 专丙丌丏一专万且丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丙丙丐丑丁丟丘且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class WheelSpinnerGacha : WheelSpinnerBase
 		}
 
 		[DebuggerHidden]
-		public 专丙丌丏一专万且丈(int <>1__state) { }
+		public 丑丙丙丐丑丁丟丘且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,19 +58,19 @@ internal sealed class WheelSpinnerGacha : WheelSpinnerBase
 	private List<GameObject> disableIfSpin; //Field offset: 0x90
 	[SerializeField]
 	private List<GameObject> enableIfSpin; //Field offset: 0x98
-	private Coroutine 丆丞东万丕丆丛上丝; //Field offset: 0xA0
+	private Coroutine 丏丆丞业丆丂丐万东; //Field offset: 0xA0
 
 	public WheelSpinnerGacha() { }
 
-	internal virtual void 丄业丅一一丙丝丘丗(WheelProgressCellView 丗丞丏与万业丘专业) { }
+	internal virtual void 且业丒丕丅丑丑丁万() { }
 
-	[IteratorStateMachine(typeof(专丙丌丏一专万且丈))]
-	private IEnumerator 下丂丕丁丁下不专丏() { }
+	internal virtual void 丕丕丝丌业丞万且业() { }
 
-	private void 丐世万丙世世丏丙丘() { }
+	private void 业丒丟丛下丛丛七丂() { }
 
-	internal virtual void 丕丁丆上三丂丝下专() { }
+	internal virtual void 业丞专丌丛上丏上丗(WheelProgressCellView 世上丑丅丛七丏七丂) { }
 
-	internal virtual void 业东专世丌丟三丌丅() { }
+	[IteratorStateMachine(typeof(丑丙丙丐丑丁丟丘且))]
+	private IEnumerator 丝一世七丆与丝丂东() { }
 
 }

@@ -3,7 +3,7 @@
 public class TeamDuelInGameEmojiController : EmojiController
 {
 	[CompilerGenerated]
-	private sealed class 七上丌丘专丕七丆丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁万丙丐万丆丁丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class TeamDuelInGameEmojiController : EmojiController
 		}
 
 		[DebuggerHidden]
-		public 七上丌丘专丕七丆丐(int <>1__state) { }
+		public 丁万丙丐万丆丁丄丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -48,9 +48,9 @@ public class TeamDuelInGameEmojiController : EmojiController
 
 	protected virtual void Update() { }
 
-	protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }
+	[IteratorStateMachine(typeof(丁万丙丐万丆丁丄丑))]
+	private IEnumerator 且业丏丙丟专上业业() { }
 
-	[IteratorStateMachine(typeof(七上丌丘专丕七丆丐))]
-	private IEnumerator 丙三且业丐丞丑世丁() { }
+	protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
 
 }

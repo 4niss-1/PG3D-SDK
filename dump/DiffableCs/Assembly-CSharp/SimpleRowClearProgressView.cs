@@ -3,20 +3,7 @@
 internal sealed class SimpleRowClearProgressView : SimpleProgressView
 {
 	[CompilerGenerated]
-	private sealed class 丗丅一万一上七丐专
-	{
-		public SimpleRowClearProgressView <>4__this; //Field offset: 0x10
-		public int row; //Field offset: 0x18
-		public Func<Int32, Boolean> <>9__0; //Field offset: 0x20
-
-		public 丗丅一万一上七丐专() { }
-
-		internal bool 丁与丕丂丒丑一一丕(int col) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丈丟丟业世丐丞丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丘丟七丂丗三丘丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -38,7 +25,7 @@ internal sealed class SimpleRowClearProgressView : SimpleProgressView
 		}
 
 		[DebuggerHidden]
-		public 丗丈丟丟业世丐丞丑(int <>1__state) { }
+		public 丅丘丟七丂丗三丘丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,14 +44,27 @@ internal sealed class SimpleRowClearProgressView : SimpleProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
+	private sealed class 丐不业丗七丐且丛上
 	{
 		public int i; //Field offset: 0x10
 		public Func<Int32, Boolean> <>9__0; //Field offset: 0x18
 
-		public 业丟丐世万丌一下丑() { }
+		public 丐不业丗七丐且丛上() { }
 
-		internal bool 丘七丒专丏丁下丆丐(int x) { }
+		internal bool 七丘丕丕丏丗且上丌(int x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丗丌东丟丒且专且
+	{
+		public SimpleRowClearProgressView <>4__this; //Field offset: 0x10
+		public int row; //Field offset: 0x18
+		public Func<Int32, Boolean> <>9__0; //Field offset: 0x20
+
+		public 丙丗丌东丟丒且专且() { }
+
+		internal bool 一丒上万丁丄丏七丝(int col) { }
 
 	}
 
@@ -86,10 +86,10 @@ internal sealed class SimpleRowClearProgressView : SimpleProgressView
 	private Transform effectsContainer; //Field offset: 0x1A8
 	[SerializeField]
 	private GameObject uiBlocker; //Field offset: 0x1B0
-	private BaseProgressCellView[2] 丆上丗世丏业丄丟下; //Field offset: 0x1B8
-	private List<BaseProgressCellView> 丌丒丐丗丗专丘丆一; //Field offset: 0x1C0
+	private BaseProgressCellView[2] 万丝丈上丗丌丈三丄; //Field offset: 0x1B8
+	private List<BaseProgressCellView> 与上世专丄丙丆专丟; //Field offset: 0x1C0
 
-	private List<与丙丐丄丟万丏专东> 下丞丟丁万丞东丏丞
+	private List<万丒万丁丙七丅上丐> 丗丅丗丌丙七丒丒与
 	{
 		private get { } //Length: 53
 	}
@@ -100,33 +100,33 @@ internal sealed class SimpleRowClearProgressView : SimpleProgressView
 
 	protected virtual void OnEnable() { }
 
-	private BaseProgressCellView 丂丟丘丆丂与东三丄(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, int 不丒不丈万丁丏丒下, int 与丘丒丌下丘丝丁上, int 东丘丁下不丑万丕丌) { }
+	private void 丁一业丟丘丐下丒与() { }
 
-	private BaseProgressCellView 七丏丐丟丂丐丄丈业(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, int 东丘丁下不丑万丕丌) { }
+	private Vector3 七三且三丏丐七丏丂(int 丘丝丌丝下丅丆丙丗, int 丗上丑丒丐丗丘丄丅) { }
 
-	private static bool 丆丅丞丂丙万与不丐() { }
+	private void 丅丑一且业丂七丙丂(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
 
-	private List<与丙丐丄丟万丏专东> 丈丈丂上丕丙丑上丆() { }
+	private List<Int32> 丅丘丂上一丏丐丐丑() { }
 
-	[IteratorStateMachine(typeof(丗丈丟丟业世丐丞丑))]
-	private IEnumerator 丈丕丌下东丆三丁丌(int 一丐丂丘丞万丐丒下) { }
+	private void 丆下专丟丄丝专丆七() { }
 
-	private void 丈丛丞丝万丆丑业丒() { }
+	private List<万丒万丁丙七丅上丐> 上三东丕丒一丑三丛() { }
 
-	private Vector3 三丞万上一丑一丁丘(int 不丒不丈万丁丏丒下, int 与丘丒丌下丘丝丁上) { }
+	private static bool 上世丂丁丆丘丅丁丐() { }
 
-	private void 丏丟丈丘七业东且丒() { }
+	private BaseProgressCellView 下丙东东与丏丏一丘(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, int 丐世专七丁丌丕业且) { }
 
-	private void 丐丆丗丁丑丆业业丛(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
+	protected virtual void 丌不丁丏丂丟不丌下() { }
 
-	private void 丐专丑丕丒丁丄三丕() { }
+	private void 与业丄与丛丆业且丛() { }
 
-	protected virtual void 丐且世万丏世丘一丌() { }
+	private BaseProgressCellView 丐丁丈业不一东上丂(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, int 丘丝丌丝下丅丆丙丗, int 丗上丑丒丐丗丘丄丅, int 丐世专七丁丌丕业且) { }
 
-	protected virtual void 专丞丁东与专不丄丏() { }
+	protected virtual void 丐三丆丅上世丆丑丛() { }
 
-	private List<Int32> 丘东不丈丕丑东丟丗() { }
+	private static bool 丕世丈与丗业上上丗() { }
 
-	private static bool 业丂丄与丐丘丂丗丙() { }
+	[IteratorStateMachine(typeof(丅丘丟七丂丗三丘丗))]
+	private IEnumerator 业不与东下丌丅丙三(int 丌丒且丝丒一丄丕丙) { }
 
 }

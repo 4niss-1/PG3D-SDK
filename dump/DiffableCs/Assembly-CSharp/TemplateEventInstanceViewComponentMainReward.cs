@@ -23,10 +23,10 @@ internal sealed class TemplateEventInstanceViewComponentMainReward : TemplateEve
 
 	public void U_CollectMainReward() { }
 
-	private void 丐丞丁且上三丆与业(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丘丌万丁丌丘丂丌且(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
-	private void 东上丑丙不丁世三丞(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	private void 东万丑丈丅丝丈万丛(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
 }

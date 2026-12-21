@@ -3,12 +3,12 @@
 public class ShopTapReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 东丟丈丝丛且丅下上; //Field offset: 0x0
-	private bool 丙丗丘上丝丒丝业与; //Field offset: 0x20
-	private float 丗丟丑丄丛三东与丈; //Field offset: 0x24
-	private UISprite 丌一丛丙专一不丌上; //Field offset: 0x28
+	private static Action 东专世丒丒丐丕一丘; //Field offset: 0x0
+	private bool 丞东下东丟三下丆三; //Field offset: 0x20
+	private float 丁丞丈七不丗丌丏业; //Field offset: 0x24
+	private UISprite 与丅不丅且丒丘与不; //Field offset: 0x28
 
-	internal static event Action 东丟丈丝丛且丅下上
+	internal static event Action 东专世丒丒丐丕一丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -28,16 +28,16 @@ public class ShopTapReceiver : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丆丄丑丞丞丐一丂丄(Action 万丒下丒且丌业万七) { }
+	[CompilerGenerated]
+	internal static void 万下丝丙丈不丕丂世(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 上丗万七丕三丂丝丝(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 不丗丙上世丏丐一丁(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丌丐业丟专丕七丕丛() { }
+	private void 丗且丐与业丑且一丌() { }
 
-	private void 丗万七丈丌丌下丘丂() { }
+	private void 世丘专三上丌与世七() { }
 
-	[CompilerGenerated]
-	internal static void 丙不丏丗丟丄东且东(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丝丕上丘上丄一专丅(Action 七丙丂专丄业上不丐) { }
 
 }

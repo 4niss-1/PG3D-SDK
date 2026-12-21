@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Campaign5_Settings.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "Campaign5_Settings"sv, "public class Campaign5_Settings : ScriptableObject"sv, "[CreateAssetMenu(fileName = \"Campaign5_Settings\", menuName = \"ScriptableObjects/Campaign 5 Settings\")]"sv, 4, -1},
-    {"Campaign5_Settings"sv, "class"sv, "不一丏丅丗上丐丐丏"sv, "private sealed class 不一丏丅丗上丐丐丏"sv, "[CompilerGenerated]"sv, 7, -1},
-    {"Campaign5_Settings.不一丏丅丗上丐丐丏"sv, "field"sv, "sceneNumber"sv, "public int sceneNumber; //Field offset: 0x10"sv, ""sv, 9, 16},
-    {"Campaign5_Settings.不一丏丅丗上丐丐丏"sv, "method"sv, "不一丏丅丗上丐丐丏"sv, "public 不一丏丅丗上丐丐丏() { }"sv, ""sv, 11, -1},
-    {"Campaign5_Settings.不一丏丅丗上丐丐丏"sv, "method"sv, "丌丂七不丅东丕万与"sv, "internal bool 丌丂七不丅东丕万与(CampaignSettingsForLevel x) { }"sv, ""sv, 13, -1},
+    {"Campaign5_Settings"sv, "class"sv, "丆丛丌三丆丟世一丏"sv, "private sealed class 丆丛丌三丆丟世一丏"sv, "[CompilerGenerated]"sv, 7, -1},
+    {"Campaign5_Settings.丆丛丌三丆丟世一丏"sv, "field"sv, "sceneNumber"sv, "public int sceneNumber; //Field offset: 0x10"sv, ""sv, 9, 16},
+    {"Campaign5_Settings.丆丛丌三丆丟世一丏"sv, "method"sv, "丆丛丌三丆丟世一丏"sv, "public 丆丛丌三丆丟世一丏() { }"sv, ""sv, 11, -1},
+    {"Campaign5_Settings.丆丛丌三丆丟世一丏"sv, "method"sv, "七三东万且丐丘丑丑"sv, "internal bool 七三东万且丐丘丑丑(CampaignSettingsForLevel x) { }"sv, ""sv, 13, -1},
     {"Campaign5_Settings"sv, "field"sv, "Levels"sv, "public List<CampaignSettingsForLevel> Levels; //Field offset: 0x18"sv, ""sv, 17, 24},
     {"Campaign5_Settings"sv, "method"sv, "Campaign5_Settings"sv, "public Campaign5_Settings() { }"sv, ""sv, 19, -1},
-    {"Campaign5_Settings"sv, "method"sv, "丐丛丄万丕七丟丕一"sv, "public CampaignSettingsForLevel 丐丛丄万丕七丟丕一(int 丈七丂三丗丟丘一一) { }"sv, ""sv, 21, -1},
+    {"Campaign5_Settings"sv, "method"sv, "丅万丟上世且且丗丒"sv, "public CampaignSettingsForLevel 丅万丟上世且且丗丒(int 丁世丐三且丐丙丐丗) { }"sv, ""sv, 21, -1},
 }};
 }

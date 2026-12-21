@@ -3,9 +3,9 @@
 internal sealed class TrainingArrow : MonoBehaviour
 {
 	public Vector2 arrowDelta; //Field offset: 0x20
-	private Vector2 且丅业丅丂丛丐丈不; //Field offset: 0x28
-	private RectTransform 丈上世丐且三丌下世; //Field offset: 0x30
-	private Tweener 丒丗万丟丑世丂丒丛; //Field offset: 0x38
+	private Vector2 丝丏丕不且丄丑专丌; //Field offset: 0x28
+	private RectTransform 丟丝一丄丕丈东丕丐; //Field offset: 0x30
+	private Tweener 与丑业上七丈丐丛丑; //Field offset: 0x38
 
 	public TrainingArrow() { }
 
@@ -15,8 +15,8 @@ internal sealed class TrainingArrow : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetAnchoredPosition(Vector3 上丁丄东专丅丂丏下) { }
+	public void SetAnchoredPosition(Vector3 七万丁丞丒丒丘丛万) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
 }

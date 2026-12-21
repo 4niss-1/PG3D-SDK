@@ -11,10 +11,10 @@ internal sealed class FirstPurchaseGiftButtonController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 七丆丕丈丈丈丒丑丝(上丈丏丁丗三丑世丑 丂丐丕丆三七与丐丂, 下不丗专一世世丙丆 东东丒丟丄丗丁丁丑) { }
+	private void 丆世一丏业丌且丈业(上东下丑三丂丈丗三 丘东丒丒丙且丄丒丈) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丙七世丗与丘一丝丁(上丈丏丁丗三丑世丑 丂丐丕丆三七与丐丂) { }
+	private void 丕三丕丏丐丌业丞不(上东下丑三丂丈丗三 丘东丒丒丙且丄丒丈, 七丒上丘专丝三万东 万丆下丛丕丄专不丘) { }
 
 }

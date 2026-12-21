@@ -2,7 +2,7 @@
 
 public class FortWallsColliderController : MonoBehaviour
 {
-	internal static FortWallsColliderController 上业三三专丝世业世; //Field offset: 0x0
+	internal static FortWallsColliderController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	public Collider colliderObject; //Field offset: 0x20
 
 	public FortWallsColliderController() { }

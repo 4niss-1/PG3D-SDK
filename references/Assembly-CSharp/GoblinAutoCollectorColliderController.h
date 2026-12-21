@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"GoblinAutoCollectorColliderController"sv, "method"sv, "HandleClicked"sv, "public void HandleClicked() { }"sv, ""sv, 12, -1},
     {"GoblinAutoCollectorColliderController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 14, -1},
     {"GoblinAutoCollectorColliderController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
-    {"GoblinAutoCollectorColliderController"sv, "method"sv, "丏丄与丁丒丕丆丐丑"sv, "private void 丏丄与丁丒丕丆丐丑() { }"sv, ""sv, 18, -1},
+    {"GoblinAutoCollectorColliderController"sv, "method"sv, "丄丈七丅丑丞七丑专"sv, "private void 丄丈七丅丑丞七丑专() { }"sv, ""sv, 18, -1},
 }};
 }

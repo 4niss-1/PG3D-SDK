@@ -9,6 +9,6 @@ internal sealed class TemplateEventProgressViewComonentProgressInfo : TemplateEv
 
 	private void OnEnable() { }
 
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

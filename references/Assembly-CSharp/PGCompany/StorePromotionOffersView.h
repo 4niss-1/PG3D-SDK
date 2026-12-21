@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/StorePromotionOffersView.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"PGCompany"sv, "class"sv, "StorePromotionOffersView"sv, "internal sealed class StorePromotionOffersView : StorePromotionView"sv, ""sv, 3, -1},
-    {"PGCompany.StorePromotionOffersView"sv, "class"sv, "丕与东世丒丆丑一丄"sv, "private sealed class 丕与东世丒丆丑一丄"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PGCompany.StorePromotionOffersView.丕与东世丒丆丑一丄"sv, "field"sv, "defaultItem"sv, "public 丟七世丄一世一丘上 defaultItem; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PGCompany.StorePromotionOffersView.丕与东世丒丆丑一丄"sv, "method"sv, "丕与东世丒丆丑一丄"sv, "public 丕与东世丒丆丑一丄() { }"sv, ""sv, 10, -1},
-    {"PGCompany.StorePromotionOffersView.丕与东世丒丆丑一丄"sv, "method"sv, "丙七丒下专业丕丕丝"sv, "internal void 丙七丒下专业丕丕丝(UISprite sprite) { }"sv, ""sv, 12, -1},
+    {"PGCompany.StorePromotionOffersView"sv, "class"sv, "丌丗且业东丐世且东"sv, "private sealed class 丌丗且业东丐世且东"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PGCompany.StorePromotionOffersView.丌丗且业东丐世且东"sv, "field"sv, "defaultItem"sv, "public 一丟丙与丝丛不丈且 defaultItem; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PGCompany.StorePromotionOffersView.丌丗且业东丐世且东"sv, "method"sv, "丌丗且业东丐世且东"sv, "public 丌丗且业东丐世且东() { }"sv, ""sv, 10, -1},
+    {"PGCompany.StorePromotionOffersView.丌丗且业东丐世且东"sv, "method"sv, "与万丟丆三丌丑三丌"sv, "internal void 与万丟丆三丌丑三丌(UISprite sprite) { }"sv, ""sv, 12, -1},
     {"PGCompany.StorePromotionOffersView"sv, "field"sv, "_newItemContainer"sv, "private GameObject _newItemContainer; //Field offset: 0x110"sv, "[Header(\"offers\")] [SerializeField]"sv, 18, 272},
     {"PGCompany.StorePromotionOffersView"sv, "field"sv, "_moduleBG"sv, "private GameObject _moduleBG; //Field offset: 0x118"sv, "[SerializeField]"sv, 20, 280},
     {"PGCompany.StorePromotionOffersView"sv, "field"sv, "_fortBG"sv, "private GameObject _fortBG; //Field offset: 0x120"sv, "[SerializeField]"sv, 22, 288},
@@ -29,6 +29,6 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"PGCompany.StorePromotionOffersView"sv, "field"sv, "_gearIcon"sv, "private GameObject _gearIcon; //Field offset: 0x178"sv, "[SerializeField]"sv, 44, 376},
     {"PGCompany.StorePromotionOffersView"sv, "field"sv, "_progressAmountLabel"sv, "private UILabel _progressAmountLabel; //Field offset: 0x180"sv, "[SerializeField]"sv, 46, 384},
     {"PGCompany.StorePromotionOffersView"sv, "method"sv, "StorePromotionOffersView"sv, "public StorePromotionOffersView() { }"sv, ""sv, 48, -1},
-    {"PGCompany.StorePromotionOffersView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual bool 丒丁万丄与丕一专丆() { }"sv, ""sv, 50, -1},
+    {"PGCompany.StorePromotionOffersView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual bool 丒丝专下专丐丛丛专() { }"sv, ""sv, 50, -1},
 }};
 }

@@ -11,48 +11,48 @@ internal static class AssetLoadAggregate
 
 		public <>c() { }
 
-		internal double 不丈丕丌丒业下上且() { }
+		internal double 且且丗丐上丅丟丅专() { }
+
+	}
+
+	private struct 且下丛世丄下丞丏上
+	{
+		public double 丛丂丑丅丞丁不丕业; //Field offset: 0x0
+		public string 丈丞丌七丈丙丝世万; //Field offset: 0x8
+		public long 丌丒丆丝丙专一丝东; //Field offset: 0x10
+		public bool 丑丅不上丛丛丛七丆; //Field offset: 0x18
+		public bool 万丆三丄丐丄丑一丐; //Field offset: 0x19
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
+	private sealed class 丝七与与丟丟丝丕丟
 	{
 		public double from; //Field offset: 0x10
 
-		public 丁上丁丆不世丌且丄() { }
+		public 丝七与与丟丟丝丕丟() { }
 
-		internal bool 丁丙丄上业丏七丗丑(三丞丒下东丐丙不丕 entry) { }
-
-	}
-
-	private struct 三丞丒下东丐丙不丕
-	{
-		public double 丁且七专世丝万丞丑; //Field offset: 0x0
-		public string 丝丝丁专丈业丅丒且; //Field offset: 0x8
-		public long 上下世下丁不丑不丐; //Field offset: 0x10
-		public bool 丝七东丛专东丅七东; //Field offset: 0x18
-		public bool 丈万三下与东上世丅; //Field offset: 0x19
+		internal bool 丙三不下下丙丈丙丙(且下丛世丄下丞丏上 entry) { }
 
 	}
 
-	internal const string 丌丄一丗七丙丂业丒; //Field offset: 0x0
-	internal const string 丐七丒丌下丗三丘丌; //Field offset: 0x0
-	internal const int 丙丐万三丄丄且三万; //Field offset: 0x0
-	internal static Func<Double> 丗丂丈丆七业七丐丅; //Field offset: 0x0
-	private static readonly List<三丞丒下东丐丙不丕> 丐世丌丗丗世三丆万; //Field offset: 0x8
+	internal const string 丅下丞丂丂丌丕一丑; //Field offset: 0x0
+	internal const string 丐丈丆不业丙丟三世; //Field offset: 0x0
+	internal const int 不丁东丘丘三丏且且; //Field offset: 0x0
+	internal static Func<Double> 且丅丁丌世世与七业; //Field offset: 0x0
+	private static readonly List<且下丛世丄下丞丏上> 丗三丙丄丁且丞丁七; //Field offset: 0x8
 
 	private static AssetLoadAggregate() { }
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::SubsystemRegistration (4))]
 	internal static void Register() { }
 
-	internal static void 丁丑丙丘丐丁丆丟不(string 丁丒一丈丛丂丂东世, long 丈丏不丏东丁业丅东, bool 丘丂丌不丝丅世万丁, bool 七业丘三丒不丂丛丅) { }
+	internal static void 上丏丛下丆丝丆丏且(丆万专丐丟丒三丏丝 丁下万丛丛丈七丁与, Dictionary<String, Object> 丅丝丂丑丈丛丞丌专) { }
 
-	internal static void 丅丗丗丑上丒丟丒丄(double 且丆丑不丄且丂东与, double 丌丆丆丘丞丁一丘且, Dictionary<String, Object> 丏丆丟与且丙与七业) { }
+	internal static void 上丝丏丝东世一业丙() { }
 
-	internal static void 丗丐丛丁万一丗丝丛() { }
+	internal static void 丗一丙丈丞一丂丅丗(string 丄丈与三业与七不丝, long 不丟且三且三万丆丛, bool 世丈丙丕一丙丙丁不, bool 且丆丐丈万丝丐且不) { }
 
-	internal static void 世丞万丟丐丏丄下丏(丆丆丂不下丗且丆丆 专丗丟丏丄丛丘丘业, Dictionary<String, Object> 丏丆丟与且丙与七业) { }
+	internal static void 世丟丁丈丛下丄丑丞(double 丘丞丏下且丛丒上丈, double 丟丛上丗三丒丗丘丁, Dictionary<String, Object> 丅丝丂丑丈丛丞丌专) { }
 
 }

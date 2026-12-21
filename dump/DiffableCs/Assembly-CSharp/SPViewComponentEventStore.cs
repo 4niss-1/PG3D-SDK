@@ -6,22 +6,22 @@ internal sealed class SPViewComponentEventStore : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不丟丄三丞丑丛丏丘, Boolean> <>9__13_0; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__13_1; //Field offset: 0x10
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__13_2; //Field offset: 0x18
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__13_3; //Field offset: 0x20
+		public static Func<丈丛业一业与丅丘三, Boolean> <>9__13_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__13_1; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__13_2; //Field offset: 0x18
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__13_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丈丄丗万丈万丈丗业(上丕丂业丈丐七丆上 x) { }
+		internal bool 丁丒丕世丂且业丄丆(丈丛业一业与丅丘三 x) { }
 
-		internal bool 下丟丘丆丐东三丏丒(上丕丂业丈丐七丆上 x) { }
+		internal bool 丈丝丕下丘万东丅丏(七丗丛丁丗与三不万 x) { }
 
-		internal bool 不专一丏上丟丗丁不(上丕丂业丈丐七丆上 x) { }
+		internal bool 丐丆丅丐业丟上下一(七丗丛丁丗与三不万 x) { }
 
-		internal bool 东丑丏丄丁丁世丂世(不丟丄三丞丑丛丏丘 x) { }
+		internal bool 且丐世丛下丘万与丞(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -45,18 +45,18 @@ internal sealed class SPViewComponentEventStore : SPViewComponentBase
 	private UILabel descriptionLabel; //Field offset: 0x98
 	[SerializeField]
 	private List<GameObject> disableIfProgress; //Field offset: 0xA0
-	private 丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三; //Field offset: 0xA8
+	private 丗丕一万三丘丏丄丕 丂且丂丛丁丟丝丒丂; //Field offset: 0xA8
 
 	public SPViewComponentEventStore() { }
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 	public void UpdateView() { }
 
-	private void 七丟下丁丈一丌不丁(上丕丂业丈丐七丆上 丙一下丒丗万一三丐, 上丕丂业丈丐七丆上 丞丆东丆与丐丅丑丈, 上丕丂业丈丐七丆上 专丕三丙丐丐丆七东, 上丕丂业丈丐七丆上 丟丐丄世丅丛丐东丝, 丕丐万丙丗丆上丁七 丄上丆业且丕上不三) { }
+	internal static bool 丏丌丈丁三业与世丏(bool 丑一丙三丟丈丐丗丄, 世丕业丑丌世丁丙丏 丆丟丄业丆专丈丄丗) { }
 
-	internal static bool 丈东专丄丝东且丐丞(bool 专丆丈丘丄丒丆不丆, 丅三丐丅丈丁丗三与 丙不丒且丞业万丒一) { }
+	private void 丒丐且下丛下与丒丑(七丗丛丁丗与三不万 三丞丂丆三业专丂丈, 七丗丛丁丗与三不万 世七不世丕三丐世丐, 七丗丛丁丗与三不万 丗上三世与万万丂万, 七丗丛丁丗与三不万 丙丛丌丞七万丂世丌, 丑不丈丌不丅丞专丄 丂丅丞万下且丞丂丘) { }
 
 }

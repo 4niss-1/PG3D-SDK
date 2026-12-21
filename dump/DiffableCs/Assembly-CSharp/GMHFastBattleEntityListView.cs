@@ -10,22 +10,22 @@ internal sealed class GMHFastBattleEntityListView : PGBehaviour
 	private UIGrid grid; //Field offset: 0x60
 	[SerializeField]
 	private ScrollViewHelper scrollHelper; //Field offset: 0x68
-	private List<且不丑丗丈七丒丐丙> 丝与丆丂三丁三不一; //Field offset: 0x70
-	private List<GMHFastBattleEntityView> 丙丕不丅丆丏上丌丏; //Field offset: 0x78
+	private List<与下丘七业与三丗丙> 东三丌三下世业丕万; //Field offset: 0x70
+	private List<GMHFastBattleEntityView> 下丗丌与与上东丞丑; //Field offset: 0x78
 
-	internal List<GMHFastBattleEntityView> 万丂丏七万丄一丘丁
+	internal List<GMHFastBattleEntityView> 东丄且东下丟上下丒
 	{
 		internal get { } //Length: 5
 	}
 
 	public GMHFastBattleEntityListView() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal List<GMHFastBattleEntityView> 丒三丘专与七丒丒丌() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	internal void 丘丅业丅不丑丟丗丟(List<与下丘七业与三丗丙> 丌丙丂丌丑丐三下丙) { }
 
-	internal void 世丅专与且万丌丗七(List<且不丑丗丈七丒丐丙> 丒丏丁丗丗万丟专丒) { }
+	internal List<GMHFastBattleEntityView> 东丆丅丁三丏丏下一() { }
 
 }

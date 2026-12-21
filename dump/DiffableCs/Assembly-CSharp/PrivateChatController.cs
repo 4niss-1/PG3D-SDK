@@ -6,59 +6,21 @@ public class PrivateChatController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<丌丅丄七丙丅三丝业> <>9__58_0; //Field offset: 0x8
+		public static Comparison<丁丝丌丈丅丟万丛丛> <>9__58_0; //Field offset: 0x8
 		public static Comparison<Transform> <>9__58_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丕东丛丙与专丕丌一(丌丅丄七丙丅三丝业 x, 丌丅丄七丙丅三丝业 y) { }
+		internal int 丕世七不丈丕万丝丟(Transform x, Transform y) { }
 
-		internal int 丞丆专业七丛专丑丏(Transform x, Transform y) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 一丟专丗丏世丏丕下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PrivateChatController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 一丟专丗丏世丏丕下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal int 丟丅丟丆东丗丛专丐(丁丝丌丈丅丟万丛丛 x, 丁丝丌丈丅丟万丛丛 y) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七业丁丗一丙上丐丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁上丟丝七下丝丏丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -78,7 +40,7 @@ public class PrivateChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七业丁丗一丙上丐丏(int <>1__state) { }
+		public 丁上丟丝七下丝丏丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -97,7 +59,7 @@ public class PrivateChatController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丑丟与丝不丏专丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丛业丆东丈世丁七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -116,7 +78,7 @@ public class PrivateChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丑丟与丝不丏专丝(int <>1__state) { }
+		public 丂丛业丆东丈世丁七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -135,7 +97,7 @@ public class PrivateChatController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟一丒丛丗丈与丘与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上东丁丙不丗七上上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -154,7 +116,7 @@ public class PrivateChatController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟一丒丛丗丈与丘与(int <>1__state) { }
+		public 上东丁丙不丗七上上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -172,7 +134,45 @@ public class PrivateChatController : MonoBehaviour
 
 	}
 
-	internal static PrivateChatController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丒丒一丁丒一万不丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PrivateChatController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丒丒一丁丒一万不丑(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	internal static PrivateChatController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	public string selectedPlayerID; //Field offset: 0x20
 	public FriendPrevInChatItem selectedPlayerItem; //Field offset: 0x28
 	public GameObject friendPreviewPrefab; //Field offset: 0x30
@@ -186,14 +186,14 @@ public class PrivateChatController : MonoBehaviour
 	public Transform smilesBtnContainer; //Field offset: 0x70
 	public Transform leftInputAnchor; //Field offset: 0x78
 	public Transform smilesBtnContainerWhenKeyboardOpen; //Field offset: 0x80
-	private UIPanel 业下下下丛丈下一丝; //Field offset: 0x88
-	private UIPanel 丂不专丒丑丈丅丛东; //Field offset: 0x90
-	private Transform 上七丐丝且丞丆丏且; //Field offset: 0x98
-	private Transform 且下丑且东上三万丄; //Field offset: 0xA0
-	private float 丆下万丈不上世三丗; //Field offset: 0xA8
-	private float 丁丕下丌丕丝丙丐且; //Field offset: 0xAC
-	private float 丞丐三丝丗丟上专丂; //Field offset: 0xB0
-	private float 丟丝丗且丕丏丛东且; //Field offset: 0xB4
+	private UIPanel 业丕丟丒丆业丕三下; //Field offset: 0x88
+	private UIPanel 业上丏专丝东丂丕万; //Field offset: 0x90
+	private Transform 丄东一丄丆丌三与丒; //Field offset: 0x98
+	private Transform 丑丈三一丗世且上东; //Field offset: 0xA0
+	private float 东下与丟丆丙业丆丆; //Field offset: 0xA8
+	private float 丘上丕丗丈丞丙万业; //Field offset: 0xAC
+	private float 丂丄丛丌丗且不丝丂; //Field offset: 0xB0
+	private float 且丐三且丐三世丟丛; //Field offset: 0xB4
 	public bool isShowSmilePanel; //Field offset: 0xB8
 	public Transform smilePanelTransform; //Field offset: 0xC0
 	public GameObject showSmileButton; //Field offset: 0xC8
@@ -204,17 +204,17 @@ public class PrivateChatController : MonoBehaviour
 	public GameObject buySmileButtonSecond; //Field offset: 0xF0
 	public bool isBuySmile; //Field offset: 0xF8
 	public GameObject buySmileBannerPrefab; //Field offset: 0x100
-	private bool 丆丕丄丏丙丏世不东; //Field offset: 0x108
-	private List<String> 丆丘丌丝丏丒下万一; //Field offset: 0x110
-	private List<String> 丗丞丟丐三丛世万丐; //Field offset: 0x118
-	private List<丌丅丄七丙丅三丝业> 丂东丑不丒丗丗下丒; //Field offset: 0x120
-	private float 上丅丗下丘丙与丈丌; //Field offset: 0x128
+	private bool 丘上上万丒专一东丅; //Field offset: 0x108
+	private List<String> 且专万丈业与下不丑; //Field offset: 0x110
+	private List<String> 丛丕不上七三且世一; //Field offset: 0x118
+	private List<丁丝丌丈丅丟万丛丛> 丙丛丌丂丘丌丁且丁; //Field offset: 0x120
+	private float 世东下丌丞与业业且; //Field offset: 0x128
 	public Transform bottomAnchor; //Field offset: 0x130
 	public UIPanel panelSmiles; //Field offset: 0x138
-	private List<PrivateMessageItem> 丘丑上丙丒丈丒丞丒; //Field offset: 0x140
-	private UISprite 一下东丌世一丛丌丘; //Field offset: 0x148
-	private UIWidget 丙万丌丁东丅一下七; //Field offset: 0x150
-	private bool 三与丈丁不三丑丈不; //Field offset: 0x158
+	private List<PrivateMessageItem> 丁一丛丁一丛丈万业; //Field offset: 0x140
+	private UISprite 上丑业丆丘丕三万丂; //Field offset: 0x148
+	private UIWidget 丏丟丙七丈下丌丕上; //Field offset: 0x150
+	private bool 三丑与下丙丐丈丂丈; //Field offset: 0x158
 
 	private static PrivateChatController() { }
 
@@ -244,9 +244,9 @@ public class PrivateChatController : MonoBehaviour
 
 	public void SendPrivateMessage() { }
 
-	public void SendSmile(string 三丘万世丕丄且三丅) { }
+	public void SendSmile(string 丒业且下下丌与丄丅) { }
 
-	public void SetSelectedPlayer(string 且三丒三丑丗下万业, bool 丂丙丌丞丏丕丅丑丐 = true) { }
+	public void SetSelectedPlayer(string 丐丕丂丛与上丏丕下, bool 丆丂丑丙与丆世丒世 = true) { }
 
 	public void ShowSmilePannelOnClick() { }
 
@@ -254,42 +254,42 @@ public class PrivateChatController : MonoBehaviour
 
 	public void UpdateFriendItemsInfoAndSort() { }
 
-	[IteratorStateMachine(typeof(丟一丒丛丗丈与丘与))]
-	public IEnumerator UpdateFriendList(bool 丟丅丑丒丙丐万丝且 = false) { }
+	[IteratorStateMachine(typeof(丂丛业丆东丈世丁七))]
+	public IEnumerator UpdateFriendList(bool 七丟丄专丟丟丛专东 = false) { }
 
-	public void UpdateMessageForSelectedUsers(bool 丕丄不丈丝丗东丒一 = false) { }
+	public void UpdateMessageForSelectedUsers(bool 业丌丗丌丟丄丟丛丁 = false) { }
 
-	private void 七丌丛与上丞上丝三() { }
+	private int 丂不丕业三丙且丁且(string 且三业与丅一丐丒丝, string 丞丘丞丒丅三三丞丅) { }
 
-	internal bool 丅丞三丒丕丁七东七() { }
+	private void 丂丘不且丄丌丌且丟(FriendPrevInChatItem 丐丛丆丂与丙丕万专) { }
 
-	private void 丆三丒丂丛丏世丞丑(string 丑上丟丛丙丂丆不丏, 丌丅丄七丙丅三丝业 丟东东丟丗丛丝世丐) { }
+	private string 丂丞三业与丛世下丝(DateTime 丙丈丑丙丑丘丆丕丙) { }
 
-	private void 下丈世丝丅一丘丝丝(PrivateMessageItem 丝丌专丛丅丗丝丐丝) { }
+	private void 七且丙上丈上下三丐(float 业丝丟丑与丑专丘丅) { }
 
-	[IteratorStateMachine(typeof(丌丑丟与丝不丏专丝))]
-	private IEnumerator 下丝下与丅丘丒丕丄() { }
+	private void 丄丏且一世丅丅丒丞(string 丛丝丛丏丆丂丟丂世, 丁丝丌丈丅丟万丛丛 与丏丂万一丌不万丂) { }
 
-	private void 不且一丛丆丟与且丘(bool 丟丅丑丒丙丐万丝且) { }
+	internal bool 万丐丆不一丈丏世丄() { }
 
-	private int 与丒七业一丟业下丐(string 丛丟丆丅丆丞丟丗丁, string 世下业丈东丟万丝丂) { }
+	private void 丈丏丝丞丆七丁丌丈(GameObject 东丂东下丂与下丂与, int 与丄丂丐丐丁丞万丆, int 丘丏丙万东丆万下与) { }
 
-	private void 丏三丝专东上丁丄丒(string 世丕丈丕丌一三丙丏) { }
+	private void 丈丘三且万专不丁丘(PrivateMessageItem 且丕专且丒丑业世丙) { }
 
-	[IteratorStateMachine(typeof(一丟专丗丏世丏丕下))]
-	private IEnumerator 丏上丙丑三丐丞丑丕(bool 丕丄不丈丝丗东丒一) { }
+	[IteratorStateMachine(typeof(上东丁丙不丗七上上))]
+	private IEnumerator 上丁丅丁丒业丈东丛(bool 业丌丗丌丟丄丟丛丁) { }
 
-	private string 丐且丒不丑世丒丙丒(DateTime 丐丂七业万万世且三) { }
+	[IteratorStateMachine(typeof(丁上丟丝七下丝丏丕))]
+	private IEnumerator 下东丏丌丕不丏丛专(string 丐丕丂丛与上丏丕下, bool 丆丂丑丙与丆世丒世 = true) { }
 
-	[IteratorStateMachine(typeof(七业丁丗一丙上丐丏))]
-	private IEnumerator 丐业万丑丗丅丑专不(string 且三丒三丑丗下万业, bool 丂丙丌丞丏丕丅丑丐 = true) { }
+	[IteratorStateMachine(typeof(丒丒一丁丒一万不丑))]
+	private IEnumerator 不丆专万七与东七上() { }
 
-	private void 专丁丅与丑丕丏丁三(float 丞不丞丞七丒专世丙) { }
+	private void 丘丛七丁丟丒丄丁丗(string 丘丅上一丕七丏下下) { }
 
-	private void 世丂丞业丝丛且丁不(FriendPrevInChatItem 丌业东三丑丝业丗三) { }
+	private void 丙丌丏丝世丘一不上() { }
 
-	private void 丙丐丑丄世上丐丄丙(GameObject 丂丄丝丂业一丝丆丟, int 丗一一丙丁丏万不七, int 七丑丁不一丂丑丒东) { }
+	private void 业丆丙七丙丝业丐丐(bool 七丟丄专丟丟丛专东) { }
 
-	private void 丞七丁丙丄世丗丕且(bool 丕丄不丈丝丗东丒一) { }
+	private void 东丄与业上世业不上(bool 业丌丗丌丟丄丟丛丁) { }
 
 }

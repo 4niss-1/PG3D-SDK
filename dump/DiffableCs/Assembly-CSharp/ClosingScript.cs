@@ -3,7 +3,7 @@
 internal sealed class ClosingScript : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛万丕东丄东丂丝三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丁丐不不与与丗与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ internal sealed class ClosingScript : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛万丕东丄东丂丝三(int <>1__state) { }
+		public 下丁丐不不与与丗与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ internal sealed class ClosingScript : MonoBehaviour
 
 	public ClosingScript() { }
 
-	[IteratorStateMachine(typeof(丛万丕东丄东丂丝三))]
+	[IteratorStateMachine(typeof(下丁丐不不与与丗与))]
 	private IEnumerator Start() { }
 
 }

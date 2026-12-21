@@ -15,8 +15,8 @@ public class PetSlotButtonController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void OnSlotClick(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void OnSlotClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void SetPetName(string 上丑东丙丁丞一世与) { }
+	public void SetPetName(string 丕丟丆丅丞上丞丅丏) { }
 
 }

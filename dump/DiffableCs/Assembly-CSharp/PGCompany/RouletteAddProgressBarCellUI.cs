@@ -3,13 +3,13 @@ namespace PGCompany;
 internal sealed class RouletteAddProgressBarCellUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不丞丆丗丞丒丂专丟
+	private sealed class 三一丟丗业丐丑丒丐
 	{
 		public bool canGiveReward; //Field offset: 0x10
 
-		public 不丞丆丗丞丒丂专丟() { }
+		public 三一丟丗业丐丑丒丐() { }
 
-		internal void 丙七丒下专业丕丕丝(GameObject go) { }
+		internal void 与万丟丆三丌丑三丌(GameObject go) { }
 
 	}
 
@@ -25,14 +25,14 @@ internal sealed class RouletteAddProgressBarCellUI : PGBehaviour
 	private UIBasicSprite _progressBar; //Field offset: 0x70
 	[SerializeField]
 	private GameObject enableIfFull; //Field offset: 0x78
-	private 丝丗丆三专东丑丌世 业丙七丙丌丝丐七世; //Field offset: 0x80
+	private 丁丏丑丛丛七丟丂万 丐丅丆丅丒丗丕上丕; //Field offset: 0x80
 
 	public RouletteAddProgressBarCellUI() { }
 
 	public void U_GiveReward() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(丝丗丆三专东丑丌世 丗丞丏与万业丘专业) { }
+	internal void 丘丅业丅不丑丟丗丟(丁丏丑丛丛七丟丂万 世上丑丅丛七丏七丂) { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanInvitesWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {""sv, "class"sv, "ClanInvitesWrapGridItem"sv, "public class ClanInvitesWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"ClanInvitesWrapGridItem"sv, "class"sv, "丒与丟丝丕世丏丕与"sv, "private sealed class 丒与丟丝丕世丏丕与"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"ClanInvitesWrapGridItem.丒与丟丝丕世丏丕与"sv, "field"sv, "backHandler"sv, "public Action backHandler; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"ClanInvitesWrapGridItem.丒与丟丝丕世丏丕与"sv, "field"sv, "<>4__this"sv, "public ClanInvitesWrapGridItem <>4__this; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"ClanInvitesWrapGridItem.丒与丟丝丕世丏丕与"sv, "method"sv, "丒与丟丝丕世丏丕与"sv, "public 丒与丟丝丕世丏丕与() { }"sv, ""sv, 11, -1},
-    {"ClanInvitesWrapGridItem.丒与丟丝丕世丏丕与"sv, "method"sv, "丗丛丝丅丗丝丁且世"sv, "internal void 丗丛丝丅丗丝丁且世() { }"sv, ""sv, 13, -1},
+    {"ClanInvitesWrapGridItem"sv, "class"sv, "七丁一下三丑丐丆丅"sv, "private sealed class 七丁一下三丑丐丆丅"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"ClanInvitesWrapGridItem.七丁一下三丑丐丆丅"sv, "field"sv, "backHandler"sv, "public Action backHandler; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"ClanInvitesWrapGridItem.七丁一下三丑丐丆丅"sv, "field"sv, "<>4__this"sv, "public ClanInvitesWrapGridItem <>4__this; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"ClanInvitesWrapGridItem.七丁一下三丑丐丆丅"sv, "method"sv, "七丁一下三丑丐丆丅"sv, "public 七丁一下三丑丐丆丅() { }"sv, ""sv, 11, -1},
+    {"ClanInvitesWrapGridItem.七丁一下三丑丐丆丅"sv, "method"sv, "且三七丘丒丏丘丂丗"sv, "internal void 且三七丘丒丏丘丂丗() { }"sv, ""sv, 13, -1},
     {"ClanInvitesWrapGridItem"sv, "field"sv, "acceptButton"sv, "private LoadingButton acceptButton; //Field offset: 0x30"sv, "[SerializeField]"sv, 18, 48},
     {"ClanInvitesWrapGridItem"sv, "field"sv, "capacityLabel"sv, "private UILabel capacityLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 20, 56},
-    {"ClanInvitesWrapGridItem"sv, "field"sv, "丁丟丕七丌万丘业丆"sv, "private 不专丛丑上不丞上东 丁丟丕七丌万丘业丆; //Field offset: 0x40"sv, ""sv, 21, 64},
+    {"ClanInvitesWrapGridItem"sv, "field"sv, "丄丂上丛丈万丁专不"sv, "private 丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不; //Field offset: 0x40"sv, ""sv, 21, 64},
     {"ClanInvitesWrapGridItem"sv, "field"sv, "clanSearchObject"sv, "private GameObject clanSearchObject; //Field offset: 0x48"sv, "[SerializeField]"sv, 23, 72},
     {"ClanInvitesWrapGridItem"sv, "field"sv, "logoTexture"sv, "private UITexture logoTexture; //Field offset: 0x50"sv, "[SerializeField]"sv, 25, 80},
     {"ClanInvitesWrapGridItem"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 27, 88},
@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"ClanInvitesWrapGridItem"sv, "method"sv, "U_AcceptCLick"sv, "public void U_AcceptCLick() { }"sv, ""sv, 31, -1},
     {"ClanInvitesWrapGridItem"sv, "method"sv, "U_RejectClick"sv, "public void U_RejectClick() { }"sv, ""sv, 33, -1},
     {"ClanInvitesWrapGridItem"sv, "method"sv, "U_SelfClick"sv, "public void U_SelfClick() { }"sv, ""sv, 35, -1},
-    {"ClanInvitesWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 37, -1},
-    {"ClanInvitesWrapGridItem"sv, "method"sv, "且丙下丗丙丕下丙且"sv, "private void 且丙下丗丙丕下丙且(int 三万丒丁与丕一一丘, string 丌丕丞丘丐东丟七丈) { }"sv, ""sv, 39, -1},
-    {"ClanInvitesWrapGridItem"sv, "method"sv, "业丝丒与丆下丌丑丁"sv, "private void 业丝丒与丆下丌丑丁() { }"sv, ""sv, 41, -1},
+    {"ClanInvitesWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且三专不丗不丄下丙) { }"sv, ""sv, 37, -1},
+    {"ClanInvitesWrapGridItem"sv, "method"sv, "丆不丒业万丟业不丘"sv, "private void 丆不丒业万丟业不丘() { }"sv, ""sv, 39, -1},
+    {"ClanInvitesWrapGridItem"sv, "method"sv, "与丑业丗丅东丐七丘"sv, "private void 与丑业丗丅东丐七丘(int 丘一万一上丒七丌与, string 丈丁业丝七丞不丟丏) { }"sv, ""sv, 41, -1},
 }};
 }

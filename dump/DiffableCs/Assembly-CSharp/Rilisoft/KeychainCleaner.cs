@@ -3,10 +3,10 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class KeychainCleaner : MonoBehaviour
 {
-	private static bool 丗丁与丌下丐丌不三; //Field offset: 0x0
-	private static bool 丒一丂世丑不丟丟丆; //Field offset: 0x1
-	private static int 一万丛万专东丈专丆; //Field offset: 0x4
-	private static bool 丅丗丐丛上丝丅丈丗; //Field offset: 0x8
+	private static bool 三七丅三丟丗丆丆丗; //Field offset: 0x0
+	private static bool 世丝丈业丕丑上丆丏; //Field offset: 0x1
+	private static int 丁一丝丁丆丄丄丌丁; //Field offset: 0x4
+	private static bool 专丈丑丅丄丛丌丗东; //Field offset: 0x8
 	[SerializeField]
 	private GUIStyle _resetKeychainButtonStyle; //Field offset: 0x20
 
@@ -14,22 +14,22 @@ internal sealed class KeychainCleaner : MonoBehaviour
 
 	private void Awake() { }
 
-	internal static void 丁丒丟业丟丒万丙不() { }
+	internal static void 丂丆丅不下丒专丄专() { }
 
-	internal static void 丁丝不专丑丐丈与专() { }
+	internal static bool 七东丂丟上不丙下与() { }
 
-	internal static void 七丝不与七丒专丗丈(int 丝下丏丕丆丂万丑上 = -9999, bool 与专三丄业丘丘丁一 = false) { }
+	internal static void 丌不丁丏丂丟不丌下() { }
 
-	internal static void 万与丄丂丌丘丈丈丞() { }
+	internal static void 丒且业与上与丄丗不(int 丈丐丑丌丕丒丏丂与 = -9999, bool 丆万东上丟不丗东丕 = false) { }
 
-	internal static void 万丛丘丗丝丏三丂一() { }
+	private void 专丑万丑丕七丆丐丏() { }
 
-	private void 丐丐丏不下丛东一丁() { }
+	internal static void 丕丂丛丘三万世与丏() { }
 
-	internal static void 丐丘丈丞世丛三业丞() { }
+	internal static void 世专丞丏丆丐丛丂业() { }
 
-	internal static void 专丞丁东与专不丄丏() { }
+	internal static void 丘丁业业丌七丅丕专() { }
 
-	internal static bool 丕丐万丞三东丂七丁() { }
+	internal static void 丟上丈丗万丁丄丗世() { }
 
 }

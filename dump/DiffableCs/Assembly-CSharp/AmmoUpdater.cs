@@ -2,10 +2,10 @@
 
 internal sealed class AmmoUpdater : MonoBehaviour
 {
-	private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20
+	private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20
 	public GameObject ammoSprite; //Field offset: 0x28
-	private KeyValuePair<Int32, String> 丈东丒丙七丂丅丈万; //Field offset: 0x30
-	private KeyValuePair<下业丑七东丞世与万, String> 丂丐万丞业丁一七三; //Field offset: 0x40
+	private KeyValuePair<Int32, String> 且万丕丙丟丁丏丙下; //Field offset: 0x30
+	private KeyValuePair<丒丟丂丕东不丈丄下, String> 丑丐丑上丞上下丏与; //Field offset: 0x40
 
 	public AmmoUpdater() { }
 
@@ -13,8 +13,8 @@ internal sealed class AmmoUpdater : MonoBehaviour
 
 	private void Update() { }
 
-	private string 万丝专丂与业丏丛下(int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一, int 业万丑丙丈丏万丅丙) { }
+	private string 一丂丟丌万丛不三丞(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄, int 丐东丞丈上丟丙丟丐) { }
 
-	private string 世丈丒丕丞丕丞丅丂(int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一) { }
+	private string 丄丄丘丒丝三七丁丝(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄) { }
 
 }

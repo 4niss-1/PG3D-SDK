@@ -3,7 +3,7 @@
 internal sealed class PreviewOfferPackController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丙丈且丄丛且不丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丌丒丂一丘一丐专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PreviewOfferPackController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丙丈且丄丛且不丌(int <>1__state) { }
+		public 一丌丒丂一丘一丐专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,24 +41,24 @@ internal sealed class PreviewOfferPackController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action<List`1<OfferItem>> 专专丞与世一专丗且; //Field offset: 0x0
+	private static Action<List`1<OfferItem>> 丟丛丗丒丄丐丆丈丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<List`1<上丕丂业丈丐七丆上>> 七丏丕丝万丈丆且丐; //Field offset: 0x8
+	private static Action<List`1<七丗丛丁丗与三不万>> 七丅上下七世丑丄丑; //Field offset: 0x8
 	[SerializeField]
 	private InventoryItemView _inventoryItemView; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _purchaseLabel; //Field offset: 0x58
-	private bool 丁丐丟丄万丅丝丘且; //Field offset: 0x60
-	private bool 丁业一丐丟丄丘丘丄; //Field offset: 0x61
-	private bool 世丒丂丗且丛丝且万; //Field offset: 0x62
-	private bool 丏丏丑丐丂丙丛上丙; //Field offset: 0x63
+	private bool 丁不专丅不丑丂丌丌; //Field offset: 0x60
+	private bool 丝丐上丕七与业丐丈; //Field offset: 0x61
+	private bool 丝丛东丆丘万丏丒丂; //Field offset: 0x62
+	private bool 丆专东丌丑丘丒三丟; //Field offset: 0x63
 	[CompilerGenerated]
-	private Action 丝世丑丝不丝且一丏; //Field offset: 0x68
-	private 丈丌不丟丟万丌上世 一丌丄丏丝丆万丌丟; //Field offset: 0x70
-	private 丁万丟丒丒丕一丂丝 世丅丄与丕丝丁专下; //Field offset: 0x78
-	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x80
+	private Action 东下七丑不一七一丞; //Field offset: 0x68
+	private 丗丞丙丟且上丒与丗 丒丙业七万世丙与且; //Field offset: 0x70
+	private 丗丕一万三丘丏丄丕 丁丒万丈丗丒业丌丌; //Field offset: 0x78
+	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x80
 
-	internal static event Action<List`1<上丕丂业丈丐七丆上>> 七丏丕丝万丈丆且丐
+	internal static event Action<List`1<七丗丛丁丗与三不万>> 七丅上下七世丑丄丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -66,20 +66,20 @@ internal sealed class PreviewOfferPackController : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<List`1<OfferItem>> 专专丞与世一专丗且
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	internal event Action 丝世丑丝不丝且一丏
+	internal event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
 		[CompilerGenerated]
 		internal remove { } //Length: 158
+	}
+
+	internal static event Action<List`1<OfferItem>> 丟丛丗丒丄丐丆丈丝
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
 	}
 
 	public PreviewOfferPackController() { }
@@ -92,39 +92,39 @@ internal sealed class PreviewOfferPackController : PGBehaviour
 
 	public void U_Hide() { }
 
-	[IteratorStateMachine(typeof(丈丙丈且丄丛且不丌))]
-	private IEnumerator 丁丐丛丐丆七丛丅上() { }
+	private List<String> 丁东丆且丏专丑业丄(List<OfferItem> 丘丞东丐丛丂下不丕) { }
+
+	private List<String> 丁东丆且丏专丑业丄(List<七丗丛丁丗与三不万> 丑丐下丒丅丄丈丁丞) { }
+
+	internal void 七一丕丟丒下丗东且(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
+
+	internal void 七一丕丟丒下丗东且(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下) { }
 
 	[CompilerGenerated]
-	internal static void 七三丏丂丈丄丂丁七(Action<List`1<OfferItem>> 丞丟丙丅下万丒丙七) { }
+	internal void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丅丆丑业丈上世丅世(Action<List`1<OfferItem>> 丞丟丙丅下万丒丙七) { }
+	internal void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丄与东丝专下丕三丗(bool 三丌丟上业业丄丆丟) { }
+
+	internal void 丆东业上上丅丙丈与() { }
 
 	[CompilerGenerated]
-	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 上七丟丞且丂丆七且() { }
-
-	private List<String> 下下丂上丑丕丙丑丙(List<上丕丂业丈丐七丆上> 上下东下丟丑下专丙) { }
-
-	private List<String> 下下丂上丑丕丙丑丙(List<OfferItem> 丒东丁丏东丛上丂七) { }
+	internal static void 丏世丏丛丑丘一丞与(Action<List`1<七丗丛丁丗与三不万>> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 下丕丗丁丅丏丆丒丒(Action<List`1<上丕丂业丈丐七丆上>> 丞丟丙丅下万丒丙七) { }
+	internal static void 丒世丙丁丆丆三丝丂(Action<List`1<七丗丛丁丗与三不万>> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 不专丏下丟丈三业丛(Action<List`1<上丕丂业丈丐七丆上>> 丞丟丙丅下万丒丙七) { }
-
-	internal void 不且下业丂丒丕万丝() { }
-
-	internal void 丐丁不专东丕丛丆丗(bool 丕丟丝专丕且专业丟) { }
-
-	internal void 丘丗丑业丗与一丕丐(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
-
-	internal void 丘丗丑业丗与一丕丐(丈丌不丟丟万丌上世 丌丈上丈不丛丁丕一) { }
+	internal static void 丗丄与丈不丐丛万丁(Action<List`1<OfferItem>> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丗专丙上下丅丘不东(Action<List`1<OfferItem>> 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(一丌丒丂一丘一丐专))]
+	private IEnumerator 世丆且丄丅丅丒丐丞() { }
+
+	internal void 业与专丄丁丆万丙下() { }
 
 }

@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"NewGameTaskView"sv, "field"sv, "enableIfCanGiveReward"sv, "private List<GameObject> enableIfCanGiveReward; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"NewGameTaskView"sv, "field"sv, "devUI"sv, "private List<GameObject> devUI; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"NewGameTaskView"sv, "field"sv, "button_GetReward"sv, "private GameObject button_GetReward; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
-    {"NewGameTaskView"sv, "field"sv, "丒丙丁世丈一不世专"sv, "private 丄丌丈丄丘与业丕丄 丒丙丁世丈一不世专; //Field offset: 0x88"sv, ""sv, 19, 136},
+    {"NewGameTaskView"sv, "field"sv, "三且万丝万丐上丘丞"sv, "private 万丏不世丌三三丐且 三且万丝万丐上丘丞; //Field offset: 0x88"sv, ""sv, 19, 136},
     {"NewGameTaskView"sv, "method"sv, "NewGameTaskView"sv, "public NewGameTaskView() { }"sv, ""sv, 21, -1},
     {"NewGameTaskView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 23, -1},
     {"NewGameTaskView"sv, "method"sv, "U_DevComplete"sv, "public void U_DevComplete() { }"sv, ""sv, 25, -1},
     {"NewGameTaskView"sv, "method"sv, "U_DevIncrement"sv, "public void U_DevIncrement() { }"sv, ""sv, 27, -1},
     {"NewGameTaskView"sv, "method"sv, "U_GiveReward"sv, "public void U_GiveReward() { }"sv, ""sv, 29, -1},
-    {"NewGameTaskView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 31, -1},
-    {"NewGameTaskView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐) { }"sv, ""sv, 33, -1},
+    {"NewGameTaskView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 31, -1},
+    {"NewGameTaskView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(万丏不世丌三三丐且 丗三丞丑丐业与丄丐) { }"sv, ""sv, 33, -1},
 }};
 }

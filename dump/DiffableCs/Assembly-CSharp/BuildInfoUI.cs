@@ -3,7 +3,7 @@
 internal sealed class BuildInfoUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丁丝万丟下三世专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丌丐丏丘丟丝与丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class BuildInfoUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丁丝万丟下三世专(int <>1__state) { }
+		public 万丌丐丏丘丟丝与丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class BuildInfoUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 世与业丏专丄三且东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌万万丑丝丘丂丁丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class BuildInfoUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世与业丏专丄三且东(int <>1__state) { }
+		public 丌万万丑丝丘丂丁丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -103,32 +103,32 @@ internal sealed class BuildInfoUI : PGBehaviour
 
 	private void Start() { }
 
-	private void 丂丄丁丛丛丈丄丆丑(PlaceableItemSettings 世业丝不丝三丄且下) { }
+	[IteratorStateMachine(typeof(万丌丐丏丘丟丝与丂))]
+	private IEnumerator 七七业丄下丝丗丗七() { }
 
-	private void 丂丅丆专丂丁丌上丞() { }
+	private void 七上丒丂东丁丌丘丄() { }
 
-	private void 万丈万丝七世丄丐丑() { }
+	private void 七丌丝丌丑丈丂丛上(int 不丁丒一丛与丆丛丒, int 丈丄丂丈丝丏丞专丗) { }
 
-	private void 丑丐丐丕专万丘专东(PlaceableItemSettings 世业丝不丝三丄且下, ref string 丗丐丁丆丂三丆丈专) { }
+	private void 丈丒业丛丁丕丟丏丞() { }
 
-	private void 专丙专丈世且七丐不(int 丕丞三一东丟丞丝丅, int 三丘丙上丅丂丟丄三) { }
+	private void 上业业丒不世上世专(PlaceableItemSettings 业丟丂与丙丈七业不) { }
 
-	private void 且丑下丒一三丞丘不(PlaceableItemSettings 世业丝不丝三丄且下) { }
+	private void 上丝丈丒与万七业东() { }
 
-	private void 丕丈丁丙七一丟下一() { }
+	private int 丏万上丞丄上丁一且(List<PlaceableItemSettings> 且丌丑丐一丑丟丒且) { }
 
-	[IteratorStateMachine(typeof(世与业丏专丄三且东))]
-	private IEnumerator 丕下一丗丞与丒丗丄() { }
+	[IteratorStateMachine(typeof(丌万万丑丝丘丂丁丆))]
+	private IEnumerator 丐东与世专三专丆专() { }
 
-	private void 丙三三丙丁下七万七() { }
+	private void 丑丁一三东东丂丒三(PlaceableItemSettings 业丟丂与丙丈七业不) { }
 
-	private void 丙与一且东一丝下丈() { }
+	private void 丑且七丌下下三且丞(int 不丁丒一丛与丆丛丒, int 丈丄丂丈丝丏丞专丗) { }
 
-	[IteratorStateMachine(typeof(七丁丝万丟下三世专))]
-	private IEnumerator 丟丁丘下丕丕业丞丘() { }
+	private void 丒三丙业丄丂丁丗业() { }
 
-	private int 丟七七丅丑七东丘丘(List<PlaceableItemSettings> 丁且丏七丗不丟丏东) { }
+	private void 专丟万上丌七专丁丗(PlaceableItemSettings 业丟丂与丙丈七业不, ref string 丒下丒丆丑上丂东丅) { }
 
-	private void 丟丒丈丘丕且丝上丑(int 丕丞三一东丟丞丝丅, int 三丘丙上丅丂丟丄三) { }
+	private void 世上七丘丙丛世丐世() { }
 
 }

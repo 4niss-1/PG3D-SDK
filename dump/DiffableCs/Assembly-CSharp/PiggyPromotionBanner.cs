@@ -1,18 +1,18 @@
 //Type is in global namespace
 
-internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 丞且世东丟世万丒东
+internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒
 {
-	private static PiggyPromotionBanner 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	private const float 丟三丈丑丛丂下三丘; //Field offset: 0x0
+	private static PiggyPromotionBanner 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private const float 上七丘三丞与丑丕丂; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x8
+	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x10
-	private bool 丞一七丁丝丑丞丕七; //Field offset: 0x1B0
+	private static Action 东下七丑不一七一丞; //Field offset: 0x10
+	private bool 丟丂丅业且丘丝三丙; //Field offset: 0x1B0
 	[SerializeField]
 	private PiggyPromotionView _piggyPromotionView; //Field offset: 0x1B8
 
-	internal static event Action 丝世丑丝不丝且一丏
+	internal static event Action 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -20,7 +20,7 @@ internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 丞且�
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action 丞与丕丙上专不丗丗
+	internal static event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -28,12 +28,12 @@ internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 丞且�
 		internal remove { } //Length: 184
 	}
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		internal get { } //Length: 102
 	}
 
-	internal virtual bool 丏丑丕上上丟专七丕
+	internal virtual bool 丗且丙丄丒丆丏丑万
 	{
 		internal get { } //Length: 3
 	}
@@ -60,37 +60,37 @@ internal sealed class PiggyPromotionBanner : BannerWindowLobbyPurchase, 丞且�
 
 	public override void TurnOn() { }
 
-	[CompilerGenerated]
-	private void 丄万丗世一丅丆丛丑() { }
+	internal static bool 一丟丏与世七七丕专() { }
+
+	private 丑丏万东丈世丗下丑 丁且东丆丐丞丁丟东(StorePromotionConfig 一丝七丏下且丈专七) { }
+
+	internal static void 七一丗上丅丝丞丌丟() { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 丈七专丐丈丑上丗丈() { }
-
-	private 且丘丘且丄丝与下专 丈丘丘三丟丗三且丂(StorePromotionConfig 丗丒且丗且不业丏且) { }
-
-	private void 三万丕丅丅丌丏丌丛() { }
-
-	private void 下丙丙丐七七且丆丛() { }
+	private void 丆上丗丟东丆丒丒东() { }
 
 	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal virtual bool 丑丕丗丕丐七丕上丅() { }
+	internal static bool 不丆万与七世丝三丟() { }
 
-	internal static void 专丏世丘七丞上丑丛() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	internal static bool 且丕丕丈一下业下丅() { }
-
-	private void 世丐东丕业丒丝丁七() { }
+	private void 丐专三世上丟万与丈() { }
 
 	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 丞三专丆与丙丘丐丝() { }
+	[CompilerGenerated]
+	private void 业丝丆丅七丑丕且丕() { }
+
+	internal virtual bool 业丞丏且丏丄东丏与() { }
+
+	private void 丟丛丒丛丟万丌丒丅() { }
 
 }

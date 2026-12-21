@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/InfoWindow
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.InfoWindows.ReportSystem.Data"sv, "class"sv, "ExpirationDataValue"sv, "internal class ExpirationDataValue"sv, ""sv, 3, -1},
     {"PGCompany.InfoWindows.ReportSystem.Data.ExpirationDataValue"sv, "field"sv, "_expirationTimestamp"sv, "private readonly long _expirationTimestamp; //Field offset: 0x10"sv, "[JsonProperty(\"t\")] [SerializeField]"sv, 7, 16},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ExpirationDataValue"sv, "method"sv, "ExpirationDataValue"sv, "public ExpirationDataValue(long 丛丌七丞丁专下七丘) { }"sv, ""sv, 9, -1},
-    {"PGCompany.InfoWindows.ReportSystem.Data.ExpirationDataValue"sv, "method"sv, "丕丘丕一丆丆上丟三"sv, "public bool 丕丘丕一丆丆上丟三(long 与丈丁丈一丒下丆七) { }"sv, ""sv, 11, -1},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ExpirationDataValue"sv, "method"sv, "ExpirationDataValue"sv, "public ExpirationDataValue(long 丂业丏丂丄丐七丘丁) { }"sv, ""sv, 9, -1},
+    {"PGCompany.InfoWindows.ReportSystem.Data.ExpirationDataValue"sv, "method"sv, "丌丑七丞与丆丅不丘"sv, "public bool 丌丑七丞与丆丅不丘(long 丗丆丆丌丅丏与丗丝) { }"sv, ""sv, 11, -1},
 }};
 }

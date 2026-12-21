@@ -12,18 +12,18 @@ public class IRewardView : PGBehaviour
 	private UILabel descriptionLabel; //Field offset: 0x68
 	[SerializeField]
 	private UILabel countOrSecondsLabel; //Field offset: 0x70
-	private 不丏业且丗世丙不世 不万丆世丆丕丐世丘; //Field offset: 0x78
+	private 丞世丄丝三丅丂丂与 下下丟万丁与丟丛丟; //Field offset: 0x78
 
-	public 不丏业且丗世丙不世 下丘丕业且丅且下丏
+	public 丞世丄丝三丅丂丂与 下丁丑丗专东丁丄且
 	{
 		 get { } //Length: 5
 	}
 
 	public IRewardView() { }
 
-	public 不丏业且丗世丙不世 get_Reward() { }
+	public 丞世丄丝三丅丂丂与 get_Reward() { }
 
-	public void Setup(不丏业且丗世丙不世 与丟丒下上世丒丗上) { }
+	public void Setup(丞世丄丝三丅丂丂与 不丌丝东业丐不丞丅) { }
 
 	public void UpdateView() { }
 

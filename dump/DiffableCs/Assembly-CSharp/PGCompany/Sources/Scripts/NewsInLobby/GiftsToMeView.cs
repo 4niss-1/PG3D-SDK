@@ -1,26 +1,26 @@
 namespace PGCompany.Sources.Scripts.NewsInLobby;
 
-internal sealed class GiftsToMeView : PGBehaviour, 不业丐丌一不丛丏下, 世丟与不且一世三丕<上丆丅丛业世七丈丝>
+internal sealed class GiftsToMeView : PGBehaviour, 丂七与万世世丞丗丘, 与丒与丆丟丕下七与<丛业丏丐不业丅丕丑>
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不丅丏万万丘一丅丑, Object> <>9__26_0; //Field offset: 0x8
+		public static Func<丂专丏丙丝丈丈丗丈, Object> <>9__26_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal object 世丟下业丗万下丕丟(不丅丏万万丘一丅丑 x) { }
+		internal object 丅丁丅东丙丙东丗七(丂专丏丙丝丈丈丗丈 x) { }
 
 	}
 
-	private 上丆丅丛业世七丈丝 且不业与三丂丒世七; //Field offset: 0x50
-	private 丙丒丂世上一丁丙万 丏丈丆丘丁丒不丕万; //Field offset: 0x58
-	private 丕丈丕丘专七丌丒万 丌专万上丙七丄丛丕; //Field offset: 0x60
-	private 丄丌丅丕丞专丏丁丑 丟不世世且丟丑丟丏; //Field offset: 0x68
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x70
+	private 丛业丏丐不业丅丕丑 丐丂一七与丅丙与世; //Field offset: 0x50
+	private 丑丗丑丁丈万世丌丑 丒上丁且与丆三丞丙; //Field offset: 0x58
+	private 世万七丈丗丄丝专丏 万世三丙丑三丙丆丕; //Field offset: 0x60
+	private 丁七丆丙万世丞不专 丈万丝丄丘一业丐七; //Field offset: 0x68
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x70
 	[SerializeField]
 	private GameObject _scrollWithContentGO; //Field offset: 0x78
 	[SerializeField]
@@ -44,38 +44,38 @@ internal sealed class GiftsToMeView : PGBehaviour, 不业丐丌一不丛丏下, 
 
 	public override void ClosePlayerBlackList() { }
 
-	public override void DoGiftReject(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void DoGiftReject(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	public override void DoGiftUnpack(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void DoGiftUnpack(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	public override void DoPlayerBlackList(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void DoPlayerBlackList(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	public override void Initialize(上丆丅丛业世七丈丝 专七业丆下一业丂七, 丙丒丂世上一丁丙万 丘丘丂世丄万丛丏世) { }
+	public override void Initialize(丛业丏丐不业丅丕丑 一丗丂丗丅不丌三三, 丑丗丑丁丈万世丌丑 丕丌七丞下丙丞丅丐) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public override void OnUpdate(上丆丅丛业世七丈丝 丌丁丄丛丙丐丏且丈) { }
+	public override void OnUpdate(丛业丏丐不业丅丕丑 丙世丑丕万且丘丏业) { }
 
-	public override void SetShowGiftStrategy(丄丌丅丕丞专丏丁丑 丄丘丒丟三丈一丘一) { }
+	public override void SetShowGiftStrategy(丁七丆丙万世丞不专 与专丝下丙丝丁丑东) { }
 
-	public override void ShowGiftReject(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void ShowGiftReject(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	public override void ShowGiftUnpack(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void ShowGiftUnpack(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	public override void ShowPlayerBlackList(不丅丏万万丘一丅丑 丘丐不丘丑东丞下丑) { }
+	public override void ShowPlayerBlackList(丂专丏丙丝丈丈丗丈 丙丌丒丈丙丄且世丒) { }
 
-	internal void 七专丕丝丅下一丟丆() { }
+	private void 下东业东不丘上丄丆() { }
 
-	private void 丆万东丙丌丗下下七() { }
+	internal void 与东世三与丞丒三东() { }
 
-	internal void 下与下丆七与丅七丆() { }
+	private void 丐丙不业丅丒东丑丐() { }
 
-	private void 丌丏专丛一万与丒丝(List<不丅丏万万丘一丅丑> 丙丙与且丞万丆且丗) { }
+	internal void 丛丅东丞丌丒七丟三() { }
 
-	private void 专丝丁丌业丂下且丆() { }
+	private void 东丗丅丅下丐丆丙丌() { }
 
-	private void 丘丞丕丝丑不丟丕七() { }
+	private void 丟丑丒丘丗丟丘丝专(List<丂专丏丙丝丈丈丗丈> 丘与与世丅万上丏丂) { }
 
 }

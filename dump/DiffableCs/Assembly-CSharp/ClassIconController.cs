@@ -2,30 +2,30 @@
 
 internal sealed class ClassIconController : MonoBehaviour
 {
-	private static readonly Color 专丈业万业丌东丗丒; //Field offset: 0x0
-	private static readonly Color 丗万世东丏丛万万丗; //Field offset: 0x10
-	private static readonly Color 七丙三丙丏上丐丈万; //Field offset: 0x20
-	private static readonly Color 丆三丆丏丗丏东下丙; //Field offset: 0x30
+	private static readonly Color 丈丌丒丛且下丏丐丅; //Field offset: 0x0
+	private static readonly Color 三下东一丈一丛丁万; //Field offset: 0x10
+	private static readonly Color 丑业一与三且丝丂丒; //Field offset: 0x20
+	private static readonly Color 七丌丈丞东丁上一与; //Field offset: 0x30
 	[SerializeField]
 	private Renderer _childRenderer; //Field offset: 0x20
-	private Renderer 丛上丒一丈不丁丞七; //Field offset: 0x28
-	private MaterialPropertyBlock 丁东东丅丄三丛世丞; //Field offset: 0x30
-	private float 专丌丟丈丝丑丁丛丒; //Field offset: 0x38
-	private bool 丙丈丘丄专丑丙东一; //Field offset: 0x3C
-	private 七不丒万业丟丂丐下 丛下丒丌一丒三丟万; //Field offset: 0x40
-	private bool 丐且丅丌七丕丙专丄; //Field offset: 0x44
-	private Material 业一东丞一不世下上; //Field offset: 0x48
-	private Material 丐上丛东丛不一丁七; //Field offset: 0x50
-	private Material 丞业丑业丛丝丗丛丛; //Field offset: 0x58
+	private Renderer 丕七三上上丌丄世一; //Field offset: 0x28
+	private MaterialPropertyBlock 丁一上丌丕一一一下; //Field offset: 0x30
+	private float 东丕丘专丈不七丏七; //Field offset: 0x38
+	private bool 丗业丞丒下专一丐七; //Field offset: 0x3C
+	private 丐丆万丙一丝丗且丌 丞丝丗丑万三丟丕不; //Field offset: 0x40
+	private bool 三丏不下丞丛上丐一; //Field offset: 0x44
+	private Material 丂丂丟七七丐丘七丑; //Field offset: 0x48
+	private Material 丅世下且丙下专下七; //Field offset: 0x50
+	private Material 不丅专丛万丄丛丑丈; //Field offset: 0x58
 	public Material classIconDefaultMaterial; //Field offset: 0x60
 	public Material classIconThroughWallMaterial; //Field offset: 0x68
 
-	private Material 与丏丕丗不且世丙丄
+	private Material 丂且专万丘丂万丙丐
 	{
 		private get { } //Length: 166
 	}
 
-	private Material 世专丗与万丟丅丑上
+	private Material 丈丕丑三丗丝丙丌丑
 	{
 		private get { } //Length: 166
 	}
@@ -36,14 +36,14 @@ internal sealed class ClassIconController : MonoBehaviour
 
 	private void Awake() { }
 
-	private Material 丂且丆且丑不七丐丆() { }
+	private Material 一丂丝丒丗丕丆与万() { }
 
-	private void 下七世与丌下丟丆世(Material 七世业丆丘丄三不丆) { }
+	private void 七且三丐丘丑丆与丁(Material 丑丁三丞三丝丝丂丕) { }
 
-	internal void 下丌丝与万丙七丁丝(专丑万上丌东上不专 丞丟丙丅下万丒丙七) { }
+	private Material 丅丙丒不丙不一丏东() { }
 
-	private Material 不万丄丟丄丞丗丑丏() { }
+	internal void 与万丛丝下丑业丑丌(丏丞一上丄丞且丙丂 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丙丅丂丈丒丘丕业丙(七不丒万业丟丂丐下 丏丙丝不与丐丒丒丂, bool 丕万丑丙丞丒丑世丗) { }
+	internal void 丒丞丒一丌世丐丛丂(丐丆万丙一丝丗且丌 三丒丄上丆一上丂丛, bool 世丏丟丝万丁一世丑) { }
 
 }

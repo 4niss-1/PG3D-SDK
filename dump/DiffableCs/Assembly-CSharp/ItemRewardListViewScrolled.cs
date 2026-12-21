@@ -21,7 +21,7 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丕丞专不丄丘丄不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂下业上丒与丟七专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +30,7 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 		private int <currentLinesCount>5__3; //Field offset: 0x2C
 		private int <currentInLineCount>5__4; //Field offset: 0x30
 		private int <itemsLeft>5__5; //Field offset: 0x34
-		private IEnumerator<不丟丄三丞丑丛丏丘> <>7__wrap5; //Field offset: 0x38
+		private IEnumerator<丈丛业一业与丅丘三> <>7__wrap5; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -45,7 +45,7 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丕丞专不丄丘丄不(int <>1__state) { }
+		public 丂下业上丒与丟七专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,14 +61,14 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丗丄不丗丌丝丏丄丒; //Field offset: 0x50
+	private Action 丗丌三丄丝东丗下丛; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<不丟丄三丞丑丛丏丘> 业丗丂东下世丝三丒; //Field offset: 0x58
+	private Action<丈丛业一业与丅丘三> 世世与丙丆且不七丌; //Field offset: 0x58
 	[SerializeField]
 	private float defaultScrollPosition; //Field offset: 0x60
 	[SerializeField]
@@ -88,15 +88,15 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 	private GameObject countHolder; //Field offset: 0x98
 	[SerializeField]
 	private UILabel countLabel; //Field offset: 0xA0
-	private MiniPoolMonoBehaviour 东丞丛且丈丈丆丅七; //Field offset: 0xA8
-	private UIGrid 上丐丄丞丏七且丂丈; //Field offset: 0xB0
-	private IEnumerable<不丟丄三丞丑丛丏丘> 丈七七丏丑三丌万丄; //Field offset: 0xB8
-	private List<ItemRewardView> 丗丕一丘丏丙丕丛一; //Field offset: 0xC0
-	private Coroutine 丆东丐七一丄不七丏; //Field offset: 0xC8
+	private MiniPoolMonoBehaviour 丝七丐丟丟丏下不丁; //Field offset: 0xA8
+	private UIGrid 丏下丕丙丗丐丘丕三; //Field offset: 0xB0
+	private IEnumerable<丈丛业一业与丅丘三> 万丅上东丁丄七专丞; //Field offset: 0xB8
+	private List<ItemRewardView> 下丂万业上世丂一丐; //Field offset: 0xC0
+	private Coroutine 丘与下丗丅丕丗丕丈; //Field offset: 0xC8
 	[SerializeField]
 	internal int linesCountToScroll; //Field offset: 0xD0
 
-	public event Action 丗丄不丗丌丝丏丄丒
+	public event Action 丗丌三丄丝东丗下丛
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -104,7 +104,7 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action<不丟丄三丞丑丛丏丘> 业丗丂东下世丝三丒
+	public event Action<丈丛业一业与丅丘三> 世世与丙丆且不七丌
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -115,32 +115,32 @@ internal sealed class ItemRewardListViewScrolled : PGBehaviour
 	public ItemRewardListViewScrolled() { }
 
 	[CompilerGenerated]
-	public void add_onAddReward(Action<不丟丄三丞丑丛丏丘> 丞丟丙丅下万丒丙七) { }
+	public void add_onAddReward(Action<丈丛业一业与丅丘三> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void add_onFillList(Action 丞丟丙丅下万丒丙七) { }
+	public void add_onFillList(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void remove_onAddReward(Action<不丟丄三丞丑丛丏丘> 丞丟丙丅下万丒丙七) { }
+	public void remove_onAddReward(Action<丈丛业一业与丅丘三> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void remove_onFillList(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_onFillList(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void SetParent(ItemRewardView 且丈丅丕丐上丅丟万) { }
+	private void SetParent(ItemRewardView 丞丞丌丆丘丘七丑三) { }
 
-	private void 丈东与丟与丛丞上世(int 上一丄丑丑且丞万丂) { }
+	[IteratorStateMachine(typeof(丂下业上丒与丟七专))]
+	private IEnumerator 丁丝专世七丝专丟丆() { }
 
-	internal void 上与丒丐丛下与丄丐() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	[IteratorStateMachine(typeof(丂丕丞专不丄丘丄不))]
-	private IEnumerator 丌丟丏下丗丒丟丝下() { }
+	internal void 丏万上世且丒丝丂且() { }
 
-	internal void 世丅专与且万丌丗七(不丟丄三丞丑丛丏丘 万丙且丕丑丛丕下下) { }
+	private void 丐丕丏丆丄不世丆业(int 丟丅业丈丄不丁且三) { }
 
-	internal void 世丅专与且万丌丗七(IEnumerable<不丟丄三丞丑丛丏丘> 丈七七丏丑三丌万丄) { }
+	private void 世丙丂丆丕丙丕且丑(int 世丟下丝万丆丂且与) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	internal void 丘丅业丅不丑丟丗丟(丈丛业一业与丅丘三 丂丛且丒且丈上不东) { }
 
-	private void 丞丄丙东世丐且丞丘(int 丗丟世下不不丂丄丁) { }
+	internal void 丘丅业丅不丑丟丗丟(IEnumerable<丈丛业一业与丅丘三> 万丅上东丁丄七专丞) { }
 
 }

@@ -17,7 +17,7 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment"sv, "field"sv, "_error"sv, "private CacheSegment<TTypeResolver, String> _error; //Field offset: 0x0"sv, ""sv, 10, 0},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment"sv, "property"sv, "error"sv, "public virtual string error"sv, ""sv, 12, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment.error"sv, "accessor"sv, "get"sv, "get { } //Length: 24"sv, ""sv, 14, -1},
-    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment.error"sv, "accessor"sv, "set"sv, "set { } //Length: 82"sv, ""sv, 15, -1},
+    {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment.error"sv, "accessor"sv, "set"sv, "set { } //Length: 24"sv, ""sv, 15, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment"sv, "method"sv, "ChangeGameObjectResObjectSegment`1"sv, "private static ChangeGameObjectResObjectSegment`1() { }"sv, ""sv, 18, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment"sv, "method"sv, "ChangeGameObjectResObjectSegment`1"sv, "public ChangeGameObjectResObjectSegment`1(DirtyTracker dirtyTracker, ArraySegment<Byte> originalBytes) { }"sv, ""sv, 20, -1},
     {"ZeroFormatter.DynamicObjectSegments.UsingTheirs.RemoteInspector.ChangeGameObjectResObjectSegment"sv, "method"sv, "CanDirectCopy"sv, "public override bool CanDirectCopy() { }"sv, ""sv, 22, -1},

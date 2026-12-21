@@ -9,6 +9,6 @@ public class EnergyLevelUI : PGBehaviour
 
 	public EnergyLevelUI() { }
 
-	internal void 世丅专与且万丌丗七(int 上一丞七丄与一丁且, int 三丘丙上丅丂丟丄三) { }
+	internal void 丘丅业丅不丑丟丗丟(int 丌丒丆一丛丑丒万丏, int 丈丄丂丈丝丏丞专丗) { }
 
 }

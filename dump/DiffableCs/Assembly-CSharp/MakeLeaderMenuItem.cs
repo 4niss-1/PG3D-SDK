@@ -3,20 +3,20 @@
 public class MakeLeaderMenuItem : ContextMenuItemBase
 {
 	[CompilerGenerated]
-	private sealed class 下丌丒三丗万万丈丅
+	private sealed class 丈丈丏丐丗且丟丕丗
 	{
 		public ClanMemberContextMenu memberContextMenu; //Field offset: 0x10
 		public MakeLeaderMenuItem <>4__this; //Field offset: 0x18
 
-		public 下丌丒三丗万万丈丅() { }
+		public 丈丈丏丐丗且丟丕丗() { }
 
-		internal void 丂下且下丛丒丅专丄() { }
+		internal void 丌七丞世丈与东丈与() { }
 
-		internal void 三丒下三丕丗丏丁丒() { }
+		internal void 东丏专丆丘东一与丁() { }
 
 	}
 
-	private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28
+	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28
 
 	public MakeLeaderMenuItem() { }
 
@@ -30,10 +30,10 @@ public class MakeLeaderMenuItem : ContextMenuItemBase
 
 	public virtual void UpdateSelf() { }
 
-	private void 丏丆丒丘三丑丙不丑(且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }
+	private void 丐丏丒一丅东东一世(int 世七丟丄丟丈丕丏丝, 丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }
 
-	private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }
+	private void 丘丘丑丐丗丏丆丁丗(丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }
 
-	private void 丝三业丟丛丘丏丗七(int 丙丟丆丕丅丐丛七丈, 且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }
+	private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }
 
 }

@@ -2,13 +2,13 @@ namespace NJG;
 
 public abstract class UIMiniMapBase : UIMapBase
 {
-	internal enum 丞丑且丞丝丘专上丞 : int
+	internal enum 万丐万丁丞丌丕世且 : int
 	{
 		ZoomIn = 0,
 		ZoomOut = 1,
 	}
 
-	private static UIMiniMapBase 丕丘丅且丙一万丞东; //Field offset: 0x0
+	private static UIMiniMapBase 丘丒丌丒专万丒不七; //Field offset: 0x0
 	public static UIMiniMapBase inst; //Field offset: 0x8
 	public static Action<Vector3> onMapClick; //Field offset: 0x10
 	public Vector3 targetAngle; //Field offset: 0x338
@@ -16,56 +16,56 @@ public abstract class UIMiniMapBase : UIMapBase
 	public GameObject northIcon; //Field offset: 0x348
 	public KeyCode mapKey; //Field offset: 0x350
 	public int overlayBorderOffset; //Field offset: 0x354
-	private bool 丒下三丁丟上丏丅专; //Field offset: 0x358
-	private GameObject 万丘丄丛丘丅七丟丗; //Field offset: 0x360
-	protected Vector2 丝丂丗丘丆丂丈丏下; //Field offset: 0x368
-	protected Transform 三丐丅丈丝不丂丗七; //Field offset: 0x370
-	protected List<NJGMapItem> 丙丟丆七丝三丅丂丘; //Field offset: 0x378
-	protected List<NJGMapItem> 东且丅丞丙三上丈丞; //Field offset: 0x380
-	protected List<UIMapArrow> 且一丒不丘七三上丄; //Field offset: 0x388
-	protected List<UIMapArrow> 丅丈丄丛且与丂三丆; //Field offset: 0x390
-	private NJGMapItem 万下丏丄丙一丅丂三; //Field offset: 0x398
-	protected int 丟丆专丞业丗丗丙丅; //Field offset: 0x3A0
-	private 丄丗丕一丘丟丌丝专 丌丐七丟三与丁丗丄; //Field offset: 0x3A4
-	private Vector2 丟丘丞七丑丑丟丅丘; //Field offset: 0x3A8
-	protected Vector3 丆丆丂业丛专丝且丏; //Field offset: 0x3B0
-	protected Vector3 丂丟丗丄不丝万丛丝; //Field offset: 0x3BC
-	protected Vector3 丁丛丁不丝万丘丙与; //Field offset: 0x3C8
-	protected Vector3 万丆不三专丅丝丈丘; //Field offset: 0x3D4
-	private float 世丞且丕与丝万业丞; //Field offset: 0x3E0
-	private Vector3 丟丟丗不三七丗三丏; //Field offset: 0x3E4
-	private float 世与丟丈下且丒与丅; //Field offset: 0x3F0
-	private Vector2 丂丐丗七丗丁专丂一; //Field offset: 0x3F4
-	private float 丛丅丙丛上丌丕丌丐; //Field offset: 0x3FC
-	private float 丗世丌下世上丟业丝; //Field offset: 0x400
-	private float 丗丂丆下专丞上丒丙; //Field offset: 0x404
+	private bool 丒三丒七丟丏丅世下; //Field offset: 0x358
+	private GameObject 万业下专丐不东丏业; //Field offset: 0x360
+	protected Vector2 丑一上万专丝丄与丏; //Field offset: 0x368
+	protected Transform 丁丕东丄丄业三丆与; //Field offset: 0x370
+	protected List<NJGMapItem> 丗上丞丝专一业丏丑; //Field offset: 0x378
+	protected List<NJGMapItem> 丐与上三丐丌丒丕东; //Field offset: 0x380
+	protected List<UIMapArrow> 丐上丒下万东万专丑; //Field offset: 0x388
+	protected List<UIMapArrow> 丙丑丛三丈丌丌丒丅; //Field offset: 0x390
+	private NJGMapItem 与丁丕东丞丅丆且世; //Field offset: 0x398
+	protected int 丄业且丟业东丛丈不; //Field offset: 0x3A0
+	private 丗与丙丏且丌丛丛丅 丁丝丌丌丞丘一丞专; //Field offset: 0x3A4
+	private Vector2 下丆丛丁上丆一丛上; //Field offset: 0x3A8
+	protected Vector3 万且业丝丐丏丑丘东; //Field offset: 0x3B0
+	protected Vector3 与万万上丆丗丏丘丑; //Field offset: 0x3BC
+	protected Vector3 且东丝下上上丅一专; //Field offset: 0x3C8
+	protected Vector3 丗丄丙不丁丏专且丑; //Field offset: 0x3D4
+	private float 丙丂丒丛丅三且丙专; //Field offset: 0x3E0
+	private Vector3 东丘与世三丆业丑丗; //Field offset: 0x3E4
+	private float 上东丛业丏丛专丂丏; //Field offset: 0x3F0
+	private Vector2 业丟丒专丑丞丕丞丑; //Field offset: 0x3F4
+	private float 不万专丅丆丂业丒丅; //Field offset: 0x3FC
+	private float 下万丕丂与丈不丅与; //Field offset: 0x400
+	private float 业丝丞且丆丅丆一丗; //Field offset: 0x404
 
-	public Transform 丐三丘丙丕丑下与丞
+	public Transform 丅丘丟一不东上丝万
 	{
 		 get { } //Length: 563
 	}
 
-	protected virtual Vector3 业丂业不万与丞三丛
-	{
-		 get { } //Length: 75
-	}
-
-	public static bool 丝丆下丆丑丘且下丟
+	public static bool 丈一丝七世丈丝丈丙
 	{
 		 get { } //Length: 102
+	}
+
+	protected virtual Vector3 三下三丏丘丒东丆世
+	{
+		 get { } //Length: 75
 	}
 
 	protected UIMiniMapBase() { }
 
 	protected virtual void Awake() { }
 
-	public override void DeleteArrow(UIMapArrow 丌三丅丗丄丒且丁丆) { }
+	public override void DeleteArrow(UIMapArrow 专丅丑且丟东世丙丟) { }
 
 	public Transform get_arrowRoot() { }
 
 	public static bool get_initialized() { }
 
-	public bool IsExactVisible(Vector3 上丁丄东专丅丂丏下) { }
+	public bool IsExactVisible(Vector3 七万丁丞丒丒丘丛万) { }
 
 	protected virtual void OnDestroy() { }
 
@@ -75,30 +75,30 @@ public abstract class UIMiniMapBase : UIMapBase
 
 	public override void UpdateAlignment() { }
 
-	private Vector3 一一丆丄丆丞与东丒(float 丛丟丆丅丆丞丟丗丁, float 世下业丈东丟万丝丂, float 不丏专丌世且丅且东, float 下丗丑丟丗丕且业万) { }
+	protected virtual void 丁丕不与丕一丅上丒(NJGMapItem 丂丛且丒且丈上不东) { }
 
-	protected virtual void 一丈丕丆丂世丛丆丌() { }
+	protected void 丄三一东万丞世丕世() { }
 
-	protected virtual Vector3 丂丐丝一三丞与万东() { }
+	protected virtual void 丌丆丛丗业丐七丄丌() { }
 
-	protected virtual void 丌丌丂丁丒丛丂七丗(UIMapIconBase 且三丛丘一丄业丟丒) { }
+	protected virtual Vector3 不七丘丆下丕与丅丒() { }
 
-	protected virtual void 丌丑丒丑丗丗万丘丏() { }
+	protected virtual Transform 丒丆丝丁与丙丟丗丙() { }
 
-	private bool 丐专丌丑丌丌丁丐丅(Vector3 上丁丄东专丅丂丏下, Vector3 专丈且七世丐不三丕, Vector3 丂业上丁七丆丐七且, Vector3 不丆上东丆东丘丆丒) { }
+	protected bool 丗世丑丛下丁丑丐丌(Vector3 七万丁丞丒丒丘丛万) { }
 
-	protected void 专不且下丘上专上丘() { }
+	private bool 且丟丂丙世丘丑丆与(Vector3 七万丁丞丒丒丘丛万, Vector3 丒丄丈丌丘七丐丈丙, Vector3 丈不丝下丈与业丏丒, Vector3 丏丝业丗东下丁且七) { }
 
-	protected virtual Transform 世丗专丙丄一一丒丁() { }
+	protected override UIMapArrow 丙丆丏丂丕丗一丒丌(object 丅丗专丏丟丗丝丘丑) { }
 
-	protected override UIMapArrow 丙丕丗东丏东丅万不(object 丈业丑丏丟丝丞世丕) { }
+	private Vector3 丛丛业丗丆丅丑上丘(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, float 世且丕且专丐一丕丑, float 与丕一下丏丙一丆东) { }
 
-	protected virtual void 东丐且与丙丕一丝下(Vector2 丐丆丟专不专丙丙业) { }
+	protected virtual void 东丗一丑丒丘丟丞丌() { }
 
-	protected virtual void 丝且丝丟丌丄万丏丈(NJGMapItem 万丙且丕丑丛丕下下) { }
+	protected virtual void 丞丟丑一丂丂丌七丅(UIMapIconBase 丏上丒丑丈且丛东丘) { }
 
-	protected void 丞丈丂上丅丄丑专丘(UIMapIconBase 且三丛丘一丄业丟丒, NJGMapItem 万丙且丕丑丛丕下下, Vector3 七丏丞世不东且丛丄) { }
+	protected virtual void 丟不下丅丛丙丘丝丘(Vector2 下丈丂专丑丅与丑丁) { }
 
-	protected bool 丞丑不丂丝丟丒东七(Vector3 上丁丄东专丅丂丏下) { }
+	protected void 丟丕一世上业三丆下(UIMapIconBase 丏上丒丑丈且丛东丘, NJGMapItem 丂丛且丒且丈上不东, Vector3 业丅丌丑一丞丌丗丞) { }
 
 }

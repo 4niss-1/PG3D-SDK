@@ -9,8 +9,8 @@ internal sealed class TemplateEventDisableIfNoBoosterAndCompleted : TemplateEven
 
 	protected virtual void OnEnable() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 丛丒丄丏丁世丌丝丒(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	private void 丟专丒丄丌与丕丛下(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
 }

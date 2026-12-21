@@ -8,14 +8,14 @@ internal sealed class GameEventEndingBanner : SimpleBunner
 	private UILabel text; //Field offset: 0x68
 	[SerializeField]
 	private UILabel description; //Field offset: 0x70
-	private 丝丒七不丟丄丕下丄 一丂丆上七专丂三下; //Field offset: 0x78
+	private 业丕丆三丁丏丒且丒 丗丅丟世上丐丂上丝; //Field offset: 0x78
 
 	public GameEventEndingBanner() { }
 
 	public virtual void Hide() { }
 
-	internal void 世丅专与且万丌丗七(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	private void 专丐上丙下世丄丆丒() { }
 
-	private void 丘丈丟丒世业下丏丙() { }
+	internal void 丘丅业丅不丑丟丗丟(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
 }

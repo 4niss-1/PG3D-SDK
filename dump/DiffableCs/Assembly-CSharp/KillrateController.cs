@@ -2,15 +2,15 @@
 
 internal sealed class KillrateController : Singleton<KillrateController>
 {
-	internal KillRateObject 丈丁丂丕万丆丅丆万; //Field offset: 0x20
-	internal int 与丟丟丕丕丘丒丈丘; //Field offset: 0x28
+	internal KillRateObject 专丒丂丌一丆丌丂丞; //Field offset: 0x20
+	internal int 丌丏三业丑三业丞丟; //Field offset: 0x28
 
-	internal KillRateObject 丅万且丏丁丗丞业专
+	internal KillRateObject 丅丆东丐丅丒下三世
 	{
 		internal get { } //Length: 88
 	}
 
-	internal KillRateObject 丞丏丗世一业世世丄
+	internal KillRateObject 丒东丗丕一丕丂一丝
 	{
 		internal get { } //Length: 88
 	}
@@ -21,24 +21,24 @@ internal sealed class KillrateController : Singleton<KillrateController>
 
 	private void OnEnable() { }
 
-	private void 丄丄丙丛丐且下丒丘(object 丑丝东不且丂七且丞, 丙三丘丛丄丛一丗七 丝一丒丙丕丄一丙丙) { }
+	private void 丅丁丑丙一丝丒业丌(object 丈丌与东不丁丌丏东, 丕丐丅丕世丏丙七丂 世与丄不丕上世丄丆) { }
 
-	private bool 丄丛业丂七丌与丌且(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, bool 一一丆世东丟下丏丂 = false) { }
+	private void 丅丂丐丄一丆丐丂丝(object 丈丌与东不丁丌丏东, 丌丗丘丒丒丗丌七丛 世与丄不丕上世丄丆) { }
 
-	internal KillRateObject 丈东下丒不万丏丗丕() { }
+	private void 丆与上丏丝丁万不丕(object 丈丌与东不丁丌丏东, 丌丗丘丒丒丗丌七丛 世与丄不丕上世丄丆) { }
 
-	internal void 上上与丛专丏丒丆业() { }
+	internal KillRateObject 万丞丂丅丅丏丝业丑() { }
 
-	internal int 上丛丙上丗且上上与(int 下丛丈丛东丟丑丄业) { }
+	internal decimal 丑丞三丂丅三世丟业(int 丟丈不丁且丏丅世丕) { }
 
-	private void 丌丂丁丂丗丂七丌丙(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
+	internal void 丒丙丝上世丟丙丏丑() { }
 
-	private void 且丅丛丑丛业一上丏(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
+	internal KillRateObject 专丈丛丈三东一丛丁() { }
 
-	internal decimal 且丗丑丝专万丏且世(int 下丛丈丛东丟丑丄业) { }
+	private void 世万丟万与丑上丞丅(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丘且丝丅丁丒且丒丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal int 丙丆丟丂丙七上丗世(int 丟丈不丁且丏丅世丕) { }
 
-	internal KillRateObject 丟丌不丄且丈下万东() { }
+	private bool 业丝丄丞不丞不丟丟(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, bool 丟丘丕世不且一丌丄 = false) { }
 
 }

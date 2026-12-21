@@ -5,7 +5,7 @@ public class ClanCurrencyUpdater : CurrencyUpdater
 	[SerializeField]
 	private UITexture _currencyTexture; //Field offset: 0x80
 
-	protected virtual string 东三丕业丈丂业丗丄
+	protected virtual string 丆丒不丘丞丌且丂丞
 	{
 		 get { } //Length: 44
 	}
@@ -14,8 +14,8 @@ public class ClanCurrencyUpdater : CurrencyUpdater
 
 	private void Start() { }
 
-	protected virtual int 不下东丒丟东专丗丅() { }
+	protected virtual string 不丆丕丈且丛丟万东() { }
 
-	protected virtual string 业丕丞丛七下三丂丐() { }
+	protected virtual int 丝上一丞不丆丌世万() { }
 
 }

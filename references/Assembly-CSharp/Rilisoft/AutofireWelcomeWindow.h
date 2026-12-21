@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.AutofireWelcomeWindow.<>c"sv, "field"sv, "<>9__8_0"sv, "public static Action <>9__8_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Rilisoft.AutofireWelcomeWindow.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"Rilisoft.AutofireWelcomeWindow.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.AutofireWelcomeWindow.<>c"sv, "method"sv, "丄上丈且丟丒丑丅丝"sv, "internal void 丄上丈且丟丒丑丅丝() { }"sv, ""sv, 15, -1},
-    {"Rilisoft.AutofireWelcomeWindow"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0"sv, ""sv, 19, 416},
-    {"Rilisoft.AutofireWelcomeWindow"sv, "property"sv, "下丕七东七丞丒丑丌"sv, "internal static bool 下丕七东七丞丒丑丌"sv, ""sv, 21, -1},
-    {"Rilisoft.AutofireWelcomeWindow.下丕七东七丞丒丑丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 23, -1},
+    {"Rilisoft.AutofireWelcomeWindow.<>c"sv, "method"sv, "业丑万上丙丅东丐丞"sv, "internal void 业丑万上丙丅东丐丞() { }"sv, ""sv, 15, -1},
+    {"Rilisoft.AutofireWelcomeWindow"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0"sv, ""sv, 19, 416},
+    {"Rilisoft.AutofireWelcomeWindow"sv, "property"sv, "丝万且东三丆丕下丙"sv, "internal static bool 丝万且东三丆丕下丙"sv, ""sv, 21, -1},
+    {"Rilisoft.AutofireWelcomeWindow.丝万且东三丆丕下丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 23, -1},
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "AutofireWelcomeWindow"sv, "public AutofireWelcomeWindow() { }"sv, ""sv, 26, -1},
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "EnableAutofire"sv, "public void EnableAutofire() { }"sv, ""sv, 28, -1},
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "EnableTargetting"sv, "public void EnableTargetting() { }"sv, ""sv, 30, -1},
@@ -26,6 +26,6 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 36, -1},
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 38, -1},
     {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 40, -1},
-    {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "专丁且丆丑下业丏专"sv, "internal static bool 专丁且丆丑下业丏专() { }"sv, ""sv, 42, -1},
+    {"Rilisoft.AutofireWelcomeWindow"sv, "method"sv, "丄万丘上丑丟东丗三"sv, "internal static bool 丄万丘上丑丟东丗三() { }"sv, ""sv, 42, -1},
 }};
 }

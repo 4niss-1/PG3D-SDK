@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"GameModeView"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"GameModeView"sv, "field"sv, "icon"sv, "private UIBasicSprite icon; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"GameModeView"sv, "field"sv, "texture"sv, "private UIBasicSprite texture; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"GameModeView"sv, "field"sv, "丝丛丞丗丁丞丕与东"sv, "private 与丁东一丛丕不丄丞 丝丛丞丗丁丞丕与东; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"GameModeView"sv, "property"sv, "与丁东一丛丕不丄丞"sv, "internal 与丁东一丛丕不丄丞 与丁东一丛丕不丄丞"sv, ""sv, 13, -1},
-    {"GameModeView.与丁东一丛丕不丄丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 15, -1},
+    {"GameModeView"sv, "field"sv, "丗一丆丕丂丂丁丏丄"sv, "private 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"GameModeView"sv, "property"sv, "丅丐不丈丐下丒丝丈"sv, "internal 丅丐不丈丐下丒丝丈 丅丐不丈丐下丒丝丈"sv, ""sv, 13, -1},
+    {"GameModeView.丅丐不丈丐下丒丝丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 15, -1},
     {"GameModeView"sv, "method"sv, "GameModeView"sv, "public GameModeView() { }"sv, ""sv, 18, -1},
-    {"GameModeView"sv, "method"sv, "万丑丑丙丄三七与丅"sv, "internal 与丁东一丛丕不丄丞 万丑丑丙丄三七与丅() { }"sv, ""sv, 20, -1},
-    {"GameModeView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }"sv, ""sv, 22, -1},
+    {"GameModeView"sv, "method"sv, "且专丟丅下与不丈丁"sv, "internal 丅丐不丈丐下丒丝丈 且专丟丅下与不丈丁() { }"sv, ""sv, 20, -1},
+    {"GameModeView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }"sv, ""sv, 22, -1},
 }};
 }

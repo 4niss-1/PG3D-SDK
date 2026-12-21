@@ -16,7 +16,7 @@ internal sealed class GMHTournamentTrophyRoadProgressView : PGBehaviour
 	private List<UISprite> levelSprites; //Field offset: 0x78
 	[SerializeField]
 	private ItemListUI nextReward; //Field offset: 0x80
-	private bool 丗万丟世东丏七丗丟; //Field offset: 0x88
+	private bool 丆三下万丌丆丌丑丈; //Field offset: 0x88
 
 	public GMHTournamentTrophyRoadProgressView() { }
 
@@ -24,12 +24,12 @@ internal sealed class GMHTournamentTrophyRoadProgressView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂丑东一三丑丒丈不(丅一下三三三丈丄丝 丐丂丑丁且上一三丟) { }
+	internal void 丈丛丙丒三丝下丈丂(int 业万专不丝丂丑上丆, int 上丙丁丗丟与与丕且) { }
 
-	internal void 丌丈与丘专东一丛专(int 三业丁丟不丌丙丙丟, int 且丑七丂丕丝丟丕一) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丏丝且专丑下七丗丞(上下丏丁且丏且丆丅 丁不上丝丘东与世下, int 三业丁丟不丌丙丙丟, int 且丑七丂丕丝丟丕一, bool 下丄专丅上丂丑丄不) { }
+	private void 丗丌丌世万丟三丞七(业丄丄丝丄不丛与丙 丐丄不三世丈七丐上, int 业万专不丝丂丑上丆, int 上丙丁丗丟与与丕且, bool 与世丛丝丕丅丄七丑) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丟业七世丞丐丟丑专(与丌上万丆七丙且丂 丗丐一丕丏丌丕且丐) { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentOfferBuyLimit"sv, "method"sv, "SPViewComponentOfferBuyLimit"sv, "public SPViewComponentOfferBuyLimit() { }"sv, ""sv, 8, -1},
     {"SPViewComponentOfferBuyLimit"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"SPViewComponentOfferBuyLimit"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"SPViewComponentOfferBuyLimit"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 14, -1},
-    {"SPViewComponentOfferBuyLimit"sv, "method"sv, "下丈三丘不丕丆下三"sv, "private void 下丈三丘不丕丆下三(OfferModule 下三丄丐丁与业丝丐) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentOfferBuyLimit"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
+    {"SPViewComponentOfferBuyLimit"sv, "method"sv, "丂一丕且丌丞世世下"sv, "private void 丂一丕且丌丞世世下(OfferModule 丆东丟丁丅丏丞下丄) { }"sv, ""sv, 16, -1},
 }};
 }

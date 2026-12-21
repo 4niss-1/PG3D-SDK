@@ -8,6 +8,6 @@ public class ShowStatusWhenConnecting : MonoBehaviour
 
 	private void OnGUI() { }
 
-	private string 上上东丙丅世三丕丞() { }
+	private string 丟丄丗丕丞丅一丅丅() { }
 
 }

@@ -7,20 +7,25 @@
 namespace pg3d::sdk_reference::file_ae7da195c19140856da4 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GuiLocalizationApplyer.cs"sv;
-inline constexpr std::array<Declaration, 14> declarations{{
+inline constexpr std::array<Declaration, 19> declarations{{
     {""sv, "class"sv, "GuiLocalizationApplyer"sv, "public class GuiLocalizationApplyer : GuiApplyer"sv, ""sv, 3, -1},
     {"GuiLocalizationApplyer"sv, "field"sv, "ressiver"sv, "private UILabel ressiver; //Field offset: 0x30"sv, "[HideInInspector] [SerializeField]"sv, 7, 48},
     {"GuiLocalizationApplyer"sv, "field"sv, "lockKey"sv, "public string lockKey; //Field offset: 0x38"sv, ""sv, 8, 56},
-    {"GuiLocalizationApplyer"sv, "field"sv, "不丏一世七一丂丐丁"sv, "private string 不丏一世七一丂丐丁; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"GuiLocalizationApplyer"sv, "field"sv, "丑业丛不上与业业丈"sv, "private string 丑业丛不上与业业丈; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"GuiLocalizationApplyer"sv, "field"sv, "专丂世不业丞不丄三"sv, "private string 专丂世不业丞不丄三; //Field offset: 0x50"sv, ""sv, 11, 80},
-    {"GuiLocalizationApplyer"sv, "method"sv, "GuiLocalizationApplyer"sv, "public GuiLocalizationApplyer() { }"sv, ""sv, 13, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "丁一丟丁不丙丙七丗"sv, "protected virtual void 丁一丟丁不丙丙七丗() { }"sv, ""sv, 15, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "上丗丐不下丘世万丄"sv, "internal void 上丗丐不下丘世万丄() { }"sv, ""sv, 17, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "与与世丘丙万丟丄一"sv, "internal string 与与世丘丙万丟丄一() { }"sv, ""sv, 19, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "专上丐一丐三丗丑专"sv, "private void 专上丐一丐三丗丑专() { }"sv, ""sv, 21, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "且不不丙专上丆丁丈"sv, "internal void 且不不丙专上丆丁丈(string 丒下丏丅丝世丗丟丂) { }"sv, ""sv, 23, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }"sv, ""sv, 25, -1},
-    {"GuiLocalizationApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 27, -1},
+    {"GuiLocalizationApplyer"sv, "field"sv, "业丈一丛丏丏丞丐丂"sv, "private string 业丈一丛丏丏丞丐丂; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"GuiLocalizationApplyer"sv, "field"sv, "丅丈与且且丂与与不"sv, "private string 丅丈与且且丂与与不; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"GuiLocalizationApplyer"sv, "field"sv, "七丞且专丗丐万丏东"sv, "private bool 七丞且专丗丐万丏东; //Field offset: 0x50"sv, ""sv, 11, 80},
+    {"GuiLocalizationApplyer"sv, "field"sv, "丛丂丐丁东丑三丙业"sv, "private string 丛丂丐丁东丑三丙业; //Field offset: 0x58"sv, ""sv, 12, 88},
+    {"GuiLocalizationApplyer"sv, "field"sv, "东丏丑丆与且三丄业"sv, "private string 东丏丑丆与且三丄业; //Field offset: 0x60"sv, ""sv, 13, 96},
+    {"GuiLocalizationApplyer"sv, "field"sv, "丗丆丕丛丌上且丏丕"sv, "private string 丗丆丕丛丌上且丏丕; //Field offset: 0x68"sv, ""sv, 14, 104},
+    {"GuiLocalizationApplyer"sv, "method"sv, "GuiLocalizationApplyer"sv, "public GuiLocalizationApplyer() { }"sv, ""sv, 16, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 18, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "三丘一与丞丅丕丄丄"sv, "internal void 三丘一与丞丅丕丄丄(string 业丂丈丟一丛丑丂世) { }"sv, ""sv, 20, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "与下丙丆与且与丆东"sv, "internal string 与下丙丆与且与丆东() { }"sv, ""sv, 22, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丒丟万丙与丌丛丌且"sv, "private void 丒丟万丙与丌丛丌且() { }"sv, ""sv, 24, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "且七丗丄丆丆专丐丏"sv, "protected virtual void 且七丗丄丆丆专丐丏() { }"sv, ""sv, 26, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }"sv, ""sv, 28, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丞丘丏丟丁丘丝且丏"sv, "internal void 丞丘丏丟丁丘丝且丏() { }"sv, ""sv, 30, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丞丘丏丟丁丘丝且丏"sv, "internal void 丞丘丏丟丁丘丝且丏(丒丛丛丕世七丈丌丂 丅且下丛一丏世丗不) { }"sv, ""sv, 32, -1},
+    {"GuiLocalizationApplyer"sv, "method"sv, "丟丒上丌三丘丌丐丂"sv, "private void 丟丒上丌三丘丌丐丂() { }"sv, ""sv, 34, -1},
 }};
 }

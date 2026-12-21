@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GMHTournamentPodiumFog.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GMHTournamentPodiumFog"sv, "internal sealed class GMHTournamentPodiumFog : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GMHTournamentPodiumFog"sv, "field"sv, "不丁丛丙与丈丈丝丁"sv, "private bool 不丁丛丙与丈丈丝丁; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GMHTournamentPodiumFog"sv, "field"sv, "丆丘丂丕丕丂且丞丆"sv, "private bool 丆丘丂丕丕丂且丞丆; //Field offset: 0x21"sv, ""sv, 6, 33},
+    {"GMHTournamentPodiumFog"sv, "field"sv, "丛东东丒丛丈业丈七"sv, "private bool 丛东东丒丛丈业丈七; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GMHTournamentPodiumFog"sv, "field"sv, "万下丈万下丏七万丑"sv, "private bool 万下丈万下丏七万丑; //Field offset: 0x21"sv, ""sv, 6, 33},
     {"GMHTournamentPodiumFog"sv, "method"sv, "GMHTournamentPodiumFog"sv, "public GMHTournamentPodiumFog() { }"sv, ""sv, 8, -1},
     {"GMHTournamentPodiumFog"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"GMHTournamentPodiumFog"sv, "method"sv, "OnPostRender"sv, "private void OnPostRender() { }"sv, ""sv, 12, -1},
     {"GMHTournamentPodiumFog"sv, "method"sv, "OnPreRender"sv, "private void OnPreRender() { }"sv, ""sv, 14, -1},
-    {"GMHTournamentPodiumFog"sv, "method"sv, "丂丐丄丒丌丆丒与东"sv, "internal void 丂丐丄丒丌丆丒与东() { }"sv, ""sv, 16, -1},
-    {"GMHTournamentPodiumFog"sv, "method"sv, "丈专丏丞下上丗丆丞"sv, "internal static void 丈专丏丞下上丗丆丞(Camera 专丅丌专三且专世下) { }"sv, ""sv, 18, -1},
-    {"GMHTournamentPodiumFog"sv, "method"sv, "丝且丂丅丂丗丏七业"sv, "internal void 丝且丂丅丂丗丏七业() { }"sv, ""sv, 20, -1},
+    {"GMHTournamentPodiumFog"sv, "method"sv, "一丈世七下下丙丒丂"sv, "internal void 一丈世七下下丙丒丂() { }"sv, ""sv, 16, -1},
+    {"GMHTournamentPodiumFog"sv, "method"sv, "上业世下专丅丄丞丏"sv, "internal void 上业世下专丅丄丞丏() { }"sv, ""sv, 18, -1},
+    {"GMHTournamentPodiumFog"sv, "method"sv, "丕丁丞万上丙丒上三"sv, "internal static void 丕丁丞万上丙丒上三(Camera 三与丂丐丘丅不东不) { }"sv, ""sv, 20, -1},
 }};
 }

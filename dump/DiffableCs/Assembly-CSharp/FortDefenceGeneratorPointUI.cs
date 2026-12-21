@@ -6,7 +6,7 @@ internal sealed class FortDefenceGeneratorPointUI : PGBehaviour
 	private UISprite _backSprite; //Field offset: 0x50
 	[SerializeField]
 	private UILabel _numberGenerator; //Field offset: 0x58
-	private DamageableObject 丌且一丙七丞三业世; //Field offset: 0x60
+	private DamageableObject 丏丁丛丄东且丛上丒; //Field offset: 0x60
 	[SerializeField]
 	private GameObject _animationObject; //Field offset: 0x68
 	[SerializeField]
@@ -15,17 +15,17 @@ internal sealed class FortDefenceGeneratorPointUI : PGBehaviour
 	private Transform _cutter; //Field offset: 0x78
 	[SerializeField]
 	private TweenScale _tweenScale; //Field offset: 0x80
-	private string 丘丕东丟万丘七丅上; //Field offset: 0x88
-	private string 丝万丘且丄丄丅业不; //Field offset: 0x90
-	private Vector3 上丛丄丗三一丌三丄; //Field offset: 0x98
-	private bool 专不丆丘世下丘三丑; //Field offset: 0xA4
-	private float 丛丗丂丘丘且丟丑业; //Field offset: 0xA8
-	private float 丒丛丄丐丑丗丑三万; //Field offset: 0xAC
-	private float 丞与丛下丛丄丅一业; //Field offset: 0xB0
-	private float 丁业丐丄丄丈且丑丌; //Field offset: 0xB4
-	private bool 丁丄丕丆丅丑丁丄丐; //Field offset: 0xB8
+	private string 丟七一丕丑专丒上且; //Field offset: 0x88
+	private string 丒业丅不丟七专下丙; //Field offset: 0x90
+	private Vector3 业丐丏丟丘与丌上业; //Field offset: 0x98
+	private bool 三丝一万与一丘不丌; //Field offset: 0xA4
+	private float 丙丙不丐丕丐三丆丅; //Field offset: 0xA8
+	private float 丆万丏丈丈丛丄三丌; //Field offset: 0xAC
+	private float 丈丐丏丌丅专丒不丑; //Field offset: 0xB0
+	private float 七且丁丏丘下丙下丈; //Field offset: 0xB4
+	private bool 专东不七万丙一丒一; //Field offset: 0xB8
 
-	public UISprite 丁丑丟丟东丟下丛丗
+	public UISprite 上下丈丈丝七业丟丌
 	{
 		 get { } //Length: 5
 	}
@@ -36,20 +36,20 @@ internal sealed class FortDefenceGeneratorPointUI : PGBehaviour
 
 	private void Update() { }
 
-	private void 与丈三丙丙丛业丁七() { }
+	internal void 丄丛三一丒丅业丝一(bool 业且丂不丏丏下丟一) { }
 
-	private void 丐东丅七东一丕且丒() { }
+	internal void 万上丆丑丗丕丛不七(DamageableObject 丈丑丙业上丘丗七万) { }
 
-	internal DamageableObject 丘下丙世丂与丄丂业() { }
+	internal bool 万专丏不三上万丕不() { }
 
-	internal void 业丂丈七且世东下万(bool 丂不丕下丕丏一东丛) { }
+	private void 丌不丞一丛万丙丛丏() { }
 
-	internal bool 业丒东一丁与与世万() { }
+	private void 不一下下不丟丆丄丟() { }
 
-	private void 丛丂丆专业丐下且专() { }
+	private void 丗丞丅丐丈丞东丌丝() { }
 
-	private void 东业丆丈丗万丈一东() { }
+	private void 丙且丑且丅丒丟七丙() { }
 
-	internal void 丞万业丘业丒三丑丘(DamageableObject 丈丟丝丙上丒丙丅丏) { }
+	internal DamageableObject 丛万一上丝丂丐丈丕() { }
 
 }

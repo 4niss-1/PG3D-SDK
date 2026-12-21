@@ -3,15 +3,15 @@ namespace PGCompany;
 internal class PackagedItemView : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丘丐丐世丆业且丆业; //Field offset: 0x0
+	private static Action 七与丐七丂上万业万; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丕丑且东丁三业丏丟; //Field offset: 0x50
+	private Action 一丛与专丘丛下丈丟; //Field offset: 0x50
 	[SerializeField]
 	private ItemListUI rewardsListUi; //Field offset: 0x58
-	protected 下下业三七万丝丐上 不一丙丝上七丕一上; //Field offset: 0x60
-	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x68
+	protected 丛丛丘业下七与丛丏 丑丈丁丅丗丝世丅丆; //Field offset: 0x60
+	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x68
 
-	internal event Action 丕丑且东丁三业丏丟
+	internal event Action 一丛与专丘丛下丈丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -19,7 +19,7 @@ internal class PackagedItemView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static event Action 丘丐丐世丆业且丆业
+	internal static event Action 七与丐七丂上万业万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -27,7 +27,7 @@ internal class PackagedItemView : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal 下下业三七万丝丐上 东世丛丁丑三丂丄丄
+	internal 丛丛丘业下七与丛丏 丂七东丞东上丁丒丌
 	{
 		internal get { } //Length: 5
 	}
@@ -42,22 +42,22 @@ internal class PackagedItemView : PGBehaviour
 
 	public override void U_Open() { }
 
-	internal 下下业三七万丝丐上 丄三丒世一丕丛下丆() { }
+	internal 丛丛丘业下七与丛丏 丄丏七东与丏丆业专() { }
 
 	[CompilerGenerated]
-	internal void 下丗丈七丌丈世丌丈(Action 丞丟丙丅下万丒丙七) { }
+	internal void 下上丑丛东丘丕丆丘(Action 丒丂丐丘丂三丅丐丕) { }
+
+	protected override void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	internal static void 丌丑丌上丝丌丈七丝(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 专丟世且世丏丑丐丙(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 不万七丄丗丝下丏且(Action 丞丟丙丅下万丒丙七) { }
+	internal void 且丛万丁丂专万丂丏(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal override void 丘丅业丅不丑丟丗丟(丛丛丘业下七与丛丏 丕丈东丙丏丕上世丞) { }
 
 	[CompilerGenerated]
-	internal void 丐不丟七丙上世世下(Action 丞丟丙丅下万丒丙七) { }
-
-	protected override void 丒丁万丄与丕一专丆() { }
-
-	internal override void 世丅专与且万丌丗七(下下业三七万丝丐上 与丐且丁丟丂丗万东) { }
+	internal static void 丙东丘丈上丒丆万丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

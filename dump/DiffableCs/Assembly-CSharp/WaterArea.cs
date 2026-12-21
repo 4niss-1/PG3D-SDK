@@ -7,10 +7,10 @@ public class WaterArea : AreaBase
 
 	protected virtual void Awake() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
-	private bool 丛丏丗与与丗丛一丒(Collider 丙丁不下下丅东丄三) { }
+	private bool 丄与三丂万七万丄东(Collider 丑丙与与万不世丈三) { }
 
 }

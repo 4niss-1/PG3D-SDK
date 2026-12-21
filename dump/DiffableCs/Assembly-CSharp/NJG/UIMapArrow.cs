@@ -8,15 +8,15 @@ public class UIMapArrow : MonoBehaviour
 	public bool isValid; //Field offset: 0x30
 	[HideInInspector]
 	public UISprite sprite; //Field offset: 0x38
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x40
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x40
 
-	public NJGMapItem 万丙且丕丑丛丕下下
+	public NJGMapItem 丂丛且丒且丈上不东
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public Transform 上专七万丂丅丑七丙
+	public Transform 东丙七丁一丟丗世丑
 	{
 		 get { } //Length: 124
 	}
@@ -27,8 +27,8 @@ public class UIMapArrow : MonoBehaviour
 
 	public NJGMapItem get_item() { }
 
-	public void set_item(NJGMapItem 丞丟丙丅下万丒丙七) { }
+	public void set_item(NJGMapItem 丒丂丐丘丂三丅丐丕) { }
 
-	public void UpdatePosition(Vector2 丝万专七七丝东丗丁, Vector2 丟且丅丛丛上丏丌与, float 丙丐东万业丂东东丁, float 不丏专丌世且丅且东) { }
+	public void UpdatePosition(Vector2 三丛一丄且万且一丞, Vector2 东不丅上不三专且且, float 丑丗专上丙三丐东丙, float 世且丕且专丐一丕丑) { }
 
 }

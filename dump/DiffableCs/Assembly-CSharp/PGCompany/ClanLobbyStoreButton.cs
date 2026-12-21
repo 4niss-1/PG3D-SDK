@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class ClanLobbyStoreButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞丙一业丙丒丒世丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丂上丗丛丘丛七万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class ClanLobbyStoreButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丙一业丙丒丒世丐(int <>1__state) { }
+		public 三丂上丗丛丘丛七万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +49,7 @@ internal class ClanLobbyStoreButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丞丙一业丙丒丒世丐))]
-	private IEnumerator 丘丘丙与丗万三丅业() { }
+	[IteratorStateMachine(typeof(三丂上丗丛丘丛七万))]
+	private IEnumerator 丙丅丞丒东上丗丙七() { }
 
 }

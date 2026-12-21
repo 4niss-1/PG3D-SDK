@@ -3,7 +3,7 @@
 internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene_Tower
 {
 	[CompilerGenerated]
-	private sealed class 与专一丁丈丕丞丏东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛东七丙丙丂丗丑丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -29,7 +29,7 @@ internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene
 		}
 
 		[DebuggerHidden]
-		public 与专一丁丈丕丞丏东(int <>1__state) { }
+		public 丛东七丙丙丂丗丑丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -74,9 +74,9 @@ internal sealed class TurretControllerScene_BattleCannon : TurretControllerScene
 
 	public TurretControllerScene_BattleCannon() { }
 
-	[IteratorStateMachine(typeof(与专一丁丈丕丞丏东))]
-	private IEnumerator 丑丑世丌专与一丆专(Transform 丈丁上上且下丗丑世, Vector3 丕业丟且丘丐上丆一, Vector3 丙丛万下丘七丅丆丙, float 丑三上丞上万丁丅万, float 丈丏世丝丝丅丅丘与, float 且丘下丛丏三丟丘丛) { }
+	[IteratorStateMachine(typeof(丛东七丙丙丂丗丑丅))]
+	private IEnumerator 丌一下丟丒丁东东下(Transform 丄且七与与丙丂丒三, Vector3 东丂与丝上丕上且万, Vector3 丅丙丛丈丙丁丐丈一, float 东丒丟丒丙丌丙丁且, float 专丐丙丏下丏与丏下, float 丕丂丞丞丞丅丕丙丕) { }
 
-	protected virtual void 丝丁世丘世上七丙丑() { }
+	protected virtual void 丒三丘丆丛一东专丐() { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/MiniPoolGroup.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "MiniPoolGroup"sv, "internal sealed class MiniPoolGroup : PGBehaviour"sv, ""sv, 3, -1},
     {"MiniPoolGroup"sv, "field"sv, "addExampleToThePool"sv, "internal bool addExampleToThePool; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"MiniPoolGroup"sv, "field"sv, "丝东三丝下万丙业下"sv, "private Dictionary<String, MiniPoolMonoBehaviour> 丝东三丝下万丙业下; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"MiniPoolGroup"sv, "field"sv, "丂丅丆丝丗上丈不东"sv, "private Dictionary<String, MiniPoolMonoBehaviour> 丂丅丆丝丗上丈不东; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"MiniPoolGroup"sv, "method"sv, "MiniPoolGroup"sv, "public MiniPoolGroup() { }"sv, ""sv, 9, -1},
     {"MiniPoolGroup"sv, "method"sv, "ClearPools"sv, "public void ClearPools() { }"sv, ""sv, 11, -1},
-    {"MiniPoolGroup"sv, "method"sv, "Get"sv, "public T Get(string 丟丆丙丁丗上丄东丆) { }"sv, ""sv, 13, -1},
-    {"MiniPoolGroup"sv, "method"sv, "Return"sv, "public void Return(string 丟丆丙丁丗上丄东丆, MonoBehaviour 丕世上丌丆丌丑丆且) { }"sv, ""sv, 15, -1},
+    {"MiniPoolGroup"sv, "method"sv, "Get"sv, "public T Get(string 与丐丒丒与专上丕东) { }"sv, ""sv, 13, -1},
+    {"MiniPoolGroup"sv, "method"sv, "Return"sv, "public void Return(string 与丐丒丒与专上丕东, MonoBehaviour 丅丆丏丄七丂丑世七) { }"sv, ""sv, 15, -1},
 }};
 }

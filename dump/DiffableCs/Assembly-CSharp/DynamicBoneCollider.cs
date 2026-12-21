@@ -9,16 +9,16 @@ public class DynamicBoneCollider : DynamicBoneColliderBase
 	public float m_Height; //Field offset: 0x3C
 	[Tooltip("The other radius of the capsule.")]
 	public float m_Radius2; //Field offset: 0x40
-	private float 丂丒丒万丕丕业专丟; //Field offset: 0x44
-	private float 且丄丅丌东丞丕丞万; //Field offset: 0x48
-	private Vector3 下丂丒一丙业丅丆丂; //Field offset: 0x4C
-	private Vector3 且丕丞业世丅专专丞; //Field offset: 0x58
-	private float 丂上专一丟丛丁一丝; //Field offset: 0x64
-	private int 上且丞丙丏丑丌丕三; //Field offset: 0x68
+	private float 丅丌丑万丟丁且丄与; //Field offset: 0x44
+	private float 丌丅丕丒丁丑丗丁东; //Field offset: 0x48
+	private Vector3 丝七丞丞上下下且丐; //Field offset: 0x4C
+	private Vector3 丅万世丘与丁丝丅上; //Field offset: 0x58
+	private float 丑专丑丌专丈不丐上; //Field offset: 0x64
+	private int 七丛丟丆丞且丆丙一; //Field offset: 0x68
 
 	public DynamicBoneCollider() { }
 
-	public virtual bool Collide(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈) { }
+	public virtual bool Collide(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗) { }
 
 	private void OnDrawGizmosSelected() { }
 
@@ -26,18 +26,18 @@ public class DynamicBoneCollider : DynamicBoneColliderBase
 
 	public virtual void Prepare() { }
 
-	private static void 丁丙丑丗丗丅丂丂丕(Vector3 东东丏下上万丞丛丐, Vector3 一丈丐丂丞丛丞三丞, float 一下丁丆万不丞且丗, float 万丐与丗不丟丑万丑) { }
+	private static bool 三业一丂世丟东丐丐(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丞一丂世丙不丒丏丏, Vector3 与丌丐下丝丛丘与丂, float 不丂丛三丏丑丌丂丑, float 万丟专丅东丈丒丝丛) { }
 
-	private static bool 丂丟丄丌丈与丆东下(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 下丈丟三七业丄七下, Vector3 不丈下丝上丒丅丙与, float 丐万东丝丏不丆丏丁, float 丌丆上丐丆丟东丙丛, float 丗丗上丐三丁丌丕丕) { }
+	private static bool 丏世丄万丂丞丒七与(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丞一丂世丙不丒丏丏, Vector3 与丌丐下丝丛丘与丂, float 且丌与丛丒上丞丞丅, float 丅丟下七丑业丐万丁, float 万丟专丅东丈丒丝丛) { }
 
-	private static bool 丅丛且丛东丂东丒丐(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 丆丐业且丗丐东丐丑, float 丆上世丏丈丛丂丅丅) { }
+	private static bool 丗丗万三世万丟与丈(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丞一丂世丙不丒丏丏, Vector3 与丌丐下丝丛丘与丂, float 不丂丛三丏丑丌丂丑, float 万丟专丅东丈丒丝丛) { }
 
-	private static bool 不丕且丅下三上丆丆(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 下丈丟三七业丄七下, Vector3 不丈下丝上丒丅丙与, float 专东与丕丞丕世东世, float 丗丗上丐三丁丌丕丕) { }
+	private static void 丕丕丞丟丒丌丆一丙(Vector3 丛丙丙丂丄丈丐丆丈, Vector3 丅丒与丗与丄东丌丛, float 七世丞七世丛三不丄, float 丅东丏丐七丘东下丄) { }
 
-	private static bool 丒丞丙上丒三且丛且(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 丆丐业且丗丐东丐丑, float 丆上世丏丈丛丂丅丅) { }
+	private static bool 丘上丄东不上业万业(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丞一丂世丙不丒丏丏, Vector3 与丌丐下丝丛丘与丂, float 且丌与丛丒上丞丞丅, float 丅丟下七丑业丐万丁, float 万丟专丅东丈丒丝丛) { }
 
-	private static bool 世业丒丛丑丌丌丈丑(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 下丈丟三七业丄七下, Vector3 不丈下丝上丒丅丙与, float 丐万东丝丏不丆丏丁, float 丌丆上丐丆丟东丙丛, float 丗丗上丐三丁丌丕丕) { }
+	private static bool 业丈丐丛且丂丙世丄(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丏三丕丕丐与东丒且, float 专三丅万一丛不业丟) { }
 
-	private static bool 东专与丁丏世丆专三(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈, Vector3 下丈丟三七业丄七下, Vector3 不丈下丝上丒丅丙与, float 专东与丕丞丕世东世, float 丗丗上丐三丁丌丕丕) { }
+	private static bool 丞丈一丂三丁丆丞丏(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗, Vector3 丏三丕丕丐与东丒且, float 专三丅万一丛不业丟) { }
 
 }

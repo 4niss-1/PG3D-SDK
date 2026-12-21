@@ -13,12 +13,12 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 
 		public <>c() { }
 
-		internal Transform 且与丞下万丗丘且丂(ButtonJoystickAdjust j) { }
+		internal Transform 丝丐上丘上丅且丐丐(ButtonJoystickAdjust j) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丘不万丒三丕丂万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌东丑七且丞七与上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丘不万丒三丕丂万(int <>1__state) { }
+		public 丌东丑七且丞七与上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -59,9 +59,9 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 	private UIAnchor anchor; //Field offset: 0x20
 	[SerializeField]
 	private Transform[] buttons; //Field offset: 0x28
-	private DeviceOrientation 丛丈三上丟丌丘世丏; //Field offset: 0x30
-	private bool 东七七丙世不丙丑丗; //Field offset: 0x34
-	private bool 上丗丈丁丛丄丗丞丁; //Field offset: 0x35
+	private DeviceOrientation 丆丑丅丘一丞丅与与; //Field offset: 0x30
+	private bool 丂丟丞丑与丁丘丟一; //Field offset: 0x34
+	private bool 且世丅三丘丗且不上; //Field offset: 0x35
 
 	public iPhoneXOrientationDetector() { }
 
@@ -73,11 +73,11 @@ public class iPhoneXOrientationDetector : MonoBehaviour
 
 	public void SetCoordForSave() { }
 
-	[IteratorStateMachine(typeof(万丘不万丒三丕丂万))]
-	private IEnumerator 与三丅上丙丂丂丝上() { }
+	private void 丈丐不丑万七丞与丆(DeviceOrientation 丅丆丏丄七丂丑世七) { }
 
-	private void 丗丘丐丄与丞不与与(DeviceOrientation 丕世上丌丆丌丑丆且) { }
+	private DeviceOrientation 三丁上万三丘三丐下() { }
 
-	private DeviceOrientation 且丒丐丕丑丏丗丆丕() { }
+	[IteratorStateMachine(typeof(丌东丑七且丞七与上))]
+	private IEnumerator 丘丂下丙丐丑丆丄丏() { }
 
 }

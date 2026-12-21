@@ -12,19 +12,19 @@ public sealed class FeedbackMenuController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 业丆专丝丕丝丞上丝(UIButton b) { }
+		internal bool 丌一一丞丆一与丘三(UIButton b) { }
 
 	}
 
-	internal enum 丏丏丁不下专且丆东 : int
+	internal enum 丝世丁丌丘下丙丁丈 : int
 	{
 		FAQ = 0,
 		TermsFuse = 1,
 	}
 
 	[CompilerGenerated]
-	private static FeedbackMenuController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
-	private 丏丏丁不下专且丆东 业丑专丛三世丈丞丟; //Field offset: 0x20
+	private static FeedbackMenuController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private 丝世丁丌丘下丙丁丈 世不丕丁丟丑且且丅; //Field offset: 0x20
 	public UIButton faqButton; //Field offset: 0x28
 	public UIButton termsFuseButton; //Field offset: 0x30
 	public UIButton sendFeedbackButton; //Field offset: 0x38
@@ -34,13 +34,13 @@ public sealed class FeedbackMenuController : MonoBehaviour
 	[SerializeField]
 	private UILabel _versionLabel; //Field offset: 0x58
 
-	public 丏丏丁不下专且丆东 丏丈世丟丑丑丟丅上
+	public 丝世丁丌丘下丙丁丈 三丄丄丝上丒丐专丄
 	{
 		 get { } //Length: 4
 		 set { } //Length: 1008
 	}
 
-	internal static FeedbackMenuController 丑一三丏不丞上丅万
+	internal static FeedbackMenuController 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -52,30 +52,30 @@ public sealed class FeedbackMenuController : MonoBehaviour
 
 	private void Awake() { }
 
-	public static string CreateMailUrl(string 不且丏丘下丑上丟丒 = null) { }
+	public static string CreateMailUrl(string 丘丏专丌丟丟丒丙专 = null) { }
 
-	public 丏丏丁不下专且丆东 get_CurrentState() { }
+	public 丝世丁丌丘下丙丁丈 get_CurrentState() { }
 
-	public void set_CurrentState(丏丏丁不下专且丆东 丞丟丙丅下万丒丙七) { }
+	public void set_CurrentState(丝世丁丌丘下丙丁丈 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
-	private void 丄东丒丌世世丝丄丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 一丁下丄丘丐七不丟(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 上东丐一一与丗丂丘(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private static void 丆丞丄丏丄七丌丁七() { }
+
+	private void 下丁丄且丝丌上丁丛() { }
+
+	internal static void 不丛丙丁丏东世丗万(Action 七丙丂专丄业上不丐) { }
 
 	[CompilerGenerated]
-	internal static FeedbackMenuController 丌丗丆丌不丑丝世下() { }
+	private static void 丏丂丟丑丈专七丟下(FeedbackMenuController 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(FeedbackMenuController 丞丟丙丅下万丒丙七) { }
+	internal static FeedbackMenuController 专丅丈丅丗七一丕丛() { }
 
-	private void 不丈丞丛世丑丑丗丈(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 且丏且三丞东业丛丒(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丏三专丞丘丛丘丒三() { }
-
-	internal static void 世上东且丏丂不东丌(Action 万丒下丒且丌业万七) { }
-
-	private static void 丞丞丗且不不不丕丌() { }
+	private void 丘丒丗上东丑世丞三(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

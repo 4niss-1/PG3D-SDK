@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LikeCell.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "LikeCell"sv, "public class LikeCell : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.LikeCell"sv, "field"sv, "丙与不丕丒丈丛丁丝"sv, "private Action<LikeCell> 丙与不丕丒丈丛丁丝; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.LikeCell"sv, "field"sv, "三丐丟丒丄丝丒丝业"sv, "private Action<LikeCell> 三丐丟丒丄丝丒丝业; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.LikeCell"sv, "field"sv, "_playerNameLabel"sv, "private UILabel _playerNameLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
-    {"Rilisoft.LikeCell"sv, "field"sv, "<丄丏丂丕丛丒一不丄>k__BackingField"sv, "private 七专丆三丈丕一东丏 <丄丏丂丕丛丒一不丄>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 9, 48},
-    {"Rilisoft.LikeCell"sv, "property"sv, "丈丄丐业一下丝一且"sv, "public private 七专丆三丈丕一东丏 丈丄丐业一下丝一且"sv, ""sv, 11, -1},
-    {"Rilisoft.LikeCell.丈丄丐业一下丝一且"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"Rilisoft.LikeCell.丈丄丐业一下丝一且"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"Rilisoft.LikeCell"sv, "field"sv, "<与丟丆丟下丑且丂丛>k__BackingField"sv, "private 与丑且世七丝三丛丄 <与丟丆丟下丑且丂丛>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 9, 48},
+    {"Rilisoft.LikeCell"sv, "property"sv, "丅世丗丈东丌丏丑丛"sv, "public private 与丑且世七丝三丛丄 丅世丗丈东丌丏丑丛"sv, ""sv, 11, -1},
+    {"Rilisoft.LikeCell.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"Rilisoft.LikeCell.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 16, -1},
     {"Rilisoft.LikeCell"sv, "method"sv, "LikeCell"sv, "public LikeCell() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.LikeCell"sv, "method"sv, "get_Data"sv, "public 七专丆三丈丕一东丏 get_Data() { }"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"Rilisoft.LikeCell"sv, "method"sv, "Setup"sv, "public void Setup(七专丆三丈丕一东丏 上丗丝万七丅丏万且, Action<LikeCell> 业丅丞丗丁三丑三丗) { }"sv, ""sv, 24, -1},
+    {"Rilisoft.LikeCell"sv, "method"sv, "get_Data"sv, "public 与丑且世七丝三丛丄 get_Data() { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"Rilisoft.LikeCell"sv, "method"sv, "Setup"sv, "public void Setup(与丑且世七丝三丛丄 业丑丞世丝丟丞丂丕, Action<LikeCell> 下丁专业与丂丕丗专) { }"sv, ""sv, 24, -1},
     {"Rilisoft.LikeCell"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 26, -1},
-    {"Rilisoft.LikeCell"sv, "method"sv, "丛东上丘一上丕丕丏"sv, "private void 丛东上丘一上丕丕丏(七专丆三丈丕一东丏 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"Rilisoft.LikeCell"sv, "method"sv, "丂七丆丕丛丞且丘一"sv, "private void 丂七丆丕丛丞且丘一(与丑且世七丝三丛丄 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 29, -1},
 }};
 }

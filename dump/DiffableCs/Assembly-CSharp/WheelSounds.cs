@@ -10,17 +10,17 @@ internal sealed class WheelSounds : PGBehaviour
 	private AudioClip onRewardSound; //Field offset: 0x60
 	[SerializeField]
 	private float maxDistance; //Field offset: 0x68
-	private List<Transform> 丅不下与丌万丒业不; //Field offset: 0x70
-	private Transform 七专丄东丑丙丝丅万; //Field offset: 0x78
+	private List<Transform> 三七上万丅丟丞丗丟; //Field offset: 0x70
+	private Transform 丕丁业丙丌丞丒三丒; //Field offset: 0x78
 
 	public WheelSounds() { }
 
 	private void LateUpdate() { }
 
-	private void 与丌丄七丕丒丒上丈(Transform 丝丗与且丗丒万丌下) { }
+	internal void 丏世丐与丏下丗丆七() { }
 
-	internal void 且丐丅东丒丙下丙七() { }
+	private void 丕与丟丆丁丆丂丞丏(Transform 丄丙上丞下世丒丁丌) { }
 
-	internal void 世丅专与且万丌丗七(List<Transform> 与上丝三丅丟丅下丐) { }
+	internal void 丘丅业丅不丑丟丗丟(List<Transform> 丌专丒与丏上七东上) { }
 
 }

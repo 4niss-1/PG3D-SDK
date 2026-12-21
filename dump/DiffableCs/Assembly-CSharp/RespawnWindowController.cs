@@ -12,27 +12,16 @@ public class RespawnWindowController : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 丆三丌世丘一七丏不(Player_move_c x) { }
+		internal int 丗世丒世丗且下丅丆(Player_move_c x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐万专丄东丁下三丆
-	{
-		public int maxScore; //Field offset: 0x10
-
-		public 丐万专丄东丁下三丆() { }
-
-		internal bool 丆丈丐丄丁丑丝丌丏(Player_move_c x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世丒丟丈丅专丆丐专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丒丂丆丗东丏与下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 丄丌丄丁一东丅七东 killerInfo; //Field offset: 0x20
+		public 七三丈丅三七丂丈一 killerInfo; //Field offset: 0x20
 		public RespawnWindowController <>4__this; //Field offset: 0x28
 		public Vector3 cameraPosition; //Field offset: 0x30
 		public Quaternion cameraRotation; //Field offset: 0x3C
@@ -60,7 +49,7 @@ public class RespawnWindowController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丒丟丈丅专丆丐专(int <>1__state) { }
+		public 七丒丂丆丗东丏与下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,6 +67,17 @@ public class RespawnWindowController : MonoBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 三丑丆丂丅世丅丅丐
+	{
+		public int maxScore; //Field offset: 0x10
+
+		public 三丑丆丂丅世丅丅丐() { }
+
+		internal bool 丁与丌专不三业丟丌(Player_move_c x) { }
+
+	}
+
 	[SerializeField]
 	private PrefabHandler _respawnWindowPrefab; //Field offset: 0x20
 	[SerializeField]
@@ -86,14 +86,14 @@ public class RespawnWindowController : MonoBehaviour
 	private PrefabHandler _respawnWindowFDPrefab; //Field offset: 0x30
 	[SerializeField]
 	private PrefabHandler _respawnWindowEPrefab; //Field offset: 0x38
-	private 丙万世丗丁专东东丗<RespawnWindow> 丅丗丙不丈丆丞不丆; //Field offset: 0x40
+	private 丆丐丛专下丂丗且丗<RespawnWindow> 丄与七丈丛丟丄丗丑; //Field offset: 0x40
 
-	public RespawnWindow 丑丒丆丐丕专下与丂
+	public RespawnWindow 丙丁丝丁丐丑丛不丌
 	{
 		 get { } //Length: 388
 	}
 
-	public bool 丕丕丒丙丒专一丟万
+	public bool 丝丗业丕丙丗丕业下
 	{
 		 get { } //Length: 145
 	}
@@ -108,13 +108,13 @@ public class RespawnWindowController : MonoBehaviour
 
 	public void HandleBackClick() { }
 
-	[IteratorStateMachine(typeof(世丒丟丈丅专丆丐专))]
-	internal IEnumerator 丂三丁丗丘丛与下丁(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐, float 丝三丘丂丛丙专丛丏, CancellationToken 世丙上丙与不三上且, Vector3 业丅丞丛丄丒丅丆丗, Quaternion 一丘丘丐丝丈丘下世) { }
+	private void 七一丏丕三丟丟丑丛(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
 
-	internal void 七且丕丗丈丑丌丑丝(bool 丙东丞三丈丘上丄丆 = false) { }
+	[IteratorStateMachine(typeof(七丒丂丆丗东丏与下))]
+	internal IEnumerator 下丘丕万丕丒丁丏三(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘, float 与业业丛丙三丏七丟, CancellationToken 丏丙七丙丘与丅丏不, Vector3 丑丝丌不且万东世丗, Quaternion 万世丗丝丝丑丂世三) { }
 
-	private void 丌丆丑与且丝丘一万(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+	internal void 世上丏丁丘丗与丘丝(bool 上一丛丂丛丌且丐丒 = false) { }
 
-	private void 且丞丗上丕与一丆一(ref bool 丏丕上世业万业丝专) { }
+	private void 丟且七不上丏丒不世(ref bool 丏丞丕专丂上丂七上) { }
 
 }

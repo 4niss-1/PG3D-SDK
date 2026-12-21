@@ -3,7 +3,7 @@ namespace Rilisoft.PushNotifications;
 public sealed class PushNotificationReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅上下丌丗三丘丏丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟一七丛下七丞丐丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public sealed class PushNotificationReceiver : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丅上下丌丗三丘丏丙(int <>1__state) { }
+		public 丟一七丛下七丞丐丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,13 +40,23 @@ public sealed class PushNotificationReceiver : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static IDictionary <七上三一丂业丘下世>k__BackingField; //Field offset: 0x0
+	private static IDictionary <丈丆专丆丙丏丕丁丕>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static string <丞丏丆上丒丞业丘丒>k__BackingField; //Field offset: 0x8
+	private static string <丞不丗丄丏丐世丅业>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Dictionary<String, Object> <世丕丗丆丙三丟丆丐>k__BackingField; //Field offset: 0x10
+	private static Dictionary<String, Object> <丌且丕世丁且东丞东>k__BackingField; //Field offset: 0x10
 
-	internal static Dictionary<String, Object> 七丑丈业丂丟丆万丝
+	private static CultureInfo 丂丗丙丐三丟丂丑与
+	{
+		private get { } //Length: 64
+	}
+
+	private static bool 七丘丒丙丄东与丞丛
+	{
+		private get { } //Length: 64
+	}
+
+	internal static Dictionary<String, Object> 丑丆业丅丅丁与丛下
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -54,12 +64,7 @@ public sealed class PushNotificationReceiver : MonoBehaviour
 		private set { } //Length: 86
 	}
 
-	private static bool 丄世丒不与丆丂三一
-	{
-		private get { } //Length: 64
-	}
-
-	internal static IDictionary 三三万丏丏三丑万丏
+	internal static IDictionary 丗丂与丕丄丕不丂丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -67,12 +72,7 @@ public sealed class PushNotificationReceiver : MonoBehaviour
 		private set { } //Length: 81
 	}
 
-	private static CultureInfo 上丕且丑丗丄丈丒丘
-	{
-		private get { } //Length: 64
-	}
-
-	internal static string 下且丟丐上三专丞七
+	internal static string 世专丕丘丈丏丟丕丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -84,49 +84,49 @@ public sealed class PushNotificationReceiver : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	internal static string 丄三一三丗七三丏业() { }
-
-	private void 万丄丘丛丌丂三丞丁(string 上丗丝万七丅丏万且) { }
+	private static CultureInfo 一上丆丄七业万一七() { }
 
 	[CompilerGenerated]
-	internal static Dictionary<String, Object> 丈七丝丅丝丕丄丘上() { }
-
-	private void 三丈业东丈七一丘且(string 上丗丝万七丅丏万且) { }
-
-	private static bool 下世丝丘与丞丁丐丄() { }
-
-	private void 丌一世一东丆丑丏不(Dictionary<String, Object> 与丒三东丅丐丈东丕, string 丁丑上丌下专丈一丆) { }
-
-	[IteratorStateMachine(typeof(丅上下丌丗三丘丏丙))]
-	private IEnumerator 不七七不丂不不东丁() { }
-
-	private void 与丁且丏丌一一丟与(IDictionary 上丗丝万七丅丏万且) { }
-
-	private void 与下不不丑丞不丌丈(IDictionary 上丗丝万七丅丏万且) { }
-
-	private void 丐丝丛丐丌丈丅丟丘(IDictionary 上丗丝万七丅丏万且) { }
-
-	private void 丑七七且七丘上丞不(IDictionary 上丗丝万七丅丏万且) { }
+	private static void 丄万丑丄丂丘与丈丛(IDictionary 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 且丝丞丝丘丐万专丄(string 丞丟丙丅下万丒丙七) { }
+	internal static Dictionary<String, Object> 丈丆且丕丛丘与七不() { }
+
+	private static bool 上不世且丆世丟丌丘() { }
 
 	[CompilerGenerated]
-	private static void 丘丄丈一七世丒上且(Dictionary<String, Object> 丞丟丙丅下万丒丙七) { }
-
-	private static CultureInfo 业丛三业丅三下丞业() { }
+	internal static string 上与丂丅三上世东与() { }
 
 	[CompilerGenerated]
-	internal static IDictionary 丛且上世丆丒七一万() { }
+	private static void 丌上丝一万不七丟且(string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 东丑丞丆丈丒万丈丆(Dictionary<String, Object> 与丒三东丅丐丈东丕) { }
+	private void 不丈丌专丒上丈丅业(string 业丑丞世丝丟丞丂丕) { }
 
 	[CompilerGenerated]
-	private static void 丝不丝与丁不丙丞丄(IDictionary 丞丟丙丅下万丒丙七) { }
+	internal static IDictionary 丏与丞丂业七丐不万() { }
+
+	[CompilerGenerated]
+	private static void 丏丟丌丒丘丝专世一(Dictionary<String, Object> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丐丅丆丌不专丞丌丑(Dictionary<String, Object> 世丗丘业三丙丅丌丝, string 一且丂业丕万且丆与) { }
+
+	private void 丐丅上丅下三丕丙丄(IDictionary 业丑丞世丝丟丞丂丕) { }
+
+	private void 专丆丒世东三丂七丟(IDictionary 业丑丞世丝丟丞丂丕) { }
+
+	private void 东丑下七且与丐万万(Dictionary<String, Object> 世丗丘业三丙丅丌丝) { }
+
+	private void 东东丂丌上东丈丟东(string 业丑丞世丝丟丞丂丕) { }
+
+	[IteratorStateMachine(typeof(丟一七丛下七丞丐丁))]
+	private IEnumerator 丟丂不与丘丕与上东() { }
+
+	private void 丟丈丆丆丏丈万下丕(IDictionary 业丑丞世丝丟丞丂丕) { }
+
+	private void 丟丒丂丈下一丘丆专(IDictionary 业丑丞世丝丟丞丂丕) { }
 
 }

@@ -26,17 +26,17 @@ internal class TaskHubTabViewBase : MonoBehaviour
 	protected AssetBundlesStateMonitorView bundlesMonitorView; //Field offset: 0x70
 	[SerializeField]
 	protected List<GameObject> _notifications; //Field offset: 0x78
-	private List<TaskHubTabViewComponentBase> 丟丄上丕三一丝下丛; //Field offset: 0x80
-	private 丝丁丐世上丟下丁丙 丆一丟不丛丗丟丙丁; //Field offset: 0x88
-	protected 不丏丈丈丛专丏三丒 且丟丐万丑丐丐丈丌; //Field offset: 0x90
-	private 丑丒三丝丕丙丒丕与 丛丞不丟丈丗专丆丛; //Field offset: 0x98
+	private List<TaskHubTabViewComponentBase> 东三与不丒下丁下丒; //Field offset: 0x80
+	private 丗丑丆东丑世不丆丛 丗且丄丛上丂丌一下; //Field offset: 0x88
+	protected 东丈世不东与丒丈专 七丄一丞丌三丘与丌; //Field offset: 0x90
+	private 丆万丛丞丏专东丅丞 丒七丅丝世丙丕且下; //Field offset: 0x98
 
-	internal 不丏丈丈丛专丏三丒 不东丑东专丗三丂丕
+	internal List<TaskHubTabViewComponentBase> 丐与丄丆世七丄丝丂
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<TaskHubTabViewComponentBase> 业丒丝丙七不七丏丈
+	internal 东丈世不东与丒丈专 丒三丘不丑专丗丞业
 	{
 		internal get { } //Length: 8
 	}
@@ -47,22 +47,22 @@ internal class TaskHubTabViewBase : MonoBehaviour
 
 	protected override void OnEnable() { }
 
-	private void 丂下一丆丗且丁业丛() { }
+	internal 东丈世不东与丒丈专 丆下且与上丝丙丘三() { }
 
-	internal 不丏丈丈丛专丏三丒 丌丂三与丅不下丁丞() { }
+	private void 丐丅东世丑七且丁丈() { }
 
-	internal List<TaskHubTabViewComponentBase> 丏丅三丒东上世一丌() { }
+	private void 丐丐一专丄世三丒万() { }
 
-	internal override void 丒丁万丄与丕一专丆() { }
+	private void 丐丞业丅世世与丏丏() { }
 
-	private void 丗丝世丞丌且丙丗丆() { }
+	private void 丒三丅丂一上丌万丄() { }
 
-	private void 且丄丑丝丙丒一不丙() { }
+	internal override void 丒丝专下专丐丛丛专() { }
 
-	private void 且丌丆不丑与丅丁丆() { }
+	internal override void 丘丅业丅不丑丟丗丟(东丈世不东与丒丈专 丅丁丐丘丕上丌丞丌) { }
 
-	internal override void 世丅专与且万丌丗七(不丏丈丈丛专丏三丒 万万丁丝丄丕不且一) { }
+	private void 业丅万专丌专下且丛() { }
 
-	private void 东不且万丄丟东世丛() { }
+	internal List<TaskHubTabViewComponentBase> 东丘专东丅三丙一一() { }
 
 }

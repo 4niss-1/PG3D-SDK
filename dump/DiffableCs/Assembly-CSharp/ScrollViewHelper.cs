@@ -3,13 +3,13 @@
 public class ScrollViewHelper : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕与东世丒丆丑一丄
+	private sealed class 丌丗且业东丐世且东
 	{
 		public Transform child; //Field offset: 0x10
 
-		public 丕与东世丒丆丑一丄() { }
+		public 丌丗且业东丐世且东() { }
 
-		internal bool 一丟丆丑丑丕一七丞(UIWidget x) { }
+		internal bool 万丗丆与丁一丌七下(UIWidget x) { }
 
 	}
 
@@ -24,22 +24,22 @@ public class ScrollViewHelper : MonoBehaviour
 	[SerializeField]
 	private int lastCellAdditionalOffset; //Field offset: 0x44
 	[CompilerGenerated]
-	private Action 丙东下丕且丌丒丆丙; //Field offset: 0x48
-	private UIPanel 丂丈丛丌东东万丑丈; //Field offset: 0x50
-	private Vector3 业不世三业丈且丙丝; //Field offset: 0x58
-	private Vector3 丆丏丁丗下专丙丛下; //Field offset: 0x64
-	private Vector2 三三丈一不丝丕丗丐; //Field offset: 0x70
-	private Vector2 不与且丌下不不下丄; //Field offset: 0x78
-	private bool 三丐七且丛丗丞世世; //Field offset: 0x80
+	private Action 万业丁下丂东丈丈丐; //Field offset: 0x48
+	private UIPanel 万丄丗东丟丐七丌且; //Field offset: 0x50
+	private Vector3 世世东丐丌丅丅丑丛; //Field offset: 0x58
+	private Vector3 丘一丒丈丟世丌丂丛; //Field offset: 0x64
+	private Vector2 东三丕丁丈丁上东丒; //Field offset: 0x70
+	private Vector2 丑丂丌丅上一丏不专; //Field offset: 0x78
+	private bool 丂丅丗丐丙丌丈专东; //Field offset: 0x80
 	public float smoothScrollParam; //Field offset: 0x84
 	public float smoothScrollEpsilon; //Field offset: 0x88
 	public bool useNewScrolling; //Field offset: 0x8C
 	public bool useMoveTowards; //Field offset: 0x8D
-	private float 丕丝丟丕丑三业东丛; //Field offset: 0x90
+	private float 上世万丟且上丐丝下; //Field offset: 0x90
 	[SerializeField]
 	private int devIndex; //Field offset: 0x94
 
-	internal event Action 丙东下丕且丌丒丆丙
+	internal event Action 万业丁下丂东丈丈丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -47,7 +47,7 @@ public class ScrollViewHelper : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	public UIPanel 上丑东丏专丐七丄丗
+	public UIPanel 丝丘不丗丏丛业丂丑
 	{
 		 get { } //Length: 321
 	}
@@ -58,21 +58,21 @@ public class ScrollViewHelper : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public void ScrollTo(Transform 业万下与丐丂丏丂丟, bool 七且丞丂丁丑丙丝丘 = false) { }
+	public void ScrollTo(Transform 丑丈丗丑万东丒与不, bool 与丟不丅丟丕丈与专 = false) { }
 
-	public void ScrollTo(Vector3 丌丅与丙丈三丟不三, float 万丄不且一一下三丑 = 0, bool 七且丞丂丁丑丙丝丘 = false) { }
+	public void ScrollTo(Vector3 丈万一丗丕专丌丌丑, float 丂丙丐世丙丂丟丗业 = 0, bool 与丟不丅丟丕丈与专 = false) { }
 
 	[ContextMenu("Scroll To DevIndex")]
 	public void ScrollTo4DEV() { }
 
-	public void ScrollToEnd(bool 七且丞丂丁丑丙丝丘 = false) { }
+	public void ScrollToEnd(bool 与丟不丅丟丕丈与专 = false) { }
 
 	[ContextMenu("Scroll To End")]
 	public void ScrollToEndDEV() { }
 
 	public void ScrollToEndSmooth() { }
 
-	public void ScrollToStart(bool 七且丞丂丁丑丙丝丘 = false) { }
+	public void ScrollToStart(bool 与丟不丅丟丕丈与专 = false) { }
 
 	[ContextMenu("Scroll To Start")]
 	public void ScrollToStartDEV() { }
@@ -85,16 +85,16 @@ public class ScrollViewHelper : MonoBehaviour
 
 	private void Update() { }
 
-	private float 丁丗丂三丈上下丕丗(float 丝丟丟下七丟三且丞) { }
+	[CompilerGenerated]
+	internal void 丄且不万丑丙且专不(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private float 上丟丞丛丆丗丙且丄(float 丝丟丟下七丟三且丞) { }
+	private int 万下丟丁丅丄丞且丆() { }
+
+	private float 丘不丄上且丌丛下一(float 东世丂丗丄丏丁不丝) { }
 
 	[CompilerGenerated]
-	internal void 世丝丟丐上下丒丑丞(Action 丞丟丙丅下万丒丙七) { }
+	internal void 业三丟丕丕七万下丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[CompilerGenerated]
-	internal void 丝一丞丆丛丙丌丛丏(Action 丞丟丙丅下万丒丙七) { }
-
-	private int 丞丟丞丒丐丁丝三且() { }
+	private float 丞丄下丑丆上丈世三(float 东世丂丗丄丏丁不丝) { }
 
 }

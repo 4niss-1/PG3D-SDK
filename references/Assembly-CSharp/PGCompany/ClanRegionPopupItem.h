@@ -8,15 +8,15 @@ namespace pg3d::sdk_reference::file_2a24a0e3dd376510a5f2 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanRegionPopupItem.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
-    {"PGCompany"sv, "class"sv, "ClanRegionPopupItem"sv, "public class ClanRegionPopupItem : PGBehaviour, 丘丑丆丗丐丐与丑且"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "ClanRegionPopupItem"sv, "public class ClanRegionPopupItem : PGBehaviour, 丄丏丌万专丂下下丟"sv, ""sv, 3, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "_textLabel"sv, "private UILabel _textLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "东世丂丗丐一丐丄丒"sv, "private string 东世丂丗丐一丐丄丒; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"PGCompany.ClanRegionPopupItem"sv, "field"sv, "丕丕丅丝业不业丗丛"sv, "private string 丕丕丅丝业不业丗丛; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "ClanRegionPopupItem"sv, "public ClanRegionPopupItem() { }"sv, ""sv, 9, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetIntValue"sv, "public override int GetIntValue() { }"sv, ""sv, 11, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetReadableValue"sv, "public override string GetReadableValue() { }"sv, ""sv, 13, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "GetStringValue"sv, "public override string GetStringValue() { }"sv, ""sv, 15, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetIntValue"sv, "public override void SetIntValue(int 丞丟丙丅下万丒丙七) { }"sv, ""sv, 17, -1},
-    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetStringValue"sv, "public override void SetStringValue(string 丞丟丙丅下万丒丙七) { }"sv, ""sv, 19, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetIntValue"sv, "public override void SetIntValue(int 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 17, -1},
+    {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "SetStringValue"sv, "public override void SetStringValue(string 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 19, -1},
     {"PGCompany.ClanRegionPopupItem"sv, "method"sv, "UpdateView"sv, "public override void UpdateView() { }"sv, ""sv, 21, -1},
 }};
 }

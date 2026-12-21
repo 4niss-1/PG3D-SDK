@@ -1,64 +1,9 @@
 namespace Rilisoft;
 
-public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不丅丁
+public abstract class BaseOfferPackDrawer : MonoBehaviour, 且丘丌丙万且与丘丘
 {
 	[CompilerGenerated]
-	private sealed class 丁下丄丆丌丆丘东丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string prefabPath; //Field offset: 0x20
-		private 丄丌丁丝丟不不业丆 <>8__1; //Field offset: 0x28
-		public string fallbackPrefabPath; //Field offset: 0x30
-		public BaseOfferPackDrawer <>4__this; //Field offset: 0x38
-		public string pixelmanId; //Field offset: 0x40
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丁下丄丆丌丆丘东丂(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丄丌丁丝丟不不业丆
-	{
-		public GameObject pixelmanPrefab; //Field offset: 0x10
-
-		public 丄丌丁丝丟不不业丆() { }
-
-		internal void 丁世丅丒下丂三丂丈(GameObject prefab) { }
-
-		internal void 万丞七丏丁丄业世丝(GameObject prefab) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不丆下不丕丅丕丙丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丄丆丗丏丘世丞丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -78,7 +23,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		}
 
 		[DebuggerHidden]
-		public 不丆下不丕丅丕丙丌(int <>1__state) { }
+		public 万丄丆丗丏丘世丞丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -97,7 +42,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	}
 
 	[CompilerGenerated]
-	private sealed class 业东丁丙丝且丌丌上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丈不丏丑万三丒丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -118,7 +63,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		}
 
 		[DebuggerHidden]
-		public 业东丁丙丝且丌丌上(int <>1__state) { }
+		public 下丈不丏丑万三丒丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -137,7 +82,20 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丏一东丄丒丈专世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丁世丄七上与丘丘
+	{
+		public GameObject pixelmanPrefab; //Field offset: 0x10
+
+		public 丗丁世丄七上与丘丘() { }
+
+		internal void 丞专不丅且世丞丄一(GameObject prefab) { }
+
+		internal void 丟丗万丆丑丆丞一丐(GameObject prefab) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗不丏丙丞与丐丁与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -157,7 +115,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		}
 
 		[DebuggerHidden]
-		public 丛丏一东丄丒丈专世(int <>1__state) { }
+		public 丗不丏丙丞与丐丁与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -176,36 +134,78 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丙七业上不丕三万
+	private sealed class 世丛丞丐丐丝丁业丅
 	{
 		public UIPanel[] panels; //Field offset: 0x10
 		public BaseOfferPackDrawer <>4__this; //Field offset: 0x18
 
-		public 丟丙七业上不丕三万() { }
+		public 世丛丞丐丐丝丁业丅() { }
 
-		internal void 丟丕丅丒专丅万万丗() { }
+		internal void 三丛专业丂丗世三七() { }
 
 	}
 
-	private static Coroutine 丞下丄业丛丅丌丅丙; //Field offset: 0x0
-	private static Coroutine 三东且丂丑丝丑丟东; //Field offset: 0x8
-	protected BonusData 业一丌丄丕丈专丒不; //Field offset: 0x20
-	private string 丕三上丕丏丐丑与丘; //Field offset: 0x28
-	private bool 丝七丛丆丄丙丁丅丑; //Field offset: 0x30
-	private Vector3 丏丏世业丘丝下丝丁; //Field offset: 0x34
-	private bool 丘丘丆丗专与丌丁与; //Field offset: 0x40
-	protected List<OfferItem> 上与东丘丛丒丛不七; //Field offset: 0x48
-	protected 丈丌不丟丟万丌上世 不丞丝丌丝丙东专世; //Field offset: 0x50
-	private Transform 丘万丛丄丅业丁世丅; //Field offset: 0x58
-	private Nullable<Vector3> 下上丘丛不丈丏业丅; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 丆东业丂专上丆丁丟; //Field offset: 0x70
+	private sealed class 丞专丅丒丄下丞三丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public string prefabPath; //Field offset: 0x20
+		private 丗丁世丄七上与丘丘 <>8__1; //Field offset: 0x28
+		public string fallbackPrefabPath; //Field offset: 0x30
+		public BaseOfferPackDrawer <>4__this; //Field offset: 0x38
+		public string pixelmanId; //Field offset: 0x40
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丞专丅丒丄下丞三丁(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private static Coroutine 丅丅与丁丈上丈七丁; //Field offset: 0x0
+	private static Coroutine 丙丐丕一不不丕丘丝; //Field offset: 0x8
+	protected BonusData 丒丅丐丏丒丂丂专丛; //Field offset: 0x20
+	private string 万丁丐业丏丐丙丒丛; //Field offset: 0x28
+	private bool 丗万丄丗丂丆丁丞下; //Field offset: 0x30
+	private Vector3 业丆东与与丘丂丄丗; //Field offset: 0x34
+	private bool 丘丂与丐七下丁丂丘; //Field offset: 0x40
+	protected List<OfferItem> 丙丙丕丛东丅专丟世; //Field offset: 0x48
+	protected 丗丞丙丟且上丒与丗 丂丗丛且与丛丅丕丕; //Field offset: 0x50
+	private Transform 丒丌专丗丛万丑不丕; //Field offset: 0x58
+	private Nullable<Vector3> 一一丏丒世七丌业七; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action 下业丗丘一丈七下且; //Field offset: 0x78
+	private Action 丄丒三业万丑七与丅; //Field offset: 0x70
 	[CompilerGenerated]
-	private bool <丌丙丕丒万丘丛专丐>k__BackingField; //Field offset: 0x80
-	private decimal 丝丘业丈丄东不丈丒; //Field offset: 0x88
-	private Coroutine 东丁世丈丂且三七丛; //Field offset: 0x98
+	private Action 丅丗丗丘不丏上业丆; //Field offset: 0x78
+	[CompilerGenerated]
+	private bool <一丘丐丛万丂且丏与>k__BackingField; //Field offset: 0x80
+	private decimal 丂与一丗丙丂丄丙丑; //Field offset: 0x88
+	private Coroutine 丗丗丂业丟七丐丟丌; //Field offset: 0x98
 	[SerializeField]
 	private Transform _pixelMansContainer; //Field offset: 0xA0
 	[SerializeField]
@@ -253,7 +253,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	[SerializeField]
 	private int _defaultPixelman; //Field offset: 0x148
 
-	public override event Action 丆东业丂专上丆丁丟
+	public override event Action 丄丒三业万丑七与丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -261,7 +261,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		 remove { } //Length: 158
 	}
 
-	public override event Action 下业丗丘一丈七下且
+	public override event Action 丅丗丗丘不丏上业丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -269,27 +269,27 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		 remove { } //Length: 158
 	}
 
-	public override string 丁七且与一丏丒丒丘
+	public override string 丁丙丛不丏三万丙业
 	{
 		 get { } //Length: 86
 	}
 
-	public override bool 丁与丝一丞丛丟丙丛
+	public override 丗丞丙丟且上丒与丗 丈业业丛丘丂丙专业
 	{
 		 get { } //Length: 5
 	}
 
-	public abstract int 丂不丅与丒三丐业丒
+	public abstract int 下丐丙丒丂丑丄丟丗
 	{
 		 get { } //Length: 0
 	}
 
-	public override 丈丌不丟丟万丌上世 七丆丟丝不丟丂丞下
+	public override BonusData 丑专丕丄丆丛上丑丞
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool 与一丙丅丑丐丐丐丁
+	public override bool 丛丁一丅且且七专上
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -297,7 +297,7 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 		 set { } //Length: 7
 	}
 
-	public override BonusData 丗丌上丂丙丈七丑丆
+	public override bool 东下七上上丝丟三与
 	{
 		 get { } //Length: 5
 	}
@@ -305,10 +305,10 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	protected BaseOfferPackDrawer() { }
 
 	[CompilerGenerated]
-	public override void add_BuyRequest(Action 丞丟丙丅下万丒丙七) { }
+	public override void add_BuyRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void add_HideRequest(Action 丞丟丙丅下万丒丙七) { }
+	public override void add_HideRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
 	protected override void Awake() { }
 
@@ -325,9 +325,9 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 
 	public override string get_Name() { }
 
-	public override 丈丌不丟丟万丌上世 get_Pack() { }
+	public override 丗丞丙丟且上丒与丗 get_Pack() { }
 
-	public override void Hide(Action 不与业东丟丄丗东丛) { }
+	public override void Hide(Action 丑丗上丟丒不丆业丏) { }
 
 	public override void HideForce() { }
 
@@ -338,15 +338,15 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void remove_BuyRequest(Action 丞丟丙丅下万丒丙七) { }
+	public override void remove_BuyRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void remove_HideRequest(Action 丞丟丙丅下万丒丙七) { }
+	public override void remove_HideRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_DisableAnimations(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_DisableAnimations(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override bool Show(丈丌不丟丟万丌上世 丌丈上丈不丛丁丕一, BonusData 丄丝丁业且丙丛丈丐) { }
+	public override bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }
 
 	protected override void Start() { }
 
@@ -356,42 +356,42 @@ public abstract class BaseOfferPackDrawer : MonoBehaviour, 丂丑且丅业丁不
 
 	protected override void Update() { }
 
-	[IteratorStateMachine(typeof(不丆下不丕丅丕丙丌))]
-	private IEnumerator 丂三下世丅丏世丑丘(Action 不与业东丟丄丗东丛) { }
+	protected void 丁丞不万下丝丅丛丏() { }
 
-	protected void 丂丑丌与业丏丄丗丏() { }
+	[IteratorStateMachine(typeof(丞专丅丒丄下丞三丁))]
+	private IEnumerator 七东丙丁丅三专世丈(string 丙丞丌丞丒三丗专丁, string 业丆丁业七丛下丅业, string 丒且三丟上丌丟丌下) { }
 
-	private void 七丁丘丘丆丕丟丟丒() { }
+	private void 万丁世丄一丟丙与丒() { }
 
-	protected override void 七丌一且且业丄丕专() { }
+	[IteratorStateMachine(typeof(万丄丆丗丏丘世丞丈))]
+	private IEnumerator 丈丁丆丈下业且丂丐(Action 丑丗上丟丒不丆业丏) { }
 
-	protected void 万不丄丆不丘丅丐不() { }
+	protected void 下丆丁丒丏丝世上丐() { }
 
-	protected void 丈万丞丙丒且丗丘业() { }
+	private List<OfferItem> 丌万丏丒专丘丞不丐() { }
 
-	[IteratorStateMachine(typeof(丁下丄丆丌丆丘东丂))]
-	private IEnumerator 上丄东丈与下世七下(string 不丗丕专丅丟丙丛丂, string 丝丏下与专万三三丒, string 丙不丑业丂丄业丝丏) { }
+	private void 丐上七丘丆丏万业丏(bool 丒丞上丙丂丟丆丙丛) { }
 
-	protected void 丌上专丟丁丐世世丅() { }
+	internal static void 丐丞丆丒丕七丂丂丙(OfferItemType 丟丆丆丐丝丙万丑且, int 世丟下丝万丆丂且与, GameObject 下且丘且丄与丅丗丒, float 与丅三世丁东丝世下 = 30) { }
 
-	private void 丌世万丂丝丌世世下() { }
+	protected override void 丗丙丂丄上丏万丕与() { }
 
-	private void 与丂丂丙专丒与下丞() { }
+	[IteratorStateMachine(typeof(下丈不丏丑万三丒丆))]
+	private IEnumerator 丗丞丝与一东丂七丂() { }
 
-	private void 丐且丐且丂业丘三丁() { }
+	private void 且且丅丐业丗不一丅() { }
 
-	internal static void 专万丌丌丆三丟丕丅(OfferItemType 丐丄丈业丆七丆不丕, int 丗丟世下不不丂丄丁, GameObject 且丄丄丅一专丘七丄, float 丕丛丒上东且丆与丆 = 30) { }
+	protected void 丕丗丈丘丙与丂下丌() { }
 
-	private void 丗丏丘丅丞丑丁丌世() { }
+	private void 世丒万丙丑丘且丛七() { }
 
-	private List<OfferItem> 世丑丟下丂丆上万不() { }
+	private void 丘且上丙丑丝一丕丁() { }
 
-	private void 丘不丒上丗丘东丘丈(bool 一上丆丗不丆丗丌丞) { }
+	[IteratorStateMachine(typeof(丗不丏丙丞与丐丁与))]
+	private IEnumerator 丙丅丞丒东上丗丙七() { }
 
-	[IteratorStateMachine(typeof(丛丏一东丄丒丈专世))]
-	private IEnumerator 丘丘丙与丗万三丅业() { }
+	protected void 丙且且不东丘丂丑丑() { }
 
-	[IteratorStateMachine(typeof(业东丁丙丝且丌丌上))]
-	private IEnumerator 丘丛丟丈不专不丌丆() { }
+	private void 东业丟业一丝丁丏丗() { }
 
 }

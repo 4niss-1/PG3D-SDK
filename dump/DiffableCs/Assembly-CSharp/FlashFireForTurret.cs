@@ -5,16 +5,16 @@ public class FlashFireForTurret : MonoBehaviour
 	public Transform shootPoint; //Field offset: 0x20
 	public GameObject gunFlashObj; //Field offset: 0x28
 	public float timeFireAction; //Field offset: 0x30
-	private float 丑丗万丐丂丙丑丁一; //Field offset: 0x34
+	private float 丛不丁丞丒丏丒丌东; //Field offset: 0x34
 
 	public FlashFireForTurret() { }
 
 	private void Start() { }
 
-	public void StartGunFlash(float 七丏丈丅丝丌且丂下, Vector3 上丁丄东专丅丂丏下) { }
+	public void StartGunFlash(float 丆与丁不三专世丄丄, Vector3 七万丁丞丒丒丘丛万) { }
 
 	private void Update() { }
 
-	private void 丌下丘东丌世丗三丐(bool 一丕丝且丌业丕不业, float 七丏丈丅丝丌且丂下 = 0, Vector3 上丁丄东专丅丂丏下 = null) { }
+	private void 三业丁丘三丟丌丅丈(bool 丟丁丈世丒丌上世丄, float 丆与丁不三专世丄丄 = 0, Vector3 七万丁丞丒丒丘丛万 = null) { }
 
 }

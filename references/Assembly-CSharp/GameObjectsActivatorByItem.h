@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/GameObjectsActivator
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GameObjectsActivatorByItem"sv, "internal sealed class GameObjectsActivatorByItem : PGBehaviour"sv, ""sv, 3, -1},
     {"GameObjectsActivatorByItem"sv, "field"sv, "enableIfAnyItem"sv, "private List<GameObject> enableIfAnyItem; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"GameObjectsActivatorByItem"sv, "field"sv, "targetItems"sv, "private List<东业丞丝一丝丑丈丞> targetItems; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
+    {"GameObjectsActivatorByItem"sv, "field"sv, "targetItems"sv, "private List<上一不与三东丌丈丟> targetItems; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"GameObjectsActivatorByItem"sv, "method"sv, "GameObjectsActivatorByItem"sv, "public GameObjectsActivatorByItem() { }"sv, ""sv, 10, -1},
     {"GameObjectsActivatorByItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"GameObjectsActivatorByItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "七三丂丛一万丕丁丆"sv, "private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 丙一专不丂丁丂丙丘) { }"sv, ""sv, 16, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
-    {"GameObjectsActivatorByItem"sv, "method"sv, "丕业丌且丛且丆与丟"sv, "private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 20, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "上一丛丙丏上业三丂"sv, "private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 上与丘丅七万丝丛丌) { }"sv, ""sv, 16, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "丏丛丈世丏丞不丛丞"sv, "private void 丏丛丈世丏丞不丛丞(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 18, -1},
+    {"GameObjectsActivatorByItem"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
 }};
 }

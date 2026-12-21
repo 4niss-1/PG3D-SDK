@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.SettingsGameCenterButtonController.<>c"sv, "field"sv, "<>9__10_0"sv, "public static Action<Boolean, String> <>9__10_0; //Field offset: 0x8"sv, ""sv, 10, 8},
     {"Rilisoft.SettingsGameCenterButtonController.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 12, -1},
     {"Rilisoft.SettingsGameCenterButtonController.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.SettingsGameCenterButtonController.<>c"sv, "method"sv, "七不专丄丒且万丕丅"sv, "internal void 七不专丄丒且万丕丅(bool result, string error) { }"sv, ""sv, 16, -1},
+    {"Rilisoft.SettingsGameCenterButtonController.<>c"sv, "method"sv, "丟丌丆世丕七丆丌丟"sv, "internal void 丟丌丆世丕七丆丌丟(bool result, string error) { }"sv, ""sv, 16, -1},
     {"Rilisoft.SettingsGameCenterButtonController"sv, "field"sv, "_buttonsHolder"sv, "private GameObject _buttonsHolder; //Field offset: 0x20"sv, "[SerializeField]"sv, 21, 32},
     {"Rilisoft.SettingsGameCenterButtonController"sv, "field"sv, "_rateGameAndroidButton"sv, "private GameObject _rateGameAndroidButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 23, 40},
     {"Rilisoft.SettingsGameCenterButtonController"sv, "field"sv, "_rateGameIosButton"sv, "private GameObject _rateGameIosButton; //Field offset: 0x30"sv, "[SerializeField]"sv, 25, 48},
@@ -23,9 +23,9 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "HandleGameCenterButton"sv, "public void HandleGameCenterButton() { }"sv, ""sv, 31, -1},
     {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "HandleSignOutGameCenterButton"sv, "public void HandleSignOutGameCenterButton() { }"sv, ""sv, 33, -1},
     {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 35, -1},
-    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丂丕七丞世三上万丂"sv, "private static void 丂丕七丞世三上万丂(GameObject 丛丑丆丆丟丞丞丞丁) { }"sv, ""sv, 37, -1},
-    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丕丛丁丄专丁且上丞"sv, "private static void 丕丛丁丄专丁且上丞(GameObject 丆丈丏东丘万与与丂) { }"sv, ""sv, 39, -1},
-    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丙丌丒世不三丑业丑"sv, "private static void 丙丌丒世不三丑业丑(GameObject 不丒丆丆丘七丑丕丄) { }"sv, ""sv, 41, -1},
-    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丝与下丕丈丄专世东"sv, "private static void 丝与下丕丈丄专世东(GameObject 世世一丟丝万丌上丌) { }"sv, ""sv, 43, -1},
+    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丐丅丈丁丐丛丘丌丏"sv, "private static void 丐丅丈丁丐丛丘丌丏(GameObject 世与丁不一三丏丝丏) { }"sv, ""sv, 37, -1},
+    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丑丟下丑东丕上丕丙"sv, "private static void 丑丟下丑东丕上丕丙(GameObject 丅丆世丅不丈丄不丌) { }"sv, ""sv, 39, -1},
+    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丗三丗七丂丏丌七丐"sv, "private static void 丗三丗七丂丏丌七丐(GameObject 专且丘丌丆与丈丆业) { }"sv, ""sv, 41, -1},
+    {"Rilisoft.SettingsGameCenterButtonController"sv, "method"sv, "丟丝业一丈三丘丗专"sv, "private static void 丟丝业一丈三丘丗专(GameObject 下丈且丟丛不丌万且) { }"sv, ""sv, 43, -1},
 }};
 }

@@ -1,18 +1,18 @@
 //Type is in global namespace
 
-internal sealed class ExtractionMobsSpawnSettings : VTableHolder, 丌三业丗丞与丕下丅
+internal sealed class ExtractionMobsSpawnSettings : VTableHolder, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<东丄丘丐上丝丈丅丅, Int16> <>9__34_0; //Field offset: 0x8
+		public static Func<专丁且丈业一丞一丞, Int16> <>9__34_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal short 万丝世丁一丟丄丘世(东丄丘丐上丝丈丅丅 mob) { }
+		internal short 丂丘与丄丘丞丄万下(专丁且丈业一丞一丞 mob) { }
 
 	}
 
@@ -49,41 +49,41 @@ internal sealed class ExtractionMobsSpawnSettings : VTableHolder, 丌三业丗�
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕与一丑东丐业业万
+	private sealed class 丒且丕丈且三万丙丏
 	{
 		public Int16[] spawnedIds; //Field offset: 0x10
 
-		public 丕与一丑东丐业业万() { }
+		public 丒且丕丈且三万丙丏() { }
 
-		internal bool 丄丁丒丕不不丒世丈(东丄丘丐上丝丈丅丅 mob) { }
+		internal bool 业丏东与丆丁且万且(专丁且丈业一丞一丞 mob) { }
 
 	}
 
-	private static readonly string 一丛丂丑不丏上丅且; //Field offset: 0x0
-	private const short 丌丘下世丝专丄丆一; //Field offset: 0x0
-	private const string 丙三上丘不丌不丟丂; //Field offset: 0x0
-	private static ExtractionMobsSpawnSettings 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	private static readonly string 丈丐万丅一业丑下丘; //Field offset: 0x0
+	private const short 业专不七丘丅且丆丂; //Field offset: 0x0
+	private const string 丈且丟世丅丗一丌世; //Field offset: 0x0
+	private static ExtractionMobsSpawnSettings 丏世丑丌且丂业丒世; //Field offset: 0x8
 	[SerializeField]
 	private List<EMZoneSettings> _listSpawnZone; //Field offset: 0x30
 	[SerializeField]
 	private List<EMSpawnPointSettings> _bossSpawnPoint; //Field offset: 0x38
-	internal ControllerChangePhotonOwnerAndActivateBotMesh 万丂丌丙丁丆且丗七; //Field offset: 0x40
+	internal ControllerChangePhotonOwnerAndActivateBotMesh 丙丕丒丒丒丌丆专世; //Field offset: 0x40
 	[CompilerGenerated]
-	private BaseBot <东丏丛专丏丝与丅丑>k__BackingField; //Field offset: 0x48
-	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x50
-	private List<东丄丘丐上丝丈丅丅> 丕万业业下与丅丁丘; //Field offset: 0x58
-	private List<东丄丘丐上丝丈丅丅> 丏丄上丏丈七不与一; //Field offset: 0x60
-	private List<东丄丘丐上丝丈丅丅> 不丟世东下丌下丈丏; //Field offset: 0x68
-	private 东丄丘丐上丝丈丅丅 丛丙丟业丆上丟丅丒; //Field offset: 0x70
-	private int 丁丘万七丙丗丏丟世; //Field offset: 0x78
-	private bool 丕丑丂丞丗一万下丄; //Field offset: 0x7C
+	private BaseBot <丂丁丕丒丈业丕丁丙>k__BackingField; //Field offset: 0x48
+	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x50
+	private List<专丁且丈业一丞一丞> 丟丐丙丝丘世丞丛三; //Field offset: 0x58
+	private List<专丁且丈业一丞一丞> 与上与世与一业丂七; //Field offset: 0x60
+	private List<专丁且丈业一丞一丞> 与与丞丗业丄丑一丆; //Field offset: 0x68
+	private 专丁且丈业一丞一丞 丁丐丕万丕丌三丛丆; //Field offset: 0x70
+	private int 丂万丅丄三不丕丂丛; //Field offset: 0x78
+	private bool 丆丈丕与且丟且一一; //Field offset: 0x7C
 
-	internal static ExtractionMobsSpawnSettings 丑一三丏不丞上丅万
+	internal static ExtractionMobsSpawnSettings 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 79
 	}
 
-	internal BaseBot 丒一丆丒三丒丅丄丁
+	internal BaseBot 丘丑七下一东丅世专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -101,36 +101,36 @@ internal sealed class ExtractionMobsSpawnSettings : VTableHolder, 丌三业丗�
 
 	private void OnDisconnectedFromPhoton() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnMasterClientSwitched(丐下丏丘三丙上三三 丒上丑丁丞一世丛下) { }
+	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 万丈丁丕下与丝丂丈) { }
 
 	private void Update() { }
 
-	private void 丁一丟丛七三丛丒丙(Hashtable 丕世上丌丆丌丑丆且) { }
+	private string 丄丒丌世丈且业且丌(EMSpawnPointSettings 三东丄三一且丈专丄, Random 专丁三丞下丝丗一丅) { }
 
-	private void 丂丞下丒丐丆三丐东(int 一丅与下丂世丞与丘) { }
+	private void 三与丈世丙丌丒上丂(BotAiController 三专三与丝丏不丏丟) { }
 
-	[CompilerGenerated]
-	private void 七丁丂世万丒丗丛与(BaseBot 丞丟丙丅下万丒丙七) { }
+	private void 三丕万丂丁三丁丁丘() { }
 
-	private void 七下一业丟一丒丁丐(BotAiController 丗上丟丙丏且七丒万) { }
-
-	internal static ExtractionMobsSpawnSettings 丌丗丆丌不丑丝世下() { }
-
-	private string 与丏丞丕丌业丘丝丕(EMSpawnPointSettings 丘上世丟万且丙丝万, Random 丄且丂不上丁丛丛上) { }
-
-	private void 且丌丙丄丌不丄不丌() { }
+	private void 不丆丄丈丁三世三且(Object[] 丅丆丏丄七丂丑世七) { }
 
 	[CompilerGenerated]
-	internal BaseBot 世丑三丁业与丞不业() { }
+	internal BaseBot 不丏世丏丂丈丘丕丘() { }
 
-	private void 世业专丒一丘一丞下() { }
+	private void 丑东丄下一七丒三万() { }
 
-	private void 业上业世丛下丅丝丌(short 世丗且丁专丕丂丌丘, string 丅丞丂丙丂三业丟与) { }
+	internal static ExtractionMobsSpawnSettings 专丅丈丅丗七一丕丛() { }
 
-	private void 丝业丑丐丂三下丒丞() { }
+	private void 专丏上丏业丛丈丅丌(Hashtable 丅丆丏丄七丂丑世七) { }
 
-	private void 丟丗丗不万丛丏丅丐(Object[] 丕世上丌丆丌丑丆且) { }
+	private void 丗丛丅三丏丐且丞丅() { }
+
+	private void 世一东丆丏上丛丑世(int 东丅三丙丟丅一丘下) { }
+
+	[CompilerGenerated]
+	private void 世丏丁一丂丈丏丟丛(BaseBot 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丞七丕下且东万丕丝(short 丌东丒丕专丗丁与丄, string 丙丘丄上上与丛丆不) { }
 
 }

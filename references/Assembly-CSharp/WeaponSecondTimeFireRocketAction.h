@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponSecondTimeFireRocketAction.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "WeaponSecondTimeFireRocketAction"sv, "public class WeaponSecondTimeFireRocketAction : WeaponSecondTimeFireAction"sv, ""sv, 3, -1},
-    {"WeaponSecondTimeFireRocketAction"sv, "property"sv, "丁不七且丞世一三与"sv, "internal virtual bool 丁不七且丞世一三与"sv, ""sv, 6, -1},
-    {"WeaponSecondTimeFireRocketAction.丁不七且丞世一三与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 293"sv, ""sv, 8, -1},
+    {"WeaponSecondTimeFireRocketAction"sv, "property"sv, "丁丏七世丑丝一丕七"sv, "internal virtual bool 丁丏七世丑丝一丕七"sv, ""sv, 6, -1},
+    {"WeaponSecondTimeFireRocketAction.丁丏七世丑丝一丕七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 293"sv, ""sv, 8, -1},
     {"WeaponSecondTimeFireRocketAction"sv, "method"sv, "WeaponSecondTimeFireRocketAction"sv, "public WeaponSecondTimeFireRocketAction() { }"sv, ""sv, 11, -1},
-    {"WeaponSecondTimeFireRocketAction"sv, "method"sv, "与东丌下丛且丂丗丁"sv, "internal virtual void 与东丌下丛且丂丗丁() { }"sv, ""sv, 13, -1},
-    {"WeaponSecondTimeFireRocketAction"sv, "method"sv, "且丕丕丈一下业下丅"sv, "internal virtual bool 且丕丕丈一下业下丅() { }"sv, ""sv, 15, -1},
+    {"WeaponSecondTimeFireRocketAction"sv, "method"sv, "万丄丅三丝业丒丒东"sv, "internal virtual void 万丄丅三丝业丒丒东() { }"sv, ""sv, 13, -1},
+    {"WeaponSecondTimeFireRocketAction"sv, "method"sv, "丏丂丐世且东上丅丈"sv, "internal virtual bool 丏丂丐世且东上丅丈() { }"sv, ""sv, 15, -1},
 }};
 }

@@ -3,14 +3,14 @@
 internal class FlasksDungeonObject : SubscribeOnTriggerObject
 {
 	[CompilerGenerated]
-	private static Action<FlasksDungeonObject> 丞丑丙与七与丈丁一; //Field offset: 0x0
+	private static Action<FlasksDungeonObject> 丒七丗丝丏丞东丏丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<FlasksDungeonObject> 且丛丒丐上下丐七丑; //Field offset: 0x30
-	private bool 丛丌与上丘丝丞丘丁; //Field offset: 0x38
+	private Action<FlasksDungeonObject> 上上丌丈与丟世东丂; //Field offset: 0x30
+	private bool 东七丗丄不与世丘东; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip _clip; //Field offset: 0x40
 
-	internal event Action<FlasksDungeonObject> 且丛丒丐上下丐七丑
+	internal event Action<FlasksDungeonObject> 上上丌丈与丟世东丂
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -18,7 +18,7 @@ internal class FlasksDungeonObject : SubscribeOnTriggerObject
 		internal remove { } //Length: 172
 	}
 
-	internal static event Action<FlasksDungeonObject> 丞丑丙与七与丈丁一
+	internal static event Action<FlasksDungeonObject> 丒七丗丝丏丞东丏丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -30,24 +30,24 @@ internal class FlasksDungeonObject : SubscribeOnTriggerObject
 
 	private void OnDestroy() { }
 
-	private void OnMasterClientSwitched(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal void 一丆丙丐丑世万丄丒(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
-
-	protected virtual void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
+	internal static void 丂与专下丂丈丕七与(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丏丌丑丘丟世下丂丂(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
+	internal void 丆丑丅丏丄一七丒丈(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
+
+	protected virtual void 万丙丌丂丄下丁丘与(int 丌丄丝万业世丅丛且) { }
 
 	[CompilerGenerated]
-	internal void 丝丁且业万七不万丁(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
+	internal static void 丈上丅丏丑一万且万(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丞不丈万丒丘丈下一(Action<FlasksDungeonObject> 丞丟丙丅下万丒丙七) { }
+	internal void 下丘业丌丂丅丄丆与(Action<FlasksDungeonObject> 丒丂丐丘丂三丅丐丕) { }
 
 }

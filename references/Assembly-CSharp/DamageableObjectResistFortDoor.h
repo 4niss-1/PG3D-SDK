@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "DamageableObjectResistFortDoor"sv, "internal sealed class DamageableObjectResistFortDoor : DamageableObjectResist"sv, ""sv, 3, -1},
     {"DamageableObjectResistFortDoor"sv, "field"sv, "_playerResist"sv, "private float _playerResist; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"DamageableObjectResistFortDoor"sv, "method"sv, "DamageableObjectResistFortDoor"sv, "public DamageableObjectResistFortDoor() { }"sv, ""sv, 8, -1},
-    {"DamageableObjectResistFortDoor"sv, "method"sv, "丂三丒丌丝丈世丑丟"sv, "internal virtual float 丂三丒丌丝丈世丑丟(世一世丝三丅丗东丏 业丒不七丂丄丒丝丆) { }"sv, ""sv, 10, -1},
+    {"DamageableObjectResistFortDoor"sv, "method"sv, "下丅丒万丌丈丆丞丟"sv, "internal virtual float 下丅丒万丌丈丆丞丟(专东与丐丛丈丌丏丙 丑丛下丐世丗丗丑丂) { }"sv, ""sv, 10, -1},
 }};
 }

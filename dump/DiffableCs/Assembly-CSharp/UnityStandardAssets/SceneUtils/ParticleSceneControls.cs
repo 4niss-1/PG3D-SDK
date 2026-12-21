@@ -4,12 +4,12 @@ public class ParticleSceneControls : MonoBehaviour
 {
 	internal class DemoParticleSystem
 	{
-		public 丘丒丘丕不丞与丁丁 align; //Field offset: 0x10
+		public 丁世业丂与丟丒丂丈 align; //Field offset: 0x10
 		public int camOffset; //Field offset: 0x14
 		public string instructionText; //Field offset: 0x18
 		public int maxCount; //Field offset: 0x20
 		public float minDist; //Field offset: 0x24
-		public 丞丕丄丟丈丞丁丕丑 mode; //Field offset: 0x28
+		public 丙专下万东丝丙不万 mode; //Field offset: 0x28
 		public Transform transform; //Field offset: 0x30
 
 		public DemoParticleSystem() { }
@@ -24,21 +24,21 @@ public class ParticleSceneControls : MonoBehaviour
 
 	}
 
-	internal enum 丘丒丘丕不丞与丁丁 : int
+	internal enum 丁世业丂与丟丒丂丈 : int
 	{
 		Normal = 0,
 		Up = 1,
 	}
 
-	internal enum 丞丕丄丟丈丞丁丕丑 : int
+	internal enum 丙专下万东丝丙不万 : int
 	{
 		Activate = 0,
 		Instantiate = 1,
 		Trail = 2,
 	}
 
-	private static int 丆且丙不下下丙万丏; //Field offset: 0x0
-	private static DemoParticleSystem 丘丁丙丄丕丝丟上丈; //Field offset: 0x8
+	private static int 丂丌丟且丝丒丈丑丘; //Field offset: 0x0
+	private static DemoParticleSystem 丒丄与丙七丏丗丄丐; //Field offset: 0x8
 	public DemoParticleSystemList demoParticles; //Field offset: 0x20
 	public float spawnOffset; //Field offset: 0x28
 	public float multiply; //Field offset: 0x2C
@@ -50,11 +50,11 @@ public class ParticleSceneControls : MonoBehaviour
 	public Button nextButton; //Field offset: 0x58
 	public GraphicRaycaster graphicRaycaster; //Field offset: 0x60
 	public EventSystem eventSystem; //Field offset: 0x68
-	private ParticleSystemMultiplier 丁丟丁丕业丗三丗丐; //Field offset: 0x70
-	private List<Transform> 丁丗丘七上丙丁丈丘; //Field offset: 0x78
-	private Transform 丐万丌三丕上丑丝丘; //Field offset: 0x80
-	private Vector3 东丁丄且世下丄丁丁; //Field offset: 0x88
-	private Vector3 丞丙丁丏丗世丛且丑; //Field offset: 0x94
+	private ParticleSystemMultiplier 丒丌业丑丐一七丒丑; //Field offset: 0x70
+	private List<Transform> 丏丗丁丐丟东丞丐丅; //Field offset: 0x78
+	private Transform 丆下丁丙一丂丙丄丗; //Field offset: 0x80
+	private Vector3 且丄丅七丈丄丕丒丑; //Field offset: 0x88
+	private Vector3 专丞丙丝丞下丁七丝; //Field offset: 0x94
 
 	public ParticleSceneControls() { }
 
@@ -66,12 +66,12 @@ public class ParticleSceneControls : MonoBehaviour
 
 	private void Update() { }
 
-	private bool 丐东丅丌丒丟丂丂专() { }
+	private void 一丆丛丞丑世与丂下(int 一丌万丈丝丗不丕丞) { }
 
-	private void 丐丞业七世丞丞上丁() { }
+	private bool 七丏与下专丟下丘丐() { }
 
-	private void 丕东丙丅三丘上东丛() { }
+	private void 丐且丗丈丕专一且丗() { }
 
-	private void 世丞丈丁丛七丘上丅(int 丐丅丙丗与业丌上丅) { }
+	private void 丘丗专丅上业丙丒与() { }
 
 }

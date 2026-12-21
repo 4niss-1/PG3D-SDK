@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.LogLabelEntryView"sv, "field"sv, "_logEntryLabel"sv, "private UILabel _logEntryLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"PGCompany.LogLabelEntryView"sv, "field"sv, "handler"sv, "private ButtonHandler handler; //Field offset: 0x38"sv, "[SerializeField]"sv, 8, 56},
     {"PGCompany.LogLabelEntryView"sv, "method"sv, "LogLabelEntryView"sv, "public LogLabelEntryView() { }"sv, ""sv, 10, -1},
-    {"PGCompany.LogLabelEntryView"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(string 丙万七丅与丄一丝丞) { }"sv, ""sv, 12, -1},
-    {"PGCompany.LogLabelEntryView"sv, "method"sv, "上丗丑丞丌丒下丅不"sv, "private void 上丗丑丞丌丒下丅不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"PGCompany.LogLabelEntryView"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(string 且三专不丗不丄下丙) { }"sv, ""sv, 12, -1},
+    {"PGCompany.LogLabelEntryView"sv, "method"sv, "下丈丘七上丒丂且丘"sv, "private void 下丈丘七上丒丂且丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, "[CompilerGenerated]"sv, 15, -1},
 }};
 }

@@ -2,7 +2,7 @@
 
 public class MinigunController : MonoBehaviour
 {
-	private enum 丄丁丗丂与丟丄七丕 : int
+	private enum 丅丑丒丈一世丞丄丐 : int
 	{
 		X = 0,
 		Y = 1,
@@ -19,7 +19,7 @@ public class MinigunController : MonoBehaviour
 	[SerializeField]
 	private bool invertRotationDouble; //Field offset: 0x31
 	[SerializeField]
-	private 丄丁丗丂与丟丄七丕 gunRotationAxis; //Field offset: 0x34
+	private 丅丑丒丈一世丞丄丐 gunRotationAxis; //Field offset: 0x34
 	[SerializeField]
 	private bool rotateRight; //Field offset: 0x38
 	[Header("Rotation settings")]
@@ -55,33 +55,33 @@ public class MinigunController : MonoBehaviour
 	private Transform[] gunBoneOthers; //Field offset: 0x88
 	[SerializeField]
 	private Boolean[] invertRotationOthers; //Field offset: 0x90
-	private AudioSource 丑丈丛不不丒下不丞; //Field offset: 0x98
-	private AudioSource 丘丝丅万丐与七丟丝; //Field offset: 0xA0
-	private float 丕丄丑丝丒丌不东万; //Field offset: 0xA8
-	private float 七丄丘且不丑丄丌一; //Field offset: 0xAC
-	private int 丘一业丒丗丅下丙东; //Field offset: 0xB0
-	private bool 万丄丆丟下丒丌三丝; //Field offset: 0xB4
-	private WeaponSounds 丙丗丛丟丁万丕东世; //Field offset: 0xB8
-	private float 丞七丌一与业丞且丌; //Field offset: 0xC0
-	private float 丆业不一丗丏一不专; //Field offset: 0xC4
-	internal float 丆不一下丈丞丅七丈; //Field offset: 0xC8
-	private float 丗丒丒丘丛不丒业丄; //Field offset: 0xCC
-	private bool 丈东丈下丐丕丘世上; //Field offset: 0xD0
+	private AudioSource 与丑万丘丛丂丗东丅; //Field offset: 0x98
+	private AudioSource 世丐丈丂与专丙丆业; //Field offset: 0xA0
+	private float 丞丐专丁不丆业与三; //Field offset: 0xA8
+	private float 丐七与下丄丟丂东丕; //Field offset: 0xAC
+	private int 七一丝不下丄丟丝与; //Field offset: 0xB0
+	private bool 丝七不丁丆丁丙丟一; //Field offset: 0xB4
+	private WeaponSounds 丆丌丝不世东不上七; //Field offset: 0xB8
+	private float 丄上丟七丘不丏与丒; //Field offset: 0xC0
+	private float 不东丐丆不丗丂丘下; //Field offset: 0xC4
+	internal float 一东七下丛业丘与丁; //Field offset: 0xC8
+	private float 丕且丟丄丗丛丒与丌; //Field offset: 0xCC
+	private bool 丐丟一丗丒三丄下丌; //Field offset: 0xD0
 	[SerializeField]
 	internal bool shouldStopRotationForReloading; //Field offset: 0xD1
 	public int currentInstantShoot; //Field offset: 0xD4
 	[Header("Затычка для босса кубика")]
 	public bool identityRotation; //Field offset: 0xD8
-	private bool 丁丏丂丘丁丝丁丗丕; //Field offset: 0xD9
+	private bool 业丏丁上丑下丞丞丂; //Field offset: 0xD9
 
-	internal float 下丟下万丝下丘丈丏
-	{
-		internal get { } //Length: 309
-	}
-
-	internal bool 丒丑不丆丌丕丁丆丝
+	internal bool 丁与下丂丐丕业丅丆
 	{
 		internal get { } //Length: 32
+	}
+
+	internal float 万丂丗一且世丆七丙
+	{
+		internal get { } //Length: 309
 	}
 
 	public MinigunController() { }
@@ -90,24 +90,24 @@ public class MinigunController : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 七丛东七丗丁世丐丌() { }
+	internal void 丁七丏七世丅丑丄下() { }
 
-	internal bool 丅丆业专上丆丏丛丈() { }
+	internal float 丂丛丗丛丒丗七丘一() { }
 
-	internal void 丅专与一丐七丏丒上() { }
+	private void 七一不丂不世东上下() { }
 
-	internal void 上丟丅丂上且丗丐丄() { }
+	private void 七一不丂不世东上下(Transform 专丟世东丆丆世不丑, bool 丆丕丙七专万下万上 = false) { }
 
-	internal void 与丟丘且丐丙丆丏丗() { }
+	internal void 万丒与七丝丈业丕丛() { }
 
-	internal void 丕丒丝丞与东下丏丕() { }
+	internal void 上一与业丝下丕丏专() { }
 
-	internal void 丘丕与东丂丑丑丕万() { }
+	internal void 上丏丛丄丞丝丕丄不() { }
 
-	internal float 业丈专专丁丑丈丒丙() { }
+	internal void 且丑一丁与丒三专丁() { }
 
-	private void 丝丄七一三三丑与七() { }
+	internal bool 世丁丝丕丒丄不丟丘() { }
 
-	private void 丝丄七一三三丑与七(Transform 且丏且七丑专三东丏, bool 七丘丑上一且丌世丘 = false) { }
+	internal void 丟与不三丐丘且丕世() { }
 
 }

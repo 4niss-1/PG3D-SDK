@@ -3,7 +3,7 @@
 public class CrateOpenWindowController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业世东丄丄世丝业丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丛丆丆丛丐业不丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class CrateOpenWindowController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业世东丄丄世丝业丏(int <>1__state) { }
+		public 万丛丆丆丛丐业不丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,25 +55,25 @@ public class CrateOpenWindowController : MonoBehaviour
 	public float animationDuration; //Field offset: 0x78
 	public float animationSpeedMultiplyer; //Field offset: 0x7C
 	public PositionHolder posHolder; //Field offset: 0x80
-	private bool 业三丟丗丟丑一世专; //Field offset: 0x88
-	private Coroutine 与下丁丄丛丏丟万丑; //Field offset: 0x90
+	private bool 丛七丗丂专一丛丅丘; //Field offset: 0x88
+	private Coroutine 丏专丈专专丁丛业丝; //Field offset: 0x90
 	[CompilerGenerated]
-	private Dictionary<String, Int32> <丕万丙丄丁专下丆丑>k__BackingField; //Field offset: 0x98
-	private List<String> 下丌丂丐万与且丕丝; //Field offset: 0xA0
-	private bool 世丆丙丛万丅上丙丝; //Field offset: 0xA8
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0xB0
+	private Dictionary<String, Int32> <一丐丄丝丞丙七业丑>k__BackingField; //Field offset: 0x98
+	private List<String> 丁丈不丁三丏丌不与; //Field offset: 0xA0
+	private bool 丗上丑丑丁丑丈丝丞; //Field offset: 0xA8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0xB0
 
-	private Dictionary<String, Int32> 丁下且丄丈丌丛丕丗
+	private UIBasicSprite[] 丅丂万丙丑与丏七丕
+	{
+		private get { } //Length: 5
+	}
+
+	private Dictionary<String, Int32> 丈丘丑丁丁一丝丌七
 	{
 		[CompilerGenerated]
 		private get { } //Length: 8
 		[CompilerGenerated]
 		private set { } //Length: 19
-	}
-
-	private UIBasicSprite[] 丟万三三丟丁三专丌
-	{
-		private get { } //Length: 5
 	}
 
 	public CrateOpenWindowController() { }
@@ -84,23 +84,23 @@ public class CrateOpenWindowController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丄丂与丅一丁万丈丞() { }
+	private void 丆与丒丒丛丂丗业丁() { }
 
-	private void 丅三丏丂且丘丒丁丘() { }
+	private void 万丏且丝与丁业七丝() { }
 
-	[IteratorStateMachine(typeof(业世东丄丄世丝业丏))]
-	private IEnumerator 与业丟丁世业下丁丁() { }
+	private UIBasicSprite[] 丌丏丑七丈丐丒丟世() { }
 
-	[CompilerGenerated]
-	private Dictionary<String, Int32> 专丁丄一丁丂三丈丝() { }
-
-	private void 专丈丐丟不下万上东() { }
-
-	private UIBasicSprite[] 且丁丑世万丌丟丞丑() { }
+	[IteratorStateMachine(typeof(万丛丆丆丛丐业不丑))]
+	private IEnumerator 丏业丗丛且世丈丕丙() { }
 
 	[CompilerGenerated]
-	private void 丛不丐丅丁丈丄丙丅(Dictionary<String, Int32> 丞丟丙丅下万丒丙七) { }
+	private void 丐万丕丅丙丛丘不不(Dictionary<String, Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 东业东万且丕丑上上() { }
+	private void 业与丙万丝上东世丌() { }
+
+	private void 东下不与丌丛世丗下() { }
+
+	[CompilerGenerated]
+	private Dictionary<String, Int32> 东丗丒丐且丆丑丕丂() { }
 
 }

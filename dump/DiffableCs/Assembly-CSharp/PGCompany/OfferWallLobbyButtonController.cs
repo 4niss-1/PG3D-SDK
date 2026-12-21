@@ -12,7 +12,7 @@ internal sealed class OfferWallLobbyButtonController : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丙丈丞丐丙丟丒丅且(OfferWallView view) { }
+		internal void 丁下丘丟丂丄业丛丛(OfferWallView view) { }
 
 	}
 
@@ -27,8 +27,8 @@ internal sealed class OfferWallLobbyButtonController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丄三业七丅丟丈丅且(丑一丏丛丅丅丘丟不 丕世上丌丆丌丑丆且) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丘丗下丙世丐且东丐(丅丄丕丗丛丁丅上丗 丅丆丏丄七丂丑世七) { }
 
 }

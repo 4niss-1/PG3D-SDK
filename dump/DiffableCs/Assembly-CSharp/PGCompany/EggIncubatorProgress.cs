@@ -25,14 +25,14 @@ public class EggIncubatorProgress
 
 	public EggIncubatorProgress() { }
 
-	public EggIncubatorProgress(string 丒一丗丏丏业丑丑丟, int 不丅丈业丙丆不丑丂) { }
+	public EggIncubatorProgress(string 丏东丙丛上丕丞丘不, int 丞丛专丏丐丈丏丌七) { }
 
 	public int get_DataServerId() { }
 
 	public virtual string ToString() { }
 
-	internal static EggIncubatorProgress 丏丑不下丂丂丌不万(Dictionary<String, Object> 上丗丝万七丅丏万且) { }
+	internal static EggIncubatorProgress 丈万一丏专丞丞丞丛(Dictionary<String, Object> 业丑丞世丝丟丞丂丕) { }
 
-	internal static Dictionary<String, Object> 丑业七丘丁丅七丑且(EggIncubatorProgress 丂丆丘万丐丂丘丂丟) { }
+	internal static Dictionary<String, Object> 世业丑下七不一东丝(EggIncubatorProgress 丙丗世丙与专丅丟丑) { }
 
 }

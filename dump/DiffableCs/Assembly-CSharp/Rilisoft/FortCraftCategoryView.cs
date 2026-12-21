@@ -6,17 +6,17 @@ public class FortCraftCategoryView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丐与丘世一一不丁丕, Boolean> <>9__7_0; //Field offset: 0x8
+		public static Func<上丙丄丙丌丂世丌三, Boolean> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁丐丂丐七三丟三丞(丐与丘世一一不丁丕 i) { }
+		internal bool 丆专丆下丘丅丙丛且(上丙丄丙丌丂世丌三 i) { }
 
 	}
 
-	private Color 丏三与丂下上万不丂; //Field offset: 0x20
+	private Color 不丘业丒丌七下丝不; //Field offset: 0x20
 	[SerializeField]
 	private FortItemGroupType _groupType; //Field offset: 0x30
 	[SerializeField]

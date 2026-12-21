@@ -3,12 +3,12 @@
 internal sealed class DeleteAccountWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丈丌丗不丕丞丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丙丘不东丛丏专与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public DeleteAccountWindow <>4__this; //Field offset: 0x20
-		private Task<丙业七万丙与与丏一> <removeAccountTask>5__2; //Field offset: 0x28
+		private Task<丗与世丟世三丟丈不> <removeAccountTask>5__2; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ internal sealed class DeleteAccountWindow : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丈丌丗不丕丞丏丏(int <>1__state) { }
+		public 丛丙丘不东丛丏专与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class DeleteAccountWindow : MonoBehaviour
 
 	}
 
-	private const string 丏东一丘丅丕丒业丁; //Field offset: 0x0
+	private const string 丙丌七丙丈七丟丗丏; //Field offset: 0x0
 	[SerializeField]
 	private GameObject InactiveDeleteAccountButton; //Field offset: 0x20
 	[SerializeField]
@@ -60,10 +60,10 @@ internal sealed class DeleteAccountWindow : MonoBehaviour
 	private string ErrorMessageKey; //Field offset: 0x58
 	[SerializeField]
 	private string FakeMultiplayerMessageKey; //Field offset: 0x60
-	private Coroutine 与丕丗上丁丕下一业; //Field offset: 0x68
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x70
+	private Coroutine 丆丏丁丄丁世丌不业; //Field offset: 0x68
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
 
-	internal bool 丄丄丄世丂丗丕丅丐
+	internal bool 丈专东丏丏一丅丕丂
 	{
 		internal get { } //Length: 99
 	}
@@ -80,18 +80,18 @@ internal sealed class DeleteAccountWindow : MonoBehaviour
 
 	public void OnInputFieldSubmitted() { }
 
+	[IteratorStateMachine(typeof(丛丙丘不东丛丏专与))]
+	private IEnumerator 一上丙与丞丈与丒一() { }
+
+	internal bool 丄东丏丟专丂丑丄丗() { }
+
 	[CompilerGenerated]
-	private void 丆世业业一专且丘东() { }
+	private void 丑丄丘专丞丅丐东万() { }
 
-	private void 丈万丛三丝丞丟七丁() { }
+	private void 丕丘下丅丆丘丗丑一() { }
 
-	internal bool 下丝丐与与丗丕专一() { }
+	private void 丝一丘丗丙三业丄丗() { }
 
-	[IteratorStateMachine(typeof(七丈丌丗不丕丞丏丏))]
-	private IEnumerator 与丒与上丟丘丗七一() { }
-
-	private void 业丘丕与下丁东丕下() { }
-
-	private void 丝三不丆丌丈丛丄与() { }
+	private void 丝专丏三丘与专七且() { }
 
 }

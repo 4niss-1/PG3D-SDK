@@ -4,11 +4,11 @@
 [RequireComponent(typeof(UILabel))]
 public class TypewriterEffect : MonoBehaviour
 {
-	private struct 一东丌丝丈丗丐七丙
+	private struct 丛丅丟与丈丕丒丐与
 	{
-		public int 东三丑丗丟丟丑丘与; //Field offset: 0x0
-		public string 丘业丑丕丕丅丙与不; //Field offset: 0x8
-		public float 丗丑丝丛不丄业丁万; //Field offset: 0x10
+		public int 丄三东丂丘丅丅丄一; //Field offset: 0x0
+		public string 丁业丞万丌丄丘丕上; //Field offset: 0x8
+		public float 丌丌丏丁一下丕丑业; //Field offset: 0x10
 
 	}
 
@@ -20,15 +20,15 @@ public class TypewriterEffect : MonoBehaviour
 	public UIScrollView scrollView; //Field offset: 0x30
 	public bool keepFullDimensions; //Field offset: 0x38
 	public List<EventDelegate> onFinished; //Field offset: 0x40
-	private UILabel 上七丑专丄世丌丁丈; //Field offset: 0x48
-	private string 丅丙丙下一业专丌东; //Field offset: 0x50
-	private int 丕丙三下丝且万丗丂; //Field offset: 0x58
-	private float 与东丄丒丝丝丌与业; //Field offset: 0x5C
-	private bool 丏丄丘业世丁丆丛丂; //Field offset: 0x60
-	private bool 业丈丅丛丄丂下丕丆; //Field offset: 0x61
-	private 专丒三丂丘丞三三丂<一东丌丝丈丗丐七丙> 丐万丗七与丐专丁七; //Field offset: 0x68
+	private UILabel 且万丏丄丅丆丁丄不; //Field offset: 0x48
+	private string 上丘与丛世丐专下下; //Field offset: 0x50
+	private int 世与丈专丕七丁丘丑; //Field offset: 0x58
+	private float 丟业丝七与丝且丙丒; //Field offset: 0x5C
+	private bool 业东丐万丙且万丑丆; //Field offset: 0x60
+	private bool 上丗丏专丌业丟专丞; //Field offset: 0x61
+	private 丆不丆丐丈世丕东丏<丛丅丟与丈丕丒丐与> 三与丘世不丆丂丂世; //Field offset: 0x68
 
-	public bool 丅丐丛丛丞丟万丆丕
+	public bool 世丙丑丆丅丌万丟下
 	{
 		 get { } //Length: 5
 	}

@@ -2,9 +2,9 @@ namespace PGCompany.NewWeaponSystem.Components;
 
 public class WeaponComponent : PGBehaviour
 {
-	private bool 丒不丞丗丗下丟丁东; //Field offset: 0x50
+	private bool 东万一丆一东丙丁丏; //Field offset: 0x50
 
-	public bool 且业丆丂丁上不七下
+	public bool 七丙业下丐丛与丈业
 	{
 		 get { } //Length: 5
 	}

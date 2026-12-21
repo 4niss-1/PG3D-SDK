@@ -2,14 +2,14 @@
 
 internal abstract class ProgressViewBase : MonoBehaviour
 {
-	protected 丘丆业上丟上业三万 丅丅丏丆丁与丝上丕; //Field offset: 0x20
+	protected 东丟丝一丑丘丄丅丐 且丈丏丛丙下七丛丟; //Field offset: 0x20
 
 	protected ProgressViewBase() { }
 
-	internal 丘丆业上丟上业三万 丆丄丏丑丈不上东世() { }
+	internal 东丟丝一丑丘丄丅丐 丂下三丁丐世丄丛丁() { }
 
-	protected abstract void 三丐丅丘丅七丝丅丟(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }
+	protected abstract void 丑丈丟丕专丞丘专丒(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }
 
-	internal void 业万丝不一东丝世万(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }
+	internal void 东丆丅丗丒丐三丅丐(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }
 
 }

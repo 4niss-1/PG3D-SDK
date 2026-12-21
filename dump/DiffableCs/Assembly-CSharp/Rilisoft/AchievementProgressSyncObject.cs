@@ -3,16 +3,16 @@ namespace Rilisoft;
 public class AchievementProgressSyncObject
 {
 	[CompilerGenerated]
-	private sealed class 不丁丟上专丄与丈丞
+	private sealed class 一丆丞丁业丗丈丆专
 	{
 		public AchievementProgressSyncObject o; //Field offset: 0x10
 		public AchievementProgressSyncObject <>4__this; //Field offset: 0x18
 
-		public 不丁丟上专丄与丈丞() { }
+		public 一丆丞丁业丗丈丆专() { }
 
-		internal bool 丕七七丆丁丅丕丁丐(AchievementProgressData d) { }
+		internal bool 七一东丌上世万丝丅(AchievementProgressData k) { }
 
-		internal bool 丘丑丗丟七丐丒东三(AchievementProgressData k) { }
+		internal bool 丗丗丂专七丕业三丑(AchievementProgressData d) { }
 
 	}
 
@@ -32,18 +32,18 @@ public class AchievementProgressSyncObject
 
 	public AchievementProgressSyncObject() { }
 
-	public AchievementProgressSyncObject(List<AchievementProgressData> 丘与一一丄丄业丈万) { }
+	public AchievementProgressSyncObject(List<AchievementProgressData> 丙丙丝与丑业丐丄丄) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	internal bool get_Conflicted() { }
 
 	public List<AchievementProgressData> get_ProgressData() { }
 
-	internal static string 丒丟下丌丕三丈丈业(AchievementProgressSyncObject 与七丂专东丗业上丒) { }
+	internal static string 万丞业一丄丝丝丆专(AchievementProgressSyncObject 丈丈丟丛丑三丑且专) { }
 
-	internal void 丕丐丙下上丁丝丐丑() { }
+	internal static AchievementProgressSyncObject 丘丘世丒丛专丏业丗(string 丅丝丂丑丈丛丞丌专) { }
 
-	internal static AchievementProgressSyncObject 世丁丌丄七丂不丂丛(string 丏丆丟与且丙与七业) { }
+	internal void 东上三丄上丈丙丆丟() { }
 
 }

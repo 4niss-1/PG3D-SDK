@@ -9,8 +9,8 @@ internal sealed class HintController : MonoBehaviour
 		public string hintText; //Field offset: 0x20
 		public Vector3 relativeHintPosition; //Field offset: 0x28
 		public Vector3 relativeLabelPosition; //Field offset: 0x34
-		public 且业专东丏七丏三丁 showReason; //Field offset: 0x40
-		public 且一丅丌丞一上丗与 hideReason; //Field offset: 0x44
+		public 丛丂丆且丆七丙丛丞 showReason; //Field offset: 0x40
+		public 丆丟一丆丄丂专丕丌 hideReason; //Field offset: 0x44
 		public UIButton[] buttonsToBlock; //Field offset: 0x48
 		public GameObject[] objectsToHide; //Field offset: 0x50
 		[HideInInspector]
@@ -31,19 +31,25 @@ internal sealed class HintController : MonoBehaviour
 		public Vector3 manualArrowRotation; //Field offset: 0x88
 		public string indicatedSpriteName; //Field offset: 0x98
 		public bool manualLabelPivot; //Field offset: 0xA0
-		public 丄丗丕一丘丟丌丝专 labelPivot; //Field offset: 0xA4
+		public 丗与丙丏且丌丛丛丅 labelPivot; //Field offset: 0xA4
 		[HideInInspector]
 		public string defaultSpriteName; //Field offset: 0xA8
 		public bool enableColliders; //Field offset: 0xB0
 		public GameObject collidersObj; //Field offset: 0xB8
-		public 七与丝丗丌上东丞三 trainingStage; //Field offset: 0xC0
+		public 丙丌丞下丗上七丞丈 trainingStage; //Field offset: 0xC0
 
 		public HintItem() { }
 
 	}
 
+	internal enum 丅与丕三专丐业万丑 : int
+	{
+		onStart = 0,
+		onEnable = 1,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丂丂且专万丂丌丒东 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丘丞丒丘丝丅七丆 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -65,7 +71,7 @@ internal sealed class HintController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丂且专万丂丌丒东(int <>1__state) { }
+		public 丅丘丞丒丘丝丅七丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -89,20 +95,14 @@ internal sealed class HintController : MonoBehaviour
 
 	}
 
-	internal enum 丄业丏专丐业丈丏丅 : int
-	{
-		onStart = 0,
-		onEnable = 1,
-	}
-
-	internal enum 且一丅丌丞一上丗与 : int
+	internal enum 丆丟一丆丄丂专丕丌 : int
 	{
 		None = 0,
 		ButtonClick = 1,
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丗下丈丞七上丑世 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上七丆三不丙丟丛专 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -124,7 +124,7 @@ internal sealed class HintController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丗下丈丞七上丑世(int <>1__state) { }
+		public 上七丆三不丙丟丛专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -148,7 +148,7 @@ internal sealed class HintController : MonoBehaviour
 
 	}
 
-	internal enum 且业专东丏七丏三丁 : int
+	internal enum 丛丂丆且丆七丙丛丞 : int
 	{
 		New = 0,
 		PlayerDay = 1,
@@ -158,21 +158,21 @@ internal sealed class HintController : MonoBehaviour
 		OpenByScript = 5,
 	}
 
-	private static readonly List<HintController> 丝丌丐丆丟丆丑丒丕; //Field offset: 0x0
-	internal static bool 不东不不丈丌丆丛丒; //Field offset: 0x8
-	public 丄业丏专丐业丈丏丅 typeRegister; //Field offset: 0x20
+	private static readonly List<HintController> 丌丑丑万丕丅且丌丆; //Field offset: 0x0
+	internal static bool 万且且七丂丘东丟丟; //Field offset: 0x8
+	public 丅与丕三专丐业万丑 typeRegister; //Field offset: 0x20
 	public HintObject hintObject; //Field offset: 0x28
 	public HintItem[] hints; //Field offset: 0x30
-	private readonly List<HintItem> 丁下丄丙丑不与三丕; //Field offset: 0x38
-	private EventDelegate 丟丗丈专丌丛丟丐与; //Field offset: 0x40
-	private HintItem 不丐丁不丁一一丒与; //Field offset: 0x48
+	private readonly List<HintItem> 与丄丟丆丄丈丒丅专; //Field offset: 0x38
+	private EventDelegate 世且丑不下丟丙丁丆; //Field offset: 0x40
+	private HintItem 丘专七丟丒丁丂七丑; //Field offset: 0x48
 
-	internal static bool 丄三丑丑丑丞三丄下
+	internal static bool 一七丄丗丝三丙丘丂
 	{
 		internal get { } //Length: 195
 	}
 
-	internal static HintController 上业三三专丝世业世
+	internal static HintController 三丄丌丛丏丅与丗丏
 	{
 		internal get { } //Length: 177
 	}
@@ -191,30 +191,30 @@ internal sealed class HintController : MonoBehaviour
 
 	public void ShowNext() { }
 
-	[IteratorStateMachine(typeof(且丗下丈丞七上丑世))]
-	public IEnumerable ShowNextD(float 丘丗丙上且三丒丏丛) { }
+	[IteratorStateMachine(typeof(上七丆三不丙丟丛专))]
+	public IEnumerable ShowNextD(float 世专丏丘丌下业与丄) { }
 
 	private void Start() { }
 
 	public void StartShow() { }
 
-	internal void 丆三丟丕下一专丈专(string 丞七专万丞丐一三丒) { }
+	internal static HintController 一世丝东丒与丗且丘() { }
 
-	private void 丈丑一一东丛与丒丄() { }
+	internal static bool 丂下丂业东丁丒世万() { }
 
-	internal static HintController 丌七丟丏万丟丁丟业() { }
+	internal void 丅丘世丐七丞丈丕丝() { }
 
-	[IteratorStateMachine(typeof(丂丂且专万丂丌丒东))]
-	private IEnumerable 与丛丂三丞丝丞丐业(float 丘丗丙上且三丒丏丛) { }
+	private void 丒丅世丛丑与丈丈丆() { }
 
-	internal void 丗丙下业且丅丈丄丅(string 丞七专万丞丐一三丒, float 丏一丒上丛丝丏三丌 = 0) { }
+	internal void 专丆万丕东丛丐专丈(string 丆万丘丑七专丆七且, float 丄且丙丐上丞丅且丅 = 0) { }
 
-	internal static bool 丘丄丘不丂且丕世丟() { }
+	[IteratorStateMachine(typeof(丅丘丞丒丘丝丅七丆))]
+	private IEnumerable 丗万丆丕专下专丄丗(float 世专丏丘丌下业与丄) { }
 
-	internal void 业丐不万丙丙与丟东() { }
+	internal void 世丅丈丅丙与与三与(string 丆万丘丑七专丆七且) { }
 
-	private bool 东丘丏上丌与万丒丂(HintItem 一丞业丏丟丛丅万丟) { }
+	internal void 丙不下丆专丐万丄丌() { }
 
-	internal void 丝且丆丅不万不一丈() { }
+	private bool 丞且万丄业丌丂丄丟(HintItem 丒丑丘不与万丏丈丕) { }
 
 }

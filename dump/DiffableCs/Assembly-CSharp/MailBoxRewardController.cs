@@ -2,26 +2,26 @@
 
 internal sealed class MailBoxRewardController : PGBehaviour
 {
-	internal static MailBoxRewardController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static MailBoxRewardController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <丌丑下丏丐丕下与上>k__BackingField; //Field offset: 0x8
-	internal bool 丝丘丆一业业丙丐七; //Field offset: 0x50
-	private MailBoxRewardWindow 且三业丑丕丐下丒丑; //Field offset: 0x58
-	internal 丘丒七万丁丅下且丆 东丌不一一丐业丅不; //Field offset: 0x60
-	internal 丑丑丗丂丝丗丕三专 丟丅丁世丆丏万丄丏; //Field offset: 0x68
-	private bool 丁丑丂丐丞丂丟丑下; //Field offset: 0x70
+	private static bool <丞丒丞丞丝丘下丐丂>k__BackingField; //Field offset: 0x8
+	internal bool 不七三丙丟丅一丌丝; //Field offset: 0x50
+	private MailBoxRewardWindow 丐丐下丒丄丒丟丄丁; //Field offset: 0x58
+	internal 丘东丏不丟七丌一一 不丟丗东与丝丘世万; //Field offset: 0x60
+	internal 丅丂丈丄丆丟专丟万 丑东丏世丒丒东丆丕; //Field offset: 0x68
+	private bool 丈丞丐丒不丌不万丕; //Field offset: 0x70
 
-	internal static bool 万丏业且丈丒丏不丙
+	internal 丘东丏不丟七丌一一 丄三业三业丑业且丑
+	{
+		internal get { } //Length: 5
+	}
+
+	internal static bool 丆丐丗丙万东丆丙三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
 		[CompilerGenerated]
 		private set { } //Length: 84
-	}
-
-	internal 丘丒七万丁丅下且丆 丗丐东丌一丆丁丄丕
-	{
-		internal get { } //Length: 5
 	}
 
 	private static MailBoxRewardController() { }
@@ -30,40 +30,40 @@ internal sealed class MailBoxRewardController : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
+
+	private void 丂丁丝世丏七不丘丝(List<Int32> 丑丑专丆丂丕且业丐) { }
+
+	internal 业丛下丘丂丗专丟丒 丂丏丕与丕专丒且丝() { }
+
+	internal void 七万一丝丙丌上丅丙(int 且丑一丆丁丆丁丂丏, string 不丌丝东业丐不丞丅) { }
+
+	private List<Int32> 七专丕丁与丅丏下专(List<Object> 世丂世丙且丈丕下丘) { }
 
 	[CompilerGenerated]
-	private static void 一与丞丝丐丛上东丅(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 丄丆丘丈丅世丗三丑() { }
 
-	internal bool 七丘上七一三三业不(int 三丄丛丛丌丂三丂丏) { }
+	internal bool 丅丈丕丅上业下一七(int 丅丐丝与一丌丛丑丒) { }
 
-	internal void 三且丒世不丒丄丛丐() { }
+	internal void 丅丟丛下丅下丛丟丈(int 丅丐丝与一丌丛丑丒) { }
+
+	internal void 丆七丝丒东丐丐丈东(业丛下丘丂丗专丟丒 丙与丌丆丑丒东三专) { }
+
+	internal void 万丆丟丁丄丐丘丁丅() { }
+
+	internal void 万三万一丑且丁丁丏() { }
+
+	private void 万丗丒丈丗丂七丝一() { }
+
+	internal 丘东丏不丟七丌一一 下东丑世业一丁丗丑() { }
+
+	private void 丘不丝丅丟丆丝丑丌(List<Int32> 业丑丞世丝丟丞丂丕) { }
 
 	[CompilerGenerated]
-	internal static bool 上丄丁东专丙不不七() { }
+	private static void 业丂丕丕下丏丏专丗(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private List<Int32> 不下丂七丅丝丘丘万(List<Object> 一丞七万丞丕世丏丒) { }
+	private void 丛丙七丂与丛丈不丏(bool 丟丕丝丏丏丞一世七) { }
 
-	internal void 与一丐丟丆三丐丟业(int 三与丟七丈丄丑丄万, string 与丟丒下上世丒丗上) { }
-
-	internal 丘丒七万丁丅下且丆 与丆专东下上专丅三() { }
-
-	private void 丐一丟业与下七世专(bool 专丙丏丒不三三三与) { }
-
-	internal void 丑丁丐且不业下万丅() { }
-
-	internal 丙且丄丞丑丗东丏丑 专丝不丏丑东丈东丕() { }
-
-	private void 且丗丈丁丘世丘丙丈(List<Int32> 上丗丝万七丅丏万且) { }
-
-	internal void 丕七一丐万上丐丄丏(丙且丄丞丑丗东丏丑 丑七三丑丘丄万业丕) { }
-
-	internal List<Int32> 丙不丈东一丗丄丈丆() { }
-
-	private void 丞丆东丆专业业专丅(List<Int32> 上丟与业丆七丌专七) { }
-
-	private void 丞丘丒业丝丗丏业丏() { }
-
-	internal void 丟丐不丈三丙丈与丌(int 三丄丛丛丌丂三丂丏) { }
+	internal List<Int32> 丟专下丘丅丝丟且与() { }
 
 }

@@ -3,7 +3,7 @@
 public class CampaignActivatorByBoss : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂下世业七丕丝世丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丆丏丑丕丞丞世下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class CampaignActivatorByBoss : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂下世业七丕丝世丕(int <>1__state) { }
+		public 三丆丏丑丕丞丞世下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,21 +46,21 @@ public class CampaignActivatorByBoss : PGBehaviour
 	private List<GameObject> objectsToDeactivateOnBossSpawn; //Field offset: 0x58
 	[SerializeField]
 	private GameObject MockedBoss; //Field offset: 0x60
-	private BotAiController 三下且一下丐丑丑丗; //Field offset: 0x68
+	private BotAiController 丅丘丒丞丕七丂丐七; //Field offset: 0x68
 
-	private ZombieCreator 业不丏且上丂丘丘下
+	private ZombieCreator 且丁丐三丆丈丆丄七
 	{
 		private get { } //Length: 78
 	}
 
 	public CampaignActivatorByBoss() { }
 
-	[IteratorStateMachine(typeof(丂下世业七丕丝世丕))]
+	[IteratorStateMachine(typeof(三丆丏丑丕丞丞世下))]
 	private IEnumerator Start() { }
 
 	[CompilerGenerated]
-	private bool 丅上丒不上丙万丗三() { }
+	private bool 一下丈东七东业丈下() { }
 
-	private ZombieCreator 丐丞丅丙丏且丁东且() { }
+	private ZombieCreator 丌东业丕丗丘丙丆东() { }
 
 }

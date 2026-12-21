@@ -2,7 +2,7 @@
 
 public class ConnectSceneSelectMap : MonoBehaviour
 {
-	private static ConnectSceneSelectMap 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static ConnectSceneSelectMap 丏世丑丌且丂业丒世; //Field offset: 0x0
 	public UIGrid customButtonsGrid; //Field offset: 0x20
 	public GameObject customButtonsContainer; //Field offset: 0x28
 	public GameObject mapPreviewTexture; //Field offset: 0x30
@@ -33,19 +33,19 @@ public class ConnectSceneSelectMap : MonoBehaviour
 	public SelectMapPanel ArmRaceMapPanel; //Field offset: 0xF8
 	public GameObject armRaceContainer; //Field offset: 0x100
 
-	internal static ConnectSceneSelectMap 丑一三丏不丞上丅万
+	internal static ConnectSceneSelectMap 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 813
 	}
 
 	public ConnectSceneSelectMap() { }
 
-	public Transform GetMapCell(int 丗业丙三专三丘丐丁) { }
+	public Transform GetMapCell(int 丏丟丅丝丙东三不丌) { }
 
 	private void OnEnable() { }
 
-	public void SetWideBg(bool 丛丟丆丅丆丞丟丗丁) { }
+	public void SetWideBg(bool 且三业与丅一丐丒丝) { }
 
-	internal static ConnectSceneSelectMap 丌丗丆丌不丑丝世下() { }
+	internal static ConnectSceneSelectMap 专丅丈丅丗七一丕丛() { }
 
 }

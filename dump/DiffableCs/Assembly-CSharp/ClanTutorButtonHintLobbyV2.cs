@@ -3,7 +3,7 @@
 internal sealed class ClanTutorButtonHintLobbyV2 : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丛世丛丑三丑丐丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不万世丈七业下丌丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class ClanTutorButtonHintLobbyV2 : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丛世丛丑三丑丐丟(int <>1__state) { }
+		public 不万世丈七业下丌丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,8 +45,8 @@ internal sealed class ClanTutorButtonHintLobbyV2 : PGBehaviour
 	private Transform tutorialHintParent; //Field offset: 0x50
 	[SerializeField]
 	private Transform tutorialHintPrefab; //Field offset: 0x58
-	private Coroutine 丁丌丏与丌丟丁业丐; //Field offset: 0x60
-	private Transform 丏七丁七下丝与东丈; //Field offset: 0x68
+	private Coroutine 丕世丐丂东丐三七丒; //Field offset: 0x60
+	private Transform 丄与不丑不丅且丏丙; //Field offset: 0x68
 
 	public ClanTutorButtonHintLobbyV2() { }
 
@@ -60,17 +60,17 @@ internal sealed class ClanTutorButtonHintLobbyV2 : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈且丆丙丑万七丝丄() { }
+	private void 丁丕不丕上丄丅且丒() { }
 
-	[IteratorStateMachine(typeof(丕丛世丛丑三丑丐丟))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	private void 丈一丐七丒丑不万下() { }
 
-	private void 与丝丗业上世丝丙世() { }
+	private void 丐万上丆丟丝丁三丑() { }
 
-	private void 丗丟丙世专丙上丗丟() { }
+	private void 专丛上丌丆与一东丌() { }
 
-	private void 东一三七丏丙丛丛万() { }
+	private void 丘上上丕三丒专丛丁() { }
 
-	private void 丟东世世丅丄业丑丈() { }
+	[IteratorStateMachine(typeof(不万世丈七业下丌丂))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
 }

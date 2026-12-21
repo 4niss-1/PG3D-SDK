@@ -2,14 +2,14 @@
 
 internal sealed class ClanLobbyItemController : PGBehaviour
 {
-	internal static ClanLobbyItemController 上业三三专丝世业世; //Field offset: 0x0
+	internal static ClanLobbyItemController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	internal GameObject allLobbyItems; //Field offset: 0x50
 	[SerializeField]
 	private GameObject lobbyTributeChests; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _goblinHelper; //Field offset: 0x60
-	internal bool 下丝一丕业丝三与东; //Field offset: 0x68
+	internal bool 东丕丅丁丙丈丟丆丟; //Field offset: 0x68
 
 	public ClanLobbyItemController() { }
 

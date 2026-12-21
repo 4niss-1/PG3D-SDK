@@ -2,7 +2,7 @@
 
 public class EqqIndicator : MonoBehaviour
 {
-	private GameObject 丐丘与上七丐丄且丑; //Field offset: 0x20
+	private GameObject 且丄丁丗三七丂丈丄; //Field offset: 0x20
 
 	public EqqIndicator() { }
 
@@ -10,6 +10,6 @@ public class EqqIndicator : MonoBehaviour
 
 	private void Update() { }
 
-	private void 业丆东与丌且东丟万() { }
+	private void 专丟业七丒不丆与丛() { }
 
 }

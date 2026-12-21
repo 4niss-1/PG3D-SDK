@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "EggHatchResultView"sv, "internal sealed class EggHatchResultView : PGBehaviour"sv, ""sv, 3, -1},
     {"EggHatchResultView"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"EggHatchResultView"sv, "field"sv, "scrollHelper"sv, "private ScrollViewHelper scrollHelper; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"EggHatchResultView"sv, "field"sv, "专丞东丐丙丈丏三东"sv, "private 业丝丘丗东丞丐万丅 专丞东丐丙丈丏三东; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"EggHatchResultView"sv, "property"sv, "丛丝丒丘丂丙丈下丝"sv, "public 业丝丘丗东丞丐万丅 丛丝丒丘丂丙丈下丝"sv, ""sv, 11, -1},
-    {"EggHatchResultView.丛丝丒丘丂丙丈下丝"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
+    {"EggHatchResultView"sv, "field"sv, "不丗且与丝丛下丅三"sv, "private 与丞丗一丛丘上丂丞 不丗且与丝丛下丅三; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"EggHatchResultView"sv, "property"sv, "丐丛丒一丞三不丏下"sv, "public 与丞丗一丛丘上丂丞 丐丛丒一丞三不丏下"sv, ""sv, 11, -1},
+    {"EggHatchResultView.丐丛丒一丞三不丏下"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 13, -1},
     {"EggHatchResultView"sv, "method"sv, "EggHatchResultView"sv, "public EggHatchResultView() { }"sv, ""sv, 16, -1},
-    {"EggHatchResultView"sv, "method"sv, "get_ItemEg"sv, "public 业丝丘丗东丞丐万丅 get_ItemEg() { }"sv, ""sv, 18, -1},
-    {"EggHatchResultView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(业丝丘丗东丞丐万丅 丗专丕且丈丟丂丈上) { }"sv, ""sv, 20, -1},
+    {"EggHatchResultView"sv, "method"sv, "get_ItemEg"sv, "public 与丞丗一丛丘上丂丞 get_ItemEg() { }"sv, ""sv, 18, -1},
+    {"EggHatchResultView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(与丞丗一丛丘上丂丞 东丕业世丛上东丑一) { }"sv, ""sv, 20, -1},
 }};
 }

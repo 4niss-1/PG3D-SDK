@@ -3,7 +3,7 @@
 internal sealed class TemplateEventRewardBonusView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丒丄专丟丑丒丛丄丆; //Field offset: 0x50
+	private Action 万丄丗丆三世丒丕丒; //Field offset: 0x50
 	[SerializeField]
 	private GameObject _stateActive; //Field offset: 0x58
 	[SerializeField]
@@ -32,9 +32,9 @@ internal sealed class TemplateEventRewardBonusView : PGBehaviour
 	private List<UILabel> _labelsWihtBonusCount; //Field offset: 0xB8
 	[SerializeField]
 	private string _labelsWihtBonusCountKey; //Field offset: 0xC0
-	private 丟下丏丌丅丆与丈专 七万且丁万丗丅丄世; //Field offset: 0xC8
+	private 丌丏专丕与专不丙东 且丕业丈丏专丁丌丑; //Field offset: 0xC8
 
-	internal event Action 丒丄专丟丑丒丛丄丆
+	internal event Action 万丄丗丆三世丒丕丒
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -49,25 +49,25 @@ internal sealed class TemplateEventRewardBonusView : PGBehaviour
 	public void U_ShowPopup() { }
 
 	[CompilerGenerated]
-	private void 一下丙下丞丈丏丘丕(UILabel 丏丂与下一丏上丑丒) { }
+	private void 三丑与上丐丑丛丒与(UILabel 七万丆东丒丂丐丈丂) { }
 
 	[CompilerGenerated]
-	private void 丁世世丕七丒丕丒业(UILabel 丏丂与下一丏上丑丒) { }
+	private void 下丁万丛丟丛丌丗丏(UILabel 七万丆东丒丂丐丈丂) { }
 
 	[CompilerGenerated]
-	internal void 丂丌与丏丗不丈丈丒(Action 丞丟丙丅下万丒丙七) { }
+	private void 丌七不丞东东三七丑() { }
+
+	private void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	private void 丈丞丄专丆与下丂丅() { }
+	internal void 丗七一丘不丞丏丕丟(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(丌丏专丕与专不丙东 丂丄三丄东丂与丛丆) { }
 
 	[CompilerGenerated]
-	internal void 下丄丒上丄业且一上(Action 丞丟丙丅下万丒丙七) { }
+	private void 丛丕丝丟东丆一丑世(UILabel 七万丆东丒丂丐丈丂) { }
 
 	[CompilerGenerated]
-	private void 下上丁丆丗丈丌丆下(UILabel 丏丂与下一丏上丑丒) { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	internal void 世丅专与且万丌丗七(丟下丏丌丅丆与丈专 丆与丟丁丄丌三丟丆) { }
+	internal void 丛丞丕丛上不与丌丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,14 +3,14 @@
 internal sealed class PGContentView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丝丘丕丞丅三丟丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丂万丒丈三丂丆与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string path; //Field offset: 0x20
 		public int request; //Field offset: 0x28
 		public PGContentView <>4__this; //Field offset: 0x30
-		private IEnumerator<丙丛七丙丛丒且丁且> <load>5__2; //Field offset: 0x38
+		private IEnumerator<丘万世丅丂且万丐丅> <load>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -25,7 +25,7 @@ internal sealed class PGContentView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丝丘丕丞丅三丟丑(int <>1__state) { }
+		public 丆丂万丒丈三丂丆与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,22 +57,22 @@ internal sealed class PGContentView : PGBehaviour
 	internal UILabel descriptionLabel; //Field offset: 0x78
 	[SerializeField]
 	internal UILabel typeLabel; //Field offset: 0x80
-	private 丞丈万丆丕丁不丁丝 丝丌丆丞丞丕丙丅丂; //Field offset: 0x88
-	private string 一丏上丗三丄丏专丗; //Field offset: 0x90
-	private string 丌三丁丆东三三三丐; //Field offset: 0x98
-	private int 丛丆不万丏丟不且丌; //Field offset: 0xA0
+	private 七丅丅且专七丈丗丙 东且丌东丞且且丛丝; //Field offset: 0x88
+	private string 七丂丒丁丟丟万下业; //Field offset: 0x90
+	private string 与丗丈三与丆与万丙; //Field offset: 0x98
+	private int 一丌丗丌丕一东丑丗; //Field offset: 0xA0
 
 	public PGContentView() { }
 
 	private void OnEnable() { }
 
-	private void 丄丏丝不上七专业丝() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	[IteratorStateMachine(typeof(丁丝丘丕丞丅三丟丑))]
-	private IEnumerator 丒丁一专丄上丗专世(string 丟丆丙丁丗上丄东丆, int 丁专七世丈一丐丌丙) { }
+	internal void 丘丅业丅不丑丟丗丟(七丅丅且专七丈丗丙 丛一与丞丄且下丘专, string 东丏丛丒丛丐丑丛与) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	[IteratorStateMachine(typeof(丆丂万丒丈三丂丆与))]
+	private IEnumerator 丙丏丂丁丞丘丄且专(string 与丐丒丒与专上丕东, int 丝不丟丘丌丌业丏丆) { }
 
-	internal void 世丅专与且万丌丗七(丞丈万丆丕丁不丁丝 丄一丏业丘丒且且丈, string 专丟丅上丒丌丑七不) { }
+	private void 业丁与一上丞丌且丆() { }
 
 }

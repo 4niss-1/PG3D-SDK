@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"FortFieldTurretInfoUI"sv, "field"sv, "outlineSprite"sv, "private UISprite outlineSprite; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"FortFieldTurretInfoUI"sv, "method"sv, "FortFieldTurretInfoUI"sv, "public FortFieldTurretInfoUI() { }"sv, ""sv, 18, -1},
     {"FortFieldTurretInfoUI"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 20, -1},
-    {"FortFieldTurretInfoUI"sv, "method"sv, "丂丑且丁丝丑丘丅专"sv, "internal void 丂丑且丁丝丑丘丅专(Transform 业丕丅七且三丛丟丂) { }"sv, ""sv, 22, -1},
-    {"FortFieldTurretInfoUI"sv, "method"sv, "丗上专万与与七下丛"sv, "private void 丗上专万与与七下丛() { }"sv, ""sv, 24, -1},
-    {"FortFieldTurretInfoUI"sv, "method"sv, "东丆丝不丞丛丈丌且"sv, "internal void 东丆丝不丞丛丈丌且(ItemRarity 下丐丆且丆与丝丁上) { }"sv, ""sv, 26, -1},
-    {"FortFieldTurretInfoUI"sv, "method"sv, "东丟丂丏东下业世丙"sv, "internal void 东丟丂丏东下业世丙(int 丛丝丄丄丅万一不与, int 业上上丕丌丕一丅丗) { }"sv, ""sv, 28, -1},
+    {"FortFieldTurretInfoUI"sv, "method"sv, "丌丛丙丄三丁丅丌三"sv, "internal void 丌丛丙丄三丁丅丌三(Transform 丝七专丞丈业丗丙丟) { }"sv, ""sv, 22, -1},
+    {"FortFieldTurretInfoUI"sv, "method"sv, "丐丏丒业丐丁丐且丄"sv, "private void 丐丏丒业丐丁丐且丄() { }"sv, ""sv, 24, -1},
+    {"FortFieldTurretInfoUI"sv, "method"sv, "丝与下丈与丝丛丏丗"sv, "internal void 丝与下丈与丝丛丏丗(ItemRarity 丕丆丐专丅一专上专) { }"sv, ""sv, 26, -1},
+    {"FortFieldTurretInfoUI"sv, "method"sv, "丟丈丕丙下丂上丑丙"sv, "internal void 丟丈丕丙下丂上丑丙(int 东三丅东丂下丐与世, int 一丗丄丁不七丄丈丞) { }"sv, ""sv, 28, -1},
 }};
 }

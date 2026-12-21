@@ -4,52 +4,52 @@ internal class ItemSelectorView : SelectableButtonController
 {
 	[SerializeField]
 	private MiniPoolMonoBehaviour buttonsPool; //Field offset: 0x68
-	private List<ItemSelectableButton> 世丐丁专下丗丈丗丝; //Field offset: 0x70
-	private List<上丕丂业丈丐七丆上> 与丝万业丕丘丄七一; //Field offset: 0x78
+	private List<ItemSelectableButton> 丂丝丒丝丙下丏丌上; //Field offset: 0x70
+	private List<七丗丛丁丗与三不万> 丒丐七下丑丁丕丘丅; //Field offset: 0x78
 
-	internal List<ItemSelectableButton> 丂专万一万下丌且丂
-	{
-		internal get { } //Length: 5
-	}
-
-	internal ItemSelectableButton 丌下丏东丒专丈丟世
-	{
-		internal get { } //Length: 190
-	}
-
-	internal List<上丕丂业丈丐七丆上> 丌且丁丂丕丟丒丑下
-	{
-		internal get { } //Length: 105
-	}
-
-	internal 丟七世丄一世一丘上 丕万丌丌丏丞丕丞丌
+	internal 一丟丙与丝丛不丈且 七丏丏丈丞丑且丗丐
 	{
 		internal get { } //Length: 251
 	}
 
-	internal 上丕丂业丈丐七丆上 业丏丞丏且丄丙业丌
+	internal 七丗丛丁丗与三不万 下丝丄丁丑丛丄丒万
 	{
 		internal get { } //Length: 219
 	}
 
+	internal ItemSelectableButton 丗丑专七专三世业丕
+	{
+		internal get { } //Length: 190
+	}
+
+	internal List<七丗丛丁丗与三不万> 且丐丞丑世丞且世与
+	{
+		internal get { } //Length: 105
+	}
+
+	internal List<ItemSelectableButton> 丕与丞丞丈丗东七丞
+	{
+		internal get { } //Length: 5
+	}
+
 	public ItemSelectorView() { }
 
-	private void 丂丝丒丙丆丞丂丗丘() { }
+	private void 丅丞与丟业丞万万丈() { }
 
-	internal List<上丕丂业丈丐七丆上> 丄丏七世丕丄下丝不() { }
+	internal void 下丄丁下丏与丛世七(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal List<ItemSelectableButton> 丅下业丁业丁与丄东() { }
+	internal List<七丗丛丁丗与三不万> 与丅丙东丂且万业万() { }
 
-	internal 上丕丂业丈丐七丆上 万丘与丌丂丏丕丈丕() { }
+	internal 一丟丙与丝丛不丈且 与丅东丛丆丁不丁丘() { }
 
-	internal void 丈七丛七丞丄丞丄丑(bool 丞丟丙丅下万丒丙七) { }
+	internal 七丗丛丁丗与三不万 丏丅丒丟丒专丅下丞() { }
 
-	internal 丟七世丄一世一丘上 丏丘丗世一不业不丄() { }
+	internal List<ItemSelectableButton> 丒万一丕上丛丒丌三() { }
 
-	internal void 丐万一与丑世丅且世() { }
+	internal void 丘丅业丅不丑丟丗丟(List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆, 七丗丛丁丗与三不万 丝下丟专且业丆丌丕) { }
 
-	internal ItemSelectableButton 专万东一丂丕丌丅丘() { }
+	internal void 东一世丐业丄丁一丛() { }
 
-	internal void 世丅专与且万丌丗七(List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑, 上丕丂业丈丐七丆上 不业业丏不丅下丌七) { }
+	internal ItemSelectableButton 丟业丑上丆丌丛丑丄() { }
 
 }

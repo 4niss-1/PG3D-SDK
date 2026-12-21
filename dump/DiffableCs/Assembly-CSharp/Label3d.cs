@@ -11,8 +11,8 @@ public class Label3d : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丑丛丌丘丌丙专丈丈() { }
+	private void 且丝丄丛丘丙不下万() { }
 
-	private void 东丗下世不不丟丙丄() { }
+	private void 东上业丞丅不丗丏与() { }
 
 }

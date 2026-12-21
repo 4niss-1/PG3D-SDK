@@ -11,12 +11,12 @@ public sealed class CharmingWeaponComponent : WeaponComponent
 	[Tooltip("Charm-strength multiplier. Pass-through into AdvancedEffects / PlayerEffectRPC.")]
 	private float charmMultiplier; //Field offset: 0x5C
 
-	public float 丂丝下专丈丑世丛丄
+	public float 万一业七上三世丑丙
 	{
 		 get { } //Length: 6
 	}
 
-	public float 万丑丌世丑丟丒上丄
+	public float 且丆三丑丟丛丐不世
 	{
 		 get { } //Length: 6
 	}
@@ -27,8 +27,8 @@ public sealed class CharmingWeaponComponent : WeaponComponent
 
 	public float get_CharmTime() { }
 
-	internal void 丐丝丛丞丘丘万丂下(GameObject 上世业且丁丝且丆丘, string 一丐丅世丑丑丙丞且, float 丈丅三丗丘丅上东与, PixelView 万与万丐丅一下丌丌) { }
+	internal void 一丏丌丑丘世丌万与(GameObject 丗丛与丝丂丟业上丗, string 丕丘专丝万丟丂丐丟, float 丘丈与丝丟丛与三丝, PixelView 丗丂与丅下丙丂丕丕) { }
 
-	private bool 丗丐丅丑一业丌丆丌(GameObject 上世业且丁丝且丆丘, string 一丐丅世丑丑丙丞且, float 丏一丒上丛丝丏三丌, float 丏丆丟一丅东丕东上, PixelView 万与万丐丅一下丌丌) { }
+	private bool 丄丐丌与东且丂不丟(GameObject 丗丛与丝丂丟业上丗, string 丕丘专丝万丟丂丐丟, float 丄且丙丐上丞丅且丅, float 丛丂丏与上丛丟丒丐, PixelView 丗丂与丅下丙丂丕丕) { }
 
 }

@@ -15,14 +15,14 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"ImposterRoomSettings"sv, "field"sv, "startButton"sv, "public ButtonHandler startButton; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"ImposterRoomSettings"sv, "field"sv, "KeyRoom"sv, "public string KeyRoom; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"ImposterRoomSettings"sv, "field"sv, "KeyPassword"sv, "public string KeyPassword; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"ImposterRoomSettings"sv, "field"sv, "下丙七世下不丂丌丗"sv, "private bool 下丙七世下不丂丌丗; //Field offset: 0x50"sv, ""sv, 11, 80},
-    {"ImposterRoomSettings"sv, "field"sv, "丅丌丛丞东丈不丅专"sv, "private bool 丅丌丛丞东丈不丅专; //Field offset: 0x51"sv, ""sv, 12, 81},
-    {"ImposterRoomSettings"sv, "field"sv, "专丝丆丁丈不丁丝三"sv, "private string 专丝丆丁丈不丁丝三; //Field offset: 0x58"sv, ""sv, 13, 88},
+    {"ImposterRoomSettings"sv, "field"sv, "一丌业丏万丕上三丅"sv, "private bool 一丌业丏万丕上三丅; //Field offset: 0x50"sv, ""sv, 11, 80},
+    {"ImposterRoomSettings"sv, "field"sv, "且丌丆丌丏丁丟业上"sv, "private bool 且丌丆丌丏丁丟业上; //Field offset: 0x51"sv, ""sv, 12, 81},
+    {"ImposterRoomSettings"sv, "field"sv, "丟丂丌东且业业丒业"sv, "private string 丟丂丌东且业业丒业; //Field offset: 0x58"sv, ""sv, 13, 88},
     {"ImposterRoomSettings"sv, "method"sv, "ImposterRoomSettings"sv, "public ImposterRoomSettings() { }"sv, ""sv, 15, -1},
     {"ImposterRoomSettings"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"ImposterRoomSettings"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"ImposterRoomSettings"sv, "method"sv, "U_ClickPrivate"sv, "public void U_ClickPrivate() { }"sv, ""sv, 21, -1},
     {"ImposterRoomSettings"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 23, -1},
-    {"ImposterRoomSettings"sv, "method"sv, "丝七丒丝丆丆丐丐丒"sv, "private void 丝七丒丝丆丆丐丐丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 25, -1},
+    {"ImposterRoomSettings"sv, "method"sv, "丗丙丒丂专丄与丆丂"sv, "private void 丗丙丒丂专丄与丆丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 25, -1},
 }};
 }

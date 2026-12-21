@@ -7,19 +7,19 @@
 namespace pg3d::sdk_reference::file_06e752ac94ed6f6f3a1d {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DefendTheTowerSettingPanel.cs"sv;
-inline constexpr std::array<Declaration, 32> declarations{{
+inline constexpr std::array<Declaration, 34> declarations{{
     {""sv, "class"sv, "DefendTheTowerSettingPanel"sv, "public class DefendTheTowerSettingPanel : MonoBehaviour"sv, ""sv, 3, -1},
     {"DefendTheTowerSettingPanel"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"DefendTheTowerSettingPanel.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"DefendTheTowerSettingPanel.<>c"sv, "field"sv, "<>9__9_0"sv, "public static Func<String, ItemRecord> <>9__9_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"DefendTheTowerSettingPanel.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"DefendTheTowerSettingPanel.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"DefendTheTowerSettingPanel.<>c"sv, "method"sv, "上一丌丒丅丛丗东丘"sv, "internal ItemRecord 上一丌丒丅丛丗东丘(string x) { }"sv, ""sv, 15, -1},
+    {"DefendTheTowerSettingPanel.<>c"sv, "method"sv, "丁万丑下丏七丕丂丟"sv, "internal ItemRecord 丁万丑下丏七丕丂丟(string x) { }"sv, ""sv, 15, -1},
     {"DefendTheTowerSettingPanel"sv, "field"sv, "weaponSlots"sv, "public UIBasicSprite[] weaponSlots; //Field offset: 0x20"sv, ""sv, 19, 32},
     {"DefendTheTowerSettingPanel"sv, "field"sv, "weaponSlotsObjects"sv, "public GameObject[] weaponSlotsObjects; //Field offset: 0x28"sv, ""sv, 20, 40},
     {"DefendTheTowerSettingPanel"sv, "field"sv, "weaponSlotsBlockeds"sv, "public GameObject[] weaponSlotsBlockeds; //Field offset: 0x30"sv, ""sv, 21, 48},
-    {"DefendTheTowerSettingPanel"sv, "field"sv, "丝下丕丕上丌上七七"sv, "private 世不上丒丈丅三丄丛 丝下丕丕上丌上七七; //Field offset: 0x38"sv, ""sv, 22, 56},
-    {"DefendTheTowerSettingPanel"sv, "field"sv, "下丌丈三万与专万丌"sv, "private List<ItemRecord> 下丌丈三万与专万丌; //Field offset: 0x40"sv, ""sv, 23, 64},
+    {"DefendTheTowerSettingPanel"sv, "field"sv, "丅丁丒丐丌专丗与丞"sv, "private 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞; //Field offset: 0x38"sv, ""sv, 22, 56},
+    {"DefendTheTowerSettingPanel"sv, "field"sv, "丈丒下下丕与与一丂"sv, "private List<ItemRecord> 丈丒下下丕与与一丂; //Field offset: 0x40"sv, ""sv, 23, 64},
     {"DefendTheTowerSettingPanel"sv, "field"sv, "clearedUnequippedWeapons"sv, "public bool clearedUnequippedWeapons; //Field offset: 0x48"sv, ""sv, 24, 72},
     {"DefendTheTowerSettingPanel"sv, "field"sv, "OnUnequippedWeaponsCleared"sv, "public Action OnUnequippedWeaponsCleared; //Field offset: 0x50"sv, ""sv, 25, 80},
     {"DefendTheTowerSettingPanel"sv, "method"sv, "DefendTheTowerSettingPanel"sv, "public DefendTheTowerSettingPanel() { }"sv, ""sv, 27, -1},
@@ -36,9 +36,11 @@ inline constexpr std::array<Declaration, 32> declarations{{
     {"DefendTheTowerSettingPanel"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 49, -1},
     {"DefendTheTowerSettingPanel"sv, "method"sv, "TweenReds"sv, "public void TweenReds() { }"sv, ""sv, 51, -1},
     {"DefendTheTowerSettingPanel"sv, "method"sv, "UpdateInventoryPanel"sv, "public void UpdateInventoryPanel() { }"sv, ""sv, 53, -1},
-    {"DefendTheTowerSettingPanel"sv, "method"sv, "丁丕不丅丕丐丑三丗"sv, "internal void 丁丕不丅丕丐丑三丗(string 丂不七丄世万丁丆世, CategoryNames 丗一专丁不丘下丞东) { }"sv, ""sv, 55, -1},
-    {"DefendTheTowerSettingPanel"sv, "method"sv, "丂世丂三丌丂且上丆"sv, "private FilterMaps 丂世丂三丌丂且上丆() { }"sv, ""sv, 57, -1},
-    {"DefendTheTowerSettingPanel"sv, "method"sv, "丐丄东丑丕丆丆丝丗"sv, "private UIBasicSprite 丐丄东丑丕丆丆丝丗(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 59, -1},
-    {"DefendTheTowerSettingPanel"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null) { }"sv, ""sv, 61, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "三丘且丘世丘丈丟丛"sv, "internal FilterMaps 三丘且丘世丘丈丟丛() { }"sv, ""sv, 55, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "不不丌丝与丕丈丙丞"sv, "internal void 不不丌丝与丕丈丙丞() { }"sv, ""sv, 57, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null) { }"sv, ""sv, 59, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "世下世与丁丏七丂与"sv, "internal bool 世下世与丁丏七丂与(out FilterMaps 丅且万丅丐下与丁丞) { }"sv, ""sv, 61, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "业一丗三三丘专上上"sv, "internal void 业一丗三三丘专上上(string 丅丅丈东三丈且东世, CategoryNames 丌丌下一丒不丒丌业) { }"sv, ""sv, 63, -1},
+    {"DefendTheTowerSettingPanel"sv, "method"sv, "丝东丑丐丕丘丟丘丕"sv, "private UIBasicSprite 丝东丑丐丕丘丟丘丕(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 65, -1},
 }};
 }

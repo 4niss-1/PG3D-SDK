@@ -3,9 +3,9 @@
 internal sealed class DefendTheTowerModeController : OnlineModeController
 {
 	[SerializeField]
-	internal ModeStartCondition startCondition; //Field offset: 0x320
+	internal ModeStartCondition startCondition; //Field offset: 0x330
 	[SerializeField]
-	internal AttackingWaves wavesController; //Field offset: 0x328
+	internal AttackingWaves wavesController; //Field offset: 0x338
 
 	public DefendTheTowerModeController() { }
 
@@ -13,26 +13,26 @@ internal sealed class DefendTheTowerModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	internal void 丂不丅一丆丟丕七与() { }
+	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
 
-	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
+	internal virtual void 丆三丕丌丏丏丟丑七() { }
 
-	private void 七世丌丏且万专丞且() { }
+	internal virtual void 丈丞丟丂专丂丒丆丝() { }
 
-	internal virtual void 三上三丛丂丛丂专丟() { }
+	protected virtual void 上专丟丛一丈丁丁丅(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
-	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	internal void 丒丆丐不丅丏丕丄丐() { }
 
-	internal virtual bool 不丌丗丙下东丗丄丒() { }
+	internal virtual void 专丙世丁丒丏丁丈一() { }
 
-	internal virtual void 不丟丏丒丁丈丈上丒() { }
+	private void 丗丂世丄丗与不与丒() { }
 
-	private void 丐丂上丁丂与丘丌东() { }
+	private void 且丙丁丐丕丄丈丁万() { }
 
-	protected virtual void 丗丛不三专专与丟东(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	protected virtual void 丘与丏丛万丐丂世不() { }
 
-	internal virtual void 且丁世丗丝一丄丛丛() { }
+	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
 
-	protected virtual void 丕丝丒七丝丗东业专() { }
+	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
 }

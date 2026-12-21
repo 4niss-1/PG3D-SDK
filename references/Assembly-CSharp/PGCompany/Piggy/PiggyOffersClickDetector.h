@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Piggy/Pigg
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.Piggy"sv, "class"sv, "PiggyOffersClickDetector"sv, "internal sealed class PiggyOffersClickDetector : ClickDetectorBase"sv, ""sv, 3, -1},
     {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "PiggyOffersClickDetector"sv, "public PiggyOffersClickDetector() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "protected virtual void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "上丗丐丏丘三东东七"sv, "protected virtual void 上丗丐丏丘三东东七() { }"sv, ""sv, 10, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丒世丁丁专丌业丄世"sv, "protected virtual Vector3 丒世丁丁专丌业丄世() { }"sv, ""sv, 12, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丗丟丙世专丙上丗丟"sv, "protected virtual void 丗丟丙世专丙上丗丟() { }"sv, ""sv, 14, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丙专且丕丛且世上业"sv, "protected virtual bool 丙专且丕丛且世上业() { }"sv, ""sv, 16, -1},
-    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "东丂丗丟丞下丄丝丅"sv, "protected virtual bool 东丂丗丟丞下丄丝丅() { }"sv, ""sv, 18, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 8, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丅丕丆不丄丗一下业"sv, "protected virtual bool 丅丕丆不丄丗一下业() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丕丑专三丐丙丆丑万"sv, "protected virtual bool 丕丑专三丐丙丆丑万() { }"sv, ""sv, 12, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "protected virtual void 丘上上丕三丒专丛丁() { }"sv, ""sv, 14, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丙丈七三丝丈七世上"sv, "protected virtual Vector3 丙丈七三丝丈七世上() { }"sv, ""sv, 16, -1},
+    {"PGCompany.Piggy.PiggyOffersClickDetector"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "protected virtual void 丙丌与三丐不且丈丅() { }"sv, ""sv, 18, -1},
 }};
 }

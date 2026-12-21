@@ -9,9 +9,9 @@ public class RPG_Controller : MonoBehaviour
 	public float jumpHeight; //Field offset: 0x30
 	public float gravity; //Field offset: 0x34
 	public float fallingThreshold; //Field offset: 0x38
-	private Vector3 与丞丘丙丈东一七万; //Field offset: 0x3C
-	private Vector3 丝丑丙不丗丞丌丈丞; //Field offset: 0x48
-	private Vector3 丆丗世世丟与一丁下; //Field offset: 0x54
+	private Vector3 且丑丞丞丞与丂丝与; //Field offset: 0x3C
+	private Vector3 丞丝且不丁丞丆丟业; //Field offset: 0x48
+	private Vector3 专丐丆七丘丗丘丅丛; //Field offset: 0x54
 
 	public RPG_Controller() { }
 
@@ -19,8 +19,8 @@ public class RPG_Controller : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆且丘丗丈丛丏下丟() { }
+	private void 丕东下丄下丝专丗丙() { }
 
-	private void 丑丝下一丛三丝丏丞() { }
+	private void 东七下丒下丗丙丌丙() { }
 
 }

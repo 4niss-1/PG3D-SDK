@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClansMemberView.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ClansMemberView"sv, "public class ClansMemberView : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClansMemberView"sv, "field"sv, "三丄丛丛丌丂三丂丏"sv, "protected string 三丄丛丛丌丂三丂丏; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ClansMemberView"sv, "field"sv, "丅丐丝与一丌丛丑丒"sv, "protected string 丅丐丝与一丌丛丑丒; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ClansMemberView"sv, "field"sv, "parentPanel"sv, "protected GameObject parentPanel; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
-    {"ClansMemberView"sv, "property"sv, "业丏东丛丗丛丙丈丒"sv, "public GameObject 业丏东丛丗丛丙丈丒"sv, ""sv, 9, -1},
-    {"ClansMemberView.业丏东丛丗丛丙丈丒"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
+    {"ClansMemberView"sv, "property"sv, "丄丘东丙万丂丂与下"sv, "public GameObject 丄丘东丙万丂丂与下"sv, ""sv, 9, -1},
+    {"ClansMemberView.丄丘东丙万丂丂与下"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 11, -1},
     {"ClansMemberView"sv, "method"sv, "ClansMemberView"sv, "public ClansMemberView() { }"sv, ""sv, 14, -1},
     {"ClansMemberView"sv, "method"sv, "get_ParentPanel"sv, "public GameObject get_ParentPanel() { }"sv, ""sv, 16, -1},
     {"ClansMemberView"sv, "method"sv, "OnClick"sv, "public override void OnClick() { }"sv, ""sv, 18, -1},
-    {"ClansMemberView"sv, "method"sv, "下丟万丑世丅丞东万"sv, "private void 下丟万丑世丅丞东万(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"ClansMemberView"sv, "method"sv, "丈一三丌丈丙且不丘"sv, "private void 丈一三丌丈丙且不丘(bool 丏一丒专丗专丘丒七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
 }};
 }

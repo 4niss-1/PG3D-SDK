@@ -11,9 +11,9 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.Armory"sv, "class"sv, "ArmoryButtonLoop"sv, "internal sealed class ArmoryButtonLoop : ArmoryButtonAbstract"sv, ""sv, 3, -1},
     {"PGCompany.Armory.ArmoryButtonLoop"sv, "field"sv, "_gameplayLoopType"sv, "private GameplayLoopType _gameplayLoopType; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"PGCompany.Armory.ArmoryButtonLoop"sv, "field"sv, "_loopCustomUiSetter"sv, "private LoopCustomUiSetter _loopCustomUiSetter; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
-    {"PGCompany.Armory.ArmoryButtonLoop"sv, "field"sv, "下丑丏东丘丈丌万东"sv, "private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x70"sv, ""sv, 9, 112},
+    {"PGCompany.Armory.ArmoryButtonLoop"sv, "field"sv, "世丆丆丑丐丌三且丝"sv, "private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"PGCompany.Armory.ArmoryButtonLoop"sv, "method"sv, "ArmoryButtonLoop"sv, "public ArmoryButtonLoop() { }"sv, ""sv, 11, -1},
-    {"PGCompany.Armory.ArmoryButtonLoop"sv, "method"sv, "Setup"sv, "public virtual void Setup(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }"sv, ""sv, 13, -1},
-    {"PGCompany.Armory.ArmoryButtonLoop"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "protected virtual void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 15, -1},
+    {"PGCompany.Armory.ArmoryButtonLoop"sv, "method"sv, "Setup"sv, "public virtual void Setup(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }"sv, ""sv, 13, -1},
+    {"PGCompany.Armory.ArmoryButtonLoop"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "protected virtual void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 15, -1},
 }};
 }

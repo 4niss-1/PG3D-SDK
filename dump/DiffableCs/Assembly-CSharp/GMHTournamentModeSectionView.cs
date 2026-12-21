@@ -12,28 +12,28 @@ internal sealed class GMHTournamentModeSectionView : PGBehaviour
 	private UIGrid mapsGrid; //Field offset: 0x68
 	[SerializeField]
 	private MiniPoolMonoBehaviour cellsPool; //Field offset: 0x70
-	private readonly List<GMHTournamentMapCell> 丘一丐与业丌一不专; //Field offset: 0x78
+	private readonly List<GMHTournamentMapCell> 丗上与三丏不下丒丒; //Field offset: 0x78
 
-	internal UIWidget 万丟不丌丁丒业丛丗
+	internal UIWidget 丄丘丄丟丂三丌丟丝
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<GMHTournamentMapCell> 下丞丟丁万丞东丏丞
+	internal List<GMHTournamentMapCell> 丗丅丗丌丙七丒丒与
 	{
 		internal get { } //Length: 5
 	}
 
 	public GMHTournamentModeSectionView() { }
 
-	internal List<GMHTournamentMapCell> 丈丈丂上丕丙丑上丆() { }
+	private void 一丆世上万丗丕丒丄(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, SceneInfo 一世且丅丏丆丒丐丂, SelectableButtonController 丕丌七丞下丙丞丅丐) { }
 
-	internal UIWidget 丌与丝丂业丘七一上() { }
+	internal List<GMHTournamentMapCell> 上三东丕丒一丑三丛() { }
 
-	private void 丒万丄丟丌一丅丙丏(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SceneInfo 丐东丕且东丑万丑丆, SelectableButtonController 丘丘丂世丄万丛丏世) { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	internal void 丘丅业丅不丑丟丗丟(业丄丄丝丄不丛与丙 一下一丝丄上丌丝东, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, SelectableButtonController 丕丌七丞下丙丞丅丐) { }
 
-	internal void 世丅专与且万丌丗七(上下丏丁且丏且丆丅 世与丄丅丈世三丅不, 与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, SelectableButtonController 丘丘丂世丄万丛丏世) { }
+	internal UIWidget 丝丅丘丌万东丞丑且() { }
 
 }

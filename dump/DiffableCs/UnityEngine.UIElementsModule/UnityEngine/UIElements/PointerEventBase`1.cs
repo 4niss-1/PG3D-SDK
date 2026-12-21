@@ -286,7 +286,7 @@ public abstract class PointerEventBase : EventBase<T>, IPointerEvent, IPointerEv
 		[CompilerGenerated]
 		 get { } //Length: 9
 		[CompilerGenerated]
-		 set { } //Length: 9
+		 set { } //Length: 155
 	}
 
 	private override IMouseEvent UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent

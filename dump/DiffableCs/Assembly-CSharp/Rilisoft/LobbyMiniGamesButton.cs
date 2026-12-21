@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 internal class LobbyMiniGamesButton : MonoBehaviour
 {
-	private static string 下丁丙丌丛丒万丟一; //Field offset: 0x0
+	private static string 丘七七一专东丛专丑; //Field offset: 0x0
 	[SerializeField]
 	private UIButton button; //Field offset: 0x20
 	[SerializeField]
@@ -20,6 +20,6 @@ internal class LobbyMiniGamesButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal static void 丞丞丄下东上一万不() { }
+	internal static void 丅下丝下丄下与丄丈() { }
 
 }

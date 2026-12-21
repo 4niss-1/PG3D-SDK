@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MobChooseNewTarget.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MobChooseNewTarget"sv, "internal class MobChooseNewTarget : PGBehaviour"sv, ""sv, 3, -1},
-    {"MobChooseNewTarget"sv, "field"sv, "不与专丁丒与丈丕下"sv, "protected BaseBot 不与专丁丒与丈丕下; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"MobChooseNewTarget"sv, "field"sv, "丕丕七丝上专丕丐丆"sv, "protected BotAiController 丕丕七丝上专丕丐丆; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"MobChooseNewTarget"sv, "field"sv, "上丅丌丘丟不一东丈"sv, "protected 世一世丝三丅丗东丏 上丅丌丘丟不一东丈; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"MobChooseNewTarget"sv, "field"sv, "丅丟丒且不丂丟丑丟"sv, "protected BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"MobChooseNewTarget"sv, "field"sv, "丁丘丁丄丒专丙与丟"sv, "protected BotAiController 丁丘丁丄丒专丙与丟; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"MobChooseNewTarget"sv, "field"sv, "且专专丅与丒丛七业"sv, "protected 专东与丐丛丈丌丏丙 且专专丅与丒丛七业; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"MobChooseNewTarget"sv, "method"sv, "MobChooseNewTarget"sv, "public MobChooseNewTarget() { }"sv, ""sv, 9, -1},
     {"MobChooseNewTarget"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 11, -1},
     {"MobChooseNewTarget"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
-    {"MobChooseNewTarget"sv, "method"sv, "七不丙丟丆下丈万上"sv, "private void 七不丙丟丆下丈万上(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下) { }"sv, ""sv, 15, -1},
-    {"MobChooseNewTarget"sv, "method"sv, "丑丒丒丝一业丁丆丌"sv, "internal 世一世丝三丅丗东丏 丑丒丒丝一业丁丆丌() { }"sv, ""sv, 17, -1},
-    {"MobChooseNewTarget"sv, "method"sv, "丕丝万丙丈丘丞丏丈"sv, "protected override void 丕丝万丙丈丘丞丏丈(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐) { }"sv, ""sv, 19, -1},
-    {"MobChooseNewTarget"sv, "method"sv, "丘丘上东七与丆丂与"sv, "internal override void 丘丘上东七与丆丂与(BaseBot 丗三丌世一丑丒七三, BotAiController 与丐一丏丌丄业丄一) { }"sv, ""sv, 21, -1},
+    {"MobChooseNewTarget"sv, "method"sv, "万下丁丆丌丅万丗丘"sv, "private void 万下丁丆丌丅万丗丘(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅) { }"sv, ""sv, 15, -1},
+    {"MobChooseNewTarget"sv, "method"sv, "丑专一丕世丟万下下"sv, "internal 专东与丐丛丈丌丏丙 丑专一丕世丟万下下() { }"sv, ""sv, 17, -1},
+    {"MobChooseNewTarget"sv, "method"sv, "专丑丑丞丗丑七丈丐"sv, "protected override void 专丑丑丞丗丑七丈丐(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙) { }"sv, ""sv, 19, -1},
+    {"MobChooseNewTarget"sv, "method"sv, "业专丗丆且丈不丙丏"sv, "internal override void 业专丗丆且丈不丙丏(BaseBot 东与丕丙丘丏丕丆丟, BotAiController 上丗丞丂万一丞丑丗) { }"sv, ""sv, 21, -1},
 }};
 }

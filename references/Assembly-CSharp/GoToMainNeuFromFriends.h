@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GoToMainNeuFromFriends.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GoToMainNeuFromFriends"sv, "internal sealed class GoToMainNeuFromFriends : MonoBehaviour"sv, "[Obsolete]"sv, 4, -1},
-    {"GoToMainNeuFromFriends"sv, "field"sv, "丒丂丏丗不丌丄丗上"sv, "private bool 丒丂丏丗不丌丄丗上; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"GoToMainNeuFromFriends"sv, "field"sv, "专丒上七不丕丗丒丐"sv, "private bool 专丒上七不丕丗丒丐; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"GoToMainNeuFromFriends"sv, "method"sv, "GoToMainNeuFromFriends"sv, "public GoToMainNeuFromFriends() { }"sv, ""sv, 8, -1},
-    {"GoToMainNeuFromFriends"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丘东丌丌丌万丕丗丝) { }"sv, ""sv, 10, -1},
-    {"GoToMainNeuFromFriends"sv, "method"sv, "丝丙丕丅下丄东专下"sv, "private void 丝丙丕丅下丄东专下() { }"sv, ""sv, 12, -1},
+    {"GoToMainNeuFromFriends"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }"sv, ""sv, 10, -1},
+    {"GoToMainNeuFromFriends"sv, "method"sv, "丅丞一丙丑东丗丂丆"sv, "private void 丅丞一丙丑东丗丂丆() { }"sv, ""sv, 12, -1},
 }};
 }

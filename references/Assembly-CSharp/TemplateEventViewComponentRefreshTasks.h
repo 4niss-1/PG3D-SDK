@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 16, -1},
     {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 18, -1},
     {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "U_RefreshTasks"sv, "public void U_RefreshTasks() { }"sv, ""sv, 20, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "世丙丂丒丌世丌丝丙"sv, "private void 世丙丂丒丌世丌丝丙(三下丒丞丗丛丒下丘 上业三三专丝世业世) { }"sv, ""sv, 24, -1},
-    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丛世丈丏丘丅丞丕丆"sv, "private void 丛世丈丏丘丅丞丕丆(丐丂丅丝东丙丘丒万 丕世上丌丆丌丑丆且) { }"sv, ""sv, 26, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丆丈丛丛且丂丙一上"sv, "private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }"sv, ""sv, 22, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
+    {"TemplateEventViewComponentRefreshTasks"sv, "method"sv, "丕东丆与专丞三丞下"sv, "private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }"sv, ""sv, 26, -1},
 }};
 }

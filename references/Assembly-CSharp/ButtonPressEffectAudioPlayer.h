@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"ButtonPressEffectAudioPlayer"sv, "field"sv, "pressSound"sv, "private AudioClip pressSound; //Field offset: 0x18"sv, "[SerializeField]"sv, 8, 24},
     {"ButtonPressEffectAudioPlayer"sv, "field"sv, "releaseSound"sv, "private AudioClip releaseSound; //Field offset: 0x20"sv, "[SerializeField]"sv, 10, 32},
     {"ButtonPressEffectAudioPlayer"sv, "method"sv, "ButtonPressEffectAudioPlayer"sv, "public ButtonPressEffectAudioPlayer() { }"sv, ""sv, 12, -1},
-    {"ButtonPressEffectAudioPlayer"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal void 丈不万丟东专丟业丒(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 14, -1},
+    {"ButtonPressEffectAudioPlayer"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal void 万下丈丈丈丕丒七与(bool 东丕与丒丅不丟丈上) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class ContextMenuItemBase : MonoBehaviour, 丗专专丂丒不丟不丁
+public class ContextMenuItemBase : MonoBehaviour, 丅万不丏三丏上丛下
 {
 	public ContextMenuBase ParentMenu; //Field offset: 0x20
 

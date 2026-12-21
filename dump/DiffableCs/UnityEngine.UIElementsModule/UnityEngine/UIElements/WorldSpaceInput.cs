@@ -41,6 +41,6 @@ internal static class WorldSpaceInput
 
 	public static VisualElement Pick3D(VisualElement rootVisualElement, Ray localRay, List<VisualElement> outResults = null) { }
 
-	public static PickResult PickDocument3D(Ray worldRay, float maxDistance = Infinity, int layerMask = -5) { }
+	public static PickResult PickDocument3D(Ray worldRay, float maxDistance = ∞, int layerMask = -5) { }
 
 }

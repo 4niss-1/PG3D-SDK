@@ -17,8 +17,8 @@ internal sealed class lockedOnProgressUI : PGBehaviour
 
 	public lockedOnProgressUI() { }
 
-	private string 三上丞丅不七丑下世() { }
+	private string 不不万丐下且丞一丌() { }
 
-	internal void 世丅专与且万丌丗七(int 丈丞上万丈丁东专丐) { }
+	internal void 丘丅业丅不丑丟丗丟(int 丟丁丆丗丆丂丆与丐) { }
 
 }

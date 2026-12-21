@@ -2,7 +2,7 @@
 
 public class FriendsInfoBoxController : MonoBehaviour
 {
-	private enum 业丛专业丌业丗丌丗 : int
+	private enum 丌一丑万丏上丟丘丞 : int
 	{
 		infoWindow = 0,
 		processDataWindow = 1,
@@ -10,7 +10,7 @@ public class FriendsInfoBoxController : MonoBehaviour
 		None = 3,
 	}
 
-	private 业丛专业丌业丗丌丗 丟丙专丙丆丌不丕万; //Field offset: 0x20
+	private 丌一丑万丏上丟丘丞 与丑丙东三丙丛丄丝; //Field offset: 0x20
 	public UIWidget background; //Field offset: 0x28
 	[Header("Info box")]
 	public UIWidget infoBoxContainer; //Field offset: 0x30
@@ -29,12 +29,12 @@ public class FriendsInfoBoxController : MonoBehaviour
 
 	public void SetBlockClickState() { }
 
-	public void ShowInfoBox(string 丘业丑丕丕丅丙与不) { }
+	public void ShowInfoBox(string 丁业丞万丌丄丘丕上) { }
 
 	public void ShowProcessingDataBox() { }
 
 	private void Start() { }
 
-	private void 与丕丁且丏丕丄万丞() { }
+	private void 与世丐丕世三丟丕专() { }
 
 }

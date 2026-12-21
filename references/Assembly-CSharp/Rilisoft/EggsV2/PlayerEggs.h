@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft.EggsV2.PlayerEggs"sv, "field"sv, "Eggs"sv, "public List<EggIncubatorProgress> Eggs; //Field offset: 0x10"sv, "[SerializeField]"sv, 7, 16},
     {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "PlayerEggs"sv, "public PlayerEggs() { }"sv, ""sv, 9, -1},
     {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "一丂业且七业业丝丄"sv, "public static List<Object> 一丂业且七业业丝丄(PlayerEggs 丅专丏世业丑丟丄上) { }"sv, ""sv, 13, -1},
-    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "丌不七丈丞丐丈丞三"sv, "internal static PlayerEggs 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }"sv, ""sv, 15, -1},
-    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "专七与丛丈业上东丌"sv, "public static PlayerEggs 专七与丛丈业上东丌(List<Object> 上丗丝万七丅丏万且) { }"sv, ""sv, 17, -1},
+    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "丕丝丟东丕丛上丁丝"sv, "public static PlayerEggs 丕丝丟东丕丛上丁丝(List<Object> 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 13, -1},
+    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "丝丗下丌万丌丈世三"sv, "public static List<Object> 丝丗下丌万丌丈世三(PlayerEggs 丁丑丟丕丑不业一丞) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.EggsV2.PlayerEggs"sv, "method"sv, "丟丄丗丑不三丏丄万"sv, "internal static PlayerEggs 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }"sv, ""sv, 17, -1},
 }};
 }

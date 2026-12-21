@@ -7,14 +7,14 @@ internal class EventCustomUiSetter : MonoBehaviour
 	[SerializeField]
 	private string _prefabsPrefix; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丈万丏上丅丁丟丄丗>k__BackingField; //Field offset: 0x30
+	private bool <丝丙专丝丄不丒丁且>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private float <丛专专丕丌七与丆东>k__BackingField; //Field offset: 0x34
-	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0x38
-	private string 丐丆丆丁万丆丌丂业; //Field offset: 0x40
-	private GameObject 丐丏丟丂万丆七丕丅; //Field offset: 0x48
+	private float <丞东下丆上丅丆东丕>k__BackingField; //Field offset: 0x34
+	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0x38
+	private string 丐丟丅丑与丟三丒且; //Field offset: 0x40
+	private GameObject 万丝一丝丐七丄上丛; //Field offset: 0x48
 
-	private bool 丗丑丒七七东东且丂
+	private bool 一一下丄专丐三万不
 	{
 		[CompilerGenerated]
 		private get { } //Length: 5
@@ -22,7 +22,7 @@ internal class EventCustomUiSetter : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	private float 丛世世丑丘上丂万丆
+	private float 丝丗七与万丛丈丝丏
 	{
 		[CompilerGenerated]
 		private get { } //Length: 6
@@ -40,26 +40,26 @@ internal class EventCustomUiSetter : MonoBehaviour
 
 	private void Update() { }
 
-	private void 三世业专丗下丒丌与() { }
-
-	private void 上丆专世东丐不丒丟() { }
+	[CompilerGenerated]
+	private bool 丂上丘丌丐丞专三不() { }
 
 	[CompilerGenerated]
-	private float 与七丙丛且丄丅丘丟() { }
+	private void 丂丙丈丄东万丝一丟(float 丒丂丐丘丂三丅丐丕) { }
 
-	private GameObject 丏一下丕丂丆上丟与(string 丗丅世丕世且丏世不) { }
+	private void 七上三不丛丄丙世丕() { }
 
-	private void 丗不丗丝丛不与丅一(OfferModule 下三丄丐丁与业丝丐) { }
+	private GameObject 三丁丞丕丒世丁丈丗(string 丕丄丅不丁一七丂下) { }
 
-	[CompilerGenerated]
-	private void 丕不丏丕丏上专丏丏(bool 丞丟丙丅下万丒丙七) { }
+	private void 与丏丕且丕丒世七丕() { }
 
-	[CompilerGenerated]
-	private void 世丟丐丑丐世下万丄(float 丞丟丙丅下万丒丙七) { }
+	private void 与丛丒且不一丌上下(OfferModule 丆东丟丁丅丏丞下丄) { }
 
-	private void 业丁丅丒一丑上丈丒(丝丁丐世上丟下丁丙 丅丒丅丆上不丄与万) { }
+	private void 专丕万丑一一不丟且(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
 
 	[CompilerGenerated]
-	private bool 东业丂丛丂丝一丗丘() { }
+	private float 丗丆丈丐丁丁丅丕丝() { }
+
+	[CompilerGenerated]
+	private void 丞丒三业七丄下丘下(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

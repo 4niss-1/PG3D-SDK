@@ -3,7 +3,7 @@
 public abstract class TransportViewBase : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆东不下丞丆丛丆万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丐丞一与丙专丝丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public abstract class TransportViewBase : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆东不下丞丆丛丆万(int <>1__state) { }
+		public 丅丐丞一与丙专丝丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ public abstract class TransportViewBase : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丐万下丁丈丏不丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丁专丕丘丘丂专一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -63,7 +63,7 @@ public abstract class TransportViewBase : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丐万下丁丈丏不丟(int <>1__state) { }
+		public 万丁专丕丘丘丂专一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -82,7 +82,7 @@ public abstract class TransportViewBase : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且世丈丘丅丏万丑业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒三一东万不丝世万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -105,7 +105,7 @@ public abstract class TransportViewBase : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且世丈丘丅丏万丑业(int <>1__state) { }
+		public 丒三一东万不丝世万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -123,7 +123,7 @@ public abstract class TransportViewBase : PGBehaviour
 
 	}
 
-	[下丞东丗一丈丏业丈("Base fields")]
+	[丆业万丕丏丑不世世("Base fields")]
 	public Transform[] playersPlaces; //Field offset: 0x50
 	public VehicleLandingPoint[] LandingPoints; //Field offset: 0x58
 	public VehicleLandingPoint[] LandingPointsSecondPrioritet; //Field offset: 0x60
@@ -131,29 +131,29 @@ public abstract class TransportViewBase : PGBehaviour
 	public AnimationCurve explosionJump; //Field offset: 0x70
 	public GameObject fire; //Field offset: 0x78
 	public GameObject[] fxObjects; //Field offset: 0x80
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public ParticleSystem smoke; //Field offset: 0x88
 	[CompilerGenerated]
-	private readonly string <丛丁丅丟丁丝丝丒下>k__BackingField; //Field offset: 0x90
+	private readonly string <丙丟丒且丏丟丛丘丈>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private readonly string <丂万东业丕业丕丟业>k__BackingField; //Field offset: 0x98
-	private TransportKillDeactivationObjects 丏丂丁丆不丟丒业丐; //Field offset: 0xA0
-	internal bool 下丐一不丕丐世丂丘; //Field offset: 0xA8
-	private float 丄丅丛丘一丗丕且丂; //Field offset: 0xAC
+	private readonly string <不丛万七丈且丂丄丏>k__BackingField; //Field offset: 0x98
+	private TransportKillDeactivationObjects 丒丟丌丅东丘丞业丘; //Field offset: 0xA0
+	internal bool 世且丐丁丄丏丗丐丈; //Field offset: 0xA8
+	private float 丏丁与丄丘东丏不七; //Field offset: 0xAC
 
-	protected override string 一丝三一丙丞丌与丌
+	protected override string 丄丘丕丂丌万丝不丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	protected override string 丗专丅且丒丅世丏与
+	protected override string 三下东丄东丅七丄与
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	internal abstract Material 丝丏丏且万丛丂东丕
+	internal abstract Material 世丞丝世丙丄丁一万
 	{
 		internal get { } //Length: 0
 	}
@@ -164,27 +164,27 @@ public abstract class TransportViewBase : PGBehaviour
 
 	protected override void Update() { }
 
-	[IteratorStateMachine(typeof(丆东不下丞丆丛丆万))]
-	protected override IEnumerator 上丟丙一一且丙丞上(int 丂下专丏丝丕东丏丁) { }
-
-	[IteratorStateMachine(typeof(且世丈丘丅丏万丑业))]
-	protected override IEnumerator 不丘与丆丒万丅下且() { }
-
-	internal abstract Material 丒丝丂丕且丏世丒丆() { }
+	internal abstract Material 一丐且丂与不丄丟丂() { }
 
 	[CompilerGenerated]
-	protected override string 且上上丅丂专丏丝丐() { }
+	protected override string 丂三且不丕东丞专丒() { }
 
-	internal override void 丘万业丝丐丝丄丆丝() { }
+	[IteratorStateMachine(typeof(丒三一东万不丝世万))]
+	protected override IEnumerator 丈东丁丁丌丛万一丏() { }
+
+	internal override void 三不三丄一丒与丄丄(float 七且东丗丙丕万丌丐) { }
+
+	internal override void 上万丑丈丏丌丙不丐() { }
 
 	[CompilerGenerated]
-	protected override string 丙东丙七东丈丟且丂() { }
+	protected override string 丒丂下不丈三东七丐() { }
 
-	internal override void 东丐丌专丕世东一专(float 丈丘且丟世丙丄万丘) { }
+	[IteratorStateMachine(typeof(万丁专丕丘丘丂专一))]
+	protected override IEnumerator 业万丌与上上业丗丄() { }
 
-	internal override void 东专丙丅丙丒东丌万(float 下丈丘丒不丑且丘专) { }
+	internal override void 丞东丝三万业丘丅业(float 丞丗丆丅与万丁下三) { }
 
-	[IteratorStateMachine(typeof(万丐万下丁丈丏不丟))]
-	protected override IEnumerator 丞专丘丙丘丈丝丐丛() { }
+	[IteratorStateMachine(typeof(丅丐丞一与丙专丝丑))]
+	protected override IEnumerator 丟不丙三丐丏不万丙(int 丘丏丏丙丕丌丐七一) { }
 
 }

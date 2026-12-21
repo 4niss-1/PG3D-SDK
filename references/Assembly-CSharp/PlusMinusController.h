@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/PlusMinusController.
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "PlusMinusController"sv, "public class PlusMinusController : MonoBehaviour"sv, ""sv, 3, -1},
     {"PlusMinusController"sv, "field"sv, "stepValue"sv, "public int stepValue; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PlusMinusController"sv, "field"sv, "业丆丗专丅丕下丙丑"sv, "internal 丑丑丗丂丝丗丕三专 业丆丗专丅丕下丙丑; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"PlusMinusController"sv, "field"sv, "丑丅丕三上丘东三丄"sv, "internal 丑丑丗丂丝丗丕三专 丑丅丕三上丘东三丄; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"PlusMinusController"sv, "field"sv, "丞丟丙丅下万丒丙七"sv, "internal 丑丑丗丂丝丗丕三专 丞丟丙丅下万丒丙七; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"PlusMinusController"sv, "field"sv, "一丂专丌丝丒丞丛丝"sv, "internal 丅丂丈丄丆丟专丟万 一丂专丌丝丒丞丛丝; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"PlusMinusController"sv, "field"sv, "丁丆丆丙丘下丄丅丒"sv, "internal 丅丂丈丄丆丟专丟万 丁丆丆丙丘下丄丅丒; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"PlusMinusController"sv, "field"sv, "丒丂丐丘丂三丅丐丕"sv, "internal 丅丂丈丄丆丟专丟万 丒丂丐丘丂三丅丐丕; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"PlusMinusController"sv, "field"sv, "plusButton"sv, "public GameObject plusButton; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"PlusMinusController"sv, "field"sv, "minusButton"sv, "public GameObject minusButton; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"PlusMinusController"sv, "field"sv, "countLabel"sv, "public UILabel countLabel; //Field offset: 0x50"sv, ""sv, 11, 80},
@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"PlusMinusController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"PlusMinusController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 18, -1},
     {"PlusMinusController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"PlusMinusController"sv, "method"sv, "丁下东丏世丈下丁丛"sv, "private void 丁下东丏世丈下丁丛(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 22, -1},
-    {"PlusMinusController"sv, "method"sv, "丆且丕丐丙丅丗丂丕"sv, "private void 丆且丕丐丙丅丗丂丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 24, -1},
+    {"PlusMinusController"sv, "method"sv, "七丕与丕且丝丐上丘"sv, "private void 七丕与丕且丝丐上丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 22, -1},
+    {"PlusMinusController"sv, "method"sv, "且专七丕且丌世丙丆"sv, "private void 且专七丕且丌世丙丆(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 24, -1},
 }};
 }

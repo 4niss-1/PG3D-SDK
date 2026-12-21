@@ -5,8 +5,8 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 {
 	[SerializeField]
 	private GameObject callToSquadButton; //Field offset: 0x20
-	private 万丈与丞丞不专东与 丑世丒丗七丞丛一东; //Field offset: 0x28
-	private 丗三丆丅万丞丅七丁 七丂上三丘丝丝丒丐; //Field offset: 0x30
+	private 三一丏三与三丌业丕 丈上丄丂丗万世丝世; //Field offset: 0x28
+	private 丝丈世丙丝丝丆丘七 东东丈丛丐丂东业与; //Field offset: 0x30
 	[Header("inbox button")]
 	public UIButton acceptInviteButton; //Field offset: 0x38
 	[Header("add friend button")]
@@ -24,13 +24,13 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 	public UILabel clanName; //Field offset: 0x98
 	public UIButton connectToRoomButton; //Field offset: 0xA0
 	public UIButton connectToSquadButton; //Field offset: 0xA8
-	private string 上丗与业专一丑丕三; //Field offset: 0xB0
+	private string 丕丞丕业东丞业一丂; //Field offset: 0xB0
 	public UILabel detailInfo; //Field offset: 0xB8
 	public UIWidget detailInfoConatiner; //Field offset: 0xC0
 	public GameObject detailConatinerOnline; //Field offset: 0xC8
 	public GameObject detailConatinerOffline; //Field offset: 0xD0
 	public UIWidget findFrinedsButtonContainer; //Field offset: 0xD8
-	private int 丅丒三与丈丕下东丆; //Field offset: 0xE0
+	private int 丛不丘丑世丏专丒丌; //Field offset: 0xE0
 	public UIWidget friendAddContainer; //Field offset: 0xE8
 	public UIWidget friendListButtonContainer; //Field offset: 0xF0
 	public UIButton goToChat; //Field offset: 0xF8
@@ -40,7 +40,7 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 	public UISprite inFriendsIcon; //Field offset: 0x110
 	public UIWidget invitationAddSentContainer; //Field offset: 0x118
 	public UISprite invitedBackground; //Field offset: 0x120
-	private bool 世丟丕且东丅丆丙丐; //Field offset: 0x128
+	private bool 丈丑万且业不丛丁上; //Field offset: 0x128
 	public GameObject inYourNetworkIcon; //Field offset: 0x130
 	public UILabel level; //Field offset: 0x138
 	public GameObject nickAndLevelContainer; //Field offset: 0x140
@@ -48,7 +48,7 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 	public UILabel levelAndName; //Field offset: 0x150
 	public UILabel nickLabel; //Field offset: 0x158
 	public int myWrapIndex; //Field offset: 0x160
-	private float 且东丈且与丏丕丗丐; //Field offset: 0x164
+	private float 专丐丈下丕丝丗丛丅; //Field offset: 0x164
 	[Header("Not connect button")]
 	public UISprite notConnectIcon; //Field offset: 0x168
 	public UILabel notConnectLabel; //Field offset: 0x170
@@ -58,19 +58,9 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 	public UIButton removeFriendButton; //Field offset: 0x190
 	public UIWidget selfAddContainer; //Field offset: 0x198
 	[CompilerGenerated]
-	private int <专七丗丙丌不丅三且>k__BackingField; //Field offset: 0x1A0
+	private int <与世丅世丐丏丝丒丂>k__BackingField; //Field offset: 0x1A0
 
-	private bool 丂专业丆丂丕三且三
-	{
-		private get { } //Length: 514
-	}
-
-	private bool 丅丂七丝丑万丟业丟
-	{
-		private get { } //Length: 633
-	}
-
-	public private int 丝丞上丗丗与丕专丟
+	public private int 一三丙三三且丝丈丒
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -78,9 +68,19 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 		private set { } //Length: 7
 	}
 
+	private bool 七三丒三专东丛丁丏
+	{
+		private get { } //Length: 633
+	}
+
+	private bool 丆下丆与丝丒丒丐丘
+	{
+		private get { } //Length: 514
+	}
+
 	public FriendPreviewItem() { }
 
-	public void FillData(string 丙丁丆专丘丆与丌上, 万丈与丞丞不专东与 丈丙丕丕上丅丗丁一, 丗三丆丅万丞丅七丁 丗业与专东丁丐丘丌) { }
+	public void FillData(string 丝丑七丌万丁丆七丏, 三一丏三与三丌业丕 丛丘丄丕丏不上丛丛, 丝丈世丙丝丝丆丘七 丐丗丕与且丅万丞丌) { }
 
 	[CompilerGenerated]
 	public int get_OnlineCodeStatus() { }
@@ -111,78 +111,78 @@ internal sealed class FriendPreviewItem : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁七与专业丕三三丂() { }
+	private void 丂丛业丗一业丕下丂(bool 丒且且丄丏丝丄丑丕) { }
 
-	private void 丁丈七丝丐丑上丈丝() { }
+	private bool 七丂专丟丙丑七东丝() { }
 
-	private void 丂丘一丆丁专丂上丂(PlayerData 丐丏丅上丟丂丘丏业) { }
-
-	private void 丂业丈丒丐丟丐上丕(string 上丗一丄三一丂三丐, string 七丝东丌丛东丟丅下) { }
-
-	private void 丅丞且三丁三不丏丒(bool 万丞丛业丁丟与丘丈) { }
-
-	private void 丆丞下丛丐丈世丝且() { }
-
-	private void 丆丟下丑上丘七丑丕() { }
-
-	private void 万丁且与丈不且丆三() { }
-
-	private void 万世上丗丗丘专丐丘() { }
-
-	private void 丈上丟丗业丒专上丐(PlayerData 丐丏丅上丟丂丘丏业) { }
-
-	private bool 丈丑丘丝丏一业丐一() { }
-
-	private void 丈丕东丒丛丄丐世世(PlayerData 丐丏丅上丟丂丘丏业) { }
-
-	private bool 三不下丂业丑上丂丁() { }
-
-	private void 上丝丛丈丘丗东专丁(string 丘专丝丄一三不丁丂) { }
-
-	private void 不丕丁丐丈丑丆且世(万丈与丞丞不专东与 丙万丝丞丞业丁丅与) { }
+	private void 丄丝且丙与且一上丟() { }
 
 	[CompilerGenerated]
-	private void 不丙与丌丐丏不丘丟(int 丞丟丙丅下万丒丙七) { }
+	internal static bool 丅万丒一与丕丝丄丑(string 丄三丘丞丒丗与丘丌) { }
 
-	private void 与丌丛七专世丂丈一() { }
+	private void 丅丛下三专丛丛下业(bool 丅与且丗丏丏丘上丕, bool 一丒丆专且丛丛丅丞, string 与上丘丞丕上一下丆) { }
 
-	private void 与业丅丙世丗丒丑下(bool 万丞丛业丁丟与丘丈, bool 丅丄专专世丂丛丐丌) { }
+	private void 万丄七丘丈丑专丏丏() { }
+
+	private void 万丗丞上丏三丟丒丂(bool 世丕丕丒丝丗丁丝丘) { }
+
+	private void 丈万下丏业与丈丏三(PlayerData 世丈丞丞丌不一东万) { }
+
+	private void 三丈丂丐丘三丂三下() { }
+
+	private void 上东不不下下丆丘丄(PlayerData 东一丑丄业丑与丅丂) { }
+
+	private void 下丕丑丞丛丆丑下不(Texture 三不世丛丟丄丘专丙) { }
+
+	private bool 丌丟世万东且世与丑() { }
+
+	private bool 不丐丄丐三丘不丄不() { }
+
+	private void 丏丞丙万丄七世丒丁(bool 丒且且丄丏丝丄丑丕, bool 丝下一丛上丙世不万) { }
 
 	[CompilerGenerated]
-	internal static bool 与东丙丑丙且丗且丑(string 丗上与丕丘丌七丕丐) { }
+	private void 丐丝东东专七不丁丅(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丏丅世丕丘业丗七丑(string 万丏不丂丅一丌丄丆) { }
+	private void 丑丒丗丛丞且专丆丒(丈东七且万丑丁不丙 世万丂丈七丅丌一丙) { }
 
-	private void 丏丆且丁丝专上与世(bool 万丞丛业丁丟与丘丈) { }
+	private void 丒丄丁丝丟丆世丝丁(三一丏三与三丌业丕 丙一丞丛丅丅丌与世) { }
 
-	private void 丏不丒丄且丄丑丛七(Texture 丈丐丑业丘东丆不丒) { }
+	private void 丒上业丑丙丐丌丒三(PlayerData 东一丑丄业丑与丅丂) { }
 
-	private void 丐丛世三丒丄丌上丈(专丘丆丅丗业丙丌世 且丛丐专丛丑丝丌丏) { }
+	private void 丒与丞三丝丛丏丟丈() { }
 
-	private void 丒丙丗业丁丄丅丂丐(PlayerData 丂丗丅丟丆不丁上丂) { }
+	private void 丒丘丈丄世且丂丟丝(string 不专丆万丅丂丌三丏) { }
 
-	private void 丒丝丁丟丑丏一下丆() { }
+	internal void 且上丅丞丂丗不丅丆() { }
 
-	private void 专不丏丁丌丑丒丗丂(bool 下丞下万丕丟丞丝丑) { }
+	private void 且专三上万丘丘世丌(string 上丛丆丘丙丏丐丐丒, string 丞丟丘丂丆上丂丏丏) { }
 
-	private void 丘世且七下丝上且丁() { }
+	private void 丕丑丗七丟下世丄业(bool 丒且且丄丏丝丄丑丕) { }
 
-	private void 丙丕不丏丆丟丙丒且() { }
+	private void 世且三丝丑丏丄且不(PlayerData 东一丑丄业丑与丅丂) { }
 
-	internal void 丛下专三万下丟丏丄() { }
+	private void 世丙丐不业业丟丐丐() { }
 
-	private bool 丛丛丐丟不丂丗万三() { }
+	private void 丘丂丒专上万丌专七() { }
 
-	private bool 东不丟丝一丛丏不丞() { }
+	private void 丙丒东业与丄且丄万() { }
 
-	private void 丝世业丐丟东丐丗丈(bool 一丆专与七丕丛丂丌, bool 丌丙丙世丏丐丙东三, string 丈丄丛专丘七丟不丞) { }
+	private void 丙丗丑丙丘丄丑丁丁() { }
 
-	private void 丞丕下丙丕丙丟丟一(PlayerData 丐丏丅上丟丂丘丏业) { }
+	private void 业一丏丕丂丟丆丞丅(string 丅丕丟丒丏丐上丘丑) { }
 
-	private void 丞丕丘丝且且丛丕丕() { }
+	private void 业且丌丞丆丕不东不(string 且丕万丗丞丌业与世, string 丛丐丑丑丒丐丌丞丁) { }
 
-	private void 丞丝一丁丄丗丆且丗(Texture 丈丐丑业丘东丆不丒) { }
+	private void 业丛上丑丞丑上业丌(PlayerData 东一丑丄业丑与丅丂) { }
 
-	private void 丟丈丟东业业丕三与(string 丕丆与不丄丝丈丘丝, string 丂与丙丂丐丒七三一) { }
+	private void 丛不万万丕丆丁丟丒(Texture 三不世丛丟丄丘专丙) { }
+
+	private bool 丞丅丌与丟不丅丝丕() { }
+
+	private void 丞上丘丌丛业丘丁万() { }
+
+	private void 丞丑丁且下丈丌丏丌() { }
+
+	private void 丟不专丌上丐丆丐丗() { }
 
 }

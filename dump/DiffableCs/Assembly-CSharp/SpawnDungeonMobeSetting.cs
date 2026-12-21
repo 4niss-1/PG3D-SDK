@@ -21,8 +21,8 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 
 	internal class PointSpawnDungeonSettings
 	{
-		public 丅下下丛丂世丗丄丈 typeSpawnDungeonTask; //Field offset: 0x10
-		public 丙东三丙丁七丂专丏 typeComplaexity; //Field offset: 0x14
+		public 丟丌七丒万丈三下丕 typeSpawnDungeonTask; //Field offset: 0x10
+		public 与丅丌丒东丆丂丏丂 typeComplaexity; //Field offset: 0x14
 		public List<AreaInfo> chaseListArea; //Field offset: 0x18
 		public List<AreaInfo> patrolListArea; //Field offset: 0x20
 		public float radiusCaptured; //Field offset: 0x28
@@ -41,7 +41,7 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 	{
 		public string nameZone; //Field offset: 0x10
 		public Vector3 centerPoint; //Field offset: 0x18
-		public 丅下下丛丂世丗丄丈 typeSpawn; //Field offset: 0x24
+		public 丟丌七丒万丈三下丕 typeSpawn; //Field offset: 0x24
 		public int maxSpawnFlask; //Field offset: 0x28
 		public List<PointSpawnDungeonSettings> listPointSpawnDungeonMob; //Field offset: 0x30
 
@@ -49,29 +49,8 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 
 	}
 
-	private class 丐且丁且且丌三下下
-	{
-		internal string 丞七专万丞丐一三丒; //Field offset: 0x10
-		internal PointSpawnDungeonSettings 上丅丟丂丌东丛下丝; //Field offset: 0x18
-		internal Object[] 上丗丝万七丅丏万且; //Field offset: 0x20
-
-		public 丐且丁且且丌三下下() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 丐丞万上丏丐丈不丌
-	{
-		public AreaInfo chaseArea; //Field offset: 0x10
-
-		public 丐丞万上丏丐丈不丌() { }
-
-		internal bool 不一丕丒丛丄丟丐七(BoxCollider x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丑丕万丞丟下业一且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁上世丁下丗丁丘丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -90,7 +69,7 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丕万丞丟下业一且(int <>1__state) { }
+		public 丁上世丁下丗丁丘丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -108,16 +87,37 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 
 	}
 
-	internal static SpawnDungeonMobeSetting 上业三三专丝世业世; //Field offset: 0x0
-	internal static readonly string 一丛丂丑不丏上丅且; //Field offset: 0x8
-	private static int 业专丈万丁丈丑丙丕; //Field offset: 0x10
+	[CompilerGenerated]
+	private sealed class 丒业七丙丙一丙丟丁
+	{
+		public AreaInfo chaseArea; //Field offset: 0x10
+
+		public 丒业七丙丙一丙丟丁() { }
+
+		internal bool 丁丏丏世三丐不丗业(BoxCollider x) { }
+
+	}
+
+	private class 丞丆丐丝一三不丌下
+	{
+		internal string 丆万丘丑七专丆七且; //Field offset: 0x10
+		internal PointSpawnDungeonSettings 丟上下不一业东万上; //Field offset: 0x18
+		internal Object[] 业丑丞世丝丟丞丂丕; //Field offset: 0x20
+
+		public 丞丆丐丝一三不丌下() { }
+
+	}
+
+	internal static SpawnDungeonMobeSetting 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static readonly string 丈丐万丅一业丑下丘; //Field offset: 0x8
+	private static int 丁三丕东丂业业丂不; //Field offset: 0x10
 	[SerializeField]
 	private List<ZoneSpawnDungeonSettings> _listSpawnZone; //Field offset: 0x20
 	[SerializeField]
 	private List<ListZoneSpawnDungeonSettings> _allSettingsListSpawnZone; //Field offset: 0x28
-	internal ControllerChangePhotonOwnerAndActivateBotMesh 万丂丌丙丁丆且丗七; //Field offset: 0x30
-	private List<丐且丁且且丌三下下> 丐世上丈丘丄丟丕丛; //Field offset: 0x38
-	private Coroutine 与丄丈丅丄一业丑丟; //Field offset: 0x40
+	internal ControllerChangePhotonOwnerAndActivateBotMesh 丙丕丒丒丒丌丆专世; //Field offset: 0x30
+	private List<丞丆丐丝一三不丌下> 丒东东三专丄丅丛一; //Field offset: 0x38
+	private Coroutine 丐丒丈丙且七世业东; //Field offset: 0x40
 
 	private static SpawnDungeonMobeSetting() { }
 
@@ -127,37 +127,37 @@ public class SpawnDungeonMobeSetting : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 七下一业丟一丒丁丐(BotAiController 丗上丟丙丏且七丒万) { }
+	private void 一万七丕丆且丑丞丝() { }
 
-	private void 七丟业丝丄业丂七丄() { }
+	[IteratorStateMachine(typeof(丁上世丁下丗丁丘丟))]
+	internal IEnumerator 丂丒世七丁下且东丈() { }
 
-	internal void 丄上丞丒丑三三丐丄(int 丗丟世下不不丂丄丁) { }
+	internal static List<ZoneSpawnDungeonSettings> 七丑丂丄万丗且专丏(GameObject 东丂东下丂与下丂与) { }
 
-	private void 丆上与世且三丑下东() { }
+	private void 丅丘不不丞三丌不丁(FlasksDungeonObject 不七丟上丕东丂丂且) { }
 
-	private static void 丏丅丗且丁丅丑丞丐(ZoneSpawnDungeonMobSettings 丈世世丅丟下专丝丌, GameObject 上丅丟丂丌东丛下丝, PointSpawnDungeonSettings 与丄丛世不且丟下与, List<BoxCollider> 丘七七一丌丐丅丝丌) { }
+	private void 三三七丈丘丈丁专世() { }
 
-	private void 丐丐丗东上丟且丈丛(AltarePoint 世一世丒且一丏三丝) { }
+	private void 三与丈世丙丌丒上丂(BotAiController 三专三与丝丏不丏丟) { }
 
-	internal void 丑丕七不丑丈七丅丏(string 七丆丏万世万与丒专, PointSpawnDungeonSettings 上丅丟丂丌东丛下丝, Object[] 上丗丝万七丅丏万且) { }
+	private void 三东一丙丗丙一丟与(SpawnMobBaseDungeon 上下不且一丗丄丘专) { }
 
-	private void 丒三一丙下丙丙丟下() { }
+	internal static void 上且丙丈丏丝业上丟(List<ZoneSpawnDungeonSettings> 丞丄丒三东丁丅丟丂, Transform 业万丗丞丑业丄丁丕) { }
 
-	internal void 丗丄丗且丐世丂万丂(List<ZoneSpawnDungeonSettings> 丁丕下万丆且丂一丟, ControllerChangePhotonOwnerAndActivateBotMesh 三丒东三丙丕丐丄丞, int 三丝丅丝丘丄丗丈丒 = -1) { }
+	internal void 丒丏业丛专世丛丌丝(string 丙丝丝不专与丌丘万, PointSpawnDungeonSettings 丟上下不一业东万上, Object[] 业丑丞世丝丟丞丂丕) { }
 
-	internal static List<ZoneSpawnDungeonSettings> 丗丞丟丁世万下丛丌(GameObject 丂丄丝丂业一丝丆丟) { }
+	private void 且专业七丞且丈丟东() { }
 
-	internal void 丕丌丛丐丈丅丝丕东(string 丞七专万丞丐一三丒, int 三丝丁丗丝丝丙且丗, int 一不且业丑业丙丁业, ControllerChangePhotonOwnerAndActivateBotMesh 三丒东三丙丕丐丄丞, int 不丒丐丆七下且丂丅, int 丑不三不丝三丕丝丟 = -1) { }
+	internal void 丕世丝丗万丂丄下三(string 丆万丘丑七专丆七且, int 丒且丅与专丘世不一, int 丞丅丕丞丅丒丏丅丝, ControllerChangePhotonOwnerAndActivateBotMesh 丈下丘丗丑上与丘上, int 丑丅与丏下丑一与东, int 丕且丟丒专上三丙上 = -1) { }
 
-	internal void 丕丏丛业丙丂丙专世() { }
+	private void 丘丏丗丟丄东丘万丛(AltarePoint 丞丆丂且丏东丁丕不) { }
 
-	internal static void 世丈丛不一一丙丌丘(List<ZoneSpawnDungeonSettings> 丁丕下万丆且丂一丟, Transform 丝丏丗丛专不丅丗丘) { }
+	internal void 丘丞丝丝业丕七丗丐() { }
 
-	[IteratorStateMachine(typeof(丑丕万丞丟下业一且))]
-	internal IEnumerator 世丑丘丂七七世七不() { }
+	internal void 业与丘丕七丂丐世丌(int 世丟下丝万丆丂且与) { }
 
-	private void 业丝丌丕丑丞丗丄丗(FlasksDungeonObject 七丛丏丛丄丁与丆丏) { }
+	internal void 丛丆丄世且丟丈东世(List<ZoneSpawnDungeonSettings> 丞丄丒三东丁丅丟丂, ControllerChangePhotonOwnerAndActivateBotMesh 丈下丘丗丑上与丘上, int 东一丄丌丈丄丂丁丘 = -1) { }
 
-	private void 丛东丂上三丙丈上丝(SpawnMobBaseDungeon 业丁丒且丈不业东丐) { }
+	private static void 丟丆下世上专且下一(ZoneSpawnDungeonMobSettings 丏三丟一丅下丆丄丐, GameObject 丟上下不一业东万上, PointSpawnDungeonSettings 世丕丞丙下丑一丙丂, List<BoxCollider> 丝丝丆丅丝丒一丁不) { }
 
 }

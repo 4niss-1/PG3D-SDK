@@ -1,27 +1,27 @@
 namespace PGCompany.PhotonExtensions;
 
-internal sealed class PhotonStorage : PGBehaviour, 丌三业丗丞与丕下丅
+internal sealed class PhotonStorage : PGBehaviour, 丂丘东丈三丏专丈专
 {
-	internal Action<String, Object> 丛下不丙丒万丆丕业; //Field offset: 0x50
-	private readonly Dictionary<String, Object> 世丂丕万丛丗丌下丈; //Field offset: 0x58
-	private readonly Dictionary<String, List`1<丛丆与丟且丐三丕七>> 专丐专不丟丑丙专与; //Field offset: 0x60
+	internal Action<String, Object> 丆业丑丂丌丏三丒丗; //Field offset: 0x50
+	private readonly Dictionary<String, Object> 与不丒丘丞一与丗丞; //Field offset: 0x58
+	private readonly Dictionary<String, List`1<东丙专万丁丘万丈万>> 丅丟七丞丕丑一丈丑; //Field offset: 0x60
 
 	public PhotonStorage() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	internal void 丁丞不丈业万下丝丕(string 丁丑上丌下专丈一丆, 丛丆与丟且丐三丕七 丂丁丂业世丝丐七不) { }
+	internal bool 上丈丞丞丂三丟丁丝(string 一且丂业丕万且丆与, bool 丒丘七不丕世万上丛 = false) { }
 
-	private object 丅丐不下专丂丞丅丗(string 丁丑上丌下专丈一丆, object 丄丞丕丏丌下丛丝三 = null) { }
+	internal int 丑业上丌丑丒与丒与(string 一且丂业丕万且丆与, int 丒丘七不丕世万上丛 = 0) { }
 
-	internal bool 丅丕丟三一丗丙丈丌(string 丁丑上丌下专丈一丆, bool 丄丞丕丏丌下丛丝三 = false) { }
+	private object 丘一丟丏丁丟万下三(string 一且丂业丕万且丆与, object 丒丘七不丕世万上丛 = null) { }
 
-	internal string 上一丆丁丟丛东丞一(string 丁丑上丌下专丈一丆, string 丄丞丕丏丌下丛丝三 = "") { }
+	internal string 丘东三丗丛下上不丗(string 一且丂业丕万且丆与, string 丒丘七不丕世万上丛 = "") { }
 
-	private void 上丝丘丑专丄下与上(string 丁丑上丌下专丈一丆, object 业业丗丕上丏万专丈) { }
+	internal void 业丁与世丘丗丙丁且(string 一且丂业丕万且丆与, 东丙专万丁丘万丈万 专三丆七丈丌一且业) { }
 
-	internal void 不三世东丟丘万丆三(string 丁丑上丌下专丈一丆, 丛丆与丟且丐三丕七 丂丁丂业世丝丐七不) { }
+	private void 业丈丈不东丘一丙丟(string 一且丂业丕万且丆与, object 丟东与丛三下上下丒) { }
 
-	internal int 世丈上不三丅丌丙丕(string 丁丑上丌下专丈一丆, int 丄丞丕丏丌下丛丝三 = 0) { }
+	internal void 丞万万丁丛一不三丄(string 一且丂业丕万且丆与, 东丙专万丁丘万丈万 专三丆七丈丌一且业) { }
 
 }

@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.LoadoutUiRespawnWindow"sv, "field"sv, "_cellExample"sv, "private LoadoutUiCellRespawnWindow _cellExample; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "field"sv, "_cellEmpty"sv, "private GameObject _cellEmpty; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "field"sv, "_widgetLayout"sv, "private WidgetLayout _widgetLayout; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"PGCompany.LoadoutUiRespawnWindow"sv, "field"sv, "丄丂丗世丗三且丏万"sv, "private List<LoadoutUiCellRespawnWindow> 丄丂丗世丗三且丏万; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"PGCompany.LoadoutUiRespawnWindow"sv, "field"sv, "丘丆丂丂丙世丏丆不"sv, "private List<LoadoutUiCellRespawnWindow> 丘丆丂丂丙世丏丆不; //Field offset: 0x68"sv, ""sv, 11, 104},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "LoadoutUiRespawnWindow"sv, "public LoadoutUiRespawnWindow() { }"sv, ""sv, 13, -1},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
     {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 21, -1},
-    {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "丟丏世丕丘丗丁丕丒"sv, "private void 丟丏世丕丘丗丁丕丒() { }"sv, ""sv, 23, -1},
+    {"PGCompany.LoadoutUiRespawnWindow"sv, "method"sv, "专与不与丘下且丏且"sv, "private void 专与不与丘下且丏且() { }"sv, ""sv, 23, -1},
 }};
 }

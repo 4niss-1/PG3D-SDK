@@ -11,14 +11,14 @@ internal sealed class DevPlayerEquipWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丆丞丆丘丏上丘世丌(string 丞丘三丘丒专丅丛丈) { }
+	private void 丅丏不丁上东丝丏丛() { }
 
-	private void 下丑丂丕丘丛丐丁业() { }
+	private void 丌丞上不丄下与专丄() { }
 
-	private void 世丅专与且万丌丗七() { }
+	private void 丐与丅丅丗万丅丝与() { }
 
-	private void 世丑丕丂世丌丙丗丁() { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	private void 丛丆专丘下丘业丝丙() { }
+	private void 丞丁七丈丑万丙丟七(string 与丑丈业丐不丂七七) { }
 
 }

@@ -17,9 +17,9 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"EggDropView"sv, "field"sv, "iconsChanced"sv, "private List<UITexture> iconsChanced; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"EggDropView"sv, "field"sv, "_widgetLayoutGuaranted"sv, "private WidgetLayout _widgetLayoutGuaranted; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"EggDropView"sv, "field"sv, "_widgetLayoutChanced"sv, "private WidgetLayout _widgetLayoutChanced; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
-    {"EggDropView"sv, "field"sv, "丁东丂东丘丄世一丞"sv, "private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x90"sv, ""sv, 21, 144},
+    {"EggDropView"sv, "field"sv, "上丝丕下丛丄丑万万"sv, "private 不三不丑丐丕与万世 上丝丕下丛丄丑万万; //Field offset: 0x90"sv, ""sv, 21, 144},
     {"EggDropView"sv, "method"sv, "EggDropView"sv, "public EggDropView() { }"sv, ""sv, 23, -1},
-    {"EggDropView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 25, -1},
-    {"EggDropView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }"sv, ""sv, 27, -1},
+    {"EggDropView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 25, -1},
+    {"EggDropView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(不三不丑丐丕与万世 丛专丝丝且丕七东丞) { }"sv, ""sv, 27, -1},
 }};
 }

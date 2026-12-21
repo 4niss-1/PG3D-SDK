@@ -7,6 +7,6 @@ internal class ArmoryPositionAdapterPrice : ArmoryPositionAdapterBase
 
 	public ArmoryPositionAdapterPrice() { }
 
-	protected virtual void 丏丏丛一丒丆业丐丘() { }
+	protected virtual void 丙一丙丁丁丘下丈万() { }
 
 }

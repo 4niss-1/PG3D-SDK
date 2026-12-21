@@ -3,7 +3,7 @@
 public class BallisticBullet : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丛丒丗且七丝丘丟 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丞东丐东丟丒丞丟 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class BallisticBullet : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丛丒丗且七丝丘丟(int <>1__state) { }
+		public 丁丞东丐东丟丒丞丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,47 +47,47 @@ public class BallisticBullet : MonoBehaviour
 
 	}
 
-	private static readonly float 丙丄业丁丐丛丐丄丒; //Field offset: 0x0
+	private static readonly float 丆丙丑丄东不上丈丅; //Field offset: 0x0
 	[SerializeField]
 	private GameObject[] tracers; //Field offset: 0x20
-	private int 丕丂丏丁业上丒丌丁; //Field offset: 0x28
-	private bool 三一万丟丕业丞丐丟; //Field offset: 0x2C
-	private float 丙丝丟一七世丕三丙; //Field offset: 0x30
-	private float 丘丕丏丂丂丝业三丕; //Field offset: 0x34
-	private WeaponSounds 世丄专上丛丐丝专丅; //Field offset: 0x38
-	private 丅丝丂丑丄丈世丂丌 丐丌七丂丁丙丑丑不; //Field offset: 0x40
-	private float 丛东丁业丅一东七丐; //Field offset: 0x48
-	private Coroutine 与万三丒丐专丙丁丕; //Field offset: 0x50
-	private Vector3 丕且下与万专丛丘上; //Field offset: 0x58
-	private bool 丌万丄业丆丞下丌丑; //Field offset: 0x64
-	private float 与且专丙三丐丐丟且; //Field offset: 0x68
-	private Vector3 不上丂丛下丗东上丕; //Field offset: 0x6C
-	private Transform 一丞且下七三丄丑丒; //Field offset: 0x78
+	private int 丗丗丄且万上专专丞; //Field offset: 0x28
+	private bool 丑万上下七丌丏丟世; //Field offset: 0x2C
+	private float 丒丕东不不丂丒丄丁; //Field offset: 0x30
+	private float 东丒丟丙上丞丌三上; //Field offset: 0x34
+	private WeaponSounds 丅丂业业东丌业丄丈; //Field offset: 0x38
+	private 丗一丂丈丝丁且丕丛 丒丗丆丌下丑丙丐丂; //Field offset: 0x40
+	private float 丟丄丒万专丙且丄丙; //Field offset: 0x48
+	private Coroutine 丒丟丐丝丝丘丕丄三; //Field offset: 0x50
+	private Vector3 下丄不丑丏三丂丈丝; //Field offset: 0x58
+	private bool 丟丘丙丞与一业且丅; //Field offset: 0x64
+	private float 丅丛且且丐世一业不; //Field offset: 0x68
+	private Vector3 丒且丒不丙不业丅不; //Field offset: 0x6C
+	private Transform 世丙一丑丐上上下丑; //Field offset: 0x78
 
-	internal bool 丁不七且丞世一三与
+	internal bool 丁丏七世丑丝一丕七
 	{
 		internal get { } //Length: 18
-		private set { } //Length: 366
+		private set { } //Length: 281
 	}
 
-	private Transform 丅世世丐三万世三三
+	private Transform 丆丈丟下丏丗下丟下
 	{
 		private get { } //Length: 124
 	}
 
-	private float 上七丒丕丝与专万丌
+	private Camera 丕上丛丒丈丑丌丏丅
 	{
-		private get { } //Length: 263
+		private get { } //Length: 138
 	}
 
-	private float 丙丗丑下丂一丒东一
+	private float 世丈丐丌专丒丄丘丁
 	{
 		private get { } //Length: 258
 	}
 
-	private Camera 丞丈丈丄丌丄丁丗丁
+	private float 丞丙丗丒丗东丐丂丆
 	{
-		private get { } //Length: 138
+		private get { } //Length: 263
 	}
 
 	private static BallisticBullet() { }
@@ -98,25 +98,25 @@ public class BallisticBullet : MonoBehaviour
 
 	private void FixedUpdate() { }
 
-	public void StartBullet(丅丝丂丑丄丈世丂丌 一世丐丟丄丝东丟丛, Vector3 三丞与丘丐丌下世上, Vector3 专丄丝丕丑专丐下丟, Vector3 丙丟丌丕丄丙丗不不, bool 丐丙丙丄下万上丟丕, RaycastHit 丗上一丁业丈上丞丛) { }
+	public void StartBullet(丗一丂丈丝丁且丕丛 上丄丝东专七丏丁丞, Vector3 丝丑丝丕丆丑世丗丄, Vector3 丝丏丙三万不世丞丄, Vector3 丈丒丗上丏丝且与业, bool 丂丛专丄万丞世一与, RaycastHit 一丑丙丐丕不丆丙丁) { }
 
-	private void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
+	private void 七且世丒丄下与丛下(RaycastHit 丒丑与丅丕丒上上一, 丗一丂丈丝丁且丕丛 上丄丝东专七丏丁丞) { }
 
-	private float 丆丐丁万丏丑且丌三() { }
+	private bool 七业丕万丅丈业丛与(Vector3 丆下丌专与不丟丈丒, Vector3 东丟一上丗世与丄专, 丗一丂丈丝丁且丕丛 上丄丝东专七丏丁丞) { }
 
-	private Transform 与丕世且丞丄丝七丗() { }
+	private float 丆丞东三丄不丞丞万() { }
 
-	private bool 丑东丈丌丑丁东且丞(Vector3 东丂丛丗丏丟丟一丑, Vector3 不一东丑万下专业与, 丅丝丂丑丄丈世丂丌 一世丐丟丄丝东丟丛) { }
+	internal bool 丏丂丐世且东上丅丈() { }
 
-	internal bool 且丕丕丈一下业下丅() { }
+	private Transform 专丐丈七丅丌且丆丂() { }
 
-	private void 世专丈丗丌丄丑三丏(RaycastHit 世丗丏丂七丂一丟世, 丅丝丂丑丄丈世丂丌 一世丐丟丄丝东丟丛) { }
+	private float 世丛丞丙丝丞上丛丅() { }
 
-	private Camera 丙与七专万世丑丂丗() { }
+	private Camera 丞七丁一丂丝丄世万() { }
 
-	private float 东丄丛丟下丗丆不不() { }
+	[IteratorStateMachine(typeof(丁丞东丐东丟丒丞丟))]
+	private IEnumerable 丟与专丑丝丑丆丐丌() { }
 
-	[IteratorStateMachine(typeof(万丛丒丗且七丝丘丟))]
-	private IEnumerable 丞丅丙万丗万东七专() { }
+	private void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

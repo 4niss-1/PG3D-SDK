@@ -32,7 +32,7 @@ inline constexpr std::array<Declaration, 26> declarations{{
     {"TerrainData"sv, "field"sv, "heights"sv, "public Byte[] heights; //Field offset: 0xA0"sv, "[HideInInspector]"sv, 28, 160},
     {"TerrainData"sv, "method"sv, "TerrainData"sv, "public TerrainData() { }"sv, ""sv, 30, -1},
     {"TerrainData"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 32, -1},
-    {"TerrainData"sv, "method"sv, "七丒丝丌丂丄且丝专"sv, "private void 七丒丝丌丂丄且丝专() { }"sv, ""sv, 34, -1},
-    {"TerrainData"sv, "method"sv, "丆三丞丟丆丈丝三丁"sv, "private Texture2D 丆三丞丟丆丈丝三丁(Texture2D 不丄上丐丑专丂丙丁) { }"sv, ""sv, 36, -1},
+    {"TerrainData"sv, "method"sv, "不丆丙万与丅丗丈丁"sv, "private void 不丆丙万与丅丗丈丁() { }"sv, ""sv, 34, -1},
+    {"TerrainData"sv, "method"sv, "东丅丅与丑世丞丒丌"sv, "private Texture2D 东丅丅与丑世丞丒丌(Texture2D 三三东丁丛丛东万上) { }"sv, ""sv, 36, -1},
 }};
 }

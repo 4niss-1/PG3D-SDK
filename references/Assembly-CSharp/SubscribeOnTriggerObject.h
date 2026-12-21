@@ -11,13 +11,13 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "SubscribeOnTriggerObject"sv, "internal abstract class SubscribeOnTriggerObject : MonoBehaviour"sv, ""sv, 3, -1},
     {"SubscribeOnTriggerObject"sv, "field"sv, "_triggerObject"sv, "private TriggerObject _triggerObject; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"SubscribeOnTriggerObject"sv, "field"sv, "_photonView"sv, "private PhotonView _photonView; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"SubscribeOnTriggerObject"sv, "property"sv, "丙丒丐专专上丞下丞"sv, "internal PhotonView 丙丒丐专专上丞下丞"sv, ""sv, 10, -1},
-    {"SubscribeOnTriggerObject.丙丒丐专专上丞下丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 12, -1},
+    {"SubscribeOnTriggerObject"sv, "property"sv, "且丏世丕丕丅东世一"sv, "internal PhotonView 且丏世丕丕丅东世一"sv, ""sv, 10, -1},
+    {"SubscribeOnTriggerObject.且丏世丕丕丅东世一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 141"sv, ""sv, 12, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "SubscribeOnTriggerObject"sv, "protected SubscribeOnTriggerObject() { }"sv, ""sv, 15, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"SubscribeOnTriggerObject"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 19, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "不丛丅丈不专丌一丏"sv, "protected abstract void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }"sv, ""sv, 21, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "且丟丂丁世万上一丂"sv, "internal PhotonView 且丟丂丁世万上一丂() { }"sv, ""sv, 23, -1},
-    {"SubscribeOnTriggerObject"sv, "method"sv, "丙丂丟东丘与丙丙专"sv, "internal void 丙丂丟东丘与丙丙专(PhotonView 世丄与丛丌丑且世业) { }"sv, ""sv, 25, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "万丙丌丂丄下丁丘与"sv, "protected abstract void 万丙丌丂丄下丁丘与(int 丌丄丝万业世丅丛且) { }"sv, ""sv, 21, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "丒东丌丗丙丐丛世丈"sv, "internal PhotonView 丒东丌丗丙丐丛世丈() { }"sv, ""sv, 23, -1},
+    {"SubscribeOnTriggerObject"sv, "method"sv, "丟丂东丒万万下丛丘"sv, "internal void 丟丂东丒万万下丛丘(PhotonView 丙一丝丑下丑丞丈与) { }"sv, ""sv, 25, -1},
 }};
 }

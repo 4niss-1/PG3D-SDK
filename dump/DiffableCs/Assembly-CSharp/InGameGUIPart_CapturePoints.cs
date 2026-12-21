@@ -6,12 +6,12 @@ public class InGameGUIPart_CapturePoints : InGameGUIPartContainer
 	public GameObject message_wait; //Field offset: 0x30
 	[SerializeField]
 	internal CapturePoints_TimerUI pointCaptureIndicator; //Field offset: 0x38
-	private Vector3 三上丗且丗一三丑上; //Field offset: 0x40
+	private Vector3 丘丟丅丐东且丏丌丒; //Field offset: 0x40
 
 	public InGameGUIPart_CapturePoints() { }
 
 	private void Awake() { }
 
-	internal void 丆与丅丞万专丆丒三(Vector3 丁丅七丅丅丈丒上丘) { }
+	internal void 丑下丅丅丟不丟三丝(Vector3 与丕丁丐万丕丅丒丕) { }
 
 }

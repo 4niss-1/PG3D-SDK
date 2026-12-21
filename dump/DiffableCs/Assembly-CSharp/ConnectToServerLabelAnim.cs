@@ -4,9 +4,9 @@ public class ConnectToServerLabelAnim : MonoBehaviour
 {
 	public UILabel myLabel; //Field offset: 0x20
 	public string startText; //Field offset: 0x28
-	private int 上丁世丒世业七不东; //Field offset: 0x30
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x34
-	private float 东丅丂专丒与丂丝丒; //Field offset: 0x38
+	private int 且丟业丗丁丅三丕与; //Field offset: 0x30
+	private float 且丞丅业下下世丛丆; //Field offset: 0x34
+	private float 三不业上丈丝丞丁丒; //Field offset: 0x38
 
 	public ConnectToServerLabelAnim() { }
 
@@ -16,6 +16,6 @@ public class ConnectToServerLabelAnim : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丑丐不丗丏丄世不丛() { }
+	internal void 丂七万万丒丝丗与一() { }
 
 }

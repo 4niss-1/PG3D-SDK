@@ -1,26 +1,26 @@
 //Type is in global namespace
 
-internal sealed class BattleRoyaleTutorSliderBanner : BannerWindowLobbyPurchase, 丞且世东丟世万丒东
+internal sealed class BattleRoyaleTutorSliderBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
-	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x8
+	private static Action 东下七丑不一七一丞; //Field offset: 0x8
 
-	internal static event Action 丝世丑丝不丝且一丏
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 丞与丕丙上专不丗丗
+	internal static event Action 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
 		[CompilerGenerated]
 		internal remove { } //Length: 180
+	}
+
+	internal static event Action 东下七丑不一七一丞
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
 	}
 
 	public BattleRoyaleTutorSliderBanner() { }
@@ -45,18 +45,18 @@ internal sealed class BattleRoyaleTutorSliderBanner : BannerWindowLobbyPurchase,
 
 	public override void TurnOn() { }
 
-	internal static void 丁丄丟丅世丂丄七丛() { }
+	[CompilerGenerated]
+	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static void 上业丌丑丁丅丟不丐() { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -13,22 +13,22 @@ internal sealed class RespawnCampaignView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 业丆三丙专专丄丑丆(string <p0>) { }
+		internal void 丗丞一丅丒丏三一丗(string <p0>) { }
 
-		internal void 丝丞万丛东丂丙丁下(string <p0>) { }
+		internal void 丙业丁不与丗上丈专(string <p0>) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action<String> 不丛丁上且丝三专不; //Field offset: 0x50
+	private Action<String> 丄丈东丈丑下业丅丂; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<String> 丈专丐丝丘丛丒丅上; //Field offset: 0x58
+	private Action<String> 丞且丘丙丟丞丆丘丛; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丝世丑丝不丝且一丏; //Field offset: 0x60
-	private 不七业丟不与不丑上 下不丒三与丑丙万丒; //Field offset: 0x68
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x70
+	private Action 东下七丑不一七一丞; //Field offset: 0x60
+	private 丂丙丞万丅丟丌与丝 丞丝丌世世丂丐丂丈; //Field offset: 0x68
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
 
-	internal event Action<String> 丈专丐丝丘丛丒丅上
+	internal event Action<String> 丄丈东丈丑下业丅丂
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -36,20 +36,20 @@ internal sealed class RespawnCampaignView : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal event Action<String> 不丛丁上且丝三专不
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 172
-		[CompilerGenerated]
-		internal remove { } //Length: 172
-	}
-
-	internal event Action 丝世丑丝不丝且一丏
+	internal event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
 		[CompilerGenerated]
 		internal remove { } //Length: 158
+	}
+
+	internal event Action<String> 丞且丘丙丟丞丆丘丛
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 172
+		[CompilerGenerated]
+		internal remove { } //Length: 172
 	}
 
 	public RespawnCampaignView() { }
@@ -58,30 +58,30 @@ internal sealed class RespawnCampaignView : PGBehaviour
 
 	public void U_Hide() { }
 
-	private void 一丘丁丝丗不丅丟丙() { }
-
-	private void 丅三丏丂且丘丒丁丘() { }
+	[CompilerGenerated]
+	internal void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 万丈东丐世一三丕七() { }
-
-	[CompilerGenerated]
-	internal void 丐丌不三丒丙七专丗(Action<String> 丞丟丙丅下万丒丙七) { }
+	private void 万与专万丕丛丝丛且() { }
 
 	[CompilerGenerated]
-	internal void 丒丙丗丑且丌且万下(Action<String> 丞丟丙丅下万丒丙七) { }
+	internal void 不上丒与专万专三与(Action<String> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 且万丟丙万丗东丑丆(Action<String> 丞丟丙丅下万丒丙七) { }
-
-	internal void 世丅专与且万丌丗七(不七业丟不与不丑上 丘上世丟万且丙丝万) { }
+	internal void 不不一丏丐一业不丝(Action<String> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丏丁业不丂丄丑丆丝(Action<String> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 业丆丒业丁丛丌丆丁(Action<String> 丞丟丙丅下万丒丙七) { }
+	internal void 丏丏丅东丞一丗不且(Action<String> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(丂丙丞万丅丟丌与丝 三东丄三一且丈专丄) { }
+
+	private void 丘不丟丏丈业丗专丗() { }
+
+	private void 业与丙万丝上东世丌() { }
 
 }

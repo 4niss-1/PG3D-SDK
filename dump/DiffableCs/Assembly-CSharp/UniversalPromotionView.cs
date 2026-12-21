@@ -11,12 +11,12 @@ internal class UniversalPromotionView : StorePromotionViewBase
 
 	public UniversalPromotionView() { }
 
-	internal virtual void 丄专三上世丗丐丞丟() { }
+	internal virtual void 丁丛丙丐丙丗丂丌丟() { }
 
-	internal virtual void 下丘丑三且丐丅丒丙() { }
+	internal virtual bool 丒丝专下专丐丛丛专() { }
 
-	internal virtual bool 丒丁万丄与丕一专丆() { }
+	internal virtual void 丘三丙丑且世丒丙丛() { }
 
-	internal virtual void 丕丈丛世世东丏丑七() { }
+	internal virtual void 东丆上上与丕专上丁() { }
 
 }

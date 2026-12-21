@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/CustomLod.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CustomLod"sv, "public class CustomLod : MonoBehaviour"sv, ""sv, 3, -1},
     {"CustomLod"sv, "field"sv, "ren"sv, "public Renderer[] ren; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"CustomLod"sv, "field"sv, "七丝世丐一丕丟丙丗"sv, "private bool 七丝世丐一丕丟丙丗; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"CustomLod"sv, "property"sv, "一丕丝且丌业丕不业"sv, "public bool 一丕丝且丌业丕不业"sv, ""sv, 8, -1},
-    {"CustomLod.一丕丝且丌业丕不业"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
-    {"CustomLod.一丕丝且丌业丕不业"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 11, -1},
+    {"CustomLod"sv, "field"sv, "下丗丘丆三丞丙东丏"sv, "private bool 下丗丘丆三丞丙东丏; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"CustomLod"sv, "property"sv, "丟丁丈世丒丌上世丄"sv, "public bool 丟丁丈世丒丌上世丄"sv, ""sv, 8, -1},
+    {"CustomLod.丟丁丈世丒丌上世丄"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 10, -1},
+    {"CustomLod.丟丁丈世丒丌上世丄"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 11, -1},
     {"CustomLod"sv, "method"sv, "CustomLod"sv, "public CustomLod() { }"sv, ""sv, 14, -1},
     {"CustomLod"sv, "method"sv, "get_active"sv, "public bool get_active() { }"sv, ""sv, 16, -1},
-    {"CustomLod"sv, "method"sv, "set_active"sv, "public void set_active(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 18, -1},
+    {"CustomLod"sv, "method"sv, "set_active"sv, "public void set_active(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 18, -1},
 }};
 }

@@ -4,18 +4,18 @@
 internal sealed class StartMiniGameGuiController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙上七丏丞丛下丙丌
+	private sealed class 丘七丂东下丄下丟丒
 	{
-		public 与丁东一丛丕不丄丞 targetGameMode; //Field offset: 0x10
+		public 丅丐不丈丐下丒丝丈 targetGameMode; //Field offset: 0x10
 		public StartMiniGameGuiController <>4__this; //Field offset: 0x18
 
-		public 丙上七丏丞丛下丙丌() { }
+		public 丘七丂东下丄下丟丒() { }
 
-		internal void 与东丛且丏丁丈丁丝() { }
+		internal void 丒下丑丒丂丞丂丈丄() { }
 
 	}
 
-	internal static 与丁东一丛丕不丄丞 丛万丘丞丟丝不丒丌; //Field offset: 0x0
+	internal static 丅丐不丈丐下丒丝丈 上丛丌丟三丗与东三; //Field offset: 0x0
 	public GameObject priceContainer; //Field offset: 0x20
 	public Transform ticketsIndicatorPoint; //Field offset: 0x28
 	[Obsolete("Use `_rateStarsContainer` instead.")]
@@ -32,15 +32,25 @@ internal sealed class StartMiniGameGuiController : MonoBehaviour
 	private GameObject _rateStarsContainer; //Field offset: 0x70
 	[SerializeField]
 	private GameObject _rateUsLabel; //Field offset: 0x78
-	private RateMiniGameController 一丘丄丑丁丞业丅且; //Field offset: 0x80
-	private LeaderboardsMiniGameController 一万丅七下丗下专不; //Field offset: 0x88
+	private RateMiniGameController 下万丄与丗且丌丙业; //Field offset: 0x80
+	private LeaderboardsMiniGameController 丆丅丈丅丏丅丈三丅; //Field offset: 0x88
 	[CompilerGenerated]
-	private 丆丌丄下三一专专丌 <丒专东一丘丆丑下丘>k__BackingField; //Field offset: 0x90
+	private 丅专丏丆丌丒一且丐 <丘丑丆上丏与丝且丝>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private 与丁东一丛丕不丄丞 <世丈丘丅丐丙丟丐丆>k__BackingField; //Field offset: 0x98
-	private IDisposable 世世世丕丝丗丕丝丏; //Field offset: 0xA0
+	private 丅丐不丈丐下丒丝丈 <丄业丛丐丂丁丏七业>k__BackingField; //Field offset: 0x98
+	private IDisposable 丏丘丘上丞丆业丙东; //Field offset: 0xA0
 
-	public private 与丁东一丛丕不丄丞 丏丝丙不丄与下丞专
+	private RateMiniGameController 上丕上丌与丒丟三丗
+	{
+		private get { } //Length: 153
+	}
+
+	private LeaderboardsMiniGameController 不且世丏丝丙丒丑丄
+	{
+		private get { } //Length: 153
+	}
+
+	public private 丅丐不丈丐下丒丝丈 与丆三丗丑三七下丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -48,17 +58,7 @@ internal sealed class StartMiniGameGuiController : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	private RateMiniGameController 丒上不丝且丄丏下丂
-	{
-		private get { } //Length: 153
-	}
-
-	private LeaderboardsMiniGameController 丛丅丘上丂丘丝丆丈
-	{
-		private get { } //Length: 153
-	}
-
-	public private 丆丌丄下三一专专丌 丛三丆丈丘万下丁丐
+	public private 丅专丏丆丌丒一且丐 与上万丆丏业上专一
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -73,10 +73,10 @@ internal sealed class StartMiniGameGuiController : MonoBehaviour
 	private void Awake() { }
 
 	[CompilerGenerated]
-	public 丆丌丄下三一专专丌 get_Parameters() { }
+	public 丅专丏丆丌丒一且丐 get_Parameters() { }
 
 	[CompilerGenerated]
-	public 与丁东一丛丕不丄丞 get_Type() { }
+	public 丅丐不丈丐下丒丝丈 get_Type() { }
 
 	public void HandleBackButtonPressed() { }
 
@@ -92,49 +92,49 @@ internal sealed class StartMiniGameGuiController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(与丁东一丛丕不丄丞 丆东三业丕丐丄七丕, 丆丌丄下三一专专丌 七丂丒丄世丘七丆丁) { }
+	public void Setup(丅丐不丈丐下丒丝丈 上丘不万专丒业丗丈, 丅专丏丆丌丒一且丐 东丒与丙专丞万丒东) { }
 
 	public void U_ShowInfo() { }
 
-	private LeaderboardsMiniGameController 一丏丌丌丅丐且东丕() { }
+	[CompilerGenerated]
+	private void 丂丑丕丞丑丌一丕丅(UILabel 七万丆东丒丂丐丈丂) { }
 
-	private RateMiniGameController 丂丁丐丕万专丒一丄() { }
+	private LeaderboardsMiniGameController 七丘丛东与业丘丐丏() { }
 
 	[CompilerGenerated]
-	private void 丂专丂丘东世下万丐() { }
+	private void 三丙丛丘丕丈丗丗丐(UILabel 七万丆东丒丂丐丈丂) { }
 
-	private static void 丅丙丌丕丘与业丌丗() { }
-
-	private void 万丏业丁上丈不丝下() { }
+	private static void 下丐丄与东不一万万() { }
 
 	[CompilerGenerated]
-	private void 上下丗三丗丟下不万() { }
+	private void 下丒丐丕丐丌丛丙一() { }
 
 	[CompilerGenerated]
-	private void 与丆专东不世世丌业(UILabel 丏丂与下一丏上丑丒) { }
+	private void 不万专七丑丛丗七一(UILabel 七万丆东丒丂丐丈丂) { }
 
 	[CompilerGenerated]
-	private void 专万丆丅丘七丟丆丙(与丁东一丛丕不丄丞 丞丟丙丅下万丒丙七) { }
+	private void 不下万三丑丙丈三丑() { }
 
 	[CompilerGenerated]
-	private void 丗业丛丂一丏丒业不(object 丕万丟万丝丛丆丝丌, EventArgs 丞丘丐丁丙丂丗丈丐) { }
+	private void 丏丛丂丝一业上丒丕(丅专丏丆丌丒一且丐 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 且不丈三世万一丗丞() { }
+	private void 丏丝东丘丏与丕丑丏() { }
 
-	private int 且丟七丒丒丘丑丂丑() { }
+	private static void 丐丏不丏丄不丐不丅() { }
 
-	[CompilerGenerated]
-	private void 丕不丄不丘丘丄不三(丆丌丄下三一专专丌 丞丟丙丅下万丒丙七) { }
+	private int 丒与东世三丆丙丛丑() { }
 
-	[CompilerGenerated]
-	private void 业丅丘专且丌丌东不(UILabel 丏丂与下一丏上丑丒) { }
+	private RateMiniGameController 世与丌丆丂丏七丈与() { }
 
-	[CompilerGenerated]
-	private void 业丛东丐丝业丂丆业() { }
+	private void 业丙丞丈东丟丈三丑() { }
 
 	[CompilerGenerated]
-	private void 丝丞与东丈不丑丅丘(UILabel 丏丂与下一丏上丑丒) { }
+	private void 丝东丝丐丏丆丁丕上(object 丑丅与丞不丑业不三, EventArgs 丄东丕专丈下业且丛) { }
 
-	private void 丞专丏七丛丑一丈丛() { }
+	[CompilerGenerated]
+	private void 丟一与丌丘丑一丐上(丅丐不丈丐下丒丝丈 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private void 丟东丂与丝不世丗丅() { }
 
 }

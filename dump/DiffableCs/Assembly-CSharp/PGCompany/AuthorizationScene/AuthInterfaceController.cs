@@ -2,7 +2,7 @@ namespace PGCompany.AuthorizationScene;
 
 internal class AuthInterfaceController : MonoBehaviour
 {
-	public enum 丅三丌一丅丁丏丟丘 : int
+	public enum 丂丝且与东业丐且丟 : int
 	{
 		None = 0,
 		NoNetworkConnection = 1,
@@ -10,7 +10,7 @@ internal class AuthInterfaceController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private AuthSceneState <丑丂丘丛三丐丘丄不>k__BackingField; //Field offset: 0x20
+	private AuthSceneState <丐与丏三丟一东丌丅>k__BackingField; //Field offset: 0x20
 	[SerializeField]
 	internal Transform UpdateBannerPoint; //Field offset: 0x28
 	[SerializeField]
@@ -39,19 +39,19 @@ internal class AuthInterfaceController : MonoBehaviour
 	private List<GameObject> _offlineButtonsForRealtimeDisabling; //Field offset: 0x70
 	[SerializeField]
 	private string _inactiveButtonSpriteName; //Field offset: 0x78
-	private List<String> 下丅东丐与丒丈丈丗; //Field offset: 0x80
+	private List<String> 丙且丌上丘下丂世七; //Field offset: 0x80
 	[CompilerGenerated]
-	private Action 丈丗七丐丌丞不丅业; //Field offset: 0x88
+	private Action 丐丙丗下丗丅丄丌丈; //Field offset: 0x88
 	[CompilerGenerated]
-	private Action 丞丘三丗专丂三丂上; //Field offset: 0x90
+	private Action 丌丄丗丝丟上丞丛丐; //Field offset: 0x90
 	[CompilerGenerated]
-	private Action 丄且东七丌世丘丕丂; //Field offset: 0x98
+	private Action 丌上七三专丈丑七与; //Field offset: 0x98
 	[CompilerGenerated]
-	private Action 东不丆丒丐丆不丆万; //Field offset: 0xA0
+	private Action 丄丞东丕万丘丁丟丕; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Action 三一七七丗丝专三一; //Field offset: 0xA8
+	private Action 丝专丗下丙丄丑专丁; //Field offset: 0xA8
 
-	internal event Action 丄且东七丌世丘丕丂
+	internal event Action 丄丞东丕万丘丁丟丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -59,7 +59,7 @@ internal class AuthInterfaceController : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丈丗七丐丌丞不丅业
+	internal event Action 丌丄丗丝丟上丞丛丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -67,7 +67,7 @@ internal class AuthInterfaceController : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 三一七七丗丝专三一
+	internal event Action 丌上七三专丈丑七与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -75,7 +75,7 @@ internal class AuthInterfaceController : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 东不丆丒丐丆不丆万
+	internal event Action 丐丙丗下丗丅丄丌丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -83,7 +83,7 @@ internal class AuthInterfaceController : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丞丘三丗专丂三丂上
+	internal event Action 丝专丗下丙丄丑专丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -91,7 +91,7 @@ internal class AuthInterfaceController : MonoBehaviour
 		internal remove { } //Length: 162
 	}
 
-	internal AuthSceneState 丏丏丁不下专且丆东
+	internal AuthSceneState 丝世丁丌丘下丙丁丈
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -107,67 +107,67 @@ internal class AuthInterfaceController : MonoBehaviour
 
 	public void U_ExitApp() { }
 
-	internal void 一丌七丙三丙且丛丅() { }
+	[CompilerGenerated]
+	internal void 丂丅丆丒丑东丂上与(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丄且丅专上丑丘丈丞() { }
 
 	[CompilerGenerated]
-	internal void 丄与丑丄丌丙世万丙(Action 丞丟丙丅下万丒丙七) { }
+	internal AuthSceneState 丄且丏世丞丛丗一丒() { }
 
-	private void 丅世丛且丌丅丗丌不() { }
+	private void 丅丆万且三丘丝丞下() { }
 
-	private void 丆一丕丂丏丘丈丝丝() { }
+	internal void 丅万下丐上世东下丂(AuthSceneState 且专丆丑与丂丟不与) { }
 
-	[CompilerGenerated]
-	internal void 丆万丗丝丁丛与丈丞(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal void 丈世丏丗丟丝且下专(Action 丞丟丙丅下万丒丙七) { }
+	private void 丅丑下专丂丟丁七三() { }
 
 	[CompilerGenerated]
-	internal void 三业丟丘丅丕一万东(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 上三万丟丞丄丄丏丈(bool 世与与下不三丗丙丌) { }
-
-	internal void 上下丈专一丟万丐丈(int 丏丙丙与丐丈七丙丆) { }
+	internal void 丅且上丛下丙与丆丂(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 下丄丘三一丅丂丆丝(Action 丞丟丙丅下万丒丙七) { }
+	internal void 万丆丅丕丑丒丁丙丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丌一丕丐丝丌万下丆(bool 丌丐与丅专七丞与丄) { }
+	internal void 万丕业丁丝东丟东东(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 不丕一丁丏丒丒丁丌(Action 丞丟丙丅下万丒丙七) { }
+	private void 上丁丏且丁东专丌东(bool 与东丒下丈且丐丕上) { }
 
-	internal void 丐丞丗丟丂丛丐万丕(丅三丌一丅丁丏丟丘 丟一且丗丂丙丝东丂) { }
-
-	[CompilerGenerated]
-	internal void 丒万丄丑丒丆丟与丏(Action 丞丟丙丅下万丒丙七) { }
+	private void 上丒丂丅丄丅且丟与() { }
 
 	[CompilerGenerated]
-	private void 丒三三丈业丙且丌丝(AuthSceneState 丞丟丙丅下万丒丙七) { }
+	internal void 下且丟一专七丗丅业(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 不丑丅丌三丌丂下丅() { }
+
+	internal void 丏丗一业丟业丝丂世(丂丝且与东业丐且丟 世三专丘万下丕丝世) { }
 
 	[CompilerGenerated]
-	internal AuthSceneState 专业一丄丅丌丑丄丏() { }
+	internal void 丏业东下丟且丙丛丝(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丗万一丆下丘一丕丟() { }
+	private void 丑丑丄丁丝世世下丕() { }
 
-	internal void 丗东下七万与丆七丘(AuthSceneState 丒丕三丗七且丑丄且) { }
-
-	[CompilerGenerated]
-	internal void 丕丛与丄七三万丂丛(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 世丗丅丅丑丞万丑下() { }
-
-	private void 丙丐丙丟丐丗丑一丅() { }
-
-	private void 丛丂丛世丈丟七丗丁() { }
+	private void 丑丑丏丝丞丒三丁一() { }
 
 	[CompilerGenerated]
-	internal void 丛丑上丕一丆上万上(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丕丑丁东与丕丑丗丏(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丞业与下丞丙七丅丌(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丕世专丑丅丙上三丌(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丟上万一七丕东不丆() { }
+	private void 世丟丘与丈不丛丕丕(bool 丑丑丗业业丗丏丞丑) { }
+
+	internal void 丙丟东丕丏上丟与东(int 不丙丘丞三丑丑万丐) { }
+
+	[CompilerGenerated]
+	internal void 业丅且丟丌丗丑丅丈(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 业丈丂下世且业东丕() { }
+
+	[CompilerGenerated]
+	private void 业东丗下不专上丟丕(AuthSceneState 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 丝丕丈世一丆丟丞丞(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

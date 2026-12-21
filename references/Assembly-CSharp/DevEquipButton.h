@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DevEquipButton.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "DevEquipButton"sv, "internal sealed class DevEquipButton : PGBehaviour"sv, ""sv, 3, -1},
-    {"DevEquipButton"sv, "field"sv, "丈上丌不丑且上丞丗"sv, "private Action<String> 丈上丌不丑且上丞丗; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"DevEquipButton"sv, "field"sv, "与且丑丛丛世丟一三"sv, "private Action<String> 与且丑丛丛世丟一三; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
     {"DevEquipButton"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"DevEquipButton"sv, "field"sv, "丂丕丅丗丑丘且丒专"sv, "private string 丂丕丅丗丑丘且丒专; //Field offset: 0x60"sv, ""sv, 9, 96},
-    {"DevEquipButton"sv, "event"sv, "丈上丌不丑且上丞丗"sv, "internal event Action<String> 丈上丌不丑且上丞丗"sv, ""sv, 11, -1},
-    {"DevEquipButton.丈上丌不丑且上丞丗"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"DevEquipButton.丈上丌不丑且上丞丗"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"DevEquipButton"sv, "field"sv, "上万丞东万东丗与丁"sv, "private string 上万丞东万东丗与丁; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"DevEquipButton"sv, "event"sv, "与且丑丛丛世丟一三"sv, "internal event Action<String> 与且丑丛丛世丟一三"sv, ""sv, 11, -1},
+    {"DevEquipButton.与且丑丛丛世丟一三"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"DevEquipButton.与且丑丛丛世丟一三"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 16, -1},
     {"DevEquipButton"sv, "method"sv, "DevEquipButton"sv, "public DevEquipButton() { }"sv, ""sv, 19, -1},
     {"DevEquipButton"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 21, -1},
-    {"DevEquipButton"sv, "method"sv, "下丑专上东业丏世万"sv, "internal void 下丑专上东业丏世万(Action<String> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"DevEquipButton"sv, "method"sv, "丌丕丛世一下丗丁丙"sv, "internal void 丌丕丛世一下丗丁丙(Action<String> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"DevEquipButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 丌丂丁丝七丒东世且) { }"sv, ""sv, 29, -1},
+    {"DevEquipButton"sv, "method"sv, "丅丏丏丈一七不下丐"sv, "internal void 丅丏丏丈一七不下丐(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"DevEquipButton"sv, "method"sv, "上丝万且东三丕业丝"sv, "internal void 上丝万且东三丕业丝(Action<String> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"DevEquipButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 专业丒业业丞业业丘) { }"sv, ""sv, 29, -1},
 }};
 }

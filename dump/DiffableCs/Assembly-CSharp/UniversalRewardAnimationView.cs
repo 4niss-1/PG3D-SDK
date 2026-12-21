@@ -1,14 +1,14 @@
 //Type is in global namespace
 
-internal sealed class UniversalRewardAnimationView : MonoBehaviour, 丄丁业丈丗世丛丛丐
+internal sealed class UniversalRewardAnimationView : MonoBehaviour, 业不上万七与丁丌世
 {
 	[CompilerGenerated]
-	private Action 丈丆丛下下丞丅下且; //Field offset: 0x20
+	private Action 下三丐丄七万丞丘丆; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丗丗丐丈丗丅业上一; //Field offset: 0x28
-	private PresentationView 丁丌丗世下丘丄专与; //Field offset: 0x30
+	private Action 丆丄业世丐三七丅丅; //Field offset: 0x28
+	private PresentationView 丝专丕丞丅下三下且; //Field offset: 0x30
 
-	internal event Action 丈丆丛下下丞丅下且
+	internal event Action 丆丄业世丐三七丅丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -16,7 +16,7 @@ internal sealed class UniversalRewardAnimationView : MonoBehaviour, 丄丁业丈
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丗丗丐丈丗丅业上一
+	internal event Action 下三丐丄七万丞丘丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -34,22 +34,22 @@ internal sealed class UniversalRewardAnimationView : MonoBehaviour, 丄丁业丈
 
 	public override void OnPresentationStart() { }
 
-	public override void SetPresentationView(PresentationView 丏丙丙三七丗丐丌丁) { }
+	public override void SetPresentationView(PresentationView 东三丘三万丞万专丁) { }
 
-	public void Setup(下丒丏丘东万专丙且 丛丁丐与与丞丏丄东) { }
+	public void Setup(丂万丏上三丕东东丗 丒丝世丘丐上丝丕丂) { }
 
 	public void ShowPresentation() { }
 
 	[CompilerGenerated]
-	internal void 丂上不丕丛不上丅丐(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丄与丂丏丄万与丐丈(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 与丁不丛丙丆一万丁(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丌丄专下丏且丘与丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丞丂业不丒丆丗与丛(Action 丞丟丙丅下万丒丙七) { }
+	internal void 不不下丑丞七不丞万(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丟丐丒丘丄丝丆丟丟(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丗丄专丛丘丄三丒下(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -2,10 +2,10 @@
 
 internal sealed class ExtractionMainMenuTransit : MonoBehaviour
 {
-	private static bool 丈与三与丈丛丕丂上; //Field offset: 0x0
-	private static DateTime 万丑丌不丒丑万丏丄; //Field offset: 0x8
-	private static DateTime 丘丒丟上丘丅三万丄; //Field offset: 0x10
-	private static bool 下业丒丈丅一上不丂; //Field offset: 0x18
+	private static bool 丄丁丑丌丐丂上丛丒; //Field offset: 0x0
+	private static DateTime 丌丒丅丁七丅不不东; //Field offset: 0x8
+	private static DateTime 业丒丕丗丅丏丛世丏; //Field offset: 0x10
+	private static bool 东丆万下丝世丕丄七; //Field offset: 0x18
 
 	public ExtractionMainMenuTransit() { }
 
@@ -17,10 +17,10 @@ internal sealed class ExtractionMainMenuTransit : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private static void 丄丝丞东丆三丅丂且() { }
+	private static void 丆万专丏东丅丁丗世() { }
 
-	private void 丛业三七丞丑丙专丙(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	private void 丆丌丑三丈下丑专丟(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	internal static bool 东丑丁丝丗丐且丐丙() { }
+	internal static bool 丙一丅丒丁专不丟丛() { }
 
 }

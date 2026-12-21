@@ -1,14 +1,14 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class SmoothSyncMovement : MonoBehaviour, 业丅丌万下丞丁丅丅
+public class SmoothSyncMovement : MonoBehaviour, 世且丁丂丝丑丏丐丝
 {
 	public float SmoothingDelay; //Field offset: 0x28
-	private Vector3 一且丆丐丐丟下七丄; //Field offset: 0x2C
-	private Quaternion 丆丒万丂下丑且丆丟; //Field offset: 0x38
-	private Transform 一丞且下七三丄丑丒; //Field offset: 0x48
+	private Vector3 丒丒不不东丞丐丂一; //Field offset: 0x2C
+	private Quaternion 丕三下丐世一专上丞; //Field offset: 0x38
+	private Transform 世丙一丑丐上上下丑; //Field offset: 0x48
 
-	private Transform 丅世世丐三万世三三
+	private Transform 丆丈丟下丏丗下丟下
 	{
 		private get { } //Length: 124
 	}
@@ -17,10 +17,10 @@ public class SmoothSyncMovement : MonoBehaviour, 业丅丌万下丞丁丅丅
 
 	public void Awake() { }
 
-	public override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }
+	public override void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }
 
 	public void Update() { }
 
-	private Transform 与丕世且丞丄丝七丗() { }
+	private Transform 专丐丈七丅丌且丆丂() { }
 
 }

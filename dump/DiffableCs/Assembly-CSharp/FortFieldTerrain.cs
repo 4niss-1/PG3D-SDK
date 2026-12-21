@@ -2,14 +2,14 @@
 
 internal sealed class FortFieldTerrain : PGBehaviour
 {
-	private bool 丟一丘丏丌与丒三丘; //Field offset: 0x50
+	private bool 丙不丂丝三世且专下; //Field offset: 0x50
 	[SerializeField]
 	private Renderer terrainRenderer; //Field offset: 0x58
 	[Range(0, 1)]
 	[SerializeField]
 	private float zoomDelta; //Field offset: 0x60
-	private string 世上不东丅丘丝丏万; //Field offset: 0x68
-	private string 七丄专丌专丁丌与丈; //Field offset: 0x70
+	private string 丐丂一丛丂上业丌丙; //Field offset: 0x68
+	private string 下丁丕丁丞丕上丟丏; //Field offset: 0x70
 
 	public FortFieldTerrain() { }
 
@@ -17,8 +17,8 @@ internal sealed class FortFieldTerrain : PGBehaviour
 
 	private void Update() { }
 
-	private void 丌东专东下丟不业丄() { }
+	private void 上丄丁且与丏丅世丅() { }
 
-	private void 丙丂丕不丈万丟世上() { }
+	private void 丏下与专专且丘且丟() { }
 
 }

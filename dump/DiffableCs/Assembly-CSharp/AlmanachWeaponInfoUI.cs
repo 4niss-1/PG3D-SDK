@@ -26,19 +26,19 @@ internal class AlmanachWeaponInfoUI : InventoryItemInfo
 	private GameObject itemViewerButton; //Field offset: 0xA0
 	[SerializeField]
 	private GameObject previewPoint; //Field offset: 0xA8
-	private GameObject 上丏上三丏丙丂三丟; //Field offset: 0xB0
-	private WeaponSkinSettings 丌专丙丛业丞丌与七; //Field offset: 0xB8
+	private GameObject 丌丆世丌上丂一丄三; //Field offset: 0xB0
+	private WeaponSkinSettings 丕上丐丂一七丈丝丂; //Field offset: 0xB8
 	[SerializeField]
 	private List<GameObject> enableIfPurchased; //Field offset: 0xC0
 	[SerializeField]
 	private List<GameObject> enableIfNotPurchased; //Field offset: 0xC8
 	[SerializeField]
 	private AlmanachPolygonButtonView _almanachPolygonButtonView; //Field offset: 0xD0
-	internal 且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三; //Field offset: 0xD8
-	private IDisposable 一三丂丁专一丄丞丌; //Field offset: 0xE0
-	private bool 万东丌且丟万一专丁; //Field offset: 0xE8
-	private 丝丁丐世上丟下丁丙 与丈东业上万七丑丞; //Field offset: 0xF0
-	private UILabel 三与七且世丟丑七丆; //Field offset: 0xF8
+	internal 且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上; //Field offset: 0xD8
+	private IDisposable 下丝丏上丛丄丟万丈; //Field offset: 0xE0
+	private bool 专丘丟丏丅丆一丑一; //Field offset: 0xE8
+	private 丗丑丆东丑世不丆丛 万丝丂丟丁不丐丟不; //Field offset: 0xF0
+	private UILabel 丅丟丑丐一三丛三与; //Field offset: 0xF8
 	public Transform slider; //Field offset: 0x100
 	public Transform sliderArrow; //Field offset: 0x108
 	public bool sliderUp; //Field offset: 0x110
@@ -71,7 +71,7 @@ internal class AlmanachWeaponInfoUI : InventoryItemInfo
 	private GameObject GoToClans; //Field offset: 0x190
 	[SerializeField]
 	private GameObject GoToTempItems; //Field offset: 0x198
-	private 丞专丐且丆丒丞丑丛 丄一东丆丆上丂专丙; //Field offset: 0x1A0
+	private 丝业丙丒丆与丛丅丘 丛万不丝丆一万专丈; //Field offset: 0x1A0
 
 	public AlmanachWeaponInfoUI() { }
 
@@ -85,7 +85,7 @@ internal class AlmanachWeaponInfoUI : InventoryItemInfo
 
 	public void PolygonButtonPressed() { }
 
-	public void Show(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
+	public void Show(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }
 
 	public void ToggleSlider() { }
 
@@ -97,43 +97,43 @@ internal class AlmanachWeaponInfoUI : InventoryItemInfo
 
 	public void UpdateView() { }
 
-	private void 丂丂万七丄丟丏丝专() { }
+	private void 一一丙丁丟丁东丐丗() { }
 
-	private void 丄丟丌丑丆不丛丟三() { }
-
-	private void 万丞专丘上三丁丗万() { }
-
-	private void 下丕专专一丏丛丄且() { }
-
-	private void 丏业丒丄丏七丝丟丞() { }
+	private void 一丞丈不上丘丞下东() { }
 
 	[CompilerGenerated]
-	private bool 丐业丝丘丂下世业丘(丄万丈世丄业丂丅与 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丂万三丝丛与丆丁丂(丅丅下不下世丅丁专 且三业与丅一丐丒丝) { }
 
-	private void 丑丂下七丄丛丂三丄() { }
+	private void 丂丛丐丅七与丘不丑() { }
 
-	private void 丒不丘业丕世业丅丗() { }
+	private void 七丈丌丞业丟丐丛丛() { }
 
-	private void 丗下丒丗七东与一丆() { }
+	internal void 丄上丂丞不丒七万与(七丌万不七丕丌且丈 世七不世丕三丐世丐, out bool 七七丄丁丝丗丗丘三) { }
 
-	private void 丗丏丅丏丘下三万一() { }
+	private void 丄丟上丟丙七丄丐丕() { }
+
+	private void 三丑丆丟丐七丟且且(丟丐丐东三丙丏丛丗 丛丕丏上丄丙丙三丏) { }
+
+	private void 上丆丟与丁与丙丘丄() { }
+
+	private void 下专丌上下下丅与丑() { }
+
+	private void 丏丛丒七丝丝丅丞且() { }
+
+	private void 专丌丝丒丘丝一丗业() { }
+
+	private void 丗世业丄丕业丝七东(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
+
+	private void 且丟丒丆丄丏与丌丘() { }
 
 	[CompilerGenerated]
-	private bool 且且丄且专丅与七万(丄万丈世丄业丂丅与 丛丟丆丅丆丞丟丗丁) { }
+	private void 丘丒丑丂三上丟七丄() { }
 
-	private void 丕丞万丙上丟丈丅丙(丑不七丐万三业七丟 七不与丅丛丌下东三) { }
+	private void 业丅七东丛丆且丘丏() { }
 
-	internal void 世丛丞丟丄丆丙丌丒(七丌丆一丒上一丏丕 丞丆东丆与丐丅丑丈, out bool 业不丌丆专下丄丛不) { }
+	private void 丛一丈与万丝三丗丝() { }
 
 	[CompilerGenerated]
-	private void 丘丂丛丌万下万丅东() { }
-
-	private void 业丐丘丞丆丌东业一() { }
-
-	private void 丛丒丁丑不与一丙东() { }
-
-	private void 丞丙丛七丆丛业丂丁(丝丁丐世上丟下丁丙 丅丒丅丆上不丄与万) { }
-
-	private void 丞丝丅丘专丂与丅丅() { }
+	private bool 东丌业丝丅不一与一(丅丅下不下世丅丁专 且三业与丅一丐丒丝) { }
 
 }

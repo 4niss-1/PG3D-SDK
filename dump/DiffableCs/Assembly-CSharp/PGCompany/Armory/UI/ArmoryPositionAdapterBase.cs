@@ -1,11 +1,11 @@
 namespace PGCompany.Armory.UI;
 
-internal abstract class ArmoryPositionAdapterBase : MonoBehaviour, 丕世丆丐万丆三业丒<丌丗丝丏上下下与丕>
+internal abstract class ArmoryPositionAdapterBase : MonoBehaviour, 丟丛一丙丁上丗丛丕<七丛专丕丙且丌业丂>
 {
 	[CompilerGenerated]
-	private 丌丗丝丏上下下与丕 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20
+	private 七丛专丕丙且丌业丂 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20
 
-	public private override 丌丗丝丏上下下与丕 东三丕东丟万世专丆
+	public private override 七丛专丕丙且丌业丂 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,13 +16,13 @@ internal abstract class ArmoryPositionAdapterBase : MonoBehaviour, 丕世丆丐�
 	protected ArmoryPositionAdapterBase() { }
 
 	[CompilerGenerated]
-	public override 丌丗丝丏上下下与丕 get_Context() { }
+	public override 七丛专丕丙且丌业丂 get_Context() { }
 
-	public override void Setup(丌丗丝丏上下下与丕 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(七丛专丕丙且丌业丂 丅且下丛一丏世丗不) { }
+
+	protected abstract void 丙一丙丁丁丘下丈万() { }
 
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(丌丗丝丏上下下与丕 丞丟丙丅下万丒丙七) { }
-
-	protected abstract void 丏丏丛一丒丆业丐丘() { }
+	private void 丝丛万一一专丛丐一(七丛专丕丙且丌业丂 丒丂丐丘丂三丅丐丕) { }
 
 }

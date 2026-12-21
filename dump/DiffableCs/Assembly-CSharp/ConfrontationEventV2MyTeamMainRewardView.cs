@@ -8,9 +8,9 @@ internal sealed class ConfrontationEventV2MyTeamMainRewardView : PGBehaviour
 	private ConfrontationEventV2MyTeamView myTeamView; //Field offset: 0x58
 	[SerializeField]
 	private ConfrontationEventV2MainRewardView mainRewardView; //Field offset: 0x60
-	private 业丐丛下丛下丞丅与 专七丂丅一丏丗七东; //Field offset: 0x68
+	private 下七丙丝不一与丁上 业丁丈丅丑七业丙且; //Field offset: 0x68
 
-	internal 业丐丛下丛下丞丅与 丏丌下丆专世上丕业
+	internal 下七丙丝不一与丁上 世丙丄丄丈业不丄丄
 	{
 		internal get { } //Length: 5
 	}
@@ -21,10 +21,10 @@ internal sealed class ConfrontationEventV2MyTeamMainRewardView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal 业丐丛下丛下丞丅与 丗不丐不丝与上专丙() { }
+	internal void 丘丅业丅不丑丟丗丟(下七丙丝不一与丁上 丐丏丈上丑丌丟丐专) { }
 
-	internal void 世丅专与且万丌丗七(业丐丛下丛下丞丅与 业丞丐东丝丌七七丆) { }
+	internal 下七丙丝不一与丁上 丞丆丝丛丗业丙不丑() { }
 
 }

@@ -26,82 +26,82 @@ public class InAppBonusLobbyController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 一丒丅丁丛丛丘丝三() { }
+		internal bool 一丞丁万丟丒万丝一() { }
 
-		internal bool 丂且三且丁丕三丞丑(Dictionary<String, Object> b) { }
+		internal bool 七丗丈上万与与丘丑() { }
 
-		internal bool 七丆不丌丑丝丑丝丝() { }
+		internal InAppBonusLobbyScrollView 丆丙专上丛丈专丆丐(KeyValuePair<String, InAppBonusLobbyScrollView> kv) { }
 
-		internal bool 万丐丄七与业丁丈丌(Dictionary<String, Object> b) { }
+		internal bool 万七业丄丞丞与世东() { }
 
-		internal bool 上一丐上丞不丈丗下(Dictionary<String, Object> bonus) { }
+		internal bool 上丅上丏丛专与且丌() { }
 
-		internal bool 丌丛丒下丛七丗专丟() { }
+		internal bool 不与不丕万丗丂不七(Dictionary<String, Object> b) { }
 
-		internal bool 与丄丝业业丞专且万() { }
+		internal bool 丐丕丅东丆丏丒不丁() { }
 
-		internal InAppBonusLobbyScrollView 与丞下上丘且丁丅丌(KeyValuePair<String, InAppBonusLobbyScrollView> kv) { }
+		internal bool 丑丒丈丐丘丆上七与(Dictionary<String, Object> bonus) { }
 
-		internal bool 丏万一不丝丌丟丏丞() { }
+		internal bool 丒丆不丆专一丂丝丗() { }
 
-		internal bool 丒丙上世且丗丞业且(Dictionary<String, Object> bonus) { }
+		internal bool 丒丝七丕丂且丏丐丄() { }
 
-		internal bool 专丛东丝丂下与丁一() { }
+		internal bool 专丅丑丗丝丂丛与丑(Dictionary<String, Object> bonus) { }
 
-		internal bool 丗丑一三丂丅一丌上() { }
+		internal bool 专丟与上丆且丘丘丟(Dictionary<String, Object> b) { }
 
-		internal bool 丗业丑丙丞丙丟丏上() { }
+		internal bool 丕丝专七丌丝不与专() { }
 
-		internal bool 丙业丅丝业丞三丗世() { }
+		internal bool 世一丘专丁丛丞丙不() { }
 
-		internal bool 丞丞丑丕丙业丐东不() { }
+		internal bool 丛丙上丅丛丕且丞东() { }
 
 	}
 
-	private const string 丅丐丆与丆丆且丝丌; //Field offset: 0x0
-	private const string 东丞丁丕丈三一不一; //Field offset: 0x0
-	private static int 下一丞丂丏丏丅丂丄; //Field offset: 0x0
+	private const string 丏丒东下一丞丄业一; //Field offset: 0x0
+	private const string 且东不丒丂丂丝丝专; //Field offset: 0x0
+	private static int 丐丒丏丈一七丛业世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static InAppBonusLobbyController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x8
-	private readonly Dictionary<String, InAppBonusLobbyButtonView> 丒三三丐丅七专丁丐; //Field offset: 0x20
-	private readonly Dictionary<String, InAppBonusLobbyScrollView> 与与丞丐东万丆丟业; //Field offset: 0x28
-	private readonly Dictionary<String, InAppBonusLobbyTopView> 丁三丌丝丏世丙丙丘; //Field offset: 0x30
-	private 丒东丅丗万丕丛东丏 七丈丝丐丅丂丆下丈; //Field offset: 0x38
-	private 丙世业一下且丕丁丙 丙世上下丐丆与丝不; //Field offset: 0x40
-	private 丒东丅丗万丕丛东丏 丁丗丛三万丞丞且七; //Field offset: 0x48
-	private 丒东丅丗万丕丛东丏 丌七丁万业业丑丐万; //Field offset: 0x50
-	private 丒东丅丗万丕丛东丏 丞丞丙万不丑丕丄丟; //Field offset: 0x58
-	private 丒东丅丗万丕丛东丏 丑丛丞丞下与七丙丗; //Field offset: 0x60
-	private 丒东丅丗万丕丛东丏 丞丑不万丐且三专不; //Field offset: 0x68
-	private 丒东丅丗万丕丛东丏 专与丌丆丐且下丐上; //Field offset: 0x70
-	private 丒东丅丗万丕丛东丏 丕丞丈丞丒丙三丝丙; //Field offset: 0x78
-	private 丘丂丒丛丅丕丏与丕 丗业丁丛丑丌丌三丂; //Field offset: 0x80
-	private 丒东丅丗万丕丛东丏 丙上丒业不丈丈丑一; //Field offset: 0x88
-	private 且丙世丙丂丛上丈与 丗丈丁丘世七东下三; //Field offset: 0x90
-	private 且丄世不丝三一万丞 丞丄丌丏丏七丂丌万; //Field offset: 0x98
-	private List<Dictionary`2<String, Object>> 丁丅不专世丆下丞万; //Field offset: 0xA0
+	private static InAppBonusLobbyController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x8
+	private readonly Dictionary<String, InAppBonusLobbyButtonView> 世丘丂丆专丕丁三三; //Field offset: 0x20
+	private readonly Dictionary<String, InAppBonusLobbyScrollView> 丅丈三丑专丛丂丒丒; //Field offset: 0x28
+	private readonly Dictionary<String, InAppBonusLobbyTopView> 丆专世丈丈丅丒丁丄; //Field offset: 0x30
+	private 万上丕丂丛丌丈丄世 三三丌丞不丂丗丛丌; //Field offset: 0x38
+	private 丑东丑一丌丞丏一丛 丁丛一丁上丁世丌丛; //Field offset: 0x40
+	private 万上丕丂丛丌丈丄世 下专丕万与丁丏丂丒; //Field offset: 0x48
+	private 万上丕丂丛丌丈丄世 丗丕丝且上丛丏丆上; //Field offset: 0x50
+	private 万上丕丂丛丌丈丄世 业丐一丝丈丅不丗丗; //Field offset: 0x58
+	private 万上丕丂丛丌丈丄世 丏丈与丏专丕丂丑丁; //Field offset: 0x60
+	private 万上丕丂丛丌丈丄世 丈丄丙丟丑东丁丕专; //Field offset: 0x68
+	private 万上丕丂丛丌丈丄世 与一一不丙丘业且丑; //Field offset: 0x70
+	private 万上丕丂丛丌丈丄世 七丒丑三与丐丑丕业; //Field offset: 0x78
+	private 丂万丄丈丐且万不丑 丕世不丘下丏丈东三; //Field offset: 0x80
+	private 万上丕丂丛丌丈丄世 专丟世丝丛且丂丁丘; //Field offset: 0x88
+	private 丈丐业丆丞丈丁丛丗 丝丛丒丑不丌专丏专; //Field offset: 0x90
+	private 丘万丝七与且丆下与 丏丘丞丂三丆丙一下; //Field offset: 0x98
+	private List<Dictionary`2<String, Object>> 七万且丏上专东丈丂; //Field offset: 0xA0
 	[SerializeField]
 	private UICenterOnChild _centerOnChild; //Field offset: 0xA8
-	private bool 丛万丂丅七万丞丄上; //Field offset: 0xB0
+	private bool 丅不丒丈一丈且丞丛; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject _frameObj; //Field offset: 0xB8
 	[SerializeField]
 	private List<GameEventPlayerGot> _gotNotifications; //Field offset: 0xC0
-	private bool 丐丘丑丝一丆世三丏; //Field offset: 0xC8
+	private bool 丈七东且三与丝一丆; //Field offset: 0xC8
 	[Header("[ left grid settings ]")]
 	[SerializeField]
 	private PrefabHandler _leftButtonViewPrefabHandler; //Field offset: 0xD0
 	[SerializeField]
 	private BasicGrid _leftGrid; //Field offset: 0xD8
-	private float 丘上丁丁丛丂丏丁丄; //Field offset: 0xE0
-	private float 业丛上丝且东丑丘丏; //Field offset: 0xE4
-	private float 丕丞与丝不三丝与世; //Field offset: 0xE8
+	private float 丈丄万上丂丁且丕万; //Field offset: 0xE0
+	private float 丟万下一万七丗丏东; //Field offset: 0xE4
+	private float 专丐下丝专丘上丐不; //Field offset: 0xE8
 	[SerializeField]
 	private float _rotateDelay; //Field offset: 0xEC
-	private float 丄丘下丕上丂七丌丗; //Field offset: 0xF0
+	private float 与丅东丅东万下丗万; //Field offset: 0xF0
 	[SerializeField]
 	private UIScrollView _scroll; //Field offset: 0xF8
-	private Vector3 一丕七丘丄丘丂丑不; //Field offset: 0x100
+	private Vector3 一世丘业丈丆丗不丁; //Field offset: 0x100
 	[Header("[ scroll settings ]")]
 	[SerializeField]
 	private PrefabHandler _scrollViewPrefabHandler; //Field offset: 0x110
@@ -112,11 +112,11 @@ public class InAppBonusLobbyController : MonoBehaviour
 	private PrefabHandler _topButtonViewPrefabHandler; //Field offset: 0x120
 	[SerializeField]
 	private BasicGrid _topGrid; //Field offset: 0x128
-	private bool 丕丒东专丑世丁丗万; //Field offset: 0x130
+	private bool 丌丈且业七万丝丐丁; //Field offset: 0x130
 	[CompilerGenerated]
-	private EventHandler<丄七东丙丆上丈业三> 且与与丁且业与业丕; //Field offset: 0x138
+	private EventHandler<丕丕丗丐丆丁三七丗> 东丞上上上且丁上丅; //Field offset: 0x138
 
-	internal event EventHandler<丄七东丙丆上丈业三> 且与与丁且业与业丕
+	internal event EventHandler<丕丕丗丐丆丁三七丗> 东丞上上上且丁上丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -124,18 +124,13 @@ public class InAppBonusLobbyController : MonoBehaviour
 		internal remove { } //Length: 186
 	}
 
-	public bool 丌丏不上丐世丅丏丝
+	public bool 万丗丐丞丗东丝丈万
 	{
 		 get { } //Length: 8
 		 set { } //Length: 1313
 	}
 
-	public bool 丏丏丑下下业专丙丑
-	{
-		 get { } //Length: 100
-	}
-
-	internal static InAppBonusLobbyController 丑一三丏不丞上丅万
+	internal static InAppBonusLobbyController 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -143,9 +138,14 @@ public class InAppBonusLobbyController : MonoBehaviour
 		private set { } //Length: 86
 	}
 
-	internal float 丑丘一丈世丗丐丈丟
+	internal float 丌且丈丁丑与丙业丒
 	{
 		internal get { } //Length: 9
+	}
+
+	public bool 不丏丘丛且丄丙丕且
+	{
+		 get { } //Length: 100
 	}
 
 	public InAppBonusLobbyController() { }
@@ -158,68 +158,68 @@ public class InAppBonusLobbyController : MonoBehaviour
 
 	public bool get_Enabled() { }
 
-	public Transform GetOfferButtonPositionByOfferId(string 丁丗业丑丗万东丁丙) { }
+	public Transform GetOfferButtonPositionByOfferId(string 丏丛世一且丒东丗丏) { }
 
-	public InAppBonusLobbyViewBase GetScrollViewForEvent(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	public InAppBonusLobbyViewBase GetScrollViewForEvent(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
-	public InAppBonusLobbyViewBase GetTopViewForEvent(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	public InAppBonusLobbyViewBase GetTopViewForEvent(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	public void set_Enabled(bool 丞丟丙丅下万丒丙七) { }
+	public void set_Enabled(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void ShowAsTryGun(BonusData 丄丝丁业且丙丛丈丐) { }
+	public void ShowAsTryGun(BonusData 丘东丂丙下业下丄丏) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal static void 一丒丗且丁丒一东世() { }
+	private void 一丄下丄且丛丝与不() { }
 
-	private void 丁丈丆丁且丅专丛丑() { }
+	private void 一丌丑丈且丝业丘丂(List<Dictionary`2<String, Object>> 丆世丛东一丅丅且丐) { }
 
-	private void 丁不丅丟丒丑丐七三(IEnumerable<Dictionary`2<String, Object>> 丘上与业丆七业丌不) { }
+	private static int 丂世与万专且世丏丆(string 丝专世一专丌丅万丟) { }
 
-	[CompilerGenerated]
-	internal void 七丛丁且丈丄丏丐七(EventHandler<丄七东丙丆上丈业三> 丞丟丙丅下万丒丙七) { }
-
-	private void 上丁上丂丛下丞丄丐() { }
-
-	private static int 上专一丏不丘下丕丏(Dictionary<String, Object> 一一业丏万三丟丆不, Dictionary<String, Object> 丙丒丂丆丛专丟丟专) { }
-
-	internal OfferModule 上且丒丘丗丛不且丆() { }
-
-	private void 丌丂东丆上万丙丛丂() { }
+	private static int 丄丕丏丈丗与丐世七(string 丝专世一专丌丅万丟) { }
 
 	[CompilerGenerated]
-	internal static InAppBonusLobbyController 丌丗丆丌不丑丝世下() { }
+	internal void 丄丘三下丑丁世下丐(EventHandler<丕丕丗丐丆丁三七丗> 丒丂丐丘丂三丅丐丕) { }
+
+	internal OfferModule 万专丕丝丗丈丈专上() { }
+
+	private void 丈东东丂丟东丛世丞() { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(InAppBonusLobbyController 丞丟丙丅下万丒丙七) { }
+	internal void 三丅丌且丈东万丄丝(EventHandler<丕丕丗丐丆丁三七丗> 丒丂丐丘丂三丅丐丕) { }
 
-	private static int 专上丆专丄与丅丕丗(Dictionary<String, Object> 一一业丏万三丟丆不, Dictionary<String, Object> 丙丒丂丆丛专丟丟专) { }
-
-	private void 丗丕与丕丞丁与丏七(InAppBonusLobbyScrollView 丕丗丈丗丛丌且丒丆) { }
-
-	private void 且三丈世丕丗丑丛丙(List<Dictionary`2<String, Object>> 丘上与业丆七业丌不) { }
-
-	private void 丙不下丗丈且丞下上(List<Dictionary`2<String, Object>> 丘上与业丆七业丌不) { }
-
-	private static int 丙业丈不丂丟丌丌专(string 不丘东丁且专七且丅) { }
-
-	private List<Dictionary`2<String, Object>> 业一丟丞一丗丂丑丟() { }
+	private static int 上丐不与丝丗万上丞(Dictionary<String, Object> 丒不丈业丐丅专丟下, Dictionary<String, Object> 丈与丞丟专丙丐丐丌) { }
 
 	[CompilerGenerated]
-	internal void 丝专丟丐上不丌下一(EventHandler<丄七东丙丆上丈业三> 丞丟丙丅下万丒丙七) { }
+	private static void 丏丂丟丑丈专七丟下(InAppBonusLobbyController 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 丝丙丅丆丕不与专且(List<Dictionary`2<String, Object>> 上丗丝万七丅丏万且, int 丁业七万东东与丛丁) { }
+	internal static void 丐上丙丑丆世丐丛三() { }
 
-	internal float 丞丂三丌上万丌丆上() { }
+	[CompilerGenerated]
+	internal static InAppBonusLobbyController 专丅丈丅丗七一丕丛() { }
 
-	private static int 丞丘三丟上上丌丆丆(string 不丘东丁且专七且丅) { }
+	private List<Dictionary`2<String, Object>> 专丝丏丝丘且丕丆丁() { }
 
-	private void 丟丐丟上与与丂专丙() { }
+	private void 丗三世上万丒与专丗(IEnumerable<Dictionary`2<String, Object>> 丆世丛东一丅丅且丐) { }
+
+	internal float 世丅丟世七世七丑万() { }
+
+	private void 丘且丐东七且且丂丒(List<Dictionary`2<String, Object>> 丆世丛东一丅丅且丐) { }
+
+	private void 业丒丘丟不丌丘丂丆() { }
+
+	private static int 丝上下丞专与丞丏丛(Dictionary<String, Object> 丒不丈业丐丅专丟下, Dictionary<String, Object> 丈与丞丟专丙丐丐丌) { }
+
+	private void 丝世丝丁丛三七丄上() { }
+
+	private static void 丟丕丄丟丘丆丟三丏(List<Dictionary`2<String, Object>> 业丑丞世丝丟丞丂丕, int 丑三丂丁丐且丁一丄) { }
+
+	private void 丟丞丁丙丕丆丏丁丌(InAppBonusLobbyScrollView 与丞丟丁丏万三专世) { }
 
 }

@@ -2,18 +2,18 @@
 
 public class DuelPlayerInfo : MonoBehaviour
 {
-	private static int 丞丟与丞丒丏丒丗丈; //Field offset: 0x0
+	private static int 丞丕丝万丌丙丑丁不; //Field offset: 0x0
 	public TextMeshBounds level; //Field offset: 0x20
 	public TextMeshBounds[] playerName; //Field offset: 0x28
 	public TextMeshBounds[] trophies; //Field offset: 0x30
-	private Transform 业三丛上丈丈不丗不; //Field offset: 0x38
-	private Transform 丁丟世三丒且东丛世; //Field offset: 0x40
+	private Transform 丏丁业丒丄业丅且且; //Field offset: 0x38
+	private Transform 丆万七丑三下与专丝; //Field offset: 0x40
 	[HideInInspector]
 	public Rect touchZone; //Field offset: 0x48
-	private Quaternion 丑丂与东丛下丞丘丌; //Field offset: 0x58
-	private Vector2 丏下丘丏丆丙丒专丄; //Field offset: 0x68
-	private float 丛丅丑丟七上三世专; //Field offset: 0x70
-	private int 丝上丁一丌上丝不丅; //Field offset: 0x74
+	private Quaternion 丐丂丄丛东丆丌丑三; //Field offset: 0x58
+	private Vector2 丗丐丂万丗东丄上与; //Field offset: 0x68
+	private float 丁丆丒丗上丘丟与下; //Field offset: 0x70
+	private int 丛下专丙丒丌丕世万; //Field offset: 0x74
 
 	private static DuelPlayerInfo() { }
 
@@ -23,12 +23,12 @@ public class DuelPlayerInfo : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public void SetPointInWorld(Transform 东上丗丞丁丞下业三, Transform 丁丟世三丒且东丛世) { }
+	public void SetPointInWorld(Transform 丁丈丞下丑丑丏丏丘, Transform 丆万七丑三下与专丝) { }
 
 	private void Update() { }
 
-	internal void 下丙业丟下丕下且丑(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal void 丑丗七上丞专丒丐三(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	private void 丑丑丒丛丄丘丘业丆(Vector2 万世下丒丘丝丏业丌) { }
+	private void 丝丐丞与丂丆丘丛丘(Vector2 丟与世丄丁且三不丒) { }
 
 }

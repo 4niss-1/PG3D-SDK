@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"LootBoxClanPromotionUpdater"sv, "method"sv, "LootBoxClanPromotionUpdater"sv, "public LootBoxClanPromotionUpdater() { }"sv, ""sv, 8, -1},
     {"LootBoxClanPromotionUpdater"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"LootBoxClanPromotionUpdater"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"LootBoxClanPromotionUpdater"sv, "method"sv, "七丟且丌且下一丆丗"sv, "private bool 七丟且丌且下一丆丗(丁万丟丒丒丕一丂丝 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 15, -1},
-    {"LootBoxClanPromotionUpdater"sv, "method"sv, "丝丘丘三世丙丏丝丒"sv, "private void 丝丘丘三世丙丏丝丒() { }"sv, ""sv, 17, -1},
+    {"LootBoxClanPromotionUpdater"sv, "method"sv, "世丗与丈上丙一丝专"sv, "private void 世丗与丈上丙一丝专() { }"sv, ""sv, 14, -1},
+    {"LootBoxClanPromotionUpdater"sv, "method"sv, "业东世且丐丆丁万下"sv, "private bool 业东世且丐丆丁万下(丗丕一万三丘丏丄丕 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 17, -1},
 }};
 }

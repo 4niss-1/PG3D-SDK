@@ -12,7 +12,7 @@ internal sealed class ManualPromotionBanner : BannerWindowLobbyPurchase
 
 		public <>c() { }
 
-		internal void 且东丗丛丛东三业且() { }
+		internal void 丐上三丗不丐一丐丗() { }
 
 	}
 
@@ -20,8 +20,8 @@ internal sealed class ManualPromotionBanner : BannerWindowLobbyPurchase
 	private MainStorePromotionView promotionView; //Field offset: 0x1B0
 	[SerializeField]
 	private bool _isPresentationBanner; //Field offset: 0x1B8
-	private Color 丕丁丈专一业丈与丏; //Field offset: 0x1BC
-	private bool 丗丞丑丈上丐丌三丞; //Field offset: 0x1CC
+	private Color 丘不丞且与丝一一三; //Field offset: 0x1BC
+	private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1CC
 
 	public ManualPromotionBanner() { }
 
@@ -35,11 +35,11 @@ internal sealed class ManualPromotionBanner : BannerWindowLobbyPurchase
 
 	public virtual void Show() { }
 
-	private void 丄专三上世丗丐丞丟() { }
-
-	private 丐世且东丐一丛丂丐 丈丘丘三丟丗三且丂(StorePromotionConfig 丗丒且丗且不业丏且) { }
+	private 丛丛三上丙东东三与 丁且东丆丐丞丁丟东(StorePromotionConfig 一丝七丏下且丈专七) { }
 
 	[CompilerGenerated]
-	private void 世丗丛丂丐丅丘业丕() { }
+	private void 上专丙七丌丞丌丂丛() { }
+
+	private void 丘三丙丑且世丒丙丛() { }
 
 }

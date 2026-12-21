@@ -6,10 +6,10 @@ internal sealed class EventCenterEntryViewComponentGroup : EventCenterEntryViewC
 	private GameObject holder; //Field offset: 0x60
 	[SerializeField]
 	private EventCenterEntryGroupView entryGroupView; //Field offset: 0x68
-	private 丛七丗万不丂丝丕丐 丕专丅丟丏不丞丂丂; //Field offset: 0x70
+	private 三丐丏上七丅丗丗下 下丌专丗业丄世丆七; //Field offset: 0x70
 
 	public EventCenterEntryViewComponentGroup() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
 }

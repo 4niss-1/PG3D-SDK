@@ -13,9 +13,9 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PixelLegendsTableAvatar"sv, "field"sv, "stateDead"sv, "private GameObject stateDead; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PixelLegendsTableAvatar"sv, "field"sv, "stateDeadTween"sv, "private GameObject stateDeadTween; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PixelLegendsTableAvatar"sv, "field"sv, "stateSelect"sv, "private GameObject stateSelect; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
-    {"PixelLegendsTableAvatar"sv, "field"sv, "丕世万上丄丑且丟东"sv, "private bool 丕世万上丄丑且丟东; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"PixelLegendsTableAvatar"sv, "field"sv, "丆丑世一丝七丏丝专"sv, "private bool 丆丑世一丝七丏丝专; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"PixelLegendsTableAvatar"sv, "method"sv, "PixelLegendsTableAvatar"sv, "public PixelLegendsTableAvatar() { }"sv, ""sv, 15, -1},
     {"PixelLegendsTableAvatar"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"PixelLegendsTableAvatar"sv, "method"sv, "丐且丞不丐丈丆业丄"sv, "internal void 丐且丞不丐丈丆业丄(NetworkStartTable 丅丙丅丑上丂东丑丝) { }"sv, ""sv, 19, -1},
+    {"PixelLegendsTableAvatar"sv, "method"sv, "丑万丌下七丆丂丝丐"sv, "internal void 丑万丌下七丆丂丝丐(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 19, -1},
 }};
 }

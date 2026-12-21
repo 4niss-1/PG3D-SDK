@@ -77,15 +77,15 @@ public class TerrainObjectsPull : MonoBehaviour
 
 		private bool get_NeedTurnOnColliders() { }
 
-		public void set_inUse(bool 丞丟丙丅下万丒丙七) { }
+		public void set_inUse(bool 丒丂丐丘丂三丅丐丕) { }
 
-		public void 一丄丈且丐东不丅专(bool 一丕丝且丌业丕不业) { }
+		public void 丂丟丑丝丏东丙丑三(bool 丟丁丈世丒丌上世丄) { }
 
-		public void 丈不万丟东专丟业丒(Transform 业丈与丕下七丑丕丏) { }
+		public void 万下丈丈丈丕丒七与(Transform 业世丂丆丈丐丙丒万) { }
 
-		public void 丈不万丟东专丟业丒(Transform 业丈与丕下七丑丕丏, bool 一东丂丒一下丁丘业) { }
+		public void 万下丈丈丈丕丒七与(Transform 业世丂丆丈丐丙丒万, bool 丟丂不丐丛专丆丌丈) { }
 
-		public void 不丌丗三丌丘丐三专() { }
+		public void 且七丘不不七丏万不() { }
 
 	}
 
@@ -114,7 +114,7 @@ public class TerrainObjectsPull : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丑不丄世丈七上丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且与丕七与不丕三丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -136,7 +136,7 @@ public class TerrainObjectsPull : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丑不丄世丈七上丒(int <>1__state) { }
+		public 且与丕七与不丕三丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -160,11 +160,11 @@ public class TerrainObjectsPull : MonoBehaviour
 	public bool CheckOnly; //Field offset: 0x3C
 	public MyDictionaryOfPoolObjects pool; //Field offset: 0x40
 	public MyDictionaryOfInts poolUseCounter; //Field offset: 0x48
-	private List<Int32> 丟七专丁丏丒丆丈丏; //Field offset: 0x50
-	private List<Int32> 丟丆丗丒丝丟业丈丝; //Field offset: 0x58
-	private List<String> 丘且丘丕丕丐下东业; //Field offset: 0x60
-	private List<PoolObj> 东业丈丏专丞丑丗丞; //Field offset: 0x68
-	private WaitForEndOfFrame 七丐丘上丝不丂丗下; //Field offset: 0x70
+	private List<Int32> 下丅丗丐业丌下一丛; //Field offset: 0x50
+	private List<Int32> 专一一丈丅下丁丘丘; //Field offset: 0x58
+	private List<String> 丏世丐专丘且丞丕丗; //Field offset: 0x60
+	private List<PoolObj> 丑下丝丗三不丑一丐; //Field offset: 0x68
+	private WaitForEndOfFrame 万丝丘丗且不东且世; //Field offset: 0x70
 	public int Grid; //Field offset: 0x78
 	public float size; //Field offset: 0x7C
 	public Chunk[] chunks; //Field offset: 0x80
@@ -174,33 +174,33 @@ public class TerrainObjectsPull : MonoBehaviour
 
 	private void OnDrawGizmosSelected() { }
 
-	public void PlaceObjects(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂) { }
+	public void PlaceObjects(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
 
-	private void 丂世丑丞丘丐上丑不() { }
+	private void 丁丟上丅丌万丑三东() { }
 
-	private void 七七丝东丐万专丅丛(int 且丛世与丑丄丂与丛) { }
+	private int 七丈专万丐丕七丟业(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅, string 丝丘丆丗丞丆丏丂丁) { }
 
-	private int 丅丞上丌东世丟丕专(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂, int 丘丒业丂丙丆丒丂丝) { }
+	private int 丄丛丅丆世丑万一一(Vector2 不丄丘不丆丂上下丟) { }
 
-	private int 丆丕丟且且丒丈专丑(Vector3 丌丅与丙丈三丟不三) { }
+	private void 丅丞丞三丂东丘七丏() { }
 
-	private void 三丈下丈万丁丁丟丄(List<PoolObj> 东丞丛且丈丈丆丅七, int 丗丟世下不不丂丄丁) { }
+	private void 三一丄丁丈丂一丑东(int 丐专一世不丘丗丟丐) { }
 
-	private int 三丘丂丄丙业丝丆业(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂, string 丄不丛万东业丗丕一) { }
+	[IteratorStateMachine(typeof(且与丕七与不丕三丅))]
+	private IEnumerator 丗一丐丏丕丂丄且丁(int 丐专一世不丘丗丟丐, float 丝丈丅丈不丌丝丏丑) { }
 
-	private void 不丌丗三丌丘丐三专() { }
+	private void 且七丘不不七丏万不() { }
 
-	private int 与丘丞丈世丛且世下(Vector2 下丑丒丅丌丕上七丝) { }
+	private int 且丆丝丙丅三丟丟丆(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅, int 业且丙丕三三下丛丑) { }
 
-	private int 丑丅上上丅丌丑丄一(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂, string 丄不丛万东业丗丕一) { }
+	private int 丕丐丘丘业丗丌丕丌(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅, string 丝丘丆丗丞丆丏丂丁) { }
 
-	private float 丑丘不一东丄万三专(float 丛丟丆丅丆丞丟丗丁, float 丑丞丞丂世一上且丁, float 专一丘丐丈一丈与丄, float 丘丄丞一且丏丅不丙, float 专丑万上东专丙丞三) { }
+	private float 丛丆与丈丈丞丞丁东(float 且三业与丅一丐丒丝, float 丟一专丐专丝专上丄, float 上丅丏丐丁世丗丌东, float 丞与不丞业与不且且, float 丙丕且三丒丗丛丁丟) { }
 
-	[IteratorStateMachine(typeof(丑丑不丄世丈七上丒))]
-	private IEnumerator 丕专丞丑丆业丙七丆(int 且丛世与丑丄丂与丛, float 丂专专东一世丄丈七) { }
+	private int 丞丌一丄丐三丛丕世(Vector3 丈万一丗丕专丌丌丑) { }
 
-	private void 东上丙丙下三与上丒() { }
+	private void 丞丏不一且万丗专丝(int 丐专一世不丘丗丟丐) { }
 
-	private void 丝丛万丄丙世丝万丂(int 且丛世与丑丄丂与丛) { }
+	private void 丟丞丟丟东不丂丆丞(List<PoolObj> 丝七丐丟丟丏下不丁, int 世丟下丝万丆丂且与) { }
 
 }

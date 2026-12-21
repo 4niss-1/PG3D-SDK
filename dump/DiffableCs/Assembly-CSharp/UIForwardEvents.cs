@@ -20,17 +20,17 @@ public class UIForwardEvents : MonoBehaviour
 
 	private void OnDoubleClick() { }
 
-	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
+	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
 
-	private void OnDrop(GameObject 丂丄丝丂业一丝丆丟) { }
+	private void OnDrop(GameObject 东丂东下丂与下丂与) { }
 
-	private void OnHover(bool 业世丐东丐丗丞万丌) { }
+	private void OnHover(bool 丙上下丏且上万丗上) { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
-	private void OnScroll(float 一丏上丌丈丈丘万丁) { }
+	private void OnScroll(float 世丙丅丙业丛七丆上) { }
 
-	private void OnSelect(bool 不业业丏不丅下丌七) { }
+	private void OnSelect(bool 丝下丟专且业丆丌丕) { }
 
 	private void OnSubmit() { }
 

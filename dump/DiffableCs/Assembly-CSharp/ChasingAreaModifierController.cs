@@ -5,6 +5,6 @@ internal abstract class ChasingAreaModifierController : MonoBehaviour
 
 	protected ChasingAreaModifierController() { }
 
-	internal abstract bool 丟丞上丙下丗丒七丛(Vector3 上丅丟丂丌东丛下丝) { }
+	internal abstract bool 下万下三丝丞丟一丆(Vector3 丟上下不一业东万上) { }
 
 }

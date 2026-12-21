@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EventCenterEntryViewComponentBase.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "EventCenterEntryViewComponentBase"sv, "internal class EventCenterEntryViewComponentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"EventCenterEntryViewComponentBase"sv, "field"sv, "与丟与三三丒与丞丁"sv, "protected Action<GameObject> 与丟与三三丒与丞丁; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"EventCenterEntryViewComponentBase"sv, "field"sv, "丁一万上业丗丈世下"sv, "private 丁丂丌世丆丆丞专丈 丁一万上业丗丈世下; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"EventCenterEntryViewComponentBase"sv, "property"sv, "丁丂丌世丆丆丞专丈"sv, "internal 丁丂丌世丆丆丞专丈 丁丂丌世丆丆丞专丈"sv, ""sv, 8, -1},
-    {"EventCenterEntryViewComponentBase.丁丂丌世丆丆丞专丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
+    {"EventCenterEntryViewComponentBase"sv, "field"sv, "下丛丅三丛丁丌丛专"sv, "protected Action<GameObject> 下丛丅三丛丁丌丛专; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"EventCenterEntryViewComponentBase"sv, "field"sv, "丒丘丆世丄且业下不"sv, "private 丟丛万丏三丞丄丌丅 丒丘丆世丄且业下不; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"EventCenterEntryViewComponentBase"sv, "property"sv, "丟丛万丏三丞丄丌丅"sv, "internal 丟丛万丏三丞丄丌丅 丟丛万丏三丞丄丌丅"sv, ""sv, 8, -1},
+    {"EventCenterEntryViewComponentBase.丟丛万丏三丞丄丌丅"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 10, -1},
     {"EventCenterEntryViewComponentBase"sv, "method"sv, "EventCenterEntryViewComponentBase"sv, "public EventCenterEntryViewComponentBase() { }"sv, ""sv, 13, -1},
-    {"EventCenterEntryViewComponentBase"sv, "method"sv, "七上丈丄业丒丙世丈"sv, "internal 丁丂丌世丆丆丞专丈 七上丈丄业丒丙世丈() { }"sv, ""sv, 15, -1},
-    {"EventCenterEntryViewComponentBase"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal override void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
-    {"EventCenterEntryViewComponentBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丁丂丌世丆丆丞专丈 丗业丄业世丈丙世七, Action<GameObject> 丄丄一丐丕丑丄不丗 = null) { }"sv, ""sv, 19, -1},
+    {"EventCenterEntryViewComponentBase"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal override void 丒丝专下专丐丛丛专() { }"sv, ""sv, 15, -1},
+    {"EventCenterEntryViewComponentBase"sv, "method"sv, "丕丛业丟丆丟丄东且"sv, "internal 丟丛万丏三丞丄丌丅 丕丛业丟丆丟丄东且() { }"sv, ""sv, 17, -1},
+    {"EventCenterEntryViewComponentBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟丛万丏三丞丄丌丅 丐丟丑丈丆丕丄业三, Action<GameObject> 丁丌丛丞世丞世丕一 = null) { }"sv, ""sv, 19, -1},
 }};
 }

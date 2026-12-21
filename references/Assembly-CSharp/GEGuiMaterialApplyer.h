@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/GEGuiMaterialApplyer
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GEGuiMaterialApplyer"sv, "public class GEGuiMaterialApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
     {"GEGuiMaterialApplyer"sv, "field"sv, "ressiver"sv, "private Renderer ressiver; //Field offset: 0x68"sv, "[HideInInspector] [SerializeField]"sv, 7, 104},
-    {"GEGuiMaterialApplyer"sv, "field"sv, "不丏一世七一丂丐丁"sv, "private Material 不丏一世七一丂丐丁; //Field offset: 0x70"sv, ""sv, 8, 112},
-    {"GEGuiMaterialApplyer"sv, "field"sv, "不丘丂丏丑丅丒丌一"sv, "private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x78"sv, ""sv, 9, 120},
+    {"GEGuiMaterialApplyer"sv, "field"sv, "业丈一丛丏丏丞丐丂"sv, "private Material 业丈一丛丏丏丞丐丂; //Field offset: 0x70"sv, ""sv, 8, 112},
+    {"GEGuiMaterialApplyer"sv, "field"sv, "东三丕丁万且丝丙与"sv, "private bool 东三丕丁万且丝丙与; //Field offset: 0x78"sv, ""sv, 9, 120},
     {"GEGuiMaterialApplyer"sv, "method"sv, "GEGuiMaterialApplyer"sv, "public GEGuiMaterialApplyer() { }"sv, ""sv, 11, -1},
-    {"GEGuiMaterialApplyer"sv, "method"sv, "丆且丐丑丛丙丏丏专"sv, "internal string 丆且丐丑丛丙丏丏专(string 丙丝不一且一七下丈) { }"sv, ""sv, 13, -1},
-    {"GEGuiMaterialApplyer"sv, "method"sv, "丗丆丅且不下东丛丞"sv, "internal virtual bool 丗丆丅且不下东丛丞() { }"sv, ""sv, 15, -1},
-    {"GEGuiMaterialApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 17, -1},
-    {"GEGuiMaterialApplyer"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal virtual void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 19, -1},
+    {"GEGuiMaterialApplyer"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal virtual void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 13, -1},
+    {"GEGuiMaterialApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 15, -1},
+    {"GEGuiMaterialApplyer"sv, "method"sv, "丈一丆丆丁一世丄三"sv, "internal string 丈一丆丆丁一世丄三(string 丑上丝丗丘业丂丐丞) { }"sv, ""sv, 17, -1},
+    {"GEGuiMaterialApplyer"sv, "method"sv, "丞丐业丒万且丐上丄"sv, "internal virtual bool 丞丐业丒万且丐上丄() { }"sv, ""sv, 19, -1},
 }};
 }

@@ -5,12 +5,12 @@ internal sealed class LegacyConditionEndRound : BaseConditionEndRound
 
 	public LegacyConditionEndRound() { }
 
-	internal void 丁丒丒不万丟专下下() { }
+	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
 
-	internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }
+	internal virtual void 不丞丂丈与下丌丕丏() { }
 
-	internal virtual void 三丛丑丈丘世专丈下() { }
+	internal void 东丒不丝丙不丒丙丌() { }
 
-	internal virtual void 丝丝丙万一丏丛丁世() { }
+	internal virtual void 丟丙七万丟丂丐三丙() { }
 
 }

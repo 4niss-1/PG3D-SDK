@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.LobbyCraftCameraSettings"sv, "field"sv, "_toggleCommon"sv, "private UIToggle _toggleCommon; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.LobbyCraftCameraSettings"sv, "field"sv, "_toggleHight"sv, "private UIToggle _toggleHight; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"Rilisoft.LobbyCraftCameraSettings"sv, "field"sv, "_toggleLow"sv, "private UIToggle _toggleLow; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"Rilisoft.LobbyCraftCameraSettings"sv, "field"sv, "丘下丙丁业丁丅且下"sv, "private 丁丏丂下丗丞上丛三 丘下丙丁业丁丅且下; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"Rilisoft.LobbyCraftCameraSettings"sv, "field"sv, "丝丏且东丘七丙丑丑"sv, "private 下丘丒业与丘丕丏东 丝丏且东丘七丙丑丑; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "LobbyCraftCameraSettings"sv, "public LobbyCraftCameraSettings() { }"sv, ""sv, 13, -1},
     {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丂丞万七业三一三丒"sv, "private void 丂丞万七业三一三丒() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丌丒丝万与丂丐丅丆"sv, "private void 丌丒丝万与丂丐丅丆() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "东业丝丐丑不三且丅"sv, "private void 东业丝丐丑不三且丅(丁丏丂下丗丞上丛三 丘丈三丑丆不业丅丒) { }"sv, ""sv, 23, -1},
-    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丞丆丗丝丑万丒丂世"sv, "private void 丞丆丗丝丑万丒丂世() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丄丈上丌丘丒丟丈丐"sv, "private void 丄丈上丌丘丒丟丈丐() { }"sv, ""sv, 19, -1},
+    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丅东丅三丈丘与丆一"sv, "private void 丅东丅三丈丘与丆一() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丑丅万丌丑丈丟万七"sv, "private void 丑丅万丌丑丈丟万七() { }"sv, ""sv, 23, -1},
+    {"Rilisoft.LobbyCraftCameraSettings"sv, "method"sv, "丛东万且世且丒丂丏"sv, "private void 丛东万且世且丒丂丏(下丘丒业与丘丕丏东 一丁上丗不一丂不与) { }"sv, ""sv, 25, -1},
 }};
 }

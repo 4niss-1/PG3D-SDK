@@ -8,7 +8,7 @@ public class CrosshairData
 		public string spriteName; //Field offset: 0x18
 		public Vector2 spriteSize; //Field offset: 0x20
 
-		public aimSprite(string 丞七专万丞丐一三丒, Vector2 世丞丞一丒不业丁丟, Vector2 丌丅与丙丈三丟不三) { }
+		public aimSprite(string 丆万丘丑七专丆七且, Vector2 上丟下丈丑丛丂下丁, Vector2 丈万一丗丕专丌丌丑) { }
 
 	}
 

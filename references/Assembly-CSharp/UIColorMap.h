@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"UIColorMap.Entry"sv, "field"sv, "color"sv, "public Color color; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"UIColorMap"sv, "field"sv, "entries"sv, "public Entry[] entries; //Field offset: 0x18"sv, ""sv, 13, 24},
     {"UIColorMap"sv, "method"sv, "UIColorMap"sv, "public UIColorMap() { }"sv, ""sv, 15, -1},
-    {"UIColorMap"sv, "method"sv, "不业专丆世丄世七七"sv, "public Color 不业专丆世丄世七七(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 17, -1},
-    {"UIColorMap"sv, "method"sv, "不业专丆世丄世七七"sv, "public Color 不业专丆世丄世七七(string 丒丕三丗七且丑丄且) { }"sv, ""sv, 19, -1},
+    {"UIColorMap"sv, "method"sv, "丂不丑丙且丆丅丂东"sv, "public Color 丂不丑丙且丆丅丂东(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 17, -1},
+    {"UIColorMap"sv, "method"sv, "丂不丑丙且丆丅丂东"sv, "public Color 丂不丑丙且丆丅丂东(string 且专丆丑与丂丟不与) { }"sv, ""sv, 19, -1},
 }};
 }

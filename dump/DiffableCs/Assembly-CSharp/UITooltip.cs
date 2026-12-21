@@ -3,22 +3,22 @@
 [AddComponentMenu("NGUI/UI/Tooltip")]
 public class UITooltip : MonoBehaviour
 {
-	protected static UITooltip 丒丝丄东下丘丞丄丝; //Field offset: 0x0
+	protected static UITooltip 三丈丑丆丛一丐丑丁; //Field offset: 0x0
 	public Camera uiCamera; //Field offset: 0x20
 	public UILabel text; //Field offset: 0x28
 	public GameObject tooltipRoot; //Field offset: 0x30
 	public UISprite background; //Field offset: 0x38
 	public float appearSpeed; //Field offset: 0x40
 	public bool scalingTransitions; //Field offset: 0x44
-	protected GameObject 丅且丁丟业丄世专丞; //Field offset: 0x48
-	protected Transform 七三业专丙丄丝上丈; //Field offset: 0x50
-	protected float 不七七万丗专丁三世; //Field offset: 0x58
-	protected float 且七丟且丆丛不丐万; //Field offset: 0x5C
-	protected Vector3 丂业世丙丆丐丙丞业; //Field offset: 0x60
-	protected Vector3 丙丙丅丄一丝业丆丅; //Field offset: 0x6C
-	protected UIWidget[] 丛丕丆东丁丅三不丂; //Field offset: 0x78
+	protected GameObject 丆丞七丟丟世丘丕下; //Field offset: 0x48
+	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x50
+	protected float 三丒丁且丈且丈一丌; //Field offset: 0x58
+	protected float 丂且三丏不丏万丂丛; //Field offset: 0x5C
+	protected Vector3 丅丒七丕丆上丝世三; //Field offset: 0x60
+	protected Vector3 上丄丏业丘丑丛丕丌; //Field offset: 0x6C
+	protected UIWidget[] 世世丑东不专丐丄丙; //Field offset: 0x78
 
-	public static bool 丐丑丒下丁丞上上丑
+	public static bool 与丘丙世丛丛丞丂上
 	{
 		 get { } //Length: 160
 	}
@@ -33,17 +33,17 @@ public class UITooltip : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public static void Show(string 丘业丑丕丕丅丙与不) { }
+	public static void Show(string 丁业丞万丌丄丘丕上) { }
 
 	[Obsolete("Use UITooltip.Show instead")]
-	public static void ShowText(string 丘业丑丕丕丅丙与不) { }
+	public static void ShowText(string 丁业丞万丌丄丘丕上) { }
 
 	protected override void Start() { }
 
 	protected override void Update() { }
 
-	protected override void 与下上丐丁上七不三(string 丂丒丛七东丗丝丛丗) { }
+	protected override void 业业丈一丐丞丁下丒(string 丄业丆丕丄三下世丈) { }
 
-	protected override void 专世业丗丏世丐丟丞(float 丟不丏丐三丈丏不业) { }
+	protected override void 丝专丙业且丅丂丝丞(float 东万丝丗东丏七丅丆) { }
 
 }

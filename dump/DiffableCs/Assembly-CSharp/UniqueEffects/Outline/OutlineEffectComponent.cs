@@ -7,20 +7,20 @@ public sealed class OutlineEffectComponent : MonoBehaviour
 	private bool debugLogging; //Field offset: 0x30
 	[SerializeField]
 	private List<Renderer> renderers; //Field offset: 0x38
-	private readonly HashSet<Renderer> 丝丑丞丏丕丕下丕丏; //Field offset: 0x40
+	private readonly HashSet<Renderer> 丞不丘丛丕丌丟丙丗; //Field offset: 0x40
 
-	public IReadOnlyCollection<Renderer> 丅丑丂丏丅业世且世
+	public IReadOnlyCollection<Renderer> 世丅上世丒丙丐丐丐
 	{
 		 get { } //Length: 5
 	}
 
 	public OutlineEffectComponent() { }
 
-	public void AddMeshRenderer(SkinnedMeshRenderer 一丝与三丏丄丄丝三) { }
+	public void AddMeshRenderer(SkinnedMeshRenderer 一一三丑一一丘丙东) { }
 
-	public void AddMeshRenderer(Renderer 一丝与三丏丄丄丝三) { }
+	public void AddMeshRenderer(Renderer 一一三丑一一丘丙东) { }
 
-	public void AddMeshRenderer(MeshRenderer 一丝与三丏丄丄丝三) { }
+	public void AddMeshRenderer(MeshRenderer 一一三丑一一丘丙东) { }
 
 	private void Awake() { }
 
@@ -34,20 +34,20 @@ public sealed class OutlineEffectComponent : MonoBehaviour
 
 	private void OnValidate() { }
 
-	public void RemoveMeshRenderer(MeshRenderer 一丝与三丏丄丄丝三) { }
+	public void RemoveMeshRenderer(MeshRenderer 一一三丑一一丘丙东) { }
 
-	public void RemoveMeshRenderer(SkinnedMeshRenderer 一丝与三丏丄丄丝三) { }
+	public void RemoveMeshRenderer(SkinnedMeshRenderer 一一三丑一一丘丙东) { }
 
-	public void RemoveMeshRenderer(Renderer 一丝与三丏丄丄丝三) { }
+	public void RemoveMeshRenderer(Renderer 一一三丑一一丘丙东) { }
 
-	public void SetMeshRenderers(IEnumerable<Renderer> 丌下七世丅丙丈专且) { }
+	public void SetMeshRenderers(IEnumerable<Renderer> 丟丈丗不丕丐下三下) { }
 
-	private void 七与专专三丅丈一且(string 丙丂丝上丅且丈丒丙) { }
+	private static string 不丘丛上丘三丙东丞(Transform 丗丛与丝丂丟业上丗) { }
 
-	private static bool 丗丆世丝丆专丆不丕(Renderer 丌业丕丐三丒丙丕丕) { }
+	private void 丕丘专丞业上业丅丆(string 东上丛丆丏丐丈且与) { }
 
-	private static string 世丘七丂丁世丅丆丗(Transform 上世业且丁丝且丆丘) { }
+	private static bool 丝丐三丅丈丏丑丏万(Renderer 丕一不万丞三丗丛业) { }
 
-	private void 丘七丗万丐丆七丈丞() { }
+	private void 丞且与东三丑丞丅丘() { }
 
 }

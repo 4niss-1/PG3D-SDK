@@ -11,8 +11,8 @@ internal class TemplateEventGuiNotification : GuiNotification
 
 	protected virtual void Awake() { }
 
-	private void 与丞不丙丂不东七业() { }
+	protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
 
-	protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
+	private void 丐丌丌丘丂上万业丏() { }
 
 }

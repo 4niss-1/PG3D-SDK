@@ -1,54 +1,36 @@
 //Type is in global namespace
 
 [DisallowMultipleComponent]
-public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
+public class SupportAimController : MonoBehaviour, 丁丑三丟七下丄丑丑
 {
-	private static bool 与丒丗上业丈丝丄丟; //Field offset: 0x0
-	private static Vector3 丙丅丄丘万三世业丅; //Field offset: 0x4
-	internal static float 丟丆丘上丛丗丒且丆; //Field offset: 0x10
-	internal static float 丗下丁丁世丝一丐丛; //Field offset: 0x14
-	private static float 上世丈三上专丒丄万; //Field offset: 0x18
-	private static float 东不不丞丘丐丛与丗; //Field offset: 0x1C
+	private static bool 一且丞丌丆一丈专业; //Field offset: 0x0
+	private static Vector3 丙丞丑专丛下三一丄; //Field offset: 0x4
+	internal static float 丙丅丒丗丅丕丟丐且; //Field offset: 0x10
+	internal static float 丕丗丐下三世东丂三; //Field offset: 0x14
+	private static float 七与七丞丙丛丗世丞; //Field offset: 0x18
+	private static float 丝世丁与一丅丌丕丙; //Field offset: 0x1C
 	[SerializeField]
 	private SupportAimSettingsContainer settings; //Field offset: 0x20
 	[CompilerGenerated]
-	private bool <丛业丅丝丌丄上下七>k__BackingField; //Field offset: 0x28
+	private bool <丒丝丈万东丞一七业>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丗三上七丘丞丘万丟>k__BackingField; //Field offset: 0x29
+	private bool <三丒世万东七丁丙万>k__BackingField; //Field offset: 0x29
 	[CompilerGenerated]
-	private bool <下丐丟丈丅与下专丞>k__BackingField; //Field offset: 0x2A
+	private bool <丟丝丛丒丈上丝丞三>k__BackingField; //Field offset: 0x2A
 	[SerializeField]
 	private Player_move_c _playerController; //Field offset: 0x30
-	private float 七与世丌丛丝业丄专; //Field offset: 0x38
+	private float 丆丈丕丁丐丟丈上世; //Field offset: 0x38
 	public TargetFinderController _targetController; //Field offset: 0x40
 	[CompilerGenerated]
-	private 丈丕下丘丄上丟丑业 <上七丘丆丏上丂丐一>k__BackingField; //Field offset: 0x48
-	private float 丏专丂丟三东丅丐专; //Field offset: 0x50
-	private Vector3 丟专丘丁丑不一丛且; //Field offset: 0x54
-	private bool 丙丛丟与与且丛下丐; //Field offset: 0x60
-	private bool 世下丘丁上三业丟丅; //Field offset: 0x61
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x64
-	private Vector2 七丞世下与三丆丘丟; //Field offset: 0x68
+	private 万丄丂丞一丞与且不 <丁不丝丙丙丙业三丌>k__BackingField; //Field offset: 0x48
+	private float 丄丐丂三丁万专丘丐; //Field offset: 0x50
+	private Vector3 丑不与上且丗丌丕万; //Field offset: 0x54
+	private bool 且丁三丐丆七丑丟丒; //Field offset: 0x60
+	private bool 丞丝丕丌丟世专丐一; //Field offset: 0x61
+	private float 且丞丅业下下世丛丆; //Field offset: 0x64
+	private Vector2 不丄丕万丌丈丈丂丒; //Field offset: 0x68
 
-	public private bool 一且丈丒丈丆丕东丌
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	private bool 丁丗三丑一东世与丟
-	{
-		private get { } //Length: 3
-	}
-
-	public override 丈丘丙丈丛丅万七丏 丂丕丙丝丏三丙世且
-	{
-		 get { } //Length: 5
-	}
-
-	public private 丈丕下丘丄上丟丑业 七与丒丞丏业下丂丙
+	public private 万丄丂丞一丞与且不 丄万丆万丝丛丅丂丐
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,7 +38,55 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 		private set { } //Length: 13
 	}
 
-	internal bool 七专业丈丗丏丈三丘
+	public float 丄丐丗丁丛丅万不丂
+	{
+		 get { } //Length: 6
+	}
+
+	private float 丄丐丝丑七丞丆丐下
+	{
+		private get { } //Length: 151
+	}
+
+	public SupportAimSettingsContainer 丆丂三业丙丝七一丞
+	{
+		 get { } //Length: 5
+	}
+
+	public override 世丌万丕丟专世万丁 万一不丄丐丄丈丅丄
+	{
+		 get { } //Length: 5
+	}
+
+	private bool 上丙专且世丁丅丗丕
+	{
+		private get { } //Length: 3
+	}
+
+	private Transform 不丟东丏丈七丏丕丁
+	{
+		private get { } //Length: 39
+	}
+
+	public private bool 与丈东丑丝丏专丈三
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	public static Vector3 与专丕上上丟业一世
+	{
+		 get { } //Length: 271
+	}
+
+	private TouchPadController 丏东丒业丒且丐一丘
+	{
+		private get { } //Length: 55
+	}
+
+	internal bool 世且不丏丌万东丁丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -64,32 +94,17 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 		private set { } //Length: 4
 	}
 
-	public static Vector3 丈下东丁且丒世丗业
+	private Camera 丘东丗专丘专丒丂专
 	{
-		 get { } //Length: 271
+		private get { } //Length: 44
 	}
 
-	public SupportAimSettingsContainer 下丅丏丟丙丞一下丙
-	{
-		 get { } //Length: 5
-	}
-
-	public float 丌不丘与上七丐丟丟
-	{
-		 get { } //Length: 6
-	}
-
-	private float 不丛且丟丞专东丂丙
+	private float 丙万丈上七丌丝上东
 	{
 		private get { } //Length: 160
 	}
 
-	private Transform 丐东万一七上且丗丕
-	{
-		private get { } //Length: 39
-	}
-
-	public private override bool 丗一不不丐丕万丘七
+	public private override bool 丛一与业东丗丗丞丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -97,26 +112,11 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 		private set { } //Length: 4
 	}
 
-	private TouchPadController 丕丟丆一丏丛且下七
-	{
-		private get { } //Length: 55
-	}
-
-	private float 丘丒丈不丄世下丙丞
-	{
-		private get { } //Length: 151
-	}
-
-	private Camera 丝世丒丐下丁丞七丂
-	{
-		private get { } //Length: 44
-	}
-
 	private static SupportAimController() { }
 
 	public SupportAimController() { }
 
-	public static Rect AimHelpRect(Collider 不丆上东丆东丘丆丒, SupportAimSharedSettingsContainer 丂业丏丁丞上丅世丝, Transform 丑丝丆丅东丙丙丂丗, Camera 丟专丆专东丏丝丕丙, Collider 万丘丒丘与丘万上丟 = null) { }
+	public static Rect AimHelpRect(Collider 丏丝业丗东下丁且七, SupportAimSharedSettingsContainer 丐与丕丝业丞丌且丝, Transform 业丝业丈三且七丞世, Camera 丐世丏丐丐不丅丕丝, Collider 业业不与且丕专与不 = null) { }
 
 	public SupportAimSettingsContainer get_AimSettingsForGui() { }
 
@@ -125,7 +125,7 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 	public static Vector3 get_CenterOfScreen() { }
 
 	[CompilerGenerated]
-	public 丈丕下丘丄上丟丑业 get_CurrentTarget() { }
+	public 万丄丂丞一丞与且不 get_CurrentTarget() { }
 
 	[CompilerGenerated]
 	public bool get_InPlayerRect() { }
@@ -133,9 +133,9 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 	[CompilerGenerated]
 	public override bool get_InRect() { }
 
-	public override 丈丘丙丈丛丅万七丏 get_Settings() { }
+	public override 世丌万丕丟专世万丁 get_Settings() { }
 
-	public static float GetSizeFactorByFOV(float 三三丈七丄上丛丐下) { }
+	public static float GetSizeFactorByFOV(float 丐丕专丘世万丟丐世) { }
 
 	private void LateUpdate() { }
 
@@ -145,41 +145,41 @@ public class SupportAimController : MonoBehaviour, 世丌丂与丕业丅丏丌
 
 	private void Update() { }
 
-	private void 一丝与业东丙三万万() { }
+	private TouchPadController 丂丕丁与丛丁上且丁() { }
 
-	private float 丁一丟丏丒丙丄不三() { }
+	private Quaternion 万丁丂丌丂丂万万丌() { }
 
-	private Quaternion 七丅丅业与丗丐丆丄() { }
+	internal Rect 万丈不丐且世与丏不(Collider 丏丝业丗东下丁且七, Collider 业业不与且丕专与不 = null) { }
 
-	[CompilerGenerated]
-	private void 丌一一丗万丁丟专丄(bool 丞丟丙丅下万丒丙七) { }
+	private void 上世丛上丌丑丑万丌() { }
 
-	[CompilerGenerated]
-	private void 丌丄下丗且丟丄丆丑(bool 丞丟丙丅下万丒丙七) { }
+	internal Rect 丌丄丈且丂东丄与丛(Collider 丏丝业丗东下丁且七, Collider 业业不与且丕专与不 = null) { }
 
 	[CompilerGenerated]
-	private void 丐丗丞丝东丈丅世东(bool 丞丟丙丅下万丒丙七) { }
-
-	internal Rect 丐丙且三三丅业万丞(Collider 不丆上东丆东丘丆丒, Collider 万丘丒丘与丘万上丟 = null) { }
-
-	private void 丑丐丆丗且上丞丂丙() { }
+	private void 与丑世一丒丅丒丄丛(万丄丂丞一丞与且不 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal bool 专万丑丏丕与上丘与() { }
+	private void 丏丆三丂丕丗丑丙丅(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private Camera 专与丅丝丟丄丒丙万() { }
+	private float 丑专丑丆丆专不丂不() { }
 
-	private Transform 世丆上且丕丑七上丟() { }
-
-	private float 世丆丛与丁丏丝上丙() { }
+	private float 丑丛丛丟丒七丘丄丒() { }
 
 	[CompilerGenerated]
-	private void 丘丑东不丐不丌丈专(丈丕下丘丄上丟丑业 丞丟丙丅下万丒丙七) { }
+	private void 丒下丞上丑下东丘七(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 丝专下丗七丅业丙丁() { }
+	[CompilerGenerated]
+	private void 且不丟世世丁丐且下(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal Rect 丟丅丅下下丈丒丛不(Collider 不丆上东丆东丘丆丒, Collider 万丘丒丘与丘万上丟 = null) { }
+	private Camera 丘世世且下世下丛上() { }
 
-	private TouchPadController 丟不世一丄世丆丒丞() { }
+	private void 东下丙丙丟丕丁丂上() { }
+
+	[CompilerGenerated]
+	internal bool 丝丅丏业丏万丟丂与() { }
+
+	private Transform 丝丅丑丝专丑一丝丙() { }
+
+	private bool 丟丌丙丑丗丌丞丁丂() { }
 
 }

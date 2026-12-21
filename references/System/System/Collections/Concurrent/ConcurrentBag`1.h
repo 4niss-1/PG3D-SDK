@@ -50,7 +50,7 @@ inline constexpr std::array<Declaration, 70> declarations{{
     {"System.Collections.Concurrent.ConcurrentBag"sv, "property"sv, "Count"sv, "public override int Count"sv, ""sv, 75, -1},
     {"System.Collections.Concurrent.ConcurrentBag.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 224"sv, ""sv, 77, -1},
     {"System.Collections.Concurrent.ConcurrentBag"sv, "property"sv, "DangerousCount"sv, "private int DangerousCount"sv, ""sv, 80, -1},
-    {"System.Collections.Concurrent.ConcurrentBag.DangerousCount"sv, "accessor"sv, "get"sv, "private get { } //Length: 138"sv, ""sv, 82, -1},
+    {"System.Collections.Concurrent.ConcurrentBag.DangerousCount"sv, "accessor"sv, "get"sv, "private get { } //Length: 222"sv, ""sv, 82, -1},
     {"System.Collections.Concurrent.ConcurrentBag"sv, "property"sv, "GlobalQueuesLock"sv, "private object GlobalQueuesLock"sv, ""sv, 85, -1},
     {"System.Collections.Concurrent.ConcurrentBag.GlobalQueuesLock"sv, "accessor"sv, "get"sv, "private get { } //Length: 5"sv, ""sv, 87, -1},
     {"System.Collections.Concurrent.ConcurrentBag"sv, "property"sv, "System.Collections.ICollection.IsSynchronized"sv, "private override bool System.Collections.ICollection.IsSynchronized"sv, ""sv, 90, -1},

@@ -8,8 +8,8 @@ namespace pg3d::sdk_reference::file_1ce5e62b0793cb82c4d5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanChestView.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {""sv, "class"sv, "ClanChestView"sv, "public class ClanChestView : MonoBehaviour, 丕世丆丐万丆三业丒<上丈七丟与丛丘丛专>"sv, ""sv, 3, -1},
-    {"ClanChestView"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private 上丈七丟与丛丘丛专 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {""sv, "class"sv, "ClanChestView"sv, "public class ClanChestView : MonoBehaviour, 丟丛一丙丁上丗丛丕<丁丁业丏丌丟丒一丒>"sv, ""sv, 3, -1},
+    {"ClanChestView"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 丁丁业丏丌丟丒一丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
     {"ClanChestView"sv, "field"sv, "_medalsCountLabel"sv, "private UILabel _medalsCountLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"ClanChestView"sv, "field"sv, "_medalsCountFillSprite"sv, "private UISprite _medalsCountFillSprite; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"ClanChestView"sv, "field"sv, "_timeLeftLabel"sv, "private UILabel _timeLeftLabel; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
@@ -18,15 +18,15 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"ClanChestView"sv, "field"sv, "_failObject"sv, "private GameObject _failObject; //Field offset: 0x50"sv, "[SerializeField]"sv, 18, 80},
     {"ClanChestView"sv, "field"sv, "_progressObject"sv, "private GameObject _progressObject; //Field offset: 0x58"sv, "[SerializeField]"sv, 20, 88},
     {"ClanChestView"sv, "field"sv, "_readyObject"sv, "private GameObject _readyObject; //Field offset: 0x60"sv, "[SerializeField]"sv, 22, 96},
-    {"ClanChestView"sv, "property"sv, "东三丕东丟万世专丆"sv, "public private override 上丈七丟与丛丘丛专 东三丕东丟万世专丆"sv, ""sv, 24, -1},
-    {"ClanChestView.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"ClanChestView.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"ClanChestView"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 丁丁业丏丌丟丒一丒 业三下丁不丌丏且东"sv, ""sv, 24, -1},
+    {"ClanChestView.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"ClanChestView.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 29, -1},
     {"ClanChestView"sv, "method"sv, "ClanChestView"sv, "public ClanChestView() { }"sv, ""sv, 32, -1},
-    {"ClanChestView"sv, "method"sv, "get_Context"sv, "public override 上丈七丟与丛丘丛专 get_Context() { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"ClanChestView"sv, "method"sv, "Setup"sv, "public override void Setup(上丈七丟与丛丘丛专 丑且丁世丙下七丏丝) { }"sv, ""sv, 37, -1},
+    {"ClanChestView"sv, "method"sv, "get_Context"sv, "public override 丁丁业丏丌丟丒一丒 get_Context() { }"sv, "[CompilerGenerated]"sv, 35, -1},
+    {"ClanChestView"sv, "method"sv, "Setup"sv, "public override void Setup(丁丁业丏丌丟丒一丒 丕七丏丞丕丏业丗万) { }"sv, ""sv, 37, -1},
     {"ClanChestView"sv, "method"sv, "U_Interract"sv, "public void U_Interract() { }"sv, ""sv, 39, -1},
     {"ClanChestView"sv, "method"sv, "U_ShowInfo"sv, "public void U_ShowInfo() { }"sv, ""sv, 41, -1},
-    {"ClanChestView"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "private void 丁丘丈丝丐丗下七丕(上丈七丟与丛丘丛专 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 44, -1},
-    {"ClanChestView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 46, -1},
+    {"ClanChestView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 43, -1},
+    {"ClanChestView"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(丁丁业丏丌丟丒一丒 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 46, -1},
 }};
 }

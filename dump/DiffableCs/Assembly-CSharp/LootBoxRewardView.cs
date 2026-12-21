@@ -2,7 +2,7 @@
 
 internal sealed class LootBoxRewardView : PGBehaviour
 {
-	private 专丗三丛丗不丟且专 丗丛丕与一丐东下丏; //Field offset: 0x50
+	private 丙业上丌下丐丌下三 上丙丆丛丌不上上丄; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView itemView; //Field offset: 0x58
 	[SerializeField]
@@ -26,17 +26,17 @@ internal sealed class LootBoxRewardView : PGBehaviour
 	[SerializeField]
 	private List<UIWidget> widgetsForAlpha; //Field offset: 0xA0
 
-	internal 专丗三丛丗不丟且专 专丗三丛丗不丟且专
+	internal 丙业上丌下丐丌下三 丙业上丌下丐丌下三
 	{
 		internal get { } //Length: 5
 	}
 
 	public LootBoxRewardView() { }
 
-	internal 专丗三丛丗不丟且专 丈丄不丛丐丁丅丞七() { }
+	internal 丙业上丌下丐丌下三 丁丘丝不丞专丁丅丄() { }
 
-	private void 丌丗下丐世丄上七丂() { }
+	internal void 丘丅业丅不丑丟丗丟(丙业上丌下丐丌下三 丐与七丈业丛丌丟东) { }
 
-	internal void 世丅专与且万丌丗七(专丗三丛丗不丟且专 丌丅世丆丙丆丘三世) { }
+	private void 东丈世专丛专丒丑东() { }
 
 }

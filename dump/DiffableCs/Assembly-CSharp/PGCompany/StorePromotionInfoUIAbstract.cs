@@ -3,47 +3,23 @@ namespace PGCompany;
 internal abstract class StorePromotionInfoUIAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<丁万丟丒丒丕一丂丝, 丐丒上丅丆丌丛丟丒> 与丞不丙丂不东七业; //Field offset: 0x0
+	private static Action<丗丕一万三丘丏丄丕, 丌下且丁丏丑专下东> 丐丌丌丘丂上万业丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<StorePromotionInfoUIAbstract> 丂一丆东且下丒三丙; //Field offset: 0x8
+	private static Action<StorePromotionInfoUIAbstract> 丑丂丈丑三丙三一丗; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 万万丄丙下丘世丕丕; //Field offset: 0x50
+	private Action 丘丒丈上上与丂丅丘; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<StorePromotionInfoUIAbstract> 丞七丆丂下丁丟下丂; //Field offset: 0x58
-	internal bool 不不丛东七丈丕丑丛; //Field offset: 0x60
+	private Action<StorePromotionInfoUIAbstract> 下七丕业东丁丆丕专; //Field offset: 0x58
+	internal bool 丒丆丗东丆丄丅丝丝; //Field offset: 0x60
 	[CompilerGenerated]
-	private 丁万丟丒丒丕一丂丝 <丗东丘三下东东万丐>k__BackingField; //Field offset: 0x68
+	private 丗丕一万三丘丏丄丕 <丈丞专下丆丁且丘万>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private 丐丒上丅丆丌丛丟丒 <业丆丙东世专下丝丏>k__BackingField; //Field offset: 0x70
-	protected string 丗丕丟丟丑业丒不丙; //Field offset: 0x78
+	private 丌下且丁丏丑专下东 <丂三丟丘丕一丒丝下>k__BackingField; //Field offset: 0x70
+	protected string 丘不丕丟专丄七七丑; //Field offset: 0x78
 	[SerializeField]
 	internal List<GameObject> backButtonsList; //Field offset: 0x80
 
-	internal static event Action<StorePromotionInfoUIAbstract> 丂一丆东且下丒三丙
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal event Action 万万丄丙下丘世丕丕
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal static event Action<丁万丟丒丒丕一丂丝, 丐丒上丅丆丌丛丟丒> 与丞不丙丂不东七业
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	internal event Action<StorePromotionInfoUIAbstract> 丞七丆丂下丁丟下丂
+	internal event Action<StorePromotionInfoUIAbstract> 下七丕业东丁丆丕专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -51,7 +27,36 @@ internal abstract class StorePromotionInfoUIAbstract : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
+	internal static event Action<丗丕一万三丘丏丄丕, 丌下且丁丏丑专下东> 丐丌丌丘丂上万业丏
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
+	}
+
+	internal static event Action<StorePromotionInfoUIAbstract> 丑丂丈丑三丙三一丗
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
+	}
+
+	internal event Action 丘丒丈上上与丂丅丘
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal override bool 七不丁丏与丅三下业
+	{
+		internal get { } //Length: 3
+	}
+
+	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -59,23 +64,18 @@ internal abstract class StorePromotionInfoUIAbstract : PGBehaviour
 		 set { } //Length: 13
 	}
 
-	internal bool 万与丏丛丑丙万业丈
+	internal bool 丑业上上万专东丄专
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 4
 	}
 
-	internal 丐丒上丅丆丌丛丟丒 丌丁丄丑世业丝一丐
+	internal 丌下且丁丏丑专下东 业丅丄下与丞三丁丁
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
-	}
-
-	internal override bool 专丟不丏丗万丂丛丑
-	{
-		internal get { } //Length: 3
 	}
 
 	protected StorePromotionInfoUIAbstract() { }
@@ -88,58 +88,58 @@ internal abstract class StorePromotionInfoUIAbstract : PGBehaviour
 
 	public override void U_Purchase() { }
 
-	internal bool 丁丘丗业东专丝与万() { }
+	internal bool 丁丑不丌丗丁一业丅() { }
 
 	[CompilerGenerated]
-	internal static void 丁东丏丝丕一丆丐丟(Action<丁万丟丒丒丕一丂丝, 丐丒上丅丆丌丛丟丒> 丞丟丙丅下万丒丙七) { }
+	internal 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }
 
 	[CompilerGenerated]
-	internal void 丂一丄业丁丆世丄丟(Action<StorePromotionInfoUIAbstract> 丞丟丙丅下万丒丙七) { }
+	internal static void 七丝丈丌丕丕丙丗丕(Action<丗丕一万三丘丏丄丕, 丌下且丁丏丑专下东> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丂丗与一丟与与不丛(丐丒上丅丆丌丛丟丒 丞丟丙丅下万丒丙七) { }
-
-	internal void 七丆与一丗且一丐丒(bool 丂东丛丂上业一丘丛) { }
-
-	internal void 七与上丕不万丕世丅(bool 丞丟丙丅下万丒丙七) { }
+	 void 丄且丙丞丘丁丟不丝(丗丕一万三丘丏丄丕 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丄丂丒丁专不且不丈(Action<StorePromotionInfoUIAbstract> 丞丟丙丅下万丒丙七) { }
+	internal static void 万丕东丌不且丙不东(Action<丗丕一万三丘丏丄丕, 丌下且丁丏丑专下东> 丒丂丐丘丂三丅丐丕) { }
 
-	internal override void 丅三丏丂且丘丒丁丘() { }
-
-	[CompilerGenerated]
-	internal 丐丒上丅丆丌丛丟丒 丈丝丝丁丑丅上丒丆() { }
-
-	internal void 丈丞丗丐专丘专丕专(string 丕上丐丁下丘丛东丏) { }
+	internal void 丈丝丛丒丆专世丙丟(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
+	internal static void 丈丞丅丛丄丗丌丙丁(Action<StorePromotionInfoUIAbstract> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丏三一丆丁丛丙业丕(Action<StorePromotionInfoUIAbstract> 丞丟丙丅下万丒丙七) { }
-
-	internal override bool 丏丌丝丞专丞世丄业() { }
-
-	protected abstract void 丒丁万丄与丕一专丆() { }
+	internal void 不业三丐丙一丏三万(Action<StorePromotionInfoUIAbstract> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 且不且丟丞下丗丑七(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丏下丐世世丄丅丙丝(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丒丑丟丞不丟丂丆丘(bool 丙丆万一丁且丕丆丌) { }
+
+	protected abstract void 丒丝专下专丐丛丛专() { }
+
+	internal void 专丞丑一与不世丞东() { }
 
 	[CompilerGenerated]
-	 void 丕丐丏上东丒且丌丄(丁万丟丒丒丕一丂丝 丞丟丙丅下万丒丙七) { }
+	internal 丌下且丁丏丑专下东 丗丄上丆丟且丐丐丞() { }
+
+	internal void 且丘丅万丑丁丌东丕(string 丏丞丞专三丗丑丈丌) { }
+
+	internal override bool 丕世丏丂丞丑丅丐上() { }
+
+	internal override void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丆丟丁一丁丘上七丑 = 0) { }
 
 	[CompilerGenerated]
-	internal static void 丕丐丐丅不丂与丞丁(Action<丁万丟丒丒丕一丂丝, 丐丒上丅丆丌丛丟丒> 丞丟丙丅下万丒丙七) { }
+	internal void 丘业丒专万丛丟丆丒(Action<StorePromotionInfoUIAbstract> 丒丂丐丘丂三丅丐丕) { }
+
+	internal override void 业与丙万丝上东世丌() { }
 
 	[CompilerGenerated]
-	internal void 世丂丒与丛丘万丒丌(Action 丞丟丙丅下万丒丙七) { }
-
-	internal override void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, object 上丗丝万七丅丏万且 = null, 丐丒上丅丆丌丛丟丒 丌专丏三万丄下万东 = 0) { }
+	internal static void 丝世丗上丗丑丝万专(Action<StorePromotionInfoUIAbstract> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 业丙丆丌丟丏丘丈丕(Action<StorePromotionInfoUIAbstract> 丞丟丙丅下万丒丙七) { }
+	private void 丟丘业一丕丆丐专丝(丌下且丁丏丑专下东 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 东丕万东专丁丟下丅() { }
+	[CompilerGenerated]
+	internal void 丟丟东一三丕丏丒丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

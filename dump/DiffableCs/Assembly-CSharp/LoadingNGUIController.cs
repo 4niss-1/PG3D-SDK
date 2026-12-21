@@ -12,24 +12,24 @@ public sealed class LoadingNGUIController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丑世丒丝上丏丝丞丁(LoadingTipsView ltv) { }
+		internal void 七不不丒丄丒与丂专(LoadingTipsView ltv) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丆丑丅世丞七一丒
+	private sealed class 丏丘世一东丄且丌丟
 	{
 		public LoadingNGUIController <>4__this; //Field offset: 0x10
-		public 世不上丒丈丅三丄丛 mapEvent; //Field offset: 0x18
-		public 不丝丗丞专丛丒丄丈 tag; //Field offset: 0x20
+		public 一且下丅丙丂一丒丕 mapEvent; //Field offset: 0x18
+		public 丕一丙三丝丂丙且专 tag; //Field offset: 0x20
 
-		public 与丆丑丅世丞七一丒() { }
+		public 丏丘世一东丄且丌丟() { }
 
-		internal void 丅世丆业丑丕丄丞万(LoadingTipsView ltv) { }
+		internal void 丗上丐上丒丗一丞七(LoadingTipsView ltv) { }
 
 	}
 
-	internal enum 且丝丙丁万且专且专 : int
+	internal enum 东丈丕业东世业世七 : int
 	{
 		none = 0,
 		simpleTips = 1,
@@ -39,13 +39,13 @@ public sealed class LoadingNGUIController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丆丏丞丟丗七下丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丗世丏且丈丌世丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LoadingNGUIController <>4__this; //Field offset: 0x20
 		public Action<LoadingTipsView> show; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <load>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <load>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -60,7 +60,7 @@ public sealed class LoadingNGUIController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丆丏丞丟丗七下丗(int <>1__state) { }
+		public 丞丗世丏且丈丌世丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,12 +78,12 @@ public sealed class LoadingNGUIController : MonoBehaviour
 
 	}
 
-	private static bool 业丁丛丙丂丁不且丄; //Field offset: 0x0
-	private const string 上丕丑一且世一丟下; //Field offset: 0x0
-	private static readonly string 三专与业丙丝丟上且; //Field offset: 0x8
-	private static bool 丏与东丂下丄丒东东; //Field offset: 0x10
-	internal static bool 世丈世丗丐丝丒丅且; //Field offset: 0x11
-	private string 丕与丆一丈下上七丘; //Field offset: 0x20
+	private static bool 丁业丈丟下且与与丗; //Field offset: 0x0
+	private const string 且且万世丞与上丝与; //Field offset: 0x0
+	private static readonly string 七丘东丙东一丛专丆; //Field offset: 0x8
+	private static bool 丗万上丟丛万三丒丕; //Field offset: 0x10
+	internal static bool 丏丌不丑万业且丟三; //Field offset: 0x11
+	private string 丄丄丌丌丆与丟丆下; //Field offset: 0x20
 	public UITexture loadingNGUITexture; //Field offset: 0x28
 	public UITexture quitNGUITexture; //Field offset: 0x30
 	public UILabel[] levelNameLabels; //Field offset: 0x38
@@ -92,33 +92,33 @@ public sealed class LoadingNGUIController : MonoBehaviour
 	public Transform gunsPoint; //Field offset: 0x50
 	public Transform UIRoot; //Field offset: 0x58
 
-	public bool 七丝丕丂丅丁专一世
-	{
-		 get { } //Length: 137
-		 set { } //Length: 153
-	}
-
-	public float 不丘不丛东且业丌丐
-	{
-		 get { } //Length: 141
-		 set { } //Length: 145
-	}
-
-	public string 丑丅丄丅丐丒丄且丘
-	{
-		 set { } //Length: 13
-	}
-
-	internal static bool 专丝下丐上东丁业丐
+	internal static bool 丄专业丝丂丘专不世
 	{
 		internal get { } //Length: 126
 		internal set { } //Length: 83
 	}
 
-	internal static bool 丙丟丘丗丕七丌丕丁
+	public bool 万丁丕丈丏一不业丝
+	{
+		 get { } //Length: 137
+		 set { } //Length: 153
+	}
+
+	internal static bool 专丞丗与万丈丒丒丗
 	{
 		internal get { } //Length: 79
 		internal set { } //Length: 84
+	}
+
+	public string 业七丌专丆与丕丞且
+	{
+		 set { } //Length: 13
+	}
+
+	public float 东万丌丌下丐东丆上
+	{
+		 get { } //Length: 141
+		 set { } //Length: 145
 	}
 
 	private static LoadingNGUIController() { }
@@ -135,39 +135,39 @@ public sealed class LoadingNGUIController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_IsShowingTip(bool 丞丟丙丅下万丒丙七) { }
+	public void set_IsShowingTip(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_SceneToLoad(string 丞丟丙丅下万丒丙七) { }
+	public void set_SceneToLoad(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_ShowingTime(float 丞丟丙丅下万丒丙七) { }
+	public void set_ShowingTime(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetEnabledGunsScroll(bool 东七七丙世不丙丑丗) { }
+	public void SetEnabledGunsScroll(bool 丂丟丞丑与丁丘丟一) { }
 
-	public void SetEnabledMapName(bool 东七七丙世不丙丑丗) { }
+	public void SetEnabledMapName(bool 丂丟丞丑与丁丘丟一) { }
 
-	public void SetLoadingTexture(Texture 丈丐丑业丘东丆不丒) { }
+	public void SetLoadingTexture(Texture 三不世丛丟丄丘专丙) { }
 
-	public void SetQuitTexture(Texture 丈丐丑业丘东丆不丒) { }
+	public void SetQuitTexture(Texture 三不世丛丟丄丘专丙) { }
 
-	internal static bool 七丄丐丏不上丈丞七() { }
+	internal static void 丂丒三上上丕丁丕丄(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal static void 三七丏专丑丕丏业丁(bool 丞丟丙丅下万丒丙七) { }
+	private void 七丌且丁丑世专不丐(LoadingTipsView 丑且业丁丁下与业七, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞, 丕一丙三丝丂丙且专 丘丝丛丌丌七丏东丗) { }
 
-	private LoadingTipsView 三上丙上三丙丞万丑(GameObject 丄业丑业丂丕下丈与) { }
+	internal void 丄丁一丒一丅业丝丒(bool 上丆三丂世丒丂三丗 = false, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null) { }
 
-	[IteratorStateMachine(typeof(丟丆丏丞丟丗七下丗))]
-	private IEnumerator 与丄丄丙丒一丆万丛(Action<LoadingTipsView> 专丙丏丒不三三三与) { }
+	internal static bool 下世丗万不下丄丞丂() { }
 
-	internal static bool 与且下丐东丂丛丈丞() { }
+	internal static bool 丌万丒一七东丂与专() { }
 
-	internal static void 丐万世七丒丅丆丙不(bool 丞丟丙丅下万丒丙七) { }
+	private LoadingTipsView 丏东七丟丝一丞丅丛(GameObject 丆丅丐丌丄世丁丟且) { }
 
-	private void 丒丕丏上丛丈三与七(Action<LoadingTipsView> 专丙丏丒不三三三与) { }
+	internal static void 丕丏与七丟丒丙丂丝(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 世丅三东丆东世丆丒(LoadingTipsView 一七丛丕丄丁不世且, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七, 不丝丗丞专丛丒丄丈 世丑丞丄一与丞业专) { }
+	[IteratorStateMachine(typeof(丞丗世丏且丈丌世丘))]
+	private IEnumerator 丝丞丘丅世专丐丌一(Action<LoadingTipsView> 丟丕丝丏丏丞一世七) { }
 
-	internal static bool 丛丝不丄七三专丕七(Transform 下丑丆丘专丙丌与丆) { }
+	private void 丞丆丗丐不上丝一三(Action<LoadingTipsView> 丟丕丝丏丏丞一世七) { }
 
-	internal void 丝丞丄下丝且丞丙丒(bool 丅与丝七且且丛不丅 = false, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null) { }
+	internal static bool 丞且丁丏丈与东丞上(Transform 丘与与丌丕一丙丂且) { }
 
 }

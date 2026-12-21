@@ -2,7 +2,7 @@
 
 internal abstract class WeaponDeathEffect : MonoBehaviour
 {
-	internal WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x20
+	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x20
 
 	protected WeaponDeathEffect() { }
 

@@ -3,7 +3,7 @@
 internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 {
 	[CompilerGenerated]
-	private sealed class 丅丄丐专丕丕丝丄丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛东丕七丗丝丂下东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 		}
 
 		[DebuggerHidden]
-		public 丅丄丐专丕丕丝丄丄(int <>1__state) { }
+		public 丛东丕七丗丝丂下东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -62,15 +62,15 @@ internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 	private GameObject characterHolder; //Field offset: 0xA8
 	[SerializeField]
 	private StoreCharacterHelper character; //Field offset: 0xB0
-	private int 万丙丄丐丞丛丕丈一; //Field offset: 0xB8
-	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0xC0
-	private bool 世专丈丝下业丄丒丗; //Field offset: 0xC8
-	private bool 三丐丒下下丈丆业上; //Field offset: 0xC9
+	private int 上丄丘世丘丈丁丌丞; //Field offset: 0xB8
+	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0xC0
+	private bool 三丝三丑丗丅世丅七; //Field offset: 0xC8
+	private bool 丁丗丐丛三专业上上; //Field offset: 0xC9
 	[SerializeField]
 	private float delay; //Field offset: 0xCC
-	private Coroutine 三丄丅丈不与丈丄丌; //Field offset: 0xD0
+	private Coroutine 丈丙业一丝且丟七丅; //Field offset: 0xD0
 
-	internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且
+	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
 	{
 		internal get { } //Length: 8
 	}
@@ -93,23 +93,23 @@ internal sealed class PixelPassSeasonEndBuyLevel : SimpleBunner
 
 	public void U_OnReleasRemoveLevel() { }
 
-	private void 一丕丁丄万丄丞业丒() { }
+	private void 丁世丙丛丏丄专丛丂() { }
 
-	private void 七七三不与专万万且() { }
+	private void 丄且东丘专三东丐丟() { }
 
-	private void 万丗丆丝丌万丌七上() { }
+	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
 
-	[IteratorStateMachine(typeof(丅丄丐专丕丕丝丄丄))]
-	private IEnumerator 丈丝丆万丄丄丝业一() { }
+	private void 与丒丐三下丂丕丗世() { }
 
-	internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	private void 与丞且丌上丁丆丗丟() { }
+	private void 专业丌七丙丈丂七丘() { }
 
-	private void 丑丞丌丕万下三丆丐() { }
+	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丙不下丌不丁丗丂丄() { }
 
-	internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
+	[IteratorStateMachine(typeof(丛东丕七丗丝丂下东))]
+	private IEnumerator 业丆丛丟世丙丅丕丌() { }
 
 }

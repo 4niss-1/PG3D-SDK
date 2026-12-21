@@ -6,8 +6,8 @@ internal sealed class TemplateEventBuyBoosterView : TemplateEventViewComonentBas
 	private SimpleBunner simpleBanner; //Field offset: 0x70
 	[SerializeField]
 	private List<TemplateEventBoosterOfferView> allOfferViewList; //Field offset: 0x78
-	private List<TemplateEventBoosterOfferView> 丙不不七丄世业丐三; //Field offset: 0x80
-	private List<丏丕丏丏丗丐世丅业> 丘丕七专万丏且不丌; //Field offset: 0x88
+	private List<TemplateEventBoosterOfferView> 丞丝丆丛丁丞丒丂上; //Field offset: 0x80
+	private List<七丕丈业丂丑上三不> 丟丞丝一一三丘丙业; //Field offset: 0x88
 
 	public TemplateEventBuyBoosterView() { }
 
@@ -21,10 +21,10 @@ internal sealed class TemplateEventBuyBoosterView : TemplateEventViewComonentBas
 
 	public void U_ShowBuyBoosterBanner() { }
 
-	private void 一丏东业丟与上世且() { }
+	private void 七丟七东丛世东业世() { }
 
-	private void 丂东丗丟丅丐丑七丟(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 且专世世丐丒业丄丐(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
 }

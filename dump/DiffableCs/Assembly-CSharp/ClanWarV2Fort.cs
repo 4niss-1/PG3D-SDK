@@ -18,17 +18,17 @@ internal sealed class ClanWarV2Fort : PGBehaviour
 	private List<Transform> territories; //Field offset: 0x80
 	[SerializeField]
 	private int hexCount_DEBUG; //Field offset: 0x88
-	private 不专丛丑上不丞上东 丐上丗丞丏丙丗且东; //Field offset: 0x90
-	private GameObject 东丕丙丆与上丈丄丈; //Field offset: 0x98
-	private int 上丌丈丝丙不丕丗丑; //Field offset: 0xA0
-	private int 业丁专不七丂世丈丞; //Field offset: 0xA4
+	private 丟丅下世丗丏丛丅与 上业七与下丒与丆丘; //Field offset: 0x90
+	private GameObject 上丈且丟丁丟丘丁丏; //Field offset: 0x98
+	private int 丘丆丂丑丆丟丛丒丘; //Field offset: 0xA0
+	private int 丘一一业专一专业世; //Field offset: 0xA4
 
-	internal bool 万丂业七一丑与丛丞
+	internal bool 丄丅且丐丞丄业业且
 	{
 		internal get { } //Length: 136
 	}
 
-	internal 不专丛丑上不丞上东 不专丛丑上不丞上东
+	internal 丟丅下世丗丏丛丅与 丟丅下世丗丏丛丅与
 	{
 		internal get { } //Length: 8
 	}
@@ -37,18 +37,18 @@ internal sealed class ClanWarV2Fort : PGBehaviour
 
 	private void Update() { }
 
-	internal Transform 七丒专丑丆丐丒且且(int 东三丑丗丟丟丑丘与) { }
+	private void 七与丟丁一三不丕不(float 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丆七丗丕不丘丗下丝() { }
+	internal bool 丆丂三丝丑丟丌万丌() { }
 
-	internal 不专丛丑上不丞上东 三三丆丂丅丁丂丒世() { }
+	private void 丈丌上丑七万七丛上() { }
 
-	private void 丏丂丑丌丆丝丐丑一(float 丞丟丙丅下万丒丙七) { }
+	internal Transform 不七七丞上丆东丆下(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal 丟丅下世丗丏丛丅与 丏一且丘丟上丑丘丄() { }
 
-	internal void 世丅专与且万丌丗七(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal bool 丝丟丌丗三一下且且() { }
+	internal void 丘丅业丅不丑丟丗丟(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
 
 }

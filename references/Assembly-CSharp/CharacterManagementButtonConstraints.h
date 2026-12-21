@@ -17,10 +17,10 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"CharacterManagementButtonConstraints"sv, "method"sv, "CharacterManagementButtonConstraints"sv, "public CharacterManagementButtonConstraints() { }"sv, ""sv, 16, -1},
     {"CharacterManagementButtonConstraints"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"CharacterManagementButtonConstraints"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"CharacterManagementButtonConstraints"sv, "method"sv, "丆丌不丗丙丆且且业"sv, "private void 丆丌不丗丙丆且且业(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 22, -1},
-    {"CharacterManagementButtonConstraints"sv, "method"sv, "丆东丛七一丞丟一丝"sv, "private void 丆东丛七一丞丟一丝() { }"sv, ""sv, 24, -1},
-    {"CharacterManagementButtonConstraints"sv, "method"sv, "丈与丆丝不东丙丆丘"sv, "private void 丈与丆丝不东丙丆丘() { }"sv, ""sv, 26, -1},
-    {"CharacterManagementButtonConstraints"sv, "method"sv, "三丙丛丘丑且业一丈"sv, "private void 三丙丛丘丑且业一丈() { }"sv, ""sv, 28, -1},
-    {"CharacterManagementButtonConstraints"sv, "method"sv, "丕丘丐丁丆万丏丁世"sv, "private void 丕丘丐丁丆万丏丁世(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 30, -1},
+    {"CharacterManagementButtonConstraints"sv, "method"sv, "一丐上丟丘万丕与不"sv, "private void 一丐上丟丘万丕与不() { }"sv, ""sv, 22, -1},
+    {"CharacterManagementButtonConstraints"sv, "method"sv, "丑丛三业丒与与七专"sv, "private void 丑丛三业丒与与七专(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 24, -1},
+    {"CharacterManagementButtonConstraints"sv, "method"sv, "丗一万丒丈丂丄三丛"sv, "private void 丗一万丒丈丂丄三丛() { }"sv, ""sv, 26, -1},
+    {"CharacterManagementButtonConstraints"sv, "method"sv, "丛上一上丕丗三丈业"sv, "private void 丛上一上丕丗三丈业() { }"sv, ""sv, 28, -1},
+    {"CharacterManagementButtonConstraints"sv, "method"sv, "丞丄且丌丌与丟丑丏"sv, "private void 丞丄且丌丌与丟丑丏(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 30, -1},
 }};
 }

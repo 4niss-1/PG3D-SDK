@@ -2,12 +2,12 @@
 
 public class WeaponMySkinApplyer : MonoBehaviour
 {
-	private string 丂丅七世丕丁丝丑丗; //Field offset: 0x20
-	private WeaponSkinChanger 丗专一七丂丒与丈上; //Field offset: 0x28
+	private string 丛丁丈一世丟丕丆丗; //Field offset: 0x20
+	private WeaponSkinChanger 丗专丙且丝丌丂丟丛; //Field offset: 0x28
 
 	public WeaponMySkinApplyer() { }
 
-	public static WeaponMySkinApplyer Create(string 丂丅七世丕丁丝丑丗, WeaponSkinChanger 丗专一七丂丒与丈上) { }
+	public static WeaponMySkinApplyer Create(string 丛丁丈一世丟丕丆丗, WeaponSkinChanger 丗专丙且丝丌丂丟丛) { }
 
 	private void OnDisable() { }
 
@@ -15,8 +15,8 @@ public class WeaponMySkinApplyer : MonoBehaviour
 
 	public void UpdateCurrentSkin() { }
 
-	private void 万业东丑七世丌专上(string 丂丅七世丕丁丝丑丗, 七丌丆一丒上一丏丕 世业丞丌丝丈丆丂丕) { }
+	private void 丂不丑丈不三丙万丁(string 丛丁丈一世丟丕丆丗) { }
 
-	private void 三丑丏丐丑丗丑丏丒(string 丂丅七世丕丁丝丑丗) { }
+	private void 丗丑专丟丐丟专上丞(string 丛丁丈一世丟丕丆丗, 七丌万不七丕丌且丈 丗丙与丟丑丙丈丏下) { }
 
 }

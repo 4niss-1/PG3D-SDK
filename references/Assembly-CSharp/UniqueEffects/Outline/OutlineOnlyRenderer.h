@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UniqueEffects/Outline/OutlineOnlyRenderer.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"UniqueEffects.Outline"sv, "class"sv, "OutlineOnlyRenderer"sv, "public sealed class OutlineOnlyRenderer : MonoBehaviour"sv, "[AddComponentMenu(\"UniqueEffects/Outline/Outline Only Renderer\")] [DisallowMultipleComponent]"sv, 5, -1},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丛与丛且丅丘三丌七"sv, "private static readonly HashSet<Renderer> 丛与丛且丅丘三丌七; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丒丑丆丗丙丟丁上丂"sv, "private Renderer 丒丑丆丗丙丟丁上丂; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "世丒与丝丂丗丅丗丘"sv, "private bool 世丒与丝丂丗丅丗丘; //Field offset: 0x28"sv, ""sv, 9, 40},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "不与三丞与世丑丝丒"sv, "private ShadowCastingMode 不与三丞与世丑丝丒; //Field offset: 0x2C"sv, ""sv, 10, 44},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丞丘丞丏且丐丂丏业"sv, "private bool 丞丘丞丏且丐丂丏业; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "一业三丅三丆下万且"sv, "private static readonly HashSet<Renderer> 一业三丅三丆下万且; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丗丒且三丆丕丟三与"sv, "private Renderer 丗丒且三丆丕丟三与; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丞上丁丘丈丒丘丞丅"sv, "private bool 丞上丁丘丈丒丘丞丅; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丝丑上丒丟丁丑专不"sv, "private ShadowCastingMode 丝丑上丒丟丁丑专不; //Field offset: 0x2C"sv, ""sv, 10, 44},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "field"sv, "丐丒丐上丛丙丂且丅"sv, "private bool 丐丒丐上丛丙丂且丅; //Field offset: 0x30"sv, ""sv, 11, 48},
     {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "OutlineOnlyRenderer"sv, "private static OutlineOnlyRenderer() { }"sv, ""sv, 13, -1},
     {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "OutlineOnlyRenderer"sv, "public OutlineOnlyRenderer() { }"sv, ""sv, 15, -1},
-    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "IsOutlineOnly"sv, "public static bool IsOutlineOnly(Renderer 丌业丕丐三丒丙丕丕) { }"sv, ""sv, 17, -1},
+    {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "IsOutlineOnly"sv, "public static bool IsOutlineOnly(Renderer 丕一不万丞三丗丛业) { }"sv, ""sv, 17, -1},
     {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"UniqueEffects.Outline.OutlineOnlyRenderer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
 }};

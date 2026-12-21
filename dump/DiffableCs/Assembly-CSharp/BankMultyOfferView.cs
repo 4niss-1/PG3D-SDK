@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal class BankMultyOfferView : MonoBehaviour, 丕世丆丐万丆三业丒<ICollection<OfferItem>>, 丅上丗丝且丄万丑丘
+internal class BankMultyOfferView : MonoBehaviour, 丟丛一丙丁上丗丛丕<ICollection<OfferItem>>, 上丞丘下下且且一丈
 {
 	[SerializeField]
 	private UIBasicSprite _mainTexture; //Field offset: 0x20
@@ -13,11 +13,11 @@ internal class BankMultyOfferView : MonoBehaviour, 丕世丆丐万丆三业丒<I
 	[SerializeField]
 	private UITable _table; //Field offset: 0x40
 	[CompilerGenerated]
-	private ICollection<OfferItem> <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x48
+	private ICollection<OfferItem> <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action<丈世丌丄专丐万丌丏> 丅三七丏上丂不与丙; //Field offset: 0x50
+	private Action<东丟东丝丁丙不丛丛> 上三世与丐丕丗丗万; //Field offset: 0x50
 
-	public override event Action<丈世丌丄专丐万丌丏> 丅三七丏上丂不与丙
+	public override event Action<东丟东丝丁丙不丛丛> 上三世与丐丕丗丗万
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -25,7 +25,7 @@ internal class BankMultyOfferView : MonoBehaviour, 丕世丆丐万丆三业丒<I
 		 remove { } //Length: 172
 	}
 
-	public private override ICollection<OfferItem> 东三丕东丟万世专丆
+	public private override ICollection<OfferItem> 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -36,19 +36,19 @@ internal class BankMultyOfferView : MonoBehaviour, 丕世丆丐万丆三业丒<I
 	public BankMultyOfferView() { }
 
 	[CompilerGenerated]
-	public override void add_OnVisibilityChanged(Action<丈世丌丄专丐万丌丏> 丞丟丙丅下万丒丙七) { }
+	public override void add_OnVisibilityChanged(Action<东丟东丝丁丙不丛丛> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
 	public override ICollection<OfferItem> get_Context() { }
 
 	[CompilerGenerated]
-	public override void remove_OnVisibilityChanged(Action<丈世丌丄专丐万丌丏> 丞丟丙丅下万丒丙七) { }
+	public override void remove_OnVisibilityChanged(Action<东丟东丝丁丙不丛丛> 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(ICollection<OfferItem> 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(ICollection<OfferItem> 丅且下丛一丏世丗不) { }
+
+	private void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(ICollection<OfferItem> 丞丟丙丅下万丒丙七) { }
-
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丝丛万一一专丛丐一(ICollection<OfferItem> 丒丂丐丘丂三丅丐丕) { }
 
 }

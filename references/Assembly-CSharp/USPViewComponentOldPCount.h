@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"USPViewComponentOldPCount"sv, "field"sv, "body"sv, "private GameObject body; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"USPViewComponentOldPCount"sv, "field"sv, "textLabel"sv, "private UILabel textLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"USPViewComponentOldPCount"sv, "method"sv, "USPViewComponentOldPCount"sv, "public USPViewComponentOldPCount() { }"sv, ""sv, 10, -1},
-    {"USPViewComponentOldPCount"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 12, -1},
+    {"USPViewComponentOldPCount"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 12, -1},
 }};
 }

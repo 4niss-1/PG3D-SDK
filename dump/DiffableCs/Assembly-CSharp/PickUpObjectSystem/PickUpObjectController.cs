@@ -1,44 +1,44 @@
 namespace PickUpObjectSystem;
 
-internal sealed class PickUpObjectController : PGBehaviour, 丌三业丗丞与丕下丅
+internal sealed class PickUpObjectController : PGBehaviour, 丂丘东丈三丏专丈专
 {
-	internal static PickUpObjectController 上业三三专丝世业世; //Field offset: 0x0
-	private List<PickUpObject> 丆丈丞下丕业丁丘万; //Field offset: 0x50
+	internal static PickUpObjectController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	private List<PickUpObject> 丐丕丛丁三丘业丗丆; //Field offset: 0x50
 	[SerializeField]
 	private PhotonView _photonView; //Field offset: 0x58
-	private int 丘丁上东丅丙下世丌; //Field offset: 0x60
-	private bool 丑与丝丗万上丝东且; //Field offset: 0x64
+	private int 七丙东东丒丝丌丙三; //Field offset: 0x60
+	private bool 三世一丐丂丕东一上; //Field offset: 0x64
 
 	public PickUpObjectController() { }
 
-	public void AddPickUpObject(丘丟下专丞丁上一与 丁丗丞与丂丝丘世丙, Object[] 丐丂丑丁且上一三丟) { }
+	public void AddPickUpObject(丂下丕七丌上丕丅不 丅丝三丆一且丟且业, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	public PickUpObject AddPickUpObjectRPC(丘丟下专丞丁上一与 丁丗丞与丂丝丘世丙, int 东三丑丗丟丟丑丘与, string 三丄丛丛丌丂三丂丏, Vector3 上丁丄东专丅丂丏下, int 丗丟世下不不丂丄丁, int 且丏东丄丕丁丅丝下 = -1, int 且丁丁丈丁专与丆丑 = -1) { }
+	public PickUpObject AddPickUpObjectRPC(丂下丕七丌上丕丅不 丅丝三丆一且丟且业, int 丄三东丂丘丅丅丄一, string 丅丐丝与一丌丛丑丒, Vector3 七万丁丞丒丒丘丛万, int 世丟下丝万丆丂且与, int 丝丌丅丐与丈丑丁不 = -1, int 丌丂与丟丅上丞七不 = -1) { }
 
 	private void Awake() { }
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	public void RemoveObject(PickUpObject 丁丗丞与丂丝丘世丙) { }
+	public void RemoveObject(PickUpObject 丅丝三丆一且丟且业) { }
 
-	private void 万丁丅东一三丗丏下(int 东三丑丗丟丟丑丘与, int 丂丌万丞下一且丁丁) { }
+	private void 七丕世上丒丌丄不丘() { }
 
-	internal void 三丗不世丌上丄世丕(PickUpObject 丟丗丑业丂业业一丌) { }
+	private void 三丗丏三丅丛丝丙东(bool 丄且东专丅丛丐一丏) { }
 
-	private void 丌丁三东丆东七丑丟(int 丗丗丄丘丒丑与下丝, Object[] 丐丂丑丁且上一三丟) { }
+	private void 上丆三一丛丘专丁三(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	private void 不丞且业丄不丘丕丙() { }
+	private void 丌丞丒丘世丄丅不上(丂下丕七丌上丕丅不 丅丝三丆一且丟且业, int 丑丛丆上三丝上丗丛, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void 丑丛丘丅丙丁万丘丒(bool 七丗不丑丈丘丞丅丄) { }
+	private void 丏丝丄丝丙七丂丝丙(int 丄三东丂丘丅丅丄一, int 丌丄丝万业世丅丛且) { }
 
-	internal void 丕丞丅且与丁丌丘丆() { }
+	internal void 丑七丑业丙东东不丛(PickUpObject 丐丆丕丂不丆丕且丏) { }
 
-	private void 东丙丌万且东丅丅丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void 专丂丐业丁三三不丛(int 丑丛丆上三丝上丗丛, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void 丝丗不丛丌丕专与丞(丘丟下专丞丁上一与 丁丗丞与丂丝丘世丙, int 丗丗丄丘丒丑与下丝, Object[] 丐丂丑丁且上一三丟) { }
+	internal void 丟一丟丕丆丏丟丂与() { }
 
 }

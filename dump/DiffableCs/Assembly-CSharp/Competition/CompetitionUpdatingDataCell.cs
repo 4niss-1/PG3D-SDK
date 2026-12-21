@@ -7,6 +7,6 @@ internal sealed class CompetitionUpdatingDataCell : PGBehaviour
 
 	public CompetitionUpdatingDataCell() { }
 
-	internal void 世丅专与且万丌丗七(int 下丁专七丏东不世世) { }
+	internal void 丘丅业丅不丑丟丗丟(int 丅东下七世丛丞万七) { }
 
 }

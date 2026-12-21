@@ -4,17 +4,17 @@
 [ExecuteInEditMode]
 public class NJGMap : NJGMapBase
 {
-	private static NJGMap 丕丘丅且丙一万丞东; //Field offset: 0x0
+	private static NJGMap 丘丒丌丒专万丒不七; //Field offset: 0x0
 	public UIAtlas atlas; //Field offset: 0x1A8
 	public UISpriteData defaultSprite; //Field offset: 0x1B0
 	public UICamera uiCam; //Field offset: 0x1B8
 
-	public virtual bool 丂丙业丑且丁三丘与
+	public virtual bool 一丞三且丞一丗三丅
 	{
 		 get { } //Length: 187
 	}
 
-	public static NJGMap 上业三三专丝世业世
+	public static NJGMap 三丄丌丛丏丅与丗丏
 	{
 		 get { } //Length: 391
 	}
@@ -25,11 +25,11 @@ public class NJGMap : NJGMapBase
 
 	public virtual bool get_isMouseOver() { }
 
-	public UISpriteData GetArrowSprite(int 丐丄丈业丆七丆不丕) { }
+	public UISpriteData GetArrowSprite(int 丟丆丆丐丝丙万丑且) { }
 
-	public UISpriteData GetSprite(int 丐丄丈业丆七丆不丕) { }
+	public UISpriteData GetSprite(int 丟丆丆丐丝丙万丑且) { }
 
-	public UISpriteData GetSpriteBorder(int 丐丄丈业丆七丆不丕) { }
+	public UISpriteData GetSpriteBorder(int 丟丆丆丐丝丙万丑且) { }
 
 	private void OnDestroy() { }
 

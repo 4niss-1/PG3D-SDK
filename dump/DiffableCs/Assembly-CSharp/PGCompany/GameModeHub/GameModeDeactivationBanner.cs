@@ -6,13 +6,13 @@ internal sealed class GameModeDeactivationBanner : BannerWindowWithBack
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<三丅丈业丁专丟丟丄, Boolean> <>9__2_0; //Field offset: 0x8
+		public static Func<下丝丙丒丕与丈三丘, Boolean> <>9__2_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丝丌丕丅丝与丁与(三丅丈业丁专丟丟丄 m) { }
+		internal bool 丆下丟上丐丄一丆丟(下丝丙丒丕与丈三丘 m) { }
 
 	}
 

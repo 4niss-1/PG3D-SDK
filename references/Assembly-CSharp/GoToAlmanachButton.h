@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GoToAlmanachButton.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "GoToAlmanachButton"sv, "public class GoToAlmanachButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GoToAlmanachButton"sv, "field"sv, "不丒下丕丑七丈丘下"sv, "private int 不丒下丕丑七丈丘下; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"GoToAlmanachButton"sv, "field"sv, "与丗丈丌丅世丅丙丆"sv, "internal 丄万丈世丄业丂丅与 与丗丈丌丅世丅丙丆; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"GoToAlmanachButton"sv, "field"sv, "丈且丏丙业不丕上七"sv, "internal CategoryNames 丈且丏丙业不丕上七; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"GoToAlmanachButton"sv, "field"sv, "丙丙丌丆丘业丛丟丐"sv, "internal FilterMaps 丙丙丌丆丘业丛丟丐; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"GoToAlmanachButton"sv, "field"sv, "丗丘丄丄丁丘业丟丂"sv, "private int 丗丘丄丄丁丘业丟丂; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"GoToAlmanachButton"sv, "field"sv, "不一不丝丟东丏一专"sv, "internal 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"GoToAlmanachButton"sv, "field"sv, "丟三丟东丕三丁东丕"sv, "internal CategoryNames 丟三丟东丕三丁东丕; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"GoToAlmanachButton"sv, "field"sv, "丁丂万世下丛丝业丛"sv, "internal FilterMaps 丁丂万世下丛丝业丛; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanachButton"sv, "public GoToAlmanachButton() { }"sv, ""sv, 10, -1},
     {"GoToAlmanachButton"sv, "method"sv, "GoToAlmanach"sv, "public void GoToAlmanach() { }"sv, ""sv, 12, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 14, -1},
-    {"GoToAlmanachButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, CategoryNames 丒丟丝一丛丂丄丝丘, FilterMaps 七三丑下丐丆丄丗丘) { }"sv, ""sv, 16, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 14, -1},
+    {"GoToAlmanachButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂, CategoryNames 东丙业七丂上丙丘丐, FilterMaps 丅且万丅丐下与丁丞) { }"sv, ""sv, 16, -1},
 }};
 }

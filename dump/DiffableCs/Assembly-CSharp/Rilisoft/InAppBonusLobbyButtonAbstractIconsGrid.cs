@@ -2,44 +2,44 @@ namespace Rilisoft;
 
 public abstract class InAppBonusLobbyButtonAbstractIconsGrid : MonoBehaviour
 {
-	private static Dictionary<String, Texture> 丗丅丝丝丟丕丆丛丞; //Field offset: 0x0
+	private static Dictionary<String, Texture> 丈专丅丈丞上三丄东; //Field offset: 0x0
 
 	private static InAppBonusLobbyButtonAbstractIconsGrid() { }
 
 	protected InAppBonusLobbyButtonAbstractIconsGrid() { }
 
-	public abstract void ShowBattlePassCurrencyIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowBattlePassCurrencyIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowCurrencyIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowCurrencyIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowEventCurrencyIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowEventCurrencyIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowGadgetsIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowGadgetsIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowLeprechauntIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowLeprechauntIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowLobbyIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowLobbyIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowMixIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowMixIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowOfferPackIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowOfferPackIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowPartsIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowPartsIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowPetIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowPetIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowRoyaleIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowRoyaleIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowTryGunIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowTryGunIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowVipIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowVipIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowWeaponIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowWeaponIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	public abstract void ShowWearIcons(BonusData 上丗丝万七丅丏万且) { }
+	public abstract void ShowWearIcons(BonusData 业丑丞世丝丟丞丂丕) { }
 
-	protected Texture 丙丐丂且丒丘丟上丛(string 丙不业世丁丝丒丟下) { }
+	protected Texture 且丒丞丐丒丘丒且东(string 七丛丁丏世丒丂下丑) { }
 
-	protected Texture 丛一不且丞七丛丌丛(string 丟丆丙丁丗上丄东丆) { }
+	protected Texture 丞且东丞丑丄东不一(string 与丐丒丒与专上丕东) { }
 
 }

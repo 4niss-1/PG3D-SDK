@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/KillsLabel.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "KillsLabel"sv, "internal sealed class KillsLabel : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
-    {"KillsLabel"sv, "field"sv, "丒丛上丌下丏业业丞"sv, "private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"KillsLabel"sv, "field"sv, "下丏三丘业丙丙且丑"sv, "private InGameGUI 下丏三丘业丙丙且丑; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"KillsLabel"sv, "field"sv, "丗万丒丞丁下丑丆丆"sv, "private KeyValuePair<Int32, String> 丗万丒丞丁下丑丆丆; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"KillsLabel"sv, "field"sv, "东一七丑上丕丗不丝"sv, "private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"KillsLabel"sv, "field"sv, "丘丆丘丈与丅丏丌专"sv, "private InGameGUI 丘丆丘丈与丅丏丌专; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"KillsLabel"sv, "field"sv, "丞三丛丙丁一上专上"sv, "private KeyValuePair<Int32, String> 丞三丛丙丁一上专上; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"KillsLabel"sv, "method"sv, "KillsLabel"sv, "public KillsLabel() { }"sv, ""sv, 10, -1},
     {"KillsLabel"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"KillsLabel"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"KillsLabel"sv, "method"sv, "上丐丞丘世丆世丅下"sv, "private string 上丐丞丘世丆世丅下(int 丑不丟丘丑专丂世丕) { }"sv, ""sv, 16, -1},
+    {"KillsLabel"sv, "method"sv, "丛且丅丏丁丕丁丈丂"sv, "private string 丛且丅丏丁丕丁丈丂(int 丂丏丆业丏丘丄一专) { }"sv, ""sv, 16, -1},
 }};
 }

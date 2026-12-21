@@ -9,6 +9,6 @@ public class UISoundVolume : MonoBehaviour
 
 	private void Awake() { }
 
-	private void 一丒三七丕丗世丟丑() { }
+	private void 丏专东丒丟东世丈丒() { }
 
 }

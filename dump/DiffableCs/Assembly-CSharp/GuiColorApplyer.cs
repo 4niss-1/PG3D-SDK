@@ -5,20 +5,20 @@ public class GuiColorApplyer : GuiApplyer
 	[HideInInspector]
 	[SerializeField]
 	private UIWidget ressiver; //Field offset: 0x30
-	private Color 不丏一世七一丂丐丁; //Field offset: 0x38
-	private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x48
-	private Nullable<Color> 丄与一丂世丑世七丈; //Field offset: 0x4C
+	private Color 业丈一丛丏丏丞丐丂; //Field offset: 0x38
+	private bool 东三丕丁万且丝丙与; //Field offset: 0x48
+	private Nullable<Color> 丑丗丕七且与丒丄丘; //Field offset: 0x4C
 
 	public GuiColorApplyer() { }
 
-	protected virtual void 丁一丟丁不丙丙七丗() { }
+	internal virtual bool 丆丗丛上丝丆丞下丅() { }
 
-	internal Color 与与世丘丙万丟丄一() { }
+	internal void 三丘一与丞丅丕丄丄(Color 丌丆丗丙专丄东与丕) { }
 
-	internal void 且不不丙专上丆丁丈(Color 丘东专丑七丗丌业世) { }
+	internal Color 与下丙丆与且与丆东() { }
 
-	internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }
+	protected virtual void 且七丗丄丆丆专丐丏() { }
 
-	internal virtual bool 世且不丕丟万世丐三() { }
+	internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }
 
 }

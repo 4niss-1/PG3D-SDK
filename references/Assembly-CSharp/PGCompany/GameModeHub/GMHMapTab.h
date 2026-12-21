@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHub/GMHMapTab.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHMapTab"sv, "internal sealed class GMHMapTab : GMHEntityTab"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "七一丑业下丞世东丄"sv, "internal 丒下一世丗丕与丅万 七一丑业下丞世东丄"sv, ""sv, 6, -1},
-    {"PGCompany.GameModeHub.GMHMapTab.七一丑业下丞世东丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丏丗丌丟三丐不丅世"sv, "internal GMHMapSelector 丏丗丌丟三丐不丅世"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHMapTab.丏丗丌丟三丐不丅世"sv, "accessor"sv, "get"sv, "internal get { } //Length: 68"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丕不丘万丅丒丁一一"sv, "internal GMHMapSelector 丕不丘万丅丒丁一一"sv, ""sv, 6, -1},
+    {"PGCompany.GameModeHub.GMHMapTab.丕不丘万丅丒丁一一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 68"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "property"sv, "丘一丅丈七丆丆上丒"sv, "internal 三丙丐万丁丅且丌丄 丘一丅丈七丆丆上丒"sv, ""sv, 11, -1},
+    {"PGCompany.GameModeHub.GMHMapTab.丘一丅丈七丆丆上丒"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 13, -1},
     {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "GMHMapTab"sv, "public GMHMapTab() { }"sv, ""sv, 16, -1},
     {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 18, -1},
     {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "ScrollToThis"sv, "public void ScrollToThis() { }"sv, ""sv, 20, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "丑下丌三丁丆丆丒丟"sv, "internal GMHMapSelector 丑下丌三丁丆丆丒丟() { }"sv, ""sv, 22, -1},
-    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "丙万且丆丞丟丑丗丝"sv, "internal 丒下一世丗丕与丅万 丙万且丆丞丟丑丗丝() { }"sv, ""sv, 24, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "一丂丟上世丏下东丗"sv, "internal 三丙丐万丁丅且丌丄 一丂丟上世丏下东丗() { }"sv, ""sv, 22, -1},
+    {"PGCompany.GameModeHub.GMHMapTab"sv, "method"sv, "专不丕丘与丄丘七七"sv, "internal GMHMapSelector 专不丕丘与丄丘七七() { }"sv, ""sv, 24, -1},
 }};
 }

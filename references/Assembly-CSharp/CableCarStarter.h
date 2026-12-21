@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CableCarStarter.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "CableCarStarter"sv, "public class CableCarStarter : PGBehaviour"sv, ""sv, 3, -1},
-    {"CableCarStarter"sv, "field"sv, "万丏丐丒七丁丙丈丕"sv, "private Vector3 万丏丐丒七丁丙丈丕; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"CableCarStarter"sv, "field"sv, "丅七丏丄上且一丄丞"sv, "private CableCar 丅七丏丄上且一丄丞; //Field offset: 0x60"sv, ""sv, 6, 96},
-    {"CableCarStarter"sv, "property"sv, "三业东丕丙一丛丂丙"sv, "internal Vector3 三业东丕丙一丛丂丙"sv, ""sv, 8, -1},
-    {"CableCarStarter.三业东丕丙一丛丂丙"sv, "accessor"sv, "get"sv, "internal get { } //Length: 365"sv, ""sv, 10, -1},
-    {"CableCarStarter"sv, "property"sv, "世东丌与丕丕三下万"sv, "internal Vector3 世东丌与丕丕三下万"sv, ""sv, 13, -1},
-    {"CableCarStarter.世东丌与丕丕三下万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 15, -1},
+    {"CableCarStarter"sv, "field"sv, "丅丑丌专丙专丞下丈"sv, "private Vector3 丅丑丌专丙专丞下丈; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"CableCarStarter"sv, "field"sv, "丏万丗丄一丅下上丝"sv, "private CableCar 丏万丗丄一丅下上丝; //Field offset: 0x60"sv, ""sv, 6, 96},
+    {"CableCarStarter"sv, "property"sv, "丒丘与丟丘上丛下且"sv, "internal Vector3 丒丘与丟丘上丛下且"sv, ""sv, 8, -1},
+    {"CableCarStarter.丒丘与丟丘上丛下且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 365"sv, ""sv, 10, -1},
+    {"CableCarStarter"sv, "property"sv, "世丄丈丄丅且专丅丗"sv, "internal Vector3 世丄丈丄丅且专丅丗"sv, ""sv, 13, -1},
+    {"CableCarStarter.世丄丈丄丅且专丅丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 117"sv, ""sv, 15, -1},
     {"CableCarStarter"sv, "method"sv, "CableCarStarter"sv, "public CableCarStarter() { }"sv, ""sv, 18, -1},
     {"CableCarStarter"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 20, -1},
-    {"CableCarStarter"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 22, -1},
+    {"CableCarStarter"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }"sv, ""sv, 22, -1},
     {"CableCarStarter"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 24, -1},
     {"CableCarStarter"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 26, -1},
-    {"CableCarStarter"sv, "method"sv, "丂丄三丞七丞丝丞丞"sv, "internal Vector3 丂丄三丞七丞丝丞丞() { }"sv, ""sv, 28, -1},
-    {"CableCarStarter"sv, "method"sv, "丑万万三丒三上丛万"sv, "internal Vector3 丑万万三丒三上丛万() { }"sv, ""sv, 30, -1},
+    {"CableCarStarter"sv, "method"sv, "下丄丈一世丒上丈丘"sv, "internal Vector3 下丄丈一世丒上丈丘() { }"sv, ""sv, 28, -1},
+    {"CableCarStarter"sv, "method"sv, "世丌专丂丟丟东丅丕"sv, "internal Vector3 世丌专丂丟丟东丅丕() { }"sv, ""sv, 30, -1},
 }};
 }

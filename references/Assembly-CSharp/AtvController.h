@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AtvController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "AtvController"sv, "internal class AtvController : VehicleController"sv, ""sv, 3, -1},
-    {"AtvController"sv, "property"sv, "下丗丙专世七丂且丗"sv, "internal virtual string 下丗丙专世七丂且丗"sv, ""sv, 6, -1},
-    {"AtvController.下丗丙专世七丂且丗"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 8, -1},
-    {"AtvController"sv, "property"sv, "下丞丂丒丂业上丒万"sv, "internal virtual 下丞丂丒丂业上丒万 下丞丂丒丂业上丒万"sv, ""sv, 11, -1},
-    {"AtvController.下丞丂丒丂业上丒万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 13, -1},
+    {"AtvController"sv, "property"sv, "丂不丌丐丙丙一丂专"sv, "internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专"sv, ""sv, 6, -1},
+    {"AtvController.丂不丌丐丙丙一丂专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 6"sv, ""sv, 8, -1},
+    {"AtvController"sv, "property"sv, "丞业丕丟三丂东丛丌"sv, "internal virtual string 丞业丕丟三丂东丛丌"sv, ""sv, 11, -1},
+    {"AtvController.丞业丕丟三丂东丛丌"sv, "accessor"sv, "get"sv, "internal get { } //Length: 44"sv, ""sv, 13, -1},
     {"AtvController"sv, "method"sv, "AtvController"sv, "public AtvController() { }"sv, ""sv, 16, -1},
-    {"AtvController"sv, "method"sv, "业业丛丒不业三丘丒"sv, "internal virtual string 业业丛丒不业三丘丒() { }"sv, ""sv, 18, -1},
-    {"AtvController"sv, "method"sv, "东七丒与七丑丁一业"sv, "internal virtual 下丞丂丒丂业上丒万 东七丒与七丑丁一业() { }"sv, ""sv, 20, -1},
+    {"AtvController"sv, "method"sv, "丌丁丆丝丑丆丂世丏"sv, "internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }"sv, ""sv, 18, -1},
+    {"AtvController"sv, "method"sv, "丕丛丗专丅万三下一"sv, "internal virtual string 丕丛丗专丅万三下一() { }"sv, ""sv, 20, -1},
 }};
 }

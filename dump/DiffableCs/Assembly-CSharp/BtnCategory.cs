@@ -6,24 +6,24 @@ public class BtnCategory : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<世不上丒丈丅三丄丛, Boolean> <>9__57_0; //Field offset: 0x8
-		public static Func<世不上丒丈丅三丄丛, Boolean> <>9__58_0; //Field offset: 0x10
-		public static Func<世不上丒丈丅三丄丛, Boolean> <>9__59_0; //Field offset: 0x18
+		public static Func<一且下丅丙丂一丒丕, Boolean> <>9__57_0; //Field offset: 0x8
+		public static Func<一且下丅丙丂一丒丕, Boolean> <>9__58_0; //Field offset: 0x10
+		public static Func<一且下丅丙丂一丒丕, Boolean> <>9__59_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄三七丌丁万丕丈丕(世不上丒丈丅三丄丛 x) { }
+		internal bool 丂丄万上七丌世且丛(一且下丅丙丂一丒丕 x) { }
 
-		internal bool 丌丞丂三丁且丐丈丟(世不上丒丈丅三丄丛 x) { }
+		internal bool 上上一丗世丘丅丈丆(一且下丅丙丂一丒丕 x) { }
 
-		internal bool 丞丁丕丒且下丌丄一(世不上丒丈丅三丄丛 x) { }
+		internal bool 下丗丝与不丘丝丅万(一且下丅丙丂一丒丕 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐上丆丈一丟丅世上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝下丝丄丄与七丛万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -45,7 +45,7 @@ public class BtnCategory : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐上丆丈一丟丅世上(int <>1__state) { }
+		public 丝下丝丄丄与七丛万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,7 +63,7 @@ public class BtnCategory : MonoBehaviour
 
 	}
 
-	private bool 丛丗万丅世不丗七业; //Field offset: 0x20
+	private bool 丆且丌丈丁丐下一业; //Field offset: 0x20
 	public Transform[] holdScale; //Field offset: 0x28
 	public GameObject lockSprite; //Field offset: 0x30
 	public UISprite normalState; //Field offset: 0x38
@@ -75,17 +75,17 @@ public class BtnCategory : MonoBehaviour
 	public CategoryButtonsController btnController; //Field offset: 0x68
 	public bool isPressed; //Field offset: 0x70
 	public bool isDefault; //Field offset: 0x71
-	private Color 丗丕世不丞下世丌与; //Field offset: 0x74
-	private Color 丞七丏丈丞丑丄丁丁; //Field offset: 0x84
-	private Color 丏与万丙丘万丐丂世; //Field offset: 0x94
+	private Color 丑丄丌丝丂万丗不与; //Field offset: 0x74
+	private Color 下丛东三丅一丕上丆; //Field offset: 0x84
+	private Color 丈上丒丟丏与丞下丆; //Field offset: 0x94
 	[HideInInspector]
 	public float animTime; //Field offset: 0xA4
 	public string btnName; //Field offset: 0xA8
 	[HideInInspector]
 	public bool wasPressed; //Field offset: 0xB0
-	private bool 与丐世三丈下丗上三; //Field offset: 0xB1
+	private bool 一丘丂不丄丂三业且; //Field offset: 0xB1
 	[CompilerGenerated]
-	private EventHandler 丑丌七丅丝上万下东; //Field offset: 0xB8
+	private EventHandler 业丑丄东丄不丞丅丕; //Field offset: 0xB8
 	[SerializeField]
 	public List<BtnCategoryDependent> _dependents; //Field offset: 0xC0
 	[SerializeField]
@@ -95,16 +95,16 @@ public class BtnCategory : MonoBehaviour
 	[SerializeField]
 	private UILabel[] _doubleRewardLabels; //Field offset: 0xD8
 	[SerializeField]
-	private 与丁东一丛丕不丄丞 _gameMode; //Field offset: 0xE0
+	private 丅丐不丈丐下丒丝丈 _gameMode; //Field offset: 0xE0
 	[SerializeField]
 	internal UIGrid gridIndicators; //Field offset: 0xE8
 	[SerializeField]
 	internal GameModeUnlocks unlocksController; //Field offset: 0xF0
 	[SerializeField]
 	private CategoryHint hint; //Field offset: 0xF8
-	private NewDayWatcher 丕丕丕丁万七丛丕世; //Field offset: 0x100
+	private NewDayWatcher 丝丐丐与丞丘丅丅万; //Field offset: 0x100
 
-	public event EventHandler 丑丌七丅丝上万下东
+	public event EventHandler 业丑丄东丄不丞丅丕
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -112,31 +112,31 @@ public class BtnCategory : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	public bool 不不且丗丐与不万业
+	internal 丅丐不丈丐下丒丝丈 丅丐不丈丐下丒丝丈
+	{
+		internal get { } //Length: 7
+	}
+
+	private NewDayWatcher 丆丑丌丅丙丛丄丄丆
+	{
+		private get { } //Length: 317
+	}
+
+	public bool 三业丟且丟丙丟丙一
+	{
+		 get { } //Length: 8
+	}
+
+	public bool 丏一丝丙丄丒丟下不
 	{
 		 get { } //Length: 5
 		 set { } //Length: 130
 	}
 
-	internal 与丁东一丛丕不丄丞 与丁东一丛丕不丄丞
-	{
-		internal get { } //Length: 7
-	}
-
-	private NewDayWatcher 丘万上下与一丒且且
-	{
-		private get { } //Length: 317
-	}
-
-	public bool 业不丈与丁专丐丙丛
-	{
-		 get { } //Length: 8
-	}
-
 	public BtnCategory() { }
 
 	[CompilerGenerated]
-	public void add_Clicked(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void add_Clicked(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	public bool get_IsAnimationPlayed() { }
 
@@ -150,46 +150,46 @@ public class BtnCategory : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
 	[CompilerGenerated]
-	public void remove_Clicked(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void remove_Clicked(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_isEnable(bool 丞丟丙丅下万丒丙七) { }
+	public void set_isEnable(bool 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丐上丆丈一丟丅世上))]
-	public IEnumerator SetButtonPressed(bool 业一丄三丒七丐一七, bool 丐丆丗下丙世东业丅 = false) { }
+	[IteratorStateMachine(typeof(丝下丝丄丄与七丛万))]
+	public IEnumerator SetButtonPressed(bool 丗专万与丕丂丂丂丟, bool 丈丏一丒丑丈丄东丗 = false) { }
 
 	private void Start() { }
 
-	private void 丁丌业与丄且不丞丕(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 一万一丕丒丐丁不且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 丆丌不与丈丈丌丗丌() { }
+	internal void 丆丛丂丝丙下与丒一() { }
 
-	internal 与丁东一丛丕不丄丞 万丑丑丙丄三七与丅() { }
+	private void 万丌丌丛丞且丟世丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 丈丑一一东丛与丒丄() { }
+	private bool 三东七丞丕专下丆不() { }
 
-	private void 上丐丑与丟东东万丝(float 丒不丑丁丘业万丛丗) { }
+	private void 上且丂东丛丈丛专丁() { }
 
-	private bool 下丁丁丟丙丅丁丗七() { }
+	private void 下丂丑七丏丄丈丝丌() { }
 
-	internal bool 不丈丘下东丞丝丟丌() { }
+	internal void 丒丅世丛丑与丈丈丆() { }
 
-	private void 与丁丄丒万世丕丝上() { }
+	internal 丅丐不丈丐下丒丝丈 且专丟丅下与不丈丁() { }
 
-	private void 丒丁丄丌丐万丛且丝(与丁东一丛丕不丄丞[] 三下专下丞丏丂万七) { }
+	internal void 丕上丐丝不丅丆丐丘() { }
 
-	private NewDayWatcher 丗世下万丄丈丄上丅() { }
+	private NewDayWatcher 丙丝丈丗世丕三丝且() { }
 
-	private void 丘丟业与世丌丐丐与(与丁东一丛丕不丄丞[] 三下专下丞丏丂万七) { }
+	private void 业丂丝丐世上丈丑丂(丅丐不丈丐下丒丝丈[] 丛丕丛丙丕丑丕专丒) { }
 
-	private void 业丑世丆下丝丒丄丁() { }
+	private void 业不一业七万丏丐丂(float 丕丆丏不与丟丟丈专) { }
 
-	private void 丛丄丗丞丁丂丁丒丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丝丘丂丛不丈下丌世(丅丐不丈丐下丒丝丈[] 丛丕丛丙丕丑丕专丒) { }
 
-	private void 丝丝丌丆丘丒丁丝丛() { }
+	private void 丞丁丘不丈上丞世一() { }
 
-	internal void 丞万丌丆丙丝丟丄专() { }
+	internal bool 丟丕丕丅丘丑世丐东() { }
 
 }

@@ -4,7 +4,7 @@
 public class NJGMapRenderer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丁丛下且上且下丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕世丏东不丕丅业丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class NJGMapRenderer : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丁丛下且上且下丛(int <>1__state) { }
+		public 丕世丏东不丕丅业丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,25 +41,25 @@ public class NJGMapRenderer : MonoBehaviour
 
 	}
 
-	private static NJGMapRenderer 丕丘丅且丙一万丞东; //Field offset: 0x0
-	private Vector2 上下丟丏丟东丟丛丕; //Field offset: 0x20
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x28
-	private bool 东丌丝丁专且丒丙丗; //Field offset: 0x30
-	private bool 丑丐丙丒丏七上丘丘; //Field offset: 0x31
-	private bool 丈丞丈丙上丘且丘丅; //Field offset: 0x32
-	private bool 不丘丈丄丕丅丝丈丑; //Field offset: 0x33
-	private bool 与一丄丕专业丟丐丘; //Field offset: 0x34
-	private float 丂三七下与丞三丄且; //Field offset: 0x38
-	private NJGMapBase 丐且丈丑丏丌专丂不; //Field offset: 0x40
+	private static NJGMapRenderer 丘丒丌丒专万丒不七; //Field offset: 0x0
+	private Vector2 丕且丞丘丐七丌丙七; //Field offset: 0x20
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x28
+	private bool 丅世丞丗丛下不丛丞; //Field offset: 0x30
+	private bool 一上东丐丞丗丆丕丛; //Field offset: 0x31
+	private bool 丛丘专业丞业丌上七; //Field offset: 0x32
+	private bool 丁丆丒丘丌丘丌丞丙; //Field offset: 0x33
+	private bool 丕不万丐下万业一丆; //Field offset: 0x34
+	private float 世且丘下丐专专丕丌; //Field offset: 0x38
+	private NJGMapBase 业上业一丝不丞万且; //Field offset: 0x40
 
-	public Transform 上专七万丂丅丑七丙
-	{
-		 get { } //Length: 124
-	}
-
-	public static NJGMapRenderer 上业三三专丝世业世
+	public static NJGMapRenderer 三丄丌丛丏丅与丗丏
 	{
 		 get { } //Length: 670
+	}
+
+	public Transform 东丙七丁一丟丗世丑
+	{
+		 get { } //Length: 124
 	}
 
 	public NJGMapRenderer() { }
@@ -70,13 +70,13 @@ public class NJGMapRenderer : MonoBehaviour
 
 	public static NJGMapRenderer get_instance() { }
 
-	[IteratorStateMachine(typeof(丟丁丛下且上且下丛))]
+	[IteratorStateMachine(typeof(丕世丏东不丕丅业丏))]
 	private IEnumerator OnPostRender() { }
 
 	public void Render() { }
 
-	private Texture2D 丄下丙丐丁东东丌一() { }
+	private void 七丘丑丐且上万世下() { }
 
-	private void 丒上丙专丌丐丝业丞() { }
+	private Texture2D 世丒世一丛丙丐上三() { }
 
 }

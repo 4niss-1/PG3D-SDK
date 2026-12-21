@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class TaskHubBanner : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class TaskHubBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	internal TaskHubView taskHubView_A; //Field offset: 0x1A8
@@ -27,8 +27,8 @@ internal sealed class TaskHubBanner : BannerWindowWithBack, 丞且世东丟世�
 
 	public override void TurnOn() { }
 
-	private TaskHubView 丒且丄下丗丂一三丘() { }
+	private TaskHubView 丌丙丑丆丂丈丆业丟() { }
 
-	private void 丒世业东丂且与丕业() { }
+	private void 东丞三业丗丕丂丈东() { }
 
 }

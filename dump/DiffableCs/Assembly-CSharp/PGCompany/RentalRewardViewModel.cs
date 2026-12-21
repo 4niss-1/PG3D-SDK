@@ -6,33 +6,33 @@ internal sealed class RentalRewardViewModel : MonoBehaviour
 	private UITextureMasked _icon; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _weaponLabel; //Field offset: 0x28
-	private ItemRecord 丕丏丕三业不丂丁丈; //Field offset: 0x30
+	private ItemRecord 下丏丕丂丌且丌丁丄; //Field offset: 0x30
 
-	internal ItemRecord 一一丄丈丐丄七丛丒
+	internal UITextureMasked 丂丒与丆丐丛丐丆丞
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UILabel 丂丈东下丒丌丗丘丑
+	internal ItemRecord 丙业丒世丘业丅且丐
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UITextureMasked 丒且丏丑七丂丒丗丐
+	internal UILabel 丟丌一丙上世万丞下
 	{
 		internal get { } //Length: 5
 	}
 
 	public RentalRewardViewModel() { }
 
-	internal UILabel 丅丅东东丈丞且丄世() { }
+	private void 丈业且丂丅三丅丕与(ItemRecord 丄丞七丕丘丁丅业丑) { }
 
-	internal void 丅丝丞万丞世丐下丙(ItemRecord 丝上且七丘丈与丝丄) { }
+	internal UITextureMasked 丌丁丂丗丂丁三丐东() { }
 
-	internal ItemRecord 丈不丐下丘丐丁丟丆() { }
+	internal ItemRecord 与丗万丒丟一丏丁丈() { }
 
-	private void 丒丘丏丐丗与丑七一(ItemRecord 丝上且七丘丈与丝丄) { }
+	internal void 世丛七专丁与丁丁丈(ItemRecord 丄丞七丕丘丁丅业丑) { }
 
-	internal UITextureMasked 东三且上丕丞丅东丅() { }
+	internal UILabel 东丂丐业丄丏东丑万() { }
 
 }

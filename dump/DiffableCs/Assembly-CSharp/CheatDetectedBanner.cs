@@ -3,12 +3,12 @@
 [Obsolete]
 public class CheatDetectedBanner : MonoBehaviour
 {
-	internal const string 七丏丙世与世业丞丅; //Field offset: 0x0
-	private static string 且丂丁丆丌与丏一丏; //Field offset: 0x0
+	internal const string 丐东丘七丄七丘丌丞; //Field offset: 0x0
+	private static string 丛万专丂丁世丕丒东; //Field offset: 0x0
 	public UITexture txFon; //Field offset: 0x20
 	public UIButton exitButton; //Field offset: 0x28
-	private bool 下三丄丕丂丑与丟三; //Field offset: 0x30
-	private bool 丙丂丆丘丞丈丐丁一; //Field offset: 0x31
+	private bool 且三与丘上丂丒七丄; //Field offset: 0x30
+	private bool 丑丘丑丘一丞七下下; //Field offset: 0x31
 
 	private static CheatDetectedBanner() { }
 
@@ -18,12 +18,12 @@ public class CheatDetectedBanner : MonoBehaviour
 
 	private void Update() { }
 
-	private static void 一丁丘丞丁丌专丙丐() { }
+	private static void 丅丙与丘丌丕丝业上() { }
 
-	internal static void 七丟丂丘且丄丈丟下() { }
+	internal static void 上与丙丞不丟丌丅上() { }
 
-	private void 下丌丄三东丅丅丘万() { }
+	private void 不丆丗丒东万丅丞上() { }
 
-	private void 丟丛丁丕丆东丒万丛() { }
+	private void 丘丕丛丝一与丙丟万() { }
 
 }

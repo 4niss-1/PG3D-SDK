@@ -2,19 +2,19 @@
 
 internal sealed class NewLobbyBanner : BannerWindow
 {
-	private IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x1A0
+	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x1A0
 	[SerializeField]
 	private List<GameObject> slides; //Field offset: 0x1A8
 	[SerializeField]
 	private List<SlideDot> dots; //Field offset: 0x1B0
 	[SerializeField]
 	private UILabel buttonLabel; //Field offset: 0x1B8
-	private List<GameObject> 丆万丂丏上丕丐且七; //Field offset: 0x1C0
-	private List<SlideDot> 专专丙丆且丛一丗丘; //Field offset: 0x1C8
-	private GameObject 丅丏丏与丕七丌丝丏; //Field offset: 0x1D0
-	private SlideDot 丌一业丘丕丄丂丞丟; //Field offset: 0x1D8
+	private List<GameObject> 三不且七三万丑丟丒; //Field offset: 0x1C0
+	private List<SlideDot> 丄丆丈下丒丕丗丑东; //Field offset: 0x1C8
+	private GameObject 丐且万丄丄丙一丝丑; //Field offset: 0x1D0
+	private SlideDot 丛与丝下丆三三丘下; //Field offset: 0x1D8
 
-	internal static bool 业丛丁业丛三上且丞
+	internal static bool 丐丐三丝丐七业一丙
 	{
 		internal get { } //Length: 96
 	}
@@ -29,12 +29,12 @@ internal sealed class NewLobbyBanner : BannerWindow
 
 	public void U_Next() { }
 
-	internal static bool 丄丑三丄丌丐丝丌且() { }
+	private void 丅三丘一三七丞丕业() { }
 
-	internal static bool 且丛丗丝丗丛丝丗东() { }
+	internal static bool 上丘丅且三与丕丙丞() { }
 
-	private void 东丙丑七且世与三丛() { }
+	internal static bool 与丐丏与丘下上丞丛() { }
 
-	internal static bool 丟丌丙丗三丝丆丐丗() { }
+	internal static bool 业丗上丏丏丑丒丑丄() { }
 
 }

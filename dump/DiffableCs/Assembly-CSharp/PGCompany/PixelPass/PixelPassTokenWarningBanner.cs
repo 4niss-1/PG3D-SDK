@@ -2,21 +2,21 @@ namespace PGCompany.PixelPass;
 
 internal sealed class PixelPassTokenWarningBanner : BannerWindow
 {
-	private const float 七丝丑上专上丞三三; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 丅东丞丆丐丁丅世丕; //Field offset: 0x0
+	private const float 丁七万丛七业丟一丒; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 七丂一丐丌万丞丕世; //Field offset: 0x0
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x1A0
 	[SerializeField]
 	private TimerUI _timer; //Field offset: 0x1A8
 
-	internal static bool 丄丑三丄丌丐丝丌且
-	{
-		internal get { } //Length: 196
-	}
-
-	private static 丝世万专不且丑七丕 万丗丈丙一世丂不丕
+	private static 丛丝上丂世丁丒万丝 丈三丐丐丁三专且东
 	{
 		private get { } //Length: 168
+	}
+
+	internal static bool 业丗上丏丏丑丒丑丄
+	{
+		internal get { } //Length: 196
 	}
 
 	public PixelPassTokenWarningBanner() { }
@@ -27,16 +27,16 @@ internal sealed class PixelPassTokenWarningBanner : BannerWindow
 
 	public void U_Hide() { }
 
-	private static 丝世万专不且丑七丕 一丒丁丝丕丏丌下丑() { }
+	private void 丁丗丙上丆东不一丈(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
 
-	private static void 丂丏丘七丐丐世一丁() { }
+	private static void 丄丆与且丛丁专丝不() { }
 
-	private void 丅丑丌丗丒丞丕丑丞(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
+	internal static void 万丅且丞专丘丂丁丄() { }
 
-	internal static bool 丈丙丘万丌东丑丛丝() { }
+	private static 丛丝上丂世丁丒万丝 丏一丅丌丂丈丅丌丆() { }
 
-	internal static void 上丗丐丏丘三东东七() { }
+	internal static void 丙丌与三丐不且丈丅() { }
 
-	internal static void 丗且丂东下丒丏上业() { }
+	internal static bool 丙丌丞丌上丐万下世() { }
 
 }

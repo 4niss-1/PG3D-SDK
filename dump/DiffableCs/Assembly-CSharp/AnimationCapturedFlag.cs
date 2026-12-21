@@ -16,11 +16,11 @@ internal sealed class AnimationCapturedFlag : PGBehaviour
 	private Transform _startPosition; //Field offset: 0x78
 	[SerializeField]
 	private Transform _endPosition; //Field offset: 0x80
-	private bool 丏丙不与丑七丟丅丅; //Field offset: 0x88
+	private bool 下下丛丆丅丑丌丝丘; //Field offset: 0x88
 	[SerializeField]
 	private AltarePoint _altarePoint; //Field offset: 0x90
-	private float 丆丟丄丆丑丐三丟丕; //Field offset: 0x98
-	private float 丏丄丛上丞丆业丒专; //Field offset: 0x9C
+	private float 丌且丄上丂且与下业; //Field offset: 0x98
+	private float 丝不丛丑业一丙丑世; //Field offset: 0x9C
 	[SerializeField]
 	private float _speed; //Field offset: 0xA0
 
@@ -32,8 +32,8 @@ internal sealed class AnimationCapturedFlag : PGBehaviour
 
 	private void Update() { }
 
-	private void 丌专丂不丗且万东专() { }
+	private void 万丈世丌业丌丂专丒(float 丟上下不一业东万上) { }
 
-	private void 丑一丛丐世七丄丁专(float 上丅丟丂丌东丛下丝) { }
+	private void 丝丝丅丅丆丘丅丂丟() { }
 
 }

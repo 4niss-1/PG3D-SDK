@@ -3,7 +3,7 @@
 internal sealed class CreatePrivateGameWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丟下丞七丄丝丄丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅专丞丘丕且七一万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class CreatePrivateGameWindow : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丟下丞七丄丝丄丄(int <>1__state) { }
+		public 丅专丞丘丕且七一万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class CreatePrivateGameWindow : PGBehaviour
 
 	}
 
-	public enum 丑丏七丕丟丆丄业丈 : int
+	public enum 丆丐东丝丟东万丌丛 : int
 	{
 		Default = 0,
 		Realistic = 1,
@@ -49,61 +49,61 @@ internal sealed class CreatePrivateGameWindow : PGBehaviour
 		Oldschool = 3,
 	}
 
-	public enum 丟一丆丌丆丛丏世三 : int
+	public enum 丒丕东丌丆不丘丁丂 : int
 	{
 		FPC = 0,
 		TPC = 1,
 	}
 
 	public static CreatePrivateGameWindow instance; //Field offset: 0x0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x50
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x50
 	[SerializeField]
 	private GameObject amounterDamageMultiplierObj; //Field offset: 0x58
-	private 丅丘万万丂丗丟丞且 丝上丘下丐一上不不; //Field offset: 0x60
+	private 丛丑与丁丆七三丟丞 丘丆丐与丛丛丑一丐; //Field offset: 0x60
 	[SerializeField]
 	private GameObject amounterDamageHeadshotMultiplierObj; //Field offset: 0x68
-	private 丅丘万万丂丗丟丞且 七丕下业一丈丙丅丗; //Field offset: 0x70
+	private 丛丑与丁丆七三丟丞 丁一世且丅一一丑三; //Field offset: 0x70
 	[SerializeField]
 	private GameObject amounterGravityObj; //Field offset: 0x78
-	private 丅丘万万丂丗丟丞且 丅丟丞丐世且丒丌三; //Field offset: 0x80
+	private 丛丑与丁丆七三丟丞 丏七丙三丁丐丝丗业; //Field offset: 0x80
 	[SerializeField]
 	private GameObject amounterMovementSpeedObj; //Field offset: 0x88
-	private 丅丘万万丂丗丟丞且 丏业丆上丆万丛丞丘; //Field offset: 0x90
+	private 丛丑与丁丆七三丟丞 丗丂丂丘七丙丝丟不; //Field offset: 0x90
 	[SerializeField]
 	private GameObject[] weaponCategoryButtonsObj; //Field offset: 0x98
-	private 丅丘万万丂丗丟丞且[] 丒一世丁丄丁丏丐丗; //Field offset: 0xA0
+	private 丛丑与丁丆七三丟丞[] 丆上丂丞丗丄丁丄上; //Field offset: 0xA0
 	[SerializeField]
 	private GameObject toggleNoEquipmentEffectsObj; //Field offset: 0xA8
-	private 丅丘万万丂丗丟丞且 丄东丂丑丏万丅丑丏; //Field offset: 0xB0
+	private 丛丑与丁丆七三丟丞 丑丙丆专三丂丙丝三; //Field offset: 0xB0
 	[SerializeField]
 	private GameObject toggleNoModulesObj; //Field offset: 0xB8
-	private 丅丘万万丂丗丟丞且 七丈丘万丒专丅丂万; //Field offset: 0xC0
+	private 丛丑与丁丆七三丟丞 丐丅下丟丏丗三万丁; //Field offset: 0xC0
 	[SerializeField]
 	private GameObject toggleHideNicknamesObj; //Field offset: 0xC8
-	private 丅丘万万丂丗丟丞且 丐丅七丈丙且丕东东; //Field offset: 0xD0
+	private 丛丑与丁丆七三丟丞 丁丅不三丙一丄丗丐; //Field offset: 0xD0
 	[SerializeField]
 	private GameObject toggleNoPetsObj; //Field offset: 0xD8
-	private 丅丘万万丂丗丟丞且 丌丁丛丝丒东丙世丅; //Field offset: 0xE0
+	private 丛丑与丁丆七三丟丞 东下上丛东丄丂上丑; //Field offset: 0xE0
 	[SerializeField]
 	private GameObject toggleNoGadgetsObj; //Field offset: 0xE8
-	private 丅丘万万丂丗丟丞且 万丁丁丌下三一不丌; //Field offset: 0xF0
+	private 丛丑与丁丆七三丟丞 下一上丅丝丐一东下; //Field offset: 0xF0
 	[SerializeField]
 	private GameObject toggleRealisticBallisticsObj; //Field offset: 0xF8
-	private 丅丘万万丂丗丟丞且 丆丌丛三丈业七丁丙; //Field offset: 0x100
+	private 丛丑与丁丆七三丟丞 七丆丂专专丁不丙丆; //Field offset: 0x100
 	[SerializeField]
 	private GameObject toggleHeadDamageOnlyObj; //Field offset: 0x108
-	private 丅丘万万丂丗丟丞且 丛丑不东丄丅丏与丄; //Field offset: 0x110
+	private 丛丑与丁丆七三丟丞 三丛不丆丆不丟丝丐; //Field offset: 0x110
 	[SerializeField]
 	private GameObject toggleNoArmorObj; //Field offset: 0x118
-	private 丅丘万万丂丗丟丞且 丞万丛丟丁上丐且上; //Field offset: 0x120
+	private 丛丑与丁丆七三丟丞 一业丟丝丘丞丛丂丛; //Field offset: 0x120
 	[SerializeField]
 	private GameObject switcherCameraViewObj; //Field offset: 0x128
-	private 丅丘万万丂丗丟丞且 丏丄业丗不丆丒丄丈; //Field offset: 0x130
+	private 丛丑与丁丆七三丟丞 东丈万三丟丙丕丒丝; //Field offset: 0x130
 	[SerializeField]
 	private GameObject switcherMovementTypeObj; //Field offset: 0x138
-	private 丅丘万万丂丗丟丞且 七世丞一丘下业丄丏; //Field offset: 0x140
-	private bool 丗丏且丙丌丌丒一丙; //Field offset: 0x148
-	private SceneInfo 一丙丂丄专丑上下丕; //Field offset: 0x150
+	private 丛丑与丁丆七三丟丞 丐专丆丒东专上丄东; //Field offset: 0x140
+	private bool 丙丝且丂丄业丁丁专; //Field offset: 0x148
+	private SceneInfo 丒丌上不丕丛丝丝丘; //Field offset: 0x150
 
 	public CreatePrivateGameWindow() { }
 
@@ -113,9 +113,9 @@ internal sealed class CreatePrivateGameWindow : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void ReadMapInfo(SceneInfo 东世丄业专丟下丘丕) { }
+	public void ReadMapInfo(SceneInfo 丕丁丕丏丒丏下业丒) { }
 
-	public void ReadMapInfoNextFrame(SceneInfo 东世丄业专丟下丘丕) { }
+	public void ReadMapInfoNextFrame(SceneInfo 丕丁丕丏丒丏下业丒) { }
 
 	public void SaveCurrentSettingsToStorager() { }
 
@@ -127,25 +127,25 @@ internal sealed class CreatePrivateGameWindow : PGBehaviour
 
 	public int WeaponCategoriesSelected() { }
 
-	private void 一丄一丞丘万丌丌上(List<三丞丙丒丐丐丛世一> 一丕丗下丄专丛一七) { }
+	private void 丁丆丌丘世丄丞下丙(bool 且三业与丅一丐丒丝) { }
 
-	private void 丁丅一丟丘丙业丙上() { }
+	private void 七丝丑不丞与世世丟(List<CategoryNames> 业业一丏丅丒丆丁丒) { }
 
-	private void 丄七专丏世丗丅丌丐() { }
+	private bool 丅东世上丌东丐丕丗() { }
 
-	private void 丄丒丁丒丏业万七上(List<三丞丙丒丐丐丛世一> 丑上专三业丁丏丟丘) { }
+	private void 丆七丄丛且上世上东() { }
 
-	private void 丅丕丄下不且丛丞丘(List<CategoryNames> 丘丘丐不丗丝丝丆丙) { }
+	private List<丘专丌丈丁专东丝一> 丆丕丁业丄三丏丐下() { }
 
-	[IteratorStateMachine(typeof(与丟下丞七丄丝丄丄))]
-	private IEnumerator 丈下丛丐三丙丝丅丂(SceneInfo 东世丄业专丟下丘丕) { }
+	private void 三丞丗丟丞一一世下() { }
 
-	private List<三丞丙丒丐丐丛世一> 上与上丘丟业丁丁丛() { }
+	private void 三丟丌丟丄丟东丆三(List<丘专丌丈丁专东丝一> 丏丒丄上丟下丐不丐) { }
 
-	private void 丏丟丗且丅丁丑专业(bool 丛丟丆丅丆丞丟丗丁) { }
+	private void 与丄丂业丒丈丞世一(List<丘专丌丈丁专东丝一> 三丁丐上丅丙丂业丒) { }
 
-	private bool 专与上世万丗东丘东() { }
+	[IteratorStateMachine(typeof(丅专丞丘丕且七一万))]
+	private IEnumerator 丒丟七丕丑上丒丏世(SceneInfo 丕丁丕丏丒丏下业丒) { }
 
-	private void 丛丗丛万丂丟丈业丕() { }
+	private void 丝丁丈丈丏丅丆丟万() { }
 
 }

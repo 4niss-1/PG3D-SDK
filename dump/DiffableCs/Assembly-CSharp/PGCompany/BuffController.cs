@@ -6,18 +6,18 @@ internal sealed class BuffController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<且与丄丕业七丝业丌> <>9__20_0; //Field offset: 0x8
+		public static Predicate<且丄丂下丝丙丘业丒> <>9__20_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丘丐丘丏七丈丐且丗(且与丄丕业七丝业丌 x) { }
+		internal bool 丆丐丘与丛丅丞七丙(且丄丂下丝丙丘业丒 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丁丐丗丕世丕丄丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丕丛丈与丑不下丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class BuffController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丁丐丗丕世丕丄丕(int <>1__state) { }
+		public 丐丕丛丈与丑不下丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,27 +55,27 @@ internal sealed class BuffController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 丗丂丞专东丞一三丟
 	{
-		public 三丗丐丟业丞三丝丑 propertyId; //Field offset: 0x10
-		public Predicate<丟丕丆丑丞丏世丂万> <>9__1; //Field offset: 0x18
+		public 七丕丘丛丁丑世上业 propertyId; //Field offset: 0x10
+		public Predicate<丅七丑业与一丟一三> <>9__1; //Field offset: 0x18
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 丗丂丞专东丞一三丟() { }
 
-		internal bool 丅丑上丕世丑丟丏与(丅丝丏丄丐业丛丅丈 b) { }
+		internal bool 丗丈丐业丕丏丂丐世(丅七丑业与一丟一三 p) { }
 
-		internal bool 世丌丐丌丑丆业万丘(丟丕丆丑丞丏世丂万 p) { }
+		internal bool 丗下三丁丒丈业丌与(丒万业万丟丞且且丈 b) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丆丞丄丗丌丐丁丐三; //Field offset: 0x0
-	private static BuffController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
-	private readonly Dictionary<Int32, BuffData> 丛丙专上丘万且一与; //Field offset: 0x50
-	private readonly Dictionary<三丗丐丟业丞三丝丑, Int32> 七丅专丛丝万丞丐东; //Field offset: 0x58
-	private Coroutine 不丗下一世丅专丟丌; //Field offset: 0x60
+	private static Action 丘丗丂丈丙丞丛丝丗; //Field offset: 0x0
+	private static BuffController 丏世丑丌且丂业丒世; //Field offset: 0x8
+	private readonly Dictionary<Int32, BuffData> 且丗丁与丆一一业丆; //Field offset: 0x50
+	private readonly Dictionary<七丕丘丛丁丑世上业, Int32> 七丏丆丛丂丘丕万丌; //Field offset: 0x58
+	private Coroutine 丘业东不丝不世丙世; //Field offset: 0x60
 
-	internal static event Action 丆丞丄丗丌丐丁丐三
+	internal static event Action 丘丗丂丈丙丞丛丝丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -83,7 +83,7 @@ internal sealed class BuffController : PGBehaviour
 		internal remove { } //Length: 238
 	}
 
-	internal static BuffController 丑一三丏不丞上丅万
+	internal static BuffController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 340
 	}
@@ -98,39 +98,39 @@ internal sealed class BuffController : PGBehaviour
 
 	public static void RemoveAllBuffs() { }
 
-	private void 丁七丞丟且丗丕一丆() { }
+	private static List<丒万业万丟丞且且丈> 丅不与一与丌丗三丂() { }
 
 	[CompilerGenerated]
-	private void 丂丝万七丕专东丆业(BuffData 丛丟丆丅丆丞丟丗丁) { }
+	internal static void 丈且丕丛且专与丈与(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丁丁丐丗丕世丕丄丕))]
-	private IEnumerator 丆不且丑一且丗丄上() { }
+	private void 三专上且业丕丞丈丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
 
-	private void 万专丗丂世丝丑丘丝(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+	internal int 丒丙世不业东世下丁(七丕丘丛丁丑世上业 丟东丂丆丕丙丟丝丆) { }
 
-	private void 丈不丟万丂业丌丐丕() { }
+	private void 专丄万丕丅东丅丒业() { }
 
-	private void 三丈丒且万万丟丛丄(List<且与丄丕业七丝业丌> 与万丒东东丗丕下丑) { }
+	internal static BuffController 专丅丈丅丗七一丕丛() { }
 
-	[CompilerGenerated]
-	private void 三世丛世丘丆万丁丒(BuffData 丛丟丆丅丆丞丟丗丁) { }
+	internal BuffData 专专丟丐下丈丄东丘(int 丟与万万一且丆丒丒) { }
 
-	internal int 上丅三丙丛丘丒丈丂(三丗丐丟业丞三丝丑 与丗且上丟丈下不丈) { }
+	private void 丗万丏丅丕七丗丗不() { }
 
-	internal static BuffController 丌丗丆丌不丑丝世下() { }
+	[IteratorStateMachine(typeof(丐丕丛丈与丑不下丘))]
+	private IEnumerator 丘丙丕万丙上专丘丏() { }
 
-	[CompilerGenerated]
-	internal static void 丑丌丈丗业丗丐丁三(Action 丞丟丙丅下万丒丙七) { }
+	internal List<丒万业万丟丞且且丈> 丙专丂丈万丈丛丂万(七丕丘丛丁丑世上业 丟东丂丆丕丙丟丝丆) { }
 
-	internal List<丅丝丏丄丐业丛丅丈> 丒东丕丁丐丒万丕丘(三丗丐丟业丞三丝丑 与丗且上丟丈下不丈) { }
-
-	private static List<丅丝丏丄丐业丛丅丈> 世不丐一丐世专三一() { }
-
-	private void 世丕丟东丝且丙丏东() { }
+	private void 业一丁丈丁丑上三业() { }
 
 	[CompilerGenerated]
-	internal static void 丞丅丁丒丛丒丘丆丄(Action 丞丟丙丅下万丒丙七) { }
+	private void 业丄丏丁丁丗万丟下(BuffData 且三业与丅一丐丒丝) { }
 
-	internal BuffData 丞丟丙丗七丆且世丈(int 世丂东上一三丈与不) { }
+	[CompilerGenerated]
+	private void 业上丌丂不丐万与丏(BuffData 且三业与丅一丐丒丝) { }
+
+	[CompilerGenerated]
+	internal static void 东丈丂丕且丄丈不丂(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丝三专丞上专下万世(List<且丄丂下丝丙丘业丒> 世丟丞丝三丝丗丁丆) { }
 
 }

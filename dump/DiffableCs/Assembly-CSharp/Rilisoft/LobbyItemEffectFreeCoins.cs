@@ -13,23 +13,23 @@ internal class LobbyItemEffectFreeCoins : LobbyItemEffectPerInterval
 
 		public <>c() { }
 
-		internal bool 不东丝丄万且丝与专(LobbyItemBuff b) { }
+		internal bool 与丌丅丌丟三丆下丒(LobbyItemBuff b) { }
 
-		internal float 丒丆三丟丙下一丂一(LobbyItemBuff m) { }
+		internal float 丙上丅七丝丈丘丘三(LobbyItemBuff m) { }
 
 	}
 
-	private 丟与丌丘与丑丐丒丞 七丌丞丛丝一东丘东; //Field offset: 0x38
+	private 丙丑一万丕一丟丂丐 丞丌一丟丄一丗丝丒; //Field offset: 0x38
 
-	protected virtual 丟与丌丘与丑丐丒丞 丐丗专东七且丈三丝
+	protected virtual 丙丑一万丕一丟丂丐 丅丁丅一且丗丁丆丁
 	{
 		 get { } //Length: 79
 	}
 
 	public LobbyItemEffectFreeCoins() { }
 
-	protected virtual bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
+	protected virtual bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
 
-	protected virtual 丟与丌丘与丑丐丒丞 三丘东丛与丁三不丕() { }
+	protected virtual 丙丑一万丕一丟丂丐 专且业丆丙丙丒丒丙() { }
 
 }

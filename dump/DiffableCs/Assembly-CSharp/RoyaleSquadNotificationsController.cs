@@ -2,19 +2,19 @@
 
 public class RoyaleSquadNotificationsController : MonoBehaviour
 {
-	internal static RoyaleSquadNotificationsController 上业三三专丝世业世; //Field offset: 0x0
-	private const string 不丁丝丕丟丐丆丝丟; //Field offset: 0x0
-	private const string 丘丙丒丟丑与世丁丁; //Field offset: 0x0
-	private const string 下丙与丘与丐丑丒且; //Field offset: 0x0
-	private const string 丑丙丝丛上东丐七丅; //Field offset: 0x0
-	private const string 不东万且下不丕下丄; //Field offset: 0x0
-	private const string 下丂三丈丅丝万丒丆; //Field offset: 0x0
-	private List<String> 世上丗丏万丆下专三; //Field offset: 0x20
+	internal static RoyaleSquadNotificationsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	private const string 丞丟专与丅丄丞丗丏; //Field offset: 0x0
+	private const string 丑万不东三业丆丅丄; //Field offset: 0x0
+	private const string 七七七丄丆万丒业丑; //Field offset: 0x0
+	private const string 下丝丅丟万丆下东一; //Field offset: 0x0
+	private const string 世丂不丐丌业三一丟; //Field offset: 0x0
+	private const string 万丏三业丑丏丏业下; //Field offset: 0x0
+	private List<String> 三丞上上丈与丙业丄; //Field offset: 0x20
 	[SerializeField]
 	private UILabel notificationLabel; //Field offset: 0x28
 	[SerializeField]
 	private float showTimeot; //Field offset: 0x30
-	private float 世丒丘与丙万东丝丕; //Field offset: 0x34
+	private float 丈丈丛丁专丈不东丒; //Field offset: 0x34
 
 	public RoyaleSquadNotificationsController() { }
 
@@ -24,24 +24,24 @@ public class RoyaleSquadNotificationsController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丄丑业与丙丑丝丕丌(Player_move_c 与丐丌丈丏丗丑一丂) { }
+	internal void 三专丕丛专丞丆丆专(Player_move_c 专丝丝且世丙东丒丑) { }
 
-	private string 丄丟丞丂业专丘丆丒(Player_move_c 一丐丈世丐世丙丙一) { }
+	private bool 上丆不丈丄丞万丕丟(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal void 万业丝一万世丕丏丗(Player_move_c 一丅丈丌丆丛丞丏丁) { }
+	internal void 丌世丈且丂丗丝丗业(Player_move_c 专丝丝且世丙东丒丑, Player_move_c 与一业丞丂且丆丘丌) { }
 
-	private bool 上丂丝丈丝一丆丞丆(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 专丅丕丙丟万丗东与(Player_move_c 丟万丏丙丆丏专丅丆) { }
 
-	private string 不与丆丙世万丆上世(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 丗与丅下与丑丆丈丟(Player_move_c 七三七丂丘丐丒丙丟, Player_move_c 世业丞东丟丙世专丂) { }
 
-	internal void 与丙专丝不且丛丌不(Player_move_c 不丏丞世与丈丐下万, Player_move_c 且丞丟丐丗丝世丁丄) { }
+	private bool 丕业丂丐专丝丈不丒(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal void 丗丌丄丂专丏东丅东(Player_move_c 一丅丈丌丆丛丞丏丁, Player_move_c 丁三丒丆不业丒丁业) { }
+	private void 丛业丏专与业丘三下(string 丁业丞万丌丄丘丕上) { }
 
-	private void 丗丒丌三丘丂东丒丄(string 丘业丑丕丕丅丙与不) { }
+	private string 丛丝专丙丈丌丞东专(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal void 业三丏丑丆万三三丈(Player_move_c 一丅丈丌丆丛丞丏丁, Player_move_c 丁三丒丆不业丒丁业) { }
+	private string 东丄万丗丆丗丝万且(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	private bool 丞丒丟丝丕业丞七丕(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 东丑与一丙万万不丟(Player_move_c 专丝丝且世丙东丒丑, Player_move_c 与一业丞丂且丆丘丌) { }
 
 }

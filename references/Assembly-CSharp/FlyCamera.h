@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FlyCamera.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "FlyCamera"sv, "public class FlyCamera : MonoBehaviour"sv, ""sv, 3, -1},
-    {"FlyCamera"sv, "field"sv, "丛丁丏万七丐丛丙丂"sv, "private float 丛丁丏万七丐丛丙丂; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"FlyCamera"sv, "field"sv, "不下丆丈丛不一业三"sv, "private Vector3 不下丆丈丛不一业三; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"FlyCamera"sv, "field"sv, "上丟丟丞丕业丗丐七"sv, "private float 上丟丟丞丕业丗丐七; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"FlyCamera"sv, "field"sv, "丗丑丝丘七上丟丟东"sv, "private float 丗丑丝丘七上丟丟东; //Field offset: 0x34"sv, ""sv, 8, 52},
-    {"FlyCamera"sv, "field"sv, "丑三丄七与丘丕七丆"sv, "private float 丑三丄七与丘丕七丆; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"FlyCamera"sv, "field"sv, "丛不丛三东丙一上与"sv, "private float 丛不丛三东丙一上与; //Field offset: 0x3C"sv, ""sv, 10, 60},
+    {"FlyCamera"sv, "field"sv, "丙丕与与业三丏丒丟"sv, "private float 丙丕与与业三丏丒丟; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"FlyCamera"sv, "field"sv, "丑丏上丄七不业丌丂"sv, "private Vector3 丑丏上丄七不业丌丂; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"FlyCamera"sv, "field"sv, "丒丌不丘且上丗丕丟"sv, "private float 丒丌不丘且上丗丕丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"FlyCamera"sv, "field"sv, "下与丞丗专三丑世下"sv, "private float 下与丞丗专三丑世下; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"FlyCamera"sv, "field"sv, "专丐丂三且丛丈七丐"sv, "private float 专丐丂三且丛丈七丐; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"FlyCamera"sv, "field"sv, "丂且丕丗丑丌世丄世"sv, "private float 丂且丕丗丑丌世丄世; //Field offset: 0x3C"sv, ""sv, 10, 60},
     {"FlyCamera"sv, "method"sv, "FlyCamera"sv, "public FlyCamera() { }"sv, ""sv, 12, -1},
     {"FlyCamera"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"FlyCamera"sv, "method"sv, "世专上丑不丈丈世丑"sv, "private Vector3 世专上丑不丈丈世丑() { }"sv, ""sv, 16, -1},
+    {"FlyCamera"sv, "method"sv, "丘丄丄丒世丒丝丄丛"sv, "private Vector3 丘丄丄丒世丒丝丄丛() { }"sv, ""sv, 16, -1},
 }};
 }

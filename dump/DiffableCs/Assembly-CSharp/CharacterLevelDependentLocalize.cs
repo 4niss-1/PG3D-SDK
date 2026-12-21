@@ -5,9 +5,9 @@ public class CharacterLevelDependentLocalize : MonoBehaviour
 	public string LocalizationKey; //Field offset: 0x20
 	[SerializeField]
 	private UILabel[] _labels; //Field offset: 0x28
-	private string 东上丟业丗与丟丞且; //Field offset: 0x30
+	private string 丅七与丐上丛丏丑不; //Field offset: 0x30
 
-	private bool 万丌丟丞七三丈丏业
+	private bool 七丒东丙丆丕丆丈丕
 	{
 		private get { } //Length: 85
 	}
@@ -16,8 +16,8 @@ public class CharacterLevelDependentLocalize : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private bool 丅下丒专东东上丒三() { }
+	private bool 上业且丕丂东丝丘与() { }
 
-	internal static int 业丟专下下上丈丌丛() { }
+	internal static int 与丗丝七丒丅丐七丝() { }
 
 }

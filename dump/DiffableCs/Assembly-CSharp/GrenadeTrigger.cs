@@ -2,29 +2,29 @@
 
 internal sealed class GrenadeTrigger : MonoBehaviour
 {
-	private const float 一七七丌丛丅丝丈丙; //Field offset: 0x0
-	private Rocket 丐丒不上东丁丈上丁; //Field offset: 0x20
+	private const float 丌丙丘上丏丈不世东; //Field offset: 0x0
+	private Rocket 业丛丁下丌丐丂上世; //Field offset: 0x20
 	[SerializeField]
 	private RocketSettings settings; //Field offset: 0x28
-	private Vector3 七丏丞丁丙上专丞上; //Field offset: 0x30
-	private Vector3 下丘丅丝世丐丛东丌; //Field offset: 0x3C
-	private Vector3 东丕丞丐丗世世上七; //Field offset: 0x48
-	private float 且丅丈丁丂不丕丂丛; //Field offset: 0x54
-	private bool 丝七丒丝丘东丈且专; //Field offset: 0x58
-	private bool 业与与丒业一丟丗丁; //Field offset: 0x59
+	private Vector3 丐业丏且丑丒丙不三; //Field offset: 0x30
+	private Vector3 丅七丒且丐七丝且一; //Field offset: 0x3C
+	private Vector3 一一丆丗上专上三丝; //Field offset: 0x48
+	private float 丘三丟三丈丆三七丘; //Field offset: 0x54
+	private bool 丕且丄专丞东丂丏不; //Field offset: 0x58
+	private bool 万七世丒丐丂丛专七; //Field offset: 0x59
 
 	public GrenadeTrigger() { }
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
 	internal void Update() { }
 
-	internal void 三专丏上三丛与且丕(Vector3 专丅下上丙丂丗七丁, Vector3 丁丂且世丘丐丆专丘) { }
+	internal void 丁丙丗丐丁丒丘丐丗(Rocket 业丛丁下丌丐丂上世) { }
 
-	internal void 下一丙且丏丟七丑与(Rocket 丐丒不上东丁丈上丁) { }
+	private void 丙丗丁丛一丂丙世丗() { }
 
-	private void 业丕不丌七业七三丙() { }
+	internal void 东丏丐丌丄丑丝不丅(Vector3 丌丟丄丈丛丌丕丞七, Vector3 丙丟与一万专丌丟丘) { }
 
 }

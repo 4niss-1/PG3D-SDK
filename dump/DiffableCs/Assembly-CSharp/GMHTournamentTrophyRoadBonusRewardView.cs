@@ -3,7 +3,7 @@
 internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒上丒专专丛丘七丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗东丏丌丙丕上丕上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒上丒专专丛丘七丟(int <>1__state) { }
+		public 丗东丏丌丙丕上丕上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -65,9 +65,9 @@ internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 	private List<UISprite> fillSprites; //Field offset: 0xA0
 	[SerializeField]
 	private float animSpeed; //Field offset: 0xA8
-	private GMHTournamentTrophyRoadView 三上下东万一丞丌一; //Field offset: 0xB0
-	private bool 丈丘上专丙七丒丏丕; //Field offset: 0xB8
-	private Coroutine 丏世丟下万丐丘丒丐; //Field offset: 0xC0
+	private GMHTournamentTrophyRoadView 下丙丂丐丂丞且丙丝; //Field offset: 0xB0
+	private bool 世与丟丘业一丝丆丙; //Field offset: 0xB8
+	private Coroutine 且丘丐丝一丁下一丑; //Field offset: 0xC0
 
 	public GMHTournamentTrophyRoadBonusRewardView() { }
 
@@ -77,19 +77,19 @@ internal sealed class GMHTournamentTrophyRoadBonusRewardView : PGBehaviour
 
 	public void U_ShowRewdInfo() { }
 
+	[IteratorStateMachine(typeof(丗东丏丌丙丕上丕上))]
+	private IEnumerator 万业丑丌丆东世丂业() { }
+
+	private void 下丕丏丈七丛丄业下() { }
+
+	internal void 丒丝专下专丐丛丛专() { }
+
+	private void 世丈丏下丄丌不丆丙() { }
+
 	[CompilerGenerated]
-	private void 丈不丙上丅丟丟东丗() { }
-
-	private void 不上丗丏专丕万三丏() { }
+	private void 丙三专丌一丕世丝七() { }
 
 	[CompilerGenerated]
-	private void 丑丑丗一一丐丕东专() { }
-
-	internal void 丒丁万丄与丕一专丆() { }
-
-	[IteratorStateMachine(typeof(丒上丒专专丛丘七丟))]
-	private IEnumerator 丘丄丆东不东丙丅丛() { }
-
-	private void 丝丄专丂丞丘三丗丈() { }
+	private void 丞不丙丑七东上丟丁() { }
 
 }

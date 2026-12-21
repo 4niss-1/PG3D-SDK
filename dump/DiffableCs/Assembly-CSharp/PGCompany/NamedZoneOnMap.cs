@@ -5,9 +5,9 @@ public class NamedZoneOnMap : AreaBase
 	public BoxCollider Zone; //Field offset: 0x60
 	public string Tag; //Field offset: 0x68
 	public string LocalizationKey; //Field offset: 0x70
-	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x78
+	private Transform 专一且丕丞与七丄丂; //Field offset: 0x78
 
-	private Transform 丅世世丐三万世三三
+	private Transform 丆丈丟下丏丗下丟下
 	{
 		private get { } //Length: 138
 	}
@@ -16,12 +16,12 @@ public class NamedZoneOnMap : AreaBase
 
 	protected virtual void Awake() { }
 
-	private void OnTriggerEnter(Collider 丑下世不丗丕丞丛丗) { }
+	private void OnTriggerEnter(Collider 丟丈丘东丂丛上丌且) { }
 
-	internal bool 丂与丞七万丒上丕丅(Vector3 丑丝丆丅东丙丙丂丗) { }
+	internal static string 丁丒世丈业丑丂业业(string 丘丝丛丌丌七丏东丗) { }
 
-	private Transform 与丕世且丞丄丝七丗() { }
+	private Transform 专丐丈七丅丌且丆丂() { }
 
-	internal static string 丘丝世丁丅下丁丌与(string 世丑丞丄一与丞业专) { }
+	internal bool 丛丗丛上东丗一业上(Vector3 业丝业丈三且七丞世) { }
 
 }

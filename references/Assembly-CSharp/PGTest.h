@@ -17,8 +17,8 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGTest"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},
     {"PGTest"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 18, -1},
     {"PGTest"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 20, -1},
-    {"PGTest"sv, "method"sv, "一丅七下丑丏一三丒"sv, "private void 一丅七下丑丏一三丒() { }"sv, ""sv, 22, -1},
-    {"PGTest"sv, "method"sv, "丅七丏丟与专丆丘丛"sv, "private void 丅七丏丟与专丆丘丛() { }"sv, ""sv, 24, -1},
-    {"PGTest"sv, "method"sv, "丏万万七三丟丝且丅"sv, "private void 丏万万七三丟丝且丅() { }"sv, ""sv, 26, -1},
+    {"PGTest"sv, "method"sv, "万一丙且一业丗丈世"sv, "private void 万一丙且一业丗丈世() { }"sv, ""sv, 22, -1},
+    {"PGTest"sv, "method"sv, "丈丁丑丕丛世专丞业"sv, "private void 丈丁丑丕丛世专丞业() { }"sv, ""sv, 24, -1},
+    {"PGTest"sv, "method"sv, "丙丁丄丝不不业丞丝"sv, "private void 丙丁丄丝不不业丞丝() { }"sv, ""sv, 26, -1},
 }};
 }

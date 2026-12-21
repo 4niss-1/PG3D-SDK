@@ -10,40 +10,40 @@ internal sealed class TeamController : MonoBehaviour
 	internal List<NetworkStartTable> firstTeamTables; //Field offset: 0x30
 	[SerializeField]
 	internal List<NetworkStartTable> secondTeamTables; //Field offset: 0x38
-	internal int 丂丘上丑东且丕丏丐; //Field offset: 0x40
-	internal int 丄丐世丌丂丕丒丁万; //Field offset: 0x44
-	internal float 丏丁上丝丞丛不丁业; //Field offset: 0x48
-	internal float 丛丌世业丙丄丄丂丌; //Field offset: 0x4C
-	private 上下丅丕专丆上丏丞 丐丝与丒上丒与上上; //Field offset: 0x50
+	internal int 万丘上丅丑丒一丁丆; //Field offset: 0x40
+	internal int 不丐丅丌专一丗丁下; //Field offset: 0x44
+	internal float 丛东丆业丁且丟丌三; //Field offset: 0x48
+	internal float 专一丏丄丄丂丑丑丛; //Field offset: 0x4C
+	private 丙丕三丅丁且世丄且 专三世丏业丕丐业丂; //Field offset: 0x50
 
-	internal int 七与万专丑业世丅丑
+	internal List<NetworkStartTable> 丅一丆不丟专一丟丑
+	{
+		internal get { } //Length: 315
+	}
+
+	internal int 丆丙丌丌丅丄丘专丏
+	{
+		internal get { } //Length: 60
+	}
+
+	internal int 丏下丁与丌丂七东不
 	{
 		internal get { } //Length: 72
 	}
 
-	internal List<NetworkStartTable> 上丌不丕不专丄丝丙
+	internal List<NetworkStartTable> 丕业一丝丛一万与下
 	{
 		internal get { } //Length: 315
 	}
 
-	internal int 丌丝丌丅丁专丗一丅
-	{
-		internal get { } //Length: 60
-	}
-
-	internal List<NetworkStartTable> 丗丑丈丝且丝万丝丞
-	{
-		internal get { } //Length: 315
-	}
-
-	internal int 丘丅下不丐丝世丝丑
-	{
-		internal get { } //Length: 60
-	}
-
-	internal int 丟丅丌丅丒丆丛业丞
+	internal int 丙丌丑上丌丕下丟三
 	{
 		internal get { } //Length: 112
+	}
+
+	internal int 丙丙三世不丌专丝与
+	{
+		internal get { } //Length: 60
 	}
 
 	public TeamController() { }
@@ -52,32 +52,32 @@ internal sealed class TeamController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	public void RemovePlayer(Player_move_c 一丐丈世丐世丙丙一) { }
+	public void RemovePlayer(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal bool 一丏且丅丕业丝且丄() { }
+	private void 丁丏丄丄丅丒丅丆丈() { }
 
-	internal int 丁七丘七不丒丘丄丐() { }
+	internal List<NetworkStartTable> 丂丐丘丛万丅一丞丌() { }
 
-	internal void 七与一丌丑丒且且世(Player_move_c 一丐丈世丐世丙丙一, int 丐丑丛丙丛万丁丑不) { }
+	internal bool 丅丈万三丕一专世三() { }
 
-	internal int 丄与丏丘丑丁与丗丄() { }
+	internal int 丆东丈且丒丑东上丞() { }
 
-	internal void 下丘世世业丟丝丄丐(int 丝业丙丂丌业东丒下, int 万三世下与丛丁丏上) { }
+	internal void 三世丆下丞一上丁丅() { }
 
-	internal void 不且专专丑业东上一() { }
+	internal void 三丞丑丌丘丂丏丄丙() { }
 
-	internal int 丏世丟且丗丁丄丛万() { }
+	internal void 丌丁丏东丒丕丛丝下(int 东丞东丂丒丘丒丘丙, int 与世丏丛丁且丙丙丑) { }
 
-	internal int 丐丗世七丘万丞丝世() { }
+	internal bool 丗万丗丈上万丘世丙() { }
 
-	internal bool 且丂丄丝丛东七丄丝() { }
+	internal int 且丈与丄丁与丒与丟() { }
 
-	internal List<NetworkStartTable> 且丗丆丙丗丅上丂且() { }
+	internal List<NetworkStartTable> 业丐七业丄七丗丝世() { }
 
-	internal void 且丙丒不丌一丘业丒() { }
+	internal void 丛丑丐丄上一丏丏丈(Player_move_c 且丈丂下万专丆丅丅, int 专七不七丄丂丛丄丞) { }
 
-	private void 世与丆丑丐丑专与丏() { }
+	internal int 丛东不丂丆丞业丁世() { }
 
-	internal List<NetworkStartTable> 丛丗万丌东丑丒丏丄() { }
+	internal int 丟丐丏下丝丛世丕七() { }
 
 }

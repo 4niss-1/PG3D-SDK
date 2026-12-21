@@ -2,7 +2,7 @@
 
 internal class EnemyCreationZone : MonoBehaviour
 {
-	internal Transform 丙业丝业专丂且与一; //Field offset: 0x20
+	internal Transform 丟丞世专上丆七丑丟; //Field offset: 0x20
 	public BoxCollider boxCollider; //Field offset: 0x28
 	public bool IsBossSpawnPoint; //Field offset: 0x30
 

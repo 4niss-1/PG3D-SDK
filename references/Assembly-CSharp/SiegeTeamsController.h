@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"SiegeTeamsController"sv, "method"sv, "SiegeTeamsController"sv, "public SiegeTeamsController() { }"sv, ""sv, 8, -1},
     {"SiegeTeamsController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"SiegeTeamsController"sv, "method"sv, "Clear"sv, "public void Clear() { }"sv, ""sv, 12, -1},
-    {"SiegeTeamsController"sv, "method"sv, "不一丂丛丘丝丙七丆"sv, "internal void 不一丂丛丘丝丙七丆(List<NetworkStartTable> 丘丏且丘三丅丝世丄, List<NetworkStartTable> 万且丌三丌丐丂丕丛, List<丐下丏丘三丙上三三> 丝与万业丞不丂业丄, List<丐下丏丘三丙上三三> 三丂丑七与世世与丏) { }"sv, ""sv, 14, -1},
-    {"SiegeTeamsController"sv, "method"sv, "丛不丆丕丕丒丗丅丁"sv, "internal void 丛不丆丕丕丒丗丅丁() { }"sv, ""sv, 16, -1},
+    {"SiegeTeamsController"sv, "method"sv, "丑丕丗丟丅三丑不丙"sv, "internal void 丑丕丗丟丅三丑不丙() { }"sv, ""sv, 14, -1},
+    {"SiegeTeamsController"sv, "method"sv, "丝丁丁专丒三丄专上"sv, "internal void 丝丁丁专丒三丄专上(List<NetworkStartTable> 丄丏丛丄丞与与丗丐, List<NetworkStartTable> 丈丘丈丆下丕万丑一, List<万不丝丐丝丘丈且丌> 丌丕丕丞丏不丗不且, List<万不丝丐丝丘丈且丌> 万下七丐下与丂丂丅) { }"sv, ""sv, 16, -1},
 }};
 }

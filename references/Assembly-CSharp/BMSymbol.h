@@ -42,7 +42,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"BMSymbol"sv, "method"sv, "get_offsetY"sv, "public int get_offsetY() { }"sv, ""sv, 62, -1},
     {"BMSymbol"sv, "method"sv, "get_uvRect"sv, "public Rect get_uvRect() { }"sv, ""sv, 64, -1},
     {"BMSymbol"sv, "method"sv, "get_width"sv, "public int get_width() { }"sv, ""sv, 66, -1},
-    {"BMSymbol"sv, "method"sv, "一丏丟丛三丑丑上与"sv, "public void 一丏丟丛三丑丑上与() { }"sv, ""sv, 68, -1},
-    {"BMSymbol"sv, "method"sv, "下丆丙一东丑丒丘一"sv, "public bool 下丆丙一东丑丒丘一(UIAtlas 七丏三上丛丗丒下丁) { }"sv, ""sv, 70, -1},
+    {"BMSymbol"sv, "method"sv, "万丑丟丗万下七与七"sv, "public void 万丑丟丗万下七与七() { }"sv, ""sv, 68, -1},
+    {"BMSymbol"sv, "method"sv, "丘丝下七丞七丄丂丂"sv, "public bool 丘丝下七丞七丄丂丂(UIAtlas 丏丌丆丈专丑世专与) { }"sv, ""sv, 70, -1},
 }};
 }

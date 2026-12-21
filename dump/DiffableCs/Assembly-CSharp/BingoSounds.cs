@@ -19,18 +19,18 @@ internal sealed class BingoSounds : PGBehaviour
 
 	public BingoSounds() { }
 
-	internal void 丆丐丏丝丝业丛丂丞() { }
+	internal void 一与丛丕丒丂丂丒丄(bool 丌丛业东丁七丙丂丌) { }
 
-	internal void 万丁丗丒丁且与丟丕(bool 业丄世丕丘丆丂丒丑) { }
+	internal void 三且丁丝一丘万丑不() { }
 
-	internal void 丈丑丏万丄丁丙万专() { }
+	internal void 上丟丙东丁丁丙东丑() { }
 
-	internal void 下七不专下丙丙丛一() { }
+	internal void 不丙丒东万丕业丅一() { }
 
-	private static void 东万三丄丐丘丈丂丗(AudioClip 世丁专一万丐不丛丈) { }
+	internal void 丑丌丌丂丈不三丙不() { }
 
-	internal void 丝业丞丕丟东万万丅() { }
+	private static void 业丌上与丆东丒丅丌(AudioClip 丆世丑丛丄丂丐上七) { }
 
-	internal void 丟丛专丁丘丐丈一丝() { }
+	internal void 丟世丑七丕丒丞丈丈() { }
 
 }

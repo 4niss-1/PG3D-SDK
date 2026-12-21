@@ -6,23 +6,23 @@ internal sealed class BoostersPanel : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不丝丐三丙丛不专丁, Int32> <>9__19_0; //Field offset: 0x8
+		public static Func<丏丁专且丗丟三丆三, Int32> <>9__19_0; //Field offset: 0x8
 		public static Func<Int32, String> <>9__27_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丈世丅业且丏业丛丂(不丝丐三丙丛不专丁 x) { }
+		internal string 不丂丕丐世丆丗专丅(int seconds) { }
 
-		internal string 丌丝丝万三丈丗专万(int seconds) { }
+		internal int 丏业丆丘上不一丆一(丏丁专且丗丟三丆三 x) { }
 
 	}
 
 	[SerializeField]
 	private UILabel _activateLabel; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<Int32> 下丙丗丘专丑世上世; //Field offset: 0x58
+	private Action<Int32> 与下丑不丗丝丞丝丝; //Field offset: 0x58
 	[SerializeField]
 	private BoosterCell _boosterCellPrefab; //Field offset: 0x60
 	[SerializeField]
@@ -35,13 +35,13 @@ internal sealed class BoostersPanel : PGBehaviour
 	private GameObject _enableServerTimeContainer; //Field offset: 0x80
 	[SerializeField]
 	private GameObject _disableServerTimeContainer; //Field offset: 0x88
-	private List<BoosterCell> 丘世专丙丌且丞丆三; //Field offset: 0x90
-	private List<GameModeCell> 丏三丄丅丐七丑下丅; //Field offset: 0x98
-	private BoosterCell 丆下丈丁丒世专丕下; //Field offset: 0xA0
-	private Func<Int32, String> 一丐丈丄丅丈丞丏丅; //Field offset: 0xA8
-	private List<不丝丐三丙丛不专丁> 与丝万业丕丘丄七一; //Field offset: 0xB0
+	private List<BoosterCell> 不丗丐丌世东丘丛丁; //Field offset: 0x90
+	private List<GameModeCell> 丁世丒丒丗丄丙且三; //Field offset: 0x98
+	private BoosterCell 七七丛丄丞丘丘上世; //Field offset: 0xA0
+	private Func<Int32, String> 专丌万业丂丂丐专丕; //Field offset: 0xA8
+	private List<丏丁专且丗丟三丆三> 丒丐七下丑丁丕丘丅; //Field offset: 0xB0
 
-	internal event Action<Int32> 下丙丗丘专丑世上世
+	internal event Action<Int32> 与下丑不丗丝丞丝丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -61,24 +61,24 @@ internal sealed class BoostersPanel : PGBehaviour
 
 	public void U_ActivateBooster() { }
 
-	private void 丐上丛三下专丟丁丘() { }
+	[CompilerGenerated]
+	internal void 丅丘丒丟丂丅丄丘三(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丐丘三丅三与世丝丑(List<与丁东一丛丕不丄丞> 与万丒东东丗丕下丑) { }
+	private void 与丟七丝上丅下丄与() { }
 
-	private void 丐丘三丅三与世丝丑(List<不丝丐三丙丛不专丁> 与万丒东东丗丕下丑) { }
+	internal void 且下一丙丝上上丞业(List<丅丐不丈丐下丒丝丈> 丐丒三不一丅丗丈业) { }
+
+	private void 丕一丁一三七丟丐东(List<丅丐不丈丐下丒丝丈> 世丟丞丝三丝丗丁丆) { }
+
+	private void 丕一丁一三七丟丐东(List<丏丁专且丗丟三丆三> 世丟丞丝三丝丗丁丆) { }
+
+	private void 丘丅业丅不丑丟丗丟() { }
+
+	internal void 丘丅业丅不丑丟丗丟(List<丏丁专且丗丟三丆三> 世丟丞丝三丝丗丁丆) { }
+
+	private void 业丌丐丗不丟东丌丙(BoosterCell 业丁丈东业丐丏与东) { }
 
 	[CompilerGenerated]
-	internal void 专东七丈与丂七丟丝(Action<Int32> 丞丟丙丅下万丒丙七) { }
-
-	private void 世丅专与且万丌丗七() { }
-
-	internal void 世丅专与且万丌丗七(List<不丝丐三丙丛不专丁> 与万丒东东丗丕下丑) { }
-
-	internal void 世丈不丐丟万专且下(List<与丁东一丛丕不丄丞> 丒丅丗与上丟丌丅丗) { }
-
-	private void 世丘丈丛且不丙丟业(BoosterCell 丏丑丘丛丝世丏丙丒) { }
-
-	[CompilerGenerated]
-	internal void 丙下上丟丕丗丅丌丐(Action<Int32> 丞丟丙丅下万丒丙七) { }
+	internal void 东丘专丄一专丐与专(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Sources/Scripts/NewsInLobby/MailboxGiftsEmptyState.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby"sv, "class"sv, "MailboxGiftsEmptyState"sv, "internal sealed class MailboxGiftsEmptyState : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "class"sv, "丆世丂丒东丙丙上丄"sv, "private sealed class 丆世丂丒东丙丙上丄"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.丆世丂丒东丙丙上丄"sv, "field"sv, "giftsTag"sv, "public 下丏丘丌丑东丞丅东 giftsTag; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.丆世丂丒东丙丙上丄"sv, "method"sv, "丆世丂丒东丙丙上丄"sv, "public 丆世丂丒东丙丙上丄() { }"sv, ""sv, 10, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.丆世丂丒东丙丙上丄"sv, "method"sv, "丕业丁丂丄丌丙丗下"sv, "internal int 丕业丁丂丄丌丙丗下(万丐东丗下世丅丗丄 x) { }"sv, ""sv, 12, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "class"sv, "上东下七上丛丏一东"sv, "private sealed class 上东下七上丛丏一东"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.上东下七上丛丏一东"sv, "field"sv, "giftsTag"sv, "public 上丛丐不丗三世与丑 giftsTag; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.上东下七上丛丏一东"sv, "method"sv, "上东下七上丛丏一东"sv, "public 上东下七上丛丏一东() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState.上东下七上丛丏一东"sv, "method"sv, "东丘上不且丄丒三丕"sv, "internal int 东丘上不且丄丒三丕(下丐东丄丝上丄丅丌 x) { }"sv, ""sv, 12, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "field"sv, "_goToMainStore"sv, "private UIButton _goToMainStore; //Field offset: 0x20"sv, "[SerializeField]"sv, 17, 32},
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "field"sv, "_goToPixelPassStore"sv, "private UIButton _goToPixelPassStore; //Field offset: 0x28"sv, "[SerializeField]"sv, 19, 40},
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "field"sv, "_inactiveButton"sv, "private GameObject _inactiveButton; //Field offset: 0x30"sv, "[SerializeField]"sv, 21, 48},
@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 25, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "U_GoToMainStore"sv, "public void U_GoToMainStore() { }"sv, ""sv, 27, -1},
     {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "U_GoToPixelPassStore"sv, "public void U_GoToPixelPassStore() { }"sv, ""sv, 29, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丂万丑丛丝丕丁业丛"sv, "private void 丂万丑丛丝丕丁业丛() { }"sv, ""sv, 31, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丏丄东丕三丈丕东丕"sv, "private void 丏丄东丕三丈丕东丕() { }"sv, ""sv, 33, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 35, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丙专丌丆丌业上丕丟"sv, "private void 丙专丌丆丌业上丕丟() { }"sv, ""sv, 37, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "业下丕且丛丏东丐丂"sv, "private bool 业下丕且丛丏东丐丂() { }"sv, ""sv, 39, -1},
-    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丛万丏丑东七丝七丁"sv, "private bool 丛万丏丑东七丝七丁() { }"sv, ""sv, 41, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "万丘丐丂上丆丙下丒"sv, "private void 万丘丐丂上丆丙下丒() { }"sv, ""sv, 31, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "三丈下丁丙且专丄与"sv, "private bool 三丈下丁丙且专丄与() { }"sv, ""sv, 33, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "下丒与丙上业万丂丒"sv, "private void 下丒与丙上业万丂丒() { }"sv, ""sv, 35, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丑不丒丕丈一丄专丞"sv, "private bool 丑不丒丕丈一丄专丞() { }"sv, ""sv, 37, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丑丙丌丅丟业丛一与"sv, "private void 丑丙丌丅丟业丛一与() { }"sv, ""sv, 39, -1},
+    {"PGCompany.Sources.Scripts.NewsInLobby.MailboxGiftsEmptyState"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 41, -1},
 }};
 }

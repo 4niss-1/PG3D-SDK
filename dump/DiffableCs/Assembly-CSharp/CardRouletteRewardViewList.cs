@@ -10,24 +10,24 @@ internal sealed class CardRouletteRewardViewList : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x60
 	[SerializeField]
 	private UIGrid grid; //Field offset: 0x68
-	private List<丗丛东丒丝丌一七丛> 丕丂世丒三万东丒且; //Field offset: 0x70
-	private List<CardRouletteRewardView> 丙上且丌丛丄丐世丒; //Field offset: 0x78
+	private List<不万专东专一与下丙> 丒丑丙丕上丄丆丟丙; //Field offset: 0x70
+	private List<CardRouletteRewardView> 一丏业丅业丅三专丂; //Field offset: 0x78
 
-	internal List<丗丛东丒丝丌一七丛> 专上下丆丆一丒专一
+	internal List<不万专东专一与下丙> 七东丆下一丞丂东七
 	{
 		internal get { } //Length: 5
 	}
 
 	public CardRouletteRewardViewList() { }
 
-	internal List<丗丛东丒丝丌一七丛> 万业七丆丄专丛丟三() { }
+	internal List<不万专东专一与下丙> 丁与丅与万业且丅丑() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(List<丗丛东丒丝丌一七丛> 下丐一丙万不丙丂丁) { }
+	internal void 丘丅业丅不丑丟丗丟(List<不万专东专一与下丙> 丁丄不丌丆丅丏丌丅) { }
 
 }

@@ -27,59 +27,59 @@ public class PropertyUI : MonoBehaviour
 	[SerializeField]
 	private UISprite frame; //Field offset: 0x70
 
-	internal UILabel 上一专丘上丐丂世业
+	internal UISprite 丂丒与丆丐丛丐丆丞
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UILabel 丌丂丌且专上丏且丙
+	internal UILabel 丂丘专丕丒丛下丑万
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UILabel 与丄与丑丛丑丒丕且
+	internal UILabel 丄丅丂上丗下丛三丑
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UISprite 丏东上丘业丘丄丝丂
+	internal UILabel 不东且丛东丛业丈丈
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UISprite 丒且丏丑七丂丒丗丐
+	internal UISprite 丏一上东丑丙业专且
 	{
 		internal get { } //Length: 5
 	}
 
 	public PropertyUI() { }
 
-	internal UISprite 七专丒丌丆一专不丐() { }
+	internal UILabel 丁丌与丒丁丝丆下东() { }
 
-	internal void 上丐下丞东上专丙三(int 丗与东七丂丂不世万, string 三丄丛丛丌丂三丂丏, float 丐丂丗丌丒一丄下与, float 万不丈丆丄丞丆东不, float 专丞不上丌丝丆丛东 = 0, bool 丟万丞丁丞且丞与丁 = false, string 丈一丈七万丗丁与业 = "") { }
+	internal void 丆丛丁丂东丕丑与丄(string 丌专专丈丕业丒丞世, int 一丗与丕丌丙业三丒, string 世七丈下丗丄丂丗丄, string 丏不且且丆丒业世丛, string 世丟下丝万丆丂且与, float 丅丞丅东丂且丑丂丘 = 0, Nullable<Color> 丌丆丗丙专丄东与丕 = null, Nullable<Color> 丝丆丅丟丕三七丞且 = null) { }
 
-	internal void 上丐下丞东上专丙三(int 丗与东七丂丂不世万, string 与丒丛丝丗世不不万, string 万丑丝丝丆下丑丈丙, float 丐丂丗丌丒一丄下与, float 万不丈丆丄丞丆东不, float 专丞不上丌丝丆丛东 = 0, bool 丟万丞丁丞且丞与丁 = false, string 丈一丈七万丗丁与业 = "") { }
+	internal void 丆丛丁丂东丕丑与丄(int 一丗与丕丌丙业三丒, string 世七丈下丗丄丂丗丄, string 丏不且且丆丒业世丛, string 世丟下丝万丆丂且与, float 丅丞丅东丂且丑丂丘 = 0, Nullable<Color> 丌丆丗丙专丄东与丕 = null, Nullable<Color> 丝丆丅丟丕三七丞且 = null) { }
 
-	internal void 上丐下丞东上专丙三(float 丐丂丗丌丒一丄下与, float 万不丈丆丄丞丆东不, float 专丞不上丌丝丆丛东 = 0, bool 丟万丞丁丞且丞与丁 = false, string 丈一丈七万丗丁与业 = "") { }
+	internal void 丆丛丁丂东丕丑与丄(int 一丗与丕丌丙业三丒, string 丅丐丝与一丌丛丑丒, string 世丟下丝万丆丂且与, float 丅丞丅东丂且丑丂丘 = 0, Nullable<Color> 丌丆丗丙专丄东与丕 = null, Nullable<Color> 丝丆丅丟丕三七丞且 = null) { }
 
-	internal UILabel 上丕丞丌丈丞万丑上() { }
+	internal void 丆丛丁丂东丕丑与丄(string 世丟下丝万丆丂且与, float 丅丞丅东丂且丑丂丘, Nullable<Color> 丌丆丗丙专丄东与丕 = null, Nullable<Color> 丝丆丅丟丕三七丞且 = null) { }
 
-	internal void 专且不业丘丄且丌不(int 丗与东七丂丂不世万) { }
+	internal UISprite 丌丁丂丗丂丁三丐东() { }
 
-	internal UILabel 丕一丁丘丂丐世下丁() { }
+	internal void 与专丟丛丁下七上丒() { }
 
-	internal void 世丞东丟不下东丛丁(string 丙丆丘一上东三丏丘, int 丗与东七丂丂不世万, string 与丒丛丝丗世不不万, string 万丑丝丝丆下丑丈丙, string 丗丟世下不不丂丄丁, float 东三世世东不丄丝丄 = 0, Nullable<Color> 丘东专丑七丗丌业世 = null, Nullable<Color> 丂东丒丐丛下丑一世 = null) { }
+	internal void 丑丑丟丅丑丕三三丂(int 一丗与丕丌丙业三丒, string 丅丐丝与一丌丛丑丒, float 丙丌不丙丑丅丐丄丌, float 丏丂上丞七丞丒东丟, float 丈丑与丏丈业丝下丕 = 0, bool 东专下七世七丑丅丙 = false, string 专专万丛丆丙丞丙丈 = "") { }
 
-	internal void 世丞东丟不下东丛丁(int 丗与东七丂丂不世万, string 与丒丛丝丗世不不万, string 万丑丝丝丆下丑丈丙, string 丗丟世下不不丂丄丁, float 东三世世东不丄丝丄 = 0, Nullable<Color> 丘东专丑七丗丌业世 = null, Nullable<Color> 丂东丒丐丛下丑一世 = null) { }
+	internal void 丑丑丟丅丑丕三三丂(int 一丗与丕丌丙业三丒, string 世七丈下丗丄丂丗丄, string 丏不且且丆丒业世丛, float 丙丌不丙丑丅丐丄丌, float 丏丂上丞七丞丒东丟, float 丈丑与丏丈业丝下丕 = 0, bool 东专下七世七丑丅丙 = false, string 专专万丛丆丙丞丙丈 = "") { }
 
-	internal void 世丞东丟不下东丛丁(int 丗与东七丂丂不世万, string 三丄丛丛丌丂三丂丏, string 丗丟世下不不丂丄丁, float 东三世世东不丄丝丄 = 0, Nullable<Color> 丘东专丑七丗丌业世 = null, Nullable<Color> 丂东丒丐丛下丑一世 = null) { }
+	internal void 丑丑丟丅丑丕三三丂(float 丙丌不丙丑丅丐丄丌, float 丏丂上丞七丞丒东丟, float 丈丑与丏丈业丝下丕 = 0, bool 东专下七世七丑丅丙 = false, string 专专万丛丆丙丞丙丈 = "") { }
 
-	internal void 世丞东丟不下东丛丁(string 丗丟世下不不丂丄丁, float 东三世世东不丄丝丄, Nullable<Color> 丘东专丑七丗丌业世 = null, Nullable<Color> 丂东丒丐丛下丑一世 = null) { }
+	internal UILabel 且与与丐丝丑丙丟丐() { }
 
-	internal void 丛丅下丕丛丏丞业丝() { }
+	internal UILabel 业上不业丟丅专三一() { }
 
-	internal UISprite 东三且上丕丞丅东丅() { }
+	internal void 丞业世丑三丈丑业丞(int 一丗与丕丌丙业三丒) { }
 
-	internal UILabel 丝丆专丞丌与业丂丙() { }
+	internal UISprite 丞丝丌丒丝一世丁丟() { }
 
 }

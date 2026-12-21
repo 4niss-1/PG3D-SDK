@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-internal class BreakableObjectsController : VTableHolder, 丌三业丗丞与丕下丅
+internal class BreakableObjectsController : VTableHolder, 丂丘东丈三丏专丈专
 {
-	internal static BreakableObjectsController 上业三三专丝世业世; //Field offset: 0x0
-	private List<BreakableObject> 与万丒东东丗丕下丑; //Field offset: 0x30
+	internal static BreakableObjectsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	private List<BreakableObject> 世丟丞丝三丝丗丁丆; //Field offset: 0x30
 	[HideInInspector]
 	public PhotonView photonView; //Field offset: 0x38
 	[SerializeField]
 	private bool stayDamageableAfterDestroy; //Field offset: 0x40
-	private double 且且且一丂专七上丙; //Field offset: 0x48
-	private List<Byte> 丟丏业丘丈丁三丏不; //Field offset: 0x50
-	private List<Byte> 丂丛丒丁下七丄丈丛; //Field offset: 0x58
-	private List<Int16> 丝上下丆下丆丑世七; //Field offset: 0x60
+	private double 不丟三下丙丁不丐丕; //Field offset: 0x48
+	private List<Byte> 专丄万丄一丌丝上不; //Field offset: 0x50
+	private List<Byte> 丅丅不丗丄东上丂丐; //Field offset: 0x58
+	private List<Int16> 丑专丑下丑世且上丛; //Field offset: 0x60
 
 	internal BreakableObjectsController() { }
 
@@ -19,36 +19,36 @@ internal class BreakableObjectsController : VTableHolder, 丌三业丗丞与丕�
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	public void ResetState() { }
 
-	public void SendDamage(short 东三丑丗丟丟丑丘与, float 七丆丞专东丙丁丁东) { }
+	public void SendDamage(short 丄三东丂丘丅丅丄一, float 不七业丕丆上丆丕下) { }
 
-	public void SendPlayDestroyEffect(short 东三丑丗丟丟丑丘与) { }
+	public void SendPlayDestroyEffect(short 丄三东丂丘丅丅丄一) { }
 
-	public void SendVisibleFireEffect(short 东三丑丗丟丟丑丘与, bool 丁丌不上丏丆东万东) { }
+	public void SendVisibleFireEffect(short 丄三东丂丘丅丅丄一, bool 丐世一丞专丆丑专丈) { }
 
 	private void Update() { }
 
-	private void 丄丈专丝下丐世万丆() { }
+	internal void 丈丌三丐下世丕丁丟(Int16[] 丗上丌世丗丛丅丈东, Byte[] 丌丞丒与丅万丛三丏) { }
 
-	private void 下丒丌丅三丁一丞不(int 东三丑丗丟丟丑丘与, bool 三丂丆丐丌丛东丆与) { }
+	internal void 丈丌三丐下世丕丁丟(Int16[] 丗上丌世丗丛丅丈东, Byte[] 丌丞丒与丅万丛三丏, Byte[] 丈丌不丏丌丄丗丏业) { }
 
-	private void 下丒丌丅三丁一丞不(short 东三丑丗丟丟丑丘与) { }
+	private void 专丟丕东丙丗丝丗上() { }
 
-	private void 丌与丒丑丌丐不丟丁(int 东三丑丗丟丟丑丘与, float 七丆丞专东丙丁丁东) { }
+	private void 丙丌下丕丗丝丘丈丝(int 丄三东丂丘丅丅丄一) { }
 
-	private void 丌与丒丑丌丐不丟丁(short 东三丑丗丟丟丑丘与, float 七丆丞专东丙丁丁东) { }
+	private void 丙丌下丕丗丝丘丈丝(short 丄三东丂丘丅丅丄一) { }
 
-	private void 不丘上东与丞与与丗(int 东三丑丗丟丟丑丘与) { }
+	private void 丛丄丛丂丏且下丕丏(int 丄三东丂丘丅丅丄一, bool 丝丅丂丟与且丆丗丐) { }
 
-	private void 不丘上东与丞与与丗(short 东三丑丗丟丟丑丘与) { }
+	private void 丛丄丛丂丏且下丕丏(short 丄三东丂丘丅丅丄一) { }
 
-	internal void 丙丘丈丕丒丈丄下丌(Int16[] 上丏丄丙丏丏丈与丝, Byte[] 丂丄丌丄丌丁业丟丒) { }
+	private void 丞丞丈专东丈丝丕上(int 丄三东丂丘丅丅丄一, float 不七业丕丆上丆丕下) { }
 
-	internal void 丙丘丈丕丒丈丄下丌(Int16[] 上丏丄丙丏丏丈与丝, Byte[] 丂丄丌丄丌丁业丟丒, Byte[] 丝丏专东丆东一一丆) { }
+	private void 丞丞丈专东丈丝丕上(short 丄三东丂丘丅丅丄一, float 不七业丕丆上丆丕下) { }
 
 }

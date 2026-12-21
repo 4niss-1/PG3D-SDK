@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PropertiesPopupController"sv, "field"sv, "grid"sv, "private UIGrid grid; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PropertiesPopupController"sv, "field"sv, "properties"sv, "private List<PropertyUI> properties; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PropertiesPopupController"sv, "field"sv, "heightRegulator"sv, "private UIWidget heightRegulator; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
-    {"PropertiesPopupController"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x38"sv, ""sv, 11, 56},
+    {"PropertiesPopupController"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x38"sv, ""sv, 11, 56},
     {"PropertiesPopupController"sv, "method"sv, "PropertiesPopupController"sv, "public PropertiesPopupController() { }"sv, ""sv, 13, -1},
     {"PropertiesPopupController"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 15, -1},
-    {"PropertiesPopupController"sv, "method"sv, "专与丆丈丁不上丝上"sv, "private void 专与丆丈丁不上丝上() { }"sv, ""sv, 17, -1},
-    {"PropertiesPopupController"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 且丌丏丒世丏丞专丝, int 丗与东七丂丂不世万) { }"sv, ""sv, 19, -1},
-    {"PropertiesPopupController"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 且丌丏丒世丏丞专丝) { }"sv, ""sv, 21, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丏业丟七丞丟丐丗丗"sv, "private void 丏业丟七丞丟丐丗丗() { }"sv, ""sv, 17, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丘丑丞且丅丈丑丄丄, int 一丗与丕丌丙业三丒) { }"sv, ""sv, 19, -1},
+    {"PropertiesPopupController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丘丑丞且丅丈丑丄丄) { }"sv, ""sv, 21, -1},
 }};
 }

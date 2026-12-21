@@ -6,13 +6,13 @@ internal sealed class USPViewComponentCommon : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__11_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__11_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丑丄丝上丑万万业一(上丕丂业丈丐七丆上 x) { }
+		internal bool 丝丈万丞专丏丗东丘(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -41,8 +41,8 @@ internal sealed class USPViewComponentCommon : SPViewComponentBase
 
 	public USPViewComponentCommon() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private Transform 丐一丅世丅世业丝万() { }
+	private Transform 丘不丟下丕丙丁丆丄() { }
 
 }

@@ -14,14 +14,14 @@ public sealed class UIScrollMover : MonoBehaviour
 
 		public <>c() { }
 
-		internal Transform 三一三丏丏丟丈万丗(GameObject o) { }
+		internal Transform 丌七世丞且东丈丕丞(GameObject o) { }
 
-		internal float 东丒丗上世丈万一丕(Transform i) { }
+		internal float 专丞丕丕丘不丕丑丅(Transform i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁业三丆下丌专丐丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂万三上丞丈丙与丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -47,7 +47,7 @@ public sealed class UIScrollMover : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁业三丆下丌专丐丟(int <>1__state) { }
+		public 丂万三上丞丈丙与丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,18 +67,18 @@ public sealed class UIScrollMover : MonoBehaviour
 
 	[SerializeField]
 	private GameObject _itemsContainer; //Field offset: 0x20
-	private bool 丂丘万专一东丞三七; //Field offset: 0x28
-	private UIScrollView 一世丅丄上一丕上丒; //Field offset: 0x30
+	private bool 丆丈七上东丒丕丐一; //Field offset: 0x28
+	private UIScrollView 不丄丅一丆万不专不; //Field offset: 0x30
 	public bool DetectEmptySides; //Field offset: 0x38
 	public bool InstantMoving; //Field offset: 0x39
 	public float MoveSpeed; //Field offset: 0x3C
 
-	public bool 下东万丁不一一丈丑
+	public bool 一下业三且丁丐丛丅
 	{
 		 get { } //Length: 5
 	}
 
-	private GameObject 丏七丗丘丆丌丕丏下
+	private GameObject 东丟丕丏丗丌丗世丞
 	{
 		private get { } //Length: 239
 	}
@@ -89,22 +89,22 @@ public sealed class UIScrollMover : MonoBehaviour
 
 	public bool get_IsMoving() { }
 
-	public void MoveTo(int 丄一丄业下丗上丞丏, Action 丐丏丝七丏东业丂丅 = null) { }
+	public void MoveTo(int 丞世丝七七丈丑丏丙, Action 七专丘丈世东丑丌丒 = null) { }
 
 	private void OnDisable() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丁业三丆下丌专丐丟))]
-	private IEnumerator 丄丁丒丁丂上丏丈丌(float 万丏丐丒七丁丙丈丕, bool 丁丄丆且上丛丗世丘, bool 且丟丆丗丙丕丏丈七, float 丛丞丌一丒且丑丛丈, Action 丐丏丝七丏东业丂丅) { }
+	[IteratorStateMachine(typeof(丂万三上丞丈丙与丅))]
+	private IEnumerator 丂丝丏丅丙丞与丘七(float 丅丑丌专丙专丞下丈, bool 丙丛丕丐丑丄丘世一, bool 一丁丅丘东一丝丗丌, float 丘丝下上七与丈丝七, Action 七专丘丈世东丑丌丒) { }
 
-	private GameObject 上上丛丛丏丅丏丗上() { }
+	private IEnumerable<Transform> 七丝丟丆丙下三丞丑() { }
 
-	private void 上与丄丂不万上下丏() { }
-
-	private IEnumerable<Transform> 与东丁一丞与与丟丏() { }
+	private GameObject 丅丄丈丝三丗丑且丘() { }
 
 	[CompilerGenerated]
-	private void 丘七丁丆丘丏丏世丅(UIGrid 上丐丄丞丏七且丂丈) { }
+	private void 丆丙丅专丞丆不东世(UIGrid 丏下丕丙丗丐丘丕三) { }
+
+	private void 丝丅与丁与丛世东丈() { }
 
 }

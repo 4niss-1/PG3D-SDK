@@ -8,16 +8,16 @@ internal sealed class MapProgressView : BaseProgressView
 	private UntilNextProgressView untilNextProgressViewView; //Field offset: 0x138
 	[SerializeField]
 	internal bool buyOnUnlock; //Field offset: 0x140
-	private List<MapProgressCellView> 丑专丛丙丈丅丞专丐; //Field offset: 0x148
-	private 业丑丕丕丗丕丗丝丞 丅上业七丒下丝且丞; //Field offset: 0x150
-	private 丄且丗丈丒丙丄东万 专万专一丗上丑丆不; //Field offset: 0x158
+	private List<MapProgressCellView> 丈世丙东上丆且丆不; //Field offset: 0x148
+	private 下专七七丒丆丏下丙 一丒丞且丗丂万丙不; //Field offset: 0x150
+	private 上且丝丌一丄一不世 业一丝丗丌且丗下丝; //Field offset: 0x158
 
-	internal List<MapProgressCellView> 丏丅不万丂丆世丐上
+	internal 下专七七丒丆丏下丙 丑下三丟一且且丁与
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 业丑丕丕丗丕丗丝丞 世丟三三丝万东丈丒
+	internal List<MapProgressCellView> 丙丞丄丘下业丂丂丅
 	{
 		internal get { } //Length: 8
 	}
@@ -28,30 +28,30 @@ internal sealed class MapProgressView : BaseProgressView
 
 	protected virtual void OnEnable() { }
 
-	private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
+	private void 丄丏三丄丟丘丏一东() { }
 
-	private void 丈丁世不丒丗业丑上() { }
+	private void 丆世一丏业丌且丈业(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
 
-	internal 业丑丕丕丗丕丗丝丞 三丌丛与丗丈丄丘丈() { }
+	private void 丆业不业丏丈丄上丛(MapProgressCellView 丁专丂下丁丆七与上) { }
 
-	private void 上三丈丄万专丄与丝(MapProgressCellView 丝丅上且丂七丝丅上) { }
+	private void 上丁一丟上丛丈下丄() { }
 
-	private void 丏丂世丗丐一丙三三() { }
+	protected virtual void 丌不丁丏丂丟不丌下() { }
 
-	protected virtual void 丐且世万丏世丘一丌() { }
+	protected void 丐丅不丘丛七世丕不() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	protected virtual void 丐三丆丅上世丆丑丛() { }
 
-	protected virtual void 专丞丁东与专不丄丏() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	internal List<MapProgressCellView> 丗丈丈三业三丑下丑() { }
+	internal 下专七七丒丆丏下丙 且丆丝不丐丛丆丞专() { }
 
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
 
-	private void 丙七世丗与丘一丝丁(与丙丐丄丟万丏专东 丗丞丏与万业丘专业) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
-	protected void 丝丆丙丅丝丌丝丂三() { }
+	private void 丙丐丞丙世丘与且丄() { }
 
-	private void 丝三上丑丅丗一丅丒() { }
+	internal List<MapProgressCellView> 丝丑一丌丝丏一专丕() { }
 
 }

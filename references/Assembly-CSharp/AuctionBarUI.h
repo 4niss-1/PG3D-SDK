@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"AuctionBarUI"sv, "field"sv, "progressBarBase"sv, "private UISprite progressBarBase; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"AuctionBarUI"sv, "field"sv, "progressBarGradient"sv, "private UISprite progressBarGradient; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"AuctionBarUI"sv, "method"sv, "AuctionBarUI"sv, "public AuctionBarUI() { }"sv, ""sv, 12, -1},
-    {"AuctionBarUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丑世丌丛丐丝丈且七, int 丛丆丗专丗一世丙专) { }"sv, ""sv, 14, -1},
+    {"AuctionBarUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丙丂与丘丂丁丂丛丈, int 丈丞万丕专七丆丝丙) { }"sv, ""sv, 14, -1},
 }};
 }

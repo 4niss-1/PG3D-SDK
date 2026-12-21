@@ -2,10 +2,10 @@
 
 internal sealed class SettingsWindowManager : PGBehaviour
 {
-	private const string 丈世丆丛丏丕丟业丏; //Field offset: 0x0
-	internal static SettingsWindowManager 丑一三丏不丞上丅万; //Field offset: 0x0
+	private const string 丝下丛与丛丑万万丅; //Field offset: 0x0
+	internal static SettingsWindowManager 下专专丆丞下东丂万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丑且丆世万与东丂七; //Field offset: 0x8
+	private static Action 丙丝七丁不丏丞东业; //Field offset: 0x8
 	public ButtonHandler backButton; //Field offset: 0x50
 	public ButtonHandler gamepadSettingsBtn; //Field offset: 0x58
 	public WidgetLayout widgetLayout; //Field offset: 0x60
@@ -19,14 +19,14 @@ internal sealed class SettingsWindowManager : PGBehaviour
 	private GameObject setDefConfirmWindow; //Field offset: 0x98
 	[SerializeField]
 	private ChangeButtonWindow changeButtonWindow; //Field offset: 0xA0
-	private PurchaseSettingsBanner 与且万万丙丝丗三丏; //Field offset: 0xA8
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0xB0
+	private PurchaseSettingsBanner 专丕丆丑下丌与下丁; //Field offset: 0xA8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0xB0
 	[CompilerGenerated]
-	private bool <七专丛丒七与丅与丛>k__BackingField; //Field offset: 0xB8
-	internal UnityAction 下丞丈丈丙丏三业万; //Field offset: 0xC0
-	private IDisposable 丂丑丝丙丐与丏丁丑; //Field offset: 0xC8
+	private bool <万一丘丟三东上七丈>k__BackingField; //Field offset: 0xB8
+	internal UnityAction 上不丙丒丝丄丟一丐; //Field offset: 0xC0
+	private IDisposable 三三丈东一丈七丟丐; //Field offset: 0xC8
 
-	internal static event Action 丑且丆世万与东丂七
+	internal static event Action 丙丝七丁不丏丞东业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -34,22 +34,7 @@ internal sealed class SettingsWindowManager : PGBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal bool 丄丄丄世丂丗丕丅丐
-	{
-		internal get { } //Length: 99
-	}
-
-	internal bool 丄世丒不与丆丂三一
-	{
-		internal get { } //Length: 64
-	}
-
-	internal bool 不丕下丕丝丗专丐丟
-	{
-		internal get { } //Length: 492
-	}
-
-	internal bool 丐丈丌丈丐专丐丞三
+	internal bool 丁业万不与丝丒丒丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -57,9 +42,24 @@ internal sealed class SettingsWindowManager : PGBehaviour
 		internal set { } //Length: 7
 	}
 
-	internal bool 丑丅丈丈东万丁丐不
+	internal bool 七丘丒丙丄东与丞丛
+	{
+		internal get { } //Length: 64
+	}
+
+	internal bool 丈专东丏丏一丅丕丂
+	{
+		internal get { } //Length: 99
+	}
+
+	internal bool 不丞丙丌三丐下下丝
 	{
 		internal get { } //Length: 469
+	}
+
+	internal bool 丕丞与业万丅与丑东
+	{
+		internal get { } //Length: 492
 	}
 
 	private static SettingsWindowManager() { }
@@ -86,60 +86,60 @@ internal sealed class SettingsWindowManager : PGBehaviour
 
 	public void U_MethodClick() { }
 
-	private void 一丘万丂万东且世业(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 且与三三东下东世不) { }
+	private void 一不丏丕世丗丁不丑(Dictionary<KeyMappingTabData, List`1<KeyActionData>> 专丈丅业世丗丘世东) { }
 
-	private void 丁丛三丅丌丛三不与() { }
+	internal void 七丁丐东丅丝世丝丁(string 七丟丈丁丐丅专上与, object 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丁丞丒下丆东上丘丈(string 丘丗东丗丒丄丂与业) { }
+	private void 丄世丙丒丝丗丁且丛(GameObject 丆丅丐丌丄世丁丟且) { }
 
-	[CompilerGenerated]
-	private void 丂专丁业丛上一业丈() { }
+	internal bool 丄东丏丟专丂丑丄丗() { }
 
-	internal void 七丆丘丒丄丁丆不与() { }
+	private void 丄丟丞万丐丄业丅一(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal bool 丄丁丗丐专七丝丄丘() { }
+	private bool 丅丁丘丟丟丑万七万() { }
 
-	private void 丄专下丘丏上丁丗丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丅专丄丑丙丘东丁丝(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 万丆丙丗七世丅世丟(string 丕丆与丙丐丑丄丁且, object 丞丟丙丅下万丒丙七) { }
+	internal bool 丆丘且丗上不业丌三() { }
 
-	private void 下不丆丛丆万丑万丕(bool 丗与七丏丝丄丙上丅) { }
+	private void 三下丗且丛东丐丒业() { }
 
-	internal bool 下世丝丘与丞丁丐丄() { }
+	internal bool 上不世且丆世丟丌丘() { }
 
-	internal bool 下丝丐与与丗丕专一() { }
-
-	private void 丌丒上丒世丐丑丏丁(GameObject 丄业丑业丂丕下丈与) { }
-
-	internal void 丏七丆丗三丙丌丌下() { }
+	private void 下丒不丟且七丑丈专() { }
 
 	[CompilerGenerated]
-	internal void 丑丒业且丆上世一丌(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 丌丝丐七三丞丞世七() { }
 
-	private void 丒万下上丕丒三丙专() { }
+	private void 不丗东丟丛业世下丕(bool 且丁三不丈专丒专丏) { }
 
 	[Conditional("RILISOFT_DEBUG")]
-	private void 丒且丑下七丑丙一丏() { }
+	private void 丏丑丗丁丝丈三丙一() { }
 
-	private void 丒丙专丒丗丘丙七丒(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丏丙丄上东丝世上丘(string 丐丁专七丟丁一丞丟) { }
 
-	private void 专丈三世业丐下丗丞() { }
-
-	private void 且丁丝世丗丏丗丙一() { }
+	private void 丐丘下丛丆万专一七() { }
 
 	[CompilerGenerated]
-	internal static void 丕丁丅不丞万丕不丟(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丑丄万丑东世丟丄与(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丕丈丗一三丑专业丝() { }
-
-	private bool 丘丞与万一上上丒丗() { }
-
-	private void 丙丄上丗丗丅丄丁丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丗丟丅七万丌丒丈丘() { }
 
 	[CompilerGenerated]
-	internal bool 东丏丌东丁一丌丏丑() { }
+	private void 丕万上丝上丆丘丛且() { }
 
 	[CompilerGenerated]
-	internal static void 丝丄丗丌丄丌丛七万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丘丂东丏七专丈上东(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 业丄丘丈下且丌丒丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	[CompilerGenerated]
+	internal void 业不丅丞丆丐丙丛万(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丛丈丞丛下丁三丂丅() { }
+
+	internal bool 丝世七丝丙丆丘丘且() { }
+
+	internal void 丟万且不丑丆且丂丝() { }
 
 }

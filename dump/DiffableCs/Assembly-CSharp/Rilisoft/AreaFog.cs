@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class AreaFog : AreaBase
 {
 	[CompilerGenerated]
-	private sealed class 丞丘丟丂丁丟上三丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟一丘丄丘丛且万丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +30,7 @@ public class AreaFog : AreaBase
 		}
 
 		[DebuggerHidden]
-		public 丞丘丟丂丁丟上三丞(int <>1__state) { }
+		public 丟一丘丄丘丛且万丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,22 +49,22 @@ public class AreaFog : AreaBase
 	}
 
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private FogSettings _prevSettings; //Field offset: 0x60
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private SkySettings _prevSkySettings; //Field offset: 0x68
 	[SerializeField]
 	private FogSettings _settings; //Field offset: 0x70
 	[SerializeField]
 	private SkySettings _skySettings; //Field offset: 0x78
-	private CancellationTokenSource 一一一丈丄七丙与专; //Field offset: 0x80
+	private CancellationTokenSource 丗专丈丟三丞世丌与; //Field offset: 0x80
 	[SerializeField]
 	private float animationTime; //Field offset: 0x88
 	[SerializeField]
 	private bool changeSky; //Field offset: 0x8C
 
-	private bool 丗丕丟丌丁万不丒上
+	private bool 不世丈丈丞下丝一丞
 	{
 		private get { } //Length: 67
 	}
@@ -73,13 +73,13 @@ public class AreaFog : AreaBase
 
 	protected virtual void Awake() { }
 
-	public virtual void CheckIn(GameObject 丌丆丆丘丞丁一丘且) { }
+	public virtual void CheckIn(GameObject 丟丛上丗三丒丗丘丁) { }
 
-	public virtual void CheckOut(GameObject 且丆丑不丄且丂东与) { }
+	public virtual void CheckOut(GameObject 丘丞丏下且丛丒上丈) { }
 
-	[IteratorStateMachine(typeof(丞丘丟丂丁丟上三丞))]
-	private IEnumerator 与丕与下专万丝丙丙(FogSettings 七下丒丅上三业丝不, SkySettings 三一丅万丕七丑丌丏, float 丏一丒上丛丝丏三丌, CancellationToken 世丙上丙与不三上且) { }
+	private bool 丁丝丝一世丂一丟丞() { }
 
-	private bool 世丆丛七下东七丒丅() { }
+	[IteratorStateMachine(typeof(丟一丘丄丘丛且万丕))]
+	private IEnumerator 业七丐丄不丞且万东(FogSettings 丛丆世丑丌三丌丙东, SkySettings 丑丄丑丟丘东万丌上, float 丄且丙丐上丞丅且丅, CancellationToken 丏丙七丙丘与丅丏不) { }
 
 }

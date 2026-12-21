@@ -4,7 +4,7 @@ public class ParticleFromStack : MonoBehaviour
 {
 	public ParticleStackController fromStack; //Field offset: 0x20
 	public float lifeTime; //Field offset: 0x28
-	private float 专专丁万丕与东不丅; //Field offset: 0x2C
+	private float 且与丂业丂丞丙丌丏; //Field offset: 0x2C
 
 	public ParticleFromStack() { }
 

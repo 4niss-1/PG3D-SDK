@@ -3,57 +3,18 @@ namespace Rilisoft;
 public abstract class AbstractGameEventView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑丂且丗业且丏业不 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AbstractGameEventView <>4__this; //Field offset: 0x20
-		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丑丂且丗业且丏业不(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丁丒丆丆下丑丌丅
+	private sealed class 下七万下丟丅丞丘丂
 	{
 		public DroppedItemData lastDroppedItem; //Field offset: 0x10
 
-		public 丗丁丒丆丆下丑丌丅() { }
+		public 下七万下丟丅丞丘丂() { }
 
-		internal bool 丘七与三丑丒丁上丘(GameEventItemContainer c) { }
+		internal bool 七不丌丞丙三丏且丛(GameEventItemContainer c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丄三丟丌下一七丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丞丒丕专专下上丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -85,7 +46,7 @@ public abstract class AbstractGameEventView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丄三丟丌下一七丅(int <>1__state) { }
+		public 丑丞丒丕专专下上丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -103,21 +64,60 @@ public abstract class AbstractGameEventView : MonoBehaviour
 
 	}
 
-	protected const string 东丙丂丗丒丘丈不丅; //Field offset: 0x0
-	protected const string 且丌东丗丗上丁丑丅; //Field offset: 0x0
-	protected const string 丟丝丛丄三万丙丛东; //Field offset: 0x0
-	internal static bool 业丌专丏丒丙丄丑世; //Field offset: 0x0
-	internal static Action<GameEventItem> 七丅万丌专丙丒丕丈; //Field offset: 0x8
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
-	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x28
-	protected bool 丞丏丒丑丄一丘万丗; //Field offset: 0x38
 	[CompilerGenerated]
-	private 丝丒七不丟丄丕下丄 <丘丄专丁丈丄丛丒丂>k__BackingField; //Field offset: 0x40
+	private sealed class 丕丌下世不万丁且丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public AbstractGameEventView <>4__this; //Field offset: 0x20
+		private WaitForSeconds <waitForSeconds>5__2; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丕丌下世不万丁且丟(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	protected const string 丆与七不丏下丈世丈; //Field offset: 0x0
+	protected const string 丗三丞丂丒丛三万与; //Field offset: 0x0
+	protected const string 上上三世世七丈丒丟; //Field offset: 0x0
+	internal static bool 业丄丏丕丟丑丏业世; //Field offset: 0x0
+	internal static Action<GameEventItem> 丞丂丝丞下万不丈丞; //Field offset: 0x8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private Vector4 三丁丛丌东丛且丈丐; //Field offset: 0x28
+	protected bool 世七世丏丁丞丌丟丌; //Field offset: 0x38
 	[CompilerGenerated]
-	private bool <丘丄不丄丝丝丘东且>k__BackingField; //Field offset: 0x48
+	private 业丕丆三丁丏丒且丒 <丒丏丝丝丅丝与且业>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private float <世丌丄世丌与且一下>k__BackingField; //Field offset: 0x4C
-	private bool 丟丅丞不丞丙专不七; //Field offset: 0x50
+	private bool <一丑世丛丘丑丙丗业>k__BackingField; //Field offset: 0x48
+	[CompilerGenerated]
+	private float <丕丁丆世丘丗丄丕丟>k__BackingField; //Field offset: 0x4C
+	private bool 丛丘丏东万业不且丙; //Field offset: 0x50
 	[SerializeField]
 	protected UILabel _endTimerLabel; //Field offset: 0x58
 	[SerializeField]
@@ -154,15 +154,13 @@ public abstract class AbstractGameEventView : MonoBehaviour
 	[SerializeField]
 	private AnimationCurve _stopCurve; //Field offset: 0xD8
 
-	protected 丝丒七不丟丄丕下丄 一丂丆上七专丂三下
+	public abstract bool 丂三丈世丏丗七丈丙
 	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		 set { } //Length: 13
+		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
-	protected private float 丄丐丁丈丟丁丟东丙
+	protected private float 丂三丗且丅七丂丕不
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -170,12 +168,26 @@ public abstract class AbstractGameEventView : MonoBehaviour
 		private set { } //Length: 6
 	}
 
-	public 丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟
+	public 业丕丆三丁丏丒且丒 丒丐一世丁不与专万
 	{
 		 get { } //Length: 5
 	}
 
-	public private bool 丑不万与丁且丝世万
+	public abstract bool 专一万三万上一不丕
+	{
+		 get { } //Length: 0
+		 set { } //Length: 0
+	}
+
+	protected 业丕丆三丁丏丒且丒 丗丅丟世上丐丂上丝
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
+	}
+
+	public private bool 丗三丏万丒丞丑丟七
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -183,87 +195,75 @@ public abstract class AbstractGameEventView : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public abstract bool 且丁丁业丐丘一七丆
-	{
-		 get { } //Length: 0
-		 set { } //Length: 0
-	}
-
-	public abstract bool 世且丒不东万专下三
-	{
-		 get { } //Length: 0
-		 set { } //Length: 0
-	}
-
 	private static AbstractGameEventView() { }
 
 	protected AbstractGameEventView() { }
 
-	public abstract void CloseChests(Action 丙业丅丈丌东丗与丅, bool 且丁丏丂丌且专丟丘 = false) { }
+	public abstract void CloseChests(Action 丌丌丈丗丑丅业丈丆, bool 丗丕丒丗不丏丛七丐 = false) { }
 
 	public abstract bool get_AnyAnimationsPlaying() { }
 
-	public 丝丒七不丟丄丕下丄 get_gameEvent() { }
+	public 业丕丆三丁丏丒且丒 get_gameEvent() { }
 
 	public abstract bool get_SpinActive() { }
 
 	[CompilerGenerated]
 	public bool get_ToCenterMoving() { }
 
-	public void MoveScrollTo(Transform 上世业且丁丝且丆丘, bool 专丂丁丞丙世丘丈三, int 上三且丏世丞丛万业) { }
+	public void MoveScrollTo(Transform 丗丛与丝丂丟业上丗, bool 丆丂专丈丂丗丗丘丂, int 与丒丟丅一上世下丙) { }
 
 	protected override void OnDisable() { }
 
 	protected override void OnEnable() { }
 
-	public abstract void Show(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, bool 丟与丐丂专丕丅丛不 = false) { }
+	public abstract void Show(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, bool 丗七丄丑丙丐丅丝丅 = false) { }
 
-	public override void ShowChest(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
+	public override void ShowChest(丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万) { }
 
 	public abstract void Shutdown() { }
 
-	public abstract void SpinTo(int 业丄业丈丙丂下丑上, List<GameEventItemData> 丂业万万不七业业丘) { }
+	public abstract void SpinTo(int 丟且丕丕专业丛丝丙, List<GameEventItemData> 丒丈东专丙丒上且万) { }
 
 	public override void UpdateProgressBar() { }
 
-	protected abstract void 丁丏丟丛丑世丄世世(bool 丞丟丙丅下万丒丙七) { }
+	internal Action 一业与专与丁下丁丈(bool 且专丆丑与丂丟不与) { }
 
-	protected override void 丁丗丄业丞东丐万且() { }
-
-	private void 丂丆丘丒专丅且丁一(GameEventScrollContainerView 丗丞丏与万业丘专业) { }
-
-	protected void 丂丆丙不且丆万丅丌(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }
+	[IteratorStateMachine(typeof(丑丞丒丕专专下上丑))]
+	private IEnumerator 丁丂七且专丁上丕三(GameObject 丅丆丏丄七丂丑世七, Vector3 三丘业东丛丗上丏丏, float 业丙丕丒丈东万丙丘, int 与丒丟丅一上世下丙) { }
 
 	[CompilerGenerated]
-	private void 七不丏世丑丐丄丗专(bool 丞丟丙丅下万丒丙七) { }
+	protected float 丁七不丆丒丐丟万丂() { }
 
 	[CompilerGenerated]
-	private void 丈丑丂丑一丞上业丕(float 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(丑丂且丗业且丏业不))]
-	protected override IEnumerator 下丐东下不丅丛丁世() { }
-
-	protected bool 下且且丂不业万丂丈() { }
-
-	private void 下丛丐丞丝丞丈丌业(int 三业专丐丈东丙专三) { }
-
-	internal Action 不丗不丐丑丏丅一丈(bool 丒丕三丗七且丑丄且) { }
+	private void 七丁与丄丛丛东丝业(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	protected float 丘丐专一专丟丑丛丟() { }
+	private void 丅丗七上丌丑丛世丛(bool 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(世丄三丟丌下一七丅))]
-	private IEnumerator 业丘七丈上丌三世专(GameObject 丕世上丌丆丌丑丆且, Vector3 上丑丘世专丗业东东, float 丗丅不丝万丝丂丁上, int 上三且丏世丞丛万业) { }
-
-	[CompilerGenerated]
-	protected void 业丘丘丞丅且丌世丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+	protected void 万丘七丅丛七丕丝丗(丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万) { }
 
 	[CompilerGenerated]
-	protected 丝丒七不丟丄丕下丄 丛丐三丏专丟万丙丗() { }
+	protected void 丈丏丁丂丞丗丆丙丂(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 东且与丙下世丁东丅() { }
+	private void 上不丞丞不丛世丙丅() { }
 
-	protected abstract void 丝上丛七丂丞不七丆(bool 丞丟丙丅下万丒丙七) { }
+	protected override void 与不上丐与丐丛丑丅() { }
+
+	protected abstract void 丏丈丅丘丕下东丒与(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丐下丞且丌丗七丏丏(GameEventScrollContainerView 世上丑丅丛七丏七丂) { }
+
+	private void 丑世与丒丞丗丕不三(int 与且丄丁下丂丒丕万) { }
+
+	protected bool 专业万东一业与丐丕() { }
+
+	[CompilerGenerated]
+	protected 业丕丆三丁丏丒且丒 丗与丆丛东丑与丛丒() { }
+
+	protected abstract void 世丞丌与丒东丐七丛(bool 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(丕丌下世不万丁且丟))]
+	protected override IEnumerator 业丆一丞丞不丌丈上() { }
 
 }

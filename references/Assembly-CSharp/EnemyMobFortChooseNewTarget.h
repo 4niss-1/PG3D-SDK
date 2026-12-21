@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EnemyMobFortChooseNewTarget.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "EnemyMobFortChooseNewTarget"sv, "internal sealed class EnemyMobFortChooseNewTarget : MobChooseNewTarget"sv, ""sv, 3, -1},
-    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "不不丅丟丅不东丒不"sv, "internal MyMobsCurrentAiState 不不丅丟丅不东丒不; //Field offset: 0x68"sv, ""sv, 5, 104},
-    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丑丟丂丈丕丛丕丙世"sv, "internal 丝丐不丈下丂且专丑 丑丟丂丈丕丛丕丙世; //Field offset: 0x70"sv, ""sv, 6, 112},
-    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "与三丒七丄不丑丞七"sv, "internal List<万丙丑丞不丞与丗丝> 与三丒七丄不丑丞七; //Field offset: 0x78"sv, ""sv, 7, 120},
-    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丛丑丟上世丄丒丟上"sv, "private PatrolModifierMoveInRadius 丛丑丟上世丄丒丟上; //Field offset: 0x80"sv, ""sv, 8, 128},
-    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丂与丈丟三丙丂丏丞"sv, "private float 丂与丈丟三丙丂丏丞; //Field offset: 0x88"sv, ""sv, 9, 136},
+    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丈三七业丏丘丆一且"sv, "internal MyMobsCurrentAiState 丈三七业丏丘丆一且; //Field offset: 0x68"sv, ""sv, 5, 104},
+    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "与七丕丗丙丕三丌丆"sv, "internal 丄丂下丈丒丟丟丒且 与七丕丗丙丕三丌丆; //Field offset: 0x70"sv, ""sv, 6, 112},
+    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丛丏万丕丂丑丆三丌"sv, "internal List<专丌一丅业上丘七七> 丛丏万丕丂丑丆三丌; //Field offset: 0x78"sv, ""sv, 7, 120},
+    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丈丈丘丗丈丐东丕专"sv, "private PatrolModifierMoveInRadius 丈丈丘丗丈丐东丕专; //Field offset: 0x80"sv, ""sv, 8, 128},
+    {"EnemyMobFortChooseNewTarget"sv, "field"sv, "丙丈丛三丟丆一丂不"sv, "private float 丙丈丛三丟丆一丂不; //Field offset: 0x88"sv, ""sv, 9, 136},
     {"EnemyMobFortChooseNewTarget"sv, "method"sv, "EnemyMobFortChooseNewTarget"sv, "public EnemyMobFortChooseNewTarget() { }"sv, ""sv, 11, -1},
     {"EnemyMobFortChooseNewTarget"sv, "method"sv, "OnDrawGizmosSelected"sv, "private void OnDrawGizmosSelected() { }"sv, ""sv, 13, -1},
-    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "SetTarget"sv, "private void SetTarget(世一世丝三丅丗东丏 上世业且丁丝且丆丘) { }"sv, ""sv, 15, -1},
+    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "SetTarget"sv, "private void SetTarget(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }"sv, ""sv, 15, -1},
     {"EnemyMobFortChooseNewTarget"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "与丁丈丟上下丑丁七"sv, "internal void 与丁丈丟上下丑丁七(PatrolModifierMoveInRadius 丟丅丙专丄丂专丕七) { }"sv, ""sv, 19, -1},
-    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "丕丝万丙丈丘丞丏丈"sv, "protected virtual void 丕丝万丙丈丘丞丏丈(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐) { }"sv, ""sv, 21, -1},
+    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "丑丆丑丙丝丂丂丆万"sv, "internal void 丑丆丑丙丝丂丂丆万(PatrolModifierMoveInRadius 丙不丘丏丐丌丆丕丁) { }"sv, ""sv, 19, -1},
+    {"EnemyMobFortChooseNewTarget"sv, "method"sv, "专丑丑丞丗丑七丈丐"sv, "protected virtual void 专丑丑丞丗丑七丈丐(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙) { }"sv, ""sv, 21, -1},
 }};
 }

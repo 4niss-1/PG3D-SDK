@@ -12,10 +12,10 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"GameEventEndingBanner"sv, "field"sv, "timerUi"sv, "private TimerUI timerUi; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"GameEventEndingBanner"sv, "field"sv, "text"sv, "private UILabel text; //Field offset: 0x68"sv, "[SerializeField]"sv, 8, 104},
     {"GameEventEndingBanner"sv, "field"sv, "description"sv, "private UILabel description; //Field offset: 0x70"sv, "[SerializeField]"sv, 10, 112},
-    {"GameEventEndingBanner"sv, "field"sv, "一丂丆上七专丂三下"sv, "private 丝丒七不丟丄丕下丄 一丂丆上七专丂三下; //Field offset: 0x78"sv, ""sv, 11, 120},
+    {"GameEventEndingBanner"sv, "field"sv, "丗丅丟世上丐丂上丝"sv, "private 业丕丆三丁丏丒且丒 丗丅丟世上丐丂上丝; //Field offset: 0x78"sv, ""sv, 11, 120},
     {"GameEventEndingBanner"sv, "method"sv, "GameEventEndingBanner"sv, "public GameEventEndingBanner() { }"sv, ""sv, 13, -1},
     {"GameEventEndingBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 15, -1},
-    {"GameEventEndingBanner"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }"sv, ""sv, 17, -1},
-    {"GameEventEndingBanner"sv, "method"sv, "丘丈丟丒世业下丏丙"sv, "private void 丘丈丟丒世业下丏丙() { }"sv, ""sv, 19, -1},
+    {"GameEventEndingBanner"sv, "method"sv, "专丐上丙下世丄丆丒"sv, "private void 专丐上丙下世丄丆丒() { }"sv, ""sv, 17, -1},
+    {"GameEventEndingBanner"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }"sv, ""sv, 19, -1},
 }};
 }

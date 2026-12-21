@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BadNetworkBlinkingController.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "BadNetworkBlinkingController"sv, "public class BadNetworkBlinkingController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BadNetworkBlinkingController"sv, "field"sv, "与丌丌丛丌不上丏业"sv, "private Material 与丌丌丛丌不上丏业; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"BadNetworkBlinkingController"sv, "field"sv, "丆丈业丝三丁与丈与"sv, "private UILabel 丆丈业丝三丁与丈与; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"BadNetworkBlinkingController"sv, "field"sv, "下丈丘丒不丑且丘专"sv, "private float 下丈丘丒不丑且丘专; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"BadNetworkBlinkingController"sv, "field"sv, "丑丌专东与三丗丂丐"sv, "private float 丑丌专东与三丗丂丐; //Field offset: 0x34"sv, ""sv, 8, 52},
-    {"BadNetworkBlinkingController"sv, "field"sv, "丛丞丞丝丟丏丂丁丂"sv, "private float 丛丞丞丝丟丏丂丁丂; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"BadNetworkBlinkingController"sv, "field"sv, "丌丟丆丗不丛丛丁三"sv, "private int 丌丟丆丗不丛丛丁三; //Field offset: 0x3C"sv, ""sv, 10, 60},
+    {"BadNetworkBlinkingController"sv, "field"sv, "丕三丂丌万且万一业"sv, "private Material 丕三丂丌万且万一业; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"BadNetworkBlinkingController"sv, "field"sv, "上上专与丏东丁丑丟"sv, "private UILabel 上上专与丏东丁丑丟; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"BadNetworkBlinkingController"sv, "field"sv, "丞丗丆丅与万丁下三"sv, "private float 丞丗丆丅与万丁下三; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"BadNetworkBlinkingController"sv, "field"sv, "七丙丕丝业丄世不丗"sv, "private float 七丙丕丝业丄世不丗; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"BadNetworkBlinkingController"sv, "field"sv, "丘一丐丛上七丑三丁"sv, "private float 丘一丐丛上七丑三丁; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"BadNetworkBlinkingController"sv, "field"sv, "七丑专上丛丆且业丑"sv, "private int 七丑专上丛丆且业丑; //Field offset: 0x3C"sv, ""sv, 10, 60},
     {"BadNetworkBlinkingController"sv, "method"sv, "BadNetworkBlinkingController"sv, "public BadNetworkBlinkingController() { }"sv, ""sv, 12, -1},
     {"BadNetworkBlinkingController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"BadNetworkBlinkingController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"BadNetworkBlinkingController"sv, "method"sv, "下丙丗丏丒不且丅丐"sv, "internal void 下丙丗丏丒不且丅丐() { }"sv, ""sv, 18, -1},
+    {"BadNetworkBlinkingController"sv, "method"sv, "万专丘丝且丝丙东丟"sv, "internal void 万专丘丝且丝丙东丟() { }"sv, ""sv, 18, -1},
 }};
 }

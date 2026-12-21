@@ -2,29 +2,29 @@
 
 internal sealed class TemplateEventViewComonentInfoBanner : TemplateEventViewComonentBase
 {
-	private static readonly HashSet<TemplateEventViewComonentInfoBanner> 丂万丞丂丆与丄丆丆; //Field offset: 0x0
+	private static readonly HashSet<TemplateEventViewComonentInfoBanner> 丏丆万与且丕一丏丈; //Field offset: 0x0
 	[SerializeField]
 	private TemplateEventViewLoader infoViewLoader; //Field offset: 0x70
 	[SerializeField]
 	private RewardsListFirstAnimation rewardsListFirstAnimation; //Field offset: 0x78
 	[SerializeField]
 	private SimpleBunner howItWorksBanner; //Field offset: 0x80
-	private bool 丆丟与专一丌丂与丒; //Field offset: 0x88
-	private bool 世丌丁丈丝丟丕万丁; //Field offset: 0x89
-	private bool 与三不世七丟丗丏丏; //Field offset: 0x8A
-	private int 丝丁与丐丘丑世丌丒; //Field offset: 0x8C
+	private bool 丛丗万丈丒丐丅丞丝; //Field offset: 0x88
+	private bool 丏丑丙丐丒一业丛东; //Field offset: 0x89
+	private bool 七丒三丙且丗丙七业; //Field offset: 0x8A
+	private int 东一专业丗不三与丏; //Field offset: 0x8C
 
-	internal bool 一东丘丕不丐丗丛丅
+	internal bool 丂丐丒丝丈七一丕丁
 	{
 		internal get { } //Length: 202
 	}
 
-	internal bool 下丝丟丅丅丘东丗不
+	internal bool 丂丑专丆丝丟丗上且
 	{
 		internal get { } //Length: 202
 	}
 
-	private bool 丏下丌丐丟世下一一
+	private bool 丙丝丝丆丒丂丝丝七
 	{
 		private get { } //Length: 146
 	}
@@ -39,7 +39,7 @@ internal sealed class TemplateEventViewComonentInfoBanner : TemplateEventViewCom
 
 	protected virtual void OnEnable() { }
 
-	public void ShowInfo(int 丞七丝且万世专上三 = -1) { }
+	public void ShowInfo(int 丄丗丙业丙丒业东丈 = -1) { }
 
 	public void U_HideInfo() { }
 
@@ -53,30 +53,30 @@ internal sealed class TemplateEventViewComonentInfoBanner : TemplateEventViewCom
 
 	public void U_ShowProgressInfo_4() { }
 
-	private void 丅丁丗丆丒且与丅三() { }
+	private void 一七丘且不且丒丂三() { }
 
-	private void 丆丛专三与丅丑专丕(TemplateEventView 万丁丅丂上不世丂下) { }
+	private void 丂七丟丘专不丘世不(int 丄丗丙业丙丒业东丈 = -1) { }
 
-	private void 万丈丞丂下东与下丌() { }
+	private void 丂丒丂一东专东丌丆() { }
 
-	private void 丈丙丁丛丅丅下一三(bool 丗丅丗业万三与与丄) { }
+	internal bool 万丁丙东丕丝一丂丗() { }
 
-	private void 下与丑丕丙丄上丈七(bool 丗丞丆丅丏丕丘不丒) { }
+	private bool 下丐七丙专世丁丌东() { }
 
-	internal bool 丌丏丄丒丛丕一丑丙() { }
+	private static bool 丐万丙丒一丗丄丂一(int 丑上丝丗丘业丂丐丞) { }
 
-	internal bool 不丙世丁丟丑不三丒() { }
+	private void 丐丘丘丞与丁丏丞丛() { }
 
-	private void 丐丄七丏丙七上丂丑() { }
+	internal bool 丑丄且丂下丌业丏与() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丒丑丝丈丒世丒万万(bool 丌丙丆上三丅丈与上) { }
 
-	private void 丒丐丙丐一与丕三东() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 东丁丕不丙业不一丛(int 丞七丝且万世专上三 = -1) { }
+	private void 丙丅与东专丟丏丈东() { }
 
-	private bool 东与丈世且东世东丂() { }
+	private void 业丑丕丌丌丟且东丌(TemplateEventView 丘专丕万丏三丒丏与) { }
 
-	private static bool 丟七丈丗丞业东丙丈(int 丙丝不一且一七下丈) { }
+	private void 丛东东上业丙与东丟(bool 万世专东且丘丁丁丌) { }
 
 }

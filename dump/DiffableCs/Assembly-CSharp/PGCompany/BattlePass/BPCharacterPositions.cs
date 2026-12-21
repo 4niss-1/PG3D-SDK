@@ -19,13 +19,13 @@ internal class BPCharacterPositions : ScriptableObject
 	}
 
 	[CompilerGenerated]
-	private sealed class 下下丆丙丒万丑丝丕
+	private sealed class 丆上且丂丙三下丗丘
 	{
 		public string itemId; //Field offset: 0x10
 
-		public 下下丆丙丒万丑丝丕() { }
+		public 丆上且丂丙三下丗丘() { }
 
-		internal bool 丐上丏世丅上上丁丝(PositionDescription s) { }
+		internal bool 三业世丕一丘一丛丕(PositionDescription s) { }
 
 	}
 
@@ -42,6 +42,6 @@ internal class BPCharacterPositions : ScriptableObject
 
 	internal static BPCharacterPositions get_Instance() { }
 
-	internal static PositionDescription 一不丛业丛一丒丛一(string 丂不七丄世万丁丆世) { }
+	internal static PositionDescription 与且东下丆专丝丞专(string 丅丅丈东三丈且东世) { }
 
 }

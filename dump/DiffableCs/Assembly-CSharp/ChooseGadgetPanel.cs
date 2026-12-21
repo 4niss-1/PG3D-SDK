@@ -6,17 +6,17 @@ public class ChooseGadgetPanel : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<三丕三丌丈专丁丞丌> <>9__34_0; //Field offset: 0x8
+		public static Comparison<一丆丒三专丄一三与> <>9__34_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 万丌与东下丒七下万(三丕三丌丈专丁丞丌 entry1, 三丕三丌丈专丁丞丌 entry2) { }
+		internal int 上丟丝万丌丕丙东丈(一丆丒三专丄一三与 entry1, 一丆丒三专丄一三与 entry2) { }
 
 	}
 
-	private enum 丕丏丗丒丕世丁万专 : int
+	private enum 丕三东一丅丛丟上丈 : int
 	{
 		ShouldNotShow = 0,
 		RunningFirstTimer = 1,
@@ -25,26 +25,26 @@ public class ChooseGadgetPanel : MonoBehaviour
 		Finished = 4,
 	}
 
-	private const float 丄丟丕三丞丘丕丏丑; //Field offset: 0x0
-	private const string 丒丏丞业下丑东世与; //Field offset: 0x0
+	private const float 世三丌丐东世丑丛七; //Field offset: 0x0
+	private const string 与丘三丅专丗丝丕且; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丄且一丁丟且上丈上; //Field offset: 0x0
-	private const float 丆业丟七丄不丄上且; //Field offset: 0x0
-	private GadgetButton 与且丗丘丅丒丘丕丅; //Field offset: 0x20
-	private List<三丕三丌丈专丁丞丌> 万万不丞丒七七丗专; //Field offset: 0x28
-	private int 丑丕业丑丑丞丁丝丈; //Field offset: 0x30
+	private static Action 丅丁丄一丌丏丑丒丗; //Field offset: 0x0
+	private const float 世专丒且丁丑下丏丏; //Field offset: 0x0
+	private GadgetButton 丆丗丈下专丂丝丕丑; //Field offset: 0x20
+	private List<一丆丒三专丄一三与> 丈下丒丙不丌丂丂业; //Field offset: 0x28
+	private int 丁三且丗丝丘丝七上; //Field offset: 0x30
 	public GameObject hoverBackground1; //Field offset: 0x38
 	public GameObject hoverBackground2; //Field offset: 0x40
 	public GameObject hoverBackground3; //Field offset: 0x48
-	private bool 万丐东丁与丝且丙丁; //Field offset: 0x50
-	private float 丕下丁丙七丕丂丏丏; //Field offset: 0x54
-	private bool 上且丝专且万丄丄业; //Field offset: 0x58
-	private 丕丏丗丒丕世丁万专 一丗丞且丅一万丁丛; //Field offset: 0x5C
+	private bool 丆丗与丁丝上丏丒与; //Field offset: 0x50
+	private float 丏东丗且丅不丟业丏; //Field offset: 0x54
+	private bool 丂丑丟丂丟丁一丝丛; //Field offset: 0x58
+	private 丕三东一丅丛丟上丈 万丂丛丛下丗丕丁业; //Field offset: 0x5C
 	public List<Transform> objectsNoFilpXScale; //Field offset: 0x60
 	public GameObject swipeToOpenHint; //Field offset: 0x68
 	public GameObject chooseGadgetHint; //Field offset: 0x70
 
-	internal static event Action 丄且一丁丟且上丈上
+	internal static event Action 丅丁丄一丌丏丑丒丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -52,7 +52,7 @@ public class ChooseGadgetPanel : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public GadgetButton 上丒丑丟一不丕丒上
+	public GadgetButton 丁与丁丆丛与东丑丌
 	{
 		 get { } //Length: 141
 	}
@@ -73,7 +73,7 @@ public class ChooseGadgetPanel : MonoBehaviour
 
 	public void Hide() { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
 
 	private void OnDestroy() { }
 
@@ -83,20 +83,20 @@ public class ChooseGadgetPanel : MonoBehaviour
 
 	private void Update() { }
 
-	private static void 丅业下丞丆丏丄丟丆() { }
+	private static void 丄丁与丑下丕丛东丁() { }
 
-	private void 三丝东丅丆丙专丈且() { }
-
-	[CompilerGenerated]
-	internal static void 不下丝上不丆丂业丂(Action 丞丟丙丅下万丒丙七) { }
+	private void 丅丂丄一万世丘下一(string 丛世三丘且丝世丞丘, string 万丆下丛丕丄专不丘, GadgetCategory 丑丙三一丁丞丂丈丕, FilterMaps 丅且万丅丐下与丁丞) { }
 
 	[CompilerGenerated]
-	internal static void 世丂丛下丝丏上丟丒(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丅万丙业且专万丏丕(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 业上丌丗下丛与丈丅(string 且与上丘丈丛丌丅一, string 东东丒丟丄丗丁丁丑, GadgetCategory 不三丕丌丂丄丘丄丙, FilterMaps 七三丑下丐丆丄丗丘) { }
+	private void 丗不下丝丘丈七下丝() { }
 
-	private static void 丛丟丗丕丁不丘不丟() { }
+	[CompilerGenerated]
+	internal static void 丗丙业专丈丘七丒上(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丞世丌丙三下下下丂() { }
+	private static void 世一丈丐丂丝丕丞丅() { }
+
+	private void 丞丐丞七丅丛丒上上() { }
 
 }

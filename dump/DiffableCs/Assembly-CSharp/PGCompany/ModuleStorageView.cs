@@ -12,7 +12,7 @@ internal class ModuleStorageView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丙丆丅丑上丝丆丛丄(ModuleSlotView x) { }
+		internal void 丙与七东丗上上丝世(ModuleSlotView x) { }
 
 	}
 
@@ -22,15 +22,15 @@ internal class ModuleStorageView : MonoBehaviour
 	private ModuleSlotView _slotView; //Field offset: 0x28
 	[SerializeField]
 	private bool _hideEmptySlotView; //Field offset: 0x30
-	private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0x38
-	private List<ModuleSlotView> 万丝丑不三丗丂丗丈; //Field offset: 0x40
+	private 丒丒丏世丒东万丌专 一七丙三丟三丅下丛; //Field offset: 0x38
+	private List<ModuleSlotView> 丗东丐万丂丟丌一一; //Field offset: 0x40
 
-	internal List<ModuleSlotView> 丈专丏丝丕东丐丗三
+	internal 丒丒丏世丒东万丌专 丒丒丏世丒东万丌专
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 丐丞丗丕丛丘丐万不 丐丞丗丕丛丘丐万不
+	internal List<ModuleSlotView> 东丞与丌且上业与业
 	{
 		internal get { } //Length: 5
 	}
@@ -39,12 +39,12 @@ internal class ModuleStorageView : MonoBehaviour
 
 	private void Awake() { }
 
-	internal List<ModuleSlotView> 下丟丙东东丅丗丘丛() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal List<ModuleSlotView> 专丐上三丞丄丂丟丘() { }
 
-	internal 丐丞丗丕丛丘丐万不 丗丅万丗三三丏一专() { }
+	internal void 丘丅业丅不丑丟丗丟(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅) { }
 
-	internal void 世丅专与且万丌丗七(丐丞丗丕丛丘丐万不 东世七丁一万三丗丄) { }
+	internal 丒丒丏世丒东万丌专 丟丟丕东且丒丈万丙() { }
 
 }

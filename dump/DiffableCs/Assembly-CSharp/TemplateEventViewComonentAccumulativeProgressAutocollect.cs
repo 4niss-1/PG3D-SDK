@@ -6,18 +6,18 @@ internal sealed class TemplateEventViewComonentAccumulativeProgressAutocollect :
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__10_0; //Field offset: 0x8
+		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__10_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅丏万丟丏丛丐丐丈(与万丒丆丟丏丂丘万 x) { }
+		internal bool 不东丗世丁下丂三万(丌丞丂丕丘丌万不丆 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丞丁且丝丏三丗丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七七丄丗丄丙丘与丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -35,7 +35,7 @@ internal sealed class TemplateEventViewComonentAccumulativeProgressAutocollect :
 		}
 
 		[DebuggerHidden]
-		public 丙丞丁且丝丏三丗丂(int <>1__state) { }
+		public 七七丄丗丄丙丘与丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,10 +53,10 @@ internal sealed class TemplateEventViewComonentAccumulativeProgressAutocollect :
 
 	}
 
-	private 丄专丟丆丕且丛三业 丌且丆丈丕丒丅下丆; //Field offset: 0x70
-	private Coroutine 世东不不丞业与丛丒; //Field offset: 0x78
+	private 丈丂专业一业丞丅丁 丁丌丞一丗丞丁东不; //Field offset: 0x70
+	private Coroutine 丁丏丛东一与东丈丙; //Field offset: 0x78
 
-	internal 丄专丟丆丕且丛三业 丝不丕万业不世万万
+	internal 丈丂专业一业丞丅丁 下丞三专万上丟世丝
 	{
 		internal get { } //Length: 5
 	}
@@ -67,17 +67,17 @@ internal sealed class TemplateEventViewComonentAccumulativeProgressAutocollect :
 
 	protected virtual void OnEnable() { }
 
-	internal 丄专丟丆丕且丛三业 丌下丂丑丏丛丅世丁() { }
+	internal 丈丂专业一业丞丅丁 一丒东丁七丒丑丕丞() { }
 
-	private void 与三丙丘丕上丒丙七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丅丈丘丙丆丙丟万丈() { }
 
-	[IteratorStateMachine(typeof(丙丞丁且丝丏三丗丂))]
-	private IEnumerator 与世丐七与丟丆丐丐() { }
+	private void 上丟丞丒丗七丑与丒(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
-	private void 丗三东专万丞世丗一() { }
+	[IteratorStateMachine(typeof(七七丄丗丄丙丘与丐))]
+	private IEnumerator 且不万三世万丘丙丁() { }
 
-	internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
 
-	private void 丘丏且丈丌丟业丑一(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丟上丙丑世丒丐丗丁(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

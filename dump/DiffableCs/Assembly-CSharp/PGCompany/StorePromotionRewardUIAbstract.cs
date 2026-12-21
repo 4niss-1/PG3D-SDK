@@ -3,13 +3,13 @@ namespace PGCompany;
 internal abstract class StorePromotionRewardUIAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<StorePromotionRewardUIAbstract> 丞七丆丂下丁丟下丂; //Field offset: 0x50
+	private Action<StorePromotionRewardUIAbstract> 下七丕业东丁丆丕专; //Field offset: 0x50
 	[CompilerGenerated]
-	private 丁万丟丒丒丕一丂丝 <丗东丘三下东东万丐>k__BackingField; //Field offset: 0x58
+	private 丗丕一万三丘丏丄丕 <丈丞专下丆丁且丘万>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private List<上丕丂业丈丐七丆上> <专丄与丛业一丐丘丕>k__BackingField; //Field offset: 0x60
+	private List<七丗丛丁丗与三不万> <丛且丒不上丑丐丏且>k__BackingField; //Field offset: 0x60
 
-	internal event Action<StorePromotionRewardUIAbstract> 丞七丆丂下丁丟下丂
+	internal event Action<StorePromotionRewardUIAbstract> 下七丕业东丁丆丕专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -17,7 +17,7 @@ internal abstract class StorePromotionRewardUIAbstract : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal List<上丕丂业丈丐七丆上> 丄三丅业丄丟丒丏丘
+	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -25,7 +25,7 @@ internal abstract class StorePromotionRewardUIAbstract : PGBehaviour
 		private set { } //Length: 13
 	}
 
-	internal 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
+	internal List<七丗丛丁丗与三不万> 丗丑一丑丂七丟万世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -42,29 +42,29 @@ internal abstract class StorePromotionRewardUIAbstract : PGBehaviour
 	public override void U_Hide() { }
 
 	[CompilerGenerated]
-	internal void 丂一丄业丁丆世丄丟(Action<StorePromotionRewardUIAbstract> 丞丟丙丅下万丒丙七) { }
-
-	internal void 丅三丏丂且丘丒丁丘() { }
+	internal 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }
 
 	[CompilerGenerated]
-	internal 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
-
-	protected abstract void 丒丁万丄与丕一专丆() { }
+	private void 丄且丙丞丘丁丟不丝(丗丕一万三丘丏丄丕 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丕丐丏上东丒且丌丄(丁万丟丒丒丕一丂丝 丞丟丙丅下万丒丙七) { }
-
-	internal override void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅, object 上丗丝万七丅丏万且 = null) { }
+	private void 下业丅丆丟七丒丛丐(List<七丗丛丁丗与三不万> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal List<上丕丂业丈丐七丆上> 世业丐与万丁七丗丛() { }
+	internal void 不业三丐丙一丏三万(Action<StorePromotionRewardUIAbstract> 丒丂丐丘丂三丅丐丕) { }
+
+	protected abstract void 丒丝专下专丐丛丛专() { }
+
+	internal override void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, object 业丑丞世丝丟丞丂丕 = null) { }
 
 	[CompilerGenerated]
-	private void 丘且丄丙一丈丁丟下(List<上丕丂业丈丐七丆上> 丞丟丙丅下万丒丙七) { }
+	internal void 丘业丒专万丛丟丆丒(Action<StorePromotionRewardUIAbstract> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 业丙丆丌丟丏丘丈丕(Action<StorePromotionRewardUIAbstract> 丞丟丙丅下万丒丙七) { }
+	internal List<七丗丛丁丗与三不万> 丙世上一丄与丏一丒() { }
 
-	protected void 业丟不丅万丘丝丁丕(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
+	internal void 业与丙万丝上东世丌() { }
+
+	protected void 东丅丗且丐丏丐丟世(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
 
 }

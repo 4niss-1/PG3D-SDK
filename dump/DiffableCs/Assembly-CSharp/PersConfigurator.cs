@@ -3,7 +3,7 @@
 public sealed class PersConfigurator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世一且丘丈丞丐丄一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丈丙丆丏三世世与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public sealed class PersConfigurator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世一且丘丈丞丐丄一(int <>1__state) { }
+		public 丈丈丙丆丏三世世与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,15 +41,15 @@ public sealed class PersConfigurator : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static PersConfigurator <世丗丌丁丑丈与丑丏>k__BackingField; //Field offset: 0x0
+	private static PersConfigurator <一丟世与不丏丏丟丏>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private CharacterInterfaceV2 <东三且丒丝业丟三丙>k__BackingField; //Field offset: 0x20
+	private CharacterInterfaceV2 <丁丘丆丐丐丛丕丆上>k__BackingField; //Field offset: 0x20
 	[SerializeField]
 	private Transform petHolder; //Field offset: 0x28
 	[SerializeField]
 	private MeshRenderer _shadowRenderer; //Field offset: 0x30
 
-	internal static PersConfigurator 丏上三与丄丄丆丅丞
+	internal static PersConfigurator 丅丅丞三七丂丄丑下
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -57,12 +57,7 @@ public sealed class PersConfigurator : MonoBehaviour
 		private set { } //Length: 81
 	}
 
-	internal static string 世丁万丂丘世专丆下
-	{
-		internal get { } //Length: 44
-	}
-
-	internal CharacterInterfaceV2 丙丘丈丂丈丈丄世丄
+	internal CharacterInterfaceV2 丝丑不丟专且七万下
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -70,67 +65,72 @@ public sealed class PersConfigurator : MonoBehaviour
 		private set { } //Length: 13
 	}
 
+	internal static string 丟丒丆丈业丝业业丞
+	{
+		internal get { } //Length: 44
+	}
+
 	public PersConfigurator() { }
 
 	private void Awake() { }
 
-	public void EnableShadow(bool 丂东丛丂上业一丘丛) { }
+	public void EnableShadow(bool 丙丆万一丁且丕丆丌) { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(世一且丘丈丞丐丄一))]
+	[IteratorStateMachine(typeof(丈丈丙丆丏三世世与))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	public void UpdateWeaponSkin(string 丂丅七世丕丁丝丑丗) { }
+	public void UpdateWeaponSkin(string 丛丁丈一世丟丕丆丗) { }
 
-	public void UpdateWear(string 上与丄丌三丑且丕丁) { }
+	public void UpdateWear(string 丗世七丈专丕丅丟三) { }
 
 	public void UpdateWear() { }
 
-	internal void 一万丛丐丕丌丁三丙() { }
+	private void 一七丛业业与丗与丈(string 丅丐丝与一丌丛丑丒) { }
 
-	private void 一万丛丐丕丌丁三丙(string 三丄丛丛丌丂三丂丏) { }
+	internal void 一七丛业业与丗与丈() { }
 
-	private void 一丑丏七丞且上丒丟(string 丂丅七世丕丁丝丑丗) { }
+	private void 一上丕丈丘丂丛丏丌() { }
 
-	[CompilerGenerated]
-	private void 丁丕丐三丂丏上下三(CharacterInterfaceV2 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal CharacterInterfaceV2 丄下丙东专丏上丑三() { }
-
-	private void 丄丐万丕七东丑世下(string 丂丅七世丕丁丝丑丗, 七丌丆一丒上一丏丕 世业丞丌丝丈丆丂丕) { }
-
-	internal static string 丆丅丅丟上丒丛万业() { }
-
-	internal void 丈七丐下丁东东丅丒(丅丛丘丂丅丂丙丕丄 丙一专不丂丁丂丙丘) { }
-
-	private void 下七丄不三丂丐丝丏(int 且与上丘丈丛丌丅一, int 东东丒丟丄丗丁丁丑) { }
+	internal void 一与上丐万丘丛万不(且丒丘丈上下一上丙 上与丘丅七万丝丛丌) { }
 
 	[CompilerGenerated]
-	private static void 下与丞万丂丟专上丟(PersConfigurator 丞丟丙丅下万丒丙七) { }
+	internal CharacterInterfaceV2 万丛且七丗丏与丅丘() { }
 
-	private void 与三专丅丁东且一丞(int 丕世上丌丆丌丑丆且) { }
+	internal static void 上丛丁丞丏丄丟丐上() { }
 
-	private void 丏丂七丟丅七上丂丐() { }
+	private void 不三丞丁丕丅丁丌丂(int 丛世三丘且丝世丞丘, int 万丆下丛丕丄专不丘) { }
 
-	private void 丏丟且不业上不与丞(int 且与上丘丈丛丌丅一, int 东东丒丟丄丗丁丁丑) { }
-
-	internal static void 丑丈丗丄丐丗丐丈丕() { }
+	internal static string 与丞丈丌丌丕丒丛丂() { }
 
 	[CompilerGenerated]
-	internal static PersConfigurator 丑丛丑丄丁丙万丙丌() { }
+	private void 丏丙丟丐万丟丁七丌(CharacterInterfaceV2 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丕丆且丟丐丆万丞世(string 且下世丛东丝丟丘丂) { }
+	private void 丐丁东且丐丗丛丗下(string 三丝丈一东丒丄丆世) { }
 
-	private void 丙业丒三丅丒丈丞上(CategoryNames 不丆上东丆东丘丆丒, string 东且七丞丒三丛丞丅) { }
+	private void 丐丙且丝七且丗丙专(CategoryNames 丏丝业丗东下丁且七, string 下七一丂七世上丈丂) { }
 
-	private void 丝上丙丑丗丂丟丂丙(CategoryNames 不丆上东丆东丘丆丒, string 东且七丞丒三丛丞丅, string 丟丗丑丆业丅丂丙丒) { }
+	private void 丗丆丄不丛与且丐丒(string 丛丁丈一世丟丕丆丗, 七丌万不七丕丌且丈 丗丙与丟丑丙丈丏下) { }
 
-	private void 丟丆丙丂业丌不东业() { }
+	private void 且丟且万七丐丂丛丛(CategoryNames 丏丝业丗东下丁且七, string 下七一丂七世上丈丂, string 丕丅丛丕万七丈七丙) { }
+
+	private void 丘且丅丑丈上专丟丛(string 丛丁丈一世丟丕丆丗) { }
+
+	private void 丙丝丄丟丟丛七丝业() { }
+
+	private void 丛世业上业丟丏丑丁(int 丅丆丏丄七丂丑世七) { }
+
+	private void 丝东丕业不上丕丁丌(int 丛世三丘且丝世丞丘, int 万丆下丛丕丄专不丘) { }
+
+	[CompilerGenerated]
+	private static void 丟丂且且上丑世丐与(PersConfigurator 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal static PersConfigurator 丟丌七业世业丁丗丞() { }
 
 }

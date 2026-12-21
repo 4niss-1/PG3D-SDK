@@ -2,48 +2,48 @@
 
 internal sealed class HoldPositionsModeController : OnlineModeController
 {
-	private static 东丝一业下丁丅专东 丒不东丝与丝丌专丏; //Field offset: 0x0
-	private 东丄一与上业丌丒丏 丈上丂一丏丒不上丘; //Field offset: 0x320
-	private List<TeamScorePointConditionEndRound> 丈七与丆丈专丙世丕; //Field offset: 0x328
+	private static 丞不世丙丈且丆丅丈 丑丑丞丟万丛丅且一; //Field offset: 0x0
+	private 丆丆丐下丕丒丟不一 丆丘下世万丂丈丞业; //Field offset: 0x330
+	private List<TeamScorePointConditionEndRound> 丒上丆专丞一丒一一; //Field offset: 0x338
 
-	internal static int 上世丐丞丝专与七三
-	{
-		internal get { } //Length: 699
-	}
-
-	internal int 东丛丏丑丟专丙丕丛
+	internal int 三丅丂丏丐丁东丐丌
 	{
 		internal get { } //Length: 201
+	}
+
+	internal static int 丙丈丗丗丐丘丄丄丐
+	{
+		internal get { } //Length: 699
 	}
 
 	public HoldPositionsModeController() { }
 
 	private void Awake() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
 
-	public void SetLimitForTeamPoints(float 丘一丅丑丏丗丐万丞) { }
+	public void SetLimitForTeamPoints(float 丝丐丛东丌丈业丂与) { }
 
-	internal int 一一丗下与丄丝丟丙() { }
+	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
 
-	private void 丁且丄与丘三丄丕丆() { }
+	internal int 七丘丝与且世丗下丕() { }
 
-	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
+	internal static int 丄上丟丈万丆丌丂东() { }
 
-	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	internal virtual void 丆业三丆丁丑上丒丙() { }
 
-	internal static int 下丝丈丕万业丟丛丞() { }
+	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
 
-	internal virtual bool 不丌丗丙下东丗丄丒() { }
+	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
 
-	internal virtual void 专丛丐七丐专丗丂上() { }
+	internal void 丑东一丄丘七丅不上() { }
 
-	protected virtual void 丕丝丒七丝丗东业专() { }
+	protected virtual void 丘与丏丛万丐丂世不() { }
 
-	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
+	private void 丛丅东丌三三上世专() { }
 
-	internal void 丞下与丈丈丏且丒丛() { }
+	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
 
-	internal virtual void 丟上丝丛丗业丁下丌() { }
+	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
 }

@@ -1,10 +1,10 @@
 //Type is in global namespace
 
-internal sealed class MailBoxRewardWindow : BannerWindow, 丞且世东丟世万丒东
+internal sealed class MailBoxRewardWindow : BannerWindow, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	internal ButtonHandler GetRewardButton; //Field offset: 0x1A0
-	private 丙且丄丞丑丗东丏丑 丑七三丑丘丄万业丕; //Field offset: 0x1A8
+	private 业丛下丘丂丗专丟丒 丙与丌丆丑丒东三专; //Field offset: 0x1A8
 	[SerializeField]
 	private UILabel GetRewardText; //Field offset: 0x1B0
 	[SerializeField]
@@ -28,6 +28,6 @@ internal sealed class MailBoxRewardWindow : BannerWindow, 丞且世东丟世万�
 
 	public override void TurnOn() { }
 
-	internal void 丑三上丘丞丑与下丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal void 丒东且万业丂丅七丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

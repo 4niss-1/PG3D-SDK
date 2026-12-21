@@ -14,10 +14,10 @@ internal sealed class ConstructableOfferCellItemSelector : SimpleBunner
 	private List<UIRect> rectsToUpdate; //Field offset: 0x80
 	[SerializeField]
 	private InventoryItemInfoView itemInfoView; //Field offset: 0x88
-	private 丂丒七与丑丑丏丂东 业丙七丙丌丝丐七世; //Field offset: 0x90
-	private Dictionary<CategoryNames, List`1<上丕丂业丈丐七丆上>> 东丁丗丂丌七且且丟; //Field offset: 0x98
+	private 且与丛丒专丆世丒下 丐丅丆丅丒丗丕上丕; //Field offset: 0x90
+	private Dictionary<CategoryNames, List`1<七丗丛丁丗与三不万>> 丄一上丁丗上丙与丟; //Field offset: 0x98
 
-	internal 丂丒七与丑丑丏丂东 丘丞丞丐万丙东丅丙
+	internal 且与丛丒专丆世丒下 且丒丆丂丅丄上丘丄
 	{
 		internal get { } //Length: 8
 	}
@@ -28,22 +28,22 @@ internal sealed class ConstructableOfferCellItemSelector : SimpleBunner
 
 	protected virtual void OnEnable() { }
 
-	public void Setup(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业) { }
+	public void Setup(且与丛丒专丆世丒下 世上丑丅丛七丏七丂) { }
 
 	public void U_SelectPressed() { }
 
-	private void 万丏丝丐丕丐丈丅丁() { }
+	private void 下上专丟丁专丄丑东() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌丅丙与丆丘业丗丅() { }
 
-	private void 丑丆丌下世丕丁世万() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal 丂丒七与丑丑丏丂东 丑丐丙丙一丟丌丁专() { }
+	private void 丌东上丙东丟丟不一() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	internal 且与丛丒专丆世丒下 与下丛丐丁丆业万丏() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丛不业丑丒丛丈丛丟() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

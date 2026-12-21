@@ -16,10 +16,10 @@ internal sealed class PromocodeMainStorePromotionInfoUI : StorePromotionInfoUIAb
 	private GameObject _rewardAnimation; //Field offset: 0xB0
 	[SerializeField]
 	private float _rewardAnimationSeconds; //Field offset: 0xB8
-	private IDisposable 下丞专一业丙世丝丂; //Field offset: 0xC0
-	private Coroutine 丘丌专丈且丗与丈丆; //Field offset: 0xC8
+	private IDisposable 不丟上下丄丛丝专丆; //Field offset: 0xC0
+	private Coroutine 丘上专丌丑丆丅丕丟; //Field offset: 0xC8
 
-	internal virtual bool 专丟不丏丗万丂丛丑
+	internal virtual bool 七不丁丏与丅三下业
 	{
 		internal get { } //Length: 3
 	}
@@ -32,21 +32,21 @@ internal sealed class PromocodeMainStorePromotionInfoUI : StorePromotionInfoUIAb
 
 	public void U_Confirm() { }
 
-	private void 丁丌万丘丗丐丑专且() { }
+	private void 上三丌丏丐上丌丟丂() { }
 
 	[CompilerGenerated]
-	private void 丅丁丈世一丅不下丐() { }
+	private void 上丏丐丗丌世丁丗丐() { }
 
-	internal virtual bool 丏丌丝丞专丞世丄业() { }
+	private void 不丝丛七东东丙且东() { }
 
-	protected virtual void 丒丁万丄与丕一专丆() { }
+	private void 丑丞与业不专丛丙专(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
 
-	private void 专下不丂下专丘丛丂() { }
+	protected virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 专丟丌丄丞丝不不且(丑丄丑东三丆丝丁丌 丁丂丈不丙丈丙丕丄) { }
+	internal virtual bool 丕世丏丂丞丑丅丐上() { }
 
-	internal virtual void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, object 上丗丝万七丅丏万且 = null, 丐丒上丅丆丌丛丟丒 下丁专七丏东不世世 = 0) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, object 业丑丞世丝丟丞丂丕 = null, 丌下且丁丏丑专下东 丅东下七世丛丞万七 = 0) { }
 
-	private void 丟丞三丁丞丕七丈丟(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
+	private void 丙下丅丏与世丗业专(丏不七丒丙世丘丛丈 七下丒东丂专三丗丑) { }
 
 }

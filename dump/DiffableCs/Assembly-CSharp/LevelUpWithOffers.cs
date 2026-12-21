@@ -17,22 +17,29 @@ public class LevelUpWithOffers : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丁且与万丏丏专一七() { }
+		internal void 丈丞万不与丘东丞业(Transform t) { }
 
-		internal void 丆丑丈丌不丑丌且丏(Transform t) { }
+		internal void 上丛下丐丒不丒七且() { }
 
-		internal void 万丄一丂七丏上丄万(Transform t) { }
+		internal string 下七丝丗三丄丈丄丘() { }
 
-		internal void 三丝与丒丝丁丈专丟() { }
+		internal string 丐丟东丑与丆丁丐业() { }
 
-		internal string 丌丂丕与专丌丝与与() { }
+		internal void 丝丆丆且丐丗与丙专() { }
 
-		internal string 与丆丐丑下丘与下丗() { }
+		internal void 丟下与丑一丄且万丌(Transform t) { }
+
+	}
+
+	internal struct 三不且丟世一丝丁不
+	{
+		public string 丘丝丛丌丌七丏东丗; //Field offset: 0x0
+		public CategoryNames 丌丌下一丒不丒丌业; //Field offset: 0x8
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丝丞三丝不丒上丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上下丂不丆不业丒丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -51,53 +58,7 @@ public class LevelUpWithOffers : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丝丞三丝不丒上丏(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal struct 丄丞丄世丏丂业丆丂
-	{
-		public string 世丑丞丄一与丞业专; //Field offset: 0x0
-		public CategoryNames 丗一专丁不丘下丞东; //Field offset: 0x8
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丆丑专丘丐丟世东丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public LevelUpWithOffers <>4__this; //Field offset: 0x20
-		private float <seconds>5__2; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丆丑专丘丐丟世东丂(int <>1__state) { }
+		public 上下丂不丆不业丒丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -116,7 +77,7 @@ public class LevelUpWithOffers : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 三上丗丅丈且丛丈下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒一丏东丙丕且丘丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -136,7 +97,7 @@ public class LevelUpWithOffers : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三上丗丅丈且丛丈下(int <>1__state) { }
+		public 丒一丏东丙丕且丘丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -155,13 +116,52 @@ public class LevelUpWithOffers : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 东丕丕丗丗丑三专与
 	{
 		public string itemName; //Field offset: 0x10
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal void 丄丝丆丕丅三东丟丌(UILabel label) { }
+		internal void 丝丂且丁下万丂丕丁(UILabel label) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟三丝丙上三丘丂专 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public LevelUpWithOffers <>4__this; //Field offset: 0x20
+		private float <seconds>5__2; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丟三丝丙上三丘丂专(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
 
 	}
 
@@ -179,10 +179,10 @@ public class LevelUpWithOffers : MonoBehaviour
 	public List<UILabel> youReachedLabels; //Field offset: 0x70
 	public NewAvailableItemInShop[] items; //Field offset: 0x78
 	public bool isTierLevelUp; //Field offset: 0x80
-	private float 丟丙丅丙万丆丒丘丛; //Field offset: 0x84
-	private float 业业万丄上业东丁一; //Field offset: 0x88
+	private float 丏丌丄一上丝且丝专; //Field offset: 0x84
+	private float 丈丐一与丘丑丑丙丙; //Field offset: 0x88
 
-	private UIBasicSprite 与丙丌丑丁一与丂丞
+	private UIBasicSprite 不丄丞丐丞专丌业丝
 	{
 		private get { } //Length: 107
 	}
@@ -193,10 +193,10 @@ public class LevelUpWithOffers : MonoBehaviour
 
 	public void Close() { }
 
-	[IteratorStateMachine(typeof(丆丑专丘丐丟世东丂))]
+	[IteratorStateMachine(typeof(丟三丝丙上三丘丂专))]
 	public IEnumerator CoinsStarterAnimation() { }
 
-	[IteratorStateMachine(typeof(三上丗丅丈且丛丈下))]
+	[IteratorStateMachine(typeof(丒一丏东丙丕且丘丂))]
 	public IEnumerator GemsStarterAnimation() { }
 
 	private void OnDestroy() { }
@@ -206,29 +206,29 @@ public class LevelUpWithOffers : MonoBehaviour
 	[ContextMenu("Update")]
 	public void OnEnable() { }
 
-	public void RunArmorAnimation(string 丂万丝与且不世丞丌) { }
+	public void RunArmorAnimation(string 丛业世丌东一丐专丏) { }
 
-	public void SetAddHealthCount(string 丗丟世下不不丂丄丁) { }
+	public void SetAddHealthCount(string 世丟下丝万丆丂且与) { }
 
-	public void SetCurrentRank(string 万与丛丑且丏丛世上) { }
+	public void SetCurrentRank(string 一丕丑丐丙丐丅一丘) { }
 
-	public void SetGemsRewardPrice(string 丒专丝丙一丕世丞丛) { }
+	public void SetGemsRewardPrice(string 东世丟丕与不丘丂丏) { }
 
-	public void SetItems(List<String> 丑一世丏丝丘东七七) { }
+	public void SetItems(List<String> 上三丟与丁一丞不丛) { }
 
-	public void SetRewardPrice(string 东丁丘下丗上专丁东) { }
+	public void SetRewardPrice(string 下不下丂丄丘且一七) { }
 
-	public void SetStarterBankValues(int 丒专丝丙一丕世丞丛, int 丟丆丅万下丗万丄丗) { }
+	public void SetStarterBankValues(int 东世丟丕与不丘丂丏, int 丄丑七丞丑丏丕丌丒) { }
 
-	[IteratorStateMachine(typeof(丄丝丞三丝不丒上丏))]
-	private IEnumerator 丆丞丟下下丑丌丐一() { }
+	private void 丂丞世丄丄万与七丑(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 不丐丁丆丞丝丑不不(int 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(上下丂不丆不业丒丑))]
+	private IEnumerator 丑丙丝丈东丂三丈丒() { }
 
-	private void 丗丏上丑世丁且丕丅() { }
+	private void 丗丕且丐世丛丌丘丌(int 丒丂丐丘丂三丅丐丕) { }
 
-	private UIBasicSprite 世丂丌万丆丝丝丆三() { }
+	private void 且丂丁东业且丟上万() { }
 
-	private void 丞丟丞丂与丌丆七丗(int 丞丟丙丅下万丒丙七) { }
+	private UIBasicSprite 丙丟上上丝三丑一丄() { }
 
 }

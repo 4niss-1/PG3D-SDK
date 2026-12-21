@@ -4,15 +4,15 @@ internal sealed class ExtractionPoint : MonoBehaviour
 {
 	[SerializeField]
 	private GameObject visual; //Field offset: 0x20
-	private Collider 丌与丕七下不业七丂; //Field offset: 0x28
-	private bool 丄丗且丘一一与世丑; //Field offset: 0x30
+	private Collider 世丐三万丏且七七丘; //Field offset: 0x28
+	private bool 东丙下七丙与业丕丗; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<Player_move_c> 丙丑上万业下万七专; //Field offset: 0x38
+	private Action<Player_move_c> 丄下丐丕丙丒一上丅; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action<Player_move_c> 丂丆丕丌七世不七丏; //Field offset: 0x40
-	private bool 丅丞业东世丝丙且世; //Field offset: 0x48
+	private Action<Player_move_c> 上且丒三丐丅丂三丕; //Field offset: 0x40
+	private bool 上三专专丐万专业丞; //Field offset: 0x48
 
-	internal event Action<Player_move_c> 丂丆丕丌七世不七丏
+	internal event Action<Player_move_c> 丄下丐丕丙丒一上丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -20,7 +20,7 @@ internal sealed class ExtractionPoint : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal event Action<Player_move_c> 丙丑上万业下万七专
+	internal event Action<Player_move_c> 上且丒三丐丅丂三丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -32,26 +32,26 @@ internal sealed class ExtractionPoint : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
 	private void Update() { }
 
-	private void 一丅丗丗丌下丒一丕(GameObject 一丐丈世丐世丙丙一, bool 丞不东专三且丗世丟) { }
+	[CompilerGenerated]
+	internal void 丁丕丐丏丒丆丝丌丅(Action<Player_move_c> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丂丈丝不下丟丑丄丙(GameObject 且丈丂下万专丆丅丅, bool 丗丘丕与丑丗且丐丛) { }
 
 	[CompilerGenerated]
-	internal void 一丛丏丒专丛三且业(Action<Player_move_c> 丞丟丙丅下万丒丙七) { }
+	internal void 七上丂不业丝不且丞(Action<Player_move_c> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 七与与七丐三上丏丘(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丅与业丏丅不丕丆丗(Action<Player_move_c> 丞丟丙丅下万丒丙七) { }
-
-	internal void 下丟丌丅丒与专丅丝(bool 丞丟丙丅下万丒丙七) { }
+	internal void 下丁世丄且下丂业丟(Action<Player_move_c> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 不丅丛世丛丒丄丗三(Action<Player_move_c> 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal void 丟丞丌丝专且丁上丒(Action<Player_move_c> 丞丟丙丅下万丒丙七) { }
+	internal void 不丟丁业丐丏丕七丕(Action<Player_move_c> 丒丂丐丘丂三丅丐丕) { }
 
 }

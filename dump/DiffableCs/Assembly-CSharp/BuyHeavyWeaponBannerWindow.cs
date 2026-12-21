@@ -12,18 +12,18 @@ public class BuyHeavyWeaponBannerWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丙业专与世丝世丐丙() { }
+		internal void 丌业业丗丗三一丞丆() { }
 
 	}
 
 	[CompilerGenerated]
-	private static bool <一丝与丘丙丑丅一丙>k__BackingField; //Field offset: 0x0
+	private static bool <三丕丘下世丙东丞东>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private ButtonHandler cancelButton; //Field offset: 0x1A0
 	[SerializeField]
 	private ButtonHandler okButton; //Field offset: 0x1A8
 
-	internal static bool 丅万丘万丐丟丁丐下
+	internal static bool 丝丑与丐且三三丕丒
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -39,20 +39,20 @@ public class BuyHeavyWeaponBannerWindow : BannerWindow
 
 	protected virtual void OnEnable() { }
 
+	private void 一下丐丌丅与专丝与(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	internal static void 丆丆丄且东丕丝丝丆() { }
+
+	private void 丈丕下丄丆丝不丂丝(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 不丐丑业业丆丑丝丈() { }
+
 	[CompilerGenerated]
-	internal static bool 丁一丄丙丒丟七一丘() { }
-
-	private void 丆丐丒丄世七一丒业() { }
-
-	private void 上一丛丛丏丟丅丌丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private static void 丐丘业丁丆丟上丒丛(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丌丏丈专丕与东丞与(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 丑世丗丁东丞丂上一() { }
 
-	private void 丙专丂丄丞不且丄丕() { }
-
-	internal static void 丙丝一世与世丛丂丗() { }
-
-	private void 丝丑丛丂丏丏丟万丝(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丟丝世丈丂丟三丒丒() { }
 
 }

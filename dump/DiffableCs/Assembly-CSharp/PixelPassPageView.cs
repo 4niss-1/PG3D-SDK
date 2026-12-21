@@ -12,7 +12,7 @@ internal sealed class PixelPassPageView : EndlessScrollCellDynamic
 
 		public <>c() { }
 
-		internal bool 世丒且上丟世丝世丈(PixelPassLevelView cellView) { }
+		internal bool 丗丈丞丗一下丅丐与(PixelPassLevelView cellView) { }
 
 	}
 
@@ -24,10 +24,10 @@ internal sealed class PixelPassPageView : EndlessScrollCellDynamic
 	private MiniPoolMonoBehaviour levelViewPool; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> enableIfSelected; //Field offset: 0x60
-	private List<PixelPassLevelView> 丟丕丝万丘一专丐下; //Field offset: 0x68
-	private 丌丙东丒丏丁业丙专 七丌丙七三丝丆万丂; //Field offset: 0x70
+	private List<PixelPassLevelView> 丞不丕专一丐丅丏上; //Field offset: 0x68
+	private 世三丞与丈不业七丗 丄丕下丏七丕与丐丄; //Field offset: 0x70
 
-	internal 丌丙东丒丏丁业丙专 丘丁下业一丞东丈丈
+	internal 世三丞与丈不业七丗 三七业丝丟三七丘且
 	{
 		internal get { } //Length: 5
 	}
@@ -36,16 +36,16 @@ internal sealed class PixelPassPageView : EndlessScrollCellDynamic
 
 	public virtual void OnSelectStateUpdate() { }
 
-	internal 丌丙东丒丏丁业丙专 丈丌东上丆丑丝丌丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal void 丈丑一一东丛与丒丄() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	internal void 丒丅世丛丑与丈丈丆() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	internal void 丘丅业丅不丑丟丗丟(世三丞与丈不业七丗 丙丆上万东与且且丝) { }
 
-	internal void 世丅专与且万丌丗七(丌丙东丒丏丁业丙专 丑丁丑丞七丄且下世) { }
+	internal 世三丞与丈不业七丗 丟丑丗业且丏丈丙丟() { }
 
 }

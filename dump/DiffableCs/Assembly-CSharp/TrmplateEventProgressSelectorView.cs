@@ -14,11 +14,11 @@ internal sealed class TrmplateEventProgressSelectorView : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丂丛丁丗专不丒专丄(TemplateEventProgressSelectorButton x) { }
+		internal bool 丂丏丛丂丟丛丛丄业(TemplateEventProgressSelectorButton x) { }
 
-		internal bool 丆丏专丄万七丏上丗(TemplateEventProgressSelectorButton x) { }
+		internal bool 不丅丂东丏东不丙丆(TemplateEventProgressSelectorButton x) { }
 
-		internal bool 丕丂业七丛丝丙与丁(TemplateEventProgressSelectorButton x) { }
+		internal bool 丟下丅下万下专万丝(TemplateEventProgressSelectorButton x) { }
 
 	}
 
@@ -32,11 +32,11 @@ internal sealed class TrmplateEventProgressSelectorView : MonoBehaviour
 	private BaseProgressView progressView; //Field offset: 0x38
 	[SerializeField]
 	private int maxButtonsCount; //Field offset: 0x40
-	protected 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x48
-	private TemplateEventProgressSelectorButton 丌丂丁丐三一丗东丛; //Field offset: 0x50
-	private List<TemplateEventProgressSelectorButton> 世丐丁专下丗丈丗丝; //Field offset: 0x58
+	protected 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x48
+	private TemplateEventProgressSelectorButton 丆业丏世丙上丐丕丙; //Field offset: 0x50
+	private List<TemplateEventProgressSelectorButton> 丂丝丒丝丙下丏丌上; //Field offset: 0x58
 
-	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
+	internal 一丄与丒丐丌丆万丅 世丙丄丄丈业不丄丄
 	{
 		internal get { } //Length: 5
 	}
@@ -49,14 +49,14 @@ internal sealed class TrmplateEventProgressSelectorView : MonoBehaviour
 
 	private void OnSelect() { }
 
-	private TemplateEventProgressSelectorButton 下丗丆丂一万且三丆() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private TemplateEventProgressSelectorButton 丐丂丅与丒丟丈丅东() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
+	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	internal 一丄与丒丐丌丆万丅 丞丆丝丛丗业丙不丑() { }
 
 }

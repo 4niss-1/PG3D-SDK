@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PixelPass/PixelPassWidgetPromoButton.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.PixelPass"sv, "class"sv, "PixelPassWidgetPromoButton"sv, "internal sealed class PixelPassWidgetPromoButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "丞丞丂丈丗丞丐七七"sv, "private static Action 丞丞丂丈丗丞丐七七; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "业且不丈不万丟丂且"sv, "private static Action 业且不丈不万丟丂且; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "applyersGroup"sv, "private GuiApplyersGroup applyersGroup; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "getPassButton"sv, "private GameObject getPassButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "field"sv, "openPassButton"sv, "private GameObject openPassButton; //Field offset: 0x30"sv, "[SerializeField]"sv, 12, 48},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "event"sv, "丞丞丂丈丗丞丐七七"sv, "internal static event Action 丞丞丂丈丗丞丐七七"sv, ""sv, 14, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.丞丞丂丈丗丞丐七七"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.丞丞丂丈丗丞丐七七"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "event"sv, "业且不丈不万丟丂且"sv, "internal static event Action 业且不丈不万丟丂且"sv, ""sv, 14, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.业且不丈不万丟丂且"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton.业且不丈不万丟丂且"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "PixelPassWidgetPromoButton"sv, "public PixelPassWidgetPromoButton() { }"sv, ""sv, 22, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 24, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "U_OpenPixelPass"sv, "public void U_OpenPixelPass() { }"sv, ""sv, 28, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丁万丁丁丈不丘七专"sv, "private void 丁万丁丁丈不丘七专(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }"sv, ""sv, 30, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 32, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "专世丒丒丞专丛丒丆"sv, "internal static void 专世丒丒丞专丛丒丆(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 35, -1},
-    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丘丒上丗下一丟七三"sv, "internal static void 丘丒上丗下一丟七三(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 38, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丄七丂丝万上万丈业"sv, "private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }"sv, ""sv, 30, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 32, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "业丕丌三七丒丆丒丑"sv, "internal static void 业丕丌三七丒丆丒丑(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 35, -1},
+    {"PGCompany.PixelPass.PixelPassWidgetPromoButton"sv, "method"sv, "东下丂下丝丌丙丗上"sv, "internal static void 东下丂下丝丌丙丗上(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 38, -1},
 }};
 }

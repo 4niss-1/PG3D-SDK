@@ -7,10 +7,12 @@
 namespace pg3d::sdk_reference::file_bf1fe7e5cf2ba559c54a {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventSimpleButtonActions.cs"sv;
-inline constexpr std::array<Declaration, 4> declarations{{
+inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "TemplateEventSimpleButtonActions"sv, "internal sealed class TemplateEventSimpleButtonActions : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "TemplateEventSimpleButtonActions"sv, "public TemplateEventSimpleButtonActions() { }"sv, ""sv, 6, -1},
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "U_Get"sv, "public void U_Get() { }"sv, ""sv, 8, -1},
     {"TemplateEventSimpleButtonActions"sv, "method"sv, "U_ToBattle"sv, "public void U_ToBattle() { }"sv, ""sv, 10, -1},
+    {"TemplateEventSimpleButtonActions"sv, "method"sv, "三丟丗丌丈万丂丘丞"sv, "internal static void 三丟丗丌丈万丂丘丞() { }"sv, ""sv, 12, -1},
+    {"TemplateEventSimpleButtonActions"sv, "method"sv, "丘不丟丏丈业丗专丗"sv, "internal static void 丘不丟丏丈业丗专丗() { }"sv, ""sv, 14, -1},
 }};
 }

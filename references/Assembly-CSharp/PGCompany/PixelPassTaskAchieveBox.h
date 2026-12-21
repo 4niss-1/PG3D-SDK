@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "PixelPassTaskAchieveBox"sv, "internal sealed class PixelPassTaskAchieveBox : AchieveBox"sv, ""sv, 3, -1},
     {"PGCompany.PixelPassTaskAchieveBox"sv, "field"sv, "_taskView"sv, "private PixelPassTaskView _taskView; //Field offset: 0x60"sv, "[SerializeField]"sv, 6, 96},
     {"PGCompany.PixelPassTaskAchieveBox"sv, "method"sv, "PixelPassTaskAchieveBox"sv, "public PixelPassTaskAchieveBox() { }"sv, ""sv, 8, -1},
-    {"PGCompany.PixelPassTaskAchieveBox"sv, "method"sv, "下且丏丗丏上丛丐丂"sv, "internal void 下且丏丗丏上丛丐丂(丞丁丙专东丌丟丕业 丒丘丙丘丏丒丕丒丐) { }"sv, ""sv, 10, -1},
+    {"PGCompany.PixelPassTaskAchieveBox"sv, "method"sv, "丘且专丛丄东丐丌上"sv, "internal void 丘且专丛丄东丐丌上(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐) { }"sv, ""sv, 10, -1},
 }};
 }

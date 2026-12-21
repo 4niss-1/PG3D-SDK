@@ -12,7 +12,7 @@ internal sealed class TaskUIImposterModeShieldRepair : TaskUIImposterModeAbstrac
 	private AudioClip shipClip; //Field offset: 0x80
 	[SerializeField]
 	private AudioSource audioSource; //Field offset: 0x88
-	private List<TaskUIImposterNumButton> 丞丈一丞丛丄丈丒不; //Field offset: 0x90
+	private List<TaskUIImposterNumButton> 且七三丐丗不业丗丐; //Field offset: 0x90
 
 	public TaskUIImposterModeShieldRepair() { }
 
@@ -22,22 +22,22 @@ internal sealed class TaskUIImposterModeShieldRepair : TaskUIImposterModeAbstrac
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	private void 丅下且丑丄丈丂业专() { }
 
 	[CompilerGenerated]
-	private void 丁丐丂丐七三丟三丞(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
-
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
-
-	private void 专丙万丌丂丑丕丒丝() { }
+	private void 丅丒丒且万丗丌丄三(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
 
 	[CompilerGenerated]
-	private void 世与丈丈丌上丌丟业(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
+	private void 丆专丆下丘丅丙丛且(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
 
-	private void 业丕不丁丆丟万专丆() { }
+	private void 丗下丐丕上丕丁丄丞(TaskUIImposterNumButton 不七业一丂丆丐丟丕) { }
 
-	private void 业丟丕且东三不丁万(TaskUIImposterNumButton 上丒丗丝三一丅丞丁) { }
+	private void 且三万万丄丘专丛丗() { }
 
-	private void 丛丛丈不万不丘下丗() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
+
+	private void 丝不专丈丌上丐丐丟() { }
+
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

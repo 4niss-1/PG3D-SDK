@@ -2,36 +2,36 @@
 
 public class PlayerBotPathsManager : MonoBehaviour
 {
-	internal static bool 丄丒丛丞世丌世世丝; //Field offset: 0x0
-	private static PlayerBotPathsManager 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	internal static bool 不丛丘一万丟丁一上; //Field offset: 0x0
+	private static PlayerBotPathsManager 丏世丑丌且丂业丒世; //Field offset: 0x8
 	[SerializeField]
 	internal List<PlayerBotPathWayPoint> wayPoints; //Field offset: 0x20
 	[SerializeField]
 	private bool isNewWayPointsSystem; //Field offset: 0x28
 
-	internal static PlayerBotPathsManager 上业三三专丝世业世
+	private static string 丈丈业与不丐丕丆且
 	{
-		internal get { } //Length: 527
+		private get { } //Length: 518
 	}
 
-	internal bool 且丙丒丛丕丈丒丅丄
+	internal bool 丈丛丗丆上丂世东丂
 	{
 		internal get { } //Length: 5
 	}
 
-	private static string 东丏且丟丐丐丏万上
+	internal static PlayerBotPathsManager 三丄丌丛丏丅与丗丏
 	{
-		private get { } //Length: 518
+		internal get { } //Length: 527
 	}
 
 	public PlayerBotPathsManager() { }
 
 	private void Awake() { }
 
-	internal bool 丄丂丞丙丌丘丄七丂() { }
+	internal static PlayerBotPathsManager 一世丝东丒与丗且丘() { }
 
-	internal static PlayerBotPathsManager 丌七丟丏万丟丁丟业() { }
+	internal bool 不一东丕下丁万三丆() { }
 
-	private static string 世七不不丅业专丆丈() { }
+	private static string 丟丅丁丟丆丞万一丝() { }
 
 }

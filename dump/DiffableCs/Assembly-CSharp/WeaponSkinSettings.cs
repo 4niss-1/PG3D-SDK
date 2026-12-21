@@ -4,7 +4,7 @@
 public class WeaponSkinSettings : ScriptableObject
 {
 	[CompilerGenerated]
-	private sealed class 上丐世丝下丂业丂丐 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
+	private sealed class 丝丞丒丒丟世东丙丂 : IEnumerable<String>, IEnumerable, IEnumerator<String>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public class WeaponSkinSettings : ScriptableObject
 		}
 
 		[DebuggerHidden]
-		public 上丐世丝下丂业丂丐(int <>1__state) { }
+		public 丝丞丒丒丟世东丙丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,7 +47,7 @@ public class WeaponSkinSettings : ScriptableObject
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -75,7 +75,7 @@ public class WeaponSkinSettings : ScriptableObject
 		 get { } //Length: 186
 	}
 
-	internal 且七丗丑丒万业丒业 ItemWeapon
+	internal 且丈丆丕丒丒且丁与 ItemWeapon
 	{
 		internal get { } //Length: 233
 	}
@@ -85,7 +85,7 @@ public class WeaponSkinSettings : ScriptableObject
 		internal get { } //Length: 63
 	}
 
-	internal 丘丒七万丁丅下且丆 PurchasePrice
+	internal 丘东丏不丟七丌一一 PurchasePrice
 	{
 		internal get { } //Length: 325
 	}
@@ -126,11 +126,11 @@ public class WeaponSkinSettings : ScriptableObject
 
 	public bool get_IsDefault() { }
 
-	internal 且七丗丑丒万业丒业 get_ItemWeapon() { }
+	internal 且丈丆丕丒丒且丁与 get_ItemWeapon() { }
 
 	internal string get_Name() { }
 
-	internal 丘丒七万丁丅下且丆 get_PurchasePrice() { }
+	internal 丘东丏不丟七丌一一 get_PurchasePrice() { }
 
 	internal ItemRarity get_Rarity() { }
 
@@ -144,29 +144,29 @@ public class WeaponSkinSettings : ScriptableObject
 
 	internal string get_WeaponTag() { }
 
-	internal static bool 丄世丘世与不丆丘丝(string 下丐东与业不丏丑专) { }
+	internal List<Material> 上丑丆丒丕丆专七一() { }
 
-	internal static 丘丒七万丁丅下且丆 丅丐丈丄不三丘七一(string 下丐东与业不丏丑专) { }
+	internal static 丘东丏不丟七丌一一 上丝丒丆东丝丌东且(string 丌业一丞丄丄世业丒) { }
 
-	internal List<Material> 丅且东丄丕丐专丙丆() { }
+	internal Texture 丌七丑且七丗一丝丘() { }
 
-	[IteratorStateMachine(typeof(上丐世丝下丂业丂丐))]
-	internal IEnumerable<String> 丆丙丐丑七不丘丛与() { }
+	internal GameObject 丑丈三丈业丆世丆万() { }
 
-	internal static 且七丗丑丒万业丒业 丏下丄丒且丙丗业丗(string 下丐东与业不丏丑专) { }
+	internal string 专丏丂三丅专丘下丑() { }
 
-	internal static ItemRarity 丏丒下丅丛丐丗丆万(string 下丐东与业不丏丑专) { }
+	internal static ItemRarity 且下丂三丐丝与丘丘(string 丌业一丞丄丄世业丒) { }
 
-	internal static bool 丗丕丏世丂专丝下东(string 下丐东与业不丏丑专) { }
+	private void 且丗丝且不且丌丅丗() { }
 
-	private void 且丝七丐丞三丆七丌() { }
+	internal static bool 世丝丙丏丁丘丝丄丈(string 丌业一丞丄丄世业丒) { }
 
-	internal string 世丙丛不与专上丑上() { }
+	[IteratorStateMachine(typeof(丝丞丒丒丟世东丙丂))]
+	internal IEnumerable<String> 丙丟上丕世丄七丗丏() { }
 
-	internal Texture 丙丘专丈丗丞丐丐一() { }
+	internal static 且丈丆丕丒丒且丁与 业与与万下丒三丌丂(string 丌业一丞丄丄世业丒) { }
 
-	internal GameObject 业丂三丒东丁且丙专() { }
+	internal static int 丛下丐上丝丕丞与世(string 丌业一丞丄丄世业丒) { }
 
-	internal static int 业丙不上丟丅丛世丏(string 下丐东与业不丏丑专) { }
+	internal static bool 丝专且丏丙与丛三丘(string 丌业一丞丄丄世业丒) { }
 
 }

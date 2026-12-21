@@ -1,26 +1,26 @@
 namespace PGCompany;
 
 [JsonObject(MemberSerialization::OptIn (1))]
-[一七七丙丕丘丏东下(ConfigId::TaskBook (50), 丝丐东不丟丏丒与丟::NewtonSoftJson (1), True)]
+[与丆一丟丌丑丄三丕(ConfigId::TaskBook (50), 丛丆丆丝一不七不丂::NewtonSoftJson (1), True)]
 internal class TaskBookConfig
 {
 	public class TaskConfig
 	{
 		[JsonProperty("id")]
-		private 丑丑丗丂丝丗丕三专 _idContainer; //Field offset: 0x10
+		private 丅丂丈丄丆丟专丟万 _idContainer; //Field offset: 0x10
 		[JsonProperty("d", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 		internal string Description; //Field offset: 0x18
-		[JsonConverter(typeof(世七丟丘丙丞丒丞丝))]
+		[JsonConverter(typeof(三上丆丌丙三丙丛万))]
 		[JsonProperty("ul", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-		internal 丑丑丗丂丝丗丕三专 UnlockLevel; //Field offset: 0x20
+		internal 丅丂丈丄丆丟专丟万 UnlockLevel; //Field offset: 0x20
 		[JsonProperty("cs", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 		internal GameConditionSettings ConditionSettings; //Field offset: 0x28
 		[JsonProperty("ap", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 		internal GameTaskActionSettings ActionSettings; //Field offset: 0x30
 		[JsonProperty("ts", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
-		internal 万丕丁世专三七丑下 TransitionSettings; //Field offset: 0x38
-		[JsonProperty("r", ItemConverterType = typeof(丏丝且三与东丆丏万))]
-		internal List<上丕丂业丈丐七丆上> Rewards; //Field offset: 0x40
+		internal 七七丗丝丝丛不七一 TransitionSettings; //Field offset: 0x38
+		[JsonProperty("r", ItemConverterType = typeof(七丐丞丒业一一三世))]
+		internal List<七丗丛丁丗与三不万> Rewards; //Field offset: 0x40
 
 		[JsonIgnore]
 		internal int Id
@@ -33,7 +33,7 @@ internal class TaskBookConfig
 
 		internal int get_Id() { }
 
-		internal void set_Id(int 丞丟丙丅下万丒丙七) { }
+		internal void set_Id(int 丒丂丐丘丂三丅丐丕) { }
 
 	}
 

@@ -2,20 +2,20 @@
 
 internal sealed class EventCenterView : PGBehaviour
 {
-	internal static EventCenterView 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	internal static EventCenterView 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丆丈丟丅丏上丌万不; //Field offset: 0x50
+	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
 	[SerializeField]
 	private PresentationContainer presentationContainer; //Field offset: 0x58
 	[SerializeField]
 	private SimpleBunner tutorialBanner; //Field offset: 0x60
 	[SerializeField]
 	private EventCenterEntryGroupView entryGroupView; //Field offset: 0x68
-	private 一丅东东丟丐丙世丈 世丂七丑世丂丝七专; //Field offset: 0x70
-	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x78
-	private bool 丂业万丌丄丐专丒世; //Field offset: 0x80
+	private 上丏丁丕丂与丘丙丄 丛丗不三丂丈丄丗丑; //Field offset: 0x70
+	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x78
+	private bool 东丂丏丛丕丟下丄丁; //Field offset: 0x80
 
-	internal event Action 丆丈丟丅丏上丌万不
+	internal event Action 丐下且丂世丛丘且专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -23,37 +23,37 @@ internal sealed class EventCenterView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 一丅东东丟丐丙世丈 一丕丁丐七丏丆不丂
+	internal EventCenterEntryBaseView 一下丆一业丂丏东三
 	{
 		internal get { } //Length: 27
 	}
 
-	internal List<丁丂丌世丆丆丞专丈> 丂东丛丝丐丞丗丈丒
-	{
-		internal get { } //Length: 27
-	}
-
-	internal static bool 丄丟万丟与丄下一丌
+	internal static bool 丂丞东与丆丕丕丗丙
 	{
 		internal get { } //Length: 163
 	}
 
-	internal static EventCenterView 丑一三丏不丞上丅万
+	internal static EventCenterView 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 54
 	}
 
-	internal EventCenterEntryBaseView 丒不七一东下业丙一
+	internal List<丟丛万丏三丞丄丌丅> 下丛丘与世丙丒七丁
 	{
 		internal get { } //Length: 27
 	}
 
-	internal static bool 丕丕丘丛丏丁丟丈丏
+	internal static bool 世业丌丗世东丝业丞
 	{
 		internal get { } //Length: 163
 	}
 
-	internal 一丅东东丟丐丙世丈 丕世丟丗丈与七下丗
+	internal 上丏丁丕丂与丘丙丄 丝世丟丁丄丞与丘且
+	{
+		internal get { } //Length: 27
+	}
+
+	internal 上丏丁丕丂与丘丙丄 丝丝丝且丗丕丛专丈
 	{
 		internal get { } //Length: 5
 	}
@@ -70,38 +70,38 @@ internal sealed class EventCenterView : PGBehaviour
 
 	public void U_Back() { }
 
-	internal 一丅东东丟丐丙世丈 丁丐丐丘丝丐丗一一() { }
+	[CompilerGenerated]
+	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丂丁丕丂丌下下丁丝(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal EventCenterEntryBaseView 丂与七丆丟丙业丏丗() { }
+	internal List<丟丛万丏三丞丄丌丅> 丄东丌丈丅丞东丁丈() { }
 
-	private void 丅丑不世七丄丟丑丘() { }
+	private void 丆且丘业丅丑业丂丑(EventCenterEntryListView 丌不与丙七丑丝丗丌, 上丏丁丕丂与丘丙丄 一与三丟丙下丁丘与) { }
 
-	internal static bool 丈丌且下丘万丗下丕() { }
+	internal void 丈丗丕与业七世丙丕(string 丅丐丝与一丌丛丑丒, string 与丐丒丒与专上丕东) { }
 
-	internal static bool 上丙丛丟三丘不丐丘() { }
+	internal EventCenterEntryBaseView 上且丕丅丛丅业与丄() { }
 
-	internal List<丁丂丌世丆丆丞专丈> 丌丒且三丟三丈七丐() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	internal static EventCenterView 丌丗丆丌不丑丝世下() { }
+	internal static bool 不下丅一丅丁丞一不() { }
 
-	internal 一丅东东丟丐丙世丈 不丑东丙丁下丞丅丈() { }
+	internal static bool 不且上丌丌丂丄一丘() { }
 
-	[CompilerGenerated]
-	internal void 丐不丈丈丞丟丈丄与(Action 丞丟丙丅下万丒丙七) { }
+	internal 上丏丁丕丂与丘丙丄 丒七丘丙丛丁丐专世() { }
 
-	internal void 丑丛丒七七专且三丞(string 三丄丛丛丌丂三丂丏, string 丟丆丙丁丗上丄东丆) { }
+	internal static EventCenterView 专丅丈丅丗七一丕丛() { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	internal 上丏丁丕丂与丘丙丄 专下丕七丕丕丁丂与() { }
 
-	internal bool 丕东丅丁丘丝丗丆业(string 丟丆丙丁丗上丄东丆) { }
+	internal bool 丕丒丙与丟东丂丑丑(string 与丐丒丒与专上丕东) { }
 
-	internal void 世丅专与且万丌丗七(一丅东东丟丐丙世丈 丝与丅丙不专东世丕 = null) { }
+	private void 丘丅丏不且万万丗下() { }
 
-	private void 丛丞专丕七一丗且丒(EventCenterEntryListView 丄丆世丐丅且丐不业, 一丅东东丟丐丙世丈 丑万专三与下一与丛) { }
+	internal void 丘丅业丅不丑丟丗丟(上丏丁丕丂与丘丙丄 与业丅丆丐丗专丌东 = null) { }
 
-	private void 东丛一丅丘丘丆丌丝() { }
+	private void 丙丏下丗丕七丝丛不() { }
 
 }

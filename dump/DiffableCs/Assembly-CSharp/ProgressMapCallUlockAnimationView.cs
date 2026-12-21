@@ -3,7 +3,7 @@
 internal class ProgressMapCallUlockAnimationView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟东丕丑万丘丁丒丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丄丗万东专丟丅业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class ProgressMapCallUlockAnimationView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟东丕丑万丘丁丒丘(int <>1__state) { }
+		public 且丄丗万东专丟丅业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,8 +50,8 @@ internal class ProgressMapCallUlockAnimationView : MonoBehaviour
 	private SimpleTweenePlayerSequence animation; //Field offset: 0x38
 	[SerializeField]
 	private float animationDuration; //Field offset: 0x40
-	private 丁上不丐一丆丆丆且 丗丏七丙世丈丈一丅; //Field offset: 0x48
-	private Coroutine 丟业丙丗丞下丟丛万; //Field offset: 0x50
+	private 丅业丐丘业专丒丞丝 丑丈丑三丁东丐专不; //Field offset: 0x48
+	private Coroutine 三丕丞丞丙且丑丝下; //Field offset: 0x50
 
 	public ProgressMapCallUlockAnimationView() { }
 
@@ -59,15 +59,15 @@ internal class ProgressMapCallUlockAnimationView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 与业丟丁世业下丁丁() { }
+	private void 与丞丁丈与丏丏丌丛() { }
 
-	[IteratorStateMachine(typeof(丟东丕丑万丘丁丒丘))]
-	private IEnumerator 且丏世丑一丈专丒世() { }
+	private void 丏业丗丛且世丈丕丙() { }
 
-	private void 世丅专与且万丌丗七() { }
+	private void 丗业丅丕万丑丗三七(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
 
-	private void 丙丕丄丕丌上丗与丅(与丙丐丄丟万丏专东 丗丞丏与万业丘专业) { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	private void 丛丑丞下丝丕丄下丄() { }
+	[IteratorStateMachine(typeof(且丄丗万东专丟丅业))]
+	private IEnumerator 丙且世下丌丞丅丄丌() { }
 
 }

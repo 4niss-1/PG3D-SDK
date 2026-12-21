@@ -6,13 +6,13 @@ internal sealed class OfferWallBanner : BannerWindowWithBack
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丑一丏丛丅丅丘丟不, Boolean> <>9__1_0; //Field offset: 0x8
+		public static Func<丅丄丕丗丛丁丅上丗, Boolean> <>9__1_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丒丄丁上三不下丁与(丑一丏丛丅丅丘丟不 pl) { }
+		internal bool 丒丂丅专一业上专丙(丅丄丕丗丛丁丅上丗 pl) { }
 
 	}
 
@@ -25,6 +25,6 @@ internal sealed class OfferWallBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 丐丝不一丞万丛与丝() { }
+	private void 三丌下专丞丝下世与() { }
 
 }

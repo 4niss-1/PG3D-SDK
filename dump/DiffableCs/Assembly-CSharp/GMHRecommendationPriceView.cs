@@ -7,6 +7,6 @@ internal sealed class GMHRecommendationPriceView : PGBehaviour
 
 	public GMHRecommendationPriceView() { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }
 
 }

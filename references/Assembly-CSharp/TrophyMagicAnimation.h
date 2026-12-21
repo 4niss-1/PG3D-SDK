@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TrophyMagicAnimation.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {""sv, "class"sv, "TrophyMagicAnimation"sv, "public class TrophyMagicAnimation : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TrophyMagicAnimation"sv, "field"sv, "丙三万一丘丆丒丘不"sv, "private float 丙三万一丘丆丒丘不; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"TrophyMagicAnimation"sv, "field"sv, "丄七上丙三业且东丂"sv, "private float 丄七上丙三业且东丂; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"TrophyMagicAnimation"sv, "field"sv, "丐业丅丁且万丛且丏"sv, "private float 丐业丅丁且万丛且丏; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"TrophyMagicAnimation"sv, "field"sv, "丙丞丘专一上东丛不"sv, "private float 丙丞丘专一上东丛不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"TrophyMagicAnimation"sv, "field"sv, "丞一且丝丒丅丈万丌"sv, "private float 丞一且丝丒丅丈万丌; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"TrophyMagicAnimation"sv, "field"sv, "丏丙丙丂三丞七丄丄"sv, "private float 丏丙丙丂三丞七丄丄; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"TrophyMagicAnimation"sv, "field"sv, "animatedAlpha"sv, "public AnimatedAlpha animatedAlpha; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"TrophyMagicAnimation"sv, "field"sv, "trophyValueLabel"sv, "public UILabel trophyValueLabel; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"TrophyMagicAnimation"sv, "field"sv, "trophyUpValue"sv, "public UILabel trophyUpValue; //Field offset: 0x40"sv, ""sv, 10, 64},
@@ -25,7 +25,7 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"TrophyMagicAnimation"sv, "method"sv, "TrophyMagicAnimation"sv, "public TrophyMagicAnimation() { }"sv, ""sv, 19, -1},
     {"TrophyMagicAnimation"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 21, -1},
     {"TrophyMagicAnimation"sv, "method"sv, "Reset"sv, "private void Reset() { }"sv, ""sv, 23, -1},
-    {"TrophyMagicAnimation"sv, "method"sv, "SetValues"sv, "public void SetValues(float 丂与丏丏丝七专丂丑, float 丗丙丄丏丕下一丐丆, float 丆丛丄专丗丟下业丒) { }"sv, ""sv, 25, -1},
+    {"TrophyMagicAnimation"sv, "method"sv, "SetValues"sv, "public void SetValues(float 丏与丏丈上世丑丕世, float 万丅丘丅丑一专丙丐, float 丕丅丐丏丈万且专业) { }"sv, ""sv, 25, -1},
     {"TrophyMagicAnimation"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 27, -1},
 }};
 }

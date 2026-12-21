@@ -9,6 +9,6 @@ internal sealed class SPViewConponentPixelPass : SPViewComponentBase
 
 	public SPViewConponentPixelPass() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 }

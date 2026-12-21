@@ -12,12 +12,12 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丑丝丌丂丟丂丝丈专() { }
+		internal bool 丄不东丒业东丒世丌() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘丌丒丕不丈丄万丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丟丈丗世丅三丒丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class VIPNotificationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘丌丒丕不丈丄万丑(int <>1__state) { }
+		public 专丟丈丗世丅三丒丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,13 +54,13 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 	}
 
-	private const string 世专东丕丆世丒七丁; //Field offset: 0x0
-	private const string 丞丈丞上与业丞不七; //Field offset: 0x0
-	private const string 上丕下丞丗丐万丙丙; //Field offset: 0x0
-	private const string 上丌且丑丒七丄丗丈; //Field offset: 0x0
-	internal const int 丘丒丈与丈丄丑专丁; //Field offset: 0x0
-	private static Texture 丂丗东丕丈丒下东东; //Field offset: 0x0
-	private static AudioClip 丕丆东专丞上不丁丆; //Field offset: 0x8
+	private const string 与万丛与丝丄东丌丏; //Field offset: 0x0
+	private const string 与东丟万七丒丂丁且; //Field offset: 0x0
+	private const string 东丆东且丁丘丏丟一; //Field offset: 0x0
+	private const string 丂与七与丝丏东丗三; //Field offset: 0x0
+	internal const int 丁丌丆丕丟且下不不; //Field offset: 0x0
+	private static Texture 丄与世丘世东东丁且; //Field offset: 0x0
+	private static AudioClip 上丟丅万业丛万丞上; //Field offset: 0x8
 
 	public VIPNotificationController() { }
 
@@ -74,13 +74,13 @@ internal sealed class VIPNotificationController : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丄丕丝丝丂丏一丄丑(int 丝三丘丂丛丙专丛丏) { }
+	[IteratorStateMachine(typeof(专丟丈丗世丅三丒丟))]
+	private IEnumerator 业世东丏丐丛丒丏丌() { }
 
-	internal static void 下丏丌丙三上丝且丐() { }
+	internal static void 丛丞且丕丅不世丂丏(int 与业业丛丙三丏七丟) { }
 
-	internal static void 丐丗下丅丛丒丆丒上() { }
+	internal static void 东丆上丑丙不丟丒世() { }
 
-	[IteratorStateMachine(typeof(丘丌丒丕不丈丄万丑))]
-	private IEnumerator 丒七且丑上七丐丗丌() { }
+	internal static void 丝世世丝丄一下丛丟() { }
 
 }

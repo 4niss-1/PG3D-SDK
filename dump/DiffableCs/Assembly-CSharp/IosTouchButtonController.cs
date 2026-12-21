@@ -2,7 +2,7 @@
 
 public class IosTouchButtonController : MonoBehaviour
 {
-	private UIToggle 丅业丅丑丂丒丕下世; //Field offset: 0x20
+	private UIToggle 上丁丁且下丒丙丛业; //Field offset: 0x20
 
 	public IosTouchButtonController() { }
 

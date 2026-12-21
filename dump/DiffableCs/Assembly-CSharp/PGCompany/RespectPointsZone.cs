@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal sealed class RespectPointsZone : MonoBehaviour
 {
-	private static readonly int 丛丆三不与世丅一不; //Field offset: 0x0
+	private static readonly int 丟丒丅东与三丝业丘; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _halo; //Field offset: 0x20
 	[Header("Distances")]
@@ -19,11 +19,11 @@ internal sealed class RespectPointsZone : MonoBehaviour
 	private float _minConeScale; //Field offset: 0x38
 	[SerializeField]
 	private float _maxConeScale; //Field offset: 0x3C
-	private float 东专一丛丁且专不世; //Field offset: 0x40
-	private bool 丈丑下不丁丗丒丑丟; //Field offset: 0x44
-	private Renderer 业丞丂东专三七丘丒; //Field offset: 0x48
-	private Vector3 上世专业丄不与且三; //Field offset: 0x50
-	private Color 丐丝丙三丅丕万丟且; //Field offset: 0x5C
+	private float 东丑丗丘丘丂丁丆丘; //Field offset: 0x40
+	private bool 丁与专下万丄三丟七; //Field offset: 0x44
+	private Renderer 丁东丈丝三业东丙丗; //Field offset: 0x48
+	private Vector3 不不丅且丕丟丂专一; //Field offset: 0x50
+	private Color 丒且丕上万东丑丐丟; //Field offset: 0x5C
 
 	private static RespectPointsZone() { }
 

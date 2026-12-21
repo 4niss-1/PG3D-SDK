@@ -6,21 +6,21 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<不丆且丆丞且丘七且, Boolean> <>9__23_0; //Field offset: 0x8
-		public static Func<不丆且丆丞且丘七且, Int32> <>9__23_1; //Field offset: 0x10
+		public static Func<丞万丄不丛丂丑丝丑, Boolean> <>9__23_0; //Field offset: 0x8
+		public static Func<丞万丄不丛丂丑丝丑, Int32> <>9__23_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一丝丏丟东一且丟丅(不丆且丆丞且丘七且 lot) { }
+		internal int 丐丅丐专丛一丄丅丟(丞万丄不丛丂丑丝丑 lot) { }
 
-		internal int 且丞下世丐丙不丐丂(不丆且丆丞且丘七且 lot) { }
+		internal bool 丗丗丆丗丛七丛丌丅(丞万丄不丛丂丑丝丑 lot) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丞丆丆丟三专丂一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且万丘丏七丒丙万上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 		}
 
 		[DebuggerHidden]
-		public 丁丞丆丆丟三专丂一(int <>1__state) { }
+		public 且万丘丏七丒丙万上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,8 +57,8 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 
 	}
 
-	private static 丙丛东专一丄专丌丙 七一丛与万丂丝丈东; //Field offset: 0x0
-	private static readonly object 专丌世丂丅与丏丞下; //Field offset: 0x8
+	private static 丟丙专丕下丁上下七 一丄丈丌万三七丞丕; //Field offset: 0x0
+	private static readonly object 丏丘丅世丝丛七七一; //Field offset: 0x8
 	[SerializeField]
 	private TimerUI timer; //Field offset: 0x88
 	[SerializeField]
@@ -67,13 +67,13 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 	private ScrollViewHelper scrollHelper; //Field offset: 0x98
 	[SerializeField]
 	private float scrollSpeed; //Field offset: 0xA0
-	private readonly List<ChainOfferLotView> 丈丏一丕万丘丕专东; //Field offset: 0xA8
-	private bool 万且丝丞下七丆下七; //Field offset: 0xB0
-	private 丙丛东专一丄专丌丙 丘丁丁与丟丟丞下三; //Field offset: 0xB8
-	private BankBannersHolder 丕一丘专业业与专丟; //Field offset: 0xC0
-	private bool 丘丄丏丐不七且业丘; //Field offset: 0xC8
+	private readonly List<ChainOfferLotView> 丝丄且三丝丕丐且丙; //Field offset: 0xA8
+	private bool 丟丕丄丑丕丘七且与; //Field offset: 0xB0
+	private 丟丙专丕下丁上下七 丂且丂丛丁丟丝丒丂; //Field offset: 0xB8
+	private BankBannersHolder 丕丕不丛丘丅与丛与; //Field offset: 0xC0
+	private bool 东一丁世上业丗业丈; //Field offset: 0xC8
 
-	internal virtual bool 专丟不丏丗万丂丛丑
+	internal virtual bool 七不丁丏与丅三下业
 	{
 		internal get { } //Length: 3
 	}
@@ -88,35 +88,35 @@ internal sealed class ChainOfferWindowView : StorePromotionInfoUIAbstract
 
 	protected virtual void OnEnable() { }
 
-	private void 丁丄丙丈丝丂丛丑丞() { }
+	private void 一丑不丙与丁下东丆(ChainOfferLotView 万丐下世丙与丟丅万) { }
 
-	internal static void 丂三丁丗丘丛与下丁(丙丛东专一丄专丌丙 丙丁丝丛且丄世丑不) { }
+	[IteratorStateMachine(typeof(且万丘丏七丒丙万上))]
+	private IEnumerator 一丝七丆与丐丒丈上() { }
 
-	private void 丈且丛专上丝丌丏不(bool 七且丞丂丁丑丙丝丘) { }
+	private static void 丂丁丛与丙东丆万上() { }
 
-	private void 上丌丟丆丌下下万丙() { }
+	private void 七且丒丕丑丙专丛丌() { }
 
-	private void 下丛丅与丄丐丒丞一() { }
+	private void 七丝丕丑丏下丅世上(丟丙专丕下丁上下七 丐不丝东丟七且不业, int 丐业丗丏世丆丒丛丂) { }
 
-	private void 不丄东丙上丒丙丛丈(ChainOfferLotView 且世丈丅世万丟东丁) { }
+	private void 丄丙丛丟丏丏丐丐丐() { }
 
-	private void 与丐业丏丙丝万丏丏(ChainOfferLotView 且世丈丅世万丟东丁) { }
+	private void 丄东丗且丑丕丅丄丏() { }
 
-	internal virtual bool 丏丌丝丞专丞世丄业() { }
+	private void 丅世且一丏东丗丑丐(ChainOfferLotView 万丐下世丙与丟丅万) { }
 
-	protected virtual void 丒丁万丄与丕一专丆() { }
+	private void 丈丐三丞丆一丒丟上(ChainOfferLotView 万丐下世丙与丟丅万) { }
 
-	[IteratorStateMachine(typeof(丁丞丆丆丟三专丂一))]
-	private IEnumerator 且丐丗三丂业丑丅丏() { }
+	internal static void 下丘丕万丕丒丁丏三(丟丙专丕下丁上下七 丐不丝东丟七且不业) { }
 
-	private void 丕丅专丟东丞丟丈七(ChainOfferLotView 且世丈丅世万丟东丁) { }
+	private void 丐丝丂丙一丝三东丘() { }
 
-	private static void 世丄丛丟丏丄丑上东() { }
+	private void 丒丑丌丆丘丗三丕业() { }
 
-	private void 丝丟丐丛丑三丕丙丁() { }
+	protected virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 丞东丕下万一万业丁() { }
+	internal virtual bool 丕世丏丂丞丑丅丐上() { }
 
-	private void 丟丘丂下丝业三东丒(丙丛东专一丄专丌丙 丙丁丝丛且丄世丑不, int 东丘下丄与三丑丁丌) { }
+	private void 丞三业丗下丐万丙丈(bool 与丟不丅丟丕丈与专) { }
 
 }

@@ -3,8 +3,16 @@
 [AddComponentMenu("NGUI/Interaction/Drag and Drop Item")]
 public class UIDragDropItem : MonoBehaviour
 {
+	internal enum 丄万丒丝世丗丗万丁 : int
+	{
+		None = 0,
+		Horizontal = 1,
+		Vertical = 2,
+		PressAndHold = 3,
+	}
+
 	[CompilerGenerated]
-	private sealed class 世一丑丙丏丏业下丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丂不丒丘丟丙专丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +31,7 @@ public class UIDragDropItem : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世一丑丙丏丏业下丗(int <>1__state) { }
+		public 丕丂不丒丘丟丙专丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,34 +49,26 @@ public class UIDragDropItem : MonoBehaviour
 
 	}
 
-	internal enum 丛丈丟丑丙丅万丏丆 : int
-	{
-		None = 0,
-		Horizontal = 1,
-		Vertical = 2,
-		PressAndHold = 3,
-	}
-
 	public static List<UIDragDropItem> draggedItems; //Field offset: 0x0
-	internal bool 丅丁丈丗丞丞一丛专; //Field offset: 0x20
-	public 丛丈丟丑丙丅万丏丆 restriction; //Field offset: 0x24
+	internal bool 丕丒丙不世丂丌上东; //Field offset: 0x20
+	public 丄万丒丝世丗丗万丁 restriction; //Field offset: 0x24
 	public bool cloneOnDrag; //Field offset: 0x28
 	[HideInInspector]
 	public float pressAndHoldDelay; //Field offset: 0x2C
 	public bool interactable; //Field offset: 0x30
-	protected Transform 七三业专丙丄丝上丈; //Field offset: 0x38
-	protected Transform 一丌丁丟丕与丆丛万; //Field offset: 0x40
-	protected Collider 丄丄丙专丂万专丞丟; //Field offset: 0x48
-	protected Collider2D 丐且丐丅万东丅丟丙; //Field offset: 0x50
-	protected UIButton 丘丘丒丙丗三丗与下; //Field offset: 0x58
-	protected UIRoot 七丁丗与丟丁丄三三; //Field offset: 0x60
-	protected UIGrid 丑丘丄丒不一丒丙丐; //Field offset: 0x68
-	protected UITable 丈上一不丂丐且丅丙; //Field offset: 0x70
-	protected float 业一丝七丄不丏丆万; //Field offset: 0x78
-	protected UIDragScrollView 不业下丘万丞东一七; //Field offset: 0x80
-	protected bool 世业业一专丁丙七丂; //Field offset: 0x88
-	protected bool 丄丅不丂三万不丁万; //Field offset: 0x89
-	protected 丞丙丛东上丒一丈丐 三丈丏上万丐不丄三; //Field offset: 0x90
+	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x38
+	protected Transform 丂上且世丗丗丗与丒; //Field offset: 0x40
+	protected Collider 下丛丘且丒三丑丗丌; //Field offset: 0x48
+	protected Collider2D 丅上丐与丑丑丏三且; //Field offset: 0x50
+	protected UIButton 东丄丕丒丈丈与丝丛; //Field offset: 0x58
+	protected UIRoot 丁专丛且丐东三丒丝; //Field offset: 0x60
+	protected UIGrid 丒丗与上丂丈三丈丕; //Field offset: 0x68
+	protected UITable 七不丗丄一丕丐丐丅; //Field offset: 0x70
+	protected float 丌万三与丄三与丆丂; //Field offset: 0x78
+	protected UIDragScrollView 世东业万三丌丆丑万; //Field offset: 0x80
+	protected bool 丕丗业丄丛专丟丕丆; //Field offset: 0x88
+	protected bool 丅丞业丗业下丕丆三; //Field offset: 0x89
+	protected 丟丆丁丒丄丗丂与专 丟丑丕下专丈丕下业; //Field offset: 0x90
 
 	private static UIDragDropItem() { }
 
@@ -92,21 +92,21 @@ public class UIDragDropItem : MonoBehaviour
 
 	public override void StartDragging() { }
 
-	public void StopDragging(GameObject 丂丄丝丂业一丝丆丟) { }
+	public void StopDragging(GameObject 东丂东下丂与下丂与) { }
 
 	protected override void Update() { }
 
-	protected override void 丄专丐丝丅一丆万世(GameObject 业专且世丗万上丆东) { }
+	[IteratorStateMachine(typeof(丕丂不丒丘丟丙专丑))]
+	protected IEnumerator 上丙下世世丛与丗丗() { }
 
-	protected override void 丄业七丁万丈丐丙丞() { }
+	protected override void 丌丅丞世丘丑丌万丂(GameObject 丞且世下三丝丂丅下) { }
 
-	[IteratorStateMachine(typeof(世一丑丙丏丏业下丗))]
-	protected IEnumerator 三丄丗丄丅丁丕东丛() { }
+	protected override void 不下丞丂丝丑业一丅(Vector2 世丙丅丙业丛七丆上) { }
 
-	protected override void 与丏世丁下丐丈丕丅(Vector2 一丏上丌丈丈丘万丁) { }
+	protected override void 与不上七万三丞丘丕(GameObject 丝下丈丒上丟上七万) { }
 
-	protected override void 丙丄丗丙上业丐丐丝() { }
+	protected override void 丕丒丐丗上东丆丞不() { }
 
-	protected override void 东七丏且下一东且丌(GameObject 万丄上丏业丈丈丝丕) { }
+	protected override void 丕世丏丙下东且丈万() { }
 
 }

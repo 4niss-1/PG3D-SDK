@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class LeprechauntManager : Singleton<LeprechauntManager>
 {
 	[CompilerGenerated]
-	private sealed class 东丒一专丟下丆专一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丒丂丐丂且丁业丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ public class LeprechauntManager : Singleton<LeprechauntManager>
 		}
 
 		[DebuggerHidden]
-		public 东丒一专丟下丆专一(int <>1__state) { }
+		public 上丒丂丐丂且丁业丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,9 +40,9 @@ public class LeprechauntManager : Singleton<LeprechauntManager>
 	}
 
 	[CompilerGenerated]
-	private static Action 下世下业丂上丟丆专; //Field offset: 0x0
+	private static Action 且丝丌不东丄且丒三; //Field offset: 0x0
 
-	internal static event Action 下世下业丂上丟丆专
+	internal static event Action 且丝丌不东丄且丒三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -50,115 +50,115 @@ public class LeprechauntManager : Singleton<LeprechauntManager>
 		internal remove { } //Length: 180
 	}
 
-	public private int 丁丈东丗一业丛丒专
-	{
-		 get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	private int 七丁丑三丈丆万且丂
-	{
-		private get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	public bool 丄不不专与丅丙七丒
-	{
-		 get { } //Length: 119
-	}
-
-	public bool 三一专丆东丁世丘业
-	{
-		 get { } //Length: 259
-	}
-
-	private int 下丟丝丛三丅丟东与
-	{
-		private get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	public Nullable<Int32> 丌三丞丄丈丟丛上丄
-	{
-		 get { } //Length: 131
-	}
-
-	private int 丌丕丏丙万业与丛丘
-	{
-		private get { } //Length: 569
-	}
-
-	public Nullable<Int64> 丌丙丛丅不下且丘丛
+	public Nullable<Int64> 丁专下丌下万丝丕丂
 	{
 		 get { } //Length: 171
 	}
 
-	public bool 丌丟丗万丘万丕丒下
+	public Nullable<Single> 丂三七丆丟丂丟丄丞
 	{
-		 get { } //Length: 21
+		 get { } //Length: 370
 	}
 
-	private int 与丂不丕丙业万丌丑
-	{
-		private get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	public private int 丏不丂丕丌丈七丞丂
+	public private int 丂丛丌且丗丙丏丛上
 	{
 		 get { } //Length: 146
 		private set { } //Length: 132
 	}
 
-	private int 丑丝丞丗丆丂东丙丌
+	private string 丅丂丒丞丕丄丆丝与
 	{
-		private get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	public private string 且丄丑丙丝丟丙世丄
-	{
-		 get { } //Length: 194
+		private get { } //Length: 194
 		private set { } //Length: 99
 	}
 
-	public Nullable<Single> 丕丛丟丁丈丈丈丟丕
+	private int 丅三丒万东丝丐万丑
 	{
-		 get { } //Length: 370
+		private get { } //Length: 569
 	}
 
-	public int 世丙七丟与一丄丅丈
-	{
-		 get { } //Length: 389
-	}
-
-	private bool 业丄丗专不与丆丑丅
+	private bool 万丗三且丞丗不丑与
 	{
 		private get { } //Length: 153
 		private set { } //Length: 133
 	}
 
-	private int 业丒丄丆万丄七丒丏
-	{
-		private get { } //Length: 146
-		private set { } //Length: 132
-	}
-
-	public Nullable<Int32> 业丛丞不丟丏丐丐与
-	{
-		 get { } //Length: 562
-	}
-
-	public private int 东丙丐不丕丂三丆丏
+	public private int 万丛业丝丆丛丗三丑
 	{
 		 get { } //Length: 146
 		private set { } //Length: 132
 	}
 
-	private string 丝丙丝业丂丂不丕世
+	private int 丈丗丞丒丄丝丛丞丅
 	{
-		private get { } //Length: 194
+		private get { } //Length: 146
+		private set { } //Length: 132
+	}
+
+	private int 三丞丞七丈丟丁丌一
+	{
+		private get { } //Length: 146
+		private set { } //Length: 132
+	}
+
+	public bool 不丛丆不丛且丑丂下
+	{
+		 get { } //Length: 119
+	}
+
+	private int 与丙丛丟丁丕丅万专
+	{
+		private get { } //Length: 146
+		private set { } //Length: 132
+	}
+
+	public bool 丏下世万丅丏丛且丌
+	{
+		 get { } //Length: 259
+	}
+
+	public Nullable<Int32> 丑三丄不七下东丕丑
+	{
+		 get { } //Length: 131
+	}
+
+	public private string 丑世东丑丈丘丗丅丙
+	{
+		 get { } //Length: 194
 		private set { } //Length: 99
+	}
+
+	public private int 丗丂专丏丐专三丁丗
+	{
+		 get { } //Length: 146
+		private set { } //Length: 132
+	}
+
+	public bool 丗且丄下且丐且丗丕
+	{
+		 get { } //Length: 21
+	}
+
+	public Nullable<Int32> 丗业万丏丑世一丑丁
+	{
+		 get { } //Length: 562
+	}
+
+	private int 丛丕丟下且世丟七丛
+	{
+		private get { } //Length: 146
+		private set { } //Length: 132
+	}
+
+	public int 东世下丕丟丁下丐上
+	{
+		 get { } //Length: 389
+	}
+
+	private int 丟丑丟丒万专上丗丑
+	{
+		private get { } //Length: 146
+		private set { } //Length: 132
 	}
 
 	public LeprechauntManager() { }
@@ -193,55 +193,55 @@ public class LeprechauntManager : Singleton<LeprechauntManager>
 
 	private void Reset() { }
 
-	public void SetLeprechaunt(int 丈万丟丒丄丗丅丏与, string 专且丘丆丘世不与丆, int 丘一丞与丏丗丄世世, int 丛且与丁一丈丛丁不 = 86400) { }
+	public void SetLeprechaunt(int 丈丁丛丝业丆世丆下, string 丞下三三专丕丝丄丆, int 丏丄不上丝专丙三丄, int 丘三一丅七丕丅三丁 = 86400) { }
 
 	private void Update() { }
 
-	private void 一丝丟上三丙丌万不(string 丞丟丙丅下万丒丙七) { }
-
-	private int 七丏丆东丁丗上三业() { }
-
-	private void 丄丝三七万专下丏丗(int 丞丟丙丅下万丒丙七) { }
-
-	private void 丅丑丄丝丟丕丐丈一(int 丞丟丙丅下万丒丙七) { }
-
-	private void 丈丕专七且丆丄与万(int 丞丟丙丅下万丒丙七) { }
-
-	private int 三东丙业丁丈上丅业() { }
-
-	private void 上丄丐丏丕丁丟三丙(int 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(东丒一专丟下丆专一))]
-	private static IEnumerator 上丕且七丛东丁丒与() { }
-
-	private void 下丅不丏七丑下丆丂(int 丞丟丙丅下万丒丙七) { }
-
-	private int 下丈一万专丆上业丅() { }
-
-	private void 下丏丄丘丁丟丒丛丈(int 丞丟丙丅下万丒丙七) { }
-
-	private void 下丗丌丑丗丒丌业丅(int 丞丟丙丅下万丒丙七) { }
-
-	private int 专丘与丗一与不三丟() { }
-
-	private void 且与且与丞丛且与丕(bool 丞丟丙丅下万丒丙七) { }
-
-	private int 且丘丙丂丘丄丟丕丞() { }
-
-	private string 丘上世丄丏丄丛丄丝() { }
-
-	private bool 丙专世丟七丙且丙万() { }
-
-	private void 丙东丟下不丂丙丞不(int 丞丟丙丅下万丒丙七) { }
+	private void 一万丆丌丈丆东丏丕(string 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 业丁丒七下丐下下丗(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 一不世与丂与丁丟丐(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 一丝专万且丟丁丛丗(int 丒丂丐丘丂三丅丐丕) { }
+
+	private int 丁一丕丏丄丌丗丛业() { }
+
+	private void 丂丞丕丕下丞业丒丗(int 丒丂丐丘丂三丅丐丕) { }
+
+	private int 丄丂三且且丐丏丏丌() { }
+
+	private void 丄丌且丁丑丛业丂七(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丝万东且三丕丅且业(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄丙丆丂丕丟丗丂丂(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丟丂丄丏万专不丐丈(string 丞丟丙丅下万丒丙七) { }
+	private void 三丘丐丂丑丈且丑丘(int 丒丂丐丘丂三丅丐丕) { }
 
-	private int 丟且丈丗丕世丆下不() { }
+	private void 三丛丕丙丏丐丁七三(int 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(上丒丂丐丂且丁业丐))]
+	private static IEnumerator 上丈专丙专丅世丏专() { }
+
+	private string 上三丌丞世丕不上丘() { }
+
+	private void 上专且丑丒丛丟丁丒(string 丒丂丐丘丂三丅丐丕) { }
+
+	private int 下东世丏丂七且丑丗() { }
+
+	private int 与丄丟丟丙丁丝丆上() { }
+
+	private void 专七丐丒上上世与与(int 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗上丑丅丕丌丏丗丅(int 丒丂丐丘丂三丅丐丕) { }
+
+	private int 业丑丞丂丑下丟专丅() { }
+
+	private bool 丛丄东丝丁丌三上丙() { }
+
+	private void 丛下丒下丘丂下万万(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东三丒与丅丈丄丂与(int 丒丂丐丘丂三丅丐丕) { }
+
+	private int 丝丕不丞丌丟东丐丅() { }
 
 }

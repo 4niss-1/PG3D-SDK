@@ -44,44 +44,44 @@ internal sealed class Christmas2023Messages : GUIMessages
 	private UILabel _labelProtectTree; //Field offset: 0xC0
 	[SerializeField]
 	private UILabel _labelEndTimer; //Field offset: 0xC8
-	private bool 丈一丄丞专丟丕丏七; //Field offset: 0xD0
-	private bool 丆丝丅丄丈丅丟丁丌; //Field offset: 0xD1
-	private bool 丅丝丈一丘丐世丏业; //Field offset: 0xD2
-	private bool 东世丅东丂丑丁万万; //Field offset: 0xD3
-	private int 东下丟丙下丆丒丙丟; //Field offset: 0xD4
-	private int 丘上丐一丄丆丁上丟; //Field offset: 0xD8
-	private int 与与且三丏三不且东; //Field offset: 0xDC
+	private bool 万丆丒三丘丒一且万; //Field offset: 0xD0
+	private bool 丒丈东东丏东丑东专; //Field offset: 0xD1
+	private bool 丞丄丝丛丈丈丏丐丌; //Field offset: 0xD2
+	private bool 丂且丙丈丄丞丐丐与; //Field offset: 0xD3
+	private int 且专丌上七一丑丒一; //Field offset: 0xD4
+	private int 丘世丏不丏丙且业丘; //Field offset: 0xD8
+	private int 丒丘且一丞万丈丐丏; //Field offset: 0xDC
 
 	public Christmas2023Messages() { }
 
 	protected virtual void Update() { }
 
-	private void 一丗丄万丗下七丙万(Christmas2023ModeController 丞东三丈丏不与丟丛) { }
+	internal void 丁丒丄三上丒丑丄且() { }
 
-	private void 丂丙三丆丟专丌不七(int 丁上丙丌不业丆丒丗) { }
+	internal void 丄丗与丘丐丆丆丘丑() { }
 
-	internal void 丄一专丙丈丛丒世七() { }
+	private void 丅下七丐丘丑丝七丄(int 丝丆丙丕丏丆世丒三) { }
 
-	internal void 丄七丆三一丂丘丁丛() { }
+	private void 丅丟七七丑东上丗丙(Christmas2023ModeController 东世丌东丈丟丝万东) { }
 
-	private void 丄三万丑上丄三丙上(Christmas2023ModeController 丞东三丈丏不与丟丛) { }
+	internal void 下丞万丄丆专丄丏上() { }
 
-	internal void 丅专万与业丙丛业丐() { }
+	internal void 与丑丘与专丌万丐与(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 上上与丛专丏丒丆业() { }
+	internal void 丑丄丆丒丆与丂丟丈() { }
 
-	private void 专丆业丞丂丝丗丟丕(Christmas2023ModeController 丞东三丈丏不与丟丛) { }
+	internal void 丒丙丝上世丟丙丏丑() { }
 
-	internal void 专且丟下丘世丕与丐(int 丞丟丙丅下万丒丙七) { }
+	internal void 专丞专上世丗七不丈() { }
 
-	internal void 专丛丏七丅丝丌丁丂() { }
+	private void 丗丝丈不丙万不丒与(Christmas2023ModeController 东世丌东丈丟丝万东) { }
 
-	private void 且丐丂丝丌丒丅丑丝(Christmas2023ModeController 丞东三丈丏不与丟丛) { }
+	internal void 世丟丞不丑丏丈丘与() { }
 
-	internal void 丕万丆上三业丘丙丝() { }
+	private void 丙丄丙丈世不丕东与(Christmas2023ModeController 东世丌东丈丟丝万东) { }
 
-	internal void 丙世丁上丈丞业丙丟() { }
+	internal void 业丁丗三丕丒丁丒丝() { }
 
-	internal void 丟丂丅上丈丕丆丙丏() { }
+	private void 丞不下丟与专丝丑丙(Christmas2023ModeController 东世丌东丈丟丝万东) { }
 
 }

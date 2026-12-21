@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeControllerServices/TeamMatchScores.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.GameModeControllerServices"sv, "class"sv, "TeamMatchScores"sv, "public class TeamMatchScores : MatchScores"sv, ""sv, 3, -1},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "field"sv, "丘丂万丐丈丅与丙丐"sv, "internal Action<Int32, Int32> 丘丂万丐丈丅与丙丐; //Field offset: 0x40"sv, ""sv, 5, 64},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "field"sv, "丈丒万丅丝丐不万上"sv, "private Dictionary<Int32, Int32> 丈丒万丅丝丐不万上; //Field offset: 0x48"sv, ""sv, 6, 72},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "field"sv, "丙丗丒业专丏丝三丆"sv, "internal Action<Int32, Int32> 丙丗丒业专丏丝三丆; //Field offset: 0x40"sv, ""sv, 5, 64},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "field"sv, "丐丝东东丘七丒丏不"sv, "private Dictionary<Int32, Int32> 丐丝东东丘七丒丏不; //Field offset: 0x48"sv, ""sv, 6, 72},
     {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "TeamMatchScores"sv, "public TeamMatchScores() { }"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "OnEventFired"sv, "public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 10, -1},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "下丁丆不业丅丑三丈"sv, "private void 下丁丆不业丅丑三丈(int 上三丐一丙丙上丞丙, int 丛东丌丒且且丟丙丗) { }"sv, ""sv, 12, -1},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "且不丝丒丏且不丏丄"sv, "protected virtual void 且不丝丒丏且不丏丄() { }"sv, ""sv, 14, -1},
-    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "东世丆东且丒世丏一"sv, "internal int 东世丆东且丒世丏一(int 上三丐一丙丙上丞丙) { }"sv, ""sv, 16, -1},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "OnEventFired"sv, "public virtual bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 10, -1},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "丏丅且丂丄丑丘丒专"sv, "protected virtual void 丏丅且丂丄丑丘丒专() { }"sv, ""sv, 12, -1},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "丙丟不丟专丄不丛丘"sv, "private void 丙丟不丟专丄不丛丘(int 丟丕丈业专丗丛丙专, int 丈东万不专丆丌不一) { }"sv, ""sv, 14, -1},
+    {"PGCompany.GameModeControllerServices.TeamMatchScores"sv, "method"sv, "丝七七丂丘丁丌丌丒"sv, "internal int 丝七七丂丘丁丌丌丒(int 丟丕丈业专丗丛丙专) { }"sv, ""sv, 16, -1},
 }};
 }

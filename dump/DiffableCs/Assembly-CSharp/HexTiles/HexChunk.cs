@@ -13,7 +13,7 @@ public class HexChunk : MonoBehaviour
 
 		public <>c() { }
 
-		internal SidePiece 丁丗一不丏丘东丕丕(SidePieceInfo sideInfo) { }
+		internal SidePiece 上丙丂不丛下丐东丟(SidePieceInfo sideInfo) { }
 
 	}
 
@@ -25,52 +25,52 @@ public class HexChunk : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏下不与与丝丄丌万
+	private sealed class 一丏丝丙东七丘上丑
 	{
-		public HexPosition tile; //Field offset: 0x10
-		public HexChunk <>4__this; //Field offset: 0x18
+		public int startingTriIndex; //Field offset: 0x10
 
-		public 丏下不与与丝丄丌万() { }
+		public 一丏丝丙东七丘上丑() { }
 
-		internal Vector3 丈丑一丕万专丒东丙(Vector3 vert) { }
-
-		internal bool 丛丒业世丕业丘丌丌(SidePieceInfo sideInfo) { }
+		internal int 东丕七七业丂丝丒丞(int index) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丆丝三世与丛与丁
+	private sealed class 与万上且丆丒丕丌丄
 	{
 		public HexCoords tile; //Field offset: 0x10
 		public int sideIndex; //Field offset: 0x18
 
-		public 业丆丝三世与丛与丁() { }
+		public 与万上且丆丒丕丌丄() { }
 
-		internal bool 一丞丁丙丕与且三三(SidePieceInfo sidePieceInfo) { }
+		internal bool 一丁丝丟上丁七与东(SidePieceInfo sidePieceInfo) { }
 
-		internal bool 丐万丌丕丁丌丗丑丒(SidePieceInfo sidePieceInfo) { }
+		internal bool 丗丁下丕丙丘丄丗丈(SidePieceInfo sidePieceInfo) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七专丟丞万丑丛丏
+	private sealed class 丒丐世东专丆业丘丛
 	{
-		public int startingTriIndex; //Field offset: 0x10
+		public HexPosition tile; //Field offset: 0x10
+		public HexChunk <>4__this; //Field offset: 0x18
 
-		public 丝七专丟丞万丑丛丏() { }
+		public 丒丐世东专丆业丘丛() { }
 
-		internal int 丙丕业且丈丛丁丐丈(int index) { }
+		internal Vector3 丂丞丅丑七世丒丐且(Vector3 vert) { }
+
+		internal bool 丄丁业丑万丕七丘丗(SidePieceInfo sideInfo) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 东丕丕丗丗丑三专与
 	{
 		public HexCoords coords; //Field offset: 0x10
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal bool 丌东丝三丌业丟丛丞(HexPosition tile) { }
+		internal bool 万丛万丝丘丟丐丟丘(HexPosition tile) { }
 
 	}
 
@@ -81,8 +81,8 @@ public class HexChunk : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private float tileDiameter; //Field offset: 0x30
-	private MeshFilter 丒不丏丅且下不丆丒; //Field offset: 0x38
-	private MeshCollider 丈专丅丗丗丅丅丕三; //Field offset: 0x40
+	private MeshFilter 丌丗下丙七世丙丟一; //Field offset: 0x38
+	private MeshCollider 东丅丐不丗万丝丛三; //Field offset: 0x40
 	[HideInInspector]
 	[SerializeField]
 	private List<SidePieceInfo> sidePieces; //Field offset: 0x48
@@ -90,14 +90,9 @@ public class HexChunk : MonoBehaviour
 	[SerializeField]
 	private List<HexPosition> tiles; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <丕且丞上丏丙七万丘>k__BackingField; //Field offset: 0x58
+	private bool <专七世丂下与丌不一>k__BackingField; //Field offset: 0x58
 
-	public MeshCollider 一且丘丏丝丕丙丈丏
-	{
-		 get { } //Length: 141
-	}
-
-	public private bool 丄丙万丟下与专不丗
+	public private bool 一丄下上业丌丄七丘
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -105,31 +100,36 @@ public class HexChunk : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	public float 不丄丂下丘业与丛业
+	public float 丌丏丒七丗丐不一丟
 	{
 		 get { } //Length: 6
 		 set { } //Length: 6
 	}
 
-	public Material 不丘丞丗丛丙丌丗丈
+	public MeshFilter 与世丑不丅丛一丕丙
+	{
+		 get { } //Length: 141
+	}
+
+	public Material 丙丌丞丛丟丞丘东丅
 	{
 		 get { } //Length: 77
 		 set { } //Length: 93
 	}
 
-	public IList<HexPosition> 丏丙下丄一丆东丂万
-	{
-		 get { } //Length: 5
-	}
-
-	public MeshFilter 专丅七专世丐丑丛业
+	public MeshCollider 丛丂丙万且不与丏丌
 	{
 		 get { } //Length: 141
 	}
 
+	public IList<HexPosition> 丝丐丑丁下世丈东丗
+	{
+		 get { } //Length: 5
+	}
+
 	public HexChunk() { }
 
-	public void GenerateMesh(GameObject 丘丘一丕丄一丝七上) { }
+	public void GenerateMesh(GameObject 丙下丌丈丝上丐丌丈) { }
 
 	[CompilerGenerated]
 	public bool get_Dirty() { }
@@ -144,21 +144,21 @@ public class HexChunk : MonoBehaviour
 
 	public IList<HexPosition> get_Tiles() { }
 
-	public void set_Material(Material 丞丟丙丅下万丒丙七) { }
+	public void set_Material(Material 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TileDiameter(float 丞丟丙丅下万丒丙七) { }
+	public void set_TileDiameter(float 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 上丑三丈丅丕与业丈() { }
+	internal void 丈丞丁世万七丑与一(HexCoords 丟三丟丒丁世丈七丈) { }
 
-	internal void 丑丑丙丂丕万丂专不(HexPosition 上丁丄东专丅丂丏下) { }
-
-	internal void 专不丘丐专丛丄丕丁(HexCoords 丑丛专不丏丑丆世丆, HexCoords 丛丒与丁与与与下丐) { }
-
-	internal void 丙专且丆丐丛与丘丛(HexCoords 丟且丐丈丙七丙丟丑) { }
-
-	internal void 业七丁丞世不丘丐丞(HexCoords 丑丛专不丏丑丆世丆, HexCoords 丛丒与丁与与与下丐, float 丟且丗与丙丛七丗万) { }
+	internal void 上一丗上丁丙丒业且(HexCoords 丛丅东丁丘下丄三三, HexCoords 丟丏丆专七丄业上三) { }
 
 	[CompilerGenerated]
-	private void 丟丟下上一上丏丆东(bool 丞丟丙丅下万丒丙七) { }
+	private void 与业丙专丗东丐丌丁(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丒万世与东七丏丙东(HexPosition 七万丁丞丒丒丘丛万) { }
+
+	internal void 专一丛与不丑丈七东() { }
+
+	internal void 世丞专与下丕三世丞(HexCoords 丛丅东丁丘下丄三三, HexCoords 丟丏丆专七丄业上三, float 丗丕丒丏业丐三丗丟) { }
 
 }

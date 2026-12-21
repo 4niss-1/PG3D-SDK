@@ -12,7 +12,7 @@ internal sealed class ConnectToClanSiegeButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 上丗丞丂与丆丙且丛() { }
+		internal void 且不丂与丏丙丂丗丈() { }
 
 	}
 
@@ -24,10 +24,10 @@ internal sealed class ConnectToClanSiegeButton : MonoBehaviour
 	public UISprite timeoutProgress; //Field offset: 0x48
 	[SerializeField]
 	private AssetBundlesStateMonitorView _assetBundlesStateMonitorView; //Field offset: 0x50
-	private 丝丁丐世上丟下丁丙 万一东业丒丒上与丂; //Field offset: 0x58
-	private UIButton 不丂上三世丕丈丂丟; //Field offset: 0x60
-	private string 下上丏三不世且丑与; //Field offset: 0x68
-	private float 丅丄丗一丅丈业且丕; //Field offset: 0x70
+	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0x58
+	private UIButton 东业上丕丆丆上不丂; //Field offset: 0x60
+	private string 七且万世东丒丌丂上; //Field offset: 0x68
+	private float 丘丅丟丛丏不丒且丌; //Field offset: 0x70
 
 	public ConnectToClanSiegeButton() { }
 
@@ -37,26 +37,26 @@ internal sealed class ConnectToClanSiegeButton : MonoBehaviour
 
 	private void Update() { }
 
+	private void 一丅丕丆业丒三七丌() { }
+
+	private void 一丈丝丏丟丆丕丑上() { }
+
 	[CompilerGenerated]
-	private void 丂丅业丈三丑丈一不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丅不三专下东丈丁丆(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 七丁不丈与丁丘丝丟() { }
+	internal static bool 上丏丈上一不七丅丙() { }
 
 	[CompilerGenerated]
-	private void 丅丌丅七丅一丌且一(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 下业丆丝丕丄东一一(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丌丂下丙丄丄丒专丈() { }
+	private bool 不丅与不丐丒丙下丘() { }
 
-	internal static bool 不丌丝丅三与下丞丟() { }
+	internal void 丒一丞丘丒丕一丂丌(string 不专丆万丅丂丌三丏) { }
 
-	private bool 丑丏世世丆丝丒三不() { }
+	internal void 丒一丞丘丒丕一丂丌() { }
 
-	internal void 专业丘下丌专丒上丗(string 万丏不丂丅一丌丄丆) { }
+	internal static bool 丘丗七丕丙专丆丂丁() { }
 
-	internal void 专业丘下丌专丒上丗() { }
-
-	internal static bool 丙一丒丞七上丒世一() { }
-
-	private void 丞世丌丙三下下下丂() { }
+	private void 丞丐丞七丅丛丒上上() { }
 
 }

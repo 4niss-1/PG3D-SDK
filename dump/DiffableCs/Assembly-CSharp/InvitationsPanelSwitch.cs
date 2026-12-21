@@ -17,6 +17,6 @@ public class InvitationsPanelSwitch : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void OnPress(bool 七丄丗专丄三三丐丈) { }
+	private void OnPress(bool 丆丄丌丅丒世业且丈) { }
 
 }

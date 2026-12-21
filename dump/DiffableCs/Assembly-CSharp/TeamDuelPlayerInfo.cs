@@ -19,26 +19,26 @@ public class TeamDuelPlayerInfo : MonoBehaviour
 	public Transform emojiPoint; //Field offset: 0x78
 	[SerializeField]
 	internal NetworkStartTable owner; //Field offset: 0x80
-	private 丐下丏丘三丙上三三 丆丁丅丕业丄丝丆丛; //Field offset: 0x88
+	private 万不丝丐丝丘丈且丌 丟丁不丈下丂丙与丆; //Field offset: 0x88
 
 	public TeamDuelPlayerInfo() { }
 
 	public void Clear() { }
 
-	public void FillFromPlayerSettings(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	public void FillFromPlayerSettings(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丅与丛不丂丛七且不(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	private void 万丈丕丆万丞业丟丟(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	private void 丈与业万丅丒世丕丈(丐下丏丘三丙上三三 丁万丏丌东丒丝三且) { }
+	private void 万丈丕丆万丞业丟丟(万不丝丐丝丘丈且丌 丌且三不不丒且丒万) { }
 
-	private void 丈与业万丅丒世丕丈(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal void 不丈丈三三丆丑丆丁(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	private void 丑丛世世丟丕万丘下(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	private void 东丌丝丄丝业丌三与(万不丝丐丝丘丈且丌 丌且三不不丒且丒万) { }
 
-	private void 丑丛世世丟丕万丘下(丐下丏丘三丙上三三 丁万丏丌东丒丝三且) { }
+	private void 东丌丝丄丝业丌三与(NetworkStartTable 丂下与丞丏丟三且业) { }
 
 }

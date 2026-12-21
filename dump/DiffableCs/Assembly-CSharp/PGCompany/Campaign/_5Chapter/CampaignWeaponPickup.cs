@@ -4,7 +4,7 @@ namespace PGCompany.Campaign._5Chapter;
 public sealed class CampaignWeaponPickup : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒上丕世丂丒丕丈丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世三不丛不丌丒丛世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class CampaignWeaponPickup : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒上丕世丂丒丕丈丙(int <>1__state) { }
+		public 世三不丛不丌丒丛世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public sealed class CampaignWeaponPickup : MonoBehaviour
 
 	}
 
-	private const string 丗一万下丂业且丗丛; //Field offset: 0x0
+	private const string 丒丘世丈三丐与丑丆; //Field offset: 0x0
 	[SerializeField]
 	private string weaponPrefabName; //Field offset: 0x20
 	[SerializeField]
@@ -58,30 +58,30 @@ public sealed class CampaignWeaponPickup : MonoBehaviour
 	private Vector3 visualLocationOffset; //Field offset: 0x4C
 	[SerializeField]
 	private SphereCollider sphereCollider; //Field offset: 0x58
-	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x60
-	private bool 丌丑且下丛东丞丗丝; //Field offset: 0x68
-	private WeaponSounds 丛丄丌七丙丕丑丟丏; //Field offset: 0x70
+	private Transform 专一且丕丞与七丄丂; //Field offset: 0x60
+	private bool 世一上上丆丆万丏丌; //Field offset: 0x68
+	private WeaponSounds 丁上且丐丅万丘上丏; //Field offset: 0x70
 
 	public CampaignWeaponPickup() { }
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
 	private void Update() { }
 
-	private static void 丁东丌丟丑丟丁丑不(GameObject 下丑丆丘专丙丌与丆) { }
+	private bool 丌丑丘丝丐七丝丄丄(string 丐业三三丛丙丗丁丟) { }
 
-	private bool 丁丝丂上七丑东不丏(string 丈专丘丄丈丛东丛丞) { }
+	private static void 丏丂丏丞丁丝丌丆丝(GameObject 丘与与丌丕一丙丂且) { }
 
-	private static bool 丏丙专与丞丐丐丏丂(Collider 丙丁不下下丅东丄三, Player_move_c 一丐丈世丐世丙丙一) { }
+	[IteratorStateMachine(typeof(世三不丛不丌丒丛世))]
+	private IEnumerator 丗丕丛下一丕下上丑() { }
 
-	[IteratorStateMachine(typeof(丒上丕世丂丒丕丈丙))]
-	private IEnumerator 丐丘丅丑专万一丙丐() { }
+	private void 丕丞丏丛丙不丞丛丗(GameObject 丆丅丐丌丄世丁丟且) { }
 
-	private void 专丏丅丒丌且丙丆万(GameObject 丄业丑业丂丕下丈与) { }
+	private static bool 丛丏三东丆上一丛丂(Collider 丑丙与与万不世丈三, Player_move_c 且丈丂下万专丆丅丅) { }
 
 	[CompilerGenerated]
-	private void 东丛丁上丑丒万丘下(GameObject 丌丐与丅专七丞与丄) { }
+	private void 丟专世丙丛丂丗丐三(GameObject 与东丒下丈且丐丕上) { }
 
 }

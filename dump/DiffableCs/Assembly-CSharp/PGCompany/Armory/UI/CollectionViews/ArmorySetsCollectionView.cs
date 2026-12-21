@@ -1,19 +1,19 @@
 namespace PGCompany.Armory.UI.CollectionViews;
 
-internal sealed class ArmorySetsCollectionView : PGBehaviour, 丂专丒上业丛丄丙丄
+internal sealed class ArmorySetsCollectionView : PGBehaviour, 一丗与丘丈丞世丐且
 {
 	[CompilerGenerated]
-	private Action<丌丗丝丏上下下与丕> 一丑七丕丂丅不丕丆; //Field offset: 0x50
+	private Action<七丛专丕丙且丌业丂> 丁丅丙丑上丏丏丛三; //Field offset: 0x50
 	[SerializeField]
 	private UIWidget _gridHolder; //Field offset: 0x58
 	[SerializeField]
 	private EndlessScrollDynamic _setsScroll; //Field offset: 0x60
-	private IReadOnlyList<丌丗丝丏上下下与丕> 与丒不一且丙七丒东; //Field offset: 0x68
-	private 丌丗丝丏上下下与丕 丗业下与丝丛丕三丒; //Field offset: 0x70
+	private IReadOnlyList<七丛专丕丙且丌业丂> 且且丅丄丈不三丐丐; //Field offset: 0x68
+	private 七丛专丕丙且丌业丂 不丁万万三且丆三丘; //Field offset: 0x70
 	[CompilerGenerated]
-	private bool <丛世专丟丕业七丙丒>k__BackingField; //Field offset: 0x78
+	private bool <丄丗世万下丂且丂丒>k__BackingField; //Field offset: 0x78
 
-	public override event Action<丌丗丝丏上下下与丕> 一丑七丕丂丅不丕丆
+	public override event Action<七丛专丕丙且丌业丂> 丁丅丙丑上丏丏丛三
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -21,7 +21,7 @@ internal sealed class ArmorySetsCollectionView : PGBehaviour, 丂专丒上业丛
 		 remove { } //Length: 172
 	}
 
-	public override bool 七丕丛丗丐与丒丅丘
+	public override bool 丙丄丄丈丌下丂丄世
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,21 +32,21 @@ internal sealed class ArmorySetsCollectionView : PGBehaviour, 丂专丒上业丛
 	public ArmorySetsCollectionView() { }
 
 	[CompilerGenerated]
-	public override void add_Selected(Action<丌丗丝丏上下下与丕> 丞丟丙丅下万丒丙七) { }
+	public override void add_Selected(Action<七丛专丕丙且丌业丂> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
 	public override bool get_CanSelectPositions() { }
 
 	[CompilerGenerated]
-	public override void remove_Selected(Action<丌丗丝丏上下下与丕> 丞丟丙丅下万丒丙七) { }
+	public override void remove_Selected(Action<七丛专丕丙且丌业丂> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_CanSelectPositions(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_CanSelectPositions(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(IReadOnlyList<丌丗丝丏上下下与丕> 下与丐一七与丟世丛, int 丟专丁下丅丌业专下) { }
+	public override void Setup(IReadOnlyList<七丛专丕丙且丌业丂> 专上丄与丈丗丁不丏, int 丙丆专三丂专丅丞丏) { }
 
-	private void 一东丙丞东丆下丙一(int 世丂东上一三丈与不) { }
+	private void 三丏世东丝世丏丅丄(int 丟与万万一且丆丒丒) { }
 
-	private void 专不丙一与丗丄三丅(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
+	private void 专丙专丆丑丙丝丆七(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
 
 }

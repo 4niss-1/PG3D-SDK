@@ -3,13 +3,13 @@
 internal sealed class SPViewComponentCellList : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private sealed class 不丁丟上专丄与丈丞
+	private sealed class 一丆丞丁业丗丈丆专
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 不丁丟上专丄与丈丞() { }
+		public 一丆丞丁业丗丈丆专() { }
 
-		internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 x) { }
+		internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 x) { }
 
 	}
 
@@ -19,10 +19,10 @@ internal sealed class SPViewComponentCellList : SPViewComponentBase
 	private List<GameObject> disableOnShowInfo; //Field offset: 0x60
 	[SerializeField]
 	private PositionHolder positionHolder; //Field offset: 0x68
-	private 上丈丏丁丗三丑世丑 丟上世丒丅七专丏丙; //Field offset: 0x70
-	private List<PromotionCellView> 上丒一丟三丌丞世丛; //Field offset: 0x78
+	private 上东下丑三丂丈丗三 世一丒丆丒三丐丝七; //Field offset: 0x70
+	private List<PromotionCellView> 丈丈丟丝七专丕丛丗; //Field offset: 0x78
 
-	internal List<PromotionCellView> 与七世与丙丘业丕丙
+	internal List<PromotionCellView> 七丟丏丅丅上丏七丝
 	{
 		internal get { } //Length: 5
 	}
@@ -33,16 +33,16 @@ internal sealed class SPViewComponentCellList : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 一世不丁业三丅三丗() { }
 
-	private void 专丝丕丂一世不丄丈() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal List<PromotionCellView> 世丄一丂丁丈丐丌上() { }
+	private void 丒万丘丌万业丝丛丆() { }
 
-	private void 丘东丕下丑丈万不且() { }
+	internal List<PromotionCellView> 丟丝业丏丗丝丅丅丑() { }
 
 }

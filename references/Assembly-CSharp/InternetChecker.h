@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/InternetChecker.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "InternetChecker"sv, "internal sealed class InternetChecker : MonoBehaviour"sv, ""sv, 3, -1},
-    {"InternetChecker"sv, "field"sv, "丅三上三丟业三东丄"sv, "internal static bool 丅三上三丟业三东丄; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"InternetChecker"sv, "field"sv, "丂丏丘与丆世丂丗丕"sv, "internal static bool 丂丏丘与丆世丂丗丕; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"InternetChecker"sv, "method"sv, "InternetChecker"sv, "public InternetChecker() { }"sv, ""sv, 7, -1},
     {"InternetChecker"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
-    {"InternetChecker"sv, "method"sv, "丕东丕且丙丂丙一世"sv, "internal static void 丕东丕且丙丂丙一世() { }"sv, ""sv, 11, -1},
-    {"InternetChecker"sv, "method"sv, "世世丏丒上丗丅丞东"sv, "internal static string 世世丏丒上丗丅丞东(string 丙丈世丐丂且东丌三) { }"sv, ""sv, 13, -1},
+    {"InternetChecker"sv, "method"sv, "与丌丙一丗上丅丆一"sv, "internal static string 与丌丙一丗上丅丆一(string 专丝丂专业丒丁丐万) { }"sv, ""sv, 11, -1},
+    {"InternetChecker"sv, "method"sv, "世丟丌东丒丏丗下丙"sv, "internal static void 世丟丌东丒丏丗下丙() { }"sv, ""sv, 13, -1},
 }};
 }

@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/TrophyRoad/RewardView.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany.TrophyRoad"sv, "class"sv, "RewardView"sv, "internal class RewardView : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "丑一万专丑丙丁丆丛"sv, "private Action<RewardView> 丑一万专丑丙丁丆丛; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
+    {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "丟下丛且丅万东丌丆"sv, "private Action<RewardView> 丟下丛且丅万东丌丆; //Field offset: 0x50"sv, "[CompilerGenerated]"sv, 6, 80},
     {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "_holder"sv, "private GameObject _holder; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "_lockContainer"sv, "private GameObject _lockContainer; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "_issuedContainer"sv, "private GameObject _issuedContainer; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "_activeContainer"sv, "private GameObject _activeContainer; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "丗丏丗且丝世丕丁东"sv, "internal 丗丏丗且丝世丕丁东 丗丏丗且丝世丕丁东; //Field offset: 0x80"sv, ""sv, 17, 128},
-    {"PGCompany.TrophyRoad.RewardView"sv, "event"sv, "丑一万专丑丙丁丆丛"sv, "internal event Action<RewardView> 丑一万专丑丙丁丆丛"sv, ""sv, 19, -1},
-    {"PGCompany.TrophyRoad.RewardView.丑一万专丑丙丁丆丛"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 22, -1},
-    {"PGCompany.TrophyRoad.RewardView.丑一万专丑丙丁丆丛"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"PGCompany.TrophyRoad.RewardView"sv, "field"sv, "业丗不且丐丛丁丛万"sv, "internal 业丗不且丐丛丁丛万 业丗不且丐丛丁丛万; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"PGCompany.TrophyRoad.RewardView"sv, "event"sv, "丟下丛且丅万东丌丆"sv, "internal event Action<RewardView> 丟下丛且丅万东丌丆"sv, ""sv, 19, -1},
+    {"PGCompany.TrophyRoad.RewardView.丟下丛且丅万东丌丆"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"PGCompany.TrophyRoad.RewardView.丟下丛且丅万东丌丆"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 24, -1},
     {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "RewardView"sv, "public RewardView() { }"sv, ""sv, 27, -1},
-    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "Setup"sv, "public void Setup(丗丏丗且丝世丕丁东 丙万七丅与丄一丝丞) { }"sv, ""sv, 29, -1},
+    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "Setup"sv, "public void Setup(业丗不且丐丛丁丛万 且三专不丗不丄下丙) { }"sv, ""sv, 29, -1},
     {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 31, -1},
-    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "丌万丛业与业丂丏丝"sv, "internal void 丌万丛业与业丂丏丝(Action<RewardView> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 34, -1},
-    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "业丂三与且丙丘丄丈"sv, "internal void 业丂三与且丙丘丄丈(Action<RewardView> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 37, -1},
+    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "三丛丞东丂世丙丁丟"sv, "internal void 三丛丞东丂世丙丁丟(Action<RewardView> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"PGCompany.TrophyRoad.RewardView"sv, "method"sv, "业丝不丆下丒丌七万"sv, "internal void 业丝不丆下丒丌七万(Action<RewardView> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 37, -1},
 }};
 }

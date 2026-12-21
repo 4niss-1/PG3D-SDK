@@ -15,9 +15,9 @@ public class PromoActionPreview : MonoBehaviour
 	public Texture unpressed; //Field offset: 0x70
 	public Texture pressed; //Field offset: 0x78
 	[CompilerGenerated]
-	private int <丑下丄丆丛一丄丂丆>k__BackingField; //Field offset: 0x80
+	private int <丝一业丘丞丛三且丗>k__BackingField; //Field offset: 0x80
 
-	public int 丆丏丐东丘且世丆丐
+	public int 丅丞丅丝七丛丅丟丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -35,12 +35,12 @@ public class PromoActionPreview : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void set_Discount(int 丞丟丙丅下万丒丙七) { }
+	public void set_Discount(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
-	private void 与丕丁且丏丕丄万丞() { }
+	private void 三世与丅丟丘三丏丂() { }
 
-	private void 丙七丈丙下业丙丟世() { }
+	private void 与世丐丕世三丟丕专() { }
 
 }

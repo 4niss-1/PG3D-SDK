@@ -11,27 +11,27 @@ internal sealed class PatrolModifierMoveToPoints : PatrolModifierController
 
 	}
 
-	private List<Vector3> 不丆丗丄丈丙上丞业; //Field offset: 0x50
+	private List<Vector3> 丘上上丕丛丅丑一万; //Field offset: 0x50
 	[SerializeField]
 	private List<NodePoint> _nodePoint; //Field offset: 0x58
-	private float 丑丗业丒上下丟不丙; //Field offset: 0x60
-	private int 丘丁上东丅丙下世丌; //Field offset: 0x64
-	private List<Vector3> 丕丑丆丝丞世丞丕丞; //Field offset: 0x68
+	private float 丄丌万丆丟七万丈丅; //Field offset: 0x60
+	private int 七丙东东丒丝丌丙三; //Field offset: 0x64
+	private List<Vector3> 且丂一丄世丂丏下万; //Field offset: 0x68
 
 	public PatrolModifierMoveToPoints() { }
 
 	private void Update() { }
 
-	internal virtual bool 丁丒上下且丒丆三丈(Vector3 丟丞丐丘万丘丟丒丅) { }
+	internal virtual void 丂丕丏七丐丁丕下一() { }
 
-	internal virtual void 丅丙丒下世一一丙丏() { }
+	internal List<Vector3> 万丏丄丝丄且丏丄丝() { }
 
-	internal void 上丂一丈丈丐下丆丟(List<Vector3> 业丘丝丕丘上且上丄) { }
+	internal virtual bool 丈丄专丟丗业且不丘() { }
 
-	internal List<Vector3> 丌世丑丞不丑丗丘丒() { }
+	internal virtual Vector3 丌丅世丗丆七丏东业() { }
 
-	internal virtual Vector3 与一丟丂业丅丁丆专() { }
+	internal void 丕专丗不且丐丒不业(List<Vector3> 三下丄专丄万七下下) { }
 
-	internal virtual bool 丕丟丘丞专丅丆丘丈() { }
+	internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }
 
 }

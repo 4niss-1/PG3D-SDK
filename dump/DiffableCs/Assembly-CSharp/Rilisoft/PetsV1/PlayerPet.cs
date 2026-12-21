@@ -10,7 +10,7 @@ public class PlayerPet : ISerializationCallbackReceiver
 	public string PetName; //Field offset: 0x28
 	[SerializeField]
 	private int Points; //Field offset: 0x30
-	private 丑丑丗丂丝丗丕三专 _pointsContainer; //Field offset: 0x34
+	private 丅丂丈丄丆丟专丟万 _pointsContainer; //Field offset: 0x34
 	private int upgradeIndex; //Field offset: 0x3C
 
 	public int ExistsPoints
@@ -44,7 +44,7 @@ public class PlayerPet : ISerializationCallbackReceiver
 
 	public PlayerPet() { }
 
-	public PlayerPet(PlayerPet 世丘且七丗专丌丘丝) { }
+	public PlayerPet(PlayerPet 丗世丌丏丒东丁丏一) { }
 
 	public int get_ExistsPoints() { }
 
@@ -60,18 +60,18 @@ public class PlayerPet : ISerializationCallbackReceiver
 
 	public override void OnBeforeSerialize() { }
 
-	public void set_ExistsPoints(int 丞丟丙丅下万丒丙七) { }
+	public void set_ExistsPoints(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_InfoId(string 丞丟丙丅下万丒丙七) { }
+	public void set_InfoId(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_NameTimestamp(long 丞丟丙丅下万丒丙七) { }
+	public void set_NameTimestamp(long 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_UpgradeIndex(int 丞丟丙丅下万丒丙七) { }
+	public void set_UpgradeIndex(int 丒丂丐丘丂三丅丐丕) { }
 
-	public static PlayerPet 上丑专丑丛丂丟专七(PlayerPet 世丘且七丗专丌丘丝) { }
+	public static PlayerPet 丈万一丏专丞丞丞丛(string 丅丐丝与一丌丛丑丒, Dictionary<String, Object> 业丑丞世丝丟丞丂丕) { }
 
-	public static PlayerPet 丏丑不下丂丂丌不万(string 三丄丛丛丌丂三丂丏, Dictionary<String, Object> 上丗丝万七丅丏万且) { }
+	public static PlayerPet 与丑世丐丐上不不丈(PlayerPet 丗世丌丏丒东丁丏一) { }
 
-	public static Dictionary<String, Object> 丑业七丘丁丅七丑且(PlayerPet 世丘且七丗专丌丘丝) { }
+	public static Dictionary<String, Object> 世业丑下七不一东丝(PlayerPet 丗世丌丏丒东丁丏一) { }
 
 }

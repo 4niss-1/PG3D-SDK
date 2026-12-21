@@ -2,7 +2,7 @@
 
 public class HideFromMonsterFinalUI : MonoBehaviour
 {
-	public enum 丟丄东丑丘丞丟丅东 : int
+	public enum 丗东丒丁三世七七丂 : int
 	{
 		AllTasksAreDone = 0,
 		AllImpostersAreDead = 1,
@@ -34,14 +34,14 @@ public class HideFromMonsterFinalUI : MonoBehaviour
 	internal UIGrid grid; //Field offset: 0xA0
 	[SerializeField]
 	internal PlayerIconImposterModeUI playerIcon; //Field offset: 0xA8
-	private bool 世业丌丛丌丈丌万丈; //Field offset: 0xB0
+	private bool 专丗丞丗一丘丛三业; //Field offset: 0xB0
 	[SerializeField]
 	private AudioSource impostersWinsSound; //Field offset: 0xB8
 	[SerializeField]
 	private AudioSource crewmenWinSound; //Field offset: 0xC0
-	private Dictionary<丟丄东丑丘丞丟丅东, String> 丕不丑丞丛业丝丄上; //Field offset: 0xC8
-	private float 丞丙上七丂七丆三丌; //Field offset: 0xD0
-	private float 万丒不丆丝丂一丗丙; //Field offset: 0xD4
+	private Dictionary<丗东丒丁三世七七丂, String> 丛下一丘不东丕世丌; //Field offset: 0xC8
+	private float 丌丗丞与专与与丕东; //Field offset: 0xD0
+	private float 丕丗丌东丝上丂万丟; //Field offset: 0xD4
 
 	public HideFromMonsterFinalUI() { }
 
@@ -49,12 +49,12 @@ public class HideFromMonsterFinalUI : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丆丌丅专三丗丗丘三(bool 丆丅与丄丟万一上丗) { }
+	internal void 一丗丌丑丙丘丒万一(float 丑七丕丟业上业东七) { }
 
-	internal void 丈丞丟丂丘丆业七丐(float 丛东业且上专上七且) { }
+	private void 不世万业丈丘丒丑丕(bool 一且丑丐丝不下东上) { }
 
-	internal void 丐且世万丏世丘一丌(丟丄东丑丘丞丟丅东 丑丛世万丁与丁丄丆, bool 丆丅与丄丟万一上丗, bool 丞业丐丄专专且七丛, List<丆不一专万丒下上丅> 东七且丏七丅与丘七) { }
+	internal void 与丛丕丈丝丌丟七丅() { }
 
-	internal void 丟丏一丘东丒业丈丟() { }
+	internal void 丐三丆丅上世丆丑丛(丗东丒丁三世七七丂 丆丏世三丂丁东七丈, bool 一且丑丐丝不下东上, bool 丂丟上丝丟业丕与世, List<丅一三丝丅丗丅不三> 丌丌与上丛万丌三丌) { }
 
 }

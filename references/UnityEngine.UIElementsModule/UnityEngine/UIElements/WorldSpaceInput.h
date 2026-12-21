@@ -30,6 +30,6 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"UnityEngine.UIElements.WorldSpaceInput"sv, "method"sv, "Pick3D"sv, "public static VisualElement Pick3D(UIDocument document, Ray worldRay, out float distance) { }"sv, ""sv, 38, -1},
     {"UnityEngine.UIElements.WorldSpaceInput"sv, "method"sv, "Pick3D"sv, "public static VisualElement Pick3D(IPanel panel, Ray panelRay, List<VisualElement> outResults = null) { }"sv, ""sv, 40, -1},
     {"UnityEngine.UIElements.WorldSpaceInput"sv, "method"sv, "Pick3D"sv, "public static VisualElement Pick3D(VisualElement rootVisualElement, Ray localRay, List<VisualElement> outResults = null) { }"sv, ""sv, 42, -1},
-    {"UnityEngine.UIElements.WorldSpaceInput"sv, "method"sv, "PickDocument3D"sv, "public static PickResult PickDocument3D(Ray worldRay, float maxDistance = Infinity, int layerMask = -5) { }"sv, ""sv, 44, -1},
+    {"UnityEngine.UIElements.WorldSpaceInput"sv, "method"sv, "PickDocument3D"sv, "public static PickResult PickDocument3D(Ray worldRay, float maxDistance = ∞, int layerMask = -5) { }"sv, ""sv, 44, -1},
 }};
 }

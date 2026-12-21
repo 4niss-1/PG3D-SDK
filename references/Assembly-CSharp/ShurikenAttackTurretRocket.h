@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShurikenAttackTurretRocket.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ShurikenAttackTurretRocket"sv, "internal sealed class ShurikenAttackTurretRocket : BaseAttackTurretRocket"sv, ""sv, 3, -1},
-    {"ShurikenAttackTurretRocket"sv, "field"sv, "丆丄丒下丝丝且丄丗"sv, "private TurretControllerScene_BoomerangRocketLauncher 丆丄丒下丝丝且丄丗; //Field offset: 0xB0"sv, ""sv, 5, 176},
+    {"ShurikenAttackTurretRocket"sv, "field"sv, "三万丗丆丟不丗丏丁"sv, "private TurretControllerScene_BoomerangRocketLauncher 三万丗丆丟不丗丏丁; //Field offset: 0xB0"sv, ""sv, 5, 176},
     {"ShurikenAttackTurretRocket"sv, "field"sv, "rocketModel"sv, "private GameObject rocketModel; //Field offset: 0xB8"sv, "[SerializeField]"sv, 7, 184},
-    {"ShurikenAttackTurretRocket"sv, "field"sv, "丒丂七丟丗七丞丝丆"sv, "private bool 丒丂七丟丗七丞丝丆; //Field offset: 0xC0"sv, ""sv, 8, 192},
+    {"ShurikenAttackTurretRocket"sv, "field"sv, "丈丟七丒丌世与丘丆"sv, "private bool 丈丟七丒丌世与丘丆; //Field offset: 0xC0"sv, ""sv, 8, 192},
     {"ShurikenAttackTurretRocket"sv, "method"sv, "ShurikenAttackTurretRocket"sv, "public ShurikenAttackTurretRocket() { }"sv, ""sv, 10, -1},
     {"ShurikenAttackTurretRocket"sv, "method"sv, "StopAttack"sv, "public void StopAttack() { }"sv, ""sv, 12, -1},
-    {"ShurikenAttackTurretRocket"sv, "method"sv, "丅丌丒七世与专丁丌"sv, "private void 丅丌丒七世与专丁丌(Vector3 丝丛一丂丕丏丆七丆) { }"sv, ""sv, 14, -1},
-    {"ShurikenAttackTurretRocket"sv, "method"sv, "三且上丅下一下三丂"sv, "internal void 三且上丅下一下三丂() { }"sv, ""sv, 16, -1},
-    {"ShurikenAttackTurretRocket"sv, "method"sv, "不丟且三专业业丗丝"sv, "protected virtual void 不丟且三专业业丗丝(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 18, -1},
-    {"ShurikenAttackTurretRocket"sv, "method"sv, "与丛丒丕世上丕丁丙"sv, "private void 与丛丒丕世上丕丁丙() { }"sv, ""sv, 20, -1},
-    {"ShurikenAttackTurretRocket"sv, "method"sv, "丗丅一丕且丐丘世丕"sv, "internal virtual void 丗丅一丕且丐丘世丕(FortEquipObject 丆丅丗不丏且丛丈专, bool 丅丑三丛丐丟七三丞, bool 丅丙三万万丏丆丞上, bool 一丘丂丅丆丅丕丑不) { }"sv, ""sv, 22, -1},
+    {"ShurikenAttackTurretRocket"sv, "method"sv, "丁东丐丒专丘丄业与"sv, "internal void 丁东丐丒专丘丄业与() { }"sv, ""sv, 14, -1},
+    {"ShurikenAttackTurretRocket"sv, "method"sv, "丄丕世丁丅丆丈且业"sv, "private void 丄丕世丁丅丆丈且业(Vector3 不下不上丈业丁丆上) { }"sv, ""sv, 16, -1},
+    {"ShurikenAttackTurretRocket"sv, "method"sv, "万世丝丌丞丁业丆丁"sv, "private void 万世丝丌丞丁业丆丁() { }"sv, ""sv, 18, -1},
+    {"ShurikenAttackTurretRocket"sv, "method"sv, "三丐丙丄丁丒下业丁"sv, "internal virtual void 三丐丙丄丁丒下业丁(FortEquipObject 丝丟丅三丈七业专不, bool 世丕丌业丅丂丗丅且, bool 丑丈丗丟下三丅丙专, bool 不丒丈丅业丞丝丄业) { }"sv, ""sv, 20, -1},
+    {"ShurikenAttackTurretRocket"sv, "method"sv, "世丌丝丘丞不专世丒"sv, "protected virtual void 世丌丝丘丞不专世丒(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 22, -1},
 }};
 }

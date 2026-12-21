@@ -6,8 +6,8 @@ internal sealed class CalendarWithTaskProgressCellView : CalendarProgressCellVie
 	private GameObject state_LockedPassedTime; //Field offset: 0x138
 	[SerializeField]
 	private GameObject state_Transition; //Field offset: 0x140
-	private 丐丂丅丝东丙丘丒万 丒丙丁世丈一不世专; //Field offset: 0x148
-	private 丑丆丛且丏丌丄不丏 丘下丟丙丒万丝与丟; //Field offset: 0x150
+	private 且不丒丕与丙上丆丙 三且万丝万丐上丘丞; //Field offset: 0x148
+	private 不丈七丂丝丌万丌丑 世丗上世下不丞丟丂; //Field offset: 0x150
 
 	public CalendarWithTaskProgressCellView() { }
 
@@ -19,12 +19,12 @@ internal sealed class CalendarWithTaskProgressCellView : CalendarProgressCellVie
 
 	public void U_Transition() { }
 
-	protected virtual void 丆丁丙下万丛且丟一() { }
+	private void 一上丞丅丁丗丘丙丕(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
 
-	private void 丆三丌丒丐不世东一(三下丒丞丗丛丒下丘 上业三三专丝世业世) { }
+	protected virtual void 丄不丗丐丝不不丅上() { }
 
-	protected virtual void 上上丕上与丐业不三() { }
+	protected virtual void 万丈丘丛丕丞与专丘() { }
 
-	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
 
 }

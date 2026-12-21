@@ -3,7 +3,7 @@
 internal sealed class MainStoreButton : PGBehaviour
 {
 	[CompilerGenerated]
-	private static string <业业与丞丄世七丕丄>k__BackingField; //Field offset: 0x0
+	private static string <与丁丒丄丗丈不丕丆>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject state_Enabled; //Field offset: 0x50
 	[SerializeField]
@@ -18,9 +18,9 @@ internal sealed class MainStoreButton : PGBehaviour
 	private GameObject tag_Free; //Field offset: 0x78
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x80
-	private 下丏丘丌丑东丞丅东 丄东丏丄丒上丝丐丏; //Field offset: 0x88
+	private 上丛丐不丗三世与丑 且下丕丟万丘丛一丄; //Field offset: 0x88
 
-	internal static string 丒丕与丗丐丈七丛丙
+	internal static string 三一上业万不七丛丙
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -39,15 +39,15 @@ internal sealed class MainStoreButton : PGBehaviour
 	public void U_GoToStore() { }
 
 	[CompilerGenerated]
-	internal static string 丂丕丞丟三三东丂专() { }
+	internal static string 丈丑万丄下丕丈丟丝() { }
 
 	[CompilerGenerated]
-	private static void 丂丞业丒万东七万丕(string 丞丟丙丅下万丒丙七) { }
+	private static void 丐三且且丂且上万丆(string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丕丗万丑世丁丛下万(string 七丌丝丂丁丁丄丄丌) { }
+	private void 丘七丝丞丑下一丝丏(string 一一丄丟丐丅丝万不) { }
 
-	private void 丘丄业丗丗万丅业与(string 丘七丂丙丐业且丌专) { }
+	private void 业丙丄丙丑丗丞丐丗(string 且三与不万专丛一下) { }
 
 }

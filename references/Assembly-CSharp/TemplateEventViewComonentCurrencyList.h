@@ -7,11 +7,13 @@
 namespace pg3d::sdk_reference::file_a4d7b26b0699f4e9b380 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewComonentCurrencyList.cs"sv;
-inline constexpr std::array<Declaration, 5> declarations{{
+inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "TemplateEventViewComonentCurrencyList"sv, "internal sealed class TemplateEventViewComonentCurrencyList : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComonentCurrencyList"sv, "field"sv, "currencyList"sv, "private ItemListFromInventoryUI currencyList; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
     {"TemplateEventViewComonentCurrencyList"sv, "field"sv, "currencyAnimatedView"sv, "private ItemFromInventoryAnimatedUI currencyAnimatedView; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
-    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "TemplateEventViewComonentCurrencyList"sv, "public TemplateEventViewComonentCurrencyList() { }"sv, ""sv, 10, -1},
-    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 12, -1},
+    {"TemplateEventViewComonentCurrencyList"sv, "field"sv, "hudHolder"sv, "private GameObject hudHolder; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
+    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "TemplateEventViewComonentCurrencyList"sv, "public TemplateEventViewComonentCurrencyList() { }"sv, ""sv, 12, -1},
+    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "丐丂丏丈丐丐丌东下"sv, "internal static void 丐丂丏丈丐丐丌东下(GameObject 丈丟丝专丞丗丗丘丄, 丆丘上世丙丈专丁丈 且专丆丑与丂丟不与) { }"sv, ""sv, 14, -1},
+    {"TemplateEventViewComonentCurrencyList"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
 }};
 }

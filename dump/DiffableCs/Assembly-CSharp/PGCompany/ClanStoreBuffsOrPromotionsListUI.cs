@@ -12,21 +12,21 @@ internal sealed class ClanStoreBuffsOrPromotionsListUI : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丗世丈下丄丈七丗丅(ClanStoreBuffsOrPromotionsUI x) { }
+		internal void 丛东东丂丛丑下万丌(ClanStoreBuffsOrPromotionsUI x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒与丟丝丕世丏丕与
+	private sealed class 七丁一下三丑丐丆丅
 	{
-		public 丟七世丄一世一丘上 tmpBuff; //Field offset: 0x10
-		public Predicate<上丕丂业丈丐七丆上> <>9__2; //Field offset: 0x18
+		public 一丟丙与丝丛不丈且 tmpBuff; //Field offset: 0x10
+		public Predicate<七丗丛丁丗与三不万> <>9__2; //Field offset: 0x18
 
-		public 丒与丟丝丕世丏丕与() { }
+		public 七丁一下三丑丐丆丅() { }
 
-		internal bool 且业与丆丛丒三世七(丁万丟丒丒丕一丂丝 pr) { }
+		internal bool 丆丐不专不丞丆丅丝(丗丕一万三丘丏丄丕 pr) { }
 
-		internal bool 东丘丂业世业七丘丌(上丕丂业丈丐七丆上 ip) { }
+		internal bool 下万丁丟丘丄丐业七(七丗丛丁丗与三不万 ip) { }
 
 	}
 
@@ -36,7 +36,7 @@ internal sealed class ClanStoreBuffsOrPromotionsListUI : PGBehaviour
 	private WidgetLayout _widgetLayout; //Field offset: 0x58
 	[SerializeField]
 	private ClanStoreBuffsOrPromotionsUI _example; //Field offset: 0x60
-	private List<ClanStoreBuffsOrPromotionsUI> 丒丁丕丈丒丑丗丘与; //Field offset: 0x68
+	private List<ClanStoreBuffsOrPromotionsUI> 丐丗丒专与专丘丞不; //Field offset: 0x68
 
 	public ClanStoreBuffsOrPromotionsListUI() { }
 
@@ -48,8 +48,8 @@ internal sealed class ClanStoreBuffsOrPromotionsListUI : PGBehaviour
 
 	public void U_GoToStore() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丐东上丛丛丐七业丑() { }
 
-	private void 丒与丙丄三丒三丅丕() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

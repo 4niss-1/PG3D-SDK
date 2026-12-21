@@ -14,13 +14,13 @@ internal sealed class UICharacterPositionModyfier : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
+	private sealed class 丅丗丙丗专丘三下丕
 	{
 		public Nullable<CategoryNames> itemCategory; //Field offset: 0x10
 
-		public 丄上世丙一丝丟丗东() { }
+		public 丅丗丙丗专丘三下丕() { }
 
-		internal bool 三东三三丒丁丟且丗(PositionDescription c) { }
+		internal bool 丌下世下丒与丌下且(PositionDescription c) { }
 
 	}
 
@@ -36,18 +36,18 @@ internal sealed class UICharacterPositionModyfier : PGBehaviour
 	private bool moveOnEnable; //Field offset: 0x70
 	[SerializeField]
 	private bool useBPoffset; //Field offset: 0x71
-	private Vector3 丂万丑丑不丛丄丗丟; //Field offset: 0x74
-	private Quaternion 丙丅丑丞丄丁丌专丛; //Field offset: 0x80
-	private Vector3 丄丒丌专三丛七丅丙; //Field offset: 0x90
+	private Vector3 丕丛一不丈三业业业; //Field offset: 0x74
+	private Quaternion 不丞且丅三万专丌三; //Field offset: 0x80
+	private Vector3 丐七万丏不丕世丐丛; //Field offset: 0x90
 
 	public UICharacterPositionModyfier() { }
 
 	private void OnEnable() { }
 
-	public void SetPosition(Nullable<CategoryNames> 丌世丄上丅丐上丛丑, string 丂不七丄世万丁丆世 = null) { }
+	public void SetPosition(Nullable<CategoryNames> 丂丅东且下一下东七, string 丅丅丈东三丈且东世 = null) { }
 
 	private void Update() { }
 
-	private void 丘丛丟丈不专不丌丆(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, Vector3 丏上丗七丙丈下丑上) { }
+	private void 丗丞丝与一东丂七丂(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, Vector3 丆丆丄世不丆丘三丂) { }
 
 }

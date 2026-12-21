@@ -2,17 +2,17 @@ namespace Rilisoft;
 
 public class FortItemSpeedUpWindow : MonoBehaviour
 {
-	internal enum 且三一丛三丐七万东 : int
+	internal enum 世丞丑世丆东丏丅丘 : int
 	{
 		Dismiss = 0,
 		SpeedUp = 1,
 		BuyNow = 2,
 	}
 
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
-	private 丐与丘世一一不丁丕 一丄一业东七丝丐丑; //Field offset: 0x30
-	private Action<且三一丛三丐七万东, 丐与丘世一一不丁丕, 丐与丘世一一不丁丕> 丝七丕且丏业丘丙且; //Field offset: 0x38
-	private 丐与丘世一一不丁丕 不与丕七丁丈三七丄; //Field offset: 0x40
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
+	private 上丙丄丙丌丂世丌三 下丒且丁东丙丐专丞; //Field offset: 0x30
+	private Action<世丞丑世丆东丏丅丘, 上丙丄丙丌丂世丌三, 上丙丄丙丌丂世丌三> 丁丙丌丑下丕丐丕丁; //Field offset: 0x38
+	private 上丙丄丙丌丂世丌三 三丏丄一上与与丈丗; //Field offset: 0x40
 	[SerializeField]
 	private UILabel _labelSpeedUpItemName; //Field offset: 0x48
 	[SerializeField]
@@ -28,17 +28,17 @@ public class FortItemSpeedUpWindow : MonoBehaviour
 	[SerializeField]
 	private PriceView _btnBuy; //Field offset: 0x78
 
-	private UIBasicSprite 丂丞丌丏一专丒丄下
+	private UIBasicSprite 七丂丒专业世丐与下
 	{
 		private get { } //Length: 107
 	}
 
-	private UIBasicSprite 七世丆万丛丒丅丗东
+	private UIBasicSprite 与丄丆丄世一七且业
 	{
 		private get { } //Length: 107
 	}
 
-	public bool 丞丑不丂丝丟丒东七
+	public bool 丗世丑丛下丁丑丐丌
 	{
 		 get { } //Length: 35
 	}
@@ -49,29 +49,29 @@ public class FortItemSpeedUpWindow : MonoBehaviour
 
 	public void Hide() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public void Show(丐与丘世一一不丁丕 世丘丏丆丗丑一丙丙, 丐与丘世一一不丁丕 丒三丌专丌丛三丆丌, Action<且三一丛三丐七万东, 丐与丘世一一不丁丕, 丐与丘世一一不丁丕> 丛一丌丂丑与丈丗丙) { }
+	public void Show(上丙丄丙丌丂世丌三 七且丝丁一一丗不与, 上丙丄丙丌丂世丌三 东丐且丞丈专丘丝丁, Action<世丞丑世丆东丏丅丘, 上丙丄丙丌丂世丌三, 上丙丄丙丌丂世丌三> 与七世下世丌丑东丐) { }
 
 	public void U_Dismiss() { }
 
 	private void Update() { }
 
-	private void 丂丅丐专下东东东丌() { }
+	private void 丄丏丌丞丁丟与丘上() { }
 
 	[CompilerGenerated]
-	private void 下万丞世丑业与丄丞() { }
+	private void 与丆丗丗不丑丘七丄() { }
 
-	private UIBasicSprite 与丗丝丒上东丝丐丙() { }
+	private UIBasicSprite 世与丞丒丝丁丁丟丒() { }
 
-	private void 丐一丛世丛且东丞丘() { }
+	private void 丛丑丗丈丟丏世七丗() { }
 
-	private void 且丟丅丕万世万三丐(且三一丛三丐七万东 丛丁丐丈不下丑丈丈) { }
+	private UIBasicSprite 丞丏东丐与丄丗丂丑() { }
 
-	private UIBasicSprite 丟丙不三丏丂丅上丒() { }
+	private void 丟与丘丈东一丞丌丙(世丞丑世丆东丏丅丘 丁丆丑丝丟丑丄丞丒) { }
 
 }

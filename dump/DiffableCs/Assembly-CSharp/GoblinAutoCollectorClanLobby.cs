@@ -3,7 +3,7 @@
 internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂且丑丂丒丟丟下丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上一七丙与且丕丆世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂且丑丂丒丟丟下丂(int <>1__state) { }
+		public 上一七丙与且丕丆世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丕丑丙丕一丈丐丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丄丄丅下丁丌丆丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丕丑丙丕一丈丐丗(int <>1__state) { }
+		public 专丄丄丅下丁丌丆丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -79,8 +79,8 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 丒世丘丆上三下与丗; //Field offset: 0x0
-	internal static GoblinAutoCollectorClanLobby 丑一三丏不丞上丅万; //Field offset: 0x8
+	private static Action 丟不一丛不丅丞丆丁; //Field offset: 0x0
+	internal static GoblinAutoCollectorClanLobby 下专专丆丞下东丂万; //Field offset: 0x8
 	[SerializeField]
 	private GameObject _graphic; //Field offset: 0x50
 	[SerializeField]
@@ -91,9 +91,9 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 	private GoblinHeader _headerIdle; //Field offset: 0x68
 	[SerializeField]
 	private GoblinHeader _headerFear; //Field offset: 0x70
-	private Coroutine 业丛万丌丕三丁上丆; //Field offset: 0x78
+	private Coroutine 丌一丗丌三东丛丝上; //Field offset: 0x78
 
-	internal static event Action 丒世丘丆上三下与丗
+	internal static event Action 丟不一丛不丅丞丆丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -105,38 +105,38 @@ internal sealed class GoblinAutoCollectorClanLobby : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	private void 丂丗与丕丆丌业丟丟() { }
+	private void 丅丏不丁上东丝丏丛() { }
 
-	[IteratorStateMachine(typeof(丂且丑丂丒丟丟下丂))]
-	private IEnumerator 丂东丑丄丄下丑丈三(Action 丛丞丒一下上丁丛上) { }
+	[IteratorStateMachine(typeof(上一七丙与且丕丆世))]
+	private IEnumerator 万丌三丑业丙下丞丟(Action 下丗丟丙丑七世丒不) { }
 
-	private void 丄丅丘万丂丞丗且万(bool 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(专丄丄丅下丁丌丆丌))]
+	private IEnumerator 上丌丅丙丑丂三丒丄() { }
 
-	[CompilerGenerated]
-	internal static void 丆下丐且东东不丝东(Action 丞丟丙丅下万丒丙七) { }
+	private void 下万丄世上丌丕丅与() { }
 
-	internal void 丌丟与丌丏丑丘丟丟() { }
-
-	private void 世丑丕丂世丌丙丗丁() { }
-
-	private void 世丛且万丈一丐丅丒() { }
+	internal void 下丏丟丞业且丌丈丝() { }
 
 	[CompilerGenerated]
-	internal static void 丘丒东万丛丛丑三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丌东丒与丁丈一一丒(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丙万一丌东丈丒与丆() { }
+	private void 且丝丐丏丁万丘丞七() { }
 
-	private void 丙东丆业丑下东丞丗() { }
+	[CompilerGenerated]
+	internal static void 丕专丐东丒上世三丈(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丑丕丑丙丕一丈丐丗))]
-	private IEnumerator 业丘与丅丌下丞且丄() { }
+	private void 世不丆一丄专与七业() { }
 
-	private void 丞下丕丘丟专一丂丁() { }
+	private void 世丑丄丁丑丘丛丕一() { }
+
+	private void 丙一丝不不一丞丗一() { }
+
+	private void 丙七一丌丙不七业丅(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

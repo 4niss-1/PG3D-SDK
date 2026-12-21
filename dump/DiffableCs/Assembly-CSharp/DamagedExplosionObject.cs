@@ -1,48 +1,33 @@
 //Type is in global namespace
 
-internal sealed class DamagedExplosionObject : BaseExplosionObject, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈
+internal sealed class DamagedExplosionObject : BaseExplosionObject, 专东与丐丛丈丌丏丙, 丑丁丏丝丗丁丛丈丈
 {
-	internal const string 丂丐丈丌丒一万丁丑; //Field offset: 0x0
-	private float 七七三丛一丈丏丝世; //Field offset: 0x88
+	internal const string 一上专专丛丌丝丌业; //Field offset: 0x0
+	private float 世不丅丛丘丆丌丅丌; //Field offset: 0x88
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x8C
-	private float 下丌一丕三丐业丈丂; //Field offset: 0x90
-	private bool 七丟丂丁丑丈丞丐丒; //Field offset: 0x94
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x8C
+	private float 丌丄丄丏丏丈下丏丕; //Field offset: 0x90
+	private bool 业丂东丑丄不三上丛; //Field offset: 0x94
 	[Header("Damaged Effect settings")]
 	public GameObject fireEffect; //Field offset: 0x98
 	[Header("Damaged Health settings")]
 	public float healthPoints; //Field offset: 0xA0
-	private 世一世丝三丅丗东丏 丁丘丞丞三东业丘与; //Field offset: 0xA8
+	private 专东与丐丛丈丌丏丙 丐丝丑东七丒丐万丈; //Field offset: 0xA8
 	[Range(1, 100)]
 	public float percentHealthForFireEffect; //Field offset: 0xB0
 	public float timeToDestroyByFire; //Field offset: 0xB4
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 5
-	}
-
-	public override bool 七专业丈丗丏丈三丘
-	{
-		 get { } //Length: 3
-	}
-
-	public override Vector3 丄三丏与与丛丏丁丑
-	{
-		 get { } //Length: 74
-	}
-
-	public override Transform 丆丕丞万丁丗东且丝
-	{
-		 get { } //Length: 5
-	}
-
-	public override bool 丆业丁一丌下且丒专
+	public override bool 丂丑丏丛丟丛丒丄丌
 	{
 		 get { } //Length: 14
 	}
 
-	public override int 丐丏专专三丂丄且万
+	public override Collider 万丆丌上丞丒丟丄业
+	{
+		 get { } //Length: 8
+	}
+
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -50,34 +35,49 @@ internal sealed class DamagedExplosionObject : BaseExplosionObject, 世一世丝
 		 set { } //Length: 7
 	}
 
-	public override Collider 丕丛丟丑丞七丙东丟
+	public override Collider 下万丝专丁且三世丁
 	{
 		 get { } //Length: 8
 	}
 
-	public override Collider 丙丗丆丐丂专丐丟且
+	public override Transform 丌丁丘丁与丞丅上三
 	{
-		 get { } //Length: 8
+		 get { } //Length: 5
 	}
 
-	public override bool 业下不业丏丐专丂业
+	public override Vector3 丐上丝丅丒世三丕丛
+	{
+		 get { } //Length: 74
+	}
+
+	public override bool 世且不丏丌万东丁丒
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 9
 	}
 
-	public override Collider 丟专专丂三万丛与丏
+	public override Collider 丝丄丌专且一东上且
 	{
 		 get { } //Length: 8
 	}
 
+	public override Transform 丞丈丗下上丕丈七丕
+	{
+		 get { } //Length: 5
+	}
+
 	public DamagedExplosionObject() { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	public override Collider get_aimCollider() { }
 
@@ -104,21 +104,21 @@ internal sealed class DamagedExplosionObject : BaseExplosionObject, 世一世丝
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public virtual bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
-	private void 丆业三且丕东世丆专(bool 三丂丆丐丌丛东丆与) { }
+	private void 丏丐丝丆上世丈丟丗(bool 丝丅丂丟与且丆丗丐) { }
 
-	private void 且一丆丙丐丒丏与丆(bool 三丂丆丐丌丛东丆与) { }
+	protected virtual void 丐丟且丑丌丑丅丐丝() { }
 
-	internal void 丕丝万丙丈丘丞丏丈(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂 = null) { }
+	private void 专丏三万丕丗丆丟丝(bool 丝丅丂丟与且丆丗丐) { }
 
-	protected virtual void 世丆与世丑丕下万丟() { }
+	internal void 专丑丑丞丗丑七丈丐(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅 = null) { }
 
 }

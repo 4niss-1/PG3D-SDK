@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 丛且一万丂一丏丆丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丛丞丒三丌七一东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstrac
 		}
 
 		[DebuggerHidden]
-		public 丛且一万丂一丏丆丂(int <>1__state) { }
+		public 与丛丞丒三丌七一东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,10 +57,10 @@ internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstrac
 	private GameObject state_Bar; //Field offset: 0x90
 	[SerializeField]
 	private GameObject completeMessage; //Field offset: 0x98
-	private float 万世三上三上一丄丒; //Field offset: 0xA0
+	private float 丘上丘三东东专丁丟; //Field offset: 0xA0
 	public AudioClip fillingClip; //Field offset: 0xA8
 	public AudioSource audioSource; //Field offset: 0xB0
-	private Coroutine 丝丈丅丁丈与丂下丛; //Field offset: 0xB8
+	private Coroutine 丛丌下丄丐上业丒丐; //Field offset: 0xB8
 
 	public TaskUIImposterModeTransgerData() { }
 
@@ -70,13 +70,13 @@ internal sealed class TaskUIImposterModeTransgerData : TaskUIImposterModeAbstrac
 
 	public void U_OnStartButtonPressed() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	[IteratorStateMachine(typeof(与丛丞丒三丌七一东))]
+	private IEnumerator 丆三万万丏丕丂丌丆() { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	private void 不世上专世下业丝丐() { }
 
-	private void 丌专上丂丝专丏丘不() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	[IteratorStateMachine(typeof(丛且一万丂一丏丆丂))]
-	private IEnumerator 丙东专丗下三下与一() { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

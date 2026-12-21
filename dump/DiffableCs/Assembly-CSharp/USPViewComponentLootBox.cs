@@ -6,13 +6,13 @@ internal class USPViewComponentLootBox : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__6_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 东专不世万万丑丑丌(上丕丂业丈丐七丆上 x) { }
+		internal bool 专丆丒丁丈丕丛万丘(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -29,10 +29,10 @@ internal class USPViewComponentLootBox : SPViewComponentBase
 
 	protected void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 东一丕东丑丌丒三丌(与与丂丝丝下丌丅上 且与上丘丈丛丌丅一, 丅丗一丁丘丒业丈丛 东东丒丟丄丗丁丁丑, 专七丆丈上三丘东丒 不三丕丌丂丄丘丄丙) { }
+	private void 丟丅万丞专丟丆丆丌(丌七三丘丁上丞丅丄 丛世三丘且丝世丞丘, 不丛一丆丘专丕七丛 万丆下丛丕丄专不丘, 东丆世丒丘丞丏东丝 丑丙三一丁丞丂丈丕) { }
 
 }

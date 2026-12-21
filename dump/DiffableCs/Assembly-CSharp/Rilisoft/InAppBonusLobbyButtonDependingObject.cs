@@ -2,26 +2,26 @@ namespace Rilisoft;
 
 internal class InAppBonusLobbyButtonDependingObject : MonoBehaviour
 {
-	public 丝丒七不丟丄丕下丄 gameEvent; //Field offset: 0x20
+	public 业丕丆三丁丏丒且丒 gameEvent; //Field offset: 0x20
 	[SerializeField]
 	private UISprite _backgroundSprite; //Field offset: 0x28
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x30
-	private UITweener 业丈与上丞业丅世业; //Field offset: 0x38
+	private UITweener 与丛丌丆一丟丏与丝; //Field offset: 0x38
 
-	public UITweener 三丒丙丘不业丝丄丂
+	public UISprite 丆丄万一丕下丁上三
 	{
-		 get { } //Length: 161
+		 get { } //Length: 5
 	}
 
-	public UIBasicSprite 丌丕丅丄且丙下且一
+	public UIBasicSprite 世丕丁七丞丑丗丐丒
 	{
 		 get { } //Length: 107
 	}
 
-	public UISprite 丑丌与丗丙上丐丄一
+	public UITweener 东丆下不世丒上一丌
 	{
-		 get { } //Length: 5
+		 get { } //Length: 161
 	}
 
 	public InAppBonusLobbyButtonDependingObject() { }

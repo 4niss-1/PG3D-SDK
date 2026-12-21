@@ -5,11 +5,11 @@ public class LobbyItemsBundle
 	internal const string BANDLE_ID_MY; //Field offset: 0x0
 	internal const string BUNDLE_ID_WINTER; //Field offset: 0x0
 	internal const string BUNDLE_INAPP_ACTION_KEY; //Field offset: 0x0
-	private List<丁下丝丕丞丈不丘与> _items; //Field offset: 0x10
+	private List<丈丌丗丟万丄丐丛丗> _items; //Field offset: 0x10
 	[CompilerGenerated]
-	private 丘丒七万丁丅下且丆 <CoinsReward>k__BackingField; //Field offset: 0x18
+	private 丘东丏不丟七丌一一 <CoinsReward>k__BackingField; //Field offset: 0x18
 	[CompilerGenerated]
-	private 丘丒七万丁丅下且丆 <GemsReward>k__BackingField; //Field offset: 0x20
+	private 丘东丏不丟七丌一一 <GemsReward>k__BackingField; //Field offset: 0x20
 	[CompilerGenerated]
 	private ItemRecord <WeaponReward>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
@@ -39,12 +39,12 @@ public class LobbyItemsBundle
 		 get { } //Length: 8
 	}
 
-	internal 丘丒七万丁丅下且丆 BuyPrice
+	internal 丘东丏不丟七丌一一 BuyPrice
 	{
 		internal get { } //Length: 289
 	}
 
-	internal 丘丒七万丁丅下且丆 CoinsReward
+	internal 丘东丏不丟七丌一一 CoinsReward
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -73,12 +73,12 @@ public class LobbyItemsBundle
 		private set { } //Length: 8
 	}
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> ExistsItems
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> ExistsItems
 	{
 		internal get { } //Length: 237
 	}
 
-	internal 丘丒七万丁丅下且丆 GemsReward
+	internal 丘东丏不丟七丌一一 GemsReward
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -101,7 +101,7 @@ public class LobbyItemsBundle
 		internal get { } //Length: 61
 	}
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> Items
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> Items
 	{
 		internal get { } //Length: 254
 	}
@@ -121,12 +121,12 @@ public class LobbyItemsBundle
 		 get { } //Length: 5
 	}
 
-	internal 不丙一丌丏丆丛丈丅 MarketProduct
+	internal 东与丛丞丆丌丄丅专 MarketProduct
 	{
 		internal get { } //Length: 647
 	}
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> NotExistsItems
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> NotExistsItems
 	{
 		internal get { } //Length: 237
 	}
@@ -163,10 +163,10 @@ public class LobbyItemsBundle
 
 	public string get_BindedEventName() { }
 
-	internal 丘丒七万丁丅下且丆 get_BuyPrice() { }
+	internal 丘东丏不丟七丌一一 get_BuyPrice() { }
 
 	[CompilerGenerated]
-	internal 丘丒七万丁丅下且丆 get_CoinsReward() { }
+	internal 丘东丏不丟七丌一一 get_CoinsReward() { }
 
 	private int get_CoinsRewardBase() { }
 
@@ -176,10 +176,10 @@ public class LobbyItemsBundle
 	[CompilerGenerated]
 	internal decimal get_ContentRealPrice() { }
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> get_ExistsItems() { }
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> get_ExistsItems() { }
 
 	[CompilerGenerated]
-	internal 丘丒七万丁丅下且丆 get_GemsReward() { }
+	internal 丘东丏不丟七丌一一 get_GemsReward() { }
 
 	private int get_GemsRewardBase() { }
 
@@ -187,7 +187,7 @@ public class LobbyItemsBundle
 
 	internal bool get_IsMyBandle() { }
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> get_Items() { }
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> get_Items() { }
 
 	public List<String> get_ItemsIds() { }
 
@@ -195,9 +195,9 @@ public class LobbyItemsBundle
 
 	public string get_LocDescriptionLey() { }
 
-	internal 不丙一丌丏丆丛丈丅 get_MarketProduct() { }
+	internal 东与丛丞丆丌丄丅专 get_MarketProduct() { }
 
-	internal IEnumerable<丁下丝丕丞丈不丘与> get_NotExistsItems() { }
+	internal IEnumerable<丈丌丗丟万丄丐丛丗> get_NotExistsItems() { }
 
 	[CompilerGenerated]
 	internal decimal get_Profit() { }
@@ -210,42 +210,42 @@ public class LobbyItemsBundle
 	internal ItemRecord get_WeaponReward() { }
 
 	[CompilerGenerated]
-	private void set_CoinsReward(丘丒七万丁丅下且丆 丞丟丙丅下万丒丙七) { }
+	private void set_CoinsReward(丘东丏不丟七丌一一 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_ContentGemsPrice(decimal 丞丟丙丅下万丒丙七) { }
+	private void set_ContentGemsPrice(decimal 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_ContentRealPrice(decimal 丞丟丙丅下万丒丙七) { }
+	private void set_ContentRealPrice(decimal 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_GemsReward(丘丒七万丁丅下且丆 丞丟丙丅下万丒丙七) { }
+	private void set_GemsReward(丘东丏不丟七丌一一 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void set_Profit(decimal 丞丟丙丅下万丒丙七) { }
+	internal void set_Profit(decimal 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_WeaponReward(ItemRecord 丞丟丙丅下万丒丙七) { }
-
-	private List<上丕丂业丈丐七丆上> 一上业丘丁世丙丟丈() { }
+	private void set_WeaponReward(ItemRecord 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private bool 丅东丆丅丒丅丝丆与(丁下丝丕丞丈不丘与 丐丅丙丗与业丌上丅) { }
-
-	public void 丈世丟丞不世丅丟一() { }
-
-	internal string 下不且与丁与丄丝东() { }
+	private bool 丄丙丆丗丗丏丝不丛(丈丌丗丟万丄丐丛丗 一丌万丈丝丗不丕丞) { }
 
 	[CompilerGenerated]
-	private bool 丑丁丑七业丈丅一丘(丁下丝丕丞丈不丘与 丐丅丙丗与业丌上丅) { }
-
-	private void 丗丁丛丁丑丛丄丈一() { }
-
-	private decimal 丕丂万与丄丒七世不(decimal 丈丁不丟丅丙丌丄业) { }
-
-	internal void 丛与丘丏丌丁丌丆丝() { }
+	private bool 三丐三一丛丆且丟业(丈丌丗丟万丄丐丛丗 一丌万丈丝丗不丕丞) { }
 
 	[CompilerGenerated]
-	private bool 丛且且丝丗三丟上丘(丁下丝丕丞丈不丘与 丐丅丙丗与业丌上丅) { }
+	private bool 丏丌丘上业丗丆丑三(丈丌丗丟万丄丐丛丗 一丌万丈丝丗不丕丞) { }
+
+	public void 丐一与专丐丂丗丁丌() { }
+
+	internal void 且七七三丟丄丅东丌() { }
+
+	internal string 丘且东丌丕丛丂与一() { }
+
+	private decimal 丘业丘丛丆三下上一(decimal 丕业丕丄三丏丗七专) { }
+
+	private void 丝丕丏丅丘丑东丕丆() { }
+
+	private List<七丗丛丁丗与三不万> 丞七不丂丕专下不丈() { }
 
 }

@@ -17,17 +17,17 @@ public class SampleSceneScript : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丈丐不上专上丟丆七(GameObject x) { }
+		internal bool 一丑丐丕丅丈丕丝且(GameObject x) { }
 
-		internal bool 上丝一一丂丑丕三丞(GameObject x) { }
+		internal GameObject 丁世丘万丏丂丄丗且(GameObject x) { }
 
-		internal bool 丌万上丑丒丑丐丟万(GameObject x) { }
+		internal bool 丄下世丗丅丏丗丗丆(GameObject x) { }
 
-		internal bool 丒丝丒丏丞下丘与丗(GameObject x) { }
+		internal GameObject 丅东七丗下七不东丈(GameObject x) { }
 
-		internal GameObject 丘七丒丒东不与丗上(GameObject x) { }
+		internal bool 丏业东丁丄世丈丂且(GameObject x) { }
 
-		internal GameObject 东一丘丈不丘三丟七(GameObject x) { }
+		internal bool 丙丕丄丈且三业丄丒(GameObject x) { }
 
 	}
 

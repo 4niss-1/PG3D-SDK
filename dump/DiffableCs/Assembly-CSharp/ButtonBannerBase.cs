@@ -18,7 +18,7 @@ public class ButtonBannerBase : MonoBehaviour
 
 	public override void OnHide() { }
 
-	private void OnPress(bool 一万丌东业丒七不丟) { }
+	private void OnPress(bool 丌万世丅丆丟丅三丅) { }
 
 	public override void OnShow() { }
 

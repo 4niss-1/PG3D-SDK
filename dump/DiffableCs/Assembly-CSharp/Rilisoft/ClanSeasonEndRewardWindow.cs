@@ -1,14 +1,14 @@
 namespace Rilisoft;
 
-public class ClanSeasonEndRewardWindow : MonoBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
+public class ClanSeasonEndRewardWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _rewardDescriptionLabel; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 丝世丑丝不丝且一丏; //Field offset: 0x30
+	private Action 东下七丑不一七一丞; //Field offset: 0x30
 
-	public event Action 丝世丑丝不丝且一丏
+	public event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -16,7 +16,7 @@ public class ClanSeasonEndRewardWindow : MonoBehaviour, 丝丆专丄丂七一丆
 		 remove { } //Length: 158
 	}
 
-	public override bool 丝丈丌丞一丆下丄丑
+	public override bool 丁丘东丑丅丙丒丂丘
 	{
 		 get { } //Length: 35
 	}
@@ -24,7 +24,7 @@ public class ClanSeasonEndRewardWindow : MonoBehaviour, 丝丆专丄丂七一丆
 	public ClanSeasonEndRewardWindow() { }
 
 	[CompilerGenerated]
-	public void add_OnHide(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public override bool get___InterfaceEnabled() { }
 
@@ -33,7 +33,7 @@ public class ClanSeasonEndRewardWindow : MonoBehaviour, 丝丆专丄丂七一丆
 	private void OnDisable() { }
 
 	[CompilerGenerated]
-	public void remove_OnHide(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnHide(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public override void ShowWindow() { }
 

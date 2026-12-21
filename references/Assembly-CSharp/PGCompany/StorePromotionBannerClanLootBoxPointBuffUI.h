@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/StorePromotionBannerClanLootBoxPointBuffUI.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "StorePromotionBannerClanLootBoxPointBuffUI"sv, "internal sealed class StorePromotionBannerClanLootBoxPointBuffUI : StorePromotionBannerDefaultUI"sv, ""sv, 3, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "field"sv, "丅七且丈业丑且丂与"sv, "private static Action 丅七且丈业丑且丂与; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "event"sv, "丅七且丈业丑且丂与"sv, "internal static event Action 丅七且丈业丑且丂与"sv, ""sv, 8, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI.丅七且丈业丑且丂与"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI.丅七且丈业丑且丂与"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "field"sv, "丈丂万专下与丟下万"sv, "private static Action 丈丂万专下与丟下万; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "event"sv, "丈丂万专下与丟下万"sv, "internal static event Action 丈丂万专下与丟下万"sv, ""sv, 8, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI.丈丂万专下与丟下万"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI.丈丂万专下与丟下万"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "StorePromotionBannerClanLootBoxPointBuffUI"sv, "public StorePromotionBannerClanLootBoxPointBuffUI() { }"sv, ""sv, 16, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "七丆丕丈丈丈丒丑丝"sv, "protected virtual void 七丆丕丈丈丈丒丑丝() { }"sv, ""sv, 18, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "丄丘万丙丝三丌丄丞"sv, "internal static void 丄丘万丙丝三丌丄丞(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "三丛丝丆世下上不丄"sv, "private void 三丛丝丆世下上不丄() { }"sv, ""sv, 23, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "上丐下丅丑丑业东丆"sv, "internal static void 上丐下丅丑丑业东丆(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
-    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "丝丙上丒丛下上专丙"sv, "protected virtual void 丝丙上丒丛下上专丙() { }"sv, ""sv, 28, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "丌丂丞与丁且丒且不"sv, "protected virtual void 丌丂丞与丁且丒且不() { }"sv, ""sv, 18, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "丕三丕丏丐丌业丞不"sv, "protected virtual void 丕三丕丏丐丌业丞不() { }"sv, ""sv, 20, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "世丛万丆丆丝丂丛七"sv, "internal static void 世丛万丆丆丝丂丛七(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "丘丛丒丄丙丏上一不"sv, "internal static void 丘丛丒丄丙丏上一不(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PGCompany.StorePromotionBannerClanLootBoxPointBuffUI"sv, "method"sv, "业丐与丆丗丛万一丘"sv, "private void 业丐与丆丗丛万一丘() { }"sv, ""sv, 28, -1},
 }};
 }

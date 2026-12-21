@@ -6,24 +6,24 @@ internal sealed class TemplateEventTailPrizesView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丄专丟丆丕且丛三业, Boolean> <>9__30_0; //Field offset: 0x8
+		public static Func<丈丂专业一业丞丅丁, Boolean> <>9__30_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄专丄专丟万东上丁(丄专丟丆丕且丛三业 progress) { }
+		internal bool 上丏丞丏业丈不丂丅(丈丂专业一业丞丅丁 progress) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丆丑丅世丞七一丒
+	private sealed class 丏丘世一东丄且丌丟
 	{
 		public string rewardsLeft; //Field offset: 0x10
 
-		public 与丆丑丅世丞七一丒() { }
+		public 丏丘世一东丄且丌丟() { }
 
-		internal void 丞丒下且东丘丛万不(UILabel label) { }
+		internal void 丅三丏世一七下且丙(UILabel label) { }
 
 	}
 
@@ -45,20 +45,20 @@ internal sealed class TemplateEventTailPrizesView : MonoBehaviour
 	private List<UILabel> rewardsLeftLabels; //Field offset: 0x58
 	[SerializeField]
 	private List<UILabel> sublineLabels; //Field offset: 0x60
-	private readonly List<TemplateEventTailPrizeCardView> 丕丆万丞丝上丅三一; //Field offset: 0x68
-	private 丄专丟丆丕且丛三业 不丛丌丄丙且七丑丂; //Field offset: 0x70
-	private UIPanel 丐丒丟丘丄丙业丘丛; //Field offset: 0x78
-	private int 丌丒丙丒丟丘不专专; //Field offset: 0x80
-	private float 业丄上丙世丏丐七世; //Field offset: 0x84
+	private readonly List<TemplateEventTailPrizeCardView> 丂东丟丛丆丟丕专丌; //Field offset: 0x68
+	private 丈丂专业一业丞丅丁 丝丝七丅东丆下丛丗; //Field offset: 0x70
+	private UIPanel 上丒丄丏三世丂丏上; //Field offset: 0x78
+	private int 一丝丙丄一万丂东上; //Field offset: 0x80
+	private float 业丝一丂且丏丂丅丆; //Field offset: 0x84
 
-	private int 丅与丈与丐丝世万丟
-	{
-		private get { } //Length: 78
-	}
-
-	private int 业万世且丈丑丙东丗
+	private int 一丑下丈丐丅一专丂
 	{
 		private get { } //Length: 59
+	}
+
+	private int 专七丂丕丁丌丑丅丄
+	{
+		private get { } //Length: 78
 	}
 
 	public TemplateEventTailPrizesView() { }
@@ -71,34 +71,34 @@ internal sealed class TemplateEventTailPrizesView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private 丄专丟丆丕且丛三业 丄丘丐丑三丁七丗丐() { }
+	private void 丁丈万专丗丝一丕专(UIPanel 丂丟上下丏不丝丒一) { }
 
-	private void 丅丄丝丙东丈丛丌丅(UIPanel 与丛丆丌与丞丂丗丐) { }
+	private int 丄丒万上不东丈丛丕() { }
 
-	private void 万丆丗三丈下丟丗万(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
+	internal static 丐丛三丞丕且一且丛 丄丞丗上丐且丗且万(三七丕丏丛丄丄丒丕 丝丗丏丕丁丈丞丆七, int 世且丑丕且一丒丟业, int 丅与丈丅专丒丛丂与, bool 万丗丏三不与丞东下) { }
 
-	private void 丈万丁专丘丕丏三下(TemplateEventTailPrizeCardView 业丒丌万丆丏丅与万) { }
+	private void 万丄七丟丄丙丁专丛(TemplateEventTailPrizeCardView 丛丑丆丝与丝丆东丕) { }
 
-	internal static 丛与丁丁世一专丕且 三三丕且丕东一三丁(丘七下且下丅丟业上 丗丂丛与三丗七丌专, int 丁世东丆业且丘丑东, int 与且且万丒丕丈丙丙, bool 丆万下丑丑丞丝不不) { }
+	private void 下世丗三丒丛专上丂() { }
 
-	internal static bool 丌丘丆丘丁丙丕与一(int 东三丑丗丟丟丑丘与, int 丗丟世下不不丂丄丁, 丄专七丄与丗丄丁丂 丛丏专丂东丏不丒丏) { }
+	private 丈丂专业一业丞丅丁 丌丄专丞世丈万丙不() { }
 
-	private void 丐上丕万上丆丈丝与(int 一一业丏万三丟丆不, bool 丐丆丗下丙世东业丅) { }
+	private void 丌专丞丐丛与与一上(int 丒不丈业丐丅专丟下, bool 丈丏一丒丑丈丄东丗) { }
 
-	internal static List<丛与丁丁世一专丕且> 丒丗丙与业丒且丝丁(丄专丟丆丕且丛三业 丈丞上万丈丁东专丐) { }
+	internal static bool 不业丒丂不丆丘业丞(int 丄三东丂丘丅丅丄一, int 世丟下丝万丆丂且与, 三下丛一丌一东专一 丕丗丝丝丛一丑专七) { }
 
-	private void 专丑丏丛丝丂不业东() { }
+	private int 丐三丒丑七丟业丌丐() { }
 
-	private void 丗丝丞与不七万丒且() { }
+	private void 丐与一丏丄万七上丁() { }
 
-	private void 世丙不丐东七丄丕丟() { }
+	internal static List<丐丛三丞丕且一且丛> 丑万且与丗三丛不且(丈丂专业一业丞丅丁 丟丁丆丗丆丂丆与丐) { }
 
-	private void 丘丝七丆丕世丂丁丕() { }
+	private void 丒世三丒丑专丌东丈() { }
 
-	private int 丙丅专七丁丛丝丈丐() { }
+	private void 丗万且世丈丐丟丟丏() { }
 
-	internal static List<丛与丁丁世一专丕且> 业丂七丁丞丙一不不(List<丅丕丅业不世丗一丕> 不丁丙丕丌丈丁业上, bool 专丅丛丝丝丙与丈丂, bool 与上丕且业丑丙丕丈, int 一丌业丆丙东上专业, 丄专七丄与丗丄丁丂 丛丏专丂东丏不丒丏, List<专世且业业一下三丏> 丌业丆丘丝丒丄丝丈, Func<Int32, Int32> 不丕丆丑丆丗丌丂丄) { }
+	internal static List<丐丛三丞丕且一且丛> 且业丟丐丟丒专丗丆(List<不三不丑一丅丛丗丆> 丝丝且丂七丄丈丟丁, bool 丈丐世世丁且丝丟丙, bool 丗万丞丟丅且丞丂丁, int 丟不丌下丂与丞专丏, 三下丛一丌一东专一 丕丗丝丝丛一丑专七, List<丈下丐丝丄丛丒上丂> 不万丆丝丂丈丐丌一, Func<Int32, Int32> 丕七丗世上专东丒世) { }
 
-	private int 业不世丝东丕丁丝且() { }
+	private void 世丘下丁三专丈丕丗(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
 
 }

@@ -3,15 +3,15 @@
 public class GamepadSettingsController : MonoBehaviour
 {
 	public UIButton backBtn; //Field offset: 0x20
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
 
 	public GamepadSettingsController() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 丁丘丂与丄丑丝丅丄() { }
+	private void 丏丞七丝丟上丞丘丌() { }
 
-	private void 与丁世丑丑丌丐丕不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丑丄丒世万丅且丘业(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

@@ -3,7 +3,7 @@
 public class PlaySoundRepeatedly : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒专丏丌丞万丏万与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丆丁丞丟下丆丄丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class PlaySoundRepeatedly : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒专丏丌丞万丏万与(int <>1__state) { }
+		public 丗丆丁丞丟下丆丄丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,13 +45,13 @@ public class PlaySoundRepeatedly : MonoBehaviour
 	public float Delay; //Field offset: 0x24
 	public float Interval; //Field offset: 0x28
 	public int Repeats; //Field offset: 0x2C
-	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x30
+	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x30
 
 	public PlaySoundRepeatedly() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丒专丏丌丞万丏万与))]
-	private IEnumerator 三丛丕不业丌万丛下() { }
+	[IteratorStateMachine(typeof(丗丆丁丞丟下丆丄丞))]
+	private IEnumerator 业七丕丑且丝丌不专() { }
 
 }

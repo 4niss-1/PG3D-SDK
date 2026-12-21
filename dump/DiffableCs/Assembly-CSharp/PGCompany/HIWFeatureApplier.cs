@@ -44,23 +44,23 @@ public class HIWFeatureApplier : MonoBehaviour
 
 	public HIWFeatureApplier() { }
 
-	public void Apply(HIWFeatureSettings 且丗丑丁万不不丐上) { }
+	public void Apply(HIWFeatureSettings 丛万下三丐且专丂丆) { }
 
-	public void ApplyRules(HIWFeatureSettings 且丗丑丁万不不丐上) { }
+	public void ApplyRules(HIWFeatureSettings 丛万下三丐且专丂丆) { }
 
 	private void OnEnable() { }
 
-	private static void 一丄丈且丐东不丅专(GameObject 丂丄丝丂业一丝丆丟, bool 一丕丝且丌业丕不业) { }
+	private static void 丂丟丑丝丏东丙丑三(GameObject 东丂东下丂与下丂与, bool 丟丁丈世丒丌上世丄) { }
 
-	private static void 一丑丞丟丁丕万丘上(Transform 丁下丄丄世七丁丅丐, GameObject 专丌丐丝丏丒丂专丂, bool 丌一丄丅与丁丂丝丏) { }
+	private static void 丅且丝万与且丁丐七(Transform 丈丟丝专丞丗丗丘丄, GameObject 丒丐上与丁丌丙且一, bool 丅丄一丕丌丅丗丛丌) { }
+
+	private void 丐世丏丁不三丆丒丑() { }
 
 	[CompilerGenerated]
-	private void 丌业丐丏丏万专万丘() { }
+	private void 丗且丌丞丆丛丞丁丄() { }
 
-	private static void 与下上丐丁上七不三(UILabel 丏丂与下一丏上丑丒, string 丁丑上丌下专丈一丆) { }
+	private static void 丘上丛丂上与丁丂业(UITextureMasked 与丑不丂与丒且世东, UILabel 七万丆东丒丂丐丈丂, GameObject 丈专丂七专丑业与丈, Item 丂丛且丒且丈上不东, bool 丅丄一丕丌丅丗丛丌) { }
 
-	private void 东三丕万一丛丆一丐() { }
-
-	private static void 丝万丂丁丐一东丛三(UITextureMasked 不丁丌专丅专丗丌丌, UILabel 丏丂与下一丏上丑丒, GameObject 丌丝丗三与丕丈丐丄, Item 万丙且丕丑丛丕下下, bool 丌一丄丅与丁丂丝丏) { }
+	private static void 业业丈一丐丞丁下丒(UILabel 七万丆东丒丂丐丈丂, string 一且丂业丕万且丆与) { }
 
 }

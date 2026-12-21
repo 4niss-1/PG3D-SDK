@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "WaterArea"sv, "public class WaterArea : AreaBase"sv, ""sv, 3, -1},
     {"WaterArea"sv, "method"sv, "WaterArea"sv, "public WaterArea() { }"sv, ""sv, 6, -1},
     {"WaterArea"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 8, -1},
-    {"WaterArea"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 10, -1},
-    {"WaterArea"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 12, -1},
-    {"WaterArea"sv, "method"sv, "丛丏丗与与丗丛一丒"sv, "private bool 丛丏丗与与丗丛一丒(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 14, -1},
+    {"WaterArea"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 10, -1},
+    {"WaterArea"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 12, -1},
+    {"WaterArea"sv, "method"sv, "丄与三丂万七万丄东"sv, "private bool 丄与三丂万七万丄东(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 14, -1},
 }};
 }

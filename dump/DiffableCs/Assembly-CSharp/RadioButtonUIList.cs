@@ -6,16 +6,16 @@ internal sealed class RadioButtonUIList : PGBehaviour
 	private MiniPoolMonoBehaviour _pool; //Field offset: 0x50
 	[SerializeField]
 	private WidgetLayout _layout; //Field offset: 0x58
-	private List<RadioButtonUI> 丑三丟丘丈丑且丟一; //Field offset: 0x60
+	private List<RadioButtonUI> 东丕且丕下下丏丝丑; //Field offset: 0x60
 
 	public RadioButtonUIList() { }
 
-	internal void 一丄丝东丛丈丂丙丝(int 与丘不丟丅丈丅丆一, int 丈三丟丘世且丐丂丑) { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	internal void 丐且世万丏世丘一丌(int 丗丟世下不不丂丄丁) { }
+	internal void 丐三丆丅上世丆丑丛(int 世丟下丝万丆丂且与) { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	internal void 丗丈丟丞丝丒三丁丁(int 丞不丌丘三下世丈世, int 一丆东东丅丅上上不) { }
 
-	internal void 世丒东丏丟丛丏丂丗(int 与丘不丟丅丈丅丆一, int 丟丟丟三丘丄丘丑上) { }
+	internal void 世丆一丁丝下丏丄下(int 丞不丌丘三下世丈世, int 不丂丏与丂丄丁下丙) { }
 
 }

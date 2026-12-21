@@ -19,32 +19,32 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 
 		public <>c() { }
 
-		internal GameObject 丄丐丁丟丝丗丈丗与(InnerWeaponPars x) { }
+		internal InnerWeaponPars 丁丞丟丌丄丒丈丌专(GameObject x) { }
 
-		internal void 丐丞丈丁丒丂丑业七(GameObject x) { }
+		internal GameObject 丂丄丕丟上世丝丞下(Transform x) { }
 
-		internal bool 丑丒丈丕业丌丞丙东(GameObject d) { }
+		internal GameObject 七一丆专丒世万丏丛(InnerWeaponPars x) { }
 
-		internal GameObject 丒丘丏丒丝丐上东三(BulletSpawnPoint x) { }
+		internal GameObject 七丘丟丁丂三不丞与(WeaponSounds x) { }
 
-		internal void 且万丈丘丂丟七丛丈(Animation x) { }
+		internal GameObject 丅东东东丆一丝东东(BulletSpawnPoint x) { }
 
-		internal InnerWeaponPars 业丈专丒与东丁丐丞(GameObject x) { }
+		internal void 下丗丕三丟丅三丟业(GameObject x) { }
 
-		internal GameObject 东丝丘丕丐世一丅丌(WeaponSounds x) { }
+		internal void 丒丄东丕业且丆不与(Animation x) { }
 
-		internal GameObject 丟丆且丘业不与上且(Transform x) { }
+		internal bool 丞丝丆丛世不丏丛下(GameObject d) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丟丟东一与丕专专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丘丗丐万与且丐丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -59,7 +59,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丟丟东一与丕专专(int <>1__state) { }
+		public 丁丘丗丐万与且丐丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,13 +78,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁万上丛上三七不丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七七上业丞七丈丟一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -99,7 +99,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁万上丛上三七不丐(int <>1__state) { }
+		public 七七上业丞七丈丟一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -118,13 +118,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丙三丗丆下丄下万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七与下上丕丌且丘专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -139,7 +139,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丙三丗丆下丄下万(int <>1__state) { }
+		public 七与下上丕丌且丘专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -158,52 +158,24 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁业七下一丌丕世丗
+	private sealed class 七丑与东丐丐丑下丟
 	{
-		public Texture skin; //Field offset: 0x10
+		public Renderer rend; //Field offset: 0x10
 
-		public 丁业七下一丌丕世丗() { }
+		public 七丑与东丐丐丑下丟() { }
 
-		internal void 七丑万丞丘不业丅丄(Material m) { }
+		internal bool 丆丛不一丄丌丄七一(EffectBones x) { }
 
-	}
-
-	public enum 丁丛七且业丄与丞上 : int
-	{
-		None = 0,
-		Weapon = 1,
-		Skin = 2,
-		Hat = 3,
-		Mask = 4,
-		Boots = 5,
-		Cape = 6,
-		Armor = 7,
-		Glider = 8,
-		Gadget = 9,
-		Vehicle = 10,
-		Trail = 11,
-		AvatarMesh = 12,
-		Pet = 13,
-		Graffiti = 14,
-		WeaponSkin = 15,
-	}
-
-	public enum 丁东丟一丐丒万且万 : int
-	{
-		None = 0,
-		Armory = 1,
-		Profile = 2,
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丛丆丐丌东丌不丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丛上丈丝丁三丈业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public CharacterInterfaceV2 <>4__this; //Field offset: 0x20
-		public string name; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
-		private GameObject <prefab>5__3; //Field offset: 0x38
+		public string name; //Field offset: 0x20
+		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -218,7 +190,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丛丆丐丌东丌不丈(int <>1__state) { }
+		public 七丛上丈丝丁三丈业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -237,18 +209,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 七世丏丘七丗上业丁
-	{
-		public GameObject prefab; //Field offset: 0x10
-
-		public 七世丏丘七丗上业丁() { }
-
-		internal void 丏丌且三下丈丑七与(GameObject loaded) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丄与世丏一丄丒丏丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅且不丒专丙丞丏与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -268,7 +229,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄与世丏一丄丒丏丘(int <>1__state) { }
+		public 丅且不丒专丙丞丏与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -287,13 +248,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈一丅业与丆丄丂丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丞专丌丂丕丅丝丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -308,7 +269,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈一丅业与丆丄丂丒(int <>1__state) { }
+		public 丆丞专丌丂丕丅丝丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -327,65 +288,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丆丘东丗丒丛丐且 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string fullPath; //Field offset: 0x20
-		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		public string armorId; //Field offset: 0x30
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 三丆丘东丗丒丛丐且(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丗丗丏万丛丂与与
-	{
-		public RoyaleAvatar avatar; //Field offset: 0x10
-
-		public 上丗丗丏万丛丂与与() { }
-
-		internal void 三不丑丁丟下丅丗业(Material m) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丟丞一丛丂丗下七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丙丕丘丆丕丑丙专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -400,7 +309,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丟丞一丛丂丗下七(int <>1__state) { }
+		public 下丙丕丘丆丕丑丙专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -419,13 +328,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丆且丈丗丝上丆东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丈丁七七丁丕万丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -440,7 +349,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不丆且丈丗丝上丆东(int <>1__state) { }
+		public 丌丈丁七七丁丕万丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -459,13 +368,13 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗上丟丟丘世且专下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丝丙专世下丈丅丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -480,7 +389,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗上丟丟丘世且专下(int <>1__state) { }
+		public 丌丝丙专世下丈丅丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -499,25 +408,14 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且与丕丑东丈丆七下
-	{
-		public Renderer rend; //Field offset: 0x10
-
-		public 且与丕丑东丈丆七下() { }
-
-		internal bool 丏丝丞万丙不专丈丂(EffectBones x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 且丏丏丁丆七一丒七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑业丌丘上丞业丕业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string weaponPrefabName; //Field offset: 0x20
 		public WeaponSkinSettings alterSkinPrefab; //Field offset: 0x28
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x30
-		private 七世丏丘七丗上业丁 <>8__1; //Field offset: 0x38
+		private 丕下丗三丞丛丘世丐 <>8__1; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -532,7 +430,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丏丏丁丆七一丒七(int <>1__state) { }
+		public 丑业丌丘上丞业丕业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -551,68 +449,14 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丗下丛丕万丏丌世 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string name; //Field offset: 0x20
-		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 且丗下丛丕万丏丌世(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘丅丑丟丘丘专丂业
-	{
-		public Animation anim; //Field offset: 0x10
-		public CharacterInterfaceV2 <>4__this; //Field offset: 0x18
-		public WeaponSounds weapon; //Field offset: 0x20
-		public bool loadedNow; //Field offset: 0x28
-
-		public 丘丅丑丟丘丘专丂业() { }
-
-		internal void 丕且与丝丌丄丟丌丂(AnimationClip profileClip) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝丌丙且丗丞丘丈业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专不丁且东一丝丂专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
 		public Texture customTexture; //Field offset: 0x30
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x38
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -627,7 +471,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丌丙且丗丞丘丈业(int <>1__state) { }
+		public 专不丁且东一丝丂专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -645,14 +489,34 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 
 	}
 
+	public enum 专丗丝丑丌丒丆丌专 : int
+	{
+		None = 0,
+		Weapon = 1,
+		Skin = 2,
+		Hat = 3,
+		Mask = 4,
+		Boots = 5,
+		Cape = 6,
+		Armor = 7,
+		Glider = 8,
+		Gadget = 9,
+		Vehicle = 10,
+		Trail = 11,
+		AvatarMesh = 12,
+		Pet = 13,
+		Graffiti = 14,
+		WeaponSkin = 15,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丞丟丘三丄一丗东丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丑上专丅丏丛丌七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string name; //Field offset: 0x20
 		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -667,7 +531,7 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丟丘三丄一丗东丏(int <>1__state) { }
+		public 且丑上专丅丏丛丌七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -685,55 +549,191 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 
 	}
 
-	internal const string 丒丐丂下业下东一不; //Field offset: 0x0
-	internal const string 丑丏七丛丒下丆且丈; //Field offset: 0x0
-	internal const string 世丌丑三且专丈丗一; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丛一丟丙世丝与丏三; //Field offset: 0x20
-	private string 万丑丟丏丅丒丕丁业; //Field offset: 0x28
-	private 丝丁丐世上丟下丁丙 丑丌丟丑万一七丛三; //Field offset: 0x30
-	private string 业丛丛万丝业与丆上; //Field offset: 0x38
-	private bool 丟丒七业七丟丞丅与; //Field offset: 0x40
-	private bool 专不丘丐丁业丙丒丐; //Field offset: 0x41
-	private bool 丈丂下三丗丟丆上丟; //Field offset: 0x42
-	private bool 万丙丘丞不一下丂丕; //Field offset: 0x43
-	private bool 七丅丞丙上不丂七丄; //Field offset: 0x44
-	private Mesh 丞丆丌丑丅丐丑丞丆; //Field offset: 0x48
-	private Transform[] 丛丏丛一丙一丏丕丏; //Field offset: 0x50
+	private sealed class 且丒丒丒丛且丌丆丂
+	{
+		public Texture skin; //Field offset: 0x10
+
+		public 且丒丒丒丛且丌丆丂() { }
+
+		internal void 万一丈丆丗丗丝专丙(Material m) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕下丗三丞丛丘世丐
+	{
+		public GameObject prefab; //Field offset: 0x10
+
+		public 丕下丗三丞丛丘世丐() { }
+
+		internal void 世丂不丏丛丅丕丄丗(GameObject loaded) { }
+
+	}
+
+	public enum 世丁世丝业世一丝万 : int
+	{
+		None = 0,
+		Armory = 1,
+		Profile = 2,
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丑丐丑丘丞七丌不
+	{
+		public Animation anim; //Field offset: 0x10
+		public CharacterInterfaceV2 <>4__this; //Field offset: 0x18
+		public WeaponSounds weapon; //Field offset: 0x20
+		public bool loadedNow; //Field offset: 0x28
+
+		public 丙丑丐丑丘丞七丌不() { }
+
+		internal void 丏丏丘三丆丗丄丞世(AnimationClip profileClip) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞丅七专丙世丞不上 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public string fullPath; //Field offset: 0x20
+		public CharacterInterfaceV2 <>4__this; //Field offset: 0x28
+		public string armorId; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x38
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丞丅七专丙世丞不上(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丙丄东丕上丙丄丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CharacterInterfaceV2 <>4__this; //Field offset: 0x20
+		public string name; //Field offset: 0x28
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
+		private GameObject <prefab>5__3; //Field offset: 0x38
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丟丙丄东丕上丙丄丑(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丛丘丒七丌上东丒
+	{
+		public RoyaleAvatar avatar; //Field offset: 0x10
+
+		public 丟丛丘丒七丌上东丒() { }
+
+		internal void 三一丝丞三世三丐丁(Material m) { }
+
+	}
+
+	internal const string 世专一上丟东三丛丅; //Field offset: 0x0
+	internal const string 专丁丅丕丆业丂丞丏; //Field offset: 0x0
+	internal const string 上七丌丘万下七丌东; //Field offset: 0x0
+	[CompilerGenerated]
+	private Action 丞不丝且丗丞丟丌丒; //Field offset: 0x20
+	private string 丛不丛丏专上丕丗业; //Field offset: 0x28
+	private 丗丑丆东丑世不丆丛 丐且七世三东业与丂; //Field offset: 0x30
+	private string 丄丞丝且丂万丆三七; //Field offset: 0x38
+	private bool 七丛一丏业丐业与丒; //Field offset: 0x40
+	private bool 下丈专丁且丂不不世; //Field offset: 0x41
+	private bool 丅丈上丗三丑三丙丑; //Field offset: 0x42
+	private bool 丛丏上与丆上丙且丟; //Field offset: 0x43
+	private bool 专丒东丟丗世丗上专; //Field offset: 0x44
+	private Mesh 丒丗丕丄丑丅丂丟丕; //Field offset: 0x48
+	private Transform[] 丅不丟业七丄丕世丟; //Field offset: 0x50
 	public List<GameObject> currentRoyaleAvatarBackElements; //Field offset: 0x58
-	private bool 丄丝丗万丗丛上丟丐; //Field offset: 0x60
-	private bool 丟不丅丐丒丈丅世七; //Field offset: 0x61
-	private bool 丂丏丏专丗丟丟不丝; //Field offset: 0x62
-	private bool 丅三上丘丏丟业丂丄; //Field offset: 0x63
-	private bool 丂业丈东万丈业丒万; //Field offset: 0x64
-	private bool 丒不三七丅万与丐丌; //Field offset: 0x65
-	private bool 丑与丈专丗与万丙业; //Field offset: 0x66
-	private bool 世且丟业丂丞丗丄丄; //Field offset: 0x67
+	private bool 上且上业丅世下东丞; //Field offset: 0x60
+	private bool 丂与丈专丈七专一丅; //Field offset: 0x61
+	private bool 专丅上丞丘丄丟三丏; //Field offset: 0x62
+	private bool 丈业丆丄丆一丈丐与; //Field offset: 0x63
+	private bool 丈七专不丂万东丙一; //Field offset: 0x64
+	private bool 丄丄丏丛世丙东丂丅; //Field offset: 0x65
+	private bool 丂丗丆不东专丒丅丌; //Field offset: 0x66
+	private bool 丕与专丒丐丐且世丅; //Field offset: 0x67
 	[CompilerGenerated]
-	private bool <不丛丁丈丈东丞与丐>k__BackingField; //Field offset: 0x68
+	private bool <且丁丗丁丙丈丗丈业>k__BackingField; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <与世下七丕丅七丝丙>k__BackingField; //Field offset: 0x69
+	private bool <三丂不丄丗丆丆丄丌>k__BackingField; //Field offset: 0x69
 	[CompilerGenerated]
-	private bool <丄专不丝丌上七丒丗>k__BackingField; //Field offset: 0x6A
+	private bool <丆丞丝丄丌一丐丑丝>k__BackingField; //Field offset: 0x6A
 	[CompilerGenerated]
-	private bool <东万三业万丁且丂世>k__BackingField; //Field offset: 0x6B
+	private bool <与业丁丌丂丝不丗丈>k__BackingField; //Field offset: 0x6B
 	[CompilerGenerated]
-	private bool <下专丕丌丝丈不七七>k__BackingField; //Field offset: 0x6C
+	private bool <丁丙丛丘丈丛一且丟>k__BackingField; //Field offset: 0x6C
 	[CompilerGenerated]
-	private 丁东丟一丐丒万且万 <业业上丏七丕三丗业>k__BackingField; //Field offset: 0x70
+	private 世丁世丝业世一丝万 <丏丄丗丞丛丏三与专>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private bool <丞丑不不丛丆丄丈丘>k__BackingField; //Field offset: 0x74
+	private bool <且丕丑丝丒丑丁七丑>k__BackingField; //Field offset: 0x74
 	[CompilerGenerated]
-	private 不一业丑丆丂世七且 <三业丘业丏三与丞丙>k__BackingField; //Field offset: 0x78
+	private 丛丟且丒丈丕丈丁丕 <与世一专一丕丂丑下>k__BackingField; //Field offset: 0x78
 	[Header("Settings for armory")]
 	public float ScaleShop; //Field offset: 0x7C
 	public int ShopTier; //Field offset: 0x80
 	public Vector3 PositionShop; //Field offset: 0x84
 	public Vector3 RotationShop; //Field offset: 0x90
-	private bool 丗丐丐丗上丑丟专丐; //Field offset: 0x9C
+	private bool 丕万下业丘丂丆下丌; //Field offset: 0x9C
 	public Action OnGliderLoaded; //Field offset: 0xA0
-	private Coroutine 丄丂丝丛丂专丄一上; //Field offset: 0xA8
-	internal GameObject 万丂丁不丐丆专丄丆; //Field offset: 0xB0
+	private Coroutine 丝丌丗上丐业丅上丙; //Field offset: 0xA8
+	internal GameObject 丐丌丁上专不丐下且; //Field offset: 0xB0
 	[SerializeField]
 	private float NewGroundPetOffset; //Field offset: 0xB8
 	[SerializeField]
@@ -863,48 +863,48 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 	private Renderer[] _renderers; //Field offset: 0x278
 	[SerializeField]
 	private BoxCollider[] _colliders; //Field offset: 0x280
-	private GameObject[] 丂丌与丞丕丒丌丟丂; //Field offset: 0x288
-	private Dictionary<丁丛七且业丄与丞上, String> 下万一丈丅丄丁上丘; //Field offset: 0x290
-	private Dictionary<丁丛七且业丄与丞上, List`1<Object>> 丁丂丅东丘世丒丐一; //Field offset: 0x298
-	private GameObject 丆下丈丂丏丕丛万丏; //Field offset: 0x2A0
-	private string 不与专丁丄世丑丅上; //Field offset: 0x2A8
-	private string 丟丈世东东万丏一丘; //Field offset: 0x2B0
-	private string 丝丂丞丝三东丁不丁; //Field offset: 0x2B8
+	private GameObject[] 丌丗七七七丅丕丏丝; //Field offset: 0x288
+	private Dictionary<专丗丝丑丌丒丆丌专, String> 世丐万且丙不丈与一; //Field offset: 0x290
+	private Dictionary<专丗丝丑丌丒丆丌专, List`1<Object>> 丐世丆丒丈不下丅丑; //Field offset: 0x298
+	private GameObject 丈丝丕丟三与三上丝; //Field offset: 0x2A0
+	private string 丐业万丁丞一丝专丛; //Field offset: 0x2A8
+	private string 丂丒丐丘丕不一丘一; //Field offset: 0x2B0
+	private string 丌丝丛世上丙丛丒丌; //Field offset: 0x2B8
 	public string lastSkinIdChoosen; //Field offset: 0x2C0
-	private List<Object> 不且东上丈丅七丕业; //Field offset: 0x2C8
-	private List<丁丛七且业丄与丞上> 丌世丗丗丙丆丕丘丄; //Field offset: 0x2D0
-	private Mesh 丄三万且丆业丗丈丂; //Field offset: 0x2D8
-	private Mesh 丙丞且丛丗丘丂丁丞; //Field offset: 0x2E0
-	private Mesh 世丐专一且不东丞万; //Field offset: 0x2E8
-	private Material[] 丄上丑专三下丗丗专; //Field offset: 0x2F0
-	private Material[] 七丞与丑万三业与丞; //Field offset: 0x2F8
-	private Material[] 丑丗丕丛丛丙丗丝丗; //Field offset: 0x300
-	private Material[] 七丏不上丈丁丒上丄; //Field offset: 0x308
-	private Material[] 七丁丝丌丐丗丌丗丒; //Field offset: 0x310
-	private Material[] 丐丙丕丐不上丗丕丆; //Field offset: 0x318
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x320
-	private AnimationCoroutineRunner 丑丛且与丄丄丁丗且; //Field offset: 0x328
-	private Vector3 丌丑丁世丈不丘丈丂; //Field offset: 0x330
-	private Vector3 三丐丝业世丌不丗丞; //Field offset: 0x33C
-	private Vector3 与丗下丏丒丙万丅专; //Field offset: 0x348
-	private Vector3 丅七一世东专丟东丗; //Field offset: 0x354
-	private Vector3 丒丗上丛不上丝丁丒; //Field offset: 0x360
-	private Vector3 东丌丏丅丞丂一丕丂; //Field offset: 0x36C
-	private Quaternion 不丘七丛丄东丌上与; //Field offset: 0x378
-	private Quaternion 丙丒丁万七丐业丑丞; //Field offset: 0x388
-	private Quaternion 业丈且丝丄且丞丏丐; //Field offset: 0x398
-	private Quaternion 万丄一丐世不下丗七; //Field offset: 0x3A8
-	private Quaternion 丙丌丒业丘不丂丆七; //Field offset: 0x3B8
-	private Quaternion 丅丙世丛丁东丞与丑; //Field offset: 0x3C8
-	private bool 丝丆三业丘丐丁丅丑; //Field offset: 0x3D8
-	private bool 与丒丅丄丛丂世上丈; //Field offset: 0x3D9
-	private Vector3 不世下丗丞且丕丕丝; //Field offset: 0x3DC
+	private List<Object> 万丒丌丗丂业上业且; //Field offset: 0x2C8
+	private List<专丗丝丑丌丒丆丌专> 丑一不丏丌丅下且丌; //Field offset: 0x2D0
+	private Mesh 丘丌业不丙丌丙三下; //Field offset: 0x2D8
+	private Mesh 丐东丝东丌业丈丄丈; //Field offset: 0x2E0
+	private Mesh 上丒丘丅业丁丈丆丘; //Field offset: 0x2E8
+	private Material[] 与丑丗丙丟丁丞丏丌; //Field offset: 0x2F0
+	private Material[] 世丂东专丏丈丄丑不; //Field offset: 0x2F8
+	private Material[] 丞丅东丈丑万世七丗; //Field offset: 0x300
+	private Material[] 与丘万丁丏万丅三丝; //Field offset: 0x308
+	private Material[] 且丁业三东业丌上丒; //Field offset: 0x310
+	private Material[] 丂三不七上丘万丑丌; //Field offset: 0x318
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x320
+	private AnimationCoroutineRunner 丌丗丗万丒一丝不丑; //Field offset: 0x328
+	private Vector3 丁丟丑丐丁丘七丕丌; //Field offset: 0x330
+	private Vector3 丕一七下丞丕不丌万; //Field offset: 0x33C
+	private Vector3 丑东上丞丂不丟丂世; //Field offset: 0x348
+	private Vector3 丘丄专丆丘丏七一丟; //Field offset: 0x354
+	private Vector3 上丌一东丌丛业丒丆; //Field offset: 0x360
+	private Vector3 与不丅丛丟丂三丅丟; //Field offset: 0x36C
+	private Quaternion 丑丐万上丌丆丞丑丒; //Field offset: 0x378
+	private Quaternion 丙丘丈下丟丕丝万丁; //Field offset: 0x388
+	private Quaternion 与丒丙丌万与丒丞丒; //Field offset: 0x398
+	private Quaternion 丒丝万世丗丘丒丅丈; //Field offset: 0x3A8
+	private Quaternion 一万丕业与丞丐且丞; //Field offset: 0x3B8
+	private Quaternion 不东丘丒丙丈一丕三; //Field offset: 0x3C8
+	private bool 丏东丂世丂且丏丒不; //Field offset: 0x3D8
+	private bool 丒下世丙丟丈一下丑; //Field offset: 0x3D9
+	private Vector3 一丝丂丄丏业丕丟丁; //Field offset: 0x3DC
 	[SerializeField]
 	private SkinnedMeshRenderer _defaultArmsRenderer; //Field offset: 0x3E8
-	private Nullable<Color> 下东丟丁东丑七丅丅; //Field offset: 0x3F0
-	private List<Transform> 与一丙七丒且三丆丒; //Field offset: 0x408
+	private Nullable<Color> 与丂一不丟三丌丞丗; //Field offset: 0x3F0
+	private List<Transform> 丗丙丂丒丛下丁丗下; //Field offset: 0x408
 
-	internal event Action 丛一丟丙世丝与丏三
+	internal event Action 丞不丝且丗丞丟丌丒
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -912,157 +912,64 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal bool 丁丁丑上且专与丝万
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal string 丁丅上万丂专世丘丙
-	{
-		internal get { } //Length: 8
-	}
-
-	private GameObject[] 丁丞业丄丛丆丏三丁
+	private GameObject[] 一丗丝丘且一东七与
 	{
 		private get { } //Length: 473
 	}
 
-	internal GameObject 丂且丑业上且且丛丂
-	{
-		internal get { } //Length: 174
-	}
-
-	private GameObject[] 七丐丄丞万东丕丟丗
-	{
-		private get { } //Length: 414
-	}
-
-	internal bool 七丐丆丝七丆丂东丒
-	{
-		internal get { } //Length: 181
-	}
-
-	private bool 丄丂且丒专丛七丞业
-	{
-		private get { } //Length: 221
-	}
-
-	internal GliderShop 丄业丟一丑丆丗丘丟
-	{
-		internal get { } //Length: 213
-	}
-
-	internal GameObject 丄丟丘与丁丁丞三丏
-	{
-		internal get { } //Length: 8
-	}
-
-	internal GameObject 丅丌下丈且世专东丈
-	{
-		internal get { } //Length: 174
-	}
-
-	internal bool 丅丒七上丁三七丆丙
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 64
-	}
-
-	internal Transform 丅丘三业丗丒丌世不
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丆丄业与不丘丘丄丂
-	{
-		internal set { } //Length: 10
-	}
-
-	internal GameObject 丆上丒下丒上一丆丂
-	{
-		internal get { } //Length: 174
-	}
-
-	internal bool 丆丑丛且丟与丂一与
-	{
-		internal set { } //Length: 10
-	}
-
-	internal bool 丆业丌丗且丘丗下世
-	{
-		internal get { } //Length: 119
-	}
-
-	internal bool 三丒丘丕丟业丈丞丒
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal bool 三丛丑与上丟丟丟丙
-	{
-		internal set { } //Length: 10
-	}
-
-	internal 丁东丟一丐丒万且万 不丒丟丁且丑丏世七
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 4
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal RoyaleAvatar 不丝一丞三丅且丑七
-	{
-		internal get { } //Length: 213
-	}
-
-	internal bool 丏丈丟七且丘三丘丆
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal bool 丏上上丁七业丟丅不
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 10
-	}
-
-	internal bool 丏丏丈七世与丘丗丝
+	internal bool 丁丌丑丞丞丐丏丄丁
 	{
 		internal get { } //Length: 197
 	}
 
-	internal bool 丑世下丐丞且丒丝丁
+	internal bool 丁丗丅专三丄丐丂丐
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 64
+	}
+
+	internal bool 丂丁世丗丏丒且丒丅
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal bool 七丐三丗丄丙一专丝
 	{
 		internal set { } //Length: 10
 	}
 
-	internal WeaponSounds 丒不丛丅丂东丌丛丐
+	internal bool 丄丟丂且丑丘下丂丞
 	{
-		internal get { } //Length: 138
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
 	}
 
-	internal GadgetArmoryItem 丒丞万丐丝丛丕不丐
+	internal GadgetArmoryItem 丅丁丒丈丆上丁业丒
 	{
 		internal get { } //Length: 213
 	}
 
-	internal bool 专专丕三丆丅三丙不
+	internal bool 丆不丑丑丑丁上丅专
 	{
-		internal get { } //Length: 5
-		internal set { } //Length: 34
+		internal set { } //Length: 10
 	}
 
-	internal 不一业丑丆丂世七且 专丗上丛一七丕丗丙
+	internal GameObject 万丛业且上丂丅丏丄
+	{
+		internal get { } //Length: 174
+	}
+
+	internal GameObject 丈三不丆不一丌丝世
+	{
+		internal get { } //Length: 8
+	}
+
+	internal 丛丟且丒丈丕丈丁丕 丈与丅丘专丑丑与丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -1070,58 +977,44 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		internal set { } //Length: 4
 	}
 
-	internal bool 丗一丘丆业丌丝上丄
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 64
-	}
-
-	internal bool 且不丝与一专专丑丗
-	{
-		internal get { } //Length: 63
-	}
-
-	internal bool 丕一丟丗三丟丘丛不
-	{
-		internal get { } //Length: 8
-		internal set { } //Length: 16
-	}
-
-	internal WeaponSkinSettings 丕业丝一丄丐不丝丟
-	{
-		internal get { } //Length: 119
-	}
-
-	internal bool 丘下丐丏丗与与丗丕
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal bool 丘丌丝一世丁下三丒
+	internal bool 上东丒丝丑丄丒一丞
 	{
 		internal set { } //Length: 10
 	}
 
-	internal bool 丘与丁丐东东且丝业
+	internal Animation 下丏七丙丟下丘丏世
+	{
+		internal get { } //Length: 8
+	}
+
+	internal bool 下丑丙丝丈业丑业丟
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 10
+	}
+
+	internal bool 丌不丄业丒一丐丕上
+	{
+		internal set { } //Length: 10
+	}
+
+	internal bool 丌专三丁一丘丛丐上
+	{
+		internal set { } //Length: 10
+	}
+
+	internal string 丌且世丝丝万丆且丁
+	{
+		internal get { } //Length: 8
+	}
+
+	internal bool 不丁下丆丕与丗丄丝
 	{
 		internal get { } //Length: 147
 		internal set { } //Length: 171
 	}
 
-	internal GameObject 丙丙丄丗丝七丁业东
-	{
-		internal get { } //Length: 174
-	}
-
-	internal bool 丙东丌丏世丘一丆下
-	{
-		internal set { } //Length: 10
-	}
-
-	internal bool 丛三上丞业且业万丛
+	internal bool 不不万上上一丒丌世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -1129,33 +1022,140 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 		internal set { } //Length: 4
 	}
 
-	internal bool 丛丟世与丂丐业且丐
+	internal bool 不与业且上丞丁丝丄
 	{
 		internal set { } //Length: 10
 	}
 
-	internal bool 丛丟丟丄一丈丕丐丄
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		internal set { } //Length: 4
-	}
-
-	internal CarShop 丞三且万丌丅不丕丏
+	internal GliderShop 不丟七七丗丟丕丅丞
 	{
 		internal get { } //Length: 213
 	}
 
-	internal bool 丞丐一丏七且丏丛下
+	internal GameObject 与万世与丏丈万专专
+	{
+		internal get { } //Length: 174
+	}
+
+	internal GameObject 丏一丈丗丘不丑丙丝
+	{
+		internal get { } //Length: 174
+	}
+
+	internal bool 丏七丛丛丂丞丆七三
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal RoyaleAvatar 丐三丒丑万丂丌东东
+	{
+		internal get { } //Length: 213
+	}
+
+	internal bool 丑丂世丟丑丗不丈丛
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal bool 丑下三丂丁三丆专不
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 34
 	}
 
-	internal Animation 丟七万丄丏丈丘丗丛
+	private GameObject[] 丑丕世丟万丁丈东万
+	{
+		private get { } //Length: 414
+	}
+
+	internal bool 丒丏且丂丂丁七丌丙
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 64
+	}
+
+	internal Transform 丗且丞丏丆七丈丂丂
 	{
 		internal get { } //Length: 8
+	}
+
+	internal bool 丗丘丆业专万上丏丞
+	{
+		internal set { } //Length: 10
+	}
+
+	internal bool 丕丐丈丂丑丄丞丟一
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal bool 丘七上万业上专与三
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 34
+	}
+
+	internal bool 丘丈丟丌七丒世与丞
+	{
+		internal get { } //Length: 119
+	}
+
+	internal bool 丘丌丛丂丛丗丄七丒
+	{
+		internal get { } //Length: 8
+		internal set { } //Length: 16
+	}
+
+	internal bool 丙东丁一丕不业丆丛
+	{
+		internal get { } //Length: 63
+	}
+
+	internal WeaponSounds 丙丟丏丒丄丙上丞东
+	{
+		internal get { } //Length: 138
+	}
+
+	internal WeaponSkinSettings 丛丒且丑丑丒丗一三
+	{
+		internal get { } //Length: 119
+	}
+
+	private bool 丛专丘万世丈业丟下
+	{
+		private get { } //Length: 221
+	}
+
+	internal GameObject 丝丐丟丞丞七专一丏
+	{
+		internal get { } //Length: 174
+	}
+
+	internal 世丁世丝业世一丝万 丝丞丗不丄且丅丆丄
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 4
+		[CompilerGenerated]
+		internal set { } //Length: 4
+	}
+
+	internal CarShop 丝丞丞一三专世丌与
+	{
+		internal get { } //Length: 213
+	}
+
+	internal bool 丟七丂与上专丄且世
+	{
+		internal get { } //Length: 181
 	}
 
 	public CharacterInterfaceV2() { }
@@ -1176,471 +1176,471 @@ internal class CharacterInterfaceV2 : MonoBehaviour
 
 	public void UpdateRoyaleAvatarBackElementsVision() { }
 
-	private GameObject[] 一七业一丅丒丗丟三() { }
+	private void 一丂丁丟丐丌专丒专(RoyaleAvatar 丆丗三丙一丈业丙丂) { }
 
-	private void 一丄丐七丝上丙丈丅(Material[] 业丟丗上丌丕丅业丅) { }
+	internal GameObject 一丆丁不万丌与丌东() { }
 
-	private void 一丄丞丑上丈丈丅丅(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	private void 一丆且专丝丏丙专下(bool 丌上丙业丝三丙丆业) { }
 
-	private void 一丕与丑丘丝东丗丟() { }
+	private void 一丆丟万与丟丁丝丅(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
 
-	internal bool 丁丄丁上与丌丐下丅() { }
+	internal GadgetArmoryItem 一与丄丌丒七丑丏丈() { }
 
-	internal GameObject 丁丅东与上丒上一丒() { }
+	private void 一丕三丘东丈丟丘万(专丗丝丑丌丒丆丌专 一万丌丟一丐下丈万) { }
 
-	internal void 丁丑丟丏丙不丟不丟(bool 丞丟丙丅下万丒丙七) { }
+	internal void 一世丌丛丌丐丈丈三() { }
 
-	internal void 丁丕与丄丕世丂且不() { }
+	[IteratorStateMachine(typeof(专不丁且东一丝丂专))]
+	private IEnumerator 一丙丅且不下丂上丞(string 丆万丘丑七专丆七且, Texture 下丝不不丛丏丆世与) { }
 
-	[CompilerGenerated]
-	internal bool 丁丘且丅上丆东丂三() { }
+	private void 丁一丁上七丞丁丄东() { }
 
-	internal void 丁业专丟丒丄丞丑丆(bool 丞丟丙丅下万丒丙七) { }
+	private bool 丁丁下三专丙与丒丟() { }
 
-	[IteratorStateMachine(typeof(丝丌丙且丗丞丘丈业))]
-	private IEnumerator 丁丛且丏丑且专丂上(string 丞七专万丞丐一三丒, Texture 丒丛丝丙丌七丒下一) { }
+	internal void 丁丂丂世丘丞丛上丒() { }
 
-	private void 丁东下与丁丄与丆与() { }
+	private void 丁丈不世丑丙丆上专() { }
 
-	private void 丁丞丐丑一三丅下丌(bool 丞丟丙丅下万丒丙七) { }
+	internal Animation 丁上不丄丈下丕丟业() { }
 
-	private void 丂七丏万三丘与丑丐() { }
+	private void 丁丌专业丞世丙专丁() { }
 
-	internal CarShop 丂万七专丝七不且丂() { }
+	private void 丁且丑丞与专丞不七(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且, Texture 下丝不不丛丏丆世与) { }
 
-	internal void 丂万三下万丛丑上上(string 丙不业世丁丝丒丟下) { }
-
-	private void 丂三东丆丝丆丂下丒() { }
-
-	[IteratorStateMachine(typeof(丈一丅业与丆丄丂丒))]
-	private IEnumerator 丂丌万丁丂丟世丈万(string 丞七专万丞丐一三丒) { }
-
-	private void 丂丐万丌丏丘丒且丆() { }
-
-	private void 丂专业专丛丏丙业与() { }
-
-	internal void 丂世万专丑丟丑丂丙() { }
-
-	internal void 丂业上丝丞丂上丞一() { }
-
-	[IteratorStateMachine(typeof(丁万上丛上三七不丐))]
-	private IEnumerator 丂丛世三丑上丂丆上(string 丞七专万丞丐一三丒) { }
-
-	internal void 丂东丌且万业世丆三(string 丙不业世丁丝丒丟下) { }
-
-	internal void 七丂丕丌丈万丆丘三(string 丙不业世丁丝丒丟下) { }
+	internal void 丁丕业丐丁专东与丈(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 七与丌且不丑丈丘上(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 丁世丄丈丘丕丈万丙() { }
 
-	internal List<Object> 七丏丁丄丑世世丘丘(丁丛七且业丄与丞上 丞三万丂三世丐丞上) { }
+	private void 丁丘丆不丑三丒丈丂(GameObject 丆丅丐丌丄世丁丟且, string 丌丝丛世丝丆丙东丅) { }
 
-	internal Animation 七丏丞丕上专丑丅七() { }
+	private void 丁业不一七丄丑下丁() { }
 
-	private void 七丒丛丙丏万世丑三(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	private void 丂丂丘与丁丏丆丙一() { }
 
-	private void 七丕丟与三与七专东() { }
+	internal void 丂不丞专丌东专上丅(RoyaleAvatar 丆丗三丙一丈业丙丂, Transform[] 丘丘丝丏上东丛丕一) { }
 
-	internal void 七东丛万丝丄下丘丑(RoyaleAvatar 七丏丌丅丑丂世丌一, Transform[] 丈下上与三丕下世下) { }
+	private bool 丂丘丌东丕丙丈丗丁(专丗丝丑丌丒丆丌专 丟丆丆丐丝丙万丑且) { }
 
-	private GameObject[] 七丞丐丏丆丛丟七不() { }
+	private GameObject[] 丂丘业业丑且三业丕() { }
 
-	internal void 丄丅丑七上丗丘丐丏(bool 丞丟丙丅下万丒丙七) { }
+	internal void 丂东与下与丘东且万(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丄三丂丘丂专丐三丁(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
-
-	private void 丄丌三丒丟且丗丈丕(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
-
-	private static void 丄丑业万世丅丗三丟(GameObject 丂丄丝丂业一丝丆丟) { }
-
-	[IteratorStateMachine(typeof(丞丟丘三丄一丗东丏))]
-	private IEnumerator 丄专丐丏丅丘丐丟三(string 丞七专万丞丐一三丒) { }
-
-	internal void 丄丘丅专丌三丞丒专(Texture 世业丞丌丝丈丆丂丕) { }
-
-	private void 丄丙丁丌丛丄三丒万() { }
-
-	private void 丅丂七丝七丘丑不丛(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 丅七丙专专东丏丛丐(七丌丆一丒上一丏丕 丝丒丆丝丅一丐丞世) { }
-
-	[IteratorStateMachine(typeof(丁丙三丗丆下丄下万))]
-	private IEnumerator 丅丈丑丏与丅丅东丝(string 丞七专万丞丐一三丒) { }
-
-	internal void 丅与丁丙不丝丗丞丝() { }
-
-	private void 丅专丝万不不丆东丞(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒, Texture 丒丛丝丙丌七丒下一) { }
-
-	private void 丅世与丆丌丏丁丙七() { }
-
-	internal void 丆七三专丂不世与下() { }
-
-	private void 丆丄丈万丑业专丈丒(丁丛七且业丄与丞上 丐丄丈业丆七丆不丕) { }
-
-	internal GliderShop 丆丆东下业丄东东与() { }
-
-	internal WeaponSkinSettings 丆上丕专丗专业不与() { }
-
-	private Vector3 丆上世七东丑丌上丐(PetEngine 丁丗丘丕丈东丞且丆, 丁东丟一丐丒万且万 不丘一东七下丌丝丐) { }
-
-	private void 丆上业丞丞丘丛丒丐(Transform 丅丄丆且丑丕七丂丞, Transform 七丅与东与丌与丌丒) { }
-
-	internal void 丆专丗丕丘丙丏丝与() { }
-
-	internal bool 丆丘丁一下丕丄与七() { }
-
-	private void 丆丞丄丂丗丑丏丘丈() { }
-
-	internal void 万丂丙万丘丑上丕不(bool 丞丟丙丅下万丒丙七) { }
+	private Transform 丂东且专丆丌且不且(GameObject 三丞丂丆三业专丂丈, bool 万上与丄丝丛业丄专) { }
 
 	[CompilerGenerated]
-	internal void 万七丗丒上且丏东七(bool 丞丟丙丅下万丒丙七) { }
+	internal void 丂丞丘丑丝专丁且丆(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 万丈丌丟丙丂丅业丕(bool 丞丟丙丅下万丒丙七) { }
+	private void 七丁丗丕丛丘丗丁上() { }
 
-	[CompilerGenerated]
-	internal bool 万专丟丒丅三丈丈上() { }
+	[IteratorStateMachine(typeof(七与下上丕丌且丘专))]
+	private IEnumerator 七上丁东专丘且且丏(string 丆万丘丑七专丆七且) { }
 
-	private void 丈丅专丌丂三丅丞丑(bool 丅丐丛丛丞丟万丆丕 = true) { }
+	private void 七不丘七下世丛丈不() { }
 
-	internal void 丈丆业上丁专世与且(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 七与丐三丈丁万丄不() { }
 
-	internal void 丈丏专丟丟三丒丛丑(bool 丞丟丙丅下万丒丙七) { }
+	internal void 七丐世丌丕与东丛万(string 七丛丁丏世丒丂下丑) { }
 
-	private void 丈丗上丛丏丌丙七业(RoyaleAvatar 七丏丌丅丑丂世丌一, WeaponSounds 丙丗丛丟丁万丕东世) { }
+	[IteratorStateMachine(typeof(丞丅七专丙世丞不上))]
+	private IEnumerator 七丒不丘丐万丕世且(string 丌丝丛世丝丆丙东丅, string 丞丄丄丏丆下专丂丕) { }
 
-	private void 丈丗上丛丏丌丙七业(RoyaleAvatar 七丏丌丅丑丂世丌一, GadgetArmoryItem 丅一东丝与丆丑一且) { }
+	private void 七丗三东专丌与与丒() { }
 
-	private void 丈丙且业且不世丁与() { }
+	private void 七丕丕下下丈下下万() { }
 
-	internal void 丈丝专上丒丕丒与业(bool 丞丟丙丅下万丒丙七) { }
+	private void 七丙丏丌专丅不上丆(Material[] 丂丂丄业丞丛丁丘丗, Material[] 丁丒丙业丕丑一丟丙, Material[] 七丕三丌丛世丅且丞, Material[] 与丌丈丐丆业丟丞丒) { }
 
-	private bool 丈丞下丙与丑丄丆丆(丁丛七且业丄与丞上 丐丄丈业丆七丆不丕) { }
+	private void 七东丙不上丂与丑专() { }
 
-	internal void 三一丝不丟丈且丐不(bool 丂东丛丂上业一丘丛) { }
+	internal void 七丝丗业丁东丈丛丟(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 三丈丝丗下丘丗丐丌() { }
+	private void 丄一专不一丛专丅丌() { }
 
-	internal RoyaleAvatar 三上丕丏丕丟丞万万() { }
+	internal bool 丄丆丒下丙丄丁丈业() { }
 
-	private void 三与一丌且丒三丟万(string 丙东丛丅丙世且丄七, bool 业且不丏一丅丂丑七) { }
+	internal WeaponSkinSettings 丄三上一丞丁丁下丂() { }
 
-	private void 三与业世丐下业丑丅() { }
+	private void 丄丌东不丆业东万丁() { }
 
-	private void 三丑丌丛丘丅丙与丕(Material[] 业丟丗上丌丕丅业丅, Material[] 七丛丄丘业丆下不丁, Material[] 万丌丟丌丟丕丙业丟, Material[] 世世与丝一丂丏丘丛) { }
+	internal void 丄丏世丐且丂丕下丏(string 业丆丂丐丐丁丂丙专) { }
 
-	internal void 三丛丒丞丐丁下上丟(string 丙不业世丁丝丒丟下) { }
+	private void 丄丐丁不万丁专不丏() { }
 
-	private void 上丆一丁丌业三不丛() { }
+	private void 丄丞不丘丕不一丆丅(专丗丝丑丌丒丆丌专 一万丌丟一丐下丈万, string 七丛丁丏世丒丂下丑, object 丙东东业上丙丟丁丛) { }
 
-	[IteratorStateMachine(typeof(丗上丟丟丘世且专下))]
-	private IEnumerator 上三丏丝丌东丕丆丏(string 丞七专万丞丐一三丒) { }
+	internal bool 丄丟专与专七丄丗丗(专丗丝丑丌丒丆丌专 丞丌丂三丆丁不三丅) { }
 
-	private void 上上与丛专丏丒丆业() { }
+	internal void 丅一丄专一丌丟丘下() { }
 
-	private void 上丌丁丗一丟万上且(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	internal void 丅丁业上万丐丕一丈(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 上专丟三与世丘丆七() { }
+	private void 丅七不丘丈丌丐丆三(object 丅丆丏丄七丂丑世七, 专丗丝丑丌丒丆丌专 丟丆丆丐丝丙万丑且) { }
 
-	internal void 上丙万不万丑丁且丙(bool 丞丟丙丅下万丒丙七) { }
+	internal void 丅七丕一丝丈与专东() { }
 
-	private void 下丁丆丙丗东丁上东() { }
+	private void 丅丄丆专丈丑丆丕丁() { }
 
-	internal GameObject 下丏世业丌丕丟丌且() { }
+	private void 丅与丂丞三三万丟与() { }
 
-	private void 下丐三丄东专且丄丕(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	private void 丅丟且丑丐丝丆丘丟() { }
 
-	internal void 下丗不丆丐丟七丘与() { }
+	private void 丆丁不与专不下七与() { }
 
-	private void 下丛七丙丏下丁丂丂(GameObject 丄业丑业丂丕下丈与, string 丙丟丏专东万丞丕丙) { }
+	private void 丆下丟下下丞东万丄(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
 
-	private void 丌万专丁七万专丐万() { }
+	private void 丆丗业丕丈丅七丑丞() { }
 
-	internal static void 丌三丕丈上业与东丈(CharacterInterfaceV2 丄上丝丐上三丑且丑, GameObject 丕世上丌丆丌丑丆且, Color 丘东专丑七丗丌业世, List<GameObject> 与七东丟丛丑丐上丂) { }
+	internal void 丆丕丏与丁丝丑丄丒(Transform[] 丌丌三丐丆丑世丁丆) { }
 
-	internal bool 丌丗万上东东下万与() { }
+	internal GameObject 丆业与丙丂七世丅丁() { }
 
-	private void 丌且丘丅上丄丌丁丒() { }
+	[IteratorStateMachine(typeof(七丛上丈丝丁三丈业))]
+	private IEnumerator 丆丞七与丒丈丒丆丑(string 丆万丘丑七专丆七且) { }
 
-	internal void 丌世三丌丏丂东丑丗(string 丒专一丗万丈丗不东) { }
+	internal void 丆丞丘丝丁丗且丙丂(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丌世三丌丏丂东丑丗(string 丒专一丗万丈丗不东, 丁东丟一丐丒万且万 不丘一东七下丌丝丐) { }
+	internal void 万一上丘丅丄丒专七() { }
 
-	[CompilerGenerated]
-	internal void 丌业丒专丛丞丈业世(Action 丞丟丙丅下万丒丙七) { }
+	private void 万丄丐不丙丂丅丈丑(专丗丝丑丌丒丆丌专 一万丌丟一丐下丈万) { }
 
-	private void 不丂不丛丁万与丁万() { }
-
-	private void 不丂与丒万丌与丘一() { }
-
-	internal void 不丂丐丌不下丕丟丟(string 丈专丘丄丈丛东丛丞) { }
-
-	internal void 不下丕且丘丌丅世丈(string 丙东丛丅丙世且丄七) { }
-
-	private void 不下世不丗业丝丒丒() { }
+	private void 万丙与东上丈丐丗七() { }
 
 	[CompilerGenerated]
-	internal void 不业丁丈丈丝上专丑(不一业丑丆丂世七且 丞丟丙丅下万丒丙七) { }
-
-	private void 不东不专丏丒丛丒且() { }
+	private void 万东业专业丛万业三(专丗丝丑丌丒丆丌专 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	internal 丁东丟一丐丒万且万 与丗一一丑丂丒丕与() { }
+	internal bool 丈七丗丑世丞丝丗七() { }
 
-	internal bool 与丗丂丐且七丒丈丘(丁丛七且业丄与丞上 丂丝丝丌丟且丌三丑) { }
+	private void 丈丆世丆丌丁三下丘() { }
 
-	internal string 与且丕丈且丏丕丂七() { }
+	private void 丈三与专丈专业上下() { }
 
-	[CompilerGenerated]
-	internal void 与丕与万丈丝丆一一(Action 丞丟丙丅下万丒丙七) { }
+	private void 丈不丙不丈丆丝丗与(string 业丆丂丐丐丁丂丙专, bool 世丙丑丈丐且丘世丟) { }
 
-	internal void 与丙专万丏丐丏万丌(RoyaleAvatar 七丏丌丅丑丂世丌一, List<Transform> 丈下上与三丕下世下) { }
+	internal List<Object> 丈业丘丏不丝丗丞一(专丗丝丑丌丒丆丌专 一万丌丟一丐下丈万) { }
 
-	private void 丏一丈东丅丄丟上丏() { }
+	private 丗丑丆东丑世不丆丛 丈丝专丑七丁丆下三(OfferItemType 丆丗丑丏丌三业丅丈, string 丅丐丝与一丌丛丑丒) { }
 
-	private void 丏丁丈一下丄丏丈丑(GameObject 丄业丑业丂丕下丈与) { }
+	private void 三丄丛丘业业下与丕(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
 
-	internal void 丏丁且七专丞世一七() { }
+	internal RoyaleAvatar 三丌丞且丗不丑与丒() { }
 
-	private void 丏万丝丕丟上丕三一() { }
-
-	private void 丏丐丐东丘丛不丒七() { }
-
-	[IteratorStateMachine(typeof(三丆丘东丗丒丛丐且))]
-	private IEnumerator 丏丑丌一丄丘丆丑丘(string 丙丟丏专东万丞丕丙, string 与业丈不丙丐丞业不) { }
-
-	private void 丏专不丝丛丙一万丟(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
-
-	private void 丏丛丒丄且丕丘丆丛(object 丕世上丌丆丌丑丆且, 丁丛七且业丄与丞上 丐丄丈业丆七丆不丕) { }
-
-	[IteratorStateMachine(typeof(且丏丏丁丆七一丒七))]
-	private IEnumerator 丏丝东专不丙丅万七(string 丂丅七世丕丁丝丑丗, WeaponSkinSettings 专丅且丙丝丈丛不世) { }
-
-	private Transform 丐丂三一丅一下丟丄(丅不丁三丑一丙丅丏 丐丄丈业丆七丆不丕) { }
-
-	private bool 丐丅且一万丌丁一丑() { }
-
-	private void 丐上且丛丑且丏丛业() { }
-
-	private void 丐丌丛丄与下三世东() { }
-
-	internal void 丐且丈三丄丞丝丒不(string 丙不业世丁丝丒丟下) { }
-
-	private void 丐丙丈七且丐一丆上() { }
-
-	private void 丐丛丝丈一不丄丝丗(string 丈专丘丄丈丛东丛丞, WeaponSkinSettings 专丅且丙丝丈丛不世) { }
-
-	[IteratorStateMachine(typeof(丄与世丏一丄丒丏丘))]
-	private IEnumerator 丐丟专丒且丒东万丆(float 东丌丏丁丆七丐七东) { }
-
-	private void 丑上丘一丄七不上且() { }
+	private Quaternion 三不万丐丙丅丒丂丈(PetEngine 一不丝不丅一专丅丛, 世丁世丝业世一丝万 上三丐业丐丄世丟三) { }
 
 	[CompilerGenerated]
-	internal void 丑与丅丁丁万丟丛丐(bool 丞丟丙丅下万丒丙七) { }
+	internal 世丁世丝业世一丝万 三丛丂丝丝丌丘丂丕() { }
 
-	private void 丑丒丂下下丂与丄不() { }
+	internal string 三东三丑七与下丙一(专丗丝丑丌丒丆丌专 丞丌丂三丆丁不三丅) { }
 
-	internal bool 丑丒丛丐丙丅一七丑() { }
-
-	internal void 丑专业一与丑一丕丙(bool 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(丂丛丆丐丌东丌不丈))]
-	private IEnumerator 丒丁丄下丟丏不丂万(string 丞七专万丞丐一三丒) { }
-
-	internal void 丒丁三丝丐丞丕丏专(bool 丞丟丙丅下万丒丙七) { }
-
-	private bool 丒丁丞下专丙丘丕丙(OfferItemType 与七丌上丑丆丏丘丁, string 三丄丛丛丌丂三丂丏) { }
-
-	internal void 丒丄丅丛丞丆丌三丅(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 丒丄世丌专不丘东丝(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 丒三不丏丄三丛丄三(bool 丞丟丙丅下万丒丙七) { }
-
-	private void 丒上丒丞丂丕丐业丛() { }
-
-	private void 丒下不丏上七丆三丗(丁丛七且业丄与丞上 丞三万丂三世丐丞上, string 丙不业世丁丝丒丟下, object 专丅丌与丕丄丈丝丄) { }
-
-	[IteratorStateMachine(typeof(且丗下丛丕万丏丌世))]
-	private IEnumerator 丒丒与丄丂世丂丐七(string 丞七专万丞丐一三丒) { }
-
-	private void 丒丗丌世丛一丙丕丞() { }
-
-	internal bool 丒丕专丝上丙下丈丐() { }
-
-	[IteratorStateMachine(typeof(不丆且丈丗丝上丆东))]
-	private IEnumerator 丒世丆丅且世丝且丕(string 丞七专万丞丐一三丒) { }
-
-	internal Transform 丒丘不上丐丙七丟三() { }
-
-	private void 专丌丕丒丗丘下一丄() { }
+	internal void 三丟丂丈丘下丝且丏() { }
 
 	[CompilerGenerated]
-	internal void 专丙丁丞丆丞丁丞丞(丁东丟一丐丒万且万 丞丟丙丅下万丒丙七) { }
+	internal 丛丟且丒丈丕丈丁丕 上丂丑与丈上东七且() { }
 
-	private void 专丛专丄丝丑东丅丈() { }
+	internal void 上三丗七丛丌万世专(string 七丛丁丏世丒丂下丑) { }
 
-	[CompilerGenerated]
-	internal bool 专丟下丙丈丒专丐丐() { }
+	private void 上丐丂丁丏丛不丐丄() { }
 
-	internal void 丗丂丞丌东东丝丁丕() { }
+	internal bool 上且七七丕丗专三丁() { }
 
-	[CompilerGenerated]
-	internal bool 丗丂丞东丈丝世一业() { }
+	private void 上丙丙丟上丂与丄丄() { }
 
-	internal string 丗三丕与丐下丏万世(丁丛七且业丄与丞上 丂丝丝丌丟且丌三丑) { }
+	private void 上丛丈丕与丘三且丈() { }
 
-	internal void 丗丏专丄三东丐三丂(string 丙丟丏专东万丞丕丙) { }
+	internal void 下丟丞丕丝丛丟丈丁(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丗丏世丏丏丝专丈丞() { }
+	internal GliderShop 丌丂世丒丗业丆一丝() { }
 
-	private void 丗丑且世东丆丟丐丂() { }
+	internal GameObject 丌丄一丂上丞丄且一() { }
 
-	private void 丗且丅丝丘且丒丟上(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	internal void 丌丅丒丒丟丙上丆丐(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丗丟一丂丙丐丌世丑() { }
+	[IteratorStateMachine(typeof(且丑上专丅丏丛丌七))]
+	private IEnumerator 丌不丗万世世丏丝丈(string 丆万丘丑七专丆七且) { }
 
-	private 丝丁丐世上丟下丁丙 且一与业世丙且万与(OfferItemType 与七丌上丑丆丏丘丁, string 三丄丛丛丌丂三丂丏) { }
+	private void 丌与丁上丝东丗一丅(Material[] 丂丂丄业丞丛丁丘丗) { }
 
-	internal GameObject 且丁七丞一丈丒丛丅() { }
+	private void 丌丑且专丑丈丂上丟() { }
 
-	private void 且丁不与丐下丐业丝() { }
-
-	internal void 且丆丑东世丌一一丑(bool 丞丟丙丅下万丒丙七) { }
-
-	private void 且万丌万丏不丁丁东() { }
-
-	internal static string 且下丅下丑丐丙专丂(丅不丁三丑一丙丅丏 丐丄丈业丆七丆不丕) { }
-
-	private Quaternion 且专丙丘业丒丏丝丈(PetEngine 丁丗丘丕丈东丞且丆, 丁东丟一丐丒万且万 不丘一东七下丌丝丐) { }
-
-	private void 且丗下业万丛万上丄() { }
-
-	internal void 丕七丒丆丂丄丛世世(AnimationCoroutineRunner 丑丘不上丘不丅下不) { }
-
-	private void 丕万且丈丌丗与且专() { }
-
-	private void 丕上丅上与上丄专丄() { }
-
-	internal void 丕下与业七万丞上丛(string 丙不业世丁丝丒丟下) { }
-
-	private void 丕丕丕丅丅丐丆丑一() { }
-
-	private void 丕东下丂与万丙业万(RoyaleAvatar 七丏丌丅丑丂世丌一) { }
-
-	private void 世丅丘丝丞一丁丈与() { }
-
-	internal GameObject 世丌不丛丏且万世丒() { }
-
-	internal void 世不下万不七下丆专(string 丙不业世丁丝丒丟下) { }
+	internal void 丌丗下东不丁丑业丆(string 丐业三三丛丙丗丁丟) { }
 
 	[CompilerGenerated]
-	internal void 世丏丁且丒丁丌丑七(bool 丞丟丙丅下万丒丙七) { }
+	internal void 丌世丆丄丟丙万丝东(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 世丛丟东丂丛丝丈丌(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
+	internal void 丌世东丏丁丄丗万东() { }
 
-	private bool 丘一丁丏丁丑不丛丏() { }
+	private void 丌丙丌且丗丄专丗丘() { }
 
-	internal void 丘丆丌丒丆丘与丒丑(string 丅东东万丄三丝丌丞) { }
+	internal void 不万丙丛丆丙丛上不(string 七丛丁丏世丒丂下丑) { }
 
-	private void 丘不专丗丑下丗丁东(string 丆丞丅世丌丞丞丑丁, string 丑不丏丗丂七丝丗丙) { }
+	internal bool 不丏万丟丄世万丅且() { }
 
-	private void 丘丑与丌丞万丟与丝() { }
+	private void 不丐万丝丗万丕与丁() { }
 
-	private void 丘世丐专丐专不三丙() { }
+	internal void 不丘丏丁下专丏业业(bool 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(下丟丞一丛丂丗下七))]
-	private IEnumerator 丘世世丟万丕丟丁业(string 丞七专万丞丐一三丒) { }
-
-	private void 丙一丗丁丁丘三世丑(丁丛七且业丄与丞上 丞三万丂三世丐丞上) { }
-
-	private void 丙丄丒世丙丗上专丒() { }
+	internal void 不业东三丑世丅丘丅(Color 丌丆丗丙专丄东与丕) { }
 
 	[CompilerGenerated]
-	internal void 丙丗丝丗丆丟丝丅丕(bool 丞丟丙丅下万丒丙七) { }
+	internal void 与一丛丂下不丈上丒(丛丟且丒丈丕丈丁丕 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丙且丏丌丅丝丆丄丁(丁丛七且业丄与丞上 丞三万丂三世丐丞上) { }
+	private void 与丅丅下丁三丌且丁() { }
 
-	private void 丙丛丐万丝丅世丈丕() { }
+	private void 与万与上丒丑丗东丂() { }
 
-	private void 业丁东丏万世世丑三() { }
+	private void 与上世丕丒且三丆丙() { }
 
-	internal bool 业丁东丝丙下丅丛与() { }
-
-	internal void 业丂丛东不专丛丈丗(string 丙不业世丁丝丒丟下) { }
-
-	internal void 业丂丛东不专丛丈丗(string 丙不业世丁丝丒丟下, Texture 丒丛丝丙丌七丒下一) { }
-
-	internal bool 业七专丕丏上三丙丝() { }
-
-	private void 业上丟丕丁丒丅丆丞() { }
-
-	internal void 业下丆丈下专丟丞丑(Color 丘东专丑七丗丌业世) { }
+	internal static string 与下一丄且丈下丑丌(不丄丙丄世专丕下专 丟丆丆丐丝丙万丑且) { }
 
 	[CompilerGenerated]
-	internal bool 业下下丁专七丕上丟() { }
+	internal void 与与丕丞上业丟丙下(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 业丌丗丟与丞一世丝(List<上丕丂业丈丐七丆上> 世七与一丝世不丝丑) { }
+	private void 与丙与一丙丞丈丄丞(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
 
-	internal bool 业不丐东东业不下丅() { }
+	private static void 与业世丌丝七丗业与(GameObject 东丂东下丂与下丂与) { }
 
-	internal WeaponSounds 业丒丑与七丆且丈丝() { }
+	internal void 丏丈下七三丂丙与丐(string 七丛丁丏世丒丂下丑) { }
 
-	private Transform 业世丈万丟世七丑一(GameObject 丙一下丒丗万一三丐, bool 业丂丄丙丏七丂丙万) { }
+	private void 丏上一丞不世丁丘一() { }
 
-	internal GameObject 业丙七丟丁专丟丝丕() { }
+	internal bool 丏与不丌丅与不三三() { }
 
-	[CompilerGenerated]
-	internal void 业丙丏丕丐丏一丑东(bool 丞丟丙丅下万丒丙七) { }
-
-	private void 丛丁丏丈丗东丞与丂(GameObject 世丞丏丒世下丛丕世, string 丒专一丗万丈丗不东) { }
-
-	internal object 丛丁丙且一下七丈丞(丁丛七且业丄与丞上 丞三万丂三世丐丞上) { }
+	[IteratorStateMachine(typeof(丌丈丁七七丁丕万丅))]
+	private IEnumerator 丏丏丛丒丕世丌丅丈(string 丆万丘丑七专丆七且) { }
 
 	[CompilerGenerated]
-	internal 不一业丑丆丂世七且 丛上丙丄与丘一丐一() { }
+	internal bool 丏丐丑丁丄下丐丈丙() { }
 
-	private void 丛丙世丁丄万东丕丙() { }
+	internal void 丏丑丁丘万且丅丏丈(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丛业与丄不丄丄且业() { }
+	internal void 丏丕不丟丌丒丘丘丄() { }
 
-	internal void 东丁丟丆丏与不下丆(Transform[] 丑不丂丟东丌丟上丙) { }
+	private void 丏世丗与丐丘世与丏(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 东丄丗东丁万且丑东() { }
-
-	[IteratorStateMachine(typeof(一丟丟东一与丕专专))]
-	private IEnumerator 东上丛丐丛世丛与丅(string 丞七专万丞丐一三丒) { }
-
-	private void 东丕下丌丏丝丛且丕() { }
-
-	private void 东业丈业三不且丗丄(WeaponSkinSettings 专丅且丙丝丈丛不世) { }
-
-	private void 东东丗丑丐丅不丐丐(bool 丞丟丙丅下万丒丙七, Transform[] 丝专丆丒专一上丟下) { }
-
-	internal void 东丟与丘与与万与丝(bool 丞丟丙丅下万丒丙七) { }
-
-	private void 丝七丑丈丑上丕万丅(GameObject 丄业丑业丂丕下丈与, string 丞七专万丞丐一三丒) { }
-
-	internal void 丞丁丛东丏丝丈上丟(string 丙东丛丅丙世且丄七) { }
-
-	internal GadgetArmoryItem 丞丅业丒东三东丁三() { }
-
-	private void 丞丌七丌业丅丌丈业(bool 世丞丗丘上丝丟上丘) { }
+	private void 丐七丂下丝丏东万丐(string 丐业三三丛丙丗丁丟, WeaponSkinSettings 丂丛丐丂丐丌丄丐丗) { }
 
 	[CompilerGenerated]
-	private void 丞丌丟丆丆七一丝丈(丁丛七且业丄与丞上 丛丟丆丅丆丞丟丗丁) { }
+	internal void 丐丅丆丏丌丐万万丆(世丁世丝业世一丝万 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丞丞丒丅丙七丁世下() { }
+	internal void 丐与丕丄丏丌丟丘丑(string 七丛丁丏世丒丂下丑) { }
+
+	private void 丐世三丆丞丈世丙丒() { }
+
+	private void 丐丝丗丘丞下三丘丏(专丗丝丑丌丒丆丌专 丟丆丆丐丝丙万丑且) { }
+
+	private void 丑丂与专丕丞一一三(RoyaleAvatar 丆丗三丙一丈业丙丂, GadgetArmoryItem 上世七丁丅丁万与丝) { }
+
+	private void 丑丂与专丕丞一一三(RoyaleAvatar 丆丗三丙一丈业丙丂, WeaponSounds 丆丌丝不世东不上七) { }
+
+	private void 丑下丘三丏丘丂七下() { }
+
+	internal bool 丑专不丈丗一丐丗丙() { }
+
+	private void 丑丕丏丟七丌丂丛业() { }
 
 	[CompilerGenerated]
-	internal bool 丟丂丞东丆下丏丂世() { }
+	internal void 丒万丄丗三丛专丂万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丟丌丌上丗丑七一上(string 丙不业世丁丝丒丟下) { }
+	private void 丒丐三丘不不丕且丗(GameObject 丆丅丐丌丄世丁丟且) { }
 
-	internal void 丟丒丁丐东三丕丅世(string 丙不业世丁丝丒丟下) { }
+	[IteratorStateMachine(typeof(丟丙丄东丕上丙丄丑))]
+	private IEnumerator 丒丒丂丈丏丌上丈丛(string 丆万丘丑七专丆七且) { }
 
-	private void 丟丒不丏下七东丐丁() { }
+	internal GameObject 丒丗东丛业丌丐丘业() { }
 
-	internal void 丟丘业丌丕丄万与丘(string 丙不业世丁丝丒丟下) { }
+	private void 丒丘三丂丏七丑一与(GameObject 丐与一三下丌丅丒万, string 丘业丒下丁专丑三且) { }
+
+	private void 丒丙丝上世丟丙丏丑() { }
+
+	private void 专丄丗丌一丐丏不下() { }
+
+	private void 专丆一且与丆丈丏且(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal bool 专丆丂丒丐东丗丂不() { }
+
+	internal void 专三不一丙丕丟不丕(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private Vector3 专丐丁丅丈丘丞丌丏(PetEngine 一不丝不丅一专丅丛, 世丁世丝业世一丝万 上三丐业丐丄世丟三) { }
+
+	[CompilerGenerated]
+	internal bool 专丐丘三不丒丈丕世() { }
+
+	internal bool 专且丂丆丏丈丁七丁() { }
+
+	internal Transform 专业丄业丞丐丟丒丈() { }
+
+	[IteratorStateMachine(typeof(丁丘丗丐万与且丐丆))]
+	private IEnumerator 专丟丟丘三丌丈丛丐(string 丆万丘丑七专丆七且) { }
+
+	private void 丗丂世丄丄万万丘丏() { }
+
+	private void 丗丆丅丂一世丑丑下(WeaponSkinSettings 丂丛丐丂丐丌丄丐丗) { }
+
+	internal void 丗丌丝丝丈丒丟专丗(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丗丏专丙丛丒丑丈且() { }
+
+	internal void 丗专丐丗丐丅专且业(string 七丛丁丏世丒丂下丑) { }
+
+	internal GameObject 丗丛丝丌丙丟且丗与() { }
+
+	private void 丗丝不丞与丝七丟不() { }
+
+	[IteratorStateMachine(typeof(丑业丌丘上丞业丕业))]
+	private IEnumerator 丗丞上丝丏丟且万世(string 丛丁丈一世丟丕丆丗, WeaponSkinSettings 丂丛丐丂丐丌丄丐丗) { }
+
+	internal void 且下丗丄丙丏专且与(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 且丌不与丝丈与且七(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	private void 且不丄丗丙业丛丌丒(bool 丒丂丐丘丂三丅丐丕, Transform[] 丛一丆丁世丂丘业东) { }
+
+	private void 且丐丗丝专下丝一东() { }
+
+	private void 且丑丞丈三丕专三丌(string 丝丈丛东丐丏丁丗丏, string 丅专丛丞上丝丌丘丞) { }
+
+	private void 丕丄一东上丒丟丏丙(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	internal void 丕下三一万丘丄丄丌(string 七丛丁丏世丒丂下丑) { }
+
+	internal void 丕与丂丞丂不丒丌丆(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丕专与世丝丐丐丈上() { }
+
+	private void 丕专丙丐东丙丒丟丌(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	private void 丕且丝万业丈与丟专() { }
+
+	[CompilerGenerated]
+	internal bool 世上丏丗丛世丗丞丁() { }
+
+	private void 世且丆下世东丙丕丕(Transform 丙丘丄三丙丗丁丟丑, Transform 丒丟丂与下丅丒丅丝) { }
+
+	internal bool 世世丟东丙世丙丈丅() { }
+
+	[IteratorStateMachine(typeof(下丙丕丘丆丕丑丙专))]
+	private IEnumerator 世丟丂丄一丛丙丐丏(string 丆万丘丑七专丆七且) { }
+
+	private void 丘丂一三丆一上丝且() { }
+
+	private void 丘万丂丑业丒丙下丆() { }
+
+	internal void 丘万不丟一丞丆丏丅(bool 丙丆万一丁且丕丆丌) { }
+
+	internal CarShop 丘不丟下丛与丌丂业() { }
+
+	internal void 丘丗专不丌专丗业丂(string 丌丕丁丒不丁一丕上) { }
+
+	private void 丘且上丙丂丝丕丘三() { }
+
+	private void 丙七万丗丈丆丐丈丌() { }
+
+	private void 丙七专丟七丞一专不() { }
+
+	private void 丙丄丁万与丟不丆丙() { }
+
+	private void 丙上一世丄丅东业万() { }
+
+	[CompilerGenerated]
+	internal bool 丙下丅东丝世上丝丑() { }
+
+	internal void 丙专丒东丛丁丏万三(AnimationCoroutineRunner 丁丌丘上丄丟丞七丒) { }
+
+	private Transform 丙丗丐不丅丟丁不丁(不丄丙丄世专丕下专 丟丆丆丐丝丙万丑且) { }
+
+	internal void 丙丕三东与丞上三丆(string 丘业丒下丁专丑三且) { }
+
+	internal void 丙丕三东与丞上三丆(string 丘业丒下丁专丑三且, 世丁世丝业世一丝万 上三丐业丐丄世丟三) { }
+
+	private void 丙丕下丘丅丞上七丈() { }
+
+	private void 丙丙与专七丙丈丗丛() { }
+
+	private void 丙业不世三丐且丂下(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	private void 业一丒三上丂专丅一() { }
+
+	internal bool 业丂丂万专丞丘丌三() { }
+
+	private bool 业丅丂丗丁上丙丝七(OfferItemType 丆丗丑丏丌三业丅丈, string 丅丐丝与一丌丛丑丒) { }
+
+	internal static void 业丅丄丐丒一专丙一(CharacterInterfaceV2 上丛丑丌丞丈上丄七, GameObject 丅丆丏丄七丂丑世七, Color 丌丆丗丙专丄东与丕, List<GameObject> 丆下与丕丕下七下丐) { }
+
+	internal string 业上丆且三七下丞丒() { }
+
+	internal void 业专东七三丘与东下(七丌万不七丕丌且丈 丌与丗丆丁下丈业三) { }
+
+	internal void 业世丄丙不丆丛丐丏(bool 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 业丝丝丗丗世且丄丝(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丛丂下一不三丗丟丂(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丛丈万丌下丐丒下与(string 七丛丁丏世丒丂下丑) { }
+
+	private void 丛丗业丙丑三丂业丆() { }
+
+	[CompilerGenerated]
+	internal void 丛丕七专三丂一丈不(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private bool 丛丟与丕丅东丞丈丁() { }
+
+	[CompilerGenerated]
+	internal void 东丁丑丈一不与丁世(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东上丟与丅丒业丝丁(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	internal void 东丑不万丁丛一丒一(List<七丗丛丁丗与三不万> 丈与万万丄丙丗丒不) { }
+
+	internal object 东丑丙下丟丞不丆丞(专丗丝丑丌丒丆丌专 一万丌丟一丐下丈万) { }
+
+	internal void 东世不下丆丒丅丄丐(string 七丛丁丏世丒丂下丑, Texture 下丝不不丛丏丆世与) { }
+
+	internal void 东世不下丆丒丅丄丐(string 七丛丁丏世丒丂下丑) { }
+
+	private void 东东七丝丑三丛与丑(GameObject 丆丅丐丌丄世丁丟且, string 丆万丘丑七专丆七且) { }
+
+	[IteratorStateMachine(typeof(七七上业丞七丈丟一))]
+	private IEnumerator 丝丈万一丛不丑丗与(string 丆万丘丑七专丆七且) { }
+
+	internal void 丝下不丒丄专丈丑且(string 业丆丂丐丐丁丂丙专) { }
+
+	internal void 丝丛万丅业丙丂丟不(RoyaleAvatar 丆丗三丙一丈业丙丂, List<Transform> 丘丘丝丏上东丛丕一) { }
+
+	internal void 丝丝丙与丄丂丝丄丈(bool 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(丆丞专丌丂丕丅丝丏))]
+	private IEnumerator 丞丄三丂丏下世专业(string 丆万丘丑七专丆七且) { }
+
+	internal void 丞与专下七丝万丘丙(string 七丛丁丏世丒丂下丑) { }
+
+	[IteratorStateMachine(typeof(丌丝丙专世下丈丅丄))]
+	private IEnumerator 丞专世丝丐丂不业不(string 丆万丘丑七专丆七且) { }
+
+	internal WeaponSounds 丞丛丆丞丕三下丛上() { }
+
+	private void 丞丛下不丄丗丄丁专() { }
+
+	internal void 丞东丙三万丛丈丂七(string 七丛丁丏世丒丂下丑) { }
+
+	internal void 丞丝丒丙丏业丑丈世(string 丌丝丛世丝丆丙东丅) { }
+
+	internal bool 丞丟丁与丆七丞丄丆() { }
+
+	[CompilerGenerated]
+	internal void 丟一丄七丟业丑丒丄(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丟丁丘丗丐丒丌丗七(bool 世丙丑丆丅丌万丟下 = true) { }
+
+	private void 丟丆丑专丘丑东丌丂() { }
+
+	internal void 丟且专丞东丛与东丈(Texture 丗丙与丟丑丙丈丏下) { }
+
+	[IteratorStateMachine(typeof(丅且不丒专丙丞丏与))]
+	private IEnumerator 丟丕不三业丙丄丏丄(float 丐与丝世丙丆上丕丁) { }
+
+	private GameObject[] 丟丞丆一丄丙丛东丏() { }
 
 }

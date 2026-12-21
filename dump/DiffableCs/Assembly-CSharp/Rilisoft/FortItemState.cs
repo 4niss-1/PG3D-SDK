@@ -5,7 +5,7 @@ public class FortItemState
 	[SerializeField]
 	public bool Crafted; //Field offset: 0x10
 	[SerializeField]
-	public 丏一七丁丞丈丈丞业 CraftSlot; //Field offset: 0x14
+	public 丒丛丒丈丈丕丟丑业 CraftSlot; //Field offset: 0x14
 	[SerializeField]
 	public int CraftStarted; //Field offset: 0x18
 	[SerializeField]

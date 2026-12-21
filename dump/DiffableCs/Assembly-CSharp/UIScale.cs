@@ -4,8 +4,8 @@
 public class UIScale : MonoBehaviour
 {
 	public UIWidget target; //Field offset: 0x20
-	private Vector2 一丒丛丛万与东且丒; //Field offset: 0x28
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x30
+	private Vector2 丏丁下丞万丒丑万丞; //Field offset: 0x28
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x30
 
 	public UIScale() { }
 

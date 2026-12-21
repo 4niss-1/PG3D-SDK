@@ -13,14 +13,14 @@ public class UIControlLayoutStyleSwitcher : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 一七丞丈丕且世东丐(object sender, EventArgs args) { }
+		internal void 丐丙三丒世业且上与(object sender, EventArgs args) { }
 
 	}
 
 	internal class MapHolderSettings
 	{
 		[SerializeField]
-		private 丄上丂丛东不且丙七 typeLayout; //Field offset: 0x10
+		private 不丙丕下不丙七丏丛 typeLayout; //Field offset: 0x10
 		[SerializeField]
 		private Texture texture; //Field offset: 0x18
 
@@ -29,7 +29,7 @@ public class UIControlLayoutStyleSwitcher : MonoBehaviour
 			internal get { } //Length: 5
 		}
 
-		internal 丄上丂丛东不且丙七 TypeLayout
+		internal 不丙丕下不丙七丏丛 TypeLayout
 		{
 			internal get { } //Length: 4
 		}
@@ -38,23 +38,23 @@ public class UIControlLayoutStyleSwitcher : MonoBehaviour
 
 		internal Texture get_Texture() { }
 
-		internal 丄上丂丛东不且丙七 get_TypeLayout() { }
+		internal 不丙丕下不丙七丏丛 get_TypeLayout() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丌七与下丛丘丘丌
+	private sealed class 上且丞丁万专丛丝上
 	{
-		public 丄上丂丛东不且丙七 type; //Field offset: 0x10
+		public 不丙丕下不丙七丏丛 type; //Field offset: 0x10
 
-		public 专丌七与下丛丘丘丌() { }
+		public 上且丞丁万专丛丝上() { }
 
-		internal bool 不丛丐丒丑丕丁丙丄(MapHolderSettings x) { }
+		internal bool 丞丟三东三丁丐丗上(MapHolderSettings x) { }
 
 	}
 
 	[SerializeField]
-	private 丗世丙丞一业丝丟丛 layoutStyle; //Field offset: 0x20
+	private 丁丝业下丄丙丈丝丟 layoutStyle; //Field offset: 0x20
 	public UIToggle topCheckbox; //Field offset: 0x28
 	public SettingsToggleButtons aimingCheckbox; //Field offset: 0x30
 	public SettingsToggleButtons autoShootingCheckbox; //Field offset: 0x38
@@ -65,52 +65,52 @@ public class UIControlLayoutStyleSwitcher : MonoBehaviour
 	public UIToggle sniperModeButton; //Field offset: 0x58
 	public UIToggle onModeButton; //Field offset: 0x60
 	public UIToggle offSniperModeButton; //Field offset: 0x68
-	private UIToggle 丅专业丛上上丆下丞; //Field offset: 0x70
-	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x78
+	private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x70
+	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x78
 
-	private bool 丈专丈且丁东丏丑丆
-	{
-		private get { } //Length: 29
-	}
-
-	public 上上三丟丑丏专丈丕 丗丐丙与业七三丝与
+	public 丌且丛丒丌丟丄丑不 丕一丘世丞一下万不
 	{
 		 get { } //Length: 274
+	}
+
+	private bool 丟三丅丐丆丐丝丗丘
+	{
+		private get { } //Length: 29
 	}
 
 	public UIControlLayoutStyleSwitcher() { }
 
 	private void Awake() { }
 
-	public 上上三丟丑丏专丈丕 get_SelectedSecondFireMode() { }
+	public 丌且丛丒丌丟丄丑不 get_SelectedSecondFireMode() { }
 
 	private void OnDestroy() { }
 
 	private void Start() { }
 
-	private void 丂一三丙丅上东专丕() { }
+	[CompilerGenerated]
+	private void 七七丑丌丘丐丘丒七(object 丈丌与东不丁丌丏东, EventArgs 丗丐一丕丏丌丕且丐) { }
 
 	[CompilerGenerated]
-	private void 丂丒丟丘丐丝世丑丙(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丐丂丑丁且上一三丟) { }
+	private void 七不丟万丝上世丙东(object 丈丌与东不丁丌丏东, EventArgs 丗丐一丕丏丌丕且丐) { }
 
-	private void 丄东世丞丐丛世丄下() { }
-
-	private void 丆丆丝七业丈丑丁丌(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕) { }
+	private void 三丒丘丏丒丏丑世上(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }
 
 	[CompilerGenerated]
-	private void 丈一丙丝专且万且世(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
+	private void 不丁且丆丈丏三丐东(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丗丐一丕丏丌丕且丐) { }
 
 	[CompilerGenerated]
-	private void 丈丝丏丒丅与丟丕下(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
+	private void 与丅世丘三丆三万丏(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丗丐一丕丏丌丕且丐) { }
 
-	internal void 丏丆丒丘三丑丙不丑(bool 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	private void 丏丙且丘丕丏丆专丆(object 丑丝东不且丂七且丞, EventArgs 丐丂丑丁且上一三丟) { }
-
-	private bool 丒丛丐上丄一世丒丄() { }
+	private void 丗东丞不丈与下丈三() { }
 
 	[CompilerGenerated]
-	private void 丛丂七业与丈丟丛上(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丐丂丑丁且上一三丟) { }
+	private void 且与不世七丛丒丁丐(object 丈丌与东不丁丌丏东, EventArgs 丗丐一丕丏丌丕且丐) { }
+
+	private bool 世丞丒丝东上丘且七() { }
+
+	private void 丘世丛一丌丞丛丏不() { }
+
+	internal void 丘丘丑丐丗丏丆丁丗(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

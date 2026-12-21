@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal class LobbyCraftConnectionErrorBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丁丁丛丄专丒丌与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丟不下一七丙丑与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class LobbyCraftConnectionErrorBanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗丁丁丛丄专丒丌与(int <>1__state) { }
+		public 万丟不下一七丙丑与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,13 +45,13 @@ internal class LobbyCraftConnectionErrorBanner : MonoBehaviour
 
 	public LobbyCraftConnectionErrorBanner() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丗丁丁丛丄专丒丌与))]
-	private IEnumerator 专下丄丈丅七与丁七() { }
+	[IteratorStateMachine(typeof(万丟不下一七丙丑与))]
+	private IEnumerator 丛丕丆七与世丏丑丒() { }
 
 }

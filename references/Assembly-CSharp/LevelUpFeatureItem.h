@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"LevelUpFeatureItem"sv, "field"sv, "descriptionLabel"sv, "public UILabel descriptionLabel; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"LevelUpFeatureItem"sv, "field"sv, "descriptionTierLabel"sv, "public UILabel descriptionTierLabel; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"LevelUpFeatureItem"sv, "method"sv, "LevelUpFeatureItem"sv, "public LevelUpFeatureItem() { }"sv, ""sv, 10, -1},
-    {"LevelUpFeatureItem"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(丕丕专且丕与丕丏三 丏丄不与丘丗丅丄丄, bool 丑万专丟专东不业丈) { }"sv, ""sv, 12, -1},
+    {"LevelUpFeatureItem"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(专丒丆下丗三与丕丛 专七且上三业东丂丁, bool 丑且丑丛丗丐丛丘丂) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -3,9 +3,9 @@ namespace PGCompany.Profile.ProfileNew;
 public class PlayerProfileCustomizationButtonController : SelectableButtonController
 {
 	[CompilerGenerated]
-	private Action<OfferItemType> 丂丆丗丗丈丂丘上东; //Field offset: 0x68
+	private Action<OfferItemType> 丛丝丁丝丒丄丁丕世; //Field offset: 0x68
 
-	internal event Action<OfferItemType> 丂丆丗丗丈丂丘上东
+	internal event Action<OfferItemType> 丛丝丁丝丒丄丁丕世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -15,12 +15,12 @@ public class PlayerProfileCustomizationButtonController : SelectableButtonContro
 
 	public PlayerProfileCustomizationButtonController() { }
 
-	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
+	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
 
 	[CompilerGenerated]
-	internal void 下东三丁丏丗丂丑下(Action<OfferItemType> 丞丟丙丅下万丒丙七) { }
+	internal void 丛业丄且万丙业与下(Action<OfferItemType> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 不丛东丏业丕丌丁上(Action<OfferItemType> 丞丟丙丅下万丒丙七) { }
+	internal void 丝万丏三下丐世丑专(Action<OfferItemType> 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,17 +3,12 @@ namespace Rilisoft;
 public abstract class FortItemEffectHandler : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private string _fortItemId; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丐与丘世一一不丁丕 <丒丑丐丄丄丁丒万丅>k__BackingField; //Field offset: 0x28
+	private 上丙丄丙丌丂世丌三 <业万与丙且七丅丁上>k__BackingField; //Field offset: 0x28
 
-	protected string 丂业丂丁丑丟业丂七
-	{
-		 get { } //Length: 94
-	}
-
-	protected private 丐与丘世一一不丁丕 丐与丘世一一不丁丕
+	protected private 上丙丄丙丌丂世丌三 上丙丄丙丌丂世丌三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -21,11 +16,16 @@ public abstract class FortItemEffectHandler : MonoBehaviour
 		private set { } //Length: 13
 	}
 
+	protected string 丞三丙丌丅上世上丞
+	{
+		 get { } //Length: 94
+	}
+
 	protected FortItemEffectHandler() { }
 
 	protected override void Awake() { }
 
-	public void Initialize(丐与丘世一一不丁丕 一东丕与丐丛丆世丝) { }
+	public void Initialize(上丙丄丙丌丂世丌三 丝七丒丌丟丞七丕专) { }
 
 	protected override void OnDisable() { }
 
@@ -36,15 +36,15 @@ public abstract class FortItemEffectHandler : MonoBehaviour
 	protected override void Start() { }
 
 	[CompilerGenerated]
-	protected 丐与丘世一一不丁丕 丅丙丒丁丟与丟丐丞() { }
-
-	protected void 且丄东世丅且万丁丐(string 下丝丑专东丞丏丐丂) { }
-
-	protected override void 世丅专与且万丌丗七() { }
-
-	protected string 丛丑不丕丏丆丐丙丛() { }
+	protected 上丙丄丙丌丂世丌三 丆下万丕丝丅万上七() { }
 
 	[CompilerGenerated]
-	private void 丝世东丙丗丘东一丐(丐与丘世一一不丁丕 丞丟丙丅下万丒丙七) { }
+	private void 上与丅丐丒丆且专丐(上丙丄丙丌丂世丌三 丒丂丐丘丂三丅丐丕) { }
+
+	protected void 丑丛丐万丂丄丒丅七(string 万世丟丐丙不不丁世) { }
+
+	protected override void 丘丅业丅不丑丟丗丟() { }
+
+	protected string 丛丄业丞丑丗丈丌与() { }
 
 }

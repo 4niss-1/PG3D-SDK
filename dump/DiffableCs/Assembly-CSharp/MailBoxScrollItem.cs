@@ -3,9 +3,9 @@
 [DisallowMultipleComponent]
 public class MailBoxScrollItem : MonoBehaviour
 {
-	private NewsLobbyController 丅专丒专丒丅丘三且; //Field offset: 0x20
-	private MailBoxMessagesController 世且丁丟丌丛丏丛丟; //Field offset: 0x28
-	private UIToggle 丅专业丛上上丆下丞; //Field offset: 0x30
+	private NewsLobbyController 七丄丕上丝世丌丛丛; //Field offset: 0x20
+	private MailBoxMessagesController 业丙丘专万丞专丕丟; //Field offset: 0x28
+	private UIToggle 且丂丘万下丂丙不丌; //Field offset: 0x30
 	[SerializeField]
 	private GameObject indicatorTextureRewardGems; //Field offset: 0x38
 	[SerializeField]
@@ -28,11 +28,11 @@ public class MailBoxScrollItem : MonoBehaviour
 	private UITexture previewPic; //Field offset: 0x80
 	[SerializeField]
 	private UIToggle currentToogle; //Field offset: 0x88
-	internal 丕丏丟世丝东三七丝 丐万丌七丙丗丕丏丌; //Field offset: 0x90
-	internal long 一上丙丝丕丟下丅丁; //Field offset: 0x98
-	internal int 丑丌万丞丁三丆一一; //Field offset: 0xA0
+	internal 丂丐专丟丟世丈丝东 且丟丝丟丒东业业丛; //Field offset: 0x90
+	internal long 丞丄业业丒丘上丂业; //Field offset: 0x98
+	internal int 七丒丛万东与丒下丏; //Field offset: 0xA0
 
-	internal UIToggle 专上专丂东丅丘丛丅
+	internal UIToggle 一丝万东且丂业丝丑
 	{
 		internal get { } //Length: 268
 	}
@@ -43,20 +43,20 @@ public class MailBoxScrollItem : MonoBehaviour
 
 	public void OnNewsItemClick() { }
 
-	private string 一业丞不世业丛丂不(long 丑专丟上世一万世丁, string 丄与万丒丈万东丂丑) { }
+	internal void 丅丁丑专丒丟丈丝世() { }
 
-	private void 万与东丂丌上丘丌东(业丅不丗业下一丑丞 上丂丞上丆与丒丟与) { }
+	internal void 不丝丘业万丈丗丘与() { }
 
-	internal void 上上与丛专丏丒丆业(NewsLobbyController 丙不与三丛丒东丌下, MailBoxMessagesController 与丏丟丁且丁丒世世) { }
+	internal UIToggle 丒丐丐三万不丌万丟() { }
 
-	internal void 下丝丘丂丁上丆丟丛() { }
+	internal void 丒丙丝上世丟丙丏丑(NewsLobbyController 丁丁丟七丄丕七丐七, MailBoxMessagesController 丂东且且丈丁业万世) { }
 
-	internal void 丒丁万丄与丕一专丆(七万七丛丛丕丗丝万 丂下七不丌丘东丘丙) { }
+	internal void 丒丝专下专丐丛丛专(丏与世业丛万丄丝丗 丏丂丈丞丏丂丝丅丙) { }
 
-	internal void 丒丁万丄与丕一专丆(业丅不丗业下一丑丞 上丂丞上丆与丒丟与) { }
+	internal void 丒丝专下专丐丛丛专(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
 
-	internal UIToggle 丛丟专七万三丒丌丗() { }
+	private string 丛丛丑丂丞丌丈东三(long 丙丅下与丅丏丐与丒, string 丛万下丝丗丑且丗东) { }
 
-	internal void 东东与七丌上丘不丐() { }
+	private void 丟丐丙丟丐丟与丙万(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
 
 }

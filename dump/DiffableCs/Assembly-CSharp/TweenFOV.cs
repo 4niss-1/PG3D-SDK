@@ -6,29 +6,29 @@ public class TweenFOV : UITweener
 {
 	public float from; //Field offset: 0x80
 	public float to; //Field offset: 0x84
-	private Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x88
+	private Camera 丅业丂不丄丌丐丞三; //Field offset: 0x88
 
 	[Obsolete("Use 'value' instead")]
-	public float 三三丈七丄上丛丐下
+	public float 丐丕专丘世万丟丐世
 	{
 		 get { } //Length: 35
 		 set { } //Length: 52
 	}
 
-	public Camera 专丏世丁丛东丄丒丕
+	public float 丒丂丐丘丂三丅丐丕
+	{
+		 get { } //Length: 35
+		 set { } //Length: 52
+	}
+
+	public Camera 丘且丂万上丞丂丕丟
 	{
 		 get { } //Length: 153
 	}
 
-	public float 丞丟丙丅下万丒丙七
-	{
-		 get { } //Length: 35
-		 set { } //Length: 52
-	}
-
 	public TweenFOV() { }
 
-	public static TweenFOV Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, float 丌丆丆丘丞丁一丘且) { }
+	public static TweenFOV Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, float 丟丛上丗三丒丗丘丁) { }
 
 	public Camera get_cachedCamera() { }
 
@@ -36,9 +36,9 @@ public class TweenFOV : UITweener
 
 	public float get_value() { }
 
-	public void set_fov(float 丞丟丙丅下万丒丙七) { }
+	public void set_fov(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_value(float 丞丟丙丅下万丒丙七) { }
+	public void set_value(float 丒丂丐丘丂三丅丐丕) { }
 
 	[ContextMenu("Set 'To' to current value")]
 	public virtual void SetEndToCurrentValue() { }
@@ -46,10 +46,10 @@ public class TweenFOV : UITweener
 	[ContextMenu("Set 'From' to current value")]
 	public virtual void SetStartToCurrentValue() { }
 
-	private void 丑万丒不不东三上丐() { }
+	private void 万业丛丂丌专三丏丈() { }
 
-	private void 丕丛七丄丄丂万丞不() { }
+	private void 三丒万丂下万不下三() { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
 }

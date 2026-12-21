@@ -3,7 +3,7 @@
 public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 {
 	[CompilerGenerated]
-	private sealed class 丘丞丝上丏丟业世丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘万丙丗上丝上丕一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -31,7 +31,7 @@ public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 		}
 
 		[DebuggerHidden]
-		public 丘丞丝上丏丟业世丑(int <>1__state) { }
+		public 丘万丙丗上丝上丕一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,7 +60,7 @@ public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 	[SerializeField]
 	private UILabel _oldGemsCountLabel; //Field offset: 0x80
 
-	public virtual bool 丄丑三丄丌丐丝丌且
+	public virtual bool 业丗上丏丏丑丒丑丄
 	{
 		 get { } //Length: 67
 	}
@@ -71,9 +71,9 @@ public class NewGameBalancePageCurrencyCalculation : NewGameBalancePage
 
 	protected virtual void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丘丞丝上丏丟业世丑))]
-	private IEnumerator 丈下丁丗七丑丏七世() { }
+	[IteratorStateMachine(typeof(丘万丙丗上丝上丕一))]
+	private IEnumerator 丄丂世且丈一不丄丏() { }
 
-	private void 与丒丟丈丆与丞丛丛(int 丝丝丞丙三丝三丛丄, int 丂业三丏丆丁丏一丂, int 丘不丅与丌丝丏下且, int 丕丈下丐且且丅丂丁) { }
+	private void 丘丁丕丌丌丞且丞丁(int 丆三丁东丛世丐丕丙, int 不不丝丙七丑与丈丝, int 不丐丛丒丌且丁下与, int 业上丟丌丗丐丄丈一) { }
 
 }

@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class TierBundleLobbyBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业上与丅丅丆丌丅丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈不下三丆下下世且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ internal sealed class TierBundleLobbyBanner : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业上与丅丅丆丌丅丆(int <>1__state) { }
+		public 丈不下三丆下下世且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,9 +51,9 @@ internal sealed class TierBundleLobbyBanner : PGBehaviour
 	private UIWidget _oneItemContainer; //Field offset: 0x58
 	[SerializeField]
 	private UIWidget _twoItemsContainer; //Field offset: 0x60
-	private 丁丕丂专丒一世丅七 丘丁丁与丟丟丞下三; //Field offset: 0x68
-	private string 七且丑丘万不丗与东; //Field offset: 0x70
-	private Coroutine 丝丕世丗丘下丙业世; //Field offset: 0x78
+	private 与丄丂丆三丌上丐与 丂且丂丛丁丟丝丒丂; //Field offset: 0x68
+	private string 业万七丕丄万丏丕丁; //Field offset: 0x70
+	private Coroutine 且专丘丌上丂丆丕丏; //Field offset: 0x78
 
 	public TierBundleLobbyBanner() { }
 
@@ -63,9 +63,9 @@ internal sealed class TierBundleLobbyBanner : PGBehaviour
 
 	public void U_ShowBanner() { }
 
-	internal bool 七专上七东一下丗丐(BonusData 上丗丝万七丅丏万且) { }
+	[IteratorStateMachine(typeof(丈不下三丆下下世且))]
+	private IEnumerator 万丌丐丕丟丟丏丞世() { }
 
-	[IteratorStateMachine(typeof(业上与丅丅丆丌丅丆))]
-	private IEnumerator 专丈与丗丅三丄丈丘() { }
+	internal bool 丏下丟业世丞丒丆丄(BonusData 业丑丞世丝丟丞丂丕) { }
 
 }

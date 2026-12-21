@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlayerDamagesIndicationInHealthBarElement.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PlayerDamagesIndicationInHealthBarElement"sv, "internal sealed class PlayerDamagesIndicationInHealthBarElement : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "丅丌丁丞丕且东三丘"sv, "private const string 丅丌丁丞丕且东三丘; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "丁丒丁丄丘一东丘丙"sv, "private const string 丁丒丁丄丘一东丘丙; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "丏丈丆丘丁丒不丕万"sv, "private PlayerDamagesIndicationInHealthBar 丏丈丆丘丁丒不丕万; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "丅世丆三丅一丁专丞"sv, "private Animation 丅世丆三丅一丁专丞; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "且丕与且丄丂万丕世"sv, "private const string 且丕与且丄丂万丕世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "业丁丟丞丙与丌丆业"sv, "private const string 业丁丟丞丙与丌丆业; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "丒上丁且与丆三丞丙"sv, "private PlayerDamagesIndicationInHealthBar 丒上丁且与丆三丞丙; //Field offset: 0x20"sv, ""sv, 7, 32},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "field"sv, "业丐丘丕丞丏丐丝专"sv, "private Animation 业丐丘丕丞丏丐丝专; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "PlayerDamagesIndicationInHealthBarElement"sv, "public PlayerDamagesIndicationInHealthBarElement() { }"sv, ""sv, 10, -1},
     {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "上丙东丕与丞下丒丏"sv, "internal void 上丙东丕与丞下丒丏(bool 丆与东丟专丛与丂丅 = false) { }"sv, ""sv, 14, -1},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "下丝丐专丏丅上丒七"sv, "internal void 下丝丐专丏丅上丒七() { }"sv, ""sv, 16, -1},
-    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "且专丗丑丁丅丏东丞"sv, "internal void 且专丗丑丁丅丏东丞(PlayerDamagesIndicationInHealthBar 丘丘丂世丄万丛丏世) { }"sv, ""sv, 18, -1},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "丄丐业七专业丑丐丟"sv, "internal void 丄丐业七专业丑丐丟(PlayerDamagesIndicationInHealthBar 丕丌七丞下丙丞丅丐) { }"sv, ""sv, 14, -1},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "丌七丁丆万下丆丒丘"sv, "internal void 丌七丁丆万下丆丒丘() { }"sv, ""sv, 16, -1},
+    {"PlayerDamagesIndicationInHealthBarElement"sv, "method"sv, "且与丞丒丄东丒丘业"sv, "internal void 且与丞丒丄东丒丘业(bool 丂丟不丁丟丅丂与丂 = false) { }"sv, ""sv, 18, -1},
 }};
 }

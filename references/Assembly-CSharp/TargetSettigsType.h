@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TargetSettigsType.cs"sv;
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "struct"sv, "TargetSettigsType"sv, "public struct TargetSettigsType"sv, ""sv, 3, -1},
-    {"TargetSettigsType"sv, "field"sv, "mobtargetType"sv, "public 丝丐不丈下丂且专丑 mobtargetType; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TargetSettigsType"sv, "field"sv, "targets"sv, "public List<万丙丑丞不丞与丗丝> targets; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"TargetSettigsType"sv, "field"sv, "mobtargetType"sv, "public 丄丂下丈丒丟丟丒且 mobtargetType; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TargetSettigsType"sv, "field"sv, "targets"sv, "public List<专丌一丅业上丘七七> targets; //Field offset: 0x8"sv, ""sv, 6, 8},
 }};
 }

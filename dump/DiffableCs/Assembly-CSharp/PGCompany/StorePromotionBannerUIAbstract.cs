@@ -3,11 +3,11 @@ namespace PGCompany;
 internal abstract class StorePromotionBannerUIAbstract : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<StorePromotionBannerUIAbstract> 丞七丆丂下丁丟下丂; //Field offset: 0x50
+	private Action<StorePromotionBannerUIAbstract> 下七丕业东丁丆丕专; //Field offset: 0x50
 	[CompilerGenerated]
-	private 丁万丟丒丒丕一丂丝 <丗东丘三下东东万丐>k__BackingField; //Field offset: 0x58
+	private 丗丕一万三丘丏丄丕 <丈丞专下丆丁且丘万>k__BackingField; //Field offset: 0x58
 
-	internal event Action<StorePromotionBannerUIAbstract> 丞七丆丂下丁丟下丂
+	internal event Action<StorePromotionBannerUIAbstract> 下七丕业东丁丆丕专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -15,7 +15,7 @@ internal abstract class StorePromotionBannerUIAbstract : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
+	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -36,25 +36,25 @@ internal abstract class StorePromotionBannerUIAbstract : PGBehaviour
 	public void U_Refuse() { }
 
 	[CompilerGenerated]
-	internal void 丂一丄业丁丆世丄丟(Action<StorePromotionBannerUIAbstract> 丞丟丙丅下万丒丙七) { }
-
-	protected override void 七丆丕丈丈丈丒丑丝() { }
-
-	internal void 丅三丏丂且丘丒丁丘() { }
+	internal 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }
 
 	[CompilerGenerated]
-	internal 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
+	private void 丄且丙丞丘丁丟不丝(丗丕一万三丘丏丄丕 丒丂丐丘丂三丅丐丕) { }
 
-	protected abstract void 丒丁万丄与丕一专丆() { }
-
-	[CompilerGenerated]
-	private void 丕丐丏上东丒且丌丄(丁万丟丒丒丕一丂丝 丞丟丙丅下万丒丙七) { }
-
-	internal void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	protected override void 丌丂丞与丁且丒且不() { }
 
 	[CompilerGenerated]
-	internal void 业丙丆丌丟丏丘丈丕(Action<StorePromotionBannerUIAbstract> 丞丟丙丅下万丒丙七) { }
+	internal void 不业三丐丙一丏三万(Action<StorePromotionBannerUIAbstract> 丒丂丐丘丂三丅丐丕) { }
 
-	protected override void 丝丙上丒丛下上专丙() { }
+	protected abstract void 丒丝专下专丐丛丛专() { }
+
+	protected override void 丕三丕丏丐丌业丞不() { }
+
+	internal void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+
+	[CompilerGenerated]
+	internal void 丘业丒专万丛丟丆丒(Action<StorePromotionBannerUIAbstract> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 业与丙万丝上东世丌() { }
 
 }

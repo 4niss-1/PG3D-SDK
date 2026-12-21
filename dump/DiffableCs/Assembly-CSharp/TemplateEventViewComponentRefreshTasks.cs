@@ -19,10 +19,10 @@ internal sealed class TemplateEventViewComponentRefreshTasks : TemplateEventView
 
 	public void U_RefreshTasks() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丆丈丛丛且丂丙一上(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏) { }
 
-	private void 世丙丂丒丌世丌丝丙(三下丒丞丗丛丒下丘 上业三三专丝世业世) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 丛世丈丏丘丅丞丕丆(丐丂丅丝东丙丘丒万 丕世上丌丆丌丑丆且) { }
+	private void 丕东丆与专丞三丞下(且不丒丕与丙上丆丙 丅丆丏丄七丂丑世七) { }
 
 }

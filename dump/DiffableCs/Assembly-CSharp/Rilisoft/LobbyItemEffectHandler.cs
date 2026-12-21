@@ -3,12 +3,12 @@ namespace Rilisoft;
 public abstract class LobbyItemEffectHandler : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private string _lobbyItemId; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丁下丝丕丞丈不丘与 <丁三专东丑世丏下不>k__BackingField; //Field offset: 0x28
+	private 丈丌丗丟万丄丐丛丗 <七丆丌丈丁专丄丈东>k__BackingField; //Field offset: 0x28
 
-	protected private 丁下丝丕丞丈不丘与 丁下丝丕丞丈不丘与
+	protected private 丈丌丗丟万丄丐丛丗 丈丌丗丟万丄丐丛丗
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -16,7 +16,7 @@ public abstract class LobbyItemEffectHandler : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	protected string 丂业丂丁丑丟业丂七
+	protected string 丞三丙丌丅上世上丞
 	{
 		 get { } //Length: 94
 	}
@@ -25,7 +25,7 @@ public abstract class LobbyItemEffectHandler : MonoBehaviour
 
 	protected override void Awake() { }
 
-	public void Initialize(丁下丝丕丞丈不丘与 七丆丏东三三丒丛一) { }
+	public void Initialize(丈丌丗丟万丄丐丛丗 丑丅丄丟丛东丐丅丐) { }
 
 	protected override void OnDisable() { }
 
@@ -36,15 +36,15 @@ public abstract class LobbyItemEffectHandler : MonoBehaviour
 	protected override void Start() { }
 
 	[CompilerGenerated]
-	protected 丁下丝丕丞丈不丘与 丁且一七丂万丑丈丐() { }
+	protected 丈丌丗丟万丄丐丛丗 七丞丁丐丅三与丆丟() { }
 
-	protected void 且丄东世丅且万丁丐(string 下丝丑专东丞丏丐丂) { }
-
-	protected override void 世丅专与且万丌丗七() { }
-
-	protected string 丛丑不丕丏丆丐丙丛() { }
+	protected void 丑丛丐万丂丄丒丅七(string 万世丟丐丙不不丁世) { }
 
 	[CompilerGenerated]
-	private void 丞丒丟万丂丅丏丙万(丁下丝丕丞丈不丘与 丞丟丙丅下万丒丙七) { }
+	private void 丗一上丝丝三丄丄丒(丈丌丗丟万丄丐丛丗 丒丂丐丘丂三丅丐丕) { }
+
+	protected override void 丘丅业丅不丑丟丗丟() { }
+
+	protected string 丛丄业丞丑丗丈丌与() { }
 
 }

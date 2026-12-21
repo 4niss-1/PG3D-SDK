@@ -16,7 +16,45 @@ internal class RewardParticlesSource : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丈丕丙专丐丄丛世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七三丅丟且不丕丒下 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public RewardParticlesSource <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 七三丅丟且不丕丒下(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丝三下丞丞专丏丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +75,7 @@ internal class RewardParticlesSource : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丈丕丙专丐丄丛世(int <>1__state) { }
+		public 丟丝三下丞丞专丏丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,59 +94,21 @@ internal class RewardParticlesSource : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丕业丗丗丈丘丕下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public RewardParticlesSource <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 且丕业丗丗丈丘丕下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static Action<RewardParticlesSource> 丗丂且丟丈丘丆下不; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<RewardParticlesSource> 丆丌丑丅丁七丄丐东; //Field offset: 0x0
+	private static Action<RewardParticlesSource> 不丛丁丏世与不七下; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action<RewardParticlesSource> 三世七与下丟世且丝; //Field offset: 0x8
+	private static Action<RewardParticlesSource> 不与丁丛丌丁丟专丗; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<RewardParticlesSource> 丝丆世丗下丄万丕丞; //Field offset: 0x10
+	private static Action<RewardParticlesSource> 丙丂世业世丛丆丐丁; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<RewardParticlesSource> 丆三丞与丆丙丌丈且; //Field offset: 0x18
-	[CompilerGenerated]
-	private static Action<RewardParticlesSource> 丞不丟丒与丁东丛三; //Field offset: 0x20
+	private static Action<RewardParticlesSource> 丟丐上丅丅丆丏世丟; //Field offset: 0x20
 	[SerializeField]
 	internal SimpleTweenePlayer playOnEmmit; //Field offset: 0x50
 	[SerializeField]
 	internal PGPlaySound soundOnPlay; //Field offset: 0x58
-	private RewardParticlesReceiver 与丗丁丞世丗丈丞丂; //Field offset: 0x60
-	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0x68
+	private RewardParticlesReceiver 丅丒丂丄丙丒世丈丌; //Field offset: 0x60
+	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0x68
 	[SerializeField]
 	private MiniPoolMonoBehaviour particlesPool; //Field offset: 0xA8
 	[SerializeField]
@@ -117,17 +117,17 @@ internal class RewardParticlesSource : PGBehaviour
 	private UILabel countLabel; //Field offset: 0xB8
 	[SerializeField]
 	private float showCountTime; //Field offset: 0xC0
-	private bool 丟丗七丆不丅丄丙丌; //Field offset: 0xC4
-	private Settings 下不丒三与丑丙万丒; //Field offset: 0xC8
-	private List<RewardParticle> 丆丟丆业丈丆丟丁丈; //Field offset: 0xD0
-	private float 丞丛丌丁与七丆丏下; //Field offset: 0xD8
-	private Coroutine 丑丈上丈东与与世丞; //Field offset: 0xE0
-	private Transform 丌丒不业世丝丛万丟; //Field offset: 0xE8
-	private int 专世丈世不东丄丌丟; //Field offset: 0xF0
-	private Coroutine 丏丐丌丁丈且丟丐丅; //Field offset: 0xF8
-	private int 丛上丌丆七与丄丕东; //Field offset: 0x100
+	private bool 丛丒东一丂丆东丗世; //Field offset: 0xC4
+	private Settings 丞丝丌世世丂丐丂丈; //Field offset: 0xC8
+	private List<RewardParticle> 一丄专七七世丛万丆; //Field offset: 0xD0
+	private float 万专丗东丝丏丏万丘; //Field offset: 0xD8
+	private Coroutine 丏专丗丒丈丕业丈丈; //Field offset: 0xE0
+	private Transform 东丆丒且丞万丘丄丘; //Field offset: 0xE8
+	private int 丗丗丒三丂丆丒三丙; //Field offset: 0xF0
+	private Coroutine 丁业丘丄上世三丒丄; //Field offset: 0xF8
+	private int 丏万丗丂一与下丟世; //Field offset: 0x100
 
-	internal static event Action<RewardParticlesSource> 丆三丞与丆丙丌丈且
+	internal static event Action<RewardParticlesSource> 不与丁丛丌丁丟专丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -135,7 +135,15 @@ internal class RewardParticlesSource : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<RewardParticlesSource> 丆丌丑丅丁七丄丐东
+	internal static event Action<RewardParticlesSource> 不丛丁丏世与不七下
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 223
+		[CompilerGenerated]
+		internal remove { } //Length: 223
+	}
+
+	internal static event Action<RewardParticlesSource> 丗丂且丟丈丘丆下不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -143,7 +151,7 @@ internal class RewardParticlesSource : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action<RewardParticlesSource> 三世七与下丟世且丝
+	internal static event Action<RewardParticlesSource> 丙丂世业世丛丆丐丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -151,7 +159,7 @@ internal class RewardParticlesSource : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<RewardParticlesSource> 丝丆世丗下丄万丕丞
+	internal static event Action<RewardParticlesSource> 丟丐上丅丅丆丏世丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -159,25 +167,17 @@ internal class RewardParticlesSource : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<RewardParticlesSource> 丞不丟丒与丁东丛三
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 223
-		[CompilerGenerated]
-		internal remove { } //Length: 223
-	}
-
-	internal bool 丁三且丗丝丕丛丙世
-	{
-		internal get { } //Length: 8
-	}
-
-	internal 上丕丂业丈丐七丆上 上丕丂业丈丐七丆上
+	internal 七丗丛丁丗与三不万 七丗丛丁丗与三不万
 	{
 		internal get { } //Length: 41
 	}
 
-	internal RewardParticlesReceiver 东下丑丂丞丟三丏丄
+	internal bool 七丘丘丟丅不万世丈
+	{
+		internal get { } //Length: 8
+	}
+
+	internal RewardParticlesReceiver 下丒丟丑上丒丒与且
 	{
 		internal get { } //Length: 5
 	}
@@ -186,62 +186,62 @@ internal class RewardParticlesSource : PGBehaviour
 
 	private void OnDisable() { }
 
-	private void 一下丟丏东丈丞且丒() { }
+	[CompilerGenerated]
+	internal static void 丄七丗丘丂与丘丗与(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 一丞丐丅东丙一专丛() { }
-
-	private void 七丐丐丝东丆七上三() { }
+	internal bool 丅业与且东万丛专七() { }
 
 	[CompilerGenerated]
-	internal static void 丅东且万丞与丐丈且(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 下七丈丘丕丌与三与(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(七三丅丟且不丕丒下))]
+	private IEnumerator 下与万丘丟与丌一丁() { }
+
+	[IteratorStateMachine(typeof(丟丝三下丞丞专丏丈))]
+	private IEnumerator 下丏七丙丟下丘丏世() { }
+
+	internal RewardParticlesReceiver 下丐丟丏下丐一丏世() { }
 
 	[CompilerGenerated]
-	internal static void 丅丞丙丌七丏丏丏丝(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 不不丝丏丑丄世业下(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
+
+	internal 七丗丛丁丗与三不万 与丝丟东万且一丛不() { }
+
+	private void 丏丂丝丕丘三业丟丗() { }
 
 	[CompilerGenerated]
-	internal static void 丈丕一丞丒丂丏丆下(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 丑丑丑且丟世丗世上(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗丁不丟丄三且不丛() { }
 
 	[CompilerGenerated]
-	internal static void 丏与万丄丂丏丈上丗(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(且丕业丗丗丈丘丕下))]
-	private IEnumerator 丐丆丟丙不丅丞且丈() { }
-
-	internal bool 丑丂丐丞丌东丝丙东() { }
+	internal static void 且丑丒丝丂丟下不丂(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丑丙丟丏丘世不丆丝(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 丕丞世丞且丟丙丂丝(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丒专下下丒且上丏丁() { }
-
-	[CompilerGenerated]
-	internal static void 专三丂万丝丐丙一丆(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
-
-	private void 丗下丙丐不专丂丏丕() { }
-
-	internal 上丕丂业丈丐七丆上 丕下且丄三万丂丅丒() { }
+	private void 丕丟专下丘上东业且() { }
 
 	[CompilerGenerated]
-	internal static void 丕丏且丟丞丐丗丝丑(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 丘三丙丈业丄下丁丗(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 业丌上与丆东丒丅丌(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, RewardParticlesReceiver 丌丁业丙丒东且丆丌, Settings 三东丄三一且丈专丄, Transform 上专与丘丙丂不丏丐 = null) { }
 
 	[CompilerGenerated]
-	internal static void 丕丑丂与丒世丝丟丂(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
-
-	private void 业丑丒丏世丕丐且丅() { }
+	internal static void 业丒丕丕丐世与世且(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丛丒丞且丟丐丅专丈(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
+	internal static void 丛与丑上丒世丗丟东(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
-	internal RewardParticlesReceiver 东七丐丁丑世丕万丗() { }
+	private void 丛与世且下一一丌丛() { }
 
-	internal void 东万三丄丐丘丈丂丗(上丕丂业丈丐七丆上 丗下一东丒丟丙七东, RewardParticlesReceiver 丒丅丘丂丕丝下上丁, Settings 丘上世丟万且丙丝万, Transform 业丂世丂不与丞东丝 = null) { }
+	private void 丛丕万丐业一三三业() { }
 
-	private void 东三丑丄丅丝丗丗丁() { }
+	private void 丝丆下丏丆丛丑业万() { }
+
+	private void 丝丑丗丕三丕七丈专() { }
 
 	[CompilerGenerated]
-	internal static void 丞万丙丛一丄丄且丙(Action<RewardParticlesSource> 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(一丈丕丙专丐丄丛世))]
-	private IEnumerator 丟七万丄丏丈丘丗丛() { }
+	internal static void 丝丙与丘丛丌丏七三(Action<RewardParticlesSource> 丒丂丐丘丂三丅丐丕) { }
 
 }

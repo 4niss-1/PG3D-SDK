@@ -7,7 +7,7 @@
 namespace pg3d::sdk_reference::file_44bcf589958bfa01d507 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BannerWindowType.cs"sv;
-inline constexpr std::array<Declaration, 181> declarations{{
+inline constexpr std::array<Declaration, 182> declarations{{
     {""sv, "enum"sv, "BannerWindowType"sv, "public enum BannerWindowType : int"sv, ""sv, 3, -1},
     {"BannerWindowType"sv, "enum_value"sv, "DeepLinkPromotionBanner"sv, "DeepLinkPromotionBanner = 0,"sv, ""sv, 5, -1},
     {"BannerWindowType"sv, "enum_value"sv, "IosIdfaPermission"sv, "IosIdfaPermission = 1,"sv, ""sv, 6, -1},
@@ -188,6 +188,7 @@ inline constexpr std::array<Declaration, 181> declarations{{
     {"BannerWindowType"sv, "enum_value"sv, "UniversalRewardBanner_TemporaryWeapon"sv, "UniversalRewardBanner_TemporaryWeapon = 176,"sv, ""sv, 181, -1},
     {"BannerWindowType"sv, "enum_value"sv, "PixelPassTokenWarning"sv, "PixelPassTokenWarning = 177,"sv, ""sv, 182, -1},
     {"BannerWindowType"sv, "enum_value"sv, "PixelPassTokenConversion"sv, "PixelPassTokenConversion = 178,"sv, ""sv, 183, -1},
-    {"BannerWindowType"sv, "enum_value"sv, "None"sv, "None = 99999,"sv, ""sv, 184, -1},
+    {"BannerWindowType"sv, "enum_value"sv, "DefendTheTowerStartBanner"sv, "DefendTheTowerStartBanner = 179,"sv, ""sv, 184, -1},
+    {"BannerWindowType"sv, "enum_value"sv, "None"sv, "None = 99999,"sv, ""sv, 185, -1},
 }};
 }

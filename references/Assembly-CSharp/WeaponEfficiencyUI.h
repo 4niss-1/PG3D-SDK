@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"WeaponEfficiencyUI"sv, "field"sv, "arrowDown"sv, "private UIWidget arrowDown; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"WeaponEfficiencyUI"sv, "field"sv, "colorRessicers"sv, "private List<UIWidget> colorRessicers; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"WeaponEfficiencyUI"sv, "method"sv, "WeaponEfficiencyUI"sv, "public WeaponEfficiencyUI() { }"sv, ""sv, 16, -1},
-    {"WeaponEfficiencyUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }"sv, ""sv, 18, -1},
+    {"WeaponEfficiencyUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }"sv, ""sv, 18, -1},
 }};
 }

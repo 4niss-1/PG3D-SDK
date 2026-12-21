@@ -18,31 +18,31 @@ public class CompasController : MonoBehaviour
 	private UIWidget[] squadMembersMarkersIcons; //Field offset: 0x48
 	[SerializeField]
 	private CompasTransportIcon[] transportIcons; //Field offset: 0x50
-	private float 丒业丂丌丑丙丝丗丕; //Field offset: 0x58
-	private Player_move_c[] 丈世业丂丞丑东一丄; //Field offset: 0x60
-	private TransportControllerBase 丂丛不丄业丑丑丈下; //Field offset: 0x68
-	private int 上丝丗一专丘丈丅丞; //Field offset: 0x70
+	private float 丗一专七丏丙丝七业; //Field offset: 0x58
+	private Player_move_c[] 丏专七丝三世业丐丆; //Field offset: 0x60
+	private TransportControllerBase 丒丐丘丆丑东不丏一; //Field offset: 0x68
+	private int 业丑一世丆丆丈丑丒; //Field offset: 0x70
 
 	public CompasController() { }
 
 	private void Awake() { }
 
-	public void ShowSquadMemberMapMarker(int 丗七丗丈丛丛丟万丄, bool 丒上丟下丌丈丈丒下) { }
+	public void ShowSquadMemberMapMarker(int 丏丛业丒丟丆七丟丂, bool 一丝世丐丂业丐与丅) { }
 
 	private void Update() { }
 
-	private void 丁上丆不丂三丈三丕(FirstPersonControlSharp 七丈一丐丟丏业丛丕, Transform 丂三丟丑东丌业丐下) { }
+	private void 七丒三丈丄与业上丙(Transform 下丈丝丛万三丄丝下) { }
 
-	private void 丁东丆丏丒上丒丑一(Vector3 丑丘丛丌丅不丆丝丗, Vector3 与业丟丌丗丗上丒业, UIWidget 与丕丕丝专丏丘万丐, Vector3 与一与东东丒七丛丅) { }
+	internal static float 丅丁丝丐丗三不丁丏(Vector3 丘丛三丛丁上丂丁丅, Vector3 丘丁三且丙丂丌世丄, Vector3 丏不丐丑丈世万东丗) { }
 
-	private void 丆丒丄丒丛丁不丈丄(Transform 丂三丟丑东丌业丐下) { }
+	private void 丗不丂且上丗东丒一(Vector3 丟丆丐丑丏丝丛丂丘, Vector3 丟丛丂丁丄专东丞丐, UIWidget 万万丑万业不东丌丆, Vector3 东不丅东丈丂且丐不) { }
 
-	private void 与丝万万丗丒丆丁三(bool 丅丐丛丛丞丟万丆丕, out UIWidget 与丕丕丝专丏丘万丐) { }
+	private void 世丏丑上东丐丂丛丄(FirstPersonControlSharp 上丐丁丆一世东丝下, Transform 下丈丝丛万三丄丝下) { }
 
-	internal void 东丕丄丛丗下与丅东(TransportControllerBase 万七丝万一丕丑丈下) { }
+	internal void 丘上三万丘丈三丙上(TransportControllerBase 不万丄丑丕丗丂上一) { }
 
-	internal static float 丞东上丛丝与丗三业(Vector3 丘专丂世丗丙丛丘丗, Vector3 业丟丙丙万三丒专专, Vector3 上业丕丞世专三丌丌) { }
+	internal void 东丈万丑丐丐丐不丌(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal void 丟世上丗七丗专丌丞(Player_move_c 一丐丈世丐世丙丙一) { }
+	private void 东丐世且万万丝丟丁(bool 世丙丑丆丅丌万丟下, out UIWidget 万万丑万业不东丌丆) { }
 
 }

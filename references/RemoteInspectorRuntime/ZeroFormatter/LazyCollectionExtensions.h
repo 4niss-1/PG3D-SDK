@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 46> declarations{{
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary"sv, "property"sv, "IsReadOnly"sv, "public override bool IsReadOnly"sv, ""sv, 16, -1},
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary.IsReadOnly"sv, "accessor"sv, "get"sv, "get { } //Length: 73"sv, ""sv, 18, -1},
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary"sv, "property"sv, "Item"sv, "public override TValue Item"sv, ""sv, 21, -1},
-    {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 313"sv, ""sv, 23, -1},
+    {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 426"sv, ""sv, 23, -1},
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 382"sv, ""sv, 24, -1},
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary"sv, "property"sv, "Keys"sv, "public override ICollection<TKey> Keys"sv, ""sv, 27, -1},
     {"ZeroFormatter.LazyCollectionExtensions.DelegateDictionary.Keys"sv, "accessor"sv, "get"sv, "get { } //Length: 72"sv, ""sv, 29, -1},

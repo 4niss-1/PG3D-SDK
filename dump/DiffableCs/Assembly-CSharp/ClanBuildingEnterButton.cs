@@ -2,7 +2,7 @@
 
 internal class ClanBuildingEnterButton : PGBehaviour
 {
-	internal enum 东丘丁专丄上业丐上 : int
+	internal enum 丐丘东丆丌丏丞且丗 : int
 	{
 		None = 0,
 		Locked = 1,
@@ -15,24 +15,24 @@ internal class ClanBuildingEnterButton : PGBehaviour
 	private GameObject state_Unlocked; //Field offset: 0x58
 	[SerializeField]
 	private TimerUI unlockTimer; //Field offset: 0x60
-	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x68
-	private 东丘丁专丄上业丐上 丌东丗丘丆东与一丂; //Field offset: 0x70
-	private 东丘丁专丄上业丐上 七丄丐丏东丐且且丆; //Field offset: 0x74
+	internal 东七丗专丌丟丛丅丐 丒丆丗万不丙丛丒丘; //Field offset: 0x68
+	private 丐丘东丆丌丏丞且丗 下万丏丘丕丌三一不; //Field offset: 0x70
+	private 丐丘东丆丌丏丞且丗 世丅丕丏丕上丞且下; //Field offset: 0x74
 
 	public ClanBuildingEnterButton() { }
 
 	public void U_EnterButtonPressed() { }
 
-	private 东丘丁专丄上业丐上 万七下上丐且不丆丕() { }
+	private void 丂一丛丄世丐丘丆丆() { }
 
-	private void 丈丏丂七丂东下丈丆() { }
+	private void 万与丕丐丁丐丏丞一() { }
 
-	private void 丑丂丅丐七下丈丕丁() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 世丑丗丛万丐丒丑万() { }
 
-	private void 丕七丅世丁一丐丛上() { }
+	internal void 丘丅业丅不丑丟丗丟(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }
 
-	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
+	private 丐丘东丆丌丏丞且丗 丘与上万丞丅丟专下() { }
 
 }

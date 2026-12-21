@@ -7,6 +7,6 @@ internal class StorePromotionBannerDefaultUI : StorePromotionBannerUIAbstract
 
 	public StorePromotionBannerDefaultUI() { }
 
-	protected virtual void 丒丁万丄与丕一专丆() { }
+	protected virtual void 丒丝专下专丐丛丛专() { }
 
 }

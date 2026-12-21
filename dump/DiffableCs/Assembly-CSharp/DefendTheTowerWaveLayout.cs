@@ -9,14 +9,14 @@ internal sealed class DefendTheTowerWaveLayout : PGBehaviour
 
 	public DefendTheTowerWaveLayout() { }
 
-	public void InitializeCells(int 丗丟世下不不丂丄丁) { }
+	public void InitializeCells(int 世丟下丝万丆丂且与) { }
 
-	public void SetCellAsBoss(int 东三丑丗丟丟丑丘与) { }
+	public void SetCellAsBoss(int 丄三东丂丘丅丅丄一) { }
 
-	public void SetCellAsNormal(int 东三丑丗丟丟丑丘与) { }
+	public void SetCellAsNormal(int 丄三东丂丘丅丅丄一) { }
 
-	public void SetCurrentCellIndex(int 东三丑丗丟丟丑丘与) { }
+	public void SetCurrentCellIndex(int 丄三东丂丘丅丅丄一) { }
 
-	private void 丂丛丗丗丒丗丗万丞() { }
+	private void 丝丕丟丄万一丂三丘() { }
 
 }

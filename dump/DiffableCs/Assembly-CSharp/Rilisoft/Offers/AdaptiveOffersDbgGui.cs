@@ -3,7 +3,7 @@ namespace Rilisoft.Offers;
 internal class AdaptiveOffersDbgGui : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丐丗下三丄丛业丘丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丙丁丁丁且丌丙丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class AdaptiveOffersDbgGui : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丐丗下三丄丛业丘丁(int <>1__state) { }
+		public 丛丙丁丁丁且丌丙丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,7 +50,7 @@ internal class AdaptiveOffersDbgGui : MonoBehaviour
 
 	public void U_Hide() { }
 
-	[IteratorStateMachine(typeof(丐丗下三丄丛业丘丁))]
-	private IEnumerator 丘丘丙与丗万三丅业() { }
+	[IteratorStateMachine(typeof(丛丙丁丁丁且丌丙丛))]
+	private IEnumerator 丙丅丞丒东上丗丙七() { }
 
 }

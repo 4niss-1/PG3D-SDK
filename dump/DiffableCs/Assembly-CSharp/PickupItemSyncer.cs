@@ -1,31 +1,31 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class PickupItemSyncer : MonoBehaviour, 丌三业丗丞与丕下丅
+public class PickupItemSyncer : MonoBehaviour, 丂丘东丈三丏专丈专
 {
-	private const float 丒世不且世丕丕不丝; //Field offset: 0x0
+	private const float 丙七丄丙世业七专且; //Field offset: 0x0
 	public bool IsWaitingForPickupInit; //Field offset: 0x28
 
 	public PickupItemSyncer() { }
 
 	public void AskForPickupItemSpawnTimes() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	public void OnJoinedRoom() { }
 
-	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 业下丈且上丑丏丏上) { }
+	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 丌专丙一世七丙不丞) { }
 
-	[业丟世丏丈丆东丐丒]
-	internal void PickupItemInit(double 专丞丆三上丈丒丝丏, Single[] 专上上丌丟丄丗丞丆) { }
+	[丝丝丙且上专专七丑]
+	internal void PickupItemInit(double 七下业下上与丕丐丑, Single[] 丙丆七世东丈丁丛丒) { }
 
-	[业丟世丏丈丆东丐丒]
-	internal void RequestForPickupItems(业且东丕三丁丟与世 专三丛丈丈丕丆丗专) { }
+	[丝丝丙且上专专七丑]
+	internal void RequestForPickupItems(丑一业丂丛丁专丛万 丗丝专丄万丕丘丄丌) { }
 
 	[Obsolete("Use RequestForPickupItems(PhotonMessageInfo msgInfo) with corrected typing instead.")]
-	[业丟世丏丈丆东丐丒]
-	internal void RequestForPickupTimes(业且东丕三丁丟与世 专三丛丈丈丕丆丗专) { }
+	[丝丝丙且上专专七丑]
+	internal void RequestForPickupTimes(丑一业丂丛丁专丛万 丗丝专丄万丕丘丄丌) { }
 
-	private void 七世丙丞丏专不上三(丐下丏丘三丙上三三 三丁与世东上丗丗丕) { }
+	private void 丛丛丂且业丘丈七专(万不丝丐丝丘丈且丌 丟丟专丑丗丈丞丐丛) { }
 
 }

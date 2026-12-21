@@ -9,17 +9,17 @@ public class ShopPositionParams : MonoBehaviour
 	public Vector3 rotationShop; //Field offset: 0x38
 	public string localizeKey; //Field offset: 0x48
 
-	public string 下丈丞万业丕上与三
+	public string 丈丂上业丙一丏万一
 	{
 		 get { } //Length: 77
 	}
 
-	public string 丌丐丁一丅万上丞与
+	public string 专丄丄丅丂丝丐丘丏
 	{
 		 get { } //Length: 97
 	}
 
-	public int 丌丟七上丈丌且丂丑
+	public int 丝与丄七丙不丐三一
 	{
 		 get { } //Length: 6
 	}

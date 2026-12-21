@@ -6,6 +6,6 @@ internal class FreeUpGuiNotificationSettingsUpdater : GuiNotificationSettingsUpd
 
 	public FreeUpGuiNotificationSettingsUpdater() { }
 
-	internal virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
+	internal virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
 
 }

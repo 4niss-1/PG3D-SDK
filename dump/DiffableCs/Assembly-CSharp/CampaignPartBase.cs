@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class CampaignPartBase : MonoBehaviour, 世一世丝三丅丗东丏
+internal class CampaignPartBase : MonoBehaviour, 专东与丐丛丈丌丏丙
 {
 	[CompilerGenerated]
-	private sealed class 且上世丙丛丈丑三丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丁专且丌下丐丘与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class CampaignPartBase : MonoBehaviour, 世一世丝三丅丗东丏
 		}
 
 		[DebuggerHidden]
-		public 且上世丙丛丈丑三丄(int <>1__state) { }
+		public 丛丁专且丌下丐丘与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,18 +40,13 @@ internal class CampaignPartBase : MonoBehaviour, 世一世丝三丅丗东丏
 
 	}
 
-	internal CampaignBase 不丆七丁七丂丏丞丏; //Field offset: 0x20
-	private BotChangeDamageMaterial[] 丂丄丄三丙世丘丗丅; //Field offset: 0x28
+	internal CampaignBase 丝且丈丐世丏上丈东; //Field offset: 0x20
+	private BotChangeDamageMaterial[] 丌丙一丗丞丟丂丈与; //Field offset: 0x28
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x30
-	private Coroutine 丛丆与丐三丏丘万丛; //Field offset: 0x38
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x30
+	private Coroutine 丗丐业丟丂三东三丈; //Field offset: 0x38
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	public override int 丐丏专专三丂丄且万
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -59,21 +54,26 @@ internal class CampaignPartBase : MonoBehaviour, 世一世丝三丅丗东丏
 		 set { } //Length: 4
 	}
 
-	public override bool 业下不业丏丐专丂业
+	public override Transform 丌丁丘丁与丞丅上三
+	{
+		 get { } //Length: 35
+	}
+
+	public override bool 丙七丛丁丕丙丙世不
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 28
 	}
 
 	public CampaignPartBase() { }
 
-	public void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, 丆七丂不万万丆与下 丌丞万与丕东万丁丂) { }
+	public void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛) { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	public override bool get_isLivingTarget() { }
 
@@ -86,16 +86,16 @@ internal class CampaignPartBase : MonoBehaviour, 世一世丝三丅丗东丏
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(且上世丙丛丈丑三丄))]
-	private IEnumerator 丕东不专丛丆丞丟丈() { }
+	[IteratorStateMachine(typeof(丛丁专且丌下丐丘与))]
+	private IEnumerator 一与与且丛下丆业七() { }
 
 }

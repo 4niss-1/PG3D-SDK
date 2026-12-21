@@ -3,22 +3,22 @@
 internal sealed class FrameVideoPlayers : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒与丟丝丕世丏丕与
+	private sealed class 七丁一下三丑丐丆丅
 	{
-		public 丗丑丕与丟丌丏丐丒 item; //Field offset: 0x10
+		public 丙丅丕世一上丕世丝 item; //Field offset: 0x10
 
-		public 丒与丟丝丕世丏丕与() { }
+		public 七丁一下三丑丐丆丅() { }
 
-		internal bool 丄丐丑丟一七不与丁(VideoPlayerForFrame x) { }
+		internal bool 专丙业丞丆丛丑上丂(VideoPlayerForFrame x) { }
 
 	}
 
-	private static FrameVideoPlayers 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private static FrameVideoPlayers 丞世世丟丐下丛丒丌; //Field offset: 0x0
 	[SerializeField]
 	private List<VideoPlayerForFrame> _videoPlayerForFrames; //Field offset: 0x20
 
 	[CanBeNull]
-	internal static FrameVideoPlayers 丑一三丏不丞上丅万
+	internal static FrameVideoPlayers 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 388
 	}
@@ -27,12 +27,12 @@ internal sealed class FrameVideoPlayers : MonoBehaviour
 
 	private void Awake() { }
 
-	private static FrameVideoPlayers 三丟专丌丟世世下丕() { }
+	internal void 丆下一丂丐丞丏丄丘(丙丅丕世一上丕世丝 丂丛且丒且丈上不东) { }
 
-	internal static FrameVideoPlayers 丌丗丆丌不丑丝世下() { }
+	private static void 万丕丌丛万丄下一万(VideoPlayer 丌与丕丘一丕丁丐东) { }
 
-	internal void 丑丞专丟丂不业丘丟(丗丑丕与丟丌丏丐丒 万丙且丕丑丛丕下下) { }
+	internal static FrameVideoPlayers 专丅丈丅丗七一丕丛() { }
 
-	private static void 丙业丝丗东七三万丗(VideoPlayer 且丒丂不七丁东不且) { }
+	private static FrameVideoPlayers 丕上丘丙专丈丑丈丙() { }
 
 }

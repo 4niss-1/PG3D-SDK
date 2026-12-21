@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.PlaceableItemsScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public List<PlaceableItemSettings> Info; //Field offset: 0x18"sv, "[HideInInspector]"sv, 6, 24},
     {"PGCompany.PlaceableItemsScriptableObject_GENERATED"sv, "field"sv, "InfoJson"sv, "public string InfoJson; //Field offset: 0x20"sv, "[HideInInspector] [SerializeField]"sv, 9, 32},
     {"PGCompany.PlaceableItemsScriptableObject_GENERATED"sv, "method"sv, "PlaceableItemsScriptableObject_GENERATED"sv, "public PlaceableItemsScriptableObject_GENERATED() { }"sv, ""sv, 11, -1},
-    {"PGCompany.PlaceableItemsScriptableObject_GENERATED"sv, "method"sv, "丕丂丛一丐丄丘丆世"sv, "public void 丕丂丛一丐丄丘丆世() { }"sv, ""sv, 13, -1},
+    {"PGCompany.PlaceableItemsScriptableObject_GENERATED"sv, "method"sv, "丙丝不丑丄东丁丒一"sv, "public void 丙丝不丑丄东丁丒一() { }"sv, ""sv, 13, -1},
 }};
 }

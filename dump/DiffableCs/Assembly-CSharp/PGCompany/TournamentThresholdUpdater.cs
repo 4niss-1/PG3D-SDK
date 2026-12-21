@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal sealed class TournamentThresholdUpdater : MonoBehaviour
 {
-	private bool 下东东丁上丟丄业丒; //Field offset: 0x20
+	private bool 三一丑七一且东丌丒; //Field offset: 0x20
 	[SerializeField]
 	private UILabel[] _labels; //Field offset: 0x28
 	[SerializeField]
@@ -16,8 +16,8 @@ internal sealed class TournamentThresholdUpdater : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丂丄业一与一丒丞一() { }
+	private void 下世丄三丂丒三世丈() { }
 
-	private void 丑丁万三不丆丄丈丘() { }
+	private void 丌丑与丅丙与丄丗丙() { }
 
 }

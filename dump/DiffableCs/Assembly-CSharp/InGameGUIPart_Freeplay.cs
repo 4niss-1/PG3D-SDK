@@ -2,19 +2,19 @@
 
 public class InGameGUIPart_Freeplay : InGameGUIPartContainer
 {
-	private const string 业丌丞东丞世上丝丈; //Field offset: 0x0
-	private const string 业丟一三丞不丆丝丝; //Field offset: 0x0
-	private const string 专业三丏丂丟丟丄丘; //Field offset: 0x0
-	private const string 万丝且丛丛专七东丞; //Field offset: 0x0
-	private const string 上丙丑世且丌下东不; //Field offset: 0x0
-	private const string 丏丑一丂世丑丗世万; //Field offset: 0x0
-	private const string 丌下世丙七丗丑丛丞; //Field offset: 0x0
-	private const string 丟且与三下丏丝丝丌; //Field offset: 0x0
-	private const string 与一丝专丏上丁丛丌; //Field offset: 0x0
-	private const string 业业丏上丝丁丗丌丕; //Field offset: 0x0
-	private const string 丆丘丟与丑一丆不丏; //Field offset: 0x0
-	private const string 丐丙丞丂与三丁丗丁; //Field offset: 0x0
-	private const string 丁与且丝且与业与丐; //Field offset: 0x0
+	private const string 丅业丕东东与丗丐丗; //Field offset: 0x0
+	private const string 丁丄七七且且丙丙丞; //Field offset: 0x0
+	private const string 丙丐丈专丈丞上丙丅; //Field offset: 0x0
+	private const string 与三与丂一丁丝丁上; //Field offset: 0x0
+	private const string 一专三丗一上三东丆; //Field offset: 0x0
+	private const string 上丌丝丂丄不东世丘; //Field offset: 0x0
+	private const string 丐万三丞下且丗丌丕; //Field offset: 0x0
+	private const string 丈业下丏丅丆丟世下; //Field offset: 0x0
+	private const string 万且丘丘不丂东万丛; //Field offset: 0x0
+	private const string 丝丙丞丁丂丆世东丟; //Field offset: 0x0
+	private const string 七丝丗一且世丒万东; //Field offset: 0x0
+	private const string 丞丄丏且三丞丙丒丙; //Field offset: 0x0
+	private const string 丒一丑丆丙一丁丕丁; //Field offset: 0x0
 	public MiniMapController miniMap; //Field offset: 0x28
 	[SerializeField]
 	internal SquadNotifications SquadNotifications; //Field offset: 0x30
@@ -75,50 +75,50 @@ public class InGameGUIPart_Freeplay : InGameGUIPartContainer
 	private GameObject disappearHolder; //Field offset: 0x170
 	public ShoppingBanner shoppingBanner; //Field offset: 0x178
 	public TransportReplaceConfirmPanel transportReplaceConfirmPanel; //Field offset: 0x180
-	private bool 不专丗上七丅专七上; //Field offset: 0x188
-	private bool 与七丛七丈丅丐且丄; //Field offset: 0x189
-	private bool 丆丏与与丈东丅丂丕; //Field offset: 0x18A
-	private Boolean[] 丘且丝丙丌七且丂丞; //Field offset: 0x190
-	private int 专丞上丈业丈世丄丏; //Field offset: 0x198
-	private int 丒七丐丟业专丗与丐; //Field offset: 0x19C
-	private int 丝丆丌七丁七世丈丆; //Field offset: 0x1A0
+	private bool 业丑下万七丟丒七世; //Field offset: 0x188
+	private bool 下丂丈丁丁丙一丄丑; //Field offset: 0x189
+	private bool 丄东丆丗东万丅一丝; //Field offset: 0x18A
+	private Boolean[] 丒丙丗丟与丌丛七丙; //Field offset: 0x190
+	private int 丁丄东丆业不丒丌丆; //Field offset: 0x198
+	private int 丙丟丈丛丆丏丐丆专; //Field offset: 0x19C
+	private int 且丟专七一专丐丟上; //Field offset: 0x1A0
 
 	public InGameGUIPart_Freeplay() { }
 
 	private void Awake() { }
 
-	public bool CheckTapOnTaskPanelOrWidgets(Vector3 丁丂丆丗且丂丘东丁) { }
+	public bool CheckTapOnTaskPanelOrWidgets(Vector3 丌丄丐丆丑丟丟丆不) { }
 
 	private void LateUpdate() { }
 
-	public void ShowAllSecretsMessage(bool 丝不丑三丑丟七且世) { }
+	public void ShowAllSecretsMessage(bool 丛且丗东东上丑一丆) { }
 
 	public void ShowCurrentSecretsMessage() { }
 
-	public void ShowMapLegend(bool 专丙丏丒不三三三与) { }
+	public void ShowMapLegend(bool 丟丕丝丏丏丞一世七) { }
 
-	public void ShowReward(int 下丁专七丏东不世世, int 丂丑上下丏丂业丒丝, int 丈丆丞与丅业业下与, int 业丄丁三上丙业丄丕, bool 业三丄一业东丘丆丏, bool 世专丁世丝不丆丄丗, bool 丟丈东丘世丗丆丅丕) { }
+	public void ShowReward(int 丅东下七世丛丞万七, int 丒丘业丆丗下专不下, int 七一丘与丑万世三丞, int 丏丕丄丕丕丐且一下, bool 丟丒三下上丏丅业专, bool 世丈丅丘万丏丘丟丏, bool 丙丞与三业丛丘丅丝) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丂万且下丈万丅专丕(string 丘业丑丕丕丅丙与不) { }
+	private void 丁丙七丁丗丏丟丌七(string 丘业丞丛丒三丏丌丟, string 丗不丘丁丝丅不七丟, string 下丄丘丂丁下丙业业) { }
 
-	private void 七丅丂丟上丁丟丌业(string 丐丏且七丒三丑东上, string 丄丏丕东丙下业下丆, string 七丒世丏丌丘丅丘丟) { }
+	private void 七丑丝七丌业七世与() { }
 
-	private void 丄七丑丒七世东丁丞(int 下丁专七丏东不世世) { }
+	private void 丅下且丑丄丈丂业专(bool 一丆丘且丗丈丆丏丄, bool 不丐丐下三下七丄丛) { }
 
-	internal void 三丄丅丞丞丐丗且专() { }
+	private void 丕且丑丁丒丆专东与() { }
 
-	private void 下丞丝且丞丏专丆与() { }
+	internal void 丙丄丂丕且三丕万丝() { }
 
-	private void 丐专与丙丑不与丕丕() { }
+	internal void 业上丈丝丙丅丕丄一() { }
 
-	private void 专丙万丌丂丑丕丒丝(bool 丙丅不丐丒一丏且丝, bool 丘丌三丟丛三业丟世) { }
+	internal void 东丘世业一七上丙东() { }
 
-	internal void 世丁专且专七上丆丁() { }
+	private void 丞丆丑丞丘丗丆丟丂(int 丅东下七世丛丞万七) { }
 
-	internal void 东万三三丁丐世下丈() { }
+	internal void 丞与丟丗丁丕不丛一(string 丁业丞万丌丄丘丕上) { }
 
 }

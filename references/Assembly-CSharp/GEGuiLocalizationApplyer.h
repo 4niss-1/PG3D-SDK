@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "GEGuiLocalizationApplyer"sv, "public class GEGuiLocalizationApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
     {"GEGuiLocalizationApplyer"sv, "field"sv, "ressiverLabel"sv, "private UILabel ressiverLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
     {"GEGuiLocalizationApplyer"sv, "method"sv, "GEGuiLocalizationApplyer"sv, "public GEGuiLocalizationApplyer() { }"sv, ""sv, 8, -1},
-    {"GEGuiLocalizationApplyer"sv, "method"sv, "丗丆丅且不下东丛丞"sv, "internal virtual bool 丗丆丅且不下东丛丞() { }"sv, ""sv, 10, -1},
-    {"GEGuiLocalizationApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 12, -1},
-    {"GEGuiLocalizationApplyer"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "internal virtual void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 14, -1},
+    {"GEGuiLocalizationApplyer"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "internal virtual void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 10, -1},
+    {"GEGuiLocalizationApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 12, -1},
+    {"GEGuiLocalizationApplyer"sv, "method"sv, "丞丐业丒万且丐上丄"sv, "internal virtual bool 丞丐业丒万且丐上丄() { }"sv, ""sv, 14, -1},
 }};
 }

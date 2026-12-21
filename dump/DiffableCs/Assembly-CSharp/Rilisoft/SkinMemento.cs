@@ -25,11 +25,11 @@ public struct SkinMemento : IEquatable<SkinMemento>
 		 get { } //Length: 27
 	}
 
-	public SkinMemento(string 三丄丛丛丌丂三丂丏, string 丞七专万丞丐一三丒, string 世业丞丌丝丈丆丂丕) { }
+	public SkinMemento(string 丅丐丝与一丌丛丑丒, string 丆万丘丑七专丆七且, string 丗丙与丟丑丙丈丏下) { }
 
-	public override bool Equals(SkinMemento 丙丁不下下丅东丄三) { }
+	public override bool Equals(SkinMemento 丑丙与与万不世丈三) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	public string get_Id() { }
 
@@ -41,6 +41,6 @@ public struct SkinMemento : IEquatable<SkinMemento>
 
 	public virtual string ToString() { }
 
-	private int 丙丈丅丄丗丂丈世丘() { }
+	private int 上下丈七丄丅丘丁下() { }
 
 }

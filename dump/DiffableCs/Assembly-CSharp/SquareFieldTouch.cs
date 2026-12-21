@@ -12,23 +12,12 @@ public class SquareFieldTouch : MonoBehaviour
 
 		public <>c__21`1() { }
 
-		internal float 与丘上丂业丄丁世东(RaycastHit h) { }
+		internal float 丐万下丞丟业丕丄一(RaycastHit h) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丐丅上丂丙丁丈三
-	{
-		public Vector3 newPosition; //Field offset: 0x10
-
-		public 业丐丅上丂丙丁丈三() { }
-
-		internal bool 七上下丟丅丅丛丝丅(float x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丈丄七不丏丟丘丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丙业丂丛丒丈丌丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -47,7 +36,7 @@ public class SquareFieldTouch : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丈丄七不丏丟丘丈(int <>1__state) { }
+		public 丆丙业丂丛丒丈丌丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -65,31 +54,42 @@ public class SquareFieldTouch : MonoBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 丈三不丌丂不不丛不
+	{
+		public Vector3 newPosition; //Field offset: 0x10
+
+		public 丈三不丌丂不不丛不() { }
+
+		internal bool 丂专丈丌一丟万下丝(float x) { }
+
+	}
+
 	[SerializeField]
 	private GestureCamera _mapCamera; //Field offset: 0x20
 	[SerializeField]
 	private SquareFieldCell draggingCell; //Field offset: 0x28
-	private Vector3 丝丏七丕专一丐丙丂; //Field offset: 0x30
+	private Vector3 丗丄丑丛丕丁世丐丐; //Field offset: 0x30
 	public Vector2 objectDragOffsetMin; //Field offset: 0x3C
 	public Vector2 objectDragOffsetMax; //Field offset: 0x44
-	private Queue<Single> 丕丏丂万丆东丑丐丒; //Field offset: 0x50
+	private Queue<Single> 一丏丘丟业丄丛丞下; //Field offset: 0x50
 	[SerializeField]
 	private int heightNumber; //Field offset: 0x58
-	private int 丆不丌一丛业不丄丅; //Field offset: 0x5C
-	private int 下丏丗七丂丐业业与; //Field offset: 0x60
-	private int 丞专丈丌丟丝七三丕; //Field offset: 0x64
-	private int 且且丐丙丗丅丗丅专; //Field offset: 0x68
-	private GameObject 丈丝丈丛与上万七丗; //Field offset: 0x70
+	private int 东丙丞七丟万丙丒丞; //Field offset: 0x5C
+	private int 业丝东丑一丅丏七丑; //Field offset: 0x60
+	private int 下丅丗丌上七万七上; //Field offset: 0x64
+	private int 万且丝丝丅丙且与丛; //Field offset: 0x68
+	private GameObject 丌下一丞七丒丘丙且; //Field offset: 0x70
 
-	internal bool 丐三丘七丌不丅万下
-	{
-		internal get { } //Length: 80
-	}
-
-	internal SquareFieldCell 且丝上丗下丌与丟下
+	internal SquareFieldCell 丅世丐万丄丙丗三丑
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 136
+	}
+
+	internal bool 不与丌丄一丝三业丂
+	{
+		internal get { } //Length: 80
 	}
 
 	public SquareFieldTouch() { }
@@ -100,21 +100,21 @@ public class SquareFieldTouch : MonoBehaviour
 
 	private void Update() { }
 
-	internal SquareFieldCell 丂万七且丄丟丈丞丛() { }
+	internal void 丌且丞丂上东丟七丂(Vector2 世丙丅丙业丛七丆上) { }
 
-	internal void 七丌丗与一丄丌丟丒(Vector2 一丏上丌丈丈丘万丁) { }
+	private Nullable<Vector3> 不下且与丆丄丝上丝() { }
 
-	[IteratorStateMachine(typeof(丛丈丄七不丏丟丘丈))]
-	private IEnumerator 丅丑丗东丄世丈丐东() { }
+	[IteratorStateMachine(typeof(丆丙业丂丛丒丈丌丙))]
+	private IEnumerator 与七丒一丅丁专丄丑() { }
 
-	internal void 丆业丝万世世丏上丌(SquareFieldCell 丞丟丙丅下万丒丙七) { }
+	private void 专丑丈下丑丞与丘丝(Vector3 丕万业丏丄丑丐下丛, bool 世东丒丞丏三专丙不) { }
 
-	private T 丏丄丒与丟丐丆且丙() { }
+	internal bool 专且丈丞丅一东丆七() { }
 
-	private Nullable<Vector3> 丐丅东丅丞与三专丈() { }
+	private T 业七丝丏业丌业丘丌() { }
 
-	private void 丗丒丟丙丘万专丁万(Vector3 丂丕上上且丕上七丟, bool 丝丂丌丐丌丑七东丕) { }
+	internal void 丝丄丗丁丈专丝七一(SquareFieldCell 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丗丛丛七丛丒下丕一() { }
+	internal SquareFieldCell 丝丘丅丘上丘丘丕丈() { }
 
 }

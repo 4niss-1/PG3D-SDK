@@ -13,14 +13,14 @@ public class LeaguesGUIController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 不丅丗丂丏不丐东万(ProfileCup c) { }
+		internal bool 丑与与丏万不丟丙丘(ProfileCup c) { }
 
-		internal bool 丗七丞丂专丌丟丂东(ProfileCup c) { }
+		internal bool 东丈丐丙世丂丂丗专(ProfileCup c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟世丁丒不下东专业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘七丗丐下丘丂七丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -40,7 +40,7 @@ public class LeaguesGUIController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟世丁丒不下东专业(int <>1__state) { }
+		public 丘七丗丐下丘丂七丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,14 +58,14 @@ public class LeaguesGUIController : MonoBehaviour
 
 	}
 
-	private static readonly Dictionary<RatingLeague, String> 上丟丂丏丑丘不丁丗; //Field offset: 0x0
+	private static readonly Dictionary<RatingLeague, String> 世与丂且七丘且丕万; //Field offset: 0x0
 	[SerializeField]
 	private UICenterOnChild _centerOnChild; //Field offset: 0x20
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private List<ProfileCup> _cups; //Field offset: 0x28
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private LeagueItemsView _itemsView; //Field offset: 0x30
 	[SerializeField]
 	private UILabel _lblLeagueName; //Field offset: 0x38
@@ -73,29 +73,29 @@ public class LeaguesGUIController : MonoBehaviour
 	private UILabel _lblLeagueNameOutline; //Field offset: 0x40
 	[SerializeField]
 	private UILabel _progressTextLabel; //Field offset: 0x48
-	private ProfileCup 与丅丙三业世丏丈丆; //Field offset: 0x50
+	private ProfileCup 三万丌丞丐东丙世丙; //Field offset: 0x50
 
 	private static LeaguesGUIController() { }
 
 	public LeaguesGUIController() { }
 
-	public void CupCentered(ProfileCup 下七七七世丙下一七) { }
+	public void CupCentered(ProfileCup 丆丟上丐丐与丙丈丐) { }
 
 	private void OnEnable() { }
 
-	internal static string 丈丌丄上丐上丛丑三(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 丁世丄与七世丞七丙(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	internal static string 丌丁丈丝丂三万丝丏(RatingLeague 丟丅丄与专上丆丙三) { }
+	internal static Color 七东丒业丑丆七丁一(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private void 不丆世下丛丐一丘丅(RatingLeague 丟丅丄与专上丆丙三) { }
+	[IteratorStateMachine(typeof(丘七丗丐下丘丂七丕))]
+	private IEnumerator 丄丝丙丂丕世丄七且() { }
 
-	[IteratorStateMachine(typeof(丟世丁丒不下东专业))]
-	private IEnumerator 不丐丟专丅丝丛丐丈() { }
+	private void 上丐丏三丘万丗丑三() { }
 
-	internal static Color 丏丗丌丂丕一丆下丝(RatingLeague 丟丅丄与专上丆丙三) { }
+	internal static string 下万专业丂丞丏丛丈(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	internal static string 丗丌专丒丏丂丘丌且(RatingLeague 丟丅丄与专上丆丙三) { }
+	internal static string 下丘丄不丒丆丂丌丐(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private void 且丑三丒万不丌上一() { }
+	internal static string 专丄下万东丒丆业丗(RatingLeague 业丒上丟丕丄丄一丂) { }
 
 }

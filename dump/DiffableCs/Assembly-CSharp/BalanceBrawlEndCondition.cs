@@ -2,21 +2,21 @@
 
 internal class BalanceBrawlEndCondition : BaseConditionEndRound
 {
-	private bool 下丄一与与丈丁丅与; //Field offset: 0x30
-	private Nullable<Single> 东三且丄业丂丞不与; //Field offset: 0x34
+	private bool 丈丝世上丝专丈丄且; //Field offset: 0x30
+	private Nullable<Single> 丑丗丆丒丗丙专丟且; //Field offset: 0x34
 
 	public BalanceBrawlEndCondition() { }
 
-	private void 丁一丟丛七三丛丒丙(Hashtable 上专丙世丏丙丈丟专) { }
+	private void 丆丁丂丞丁丂丂丏与() { }
 
-	internal virtual void 三丛丑丈丘世专丈下() { }
+	internal virtual void 不丞丂丈与下丌丕丏() { }
 
-	private void 丐丛丑丛丐下丒丟东() { }
+	private void 丏万丟丝丄下专丘丙() { }
 
-	private void 丕丈丈七丁丑一丛丝() { }
+	private void 专丏上丏业丛丈丅丌(Hashtable 丗丁一丞丞丒丐上且) { }
 
-	internal virtual void 丝丝丙万一丏丛丁世() { }
+	private void 丙丁万丟丏与丝丞丕() { }
 
-	private void 丟世丘丏上且丄丈丘() { }
+	internal virtual void 丟丙七万丟丂丐三丙() { }
 
 }

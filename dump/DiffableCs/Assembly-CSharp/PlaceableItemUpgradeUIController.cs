@@ -15,6 +15,6 @@ internal sealed class PlaceableItemUpgradeUIController : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 上不丈世丞三下且下() { }
+	private void 专丐丑丆七丑丅一东() { }
 
 }

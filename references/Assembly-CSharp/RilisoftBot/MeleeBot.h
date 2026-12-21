@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_77d801c1cfda71c4b21f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RilisoftBot/MeleeBot.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"RilisoftBot"sv, "class"sv, "MeleeBot"sv, "internal class MeleeBot : BaseBot, 东丂丄丂上丕丝世丝, 丏专丙丂一不丟丙且"sv, ""sv, 3, -1},
-    {"RilisoftBot.MeleeBot"sv, "field"sv, "丙万丑丌且丁丙丑世"sv, "private float 丙万丑丌且丁丙丑世; //Field offset: 0x328"sv, ""sv, 5, 808},
+    {"RilisoftBot"sv, "class"sv, "MeleeBot"sv, "internal class MeleeBot : BaseBot, 丝三万世业丏丂丐丝, 丙丟不专业丑丝丞丐"sv, ""sv, 3, -1},
+    {"RilisoftBot.MeleeBot"sv, "field"sv, "丌丐业丙丛丞丙世丗"sv, "private float 丌丐业丙丛丞丙世丗; //Field offset: 0x328"sv, ""sv, 5, 808},
     {"RilisoftBot.MeleeBot"sv, "field"sv, "timeToTakeDamage"sv, "public float timeToTakeDamage; //Field offset: 0x32C"sv, "[Header(\"Melee damage settings\")]"sv, 7, 812},
-    {"RilisoftBot.MeleeBot"sv, "property"sv, "丌丛且东一丝丏丏丝"sv, "public override float 丌丛且东一丝丏丏丝"sv, ""sv, 9, -1},
-    {"RilisoftBot.MeleeBot.丌丛且东一丝丏丏丝"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 11, -1},
-    {"RilisoftBot.MeleeBot.丌丛且东一丝丏丏丝"sv, "accessor"sv, "set"sv, "set { } //Length: 9"sv, ""sv, 12, -1},
+    {"RilisoftBot.MeleeBot"sv, "property"sv, "丁丅丈三七丘专丝丁"sv, "public override float 丁丅丈三七丘专丝丁"sv, ""sv, 9, -1},
+    {"RilisoftBot.MeleeBot.丁丅丈三七丘专丝丁"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, ""sv, 11, -1},
+    {"RilisoftBot.MeleeBot.丁丅丈三七丘专丝丁"sv, "accessor"sv, "set"sv, "set { } //Length: 9"sv, ""sv, 12, -1},
     {"RilisoftBot.MeleeBot"sv, "method"sv, "MeleeBot"sv, "public MeleeBot() { }"sv, ""sv, 15, -1},
-    {"RilisoftBot.MeleeBot"sv, "method"sv, "CheckEnemyInAttackZone"sv, "public virtual bool CheckEnemyInAttackZone(float 丑丙丝专丏丏世七三) { }"sv, ""sv, 17, -1},
+    {"RilisoftBot.MeleeBot"sv, "method"sv, "CheckEnemyInAttackZone"sv, "public virtual bool CheckEnemyInAttackZone(float 下丆七丙不专七丗业) { }"sv, ""sv, 17, -1},
     {"RilisoftBot.MeleeBot"sv, "method"sv, "CheckTimeToTakeDamage"sv, "public float CheckTimeToTakeDamage() { }"sv, ""sv, 19, -1},
     {"RilisoftBot.MeleeBot"sv, "method"sv, "get_p_timeToTakeDamage"sv, "public override float get_p_timeToTakeDamage() { }"sv, ""sv, 21, -1},
-    {"RilisoftBot.MeleeBot"sv, "method"sv, "set_p_timeToTakeDamage"sv, "public override void set_p_timeToTakeDamage(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 23, -1},
-    {"RilisoftBot.MeleeBot"sv, "method"sv, "上上与丛专丏丒丆业"sv, "protected virtual void 上上与丛专丏丒丆业() { }"sv, ""sv, 25, -1},
+    {"RilisoftBot.MeleeBot"sv, "method"sv, "set_p_timeToTakeDamage"sv, "public override void set_p_timeToTakeDamage(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 23, -1},
+    {"RilisoftBot.MeleeBot"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "protected virtual void 丒丙丝上世丟丙丏丑() { }"sv, ""sv, 25, -1},
 }};
 }

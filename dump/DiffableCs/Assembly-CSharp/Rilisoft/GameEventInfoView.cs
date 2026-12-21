@@ -2,12 +2,12 @@ namespace Rilisoft;
 
 public class GameEventInfoView : MonoBehaviour
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
-	private 丝丒七不丟丄丕下丄 一丂丆上七专丂三下; //Field offset: 0x28
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private 业丕丆三丁丏丒且丒 丗丅丟世上丐丂上丝; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 下丟万丄丗丂丐东丙; //Field offset: 0x30
+	private Action 三下丑下丈东万业丁; //Field offset: 0x30
 
-	public event Action 下丟万丄丗丂丐东丙
+	public event Action 三下丑下丈东万业丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -18,7 +18,7 @@ public class GameEventInfoView : MonoBehaviour
 	public GameEventInfoView() { }
 
 	[CompilerGenerated]
-	public void add_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public void Hide() { }
 
@@ -27,8 +27,8 @@ public class GameEventInfoView : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public void Show(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	public void Show(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
 }

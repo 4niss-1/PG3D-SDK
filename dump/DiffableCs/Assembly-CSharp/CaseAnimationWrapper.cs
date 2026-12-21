@@ -2,32 +2,13 @@
 
 public class CaseAnimationWrapper : MonoBehaviour
 {
-	internal struct 七丙东世丒丒上下东
-	{
-		public 专丑业丆三专丄丂丂 丈七一丙丕丄丛丅万; //Field offset: 0x0
-		public 专丑业丆三专丄丂丂 丄丕丒丄世三丑一一; //Field offset: 0x4
-		public 丈丄丄世丁世丒丐不 专丂丁丞丙世丘丈三; //Field offset: 0x8
-		public bool 丝丝丘业东七东一丑; //Field offset: 0xC
-
-		public 七丙东世丒丒上下东(专丑业丆三专丄丂丂 丈七一丙丕丄丛丅万, 专丑业丆三专丄丂丂 丄丕丒丄世三丑一一, 丈丄丄世丁世丒丐不 专丂丁丞丙世丘丈三, bool 丝丝丘业东七东一丑) { }
-
-	}
-
-	internal enum 丈丄丄世丁世丒丐不 : int
-	{
-		accept = 0,
-		bet = 1,
-		betRise = 2,
-		change = 3,
-	}
-
 	[CompilerGenerated]
-	private sealed class 且业丒三世业丆丈业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄七丒丐世七专万丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CaseAnimationWrapper <>4__this; //Field offset: 0x20
-		public 丈丄丄世丁世丒丐不 type; //Field offset: 0x28
+		public 丈丂丙丗三下不丏丝 type; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -42,7 +23,7 @@ public class CaseAnimationWrapper : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且业丒三世业丆丈业(int <>1__state) { }
+		public 丄七丒丐世七专万丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,38 +41,57 @@ public class CaseAnimationWrapper : MonoBehaviour
 
 	}
 
+	internal struct 丅下世丁上与丆与不
+	{
+		public 丐丆专丈且三丏丞业 丏万丕丞丗业三东丄; //Field offset: 0x0
+		public 丐丆专丈且三丏丞业 专丑与业下丐丟丟不; //Field offset: 0x4
+		public 丈丂丙丗三下不丏丝 丆丂专丈丂丗丗丘丂; //Field offset: 0x8
+		public bool 三且丐丐万下东丗不; //Field offset: 0xC
+
+		public 丅下世丁上与丆与不(丐丆专丈且三丏丞业 丏万丕丞丗业三东丄, 丐丆专丈且三丏丞业 专丑与业下丐丟丟不, 丈丂丙丗三下不丏丝 丆丂专丈丂丗丗丘丂, bool 三且丐丐万下东丗不) { }
+
+	}
+
+	internal enum 丈丂丙丗三下不丏丝 : int
+	{
+		accept = 0,
+		bet = 1,
+		betRise = 2,
+		change = 3,
+	}
+
 	public Animator animPrev; //Field offset: 0x20
 	public Animator animNext; //Field offset: 0x28
 	public Transform casePrev; //Field offset: 0x30
 	public Transform caseNext; //Field offset: 0x38
 	public GameObject ParticleAccept; //Field offset: 0x40
 	public GameObject ParticleRise; //Field offset: 0x48
-	private GameObject[] 丗丄东与丝世专丙丟; //Field offset: 0x50
-	private GameObject 丒丆丐东三且丒丏东; //Field offset: 0x58
-	private GameObject 七且丝三业下下丐丛; //Field offset: 0x60
-	private float 专不丆业丘世万且丆; //Field offset: 0x68
-	private List<七丙东世丒丒上下东> 丆丈上万不丙丏专丘; //Field offset: 0x70
-	private string 丙丂丝上丅且丈丒丙; //Field offset: 0x78
+	private GameObject[] 丄丟丛丑三丁丅丒下; //Field offset: 0x50
+	private GameObject 下丛丏丁万丙万丂丐; //Field offset: 0x58
+	private GameObject 不丑万丞上丗丏一丕; //Field offset: 0x60
+	private float 丕丄与业下业三丛丅; //Field offset: 0x68
+	private List<丅下世丁上与丆与不> 丌业三世下专不业不; //Field offset: 0x70
+	private string 东上丛丆丏丐丈且与; //Field offset: 0x78
 
 	public CaseAnimationWrapper() { }
 
-	public void AddCaseAnimation(专丑业丆三专丄丂丂 丈七一丙丕丄丛丅万, 专丑业丆三专丄丂丂 丄丕丒丄世三丑一一, 丈丄丄世丁世丒丐不 专丂丁丞丙世丘丈三, bool 丝丝丘业东七东一丑) { }
+	public void AddCaseAnimation(丐丆专丈且三丏丞业 丏万丕丞丗业三东丄, 丐丆专丈且三丏丞业 专丑与业下丐丟丟不, 丈丂丙丗三下不丏丝 丆丂专丈丂丗丗丘丂, bool 三且丐丐万下东丗不) { }
 
 	public void ClearAnimations() { }
 
-	public void Initialize(string 丙丂丝上丅且丈丒丙) { }
+	public void Initialize(string 东上丛丆丏丐丈且与) { }
 
 	public void ResetState() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(且业丒三世业丆丈业))]
-	private IEnumerator 下丞丄与丐与丝丄丗(丈丄丄世丁世丒丐不 丐丄丈业丆七丆不丕) { }
+	private void 丆业丟丏上丛丆七下(string 丆下丅上丗丟一一丟) { }
 
-	private void 丙丐专丑丟丌丙丈丐(string 与丑一一且上丆丙丏) { }
+	private void 丐世丒一丐一一丕丞(丅下世丁上与丆与不 丆丂专丈丂丗丗丘丂) { }
 
-	private void 丞丒上三丄丗一丅丂(七丙东世丒丒上下东 专丂丁丞丙世丘丈三) { }
+	private GameObject 丕与丂丕丐东丗丟万(丐丆专丈且三丏丞业 三丟万丟丄丁丙丄一) { }
 
-	private GameObject 丞丘专专不丝丒丗万(专丑业丆三专丄丂丂 万丑丏一丟且丄丁丕) { }
+	[IteratorStateMachine(typeof(丄七丒丐世七专万丒))]
+	private IEnumerator 世且丝丕丞丁丞上丙(丈丂丙丗三下不丏丝 丟丆丆丐丝丙万丑且) { }
 
 }

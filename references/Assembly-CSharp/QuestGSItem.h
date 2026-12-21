@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"QuestGSItem"sv, "field"sv, "selfUpdate"sv, "public bool selfUpdate; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"QuestGSItem"sv, "method"sv, "QuestGSItem"sv, "public QuestGSItem() { }"sv, ""sv, 9, -1},
     {"QuestGSItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
-    {"QuestGSItem"sv, "method"sv, "UpdateQuestInfo"sv, "public void UpdateQuestInfo(丅丙专且世丟下万业 丒丛不上丌丟东上万) { }"sv, ""sv, 13, -1},
+    {"QuestGSItem"sv, "method"sv, "UpdateQuestInfo"sv, "public void UpdateQuestInfo(丌且丒丑丒丌丘下丌 丛丗丅丈且丛丆专丞) { }"sv, ""sv, 13, -1},
 }};
 }

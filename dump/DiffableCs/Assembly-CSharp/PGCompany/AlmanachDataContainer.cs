@@ -16,29 +16,29 @@ internal class AlmanachDataContainer
 	public class PriceContainer
 	{
 		[JsonProperty("h")]
-		internal 丑丑丗丂丝丗丕三专 WeaponReward; //Field offset: 0x10
+		internal 丅丂丈丄丆丟专丟万 WeaponReward; //Field offset: 0x10
 		[JsonProperty("c")]
-		internal 丑丑丗丂丝丗丕三专 WeaponRewardAsCollectionPart; //Field offset: 0x18
+		internal 丅丂丈丄丆丟专丟万 WeaponRewardAsCollectionPart; //Field offset: 0x18
 		[JsonProperty("p")]
-		internal 丑丑丗丂丝丗丕三专 WeaponAlternativePrice; //Field offset: 0x20
+		internal 丅丂丈丄丆丟专丟万 WeaponAlternativePrice; //Field offset: 0x20
 
 		public PriceContainer() { }
 
 	}
 
-	public class 世专三三不万三丗丛
+	public class 丌丁下七丐丛丕丅上
 	{
 		[JsonProperty("t")]
 		internal string Id; //Field offset: 0x10
-		[JsonProperty(PropertyName = "w", ItemConverterType = typeof(世七丟丘丙丞丒丞丝))]
-		internal List<丑丑丗丂丝丗丕三专> ItemIndexes; //Field offset: 0x18
+		[JsonProperty(PropertyName = "w", ItemConverterType = typeof(三上丆丌丙三丙丛万))]
+		internal List<丅丂丈丄丆丟专丟万> ItemIndexes; //Field offset: 0x18
 
-		public 世专三三不万三丗丛() { }
+		public 丌丁下七丐丛丕丅上() { }
 
 	}
 
 	[JsonProperty("c")]
-	internal List<世专三三不万三丗丛> WeaponSetsDataList; //Field offset: 0x10
+	internal List<丌丁下七丐丛丕丅上> WeaponSetsDataList; //Field offset: 0x10
 	[JsonProperty("a")]
 	internal Dictionary<ItemRarity, PriceContainer> PriceContainers; //Field offset: 0x18
 	[JsonProperty("r")]
@@ -50,6 +50,6 @@ internal class AlmanachDataContainer
 
 	public AlmanachDataContainer() { }
 
-	internal int 三一丏丙丝丅丞下丒(int 丛且且三业丕业世丞, int 丏丁丒丑世丄与业丂) { }
+	internal int 不专丛丁上万且丗专(int 丄业上丒三丛丒万丕, int 丟与万不丈专一丏上) { }
 
 }

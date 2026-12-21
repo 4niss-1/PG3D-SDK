@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PauseTapReceiver.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PauseTapReceiver"sv, "public class PauseTapReceiver : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PauseTapReceiver"sv, "field"sv, "七万下丝且业丏丏七"sv, "private static Action 七万下丝且业丏丏七; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"PauseTapReceiver"sv, "event"sv, "七万下丝且业丏丏七"sv, "internal static event Action 七万下丝且业丏丏七"sv, ""sv, 8, -1},
-    {"PauseTapReceiver.七万下丝且业丏丏七"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"PauseTapReceiver.七万下丝且业丏丏七"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PauseTapReceiver"sv, "field"sv, "丞丕丟上不七丞丅丙"sv, "private static Action 丞丕丟上不七丞丅丙; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PauseTapReceiver"sv, "event"sv, "丞丕丟上不七丞丅丙"sv, "internal static event Action 丞丕丟上不七丞丅丙"sv, ""sv, 8, -1},
+    {"PauseTapReceiver.丞丕丟上不七丞丅丙"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"PauseTapReceiver.丞丕丟上不七丞丅丙"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"PauseTapReceiver"sv, "method"sv, "PauseTapReceiver"sv, "public PauseTapReceiver() { }"sv, ""sv, 16, -1},
-    {"PauseTapReceiver"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }"sv, ""sv, 18, -1},
+    {"PauseTapReceiver"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }"sv, ""sv, 18, -1},
     {"PauseTapReceiver"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 20, -1},
-    {"PauseTapReceiver"sv, "method"sv, "一丝丏东丐且丆丁下"sv, "internal static void 一丝丏东丐且丆丁下(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"PauseTapReceiver"sv, "method"sv, "丞丙丁三丄不丕丝不"sv, "internal static void 丞丙丁三丄不丕丝不(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PauseTapReceiver"sv, "method"sv, "丂丞丂丂丗丟丞丕丕"sv, "internal static void 丂丞丂丂丗丟丞丕丕(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"PauseTapReceiver"sv, "method"sv, "专丙丁丒丑丁丙丕业"sv, "internal static void 专丙丁丒丑丁丙丕业(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

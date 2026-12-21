@@ -6,16 +6,16 @@ internal sealed class TemplateEventViewComonentStates : TemplateEventViewComonen
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__26_0; //Field offset: 0x8
-		public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__26_1; //Field offset: 0x10
+		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__26_0; //Field offset: 0x8
+		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__26_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 万丅下丂丆丑丛不万(与万丒丆丟丏丂丘万 p) { }
+		internal bool 上不丒丕丁万专丌丄(丌丞丂丕丘丌万不丆 p) { }
 
-		internal bool 丞丟丝丌下丒丞丒七(与万丒丆丟丏丂丘万 p) { }
+		internal bool 业丅世丟丕丂东丝丘(丌丞丂丕丘丌万不丆 p) { }
 
 	}
 
@@ -56,26 +56,26 @@ internal sealed class TemplateEventViewComonentStates : TemplateEventViewComonen
 
 	protected virtual void OnEnable() { }
 
-	private void 一上丝万丟七不一丕() { }
+	private void 丄不丝专七丂上丕三() { }
 
-	private void 下且丕丐不丞丐丗专(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	private void 万丞丏七与业丞三丑() { }
 
-	private void 丏丅丕丕丄丟丁丕丙() { }
+	private bool 丈且丏三不丏专丌三() { }
 
-	private void 丑丈丆与丄专丕不丑() { }
+	private void 与丗不一丗丗三丂业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丐丞东世丞丒丒丈丘() { }
 
-	private void 世丁丒丕丟下一丒丑() { }
+	private void 丑丄且专丌万丛不丑(bool 丞丒丄丗丁丝丑且东, bool 丒丞丛丅丄一七丆丄) { }
 
-	internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 业一丙丅丟丝东丑世(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
 
-	private void 业丌丗丝丑丑丂丟丝(bool 一丛丗世世丗丑丐与, bool 丄丐丌专万丅丛丆七) { }
+	private void 业丈与丕丘丂丟丆丂(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	private bool 东与丕上世丒丙世丆() { }
+	private void 业上丐东丝且万万丝() { }
 
-	private void 丝一丏上丑丕丛丕丟() { }
+	private void 业丙丛东业丑与世丈() { }
 
 }

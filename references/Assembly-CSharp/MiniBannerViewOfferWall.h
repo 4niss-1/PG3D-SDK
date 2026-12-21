@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/MiniBannerViewOfferW
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "MiniBannerViewOfferWall"sv, "internal sealed class MiniBannerViewOfferWall : UniversalMiniBannerView"sv, ""sv, 3, -1},
     {"MiniBannerViewOfferWall"sv, "field"sv, "offerWallView"sv, "private OfferWallView offerWallView; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
-    {"MiniBannerViewOfferWall"sv, "field"sv, "丏业丐下丙业丂丈丐"sv, "private 业丕丁不丗上丒丈丏 丏业丐下丙业丂丈丐; //Field offset: 0x80"sv, ""sv, 7, 128},
+    {"MiniBannerViewOfferWall"sv, "field"sv, "东业丂一东三丗一丟"sv, "private 且三丌丅世丈丕丟丗 东业丂一东三丗一丟; //Field offset: 0x80"sv, ""sv, 7, 128},
     {"MiniBannerViewOfferWall"sv, "method"sv, "MiniBannerViewOfferWall"sv, "public MiniBannerViewOfferWall() { }"sv, ""sv, 9, -1},
-    {"MiniBannerViewOfferWall"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(UniversalMiniBannerData 丝丗丅业专丆丑专丘, 业丕丁不丗上丒丈丏 专丝丅一丁三丕丘丂) { }"sv, ""sv, 11, -1},
+    {"MiniBannerViewOfferWall"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(UniversalMiniBannerData 丈丌与万丝丕丂丟专, 且三丌丅世丈丕丟丗 丞世与丞丘丒丑下丏) { }"sv, ""sv, 11, -1},
 }};
 }

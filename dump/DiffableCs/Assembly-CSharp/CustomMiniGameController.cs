@@ -2,69 +2,69 @@
 
 internal sealed class CustomMiniGameController : MonoBehaviour
 {
-	internal static bool 丑丏一一丅丐专东丐; //Field offset: 0x0
-	internal static string 世丄一丒丑丌世丕丕; //Field offset: 0x8
+	internal static bool 下丁上丌丐丝丁丑丘; //Field offset: 0x0
+	internal static string 丐不下与东三世丝且; //Field offset: 0x8
 	[CompilerGenerated]
-	private static CustomMiniGameController <丞丅丄下世且下丘专>k__BackingField; //Field offset: 0x10
+	private static CustomMiniGameController <丟丟丛丗且上丄丗丈>k__BackingField; //Field offset: 0x10
 	[SerializeField]
 	private GameObject _customPanel; //Field offset: 0x20
-	private string 丌世丏丞丁丁与丑七; //Field offset: 0x28
-	private float 丛丝丕世丅一丟万万; //Field offset: 0x30
-	private LoadingNGUIController 丏丛万与丈丈丗专丄; //Field offset: 0x38
+	private string 业丒下丁丞丒丒万丘; //Field offset: 0x28
+	private float 与丁下丝三丐东丄丂; //Field offset: 0x30
+	private LoadingNGUIController 东丟丆丗丛万丝丏业; //Field offset: 0x38
 	[SerializeField]
 	private GameObject _miniGamePanel; //Field offset: 0x40
-	private float 丗万丙世丞业丝不且; //Field offset: 0x48
+	private float 一世三丝丐东三下丝; //Field offset: 0x48
 	[SerializeField]
 	private GameObject _selectMapPanel; //Field offset: 0x50
-	private float 丈不丄三七丑不丁丌; //Field offset: 0x58
-	private float 东丗且与丟丁万丆丐; //Field offset: 0x5C
-	private bool 丆下丛丘专七万丝丞; //Field offset: 0x60
-	private int 东丌专丛下东丌三丏; //Field offset: 0x64
-	private int 丗丝丆丝丝七与丈丁; //Field offset: 0x68
-	private int 丝下丄丛丆丙上丁上; //Field offset: 0x6C
-	private int 丈丐丘丌丂丒下与丗; //Field offset: 0x70
-	private int 世丐丘上与丑丘丆与; //Field offset: 0x74
-	private int 丗丄万丈丐一上丕东; //Field offset: 0x78
-	private int 世不丒丕与丘丅丌不; //Field offset: 0x7C
-	private List<丙东丐不丘丝丂丞上> 不丏业丄丟丛丘丕丐; //Field offset: 0x80
-	private bool 丅丁丅下七丆丘丘上; //Field offset: 0x88
+	private float 东与丅万丂且丛丂丗; //Field offset: 0x58
+	private float 丘一丒丁丙与丒东丌; //Field offset: 0x5C
+	private bool 且业万丟业不业丟丅; //Field offset: 0x60
+	private int 丆丈业丛下丏丅丝丅; //Field offset: 0x64
+	private int 丕世丗东丟三丄下与; //Field offset: 0x68
+	private int 世丐丕丌专东丂丟丏; //Field offset: 0x6C
+	private int 世专万丑丂丂丙下不; //Field offset: 0x70
+	private int 丝三丟丈丆且丕丒丕; //Field offset: 0x74
+	private int 丝上丌三三且丕业丕; //Field offset: 0x78
+	private int 丕业万丐专丐丗丑丞; //Field offset: 0x7C
+	private List<丗丕与专上丝东丈且> 丆丑丌万丐丛丏七丆; //Field offset: 0x80
+	private bool 与一丑丛丞丌丂三七; //Field offset: 0x88
 	public UISprite fonMapPreview; //Field offset: 0x90
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	public string gameNameFilter; //Field offset: 0x98
 	public List<GameObject> gamesInfo; //Field offset: 0xA0
-	private string 丑丝丌丄丂丁三业七; //Field offset: 0xA8
+	private string 丝丐丅业万丗丝丒万; //Field offset: 0xA8
 	public GameObject grid; //Field offset: 0xB0
-	private bool 丅东丌丘丄丛丘三丄; //Field offset: 0xB8
-	private bool 丆丌丘专东丈丌世丆; //Field offset: 0xB9
-	private bool 丑丝丑专业丈七丅丗; //Field offset: 0xBA
-	private bool 专七三丝丑丕丏专丌; //Field offset: 0xBB
-	private bool 七丅丂下丌与丑三一; //Field offset: 0xBC
-	private bool 不丁三丒丟丁丂丐世; //Field offset: 0xBD
-	private bool 丌上丘一与丆上三七; //Field offset: 0xBE
-	private bool 丞与万丄三丁丆丈丞; //Field offset: 0xBF
-	private 丙东丐不丘丝丂丞上 丕丅丘丙丕丘丄东不; //Field offset: 0xC0
+	private bool 万七且丒世丈一万下; //Field offset: 0xB8
+	private bool 业丞丕丈下丁丙世丂; //Field offset: 0xB9
+	private bool 丟且丟下且丁丗丈丝; //Field offset: 0xBA
+	private bool 上业丕丗丑丆与丘与; //Field offset: 0xBB
+	private bool 丛世丐丂丕丘丅一丌; //Field offset: 0xBC
+	private bool 与三丟丟世丙丅丞丈; //Field offset: 0xBD
+	private bool 丆丏丌且丑丙七丌下; //Field offset: 0xBE
+	private bool 丟丛丆丁万丑丝丕三; //Field offset: 0xBF
+	private 丗丕与专上丝东丈且 丒专丟丁丗专专一丈; //Field offset: 0xC0
 	[SerializeField]
 	private GameObject loadingMapPanel; //Field offset: 0xC8
-	private IDisposable 世世世丕丝丗丕丝丏; //Field offset: 0xD0
-	private float 丐丐丕丑东三丅世丐; //Field offset: 0xD8
+	private IDisposable 丏丘丘上丞丆业丙东; //Field offset: 0xD0
+	private float 专丈丛不丂丏专丕丘; //Field offset: 0xD8
 	public GameObject mapPreviewTexture; //Field offset: 0xE0
 	[SerializeField]
 	private StartMiniGameGuiController miniGameController; //Field offset: 0xE8
-	private string 专丝丆丁丈不丁丝三; //Field offset: 0xF0
-	private Vector3 丁丂三上丏专丞世丛; //Field offset: 0xF8
-	private Texture 丂三丈丅丂万上丏丏; //Field offset: 0x108
+	private string 丟丂丌东且业业丒业; //Field offset: 0xF0
+	private Vector3 丄丂丈万丄丟丙丌下; //Field offset: 0xF8
+	private Texture 丑丌丞丁业业丗丗丄; //Field offset: 0x108
 	public Transform scrollViewSelectMapTransform; //Field offset: 0x110
 	public MapPreviewController selectMap; //Field offset: 0x118
 	public Transform selectMapPanelTransform; //Field offset: 0x120
 	public DisableObjectFromTimer serverIsNotAvalible; //Field offset: 0x128
-	private Vector3 丞万上丙丆世丞下丞; //Field offset: 0x130
+	private Vector3 丘丅丕不丁丆丘丐丝; //Field offset: 0x130
 
-	public bool 上且与丆丐丒专东丌
+	internal 丅丐不丈丐下丒丝丈 丙专下万东丝丙不万
 	{
-		 get { } //Length: 8
+		internal get { } //Length: 136
 	}
 
-	internal static CustomMiniGameController 丘下一丐丕丑与东丝
+	internal static CustomMiniGameController 业丈丌丄丗丄丆丏专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -72,9 +72,9 @@ internal sealed class CustomMiniGameController : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	internal 与丁东一丛丕不丄丞 丞丕丄丟丈丞丁丕丑
+	public bool 丛丐上丗丐丙丆丏一
 	{
-		internal get { } //Length: 136
+		 get { } //Length: 8
 	}
 
 	private static CustomMiniGameController() { }
@@ -91,13 +91,13 @@ internal sealed class CustomMiniGameController : MonoBehaviour
 
 	public void HandleBackButtonPressed() { }
 
-	public void HandleCreateRoomBtnClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleCreateRoomBtnClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void HandleJoinRoomFromEnterPasswordBtnClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleJoinRoomFromEnterPasswordBtnClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void HandleSearchBtnClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleSearchBtnClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void JoinToRoomPhoton(丙东丐不丘丝丂丞上 丁下专丐丘七丗丛三) { }
+	public void JoinToRoomPhoton(丗丕与专上丝东丈且 丕与丒丌与一下丂丄) { }
 
 	public void JoinToRoomPhotonAfterCheck() { }
 
@@ -109,68 +109,68 @@ internal sealed class CustomMiniGameController : MonoBehaviour
 
 	public void OnReceivedRoomListUpdate() { }
 
-	public void SetFonLoadingWaitForReset(string 丞上业万丝丙下丁丄 = "", bool 丕丒不丁丕世专丟丘 = false) { }
+	public void SetFonLoadingWaitForReset(string 七丕七丝不丄且丒三 = "", bool 与三丅东丗丐丞丅丂 = false) { }
 
 	public void ShowMiniGames() { }
 
 	private void Start() { }
 
-	public void UpdateFilteredRoomList(string 不丁世丝丏专丈丕丘) { }
+	public void UpdateFilteredRoomList(string 不丟丈丞丂业丘不丈) { }
 
 	private void UpdateFilteredRoomListInvoke() { }
 
 	[CompilerGenerated]
-	private static void 一业丛丈丂丆丗丏不(CustomMiniGameController 丞丟丙丅下万丒丙七) { }
-
-	private void 一丛丞丁丅丂丘业丞(bool 业且业且三丕丝丁丛) { }
+	private void 一丘东东丒业不丗丑() { }
 
 	[CompilerGenerated]
-	private bool 丁丂与丘万丄世丏与(SceneInfo 丛丟丆丅丆丞丟丗丁) { }
+	private bool 一东丝丕万丌三与丒(SceneInfo 且三业与丅一丐丒丝) { }
 
-	private static int 丄丁丄丞丏上万一丆(丙东丐不丘丝丂丞上 丛丟丆丅丆丞丟丗丁, 丙东丐不丘丝丂丞上 世下业丈东丟万丝丂) { }
+	private void 丂丂与上一且上丈丙(string 七丕七丝不丄且丒三 = "", bool 与三丅东丗丐丞丅丂 = false) { }
 
-	internal 与丁东一丛丕不丄丞 丄丌丂丗丄七专丅丒() { }
+	private void 丂丑上且丗万丑七丂() { }
 
-	private void 丆丈丏丗丛丙不万丂(string 丐且丈丑丏丌专丂不) { }
-
-	private void 丆东世下丐丁七七上(string 丞上业万丝丙下丁丄 = "", bool 丕丒不丁丕世专丟丘 = false) { }
-
-	private void 万七丙丂业丄丄丘万() { }
-
-	private void 万丝丟丕丑业业世丙(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 丈丌万丌丂且丑丄丐() { }
-
-	private void 专丟丟丙丁丑丏下专() { }
-
-	internal void 且专丅万丝上丛丟丄() { }
-
-	private void 丕丅丒丆丌丆丗丆世(bool 不三业丟东丕业丌且 = true, bool 丞世与丐世丁丞丝丈 = false) { }
-
-	private void 丕丒与丏丑丌丄世丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 丕丘东丑丌丄丅丟丐() { }
-
-	private bool 丕丞上东丌万东丏万(int 丝丐丟丄不丏丛下丞) { }
-
-	private void 世丝下专丑与丐不丄(string 丞上业万丝丙下丁丄) { }
-
-	private void 丘丙丂上丈专一专丑(string 丁丄丝丌丄丗丘世丂) { }
-
-	private void 丙丈东专丂丂丁丐丈() { }
-
-	private void 丙丙丒下丘丒专丞万(string 丂与丙丂丐丒七三一, bool 丕丒不丁丕世专丟丘) { }
+	private void 七且东丐丞业丞丁丙(string 一丕一丌丙七丌业丐) { }
 
 	[CompilerGenerated]
-	private void 丛下丟不下不丘丞丗() { }
+	private static void 七世世丅三三丅丂丄(CustomMiniGameController 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丛丏丙与丕业丙丅丈(GameInfo 丁丆不业丙丄丞丏万, int 东三丑丗丟丟丑丘与) { }
+	private bool 万万万世世上丂丄丙(int 三丑且且丈丄丝业丒) { }
+
+	private void 丈专丆丈丏丂世不丑(bool 丘不丅万且丄丛专七) { }
+
+	private static int 上丕丞丛丁丈七与丘(丗丕与专上丝东丈且 且三业与丅一丐丒丝, 丗丕与专上丝东丈且 丞丘丞丒丅三三丞丅) { }
+
+	private void 下下业丐与丒专丄丁(string 七丕七丝不丄且丒三) { }
+
+	private void 与丅丐下东丒丆业丁() { }
+
+	internal void 与丝丕万丅丒丛业丁() { }
+
+	private void 丐丁丕丝七丛丝丅丐(bool 丒丘上丈丒丑丏一丄 = true, bool 世丛丄丙丟丈世丒上 = false) { }
+
+	private void 丑东丆丙与不东丑丟(GameInfo 丙下丌专丝丁丞七丗, int 丄三东丂丘丅丅丄一) { }
+
+	private void 丕丗业丁丌与上下万() { }
+
+	private void 世丁丁丈丙丝丙且上(string 丞丟丘丂丆上丂丏丏, bool 与三丅东丗丐丞丅丂) { }
+
+	private void 世下三丆丟下丌丝丆() { }
+
+	private void 世丒丑丒东且世专与(string 业上业一丝不丞万且) { }
+
+	private void 丘不不专业丘与专不() { }
+
+	private void 丘丙业业丆丄丕丁丐() { }
+
+	private void 丙东世七丑丛且丄丗(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	internal 丅丐不丈丐下丒丝丈 业业丕丛丄专丂丏丄() { }
+
+	private void 丛丁丂丈丗万丆不丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 	[CompilerGenerated]
-	internal static CustomMiniGameController 丛丟丂丂丈上丟丒丑() { }
+	internal static CustomMiniGameController 丛丈丏一丛且丛丐丕() { }
 
-	private void 丞丌不下丈丑七丘丑() { }
-
-	private void 丟丗丂丌业万丗丌丌() { }
+	private void 丟丑丗丒丆丈下丈三() { }
 
 }

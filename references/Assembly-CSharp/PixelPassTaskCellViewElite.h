@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PixelPassTaskCellViewElite"sv, "internal sealed class PixelPassTaskCellViewElite : PixelPassTaskCellViewBase"sv, ""sv, 3, -1},
     {"PixelPassTaskCellViewElite"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"PixelPassTaskCellViewElite.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"PixelPassTaskCellViewElite.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<丞丁丙专东丌丟丕业, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"PixelPassTaskCellViewElite.<>c"sv, "field"sv, "<>9__1_0"sv, "public static Func<丘丒三丁丑丞丗丁丂, Boolean> <>9__1_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PixelPassTaskCellViewElite.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PixelPassTaskCellViewElite.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PixelPassTaskCellViewElite.<>c"sv, "method"sv, "东且丈上丐下丆东丌"sv, "internal bool 东且丈上丐下丆东丌(丞丁丙专东丌丟丕业 x) { }"sv, ""sv, 15, -1},
+    {"PixelPassTaskCellViewElite.<>c"sv, "method"sv, "丐上丘下不七丘世一"sv, "internal bool 丐上丘下不七丘世一(丘丒三丁丑丞丗丁丂 x) { }"sv, ""sv, 15, -1},
     {"PixelPassTaskCellViewElite"sv, "field"sv, "_progressBar"sv, "private SimpleProgressBarWithAnimation _progressBar; //Field offset: 0x78"sv, "[SerializeField]"sv, 20, 120},
     {"PixelPassTaskCellViewElite"sv, "method"sv, "PixelPassTaskCellViewElite"sv, "public PixelPassTaskCellViewElite() { }"sv, ""sv, 22, -1},
-    {"PixelPassTaskCellViewElite"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
+    {"PixelPassTaskCellViewElite"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
 }};
 }

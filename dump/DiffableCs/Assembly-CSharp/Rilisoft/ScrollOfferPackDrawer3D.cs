@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 丂丑且丅业丁不丅丁
+public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 且丘丌丙万且与丘丘
 {
 	[CompilerGenerated]
-	private sealed class 下丘下丛丅丆丄七丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丟丝下丟丒丑万丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 丂丑且丅�
 		}
 
 		[DebuggerHidden]
-		public 下丘下丛丅丆丄七丟(int <>1__state) { }
+		public 丕丟丝下丟丒丑万丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,10 +41,10 @@ public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 丂丑且丅�
 
 	}
 
-	private BaseOfferItemCellView 丙丂三丌且专下一一; //Field offset: 0x1A0
+	private BaseOfferItemCellView 丐丛业且业丕丛丟与; //Field offset: 0x1A0
 	[SerializeField]
 	private ScrollOfferPackItemExtendedView _itemExtendedView; //Field offset: 0x1A8
-	private UIWidget 丒不一专一万丗不万; //Field offset: 0x1B0
+	private UIWidget 上不上专专丈丝三业; //Field offset: 0x1B0
 	[SerializeField]
 	private GameObject _leftPlus; //Field offset: 0x1B8
 	[SerializeField]
@@ -53,16 +53,16 @@ public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 丂丑且丅�
 	private UITable _positionIndicatorsTable; //Field offset: 0x1C8
 	[SerializeField]
 	private GameObject _rightPlus; //Field offset: 0x1D0
-	private CancellationTokenSource 东丆丄丗专丟下专专; //Field offset: 0x1D8
+	private CancellationTokenSource 业世丙上丙上丆丙丂; //Field offset: 0x1D8
 
-	public virtual int 丂不丅与丒三丐业丒
-	{
-		 get { } //Length: 6
-	}
-
-	private UIWidget 丟丛业丕丏上丅一业
+	private UIWidget 七丒丂与且世丞丟丗
 	{
 		private get { } //Length: 167
+	}
+
+	public virtual int 下丐丙丒丂丑丄丟丗
+	{
+		 get { } //Length: 6
 	}
 
 	public ScrollOfferPackDrawer3D() { }
@@ -73,15 +73,15 @@ public class ScrollOfferPackDrawer3D : BaseScrollOfferPackDrawer, 丂丑且丅�
 
 	protected virtual void OnDisable() { }
 
-	public virtual bool Show(丈丌不丟丟万丌上世 丌丈上丈不丛丁丕一, BonusData 丄丝丁业且丙丛丈丐) { }
+	public virtual bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }
 
-	[IteratorStateMachine(typeof(下丘下丛丅丆丄七丟))]
-	private IEnumerator 下一丒丈世不业七下(CancellationToken 世丙上丙与不三上且) { }
+	protected virtual void 一丄丏三丒丆七上丅(BaseOfferItemCellView 丘丞丏下且丛丒上丈, BaseOfferItemCellView 丟丛上丗三丒丗丘丁) { }
 
-	protected virtual void 丌丘丘丁丂丛且专与(BaseOfferItemCellView 且丆丑不丄且丂东与, BaseOfferItemCellView 丌丆丆丘丞丁一丘且) { }
+	private UIWidget 一业丂丌一丘丙专七() { }
 
-	private void 世与万三丐丗丒丐东() { }
+	[IteratorStateMachine(typeof(丕丟丝下丟丒丑万丘))]
+	private IEnumerator 万世与上东丗万与不(CancellationToken 丏丙七丙丘与丅丏不) { }
 
-	private UIWidget 丙丒不丗与丏丂丑丅() { }
+	private void 丟丛丑东丏三上一丄() { }
 
 }

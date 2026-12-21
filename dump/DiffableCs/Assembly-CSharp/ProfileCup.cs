@@ -4,14 +4,14 @@
 [RequireComponent(typeof(UISprite))]
 public class ProfileCup : MonoBehaviour
 {
-	private UISprite 与且下丌丅与丆上丕; //Field offset: 0x20
+	private UISprite 丝上丙丆丕丆丘丞丂; //Field offset: 0x20
 	public RatingLeague League; //Field offset: 0x28
 	public GameObject Outline; //Field offset: 0x30
 	public GameObject LockedObject; //Field offset: 0x38
-	private LeaguesGUIController 丏丈丆丘丁丒不丕万; //Field offset: 0x40
-	private UICenterOnPanelComponent 专丂一丑专丌业三丕; //Field offset: 0x48
+	private LeaguesGUIController 丒上丁且与丆三丞丙; //Field offset: 0x40
+	private UICenterOnPanelComponent 一丅与且丗且一三丘; //Field offset: 0x48
 
-	public UISprite 七且丑丑丟三七丞丘
+	public UISprite 丞下一世丙一三丆丌
 	{
 		 get { } //Length: 99
 	}
@@ -24,6 +24,6 @@ public class ProfileCup : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丙丌丛丘丟丛且七丏() { }
+	private void 一丄丑上不丘专丗丞() { }
 
 }

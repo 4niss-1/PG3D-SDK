@@ -5,7 +5,7 @@ internal sealed class GameEventOpenChest : GameEventOpenChestBase
 	[SerializeField]
 	private Camera _camera; //Field offset: 0x208
 
-	internal static bool 丆不丕丄七丕专下丗
+	internal static bool 一丈丂专丏与丒且丟
 	{
 		internal get { } //Length: 208
 	}
@@ -14,8 +14,8 @@ internal sealed class GameEventOpenChest : GameEventOpenChestBase
 
 	public virtual void Show() { }
 
-	protected virtual void 上世丟丐丈丘丛丝丝() { }
+	protected virtual void 丐下与丑丛丘万丄与() { }
 
-	internal static bool 丘不丂与三丕丅业与() { }
+	internal static bool 丒丄与丂与下丌丘丈() { }
 
 }

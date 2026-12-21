@@ -1,15 +1,15 @@
 namespace Rilisoft;
 
-public class ClanChestUnlockWindow : MonoBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
+public class ClanChestUnlockWindow : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
 {
 	[CompilerGenerated]
-	private sealed class 七丌不丑与东丕与丄
+	private sealed class 丑世丒丂丈丝丝东丐
 	{
 		public string chestName; //Field offset: 0x10
 
-		public 七丌不丑与东丕与丄() { }
+		public 丑世丒丂丈丝丝东丐() { }
 
-		internal void 三丒丗丐丘世万丗丏(UILabel l) { }
+		internal void 丕丌上丄丂丈丝与丄(UILabel l) { }
 
 	}
 
@@ -25,11 +25,11 @@ public class ClanChestUnlockWindow : MonoBehaviour, 丝丆专丄丂七一丆丟,
 	private UILabel _priceLabel; //Field offset: 0x40
 	[SerializeField]
 	private UITable _priceTable; //Field offset: 0x48
-	private bool 丙专下与丐七丂丞下; //Field offset: 0x50
+	private bool 不且丒上万丐业一丝; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<Boolean> 丝世丑丝不丝且一丏; //Field offset: 0x58
+	private Action<Boolean> 东下七丑不一七一丞; //Field offset: 0x58
 
-	public event Action<Boolean> 丝世丑丝不丝且一丏
+	public event Action<Boolean> 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -37,29 +37,29 @@ public class ClanChestUnlockWindow : MonoBehaviour, 丝丆专丄丂七一丆丟,
 		 remove { } //Length: 172
 	}
 
-	private UIBasicSprite 三丗丘丟三丅丝且丕
-	{
-		private get { } //Length: 107
-	}
-
-	public override bool 丝丈丌丞一丆下丄丑
+	public override bool 丁丘东丑丅丙丒丂丘
 	{
 		 get { } //Length: 35
+	}
+
+	private UIBasicSprite 七丌丝与丟丂丑世丘
+	{
+		private get { } //Length: 107
 	}
 
 	public ClanChestUnlockWindow() { }
 
 	[CompilerGenerated]
-	public void add_OnHide(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public void add_OnHide(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	public override bool get___InterfaceEnabled() { }
 
 	public override void HideWindow() { }
 
 	[CompilerGenerated]
-	public void remove_OnHide(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnHide(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	public void Set(上丈七丟与丛丘丛专 丑且丁世丙下七丏丝) { }
+	public void Set(丁丁业丏丌丟丒一丒 丕七丏丞丕丏业丗万) { }
 
 	public override void ShowWindow() { }
 
@@ -67,6 +67,6 @@ public class ClanChestUnlockWindow : MonoBehaviour, 丝丆专丄丂七一丆丟,
 
 	public void U_Dismiss() { }
 
-	private UIBasicSprite 一与丈丒丈专丅丐专() { }
+	private UIBasicSprite 三丁丒下丝丟丞上不() { }
 
 }

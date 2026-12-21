@@ -2,15 +2,15 @@
 
 internal sealed class MapPopularityController : PGBehaviour
 {
-	internal static MapPopularityController 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static MapPopularityController 下专专丆丞下东丂万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 万丄丄业专上丑专上; //Field offset: 0x8
-	internal static Dictionary<Int32, Dictionary`2<Int32, Dictionary`2<String, Int32>>> 丐丑丏丞丅丟且一丕; //Field offset: 0x10
-	internal static Dictionary<Int32, Single> 丗丁丌丄丌且丝丄丁; //Field offset: 0x18
-	private List<与丁东一丛丕不丄丞> 丝与三丆上世丒丘万; //Field offset: 0x50
-	internal float 丂丕丐丏丏丗且丕一; //Field offset: 0x58
+	private static Action 专丆七丆三丏丌丗七; //Field offset: 0x8
+	internal static Dictionary<Int32, Dictionary`2<Int32, Dictionary`2<String, Int32>>> 丘丆丕七专丅上万丈; //Field offset: 0x10
+	internal static Dictionary<Int32, Single> 丘世且丈丝丁丌丌上; //Field offset: 0x18
+	private List<丅丐不丈丐下丒丝丈> 上丘三丛世丁三七丈; //Field offset: 0x50
+	internal float 一万上且且上丟世上; //Field offset: 0x58
 
-	internal static event Action 万丄丄业专上丑专上
+	internal static event Action 专丆七丆三丏丌丗七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -27,15 +27,15 @@ internal sealed class MapPopularityController : PGBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 丅不东不丙丛且丗丄(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 一丛丒丑且丟丄丏丞(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丑丛七丌丆丐丁上丝(int 且丛丄丞丘丛丘丗下) { }
+	internal void 丁丄下下丄丕丕专丈(List<丅丐不丈丐下丒丝丈> 丛丕丛丙丕丑丕专丒 = null) { }
 
-	private void 且丂与三七丕丗丟丘(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
+	internal static int 丄专且且丛丟丗丙丄(int 丌丅丙丂丘丗不且丒) { }
 
 	[CompilerGenerated]
-	internal static void 且丄丕丅下业丝七且(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 不一丕下万七丞万丑(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 业业世丒丟丆丌不丐(List<与丁东一丛丕不丄丞> 三下专下丞丏丂万七 = null) { }
+	private void 专不业丘万万下丅丕(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
 
 }

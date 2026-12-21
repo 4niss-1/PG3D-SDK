@@ -44,7 +44,7 @@ inline constexpr std::array<Declaration, 75> declarations{{
     {"System.Collections.Concurrent.ConcurrentQueue.Segment"sv, "property"sv, "Capacity"sv, "internal int Capacity"sv, ""sv, 71, -1},
     {"System.Collections.Concurrent.ConcurrentQueue.Segment.Capacity"sv, "accessor"sv, "get"sv, "internal get { } //Length: 26"sv, ""sv, 73, -1},
     {"System.Collections.Concurrent.ConcurrentQueue.Segment"sv, "property"sv, "FreezeOffset"sv, "internal int FreezeOffset"sv, ""sv, 76, -1},
-    {"System.Collections.Concurrent.ConcurrentQueue.Segment.FreezeOffset"sv, "accessor"sv, "get"sv, "internal get { } //Length: 28"sv, ""sv, 78, -1},
+    {"System.Collections.Concurrent.ConcurrentQueue.Segment.FreezeOffset"sv, "accessor"sv, "get"sv, "internal get { } //Length: 312"sv, ""sv, 78, -1},
     {"System.Collections.Concurrent.ConcurrentQueue.Segment"sv, "method"sv, "Segment"sv, "public Segment(int boundedLength) { }"sv, ""sv, 81, -1},
     {"System.Collections.Concurrent.ConcurrentQueue.Segment"sv, "method"sv, "EnsureFrozenForEnqueues"sv, "internal void EnsureFrozenForEnqueues() { }"sv, ""sv, 83, -1},
     {"System.Collections.Concurrent.ConcurrentQueue.Segment"sv, "method"sv, "get_Capacity"sv, "internal int get_Capacity() { }"sv, ""sv, 85, -1},

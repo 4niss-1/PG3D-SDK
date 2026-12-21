@@ -6,17 +6,17 @@ public class CraftCategoryView : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丁下丝丕丞丈不丘与, Boolean> <>9__6_0; //Field offset: 0x8
+		public static Func<丈丌丗丟万丄丐丛丗, Boolean> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 且与丞下万丗丘且丂(丁下丝丕丞丈不丘与 i) { }
+		internal bool 丝丐上丘上丅且丐丐(丈丌丗丟万丄丐丛丗 i) { }
 
 	}
 
-	private Color 丏三与丂下上万不丂; //Field offset: 0x20
+	private Color 不丘业丒丌七下丝不; //Field offset: 0x20
 	[SerializeField]
 	private LobbyItemGroupType _groupType; //Field offset: 0x30
 	[SerializeField]

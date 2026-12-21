@@ -87,40 +87,40 @@ public class GuiSettings : ScriptableObject
 
 	internal Dictionary<String, String> get_textureDict() { }
 
-	internal void 丅丐丄丁上且丆丈丗(string 丞七专万丞丐一三丒, string 丒不丈七东东丑且上) { }
+	internal void 一上七丞下丌一丙丙(string 丆万丘丑七专丆七且, string 丐业三三丛丙丗丁丟) { }
 
-	internal string 丆丄下丑七丙丝丗业(string 丞七专万丞丐一三丒) { }
+	internal Color 丂不丑丙且丆丅丂东(string 丆万丘丑七专丆七且) { }
 
-	internal string 万丑丗丁不丌丆丂丟(string 丞七专万丞丐一三丒) { }
+	internal string 丂丝丞与万且上丘丂(string 丆万丘丑七专丆七且) { }
 
-	internal void 三丌丒且丑丒丏上丒(string 丞七专万丞丐一三丒, Vector3 丏上丗七丙丈下丑上) { }
+	internal void 七且三丐丘丑丆与丁(string 丆万丘丑七专丆七且, string 丕七丁丈丏丒万业上) { }
 
-	internal void 下七世与丌下丟丆世(string 丞七专万丞丐一三丒, string 丘丐且专业万丙丑丈) { }
+	internal string 丆丌丌丝专丝万丕丙(string 丆万丘丑七专丆七且) { }
 
-	internal void 下万丟丙丌丈丙业丝(string 丞七专万丞丐一三丒, string 丈专丘丄丈丛东丛丞) { }
+	internal void 万与丐一一三丕丕丙(string 丆万丘丑七专丆七且, string 丁丏七丞三丝丘三丌) { }
 
-	internal string 丌丙丗三丏丈丘丁业(string 丞七专万丞丐一三丒) { }
+	internal void 丈丑丒下一东丗丌业(string 丆万丘丑七专丆七且, string 上不丘丏丒丑丝丐丌) { }
 
-	internal string 丌业丒下丝丗一下丅(string 丞七专万丞丐一三丒) { }
+	internal string 三三万丐丑不丈丁丝(string 丆万丘丑七专丆七且) { }
 
-	internal void 不丌丒与丐不下丘丅(string 丞七专万丞丐一三丒, string 丄东丝世七丗丂一万) { }
+	internal void 不业东三丑世丅丘丅(string 丆万丘丑七专丆七且, Color 丌丆丗丙专丄东与丕) { }
 
-	internal Color 不业专丆世丄世七七(string 丞七专万丞丐一三丒) { }
+	internal void 丏与丘三丑丑丑且丝(string 丆万丘丑七专丆七且, Vector3 丆丆丄世不丆丘三丂) { }
 
-	internal string 丑万上丑下万丗专丑(string 丞七专万丞丐一三丒) { }
+	internal void 丐丏丒业丐丁丐且丄(string 丆万丘丑七专丆七且, Vector3 七万丁丞丒丒丘丛万) { }
 
-	internal void 丒上丂丑不三丗东丁(string 丞七专万丞丐一三丒, string 丕东丟专且丁丒丁丑) { }
+	internal void 丑丕丑且丘丞丑丘丞(string 丆万丘丑七专丆七且, string 丄三丘丞丒丗与丘丌) { }
 
-	internal Vector3 丒世丁丁专丌业丄世(string 丞七专万丞丐一三丒) { }
+	internal Vector3 且丄丄世丒丂丈丛丒(string 丆万丘丑七专丆七且) { }
 
-	internal void 丗上专万与与七下丛(string 丞七专万丞丐一三丒, Vector3 上丁丄东专丅丂丏下) { }
+	internal Vector3 丙丈七三丝丈七世上(string 丆万丘丑七专丆七且) { }
 
-	internal string 丗丕与丝丛丈上上丐(string 丞七专万丞丐一三丒) { }
+	internal string 业丈丘七东丆东丝丁(string 丆万丘丑七专丆七且) { }
 
-	internal void 丗世世丌丂丟业且丕(string 丞七专万丞丐一三丒, string 丗上与丕丘丌七丕丐) { }
+	internal string 东丁丆下不丂丄丙与(string 丆万丘丑七专丆七且) { }
 
-	internal Vector3 丕丂一丁专丂三丘丏(string 丞七专万丞丐一三丒) { }
+	internal string 丞丘上东丒业下丁丘(string 丆万丘丑七专丆七且) { }
 
-	internal void 业下丆丈下专丟丞丑(string 丞七专万丞丐一三丒, Color 丘东专丑七丗丌业世) { }
+	internal void 丟丗万丛丙下东七丁(string 丆万丘丑七专丆七且, string 且七七丏丐丘丂与丕) { }
 
 }

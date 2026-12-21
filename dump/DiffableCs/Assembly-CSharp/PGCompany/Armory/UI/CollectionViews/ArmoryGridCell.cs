@@ -3,7 +3,7 @@ namespace PGCompany.Armory.UI.CollectionViews;
 internal class ArmoryGridCell : EndlessScrollCell
 {
 	[CompilerGenerated]
-	private static Action<丌丗丝丏上下下与丕> 七万丗丐万丘世丆业; //Field offset: 0x0
+	private static Action<七丛专丕丙且丌业丂> 七丕丆丘丟东丘丏丏; //Field offset: 0x0
 	[SerializeField]
 	private InventoryItemView _inventoryItemView; //Field offset: 0x50
 	[SerializeField]
@@ -14,9 +14,9 @@ internal class ArmoryGridCell : EndlessScrollCell
 	private LoopContentArmoryCell _loopContentArmoryCell; //Field offset: 0x68
 	[SerializeField]
 	protected TagSpecificObject tagSpecificObject; //Field offset: 0x70
-	private 丌丗丝丏上下下与丕 丄丙丕丌一丐东不丁; //Field offset: 0x78
+	private 七丛专丕丙且丌业丂 丐丐丙丛丗丏丛七丐; //Field offset: 0x78
 
-	internal static event Action<丌丗丝丏上下下与丕> 七万丗丐万丘世丆业
+	internal static event Action<七丛专丕丙且丌业丂> 七丕丆丘丟东丘丏丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -24,7 +24,7 @@ internal class ArmoryGridCell : EndlessScrollCell
 		internal remove { } //Length: 215
 	}
 
-	internal 丌丗丝丏上下下与丕 丌丗丝丏上下下与丕
+	internal 七丛专丕丙且丌业丂 七丛专丕丙且丌业丂
 	{
 		internal get { } //Length: 5
 	}
@@ -35,14 +35,14 @@ internal class ArmoryGridCell : EndlessScrollCell
 
 	public void U_ShowArmoryInfoScreen() { }
 
-	[CompilerGenerated]
-	internal static void 丂丒丏丝与且丘且下(Action<丌丗丝丏上下下与丕> 丞丟丙丅下万丒丙七) { }
+	internal 七丛专丕丙且丌业丂 且丄且丟丁东世丗世() { }
 
 	[CompilerGenerated]
-	internal static void 七丙丏万丆丌丌丝丅(Action<丌丗丝丏上下下与丕> 丞丟丙丅下万丒丙七) { }
+	internal static void 丕丄丄丘三业一上丁(Action<七丛专丕丙且丌业丂> 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 世丅专与且万丌丗七(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	internal void 丘丅业丅不丑丟丗丟(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
 
-	internal 丌丗丝丏上下下与丕 丞东丏丛丏与丑世与() { }
+	[CompilerGenerated]
+	internal static void 丞与丘丂丝专三丂丗(Action<七丛专丕丙且丌业丂> 丒丂丐丘丂三丅丐丕) { }
 
 }

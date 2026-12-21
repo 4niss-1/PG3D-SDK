@@ -2,7 +2,7 @@
 
 public class ClanRequestsWrapGridItem : DynamicWrapGridItem
 {
-	private bool 丁丝丟丒丕上丏丘丕; //Field offset: 0x30
+	private bool 丞一丞东丐丄东上丛; //Field offset: 0x30
 	[SerializeField]
 	private UILabel levelLabel; //Field offset: 0x38
 	[SerializeField]
@@ -11,7 +11,7 @@ public class ClanRequestsWrapGridItem : DynamicWrapGridItem
 	private UILabel nameLabel; //Field offset: 0x48
 	[SerializeField]
 	protected GameObject parentPanel; //Field offset: 0x50
-	private 丕丄丕七丂不丂丁丁 丅丁世丈丏丅丑丞丕; //Field offset: 0x58
+	private 丅不世丘丙专丛三丐 丂丆丁万丏丗丌丞丘; //Field offset: 0x58
 	[SerializeField]
 	private UILabel rateLabel; //Field offset: 0x60
 	[SerializeField]
@@ -31,13 +31,13 @@ public class ClanRequestsWrapGridItem : DynamicWrapGridItem
 
 	public void U_RejectClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
-	private void 七丛丗丈丌七丝万丕(int 三万丒丁与丕一一丘) { }
+	private void 丑七丂丟不丅丌丒与(int 丘一万一上丒七丌与) { }
+
+	private void 丒三丑丌七东丕七丑(string 丝丑七丌万丁丆七丏) { }
 
 	[CompilerGenerated]
-	private void 丄业丌丏丏丝丕七业(bool 一东丏不丗下丛专世) { }
-
-	private void 丑丗丗丙丛丙丆不丙(string 丙丁丆专丘丆与丌上) { }
+	private void 丝丐专一丕业与丟丗(bool 丏一丒专丗专丘丒七) { }
 
 }

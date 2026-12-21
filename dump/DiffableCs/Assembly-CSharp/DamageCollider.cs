@@ -5,11 +5,11 @@ public class DamageCollider : MonoBehaviour
 	public float damagePercent; //Field offset: 0x20
 	public float frequency; //Field offset: 0x24
 	public bool isOneTimeDamage; //Field offset: 0x28
-	public 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x2C
+	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x2C
 	public bool instantKill; //Field offset: 0x30
-	private bool 丘丞丘丒上丙一丒业; //Field offset: 0x31
-	private float 七东七且万丗且上丂; //Field offset: 0x34
-	private bool 且丈三丙丝丑丆七丏; //Field offset: 0x38
+	private bool 且下丛丅丒专丐丈世; //Field offset: 0x31
+	private float 丄下丟丗下丒丄下丕; //Field offset: 0x34
+	private bool 三下丆丟七专与丙下; //Field offset: 0x38
 
 	public DamageCollider() { }
 
@@ -21,6 +21,6 @@ public class DamageCollider : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丕上七上丏七丐丈丌() { }
+	private void 丅专丒丐丞丏万丑丄() { }
 
 }

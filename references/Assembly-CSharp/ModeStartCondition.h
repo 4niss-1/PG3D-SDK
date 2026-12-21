@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ModeStartCondition.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ModeStartCondition"sv, "public abstract class ModeStartCondition : PhotonEventBehaviour"sv, ""sv, 3, -1},
-    {"ModeStartCondition"sv, "field"sv, "丂下与丂下三东与丐"sv, "private Action 丂下与丂下三东与丐; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 6, 48},
-    {"ModeStartCondition"sv, "event"sv, "丂下与丂下三东与丐"sv, "internal event Action 丂下与丂下三东与丐"sv, ""sv, 8, -1},
-    {"ModeStartCondition.丂下与丂下三东与丐"sv, "accessor"sv, "add"sv, "internal add { } //Length: 158"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"ModeStartCondition.丂下与丂下三东与丐"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"ModeStartCondition"sv, "field"sv, "上丕丕专丌不东丙丕"sv, "private Action 上丕丕专丌不东丙丕; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 6, 48},
+    {"ModeStartCondition"sv, "event"sv, "上丕丕专丌不东丙丕"sv, "internal event Action 上丕丕专丌不东丙丕"sv, ""sv, 8, -1},
+    {"ModeStartCondition.上丕丕专丌不东丙丕"sv, "accessor"sv, "add"sv, "internal add { } //Length: 158"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"ModeStartCondition.上丕丕专丌不东丙丕"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 158"sv, "[CompilerGenerated]"sv, 13, -1},
     {"ModeStartCondition"sv, "method"sv, "ModeStartCondition"sv, "protected ModeStartCondition() { }"sv, ""sv, 16, -1},
-    {"ModeStartCondition"sv, "method"sv, "一七下丄七丐丘丈且"sv, "internal void 一七下丄七丐丘丈且(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"ModeStartCondition"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal abstract void 上上与丛专丏丒丆业() { }"sv, ""sv, 21, -1},
-    {"ModeStartCondition"sv, "method"sv, "下专不丛东丛七丙丆"sv, "protected override void 下专不丛东丛七丙丆() { }"sv, ""sv, 23, -1},
-    {"ModeStartCondition"sv, "method"sv, "丙丌丘丒丄丒丛东丌"sv, "internal void 丙丌丘丒丄丒丛东丌(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"ModeStartCondition"sv, "method"sv, "丁不丗丒下丁丑丑三"sv, "internal void 丁不丗丒下丁丑丑三(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"ModeStartCondition"sv, "method"sv, "与丌一三丐一丙丈业"sv, "internal void 与丌一三丐一丙丈业(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"ModeStartCondition"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal abstract void 丒丙丝上世丟丙丏丑() { }"sv, ""sv, 24, -1},
+    {"ModeStartCondition"sv, "method"sv, "世一丁上上丐丛丒丕"sv, "protected override void 世一丁上上丐丛丒丕() { }"sv, ""sv, 26, -1},
 }};
 }

@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHEntityTab"sv, "internal class GMHEntityTab : SelectableButton"sv, ""sv, 3, -1},
     {"PGCompany.GameModeHub.GMHEntityTab"sv, "field"sv, "widget"sv, "internal UIWidget widget; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
     {"PGCompany.GameModeHub.GMHEntityTab"sv, "field"sv, "entityView"sv, "protected GMHEntityView entityView; //Field offset: 0x88"sv, "[SerializeField]"sv, 8, 136},
-    {"PGCompany.GameModeHub.GMHEntityTab"sv, "field"sv, "且一专丛丗丌业且丟"sv, "protected 万丌丘丂三与丒不丂 且一专丛丗丌业且丟; //Field offset: 0x90"sv, ""sv, 9, 144},
-    {"PGCompany.GameModeHub.GMHEntityTab"sv, "property"sv, "丒业丌东丒上丑丑三"sv, "internal 万丌丘丂三与丒不丂 丒业丌东丒上丑丑三"sv, ""sv, 11, -1},
-    {"PGCompany.GameModeHub.GMHEntityTab.丒业丌东丒上丑丑三"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 13, -1},
+    {"PGCompany.GameModeHub.GMHEntityTab"sv, "field"sv, "丒不丝丛丆丒丕一上"sv, "protected 不世业丑不丂与不丈 丒不丝丛丆丒丕一上; //Field offset: 0x90"sv, ""sv, 9, 144},
+    {"PGCompany.GameModeHub.GMHEntityTab"sv, "property"sv, "一丆丂三三丌一丟丐"sv, "internal 不世业丑不丂与不丈 一丆丂三三丌一丟丐"sv, ""sv, 11, -1},
+    {"PGCompany.GameModeHub.GMHEntityTab.一丆丂三三丌一丟丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 8"sv, ""sv, 13, -1},
     {"PGCompany.GameModeHub.GMHEntityTab"sv, "method"sv, "GMHEntityTab"sv, "public GMHEntityTab() { }"sv, ""sv, 16, -1},
-    {"PGCompany.GameModeHub.GMHEntityTab"sv, "method"sv, "且丕丙丈丈丈丗丞下"sv, "internal 万丌丘丂三与丒不丂 且丕丙丈丈丈丗丞下() { }"sv, ""sv, 18, -1},
-    {"PGCompany.GameModeHub.GMHEntityTab"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 20, -1},
+    {"PGCompany.GameModeHub.GMHEntityTab"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 18, -1},
+    {"PGCompany.GameModeHub.GMHEntityTab"sv, "method"sv, "丙与丕丛丄丐丅业丝"sv, "internal 不世业丑不丂与不丈 丙与丕丛丄丐丅业丝() { }"sv, ""sv, 20, -1},
 }};
 }

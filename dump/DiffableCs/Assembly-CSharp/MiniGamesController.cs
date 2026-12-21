@@ -1,16 +1,16 @@
 //Type is in global namespace
 
-internal class MiniGamesController : MonoBehaviour, 丌三业丗丞与丕下丅
+internal class MiniGamesController : MonoBehaviour, 丂丘东丈三丏专丈专
 {
-	private struct 与丈丞业专丂东世丟
+	private struct 丟丆且丗丈丗丙丗三
 	{
-		public float 丏三丞丏丞丞丒三丙; //Field offset: 0x0
-		public float 丁丑一丁丅丝与丞丝; //Field offset: 0x4
+		public float 丅且丑丙专丞丙丗丗; //Field offset: 0x0
+		public float 丘业丌东丄丐三丒丂; //Field offset: 0x4
 
 	}
 
-	private static readonly IDictionary<与丁东一丛丕不丄丞, 与丈丞业专丂东世丟> 下丄业一丞万东专丟; //Field offset: 0x0
-	private static MiniGamesController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	private static readonly IDictionary<丅丐不丈丐下丒丝丈, 丟丆且丗丈丗丙丗三> 丈丝东上丘不丅与丗; //Field offset: 0x0
+	private static MiniGamesController 丏世丑丌且丂业丒世; //Field offset: 0x8
 	public bool isStartGame; //Field offset: 0x20
 	public bool isStartTimer; //Field offset: 0x21
 	public bool isShowGo; //Field offset: 0x22
@@ -23,25 +23,25 @@ internal class MiniGamesController : MonoBehaviour, 丌三业丗丞与丕下丅
 	public float gameTimer; //Field offset: 0x30
 	[HideInInspector]
 	public float timeInGame; //Field offset: 0x34
-	private float 下丟且丒东专丙业丈; //Field offset: 0x38
-	private float 丌丈丗丁世一丁丆丆; //Field offset: 0x3C
-	private int 丕丆世丛丌丒丈东丅; //Field offset: 0x40
+	private float 丟丕丁东专丆东丄丑; //Field offset: 0x38
+	private float 丑丛丈业丄不三丗丑; //Field offset: 0x3C
+	private int 丛丏世丐丁丏上丐丂; //Field offset: 0x40
 	public int minCountPlayer; //Field offset: 0x44
 	public bool isEnd; //Field offset: 0x48
 	public bool isDraw; //Field offset: 0x49
-	private int 丗丕一七丌一三丝上; //Field offset: 0x4C
+	private int 丙丂丗丏与上丐丏丈; //Field offset: 0x4C
 	[HideInInspector]
 	public int playersOnStart; //Field offset: 0x50
 	[HideInInspector]
 	public PhotonView photonView; //Field offset: 0x58
-	internal Dictionary<String, 丆不一专万丒下上丅> 丝且丂丒丛不丕业下; //Field offset: 0x60
-	private string 丞七业下世丙丞丛不; //Field offset: 0x68
-	private string 一且丒丙丂东三不不; //Field offset: 0x70
-	private string 丝丅丛丐丕东丅不万; //Field offset: 0x78
-	private double 丕丌丁丛不不与丝丕; //Field offset: 0x80
-	internal bool 丁专丕一丁丒丘丈丞; //Field offset: 0x88
+	internal Dictionary<String, 丅一三丝丅丗丅不三> 丞世丁丐专丅丄丐丏; //Field offset: 0x60
+	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x68
+	private string 丑与丈丅丏一上丘三; //Field offset: 0x70
+	private string 丐上丘丁丑丐专与丗; //Field offset: 0x78
+	private double 丘丈丐丈丕丝丘不丛; //Field offset: 0x80
+	internal bool 丝丒万丏与丘丕下一; //Field offset: 0x88
 
-	internal static MiniGamesController 丑一三丏不丞上丅万
+	internal static MiniGamesController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 79
 	}
@@ -58,7 +58,7 @@ internal class MiniGamesController : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	private void OnDisable() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	public void OnPlayerRespawn() { }
 
@@ -68,30 +68,30 @@ internal class MiniGamesController : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	public void UpdatePlayerScores() { }
 
-	private void 一丟丝一业丗丙专丐() { }
+	protected override void 丂上丄丄丈丘丞丙丗() { }
 
-	internal void 七七丙丘丏丛一业下(float 丄专丛丗与与丒丌丁) { }
+	internal void 丂不三不三丐丐丒丏() { }
 
-	private void 七专七三一不丆三丞() { }
+	internal void 丄丂丐丅丗丐丐东不(float 丂丟七万且丆不业丕) { }
 
-	private void 三丟丑世业丐丈丞丙() { }
+	private void 丄万丒丆丛丏丞丛丁() { }
 
-	internal void 上与万丂丑丝丟丄丐(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal void 丈世世丗丗万丝丑丁(float 下丙且丅丂三丛下世) { }
 
-	internal static MiniGamesController 丌丗丆丌不丑丝世下() { }
+	private void 下丟不丆丗不一世丛() { }
 
-	private void 不丄三专丐丄丑丅专() { }
+	internal void 与不丈世一下丗丅丙(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	internal void 丏丝丛丂丕且丟下三() { }
+	internal void 专丅丄世丒东下与丞() { }
 
-	internal void 丏丞丈且丄丘一一丛(bool 万三业业下与万丄丛) { }
+	internal static MiniGamesController 专丅丈丅丗七一丕丛() { }
 
-	internal void 专上丆三世丕东丗丒(float 业专丈七且上万丝丈) { }
+	private void 丕一丑丏丗专丛丞七() { }
 
-	protected override void 丕专丝丏三东且丈三() { }
+	internal void 丕丏丄丙丙丗世丒专(float 丐上丅丏丑丐丐业丙) { }
 
-	internal void 丕丗丘三丟丌不东丄() { }
+	private void 东丝七且丕丅世丘不() { }
 
-	internal void 丞不丏丞丆丛专业三(float 丕三丐且世一丅丝丂) { }
+	internal void 丟丐万下丞三下丘与(bool 且丁丈丁与丁丄丞丐) { }
 
 }

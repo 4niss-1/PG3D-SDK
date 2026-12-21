@@ -5,8 +5,8 @@ public class AnimatedColor : MonoBehaviour
 {
 	public Color color; //Field offset: 0x20
 	public bool animateMaterial; //Field offset: 0x30
-	private UIWidget 丕丅丕丙丄不丄丑三; //Field offset: 0x38
-	private Material 丑业三丛丞丝丑丈三; //Field offset: 0x40
+	private UIWidget 丟专丞丆与丌丄且且; //Field offset: 0x38
+	private Material 丏与丆丁世一丅丂丌; //Field offset: 0x40
 
 	public AnimatedColor() { }
 

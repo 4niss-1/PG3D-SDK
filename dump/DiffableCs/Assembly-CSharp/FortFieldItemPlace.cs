@@ -11,8 +11,8 @@ internal sealed class FortFieldItemPlace : MonoBehaviour
 
 	public FortFieldItemPlace() { }
 
-	internal void 万丑丒丙丙丐丛且丒(int 东三丑丗丟丟丑丘与) { }
+	internal void 丁七七下丄丄丌丑丅(GameObject 丞丞丞丌东与丕不上, int 丄三东丂丘丅丅丄一) { }
 
-	internal void 世丌东丄丁丅一下下(GameObject 业下丙丁丝丁上丏世, int 东三丑丗丟丟丑丘与) { }
+	internal void 丕七专丁世丅不丌业(int 丄三东丂丘丅丅丄一) { }
 
 }

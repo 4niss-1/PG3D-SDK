@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.ItemEffectUI"sv, "field"sv, "_nameLabel"sv, "private UILabel _nameLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.ItemEffectUI"sv, "field"sv, "_icon"sv, "private UISprite _icon; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.ItemEffectUI"sv, "method"sv, "ItemEffectUI"sv, "public ItemEffectUI() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ItemEffectUI"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 12, -1},
-    {"PGCompany.ItemEffectUI"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(丑不七丐万三业七丟 七不与丅丛丌下东三) { }"sv, ""sv, 14, -1},
+    {"PGCompany.ItemEffectUI"sv, "method"sv, "丆丛丁丂东丕丑与丄"sv, "internal void 丆丛丁丂东丕丑与丄(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 12, -1},
+    {"PGCompany.ItemEffectUI"sv, "method"sv, "丆丛丁丂东丕丑与丄"sv, "internal void 丆丛丁丂东丕丑与丄(丟丐丐东三丙丏丛丗 丛丕丏上丄丙丙三丏) { }"sv, ""sv, 14, -1},
 }};
 }

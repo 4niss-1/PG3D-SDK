@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ReturnToMainMenu.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ReturnToMainMenu"sv, "public class ReturnToMainMenu : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ReturnToMainMenu"sv, "field"sv, "丟丛丕丈丟丝专三丈"sv, "private bool 丟丛丕丈丟丝专三丈; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ReturnToMainMenu"sv, "field"sv, "丌丅丞丙三丛丞丙丐"sv, "private bool 丌丅丞丙三丛丞丙丐; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ReturnToMainMenu"sv, "method"sv, "ReturnToMainMenu"sv, "public ReturnToMainMenu() { }"sv, ""sv, 7, -1},
     {"ReturnToMainMenu"sv, "method"sv, "GoBackToMainMenu"sv, "public void GoBackToMainMenu() { }"sv, ""sv, 9, -1},
     {"ReturnToMainMenu"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"ReturnToMainMenu"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
     {"ReturnToMainMenu"sv, "method"sv, "Start"sv, "public void Start() { }"sv, ""sv, 15, -1},
     {"ReturnToMainMenu"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
-    {"ReturnToMainMenu"sv, "method"sv, "不万上业三丐丂丕丐"sv, "private void 不万上业三丐丂丕丐(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }"sv, ""sv, 19, -1},
+    {"ReturnToMainMenu"sv, "method"sv, "且且丆丒东上丁三丅"sv, "private void 且且丆丒东上丁三丅(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 上丙一一丛丏上东七) { }"sv, ""sv, 19, -1},
 }};
 }

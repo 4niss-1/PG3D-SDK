@@ -22,7 +22,7 @@ public abstract class KeyedCollection : Collection<TItem>
 
 	private List<TItem> Items
 	{
-		private get { } //Length: 283
+		private get { } //Length: 134
 	}
 
 	protected KeyedCollection`2() { }

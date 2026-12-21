@@ -2,7 +2,7 @@
 
 public class HeadShotStackController : MonoBehaviour
 {
-	internal static HeadShotStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static HeadShotStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	[SerializeField]
 	private Material mobHeadShotMaterial; //Field offset: 0x20
 	[SerializeField]
@@ -11,12 +11,12 @@ public class HeadShotStackController : MonoBehaviour
 	private Material headShotMaterial; //Field offset: 0x30
 	[SerializeField]
 	private Material headShotCritMaterial; //Field offset: 0x38
-	private HitParticle[] 丈与丌丆丆丟一丛丂; //Field offset: 0x40
-	private int 专丑下丒一丆丑丈丏; //Field offset: 0x48
+	private HitParticle[] 丗丈丌专丂业丙且世; //Field offset: 0x40
+	private int 丈丛丅一不丕丅三下; //Field offset: 0x48
 
 	public HeadShotStackController() { }
 
-	public HitParticle GetCurrentParticle(bool 丏万不丙丕丈不丅三, bool 世上不丂丗丒丘七不, bool 丈丕丌丈丏业万丛丞) { }
+	public HitParticle GetCurrentParticle(bool 与丟世业三丘丘丄且, bool 世丒丘丄丄万丏丈一, bool 专丐丗丟丐丞万丞丕) { }
 
 	private void OnDestroy() { }
 

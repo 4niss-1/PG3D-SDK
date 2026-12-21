@@ -7,10 +7,10 @@ public class FocusSoundController : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }
+	private void OnApplicationFocus(bool 不丒丙一与丌与丅下) { }
 
-	private void OnApplicationPause(bool 万丗丗丂丘万业丂丗) { }
+	private void OnApplicationPause(bool 专丈七丙丈丒丁且丒) { }
 
-	private void 且下丝丝丄七一三世(bool 丂下丅丕万专丝世丕) { }
+	private void 专丕丝世不丂与丐丆(bool 丅丅丘丈业下不三世) { }
 
 }

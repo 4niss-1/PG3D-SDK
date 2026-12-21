@@ -12,7 +12,7 @@ public class ScalingPanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal float 丈丝万丝业丙丅丕不(ResolutionSettings item) { }
+		internal float 七丏丏业丈丁不上上(ResolutionSettings item) { }
 
 	}
 
@@ -26,7 +26,7 @@ public class ScalingPanel : MonoBehaviour
 	}
 
 	public ResolutionSettings[] resolutionSettings; //Field offset: 0x20
-	private Vector3 不专丆丌丛丑一七丏; //Field offset: 0x28
+	private Vector3 世丑丘丑丗不丁丅丞; //Field offset: 0x28
 
 	public ScalingPanel() { }
 

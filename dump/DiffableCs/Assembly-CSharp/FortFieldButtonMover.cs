@@ -2,7 +2,7 @@
 
 internal sealed class FortFieldButtonMover : PGBehaviour
 {
-	private UIWidget 一丟业丝七丕与三东; //Field offset: 0x50
+	private UIWidget 业丑三丂丕丄与下世; //Field offset: 0x50
 	[SerializeField]
 	private Transform shadowingTransform; //Field offset: 0x58
 
@@ -12,6 +12,6 @@ internal sealed class FortFieldButtonMover : PGBehaviour
 
 	private void Start() { }
 
-	private void 丗上专万与与七下丛() { }
+	private void 丐丏丒业丐丁丐且丄() { }
 
 }

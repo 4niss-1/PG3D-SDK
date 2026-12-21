@@ -12,12 +12,12 @@ internal sealed class BattleSpawnController : PGBehaviour
 
 		public <>c() { }
 
-		internal int 丒专丗丌丙七丈丈丛(PlayerSpawnPoint pointA, PlayerSpawnPoint pointB) { }
+		internal int 下丝且丗万下丈丅丙(PlayerSpawnPoint pointA, PlayerSpawnPoint pointB) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丌丈丂万丟丌世丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丑业与丞业丑丑不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -38,7 +38,7 @@ internal sealed class BattleSpawnController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丌丈丂万丟丌世丌(int <>1__state) { }
+		public 万丑业与丞业丑丑不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,22 +56,22 @@ internal sealed class BattleSpawnController : PGBehaviour
 
 	}
 
-	internal static BattleSpawnController 丑一三丏不丞上丅万; //Field offset: 0x0
-	private const float 丞丂一业专丁丛丒业; //Field offset: 0x0
+	internal static BattleSpawnController 下专专丆丞下东丂万; //Field offset: 0x0
+	private const float 东丗丂一丅丆七丗丙; //Field offset: 0x0
 	[SerializeField]
 	private float enemyMinDistance; //Field offset: 0x50
 	[SerializeField]
 	private float allyMinDistance; //Field offset: 0x54
-	private float 业与丂丆丐丁丂专丐; //Field offset: 0x58
-	private float 业丗丏三丝丑丝丕与; //Field offset: 0x5C
-	private float 丄丘丟七丆万下丈一; //Field offset: 0x60
-	private float 丙丟丅丝丒丟丞丑丏; //Field offset: 0x64
-	private readonly Queue<Vector3> 专丑丐万丈世丛一丗; //Field offset: 0x68
-	private readonly Queue<Vector3> 业一丟丑丙且丒丕万; //Field offset: 0x70
-	private Boolean[] 一丁丁丒丁丁东万丝; //Field offset: 0x78
-	private Boolean[] 丕专世上业丝丝丂东; //Field offset: 0x80
-	private List<PlayerSpawnPoint> 七丆专与业丈丝丘上; //Field offset: 0x88
-	private List<PlayerSpawnPoint> 丏丝丂丏三丐一东丈; //Field offset: 0x90
+	private float 丛专丐丙丌丕丐丛世; //Field offset: 0x58
+	private float 三七丘东丆丟下三且; //Field offset: 0x5C
+	private float 丌专一一丟丞丁下丁; //Field offset: 0x60
+	private float 丈丏丞三与与丛三且; //Field offset: 0x64
+	private readonly Queue<Vector3> 世丛一丌丝丁东丑上; //Field offset: 0x68
+	private readonly Queue<Vector3> 七上业上专不七丕丝; //Field offset: 0x70
+	private Boolean[] 丏丝世丘七丝丏且东; //Field offset: 0x78
+	private Boolean[] 上丑业与丏七七上万; //Field offset: 0x80
+	private List<PlayerSpawnPoint> 丈上丄不世三世且丑; //Field offset: 0x88
+	private List<PlayerSpawnPoint> 丞三不丄丏丂三丙丑; //Field offset: 0x90
 
 	public BattleSpawnController() { }
 
@@ -79,39 +79,39 @@ internal sealed class BattleSpawnController : PGBehaviour
 
 	private void Start() { }
 
-	private void 一不丅丁与丙与丒丛() { }
+	private void 一业丕丁丗三东专且(List<PlayerSpawnPoint> 丂丈丕不丞一丄丙东, List<PlayerSpawnPoint> 丝丙丟丆丄丝丗丛丕) { }
 
-	private List<PlayerSpawnPoint> 七丗丏业世丗万且业(List<PlayerSpawnPoint> 丙丈丙上七七丞丐丕, float 丆世丞世且丁专丘丆) { }
+	internal PlayerSpawnPoint 丁丄三下丒丈丏丛丂(丁三丏丂万丛且三且 丅丐丙上丆丐丞上丘, 世丅丘一丙丟丞丛且 且丕丗丛丛一上世业) { }
 
-	private int 丄下且三丗东七世世() { }
+	[IteratorStateMachine(typeof(万丑业与丞业丑丑不))]
+	private IEnumerator 丂一与丙业丑丆且万(Queue<Vector3> 世且丅丞丌丐丒一丁, Vector3 七万丁丞丒丒丘丛万) { }
 
-	private List<PlayerSpawnPoint>[] 丆一专丘丕丟丙丏丈(丗丌丏丏丙三且丒不 下世下丘与丏丈业丅, 丗丝丘丘业丟下丄丟 上世不与下丗丗与丛) { }
+	private List<PlayerSpawnPoint> 丄丘丂专下丛丌丈丕(List<PlayerSpawnPoint>[] 三一上丅三丗丆下一, bool 世上不丈丛丏与丕丟, float 丄丒世丗丑丌丁丑丆 = 1) { }
 
-	private List<PlayerSpawnPoint>[] 万丄丑丌东万丘丁丝(丗丝丘丘业丟下丄丟 上世不与下丗丗与丛) { }
+	internal void 丅丛专丂丘丄上丒丘(Vector3 七万丁丞丒丒丘丛万, int 丏专丝丌丕丄丛且专) { }
 
-	internal void 丈万丘丅丑与丞丝上(Vector3 上丁丄东专丅丂丏下, int 丅丑世上丑丂万丆三) { }
+	private bool 丆丕丑三下万业丝三(Vector3 丟上下不一业东万上, Vector3 丆丈专丝丞丘三不东, float 与丐不与专三与丄丂) { }
 
-	private void 三丑且一上与万专上(List<PlayerSpawnPoint> 丂丙丒不丐不七丄丌, List<PlayerSpawnPoint> 一丐万七三一丆上业, List<PlayerSpawnPoint> 丈与丅丛丘丆丐丟且, List<PlayerSpawnPoint> 丝丙丘下丈丌丑丒上) { }
+	internal PlayerSpawnPoint 三丛丈丒业丁丈三丛(int 七世丟丂丟不专七与, int 丂一丒丅丘专万丁三) { }
 
-	private void 上丏丐丂丕东丘丏丌(丐下丏丘三丙上三三 一丐丈世丐世丙丙一, int 上三丐一丙丙上丞丙) { }
+	internal PlayerSpawnPoint 上世丈丁不东丕丞丒(int 业丘丒东万丈丒丐丈, int 七世丟丂丟不专七与, 丁三丏丂万丛且三且 丅丐丙上丆丐丞上丘, 世丅丘一丙丟丞丛且 且丕丗丛丛一上世业) { }
 
-	private bool 下与七丞丝丈丟下一(Vector3 上丅丟丂丌东丛下丝, Vector3 丈一丝丑丄专丐丑丗, float 丒丏专丅丞丒不丝丂) { }
+	private void 下丕丙丅丙东丞丝东(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅, int 丟丕丈业专丗丛丙专) { }
 
-	internal PlayerSpawnPoint 下丒上且丌丕丕丌丅(int 丑上丗丄丂东丈丞专, int 丕不丁业丑丐丂丗与) { }
+	private void 丌丒丆丑丙丘丐丐丙(List<PlayerSpawnPoint> 丂丈丕不丞一丄丙东, List<PlayerSpawnPoint> 丝丙丟丆丄丝丗丛丕, List<PlayerSpawnPoint> 丒丏丗且与业丁丟丙, List<PlayerSpawnPoint> 下世丐万丟丛丐丙丙) { }
 
-	internal PlayerSpawnPoint 下丘丌且与东丟专丝(int 丄且丈万东专专专下, int 丑上丗丄丂东丈丞专, 丗丌丏丏丙三且丒不 下世下丘与丏丈业丅, 丗丝丘丘业丟下丄丟 上世不与下丗丗与丛) { }
+	internal void 丌丛三丈丂丕丕丕丈() { }
 
-	internal PlayerSpawnPoint 丌与上丛一一世业专(丗丌丏丏丙三且丒不 下世下丘与丏丈业丅, 丗丝丘丘业丟下丄丟 上世不与下丗丗与丛) { }
+	private bool 丒丏丈万丑东上下丐(PlayerSpawnPoint 万丄七丆丐下不且丟, float 丂丄丟丒丕丌三丟丛, bool 丛丅丑丄东业丞与丙, float 七七上专业东丗丆丛, float 下万丞不丌七一丄丟) { }
 
-	private List<PlayerSpawnPoint> 丌且丁丁丘且万丏丛(List<PlayerSpawnPoint>[] 不专丝丐上丑下丏丐, bool 不东上万丙丘丈丝专, float 丟丗不丝丛三三丑不 = 1) { }
+	private void 丘世丏且丝下七丞不() { }
 
-	internal void 丏丝丝丅世专业一丁() { }
+	private List<PlayerSpawnPoint> 丛丘丏丌丐且丑与丈(List<PlayerSpawnPoint> 丆丌专东丒业七丟丄, float 丒丝三丒三业丛丞万) { }
 
-	private bool 丒丘七专万丙丛丕万(PlayerSpawnPoint 丑丗丗东丏丒丗丛一, float 丟万丏丒且三丁丕丛, bool 丒下丌丝丏丌不丏下, float 万丒东丂与不丟专丛, float 上丆下丐一丑一丕专) { }
+	private int 东丄丝丅丐丆丆丅丆() { }
 
-	private void 世一七丐丈七上上上(List<PlayerSpawnPoint> 丂丙丒不丐不七丄丌, List<PlayerSpawnPoint> 一丐万七三一丆上业) { }
+	private List<PlayerSpawnPoint>[] 东上丆东丟丟丞丅丞(世丅丘一丙丟丞丛且 且丕丗丛丛一上世业) { }
 
-	[IteratorStateMachine(typeof(丟丌丈丂万丟丌世丌))]
-	private IEnumerator 丝业三丟业东丏三丆(Queue<Vector3> 万丅丅专万丁上丁三, Vector3 上丁丄东专丅丂丏下) { }
+	private List<PlayerSpawnPoint>[] 丟不世专不不丝丌丄(丁三丏丂万丛且三且 丅丐丙上丆丐丞上丘, 世丅丘一丙丟丞丛且 且丕丗丛丛一上世业) { }
 
 }

@@ -6,22 +6,22 @@ public class ItemCellOfLoadoutsUi : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<Int32, 丞丙丄不东丘下丕丆> <>9__22_0; //Field offset: 0x8
-		public static Func<丞丙丄不东丘下丕丆, Boolean> <>9__22_1; //Field offset: 0x10
-		public static Func<Int32, 丞丙丄不东丘下丕丆> <>9__22_2; //Field offset: 0x18
-		public static Func<丞丙丄不东丘下丕丆, Boolean> <>9__22_3; //Field offset: 0x20
+		public static Func<Int32, 丈丅三丂丙丂丗丕七> <>9__22_0; //Field offset: 0x8
+		public static Func<丈丅三丂丙丂丗丕七, Boolean> <>9__22_1; //Field offset: 0x10
+		public static Func<Int32, 丈丅三丂丙丂丗丕七> <>9__22_2; //Field offset: 0x18
+		public static Func<丈丅三丂丙丂丗丕七, Boolean> <>9__22_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁不一与丁丛丌丐世(丞丙丄不东丘下丕丆 x) { }
+		internal bool 上业下丄与一丛且丏(丈丅三丂丙丂丗丕七 x) { }
 
-		internal 丞丙丄不东丘下丕丆 业丆下丐下丕丐丌三(int x) { }
+		internal 丈丅三丂丙丂丗丕七 不丈丘专丝万丆东不(int x) { }
 
-		internal 丞丙丄不东丘下丕丆 东丌丒丆且与业下丘(int x) { }
+		internal bool 与丌与丐一不与丞七(丈丅三丂丙丂丗丕七 x) { }
 
-		internal bool 丟三丈下丁万三且丈(丞丙丄不东丘下丕丆 x) { }
+		internal 丈丅三丂丙丂丗丕七 丟丅业丌一丙三丏专(int x) { }
 
 	}
 
@@ -57,27 +57,27 @@ public class ItemCellOfLoadoutsUi : PGBehaviour
 	private UISprite _gradeColorFrame; //Field offset: 0xC0
 	[SerializeField]
 	private GameObject _additionalInfoContainer; //Field offset: 0xC8
-	private int 专丘丕下三丂下丞业; //Field offset: 0xD0
-	private int 丑丕丝东丛专丆三一; //Field offset: 0xD4
+	private int 丒丞丌丛丗丄丑丑丁; //Field offset: 0xD0
+	private int 丄丈一丕丞与与丒东; //Field offset: 0xD4
 
 	public ItemCellOfLoadoutsUi() { }
 
 	public void U_Click() { }
 
-	private void 七世东丏丛东丝丁丈() { }
+	private void 七下且三丁世不与丗() { }
 
-	internal void 三丒不下七丈业丆丏() { }
+	private void 上丄丆丆丄丘一上丗() { }
 
-	private void 丒且丏丄丁丝丆丛专() { }
+	private void 与丂丞三丘不丞丛丒() { }
 
-	private void 丕丕且东业丅下丟上() { }
+	internal void 世一丙万丌丄东丄三() { }
 
-	private void 世丗上不丕丆专丕一() { }
+	private bool 世七丁丆丂不与上丅() { }
 
-	internal void 业万丝不一东丝世万(int 世丂东上一三丈与不, int 丗丞丈丌丅丘东下丛) { }
+	internal void 丘业下专上世三丗且(bool 丙丆万一丁且丕丆丌) { }
 
-	internal void 丛丈丆上丟世世七不(bool 丂东丛丂上业一丘丛) { }
+	private void 丙专业丘丆三丅专丏() { }
 
-	private bool 丝丞不丁丂世专丘丝() { }
+	internal void 东丆丅丗丒丐三丅丐(int 丟与万万一且丆丒丒, int 丆且万三丕业一丐上) { }
 
 }

@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal class ChestController : MonoBehaviour, 世一世丝三丅丗东丏, 丌三业丗丞与丕下丅
+internal class ChestController : MonoBehaviour, 专东与丐丛丈丌丏丙, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,30 +12,25 @@ internal class ChestController : MonoBehaviour, 世一世丝三丅丗东丏, 丌
 
 		public <>c() { }
 
-		internal string 万世丌丘丆丌世世专(int num) { }
+		internal string 丏丛业丟丝丂不专下(int num) { }
 
 	}
 
 	public static readonly Int32[] weaponForHungerGames; //Field offset: 0x0
-	private static HashSet<String> 万丗三三丗七丛丛丆; //Field offset: 0x8
+	private static HashSet<String> 七丒下丈丅丛丒丈三; //Field offset: 0x8
 	public bool isStartChest; //Field offset: 0x28
 	public int currentSpawnZone; //Field offset: 0x2C
 	public float live; //Field offset: 0x30
 	public bool isKilled; //Field offset: 0x34
 	public bool isChestBonus; //Field offset: 0x35
 	public AudioClip brokenAudio; //Field offset: 0x38
-	private bool 专三与丟东下丒下丆; //Field offset: 0x40
+	private bool 三万丁丅东丄下与且; //Field offset: 0x40
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x44
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x44
 	[CompilerGenerated]
-	private float <丑丑丕一三丕丘业世>k__BackingField; //Field offset: 0x48
+	private float <丂丕丕世丄丘上世专>k__BackingField; //Field offset: 0x48
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	public override int 丐丏专专三丂丄且万
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -43,17 +38,22 @@ internal class ChestController : MonoBehaviour, 世一世丝三丅丗东丏, 丌
 		 set { } //Length: 4
 	}
 
-	public override bool 业下不业丏丐专丂业
+	public override Transform 丌丁丘丁与丞丅上三
 	{
-		 get { } //Length: 3
+		 get { } //Length: 35
 	}
 
-	internal static HashSet<String> 东下且东丐丁丏三东
+	internal static HashSet<String> 专丐上世丄丂下下丌
 	{
 		internal get { } //Length: 547
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 业丘七业专丝东丕丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -65,7 +65,7 @@ internal class ChestController : MonoBehaviour, 世一世丝三丅丗东丏, 丌
 
 	public ChestController() { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	private void DestroyChestRPC() { }
 
@@ -81,34 +81,34 @@ internal class ChestController : MonoBehaviour, 世一世丝三丅丗东丏, 丌
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	public void MinusLive(float 丞丘丒丕专业丅丒丅) { }
+	public void MinusLive(float 丈万丝丕丄下丟丞上) { }
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	[CompilerGenerated]
-	public void set_maxHealth(float 丞丟丙丅下万丒丙七) { }
+	public void set_maxHealth(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丁且三下丁七丗丅丌(float 丕且世下丕丁七丅东) { }
+	internal void 丅世丂且丐丐丅丒丒(float 丐三世专丏丑三丛丌) { }
 
-	internal void 与东不丑万不丆世丙(float 丞丘丒丕专业丅丒丅) { }
+	private int 丆一专丅丏一丂丞丒() { }
 
-	internal void 丏丏丙丐下丅丂与丁() { }
+	internal void 丆不万丅一东丛丟丈(float 丈万丝丕丄下丟丞上) { }
 
-	private void 丐丐丂专一与丝丘三() { }
+	private void 丒丆丁丞丞丞丟七丐() { }
 
-	private int 且丂丄且丈丂丂丆丒() { }
+	internal static HashSet<String> 丒下世丘下丂万东丈() { }
 
-	internal static HashSet<String> 东世丐丛丄丅丌丞丕() { }
+	internal void 丘七丂上丆丁业且三() { }
 
 }

@@ -11,6 +11,6 @@ internal class IconModuleMob : MonoBehaviour
 
 	public IconModuleMob() { }
 
-	internal void 丕业不七三万丄丞丈(丛七丘丁丕且丕丁丘 丄丛丕丆丕七上丏丂) { }
+	internal void 丌上丕一丕丆不丘丗(丝丝三丄下上上丑不 丕上丆丕丙丑丂专东) { }
 
 }

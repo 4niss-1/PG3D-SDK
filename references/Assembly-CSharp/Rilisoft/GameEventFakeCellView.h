@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GameEventFakeCellView.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "GameEventFakeCellView"sv, "public abstract class GameEventFakeCellView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GameEventFakeCellView"sv, "enum"sv, "丏丏丁不下专且丆东"sv, "internal enum 丏丏丁不下专且丆东 : int"sv, ""sv, 5, -1},
-    {"Rilisoft.GameEventFakeCellView.丏丏丁不下专且丆东"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 7, -1},
-    {"Rilisoft.GameEventFakeCellView.丏丏丁不下专且丆东"sv, "enum_value"sv, "Selected"sv, "Selected = 1,"sv, ""sv, 8, -1},
-    {"Rilisoft.GameEventFakeCellView"sv, "field"sv, "业丑专丛三世丈丞丟"sv, "private Nullable<丏丏丁不下专且丆东> 业丑专丛三世丈丞丟; //Field offset: 0x20"sv, ""sv, 11, 32},
-    {"Rilisoft.GameEventFakeCellView"sv, "property"sv, "丏丈世丟丑丑丟丅上"sv, "public Nullable<丏丏丁不下专且丆东> 丏丈世丟丑丑丟丅上"sv, ""sv, 13, -1},
-    {"Rilisoft.GameEventFakeCellView.丏丈世丟丑丑丟丅上"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
-    {"Rilisoft.GameEventFakeCellView.丏丈世丟丑丑丟丅上"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 16, -1},
+    {"Rilisoft.GameEventFakeCellView"sv, "enum"sv, "丝世丁丌丘下丙丁丈"sv, "internal enum 丝世丁丌丘下丙丁丈 : int"sv, ""sv, 5, -1},
+    {"Rilisoft.GameEventFakeCellView.丝世丁丌丘下丙丁丈"sv, "enum_value"sv, "Normal"sv, "Normal = 0,"sv, ""sv, 7, -1},
+    {"Rilisoft.GameEventFakeCellView.丝世丁丌丘下丙丁丈"sv, "enum_value"sv, "Selected"sv, "Selected = 1,"sv, ""sv, 8, -1},
+    {"Rilisoft.GameEventFakeCellView"sv, "field"sv, "世不丕丁丟丑且且丅"sv, "private Nullable<丝世丁丌丘下丙丁丈> 世不丕丁丟丑且且丅; //Field offset: 0x20"sv, ""sv, 11, 32},
+    {"Rilisoft.GameEventFakeCellView"sv, "property"sv, "三丄丄丝上丒丐专丄"sv, "public Nullable<丝世丁丌丘下丙丁丈> 三丄丄丝上丒丐专丄"sv, ""sv, 13, -1},
+    {"Rilisoft.GameEventFakeCellView.三丄丄丝上丒丐专丄"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 15, -1},
+    {"Rilisoft.GameEventFakeCellView.三丄丄丝上丒丐专丄"sv, "accessor"sv, "set"sv, "set { } //Length: 134"sv, ""sv, 16, -1},
     {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "GameEventFakeCellView"sv, "protected GameEventFakeCellView() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "get_CurrentState"sv, "public Nullable<丏丏丁不下专且丆东> get_CurrentState() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "set_CurrentState"sv, "public void set_CurrentState(Nullable<丏丏丁不下专且丆东> 丞丟丙丅下万丒丙七) { }"sv, ""sv, 23, -1},
-    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "protected abstract void 丆丁丙下万丛且丟一() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "get_CurrentState"sv, "public Nullable<丝世丁丌丘下丙丁丈> get_CurrentState() { }"sv, ""sv, 21, -1},
+    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "set_CurrentState"sv, "public void set_CurrentState(Nullable<丝世丁丌丘下丙丁丈> 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.GameEventFakeCellView"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "protected abstract void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 25, -1},
 }};
 }

@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/InRoomRoundTimer.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "InRoomRoundTimer"sv, "public class InRoomRoundTimer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"InRoomRoundTimer"sv, "field"sv, "丟东丄业与丈丝丅七"sv, "private const string 丟东丄业与丈丝丅七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"InRoomRoundTimer"sv, "field"sv, "上丁丅丟专东东丗丅"sv, "private const string 上丁丅丟专东东丗丅; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"InRoomRoundTimer"sv, "field"sv, "SecondsPerTurn"sv, "public int SecondsPerTurn; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"InRoomRoundTimer"sv, "field"sv, "StartTime"sv, "public double StartTime; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"InRoomRoundTimer"sv, "field"sv, "TextPos"sv, "public Rect TextPos; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"InRoomRoundTimer"sv, "field"sv, "丘且丞上丕丗丁万与"sv, "private bool 丘且丞上丕丗丁万与; //Field offset: 0x40"sv, ""sv, 9, 64},
+    {"InRoomRoundTimer"sv, "field"sv, "七东丏七丈丑丞丒且"sv, "private bool 七东丏七丈丑丞丒且; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"InRoomRoundTimer"sv, "method"sv, "InRoomRoundTimer"sv, "public InRoomRoundTimer() { }"sv, ""sv, 11, -1},
     {"InRoomRoundTimer"sv, "method"sv, "OnGUI"sv, "public void OnGUI() { }"sv, ""sv, 13, -1},
     {"InRoomRoundTimer"sv, "method"sv, "OnJoinedRoom"sv, "public void OnJoinedRoom() { }"sv, ""sv, 15, -1},
-    {"InRoomRoundTimer"sv, "method"sv, "OnMasterClientSwitched"sv, "public void OnMasterClientSwitched(丐下丏丘三丙上三三 丂丗万丆七三丗东丟) { }"sv, ""sv, 17, -1},
-    {"InRoomRoundTimer"sv, "method"sv, "OnPhotonCustomRoomPropertiesChanged"sv, "public void OnPhotonCustomRoomPropertiesChanged(Hashtable 专丌世世一丝丙丁丂) { }"sv, ""sv, 19, -1},
+    {"InRoomRoundTimer"sv, "method"sv, "OnMasterClientSwitched"sv, "public void OnMasterClientSwitched(万不丝丐丝丘丈且丌 丄万不丅世东下丅世) { }"sv, ""sv, 17, -1},
+    {"InRoomRoundTimer"sv, "method"sv, "OnPhotonCustomRoomPropertiesChanged"sv, "public void OnPhotonCustomRoomPropertiesChanged(Hashtable 丄丛丅万三三丌丐不) { }"sv, ""sv, 19, -1},
     {"InRoomRoundTimer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"InRoomRoundTimer"sv, "method"sv, "丑专丅丛世且丂不丗"sv, "private void 丑专丅丛世且丂不丗() { }"sv, ""sv, 23, -1},
+    {"InRoomRoundTimer"sv, "method"sv, "丐上东七丑万七丏丏"sv, "private void 丐上东七丑万七丏丏() { }"sv, ""sv, 23, -1},
 }};
 }

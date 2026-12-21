@@ -55,24 +55,24 @@ public class ModuleData : IEquatable<ModuleData>
 		Jetfuel = 24,
 	}
 
-	public class 丒丐丌丁丄七丗丙上
+	public class 丙丅丝丈业丌东丏与
 	{
 		[JsonProperty("m")]
 		internal float Modificator; //Field offset: 0x10
-		[JsonConverter(typeof(丏且丝丛下丒下丏万))]
+		[JsonConverter(typeof(丝与七七一丐丙丝丈))]
 		[JsonProperty("upp")]
-		internal 丘丒七万丁丅下且丆 UpgradePrice; //Field offset: 0x18
+		internal 丘东丏不丟七丌一一 UpgradePrice; //Field offset: 0x18
 		[JsonProperty("u")]
-		internal 丑丑丗丂丝丗丕三专 CountForUp; //Field offset: 0x20
+		internal 丅丂丈丄丆丟专丟万 CountForUp; //Field offset: 0x20
 
-		public 丒丐丌丁丄七丗丙上() { }
+		public 丙丅丝丈业丌东丏与() { }
 
 	}
 
 	[JsonProperty("id")]
 	internal string Id; //Field offset: 0x10
 	[JsonProperty("s")]
-	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x18
+	private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x18
 	[JsonProperty("t")]
 	internal ModuleType Type; //Field offset: 0x20
 	[JsonProperty("c")]
@@ -80,9 +80,9 @@ public class ModuleData : IEquatable<ModuleData>
 	[JsonProperty("p")]
 	internal ModulePointData PointData; //Field offset: 0x28
 	[JsonProperty("ups")]
-	internal Dictionary<Int32, 丒丐丌丁丄七丗丙上> Ups; //Field offset: 0x30
+	internal Dictionary<Int32, 丙丅丝丈业丌东丏与> Ups; //Field offset: 0x30
 	[JsonProperty("pr")]
-	private 丑丑丗丂丝丗丕三专 _price; //Field offset: 0x38
+	private 丅丂丈丄丆丟专丟万 _price; //Field offset: 0x38
 
 	internal int Index
 	{
@@ -98,16 +98,16 @@ public class ModuleData : IEquatable<ModuleData>
 
 	public ModuleData() { }
 
-	public override bool Equals(ModuleData 丙丁不下下丅东丄三) { }
+	public override bool Equals(ModuleData 丑丙与与万不世丈三) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	internal int get_Index() { }
 
 	internal int get_Price() { }
 
-	internal void set_Index(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void set_Price(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Price(int 丒丂丐丘丂三丅丐丕) { }
 
 }

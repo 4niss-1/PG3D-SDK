@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "_progressUI"sv, "private lockedOnProgressUI _progressUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "_title"sv, "private UILabel _title; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "_lockedTitleColor"sv, "private Color _lockedTitleColor; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "丅丂丁丄丌丙丂一万"sv, "private bool 丅丂丁丄丌丙丂一万; //Field offset: 0x78"sv, ""sv, 11, 120},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "世不丒东丗丌丆七万"sv, "private bool 世不丒东丗丌丆七万; //Field offset: 0x79"sv, ""sv, 12, 121},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "丂丐七丁丕丂丝丘一"sv, "private Color 丂丐七丁丕丂丝丘一; //Field offset: 0x7C"sv, ""sv, 13, 124},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "丛丌丞丞与丅丂与丅"sv, "private bool 丛丌丞丞与丅丂与丅; //Field offset: 0x78"sv, ""sv, 11, 120},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "东丏丈东一下与下丗"sv, "private bool 东丏丈东一下与下丗; //Field offset: 0x79"sv, ""sv, 12, 121},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "field"sv, "且不世万万三丘丏丁"sv, "private Color 且不世万万三丘丏丁; //Field offset: 0x7C"sv, ""sv, 13, 124},
     {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "GMHEntityLockedByExpComponent"sv, "public GMHEntityLockedByExpComponent() { }"sv, ""sv, 15, -1},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 17, -1},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 19, -1},
-    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "丘与丘下丛丙三七丌"sv, "private void 丘与丘下丛丙三七丌(bool 丙世丌丐丙上七丂丝) { }"sv, ""sv, 21, -1},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 17, -1},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "丅七业丘万丈丅丝丂"sv, "private void 丅七业丘万丈丅丝丂(bool 丛下不丅丏丌东丐上) { }"sv, ""sv, 19, -1},
+    {"PGCompany.GameModeHub.GMHEntityLockedByExpComponent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 21, -1},
 }};
 }

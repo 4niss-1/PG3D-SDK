@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"LastBulletsUI"sv, "field"sv, "bullets"sv, "private List<GameObject> bullets; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"LastBulletsUI"sv, "field"sv, "bulletsEnable"sv, "private List<GameObject> bulletsEnable; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"LastBulletsUI"sv, "method"sv, "LastBulletsUI"sv, "public LastBulletsUI() { }"sv, ""sv, 12, -1},
-    {"LastBulletsUI"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "internal void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 14, -1},
-    {"LastBulletsUI"sv, "method"sv, "世丙不丟丑丐丙三三"sv, "internal void 世丙不丟丑丐丙三三(int 丝世丟丐七丙丛丄上, int 世丘三丆丁三丄专丆) { }"sv, ""sv, 16, -1},
+    {"LastBulletsUI"sv, "method"sv, "业七丅丄丌丈丆丛丂"sv, "internal void 业七丅丄丌丈丆丛丂(int 万专业丈丅上上丄丛, int 丟专丁业丛丒丞与万) { }"sv, ""sv, 14, -1},
+    {"LastBulletsUI"sv, "method"sv, "业与丙万丝上东世丌"sv, "internal void 业与丙万丝上东世丌() { }"sv, ""sv, 16, -1},
 }};
 }

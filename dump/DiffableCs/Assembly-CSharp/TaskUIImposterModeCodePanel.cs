@@ -2,10 +2,10 @@
 
 internal sealed class TaskUIImposterModeCodePanel : TaskUIImposterModeAbstract
 {
-	private static readonly string 丄丞专丝丏丂上专七; //Field offset: 0x0
-	private static readonly string 丄下专丅丌丗丑丒世; //Field offset: 0x8
-	private static readonly int 且丂上且丛丗且专丝; //Field offset: 0x10
-	private static readonly int 与不丅丅丛与三丈丕; //Field offset: 0x14
+	private static readonly string 丟丗丙东下世丏七丄; //Field offset: 0x0
+	private static readonly string 下三丏丟丘丄三万三; //Field offset: 0x8
+	private static readonly int 三世且丙丕世丑世一; //Field offset: 0x10
+	private static readonly int 丈三世丗丅丒丒丘三; //Field offset: 0x14
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x68
 	[SerializeField]
@@ -16,9 +16,9 @@ internal sealed class TaskUIImposterModeCodePanel : TaskUIImposterModeAbstract
 	private UILabel _inputCodeLabel; //Field offset: 0x80
 	[SerializeField]
 	private GameObject _shineButtonOk; //Field offset: 0x88
-	private List<TaskUIImposterNumButton> 丞丝丅一丗丆丑丈一; //Field offset: 0x90
-	private List<Int32> 七丁丗丆丆且丁不丌; //Field offset: 0x98
-	private List<Int32> 三丝一丒丄一万丏丁; //Field offset: 0xA0
+	private List<TaskUIImposterNumButton> 丐万东业丛上丙丂丄; //Field offset: 0x90
+	private List<Int32> 丄上下丘丙丟一七下; //Field offset: 0x98
+	private List<Int32> 业专丗丒万上丂万世; //Field offset: 0xA0
 
 	private static TaskUIImposterModeCodePanel() { }
 
@@ -34,28 +34,28 @@ internal sealed class TaskUIImposterModeCodePanel : TaskUIImposterModeAbstract
 
 	public void U_PressX() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	private void 丅丅丑丆丛不下丏丕() { }
 
 	[CompilerGenerated]
-	private void 丁七丞丌丘丞丌一世(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
+	private void 丅世业丕丌万丙丒世(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
+
+	private string 上上三丈丛丁丌丂专(List<Int32> 丂丞七不丌下专丆丝) { }
+
+	private void 丌业万七一业丘丆丕() { }
+
+	private void 不下丟下丟万丛一丅() { }
 
 	[CompilerGenerated]
-	private void 七丒丞七丑丒丐丗丛(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
+	private void 与不丏三下下上丗丞(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	private void 丗下丐丕上丕丁丄丞(TaskUIImposterNumButton 不七业一丂丆丐丟丕) { }
 
-	private void 三东与丞丄丆丅丌下() { }
+	private void 丙丈丒丐上专东万丟() { }
 
-	private void 丌丟丒七丂丞丙与业() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	private string 与上业丐丟下丗三丟(List<Int32> 三丐与丆丕丂丞丄且) { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
-	private void 丕丝丘丞丅丆东丅丗() { }
-
-	private void 丕丟东一三丌下不万() { }
-
-	private void 业丟丕且东三不丁万(TaskUIImposterNumButton 上丒丗丝三一丅丞丁) { }
-
-	private void 丟上丒丅不上丅与丄() { }
+	private void 丞且七丒丆丟与丛下() { }
 
 }

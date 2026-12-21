@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"UIToggledObjects"sv, "method"sv, "UIToggledObjects"sv, "public UIToggledObjects() { }"sv, ""sv, 15, -1},
     {"UIToggledObjects"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"UIToggledObjects"sv, "method"sv, "Toggle"sv, "public void Toggle() { }"sv, ""sv, 19, -1},
-    {"UIToggledObjects"sv, "method"sv, "丈不万丟东专丟业丒"sv, "private void 丈不万丟东专丟业丒(GameObject 丂丄丝丂业一丝丆丟, bool 丒丕三丗七且丑丄且) { }"sv, ""sv, 21, -1},
+    {"UIToggledObjects"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "private void 万下丈丈丈丕丒七与(GameObject 东丂东下丂与下丂与, bool 且专丆丑与丂丟不与) { }"sv, ""sv, 21, -1},
 }};
 }

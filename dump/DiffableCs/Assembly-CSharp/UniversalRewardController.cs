@@ -2,53 +2,53 @@
 
 internal sealed class UniversalRewardController : PGBehaviour
 {
-	[CompilerGenerated]
-	private sealed class 下丌丒三丗万万丈丅
-	{
-		public List<OfferItemType> rewardTypeToIgnore; //Field offset: 0x10
-
-		public 下丌丒三丗万万丈丅() { }
-
-		internal bool 丑丄一丌万丌丈丕丄(不丟丄三丞丑丛丏丘 reward) { }
-
-	}
-
-	public class 下丒丏丘东万专丙且
-	{
-		public 丛与丆丂世丞上丕万 下丁专七丏东不世世; //Field offset: 0x10
-		public List<不丟丄三丞丑丛丏丘> 丐丙东上丘丐丞专丁; //Field offset: 0x18
-		public 与丂丑丐与丗业丕丁 丗丁丘不世丒万丁世; //Field offset: 0x20
-		public 与丛丘丝世三与世不 丏丝万一丅与三东丒; //Field offset: 0x28
-
-		public 下丒丏丘东万专丙且() { }
-
-	}
-
-	public enum 与丂丑丐与丗业丕丁 : int
+	public enum 一丂丕世一专万丈丌 : int
 	{
 		None = 0,
 		Default = 1,
 		OnlyFinal = 2,
 	}
 
-	public class 与丛丘丝世三与世不
+	public class 丂万丏上三丕东东丗
 	{
-		internal string 丘丒专丟专丂丂万丛; //Field offset: 0x10
-		internal string 丐丌丁业丁七丌丕丏; //Field offset: 0x18
+		public 丞专丝不丒丂万东东 丅东下七世丛丞万七; //Field offset: 0x10
+		public List<丈丛业一业与丅丘三> 丄丑丞丌丟丅与七三; //Field offset: 0x18
+		public 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗; //Field offset: 0x20
+		public 万丛丐丁丝东三下不 世丏丅七丂业东丅一; //Field offset: 0x28
 
-		public 与丛丘丝世三与世不() { }
+		public 丂万丏上三丕东东丗() { }
+
+	}
+
+	public class 万丛丐丁丝东三下不
+	{
+		internal string 丂专丅不丂三丑下万; //Field offset: 0x10
+		internal string 万丑丑丞且丘丟且上; //Field offset: 0x18
+
+		public 万丛丐丁丝东三下不() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丈丈丏丐丗且丟丕丗
+	{
+		public List<OfferItemType> rewardTypeToIgnore; //Field offset: 0x10
+
+		public 丈丈丏丐丗且丟丕丗() { }
+
+		internal bool 丏不丛世丗丕与不丛(丈丛业一业与丅丘三 reward) { }
 
 	}
 
 
 	public UniversalRewardController() { }
 
-	internal static bool 丂三专专世丝下丟一(bool 且丟丄与与七专丕丂, Nullable<丛与丆丂世丞上丕万> 东丆丆下且丗上不丆, 丛与丆丂世丞上丕万 下丁专七丏东不世世) { }
+	internal static void 上丘世丙丈丁丝下丕(丞专丝不丒丂万东东 丅东下七世丛丞万七, 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗 = 1, 万丛丐丁丝东三下不 世丏丅七丂业东丅一 = null, List<OfferItemType> 丄业且丛下丙丒专丄 = null) { }
 
-	internal static bool 下丕七东七丞丒丑丌() { }
+	private static void 上丘世丙丈丁丝下丕(丂万丏上三丕东东丗 丒丝世丘丐上丝丕丂, 一丂丕世一专万丈丌 丈丑丆丑丄丛七丝丗 = 1) { }
 
-	internal static void 丌丌丞丐与专丌与丆(丛与丆丂世丞上丕万 下丁专七丏东不世世, 与丂丑丐与丗业丕丁 丗丁丘不世丒万丁世 = 1, 与丛丘丝世三与世不 丏丝万一丅与三东丒 = null, List<OfferItemType> 丄丅世丈丁丕丁东丝 = null) { }
+	internal static bool 丝万且东三丆丕下丙() { }
 
-	private static void 丌丌丞丐与专丌与丆(下丒丏丘东万专丙且 丛丁丐与与丞丏丄东, 与丂丑丐与丗业丕丁 丗丁丘不世丒万丁世 = 1) { }
+	internal static bool 丝与丝一下且丂丟世(bool 丅丅丕丕七与丆丌下, Nullable<丞专丝不丒丂万东东> 且丒且一丁丏丗与三, 丞专丝不丒丂万东东 丅东下七世丛丞万七) { }
 
 }

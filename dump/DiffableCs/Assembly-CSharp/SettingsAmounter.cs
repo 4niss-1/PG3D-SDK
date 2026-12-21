@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞且
+internal sealed class SettingsAmounter : PGBehaviour, 丛丑与丁丆七三丟丞
 {
 	[CompilerGenerated]
-	private sealed class 东七丗丐丒丗万丒业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌万丐且丘且丅丏丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -27,7 +27,7 @@ internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞�
 		}
 
 		[DebuggerHidden]
-		public 东七丗丐丒丗万丒业(int <>1__state) { }
+		public 丌万丐且丘且丅丏丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,11 +55,11 @@ internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞�
 	private int _value; //Field offset: 0x60
 	[SerializeField]
 	private int defaultValue; //Field offset: 0x64
-	private IEnumerator 丟丙丏一三东丙专一; //Field offset: 0x68
+	private IEnumerator 丌丘丞丄三业与下不; //Field offset: 0x68
 
 	public SettingsAmounter() { }
 
-	public void AddToValue(int 丁丌不上丏丆东万东) { }
+	public void AddToValue(int 丐世一丞专丆丑专丈) { }
 
 	public void CheckValue() { }
 
@@ -67,13 +67,13 @@ internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞�
 
 	public override bool IsDefault() { }
 
-	public override void Set(object 丈业丑丏丟丝丞世丕) { }
+	public override void Set(object 丅丗专丏丟丗丝丘丑) { }
 
 	public override void SetDefault() { }
 
-	public override void SetReadonly(bool 丛丟丆丅丆丞丟丗丁) { }
+	public override void SetReadonly(bool 且三业与丅一丐丒丝) { }
 
-	public void SetValue(int 丁丌不上丏丆东万东) { }
+	public void SetValue(int 丐世一丞专丆丑专丈) { }
 
 	private void Start() { }
 
@@ -87,11 +87,11 @@ internal sealed class SettingsAmounter : PGBehaviour, 丅丘万万丂丗丟丞�
 
 	public int Value() { }
 
-	private void 丄东丑丙丙丆丂下丅(int 丐丅丙丗与业丌上丅) { }
+	private void 与丁丅丄丕丌丗丝丄() { }
 
-	private void 丈丟万丝丑丗上业丗() { }
+	[IteratorStateMachine(typeof(丌万丐且丘且丅丏丈))]
+	private IEnumerator 丏丄丅丏上三世丞丏(int 一丌万丈丝丗不丕丞) { }
 
-	[IteratorStateMachine(typeof(东七丗丐丒丗万丒业))]
-	private IEnumerator 不且丝丐丐上三丙丗(int 丐丅丙丗与业丌上丅) { }
+	private void 世丙丙丝丘丘业丆万(int 一丌万丈丝丗不丕丞) { }
 
 }

@@ -2,10 +2,10 @@
 
 internal class KillChatIconsStorage : MonoBehaviour
 {
-	internal static KillChatIconsStorage 上业三三专丝世业世; //Field offset: 0x0
-	private static readonly string 业万丘丄丁丗不与丅; //Field offset: 0x8
-	private Dictionary<String, Texture> 丛东万三丘丂不业丏; //Field offset: 0x20
-	private StringBuilder 业丛下下丌丅丑丛且; //Field offset: 0x28
+	internal static KillChatIconsStorage 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	private static readonly string 丁丒丟丑丆丘东丟丝; //Field offset: 0x8
+	private Dictionary<String, Texture> 上丌丄万业与丘丛丘; //Field offset: 0x20
+	private StringBuilder 世与丌丑丙丂丁丙且; //Field offset: 0x28
 
 	private static KillChatIconsStorage() { }
 
@@ -15,6 +15,6 @@ internal class KillChatIconsStorage : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal Texture 丑丌丘丆与丂丒七丏(string 与丒丛丝丗世不不万) { }
+	internal Texture 世业丗专丗丞丑丑丗(string 世七丈下丗丄丂丗丄) { }
 
 }

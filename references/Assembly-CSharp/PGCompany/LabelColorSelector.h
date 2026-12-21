@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryTextColor"sv, "private Color32 secondaryTextColor; //Field offset: 0x38"sv, "[SerializeField]"sv, 15, 56},
     {"PGCompany.LabelColorSelector"sv, "field"sv, "secondaryBackgroundColor"sv, "private Color32 secondaryBackgroundColor; //Field offset: 0x3C"sv, "[SerializeField]"sv, 17, 60},
     {"PGCompany.LabelColorSelector"sv, "method"sv, "LabelColorSelector"sv, "public LabelColorSelector() { }"sv, ""sv, 19, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "一世专丁与丌丟丆三"sv, "internal void 一世专丁与丌丟丆三(int 丐丄东丆丟丆丛不丘) { }"sv, ""sv, 21, -1},
-    {"PGCompany.LabelColorSelector"sv, "method"sv, "一世专丁与丌丟丆三"sv, "internal void 一世专丁与丌丟丆三(Color32 丘丕丘七丅东与不丐, Color32 且丝一丕三七丕下丅) { }"sv, ""sv, 23, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "下业丏不丞业丙丒丝"sv, "internal void 下业丏不丞业丙丒丝(int 丟丑丌丆一丝丌且世) { }"sv, ""sv, 21, -1},
+    {"PGCompany.LabelColorSelector"sv, "method"sv, "下业丏不丞业丙丒丝"sv, "internal void 下业丏不丞业丙丒丝(Color32 丕丘丏一丙丂丄丆不, Color32 业下下丅下丒丂且丙) { }"sv, ""sv, 23, -1},
 }};
 }

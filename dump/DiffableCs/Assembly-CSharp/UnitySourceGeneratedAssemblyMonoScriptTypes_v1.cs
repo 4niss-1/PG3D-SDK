@@ -18,6 +18,6 @@ internal class UnitySourceGeneratedAssemblyMonoScriptTypes_v1
 
 	public UnitySourceGeneratedAssemblyMonoScriptTypes_v1() { }
 
-	private static MonoScriptData 一丘丁丝丗不丅丟丙() { }
+	private static MonoScriptData 丘不丟丏丈业丗专丗() { }
 
 }

@@ -3,9 +3,9 @@
 public sealed class TutorHoldDeviceSlide : MonoBehaviour
 {
 	[CompilerGenerated]
-	private bool <丙丒且丈下与丐丛丝>k__BackingField; //Field offset: 0x20
+	private bool <上下丑丘且东丆丟丟>k__BackingField; //Field offset: 0x20
 
-	internal bool 不不丝丝丆丑丘丆万
+	internal bool 丒丌丛不丌丙七丟丅
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -18,9 +18,9 @@ public sealed class TutorHoldDeviceSlide : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	private void 下丅与不丌万丄丆丈(bool 丞丟丙丅下万丒丙七) { }
+	private void 丈丈丁东一三丝不丟(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal bool 与丆丝下丄专丆丏上() { }
+	internal bool 下丒丑丅丝一东丂业() { }
 
 }

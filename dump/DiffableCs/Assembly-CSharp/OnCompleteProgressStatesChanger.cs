@@ -12,7 +12,7 @@ internal sealed class OnCompleteProgressStatesChanger : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丁七上丘丕下丘业专(WidgetLayout x) { }
+		internal void 且丗三丑三东东丗下(WidgetLayout x) { }
 
 	}
 
@@ -31,6 +31,6 @@ internal sealed class OnCompleteProgressStatesChanger : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

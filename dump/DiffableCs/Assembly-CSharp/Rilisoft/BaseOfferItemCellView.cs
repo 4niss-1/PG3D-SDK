@@ -3,13 +3,18 @@ namespace Rilisoft;
 public abstract class BaseOfferItemCellView : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private OfferItem _item; //Field offset: 0x20
-	private Action<BaseOfferItemCellView> 丙与不丕丒丈丛丁丝; //Field offset: 0x28
+	private Action<BaseOfferItemCellView> 三丐丟丒丄丝丒丝业; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丘与丈丈丁丂丟丐丝>k__BackingField; //Field offset: 0x30
+	private bool <丟三且世与三丂不丏>k__BackingField; //Field offset: 0x30
 
-	public bool 丆与且与丌丕专丐丆
+	protected abstract ButtonHandler 七丟与丈丛东丐丒专
+	{
+		 get { } //Length: 0
+	}
+
+	public bool 与三丈丅丈丄丟丝丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -17,12 +22,7 @@ public abstract class BaseOfferItemCellView : MonoBehaviour
 		 set { } //Length: 4
 	}
 
-	protected abstract ButtonHandler 三一丑丗丁丞丞丛丐
-	{
-		 get { } //Length: 0
-	}
-
-	public OfferItem 世丄丞万上丞丞丄丆
+	public OfferItem 与上万丞丒专丟七丘
 	{
 		 get { } //Length: 5
 	}
@@ -38,17 +38,17 @@ public abstract class BaseOfferItemCellView : MonoBehaviour
 
 	private void OnClick() { }
 
-	public override void Set(OfferItem 万丙且丕丑丛丕下下, Action<BaseOfferItemCellView> 丈上丌不丑且上丞丗) { }
+	public override void Set(OfferItem 丂丛且丒且丈上不东, Action<BaseOfferItemCellView> 与且丑丛丛世丟一三) { }
 
-	public override void SetSelected(bool 丅丌丌丈万业丆且七) { }
+	public override void SetSelected(bool 万不三万丈东丙丏丗) { }
 
 	protected override void Update() { }
 
-	private void 不丆专丘丗且丒一丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
 	[CompilerGenerated]
-	protected void 丐世专丌丈丒丒一丕(bool 丞丟丙丅下万丒丙七) { }
+	protected void 丂下丏丛专丌七丛丗(bool 丒丂丐丘丂三丅丐丕) { }
 
-	protected abstract ButtonHandler 东丒东三丐世丙丌且() { }
+	private void 业丈丛丂丛东丅丈丏(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	protected abstract ButtonHandler 丝世丑丝丛七丐丙丛() { }
 
 }

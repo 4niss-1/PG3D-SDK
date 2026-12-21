@@ -3,16 +3,16 @@
 internal class HintPopup : MonoBehaviour
 {
 	public static bool EnableState; //Field offset: 0x0
-	private IDisposable 丌万东丕丟丛丛丁丈; //Field offset: 0x20
-	private bool 丑世丂丟东丝丛丏下; //Field offset: 0x28
+	private IDisposable 不上丘丆丁三七丆丞; //Field offset: 0x20
+	private bool 丂专丂丑丗世专丈三; //Field offset: 0x28
 	[SerializeField]
 	private GameObject colliderReference; //Field offset: 0x30
 	[SerializeField]
 	private List<GameObject> colliderEceptions; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 丄丟上丘丗下丟丁一; //Field offset: 0x40
+	private Action 丐丞一丝世上丟世丟; //Field offset: 0x40
 
-	internal event Action 丄丟上丘丗下丟丁一
+	internal event Action 丐丞一丝世上丟世丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -28,18 +28,18 @@ internal class HintPopup : MonoBehaviour
 
 	protected override void OnEnable() { }
 
-	protected override void 七一丗上丘一丟丐且() { }
+	internal void 丈与且丅丏丘丆丟丙() { }
+
+	protected override void 三世专丁丐不丝丛丝() { }
+
+	private void 上丒丛世东专不上丕(GameObject 东丂东下丂与下丂与) { }
 
 	[CompilerGenerated]
-	internal void 丆丅丈一世七东丘丘(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 丈不丆不丑东不丕丁() { }
-
-	protected override void 不丟丌丄丒丌丄万丟() { }
+	internal void 下丂丙丏丟丒东世不(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丏下丁下丛丛且丂与(Action 丞丟丙丅下万丒丙七) { }
+	internal void 不丘丅丑东丟丂专丌(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丕业东丒丝丆与丂丆(GameObject 丂丄丝丂业一丝丆丟) { }
+	protected override void 与丟丌丑丂丄下丂与() { }
 
 }

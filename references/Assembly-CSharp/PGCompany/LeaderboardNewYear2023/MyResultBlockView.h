@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "field"sv, "_currentRewardCell"sv, "private RewardCellView _currentRewardCell; //Field offset: 0x40"sv, "[CanBeNull] [SerializeField]"sv, 19, 64},
     {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "field"sv, "_nextRewardCell"sv, "private RewardCellView _nextRewardCell; //Field offset: 0x48"sv, "[CanBeNull] [SerializeField]"sv, 22, 72},
     {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "method"sv, "MyResultBlockView"sv, "public MyResultBlockView() { }"sv, ""sv, 24, -1},
-    {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "internal void 七专丕丝丅下一丟丆(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }"sv, ""sv, 26, -1},
-    {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "method"sv, "丑世不丂上丐专丁东"sv, "private static void 丑世不丂上丐专丁东(RewardCellView 丗丞丏与万业丘专业, 丆丞与丕丐下世下与 与丟丒下上世丒丗上) { }"sv, ""sv, 28, -1},
+    {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "method"sv, "与东世三与丞丒三东"sv, "internal void 与东世三与丞丒三东(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }"sv, ""sv, 26, -1},
+    {"PGCompany.LeaderboardNewYear2023.MyResultBlockView"sv, "method"sv, "丘丘专丐丕丙一丝丟"sv, "private static void 丘丘专丐丕丙一丝丟(RewardCellView 世上丑丅丛七丏七丂, 丛丁与丟世丁世丂丕 不丌丝东业丐不丞丅) { }"sv, ""sv, 28, -1},
 }};
 }

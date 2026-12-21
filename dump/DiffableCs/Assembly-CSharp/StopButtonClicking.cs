@@ -9,6 +9,6 @@ public class StopButtonClicking : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丟下丅专丛丟三丂不() { }
+	private void 丗丗业丘丗七丒丐丄() { }
 
 }

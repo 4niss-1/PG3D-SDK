@@ -18,11 +18,11 @@ public struct CapeMemento : IEquatable<CapeMemento>
 		 get { } //Length: 4
 	}
 
-	public CapeMemento(long 三丄丛丛丌丂三丂丏, string 丄丅丄丂丂业专万不) { }
+	public CapeMemento(long 丅丐丝与一丌丛丑丒, string 丑丈东丌与世七丅丞) { }
 
-	public override bool Equals(CapeMemento 丙丁不下下丅东丄三) { }
+	public override bool Equals(CapeMemento 丑丙与与万不世丈三) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	public string get_Cape() { }
 
@@ -32,10 +32,10 @@ public struct CapeMemento : IEquatable<CapeMemento>
 
 	public virtual string ToString() { }
 
-	internal static string 一七丏下丏丟丘丛丌(string 三上丂丛丅丈丂专丝, string 丑丆上七丆三东世丏) { }
+	internal static CapeMemento 七不世丘万丗三东丝(CapeMemento 丙丘丄三丙丗丁丟丑, CapeMemento 丒丟丂与下丅丒丅丝) { }
 
-	internal static CapeMemento 七万丘丄丟丝丗丕丄(CapeMemento 丅丄丆且丑丕七丂丞, CapeMemento 七丅与东与丌与丌丒) { }
+	internal static string 不丘业上丛丗丐丒丁(string 丕丟丟下七丁丁丕丈, string 东丆丟一丁丟丈丑丛) { }
 
-	private int 丐丝三万丙万丏且丒() { }
+	private int 丙上丝丁丙专七三世() { }
 
 }

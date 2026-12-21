@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LootBoxRewardView.cs"sv;
 inline constexpr std::array<Declaration, 19> declarations{{
     {""sv, "class"sv, "LootBoxRewardView"sv, "internal sealed class LootBoxRewardView : PGBehaviour"sv, ""sv, 3, -1},
-    {"LootBoxRewardView"sv, "field"sv, "丗丛丕与一丐东下丏"sv, "private 专丗三丛丗不丟且专 丗丛丕与一丐东下丏; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"LootBoxRewardView"sv, "field"sv, "上丙丆丛丌不上上丄"sv, "private 丙业上丌下丐丌下三 上丙丆丛丌不上上丄; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"LootBoxRewardView"sv, "field"sv, "itemView"sv, "private InventoryItemView itemView; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"LootBoxRewardView"sv, "field"sv, "itemRangeView"sv, "private ItemCountView itemRangeView; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"LootBoxRewardView"sv, "field"sv, "tagSpecificObject"sv, "private TagSpecificObject tagSpecificObject; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
@@ -21,11 +21,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"LootBoxRewardView"sv, "field"sv, "normalAlpha"sv, "private float normalAlpha; //Field offset: 0x98"sv, "[SerializeField]"sv, 23, 152},
     {"LootBoxRewardView"sv, "field"sv, "obtainedAlpha"sv, "private float obtainedAlpha; //Field offset: 0x9C"sv, "[SerializeField]"sv, 25, 156},
     {"LootBoxRewardView"sv, "field"sv, "widgetsForAlpha"sv, "private List<UIWidget> widgetsForAlpha; //Field offset: 0xA0"sv, "[SerializeField]"sv, 27, 160},
-    {"LootBoxRewardView"sv, "property"sv, "专丗三丛丗不丟且专"sv, "internal 专丗三丛丗不丟且专 专丗三丛丗不丟且专"sv, ""sv, 29, -1},
-    {"LootBoxRewardView.专丗三丛丗不丟且专"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 31, -1},
+    {"LootBoxRewardView"sv, "property"sv, "丙业上丌下丐丌下三"sv, "internal 丙业上丌下丐丌下三 丙业上丌下丐丌下三"sv, ""sv, 29, -1},
+    {"LootBoxRewardView.丙业上丌下丐丌下三"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 31, -1},
     {"LootBoxRewardView"sv, "method"sv, "LootBoxRewardView"sv, "public LootBoxRewardView() { }"sv, ""sv, 34, -1},
-    {"LootBoxRewardView"sv, "method"sv, "丈丄不丛丐丁丅丞七"sv, "internal 专丗三丛丗不丟且专 丈丄不丛丐丁丅丞七() { }"sv, ""sv, 36, -1},
-    {"LootBoxRewardView"sv, "method"sv, "丌丗下丐世丄上七丂"sv, "private void 丌丗下丐世丄上七丂() { }"sv, ""sv, 38, -1},
-    {"LootBoxRewardView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(专丗三丛丗不丟且专 丌丅世丆丙丆丘三世) { }"sv, ""sv, 40, -1},
+    {"LootBoxRewardView"sv, "method"sv, "丁丘丝不丞专丁丅丄"sv, "internal 丙业上丌下丐丌下三 丁丘丝不丞专丁丅丄() { }"sv, ""sv, 36, -1},
+    {"LootBoxRewardView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丙业上丌下丐丌下三 丐与七丈业丛丌丟东) { }"sv, ""sv, 38, -1},
+    {"LootBoxRewardView"sv, "method"sv, "东丈世专丛专丒丑东"sv, "private void 东丈世专丛专丒丑东() { }"sv, ""sv, 40, -1},
 }};
 }

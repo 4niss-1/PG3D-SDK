@@ -19,6 +19,6 @@ internal sealed class GameModeShopViewExtractionModeSubscriber : PGBehaviour
 
 	public void U_ShowInfo() { }
 
-	private void 上业丕丌丈丘丑丟丘(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 丄下上七丙丂丞上万(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
 }

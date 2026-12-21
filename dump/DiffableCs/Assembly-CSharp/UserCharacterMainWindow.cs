@@ -6,39 +6,39 @@ public class UserCharacterMainWindow : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丁万丙七东不丑丄丑, String> <>9__13_0; //Field offset: 0x8
+		public static Func<下丟丛丗丐丈丒专丛, String> <>9__13_0; //Field offset: 0x8
 		public static Func<KeyValuePair`2<String, Object>, String> <>9__13_1; //Field offset: 0x10
 		public static Func<KeyValuePair`2<String, Object>, Object> <>9__13_2; //Field offset: 0x18
-		public static Func<丁万丙七东不丑丄丑, String> <>9__15_0; //Field offset: 0x20
+		public static Func<下丟丛丗丐丈丒专丛, String> <>9__15_0; //Field offset: 0x20
 		public static Func<String, Boolean> <>9__15_1; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 上丒丕丕丄丏上三东(丁万丙七东不丑丄丑 x) { }
+		internal string 丁丑丘三且万不丝丝(下丟丛丗丐丈丒专丛 x) { }
 
-		internal object 下丟丘丆丐东三丏丒(KeyValuePair<String, Object> y) { }
+		internal string 丁丒丕世丂且业丄丆(下丟丛丗丐丈丒专丛 x) { }
 
-		internal string 不专一丏上丟丗丁不(KeyValuePair<String, Object> x) { }
+		internal string 丐丆丅丐业丟上下一(KeyValuePair<String, Object> x) { }
 
-		internal bool 业下一丛万与丑上不(string x) { }
+		internal object 且丐世丛下丘万与丞(KeyValuePair<String, Object> y) { }
 
-		internal string 东丑丏丄丁丁世丂世(丁万丙七东不丑丄丑 x) { }
+		internal bool 业丘丌丛丑丛丘业丐(string x) { }
 
 	}
 
-	internal static UserCharacterMainWindow 上业三三专丝世业世; //Field offset: 0x0
+	internal static UserCharacterMainWindow 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丑丘丈丂专丒丞且丙; //Field offset: 0x8
+	private static Action 世一上丝丆丕丄丌丁; //Field offset: 0x8
 	[SerializeField]
 	private List<CharacterSelectionView> _characterViews; //Field offset: 0x20
 	[SerializeField]
 	private SelectableButtonController _viewsGroupController; //Field offset: 0x28
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x30
-	internal Action 不业丐丑七丐且丛三; //Field offset: 0x38
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x30
+	internal Action 东丏业丑下不丈丌七; //Field offset: 0x38
 
-	internal static event Action 丑丘丈丂专丒丞且丙
+	internal static event Action 世一上丝丆丕丄丌丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -58,26 +58,26 @@ public class UserCharacterMainWindow : MonoBehaviour
 
 	public void U_Hide() { }
 
-	private void 七丕丅丙与丏丟与下() { }
-
-	private void 七丕丝丙业丗七丛三() { }
-
-	private void 下七下丑丐丕丌专丆() { }
-
-	private void 丐专丟丛业丑东丛不(int 东业丐丑丈且万丁丁, CharacterSelectionView 丘丁丌丟专丝业丙丒) { }
-
-	private void 丒丁万丄与丕一专丆() { }
+	private void 一丙丁丛丒丐丟丏七() { }
 
 	[CompilerGenerated]
-	internal static void 专丕丅与丝万丐丁万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丁丛上丌万丐且东丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 世丞丅丈丄不丝世丁() { }
+	private void 丅丒业丐不且丂且丁() { }
+
+	private void 丑与万丘丈一丈丄且(int 丆丐丄丁丕丑业上丗, CharacterSelectionView 三下丈丟一丁丘丕丌) { }
 
 	[CompilerGenerated]
-	internal static void 丘丈丒丝丑丞东丐七(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丑丒丅上丗专丟丛丆(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丘专万丕丏丄丄丟下() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 东七丛丂丁世丙下丂() { }
+	private void 丗七丄丙与丁万专丞() { }
+
+	private void 丗丞丄丆七上丗丟不() { }
+
+	private void 世七丙丛丈丐丟业上() { }
+
+	private void 丛丌一丆丑丟与专不() { }
 
 }

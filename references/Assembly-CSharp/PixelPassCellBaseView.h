@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PixelPassCellBaseView"sv, "field"sv, "width"sv, "private int width; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PixelPassCellBaseView"sv, "field"sv, "widthRessivers"sv, "private List<UIWidget> widthRessivers; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PixelPassCellBaseView"sv, "field"sv, "rewardListView"sv, "protected ItemRewardListView rewardListView; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"PixelPassCellBaseView"sv, "field"sv, "下业丅与七丐万丟丙"sv, "protected 丅丝丏不丙丗与丒专 下业丅与七丐万丟丙; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"PixelPassCellBaseView"sv, "property"sv, "一万丑东丈与世不万"sv, "internal 丅丝丏不丙丗与丒专 一万丑东丈与世不万"sv, ""sv, 13, -1},
-    {"PixelPassCellBaseView.一万丑东丈与世不万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"PixelPassCellBaseView"sv, "field"sv, "丒三丄丈丂丗丈与丅"sv, "protected 丒丝丂丁不丙万且丝 丒三丄丈丂丗丈与丅; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"PixelPassCellBaseView"sv, "property"sv, "三丝丞三下丆三丘业"sv, "internal 丒丝丂丁不丙万且丝 三丝丞三下丆三丘业"sv, ""sv, 13, -1},
+    {"PixelPassCellBaseView.三丝丞三下丆三丘业"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
     {"PixelPassCellBaseView"sv, "method"sv, "PixelPassCellBaseView"sv, "public PixelPassCellBaseView() { }"sv, ""sv, 18, -1},
-    {"PixelPassCellBaseView"sv, "method"sv, "万七丏三专丝丙丆丁"sv, "internal 丅丝丏不丙丗与丒专 万七丏三专丝丙丆丁() { }"sv, ""sv, 20, -1},
-    {"PixelPassCellBaseView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }"sv, ""sv, 22, -1},
+    {"PixelPassCellBaseView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }"sv, ""sv, 20, -1},
+    {"PixelPassCellBaseView"sv, "method"sv, "丙不与万丄专三万丞"sv, "internal 丒丝丂丁不丙万且丝 丙不与万丄专三万丞() { }"sv, ""sv, 22, -1},
 }};
 }

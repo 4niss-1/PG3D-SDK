@@ -8,8 +8,8 @@ internal sealed class ChallengeProgressAchieveBox : AchieveBox
 
 	public ChallengeProgressAchieveBox() { }
 
-	internal void 丁丙丗上丏丝丐不且(int 丆七丟丆一下七丕丈, int 丑世丌丛丐丝丈且七) { }
+	internal void 丅丂丕丛丐世三下且(string 丁业丞万丌丄丘丕上) { }
 
-	internal void 丌丌丏且与丝丗丗丁(string 丘业丑丕丕丅丙与不) { }
+	internal void 丘丆不丂丐丆丑丘丁(int 万丘丙丛下丞丐不丙, int 丙丂与丘丂丁丂丛丈) { }
 
 }

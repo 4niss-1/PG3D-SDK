@@ -1,7 +1,7 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class ManualPhotonViewAllocator : MonoBehaviour, 丌三业丗丞与丕下丅
+public class ManualPhotonViewAllocator : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 	public GameObject Prefab; //Field offset: 0x20
 
@@ -9,9 +9,9 @@ public class ManualPhotonViewAllocator : MonoBehaviour, 丌三业丗丞与丕下
 
 	public void AllocateManualPhotonView() { }
 
-	[业丟世丏丈丆东丐丒]
-	internal void InstantiateRpc(int 七丛丆且丙丟丈丁东) { }
+	[丝丝丙且上专专七丑]
+	internal void InstantiateRpc(int 丑丂丁七不丛丙丙丑) { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 }

@@ -6,35 +6,46 @@ internal sealed class WheelV2StateView : TemplateEventProgressViewComonentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<WheelProgressCellView, Int32> <>9__40_0; //Field offset: 0x8
+		public static Func<WheelProgressCellView, Int32> <>9__47_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 世与上丄丁东一一上(WheelProgressCellView x) { }
+		internal int 丒世丒丗丄丛丗丐丕(WheelProgressCellView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈万丒丅与一不专业
+	private sealed class 下丄丁万世丅丞丑七
 	{
-		public 上丕丂业丈丐七丆上 price; //Field offset: 0x10
+		public string key; //Field offset: 0x10
 
-		public 丈万丒丅与一不专业() { }
+		public 下丄丁万世丅丞丑七() { }
 
-		internal string 丏世上丕丌丄上丙丙(int real) { }
+		internal string 丝且丂与世上丘专万(int seconds) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丐丅专专丗七丆世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗不业万丏专三丟丞
+	{
+		public 七丗丛丁丗与三不万 price; //Field offset: 0x10
+
+		public 丗不业万丏专三丟丞() { }
+
+		internal string 与不丐丟上万上丅丄(int real) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丗丝丗丆丛丙丅一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public WheelV2StateView <>4__this; //Field offset: 0x20
 		public WheelProgressView progressView; //Field offset: 0x28
-		public 丈丌三丏丂上丟东丒 spun; //Field offset: 0x30
+		public 丛丝丌丟丆丕且丐一 spun; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -49,7 +60,7 @@ internal sealed class WheelV2StateView : TemplateEventProgressViewComonentBase
 		}
 
 		[DebuggerHidden]
-		public 丝丐丅专专丗七丆世(int <>1__state) { }
+		public 丙丗丝丗丆丛丙丅一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,8 +78,8 @@ internal sealed class WheelV2StateView : TemplateEventProgressViewComonentBase
 
 	}
 
-	private static readonly Dictionary<Int32, Int32> 丌且业丑丝下丁丆三; //Field offset: 0x0
-	private const float 上世丈丒丟丞一万丟; //Field offset: 0x0
+	private static readonly Dictionary<Int32, Int32> 世不丌丞丁一丏丏丘; //Field offset: 0x0
+	private const float 上七丈上丏丙且丂七; //Field offset: 0x0
 	[SerializeField]
 	private UILabel hintLabel; //Field offset: 0x58
 	[SerializeField]
@@ -97,32 +108,36 @@ internal sealed class WheelV2StateView : TemplateEventProgressViewComonentBase
 	[SerializeField]
 	private GameObject priceBar; //Field offset: 0xB8
 	[SerializeField]
-	[Space]
-	private GameObject bronzeVisual; //Field offset: 0xC0
-	[SerializeField]
-	private GameObject silverVisual; //Field offset: 0xC8
-	[SerializeField]
-	private GameObject goldVisual; //Field offset: 0xD0
-	[SerializeField]
-	private Animator wheelChangeAnimator; //Field offset: 0xD8
-	[SerializeField]
-	private string wheelChangeTrigger; //Field offset: 0xE0
-	[SerializeField]
-	private AudioClip wheelChangeSound; //Field offset: 0xE8
-	[SerializeField]
-	private WheelProgressView wheelProgressView; //Field offset: 0xF0
+	private GameObject priceBarStoreButton; //Field offset: 0xC0
 	[SerializeField]
 	[Space]
-	private LootBoxDropInfoView chancesBanner; //Field offset: 0xF8
+	private GameObject bronzeVisual; //Field offset: 0xC8
 	[SerializeField]
-	private GameObject howItWorksWindow; //Field offset: 0x100
-	private readonly 与丐丒丙上丐万丑世 丙丑且丕丞丄丞专丗; //Field offset: 0x108
-	private 丈丌三丏丂上丟东丒 丄万一丌丅丗一东丈; //Field offset: 0x110
-	private UIKitPriceBadgeApplier 丛七三丘丅世丘丄且; //Field offset: 0x118
-	private GameObject 丙专一丐丕丄丏丕丄; //Field offset: 0x120
-	private Coroutine 丘专不三东丘七丑丟; //Field offset: 0x128
-	private 丆下丆七丈下万丟上 不丘上丈七丌丂上丌; //Field offset: 0x130
-	private Coroutine 丑专丈丅上且丕丆丏; //Field offset: 0x138
+	private GameObject silverVisual; //Field offset: 0xD0
+	[SerializeField]
+	private GameObject goldVisual; //Field offset: 0xD8
+	[SerializeField]
+	private Animator wheelChangeAnimator; //Field offset: 0xE0
+	[SerializeField]
+	private string wheelChangeTrigger; //Field offset: 0xE8
+	[SerializeField]
+	private AudioClip wheelChangeSound; //Field offset: 0xF0
+	[SerializeField]
+	private WheelProgressView wheelProgressView; //Field offset: 0xF8
+	[SerializeField]
+	[Space]
+	private LootBoxDropInfoView chancesBanner; //Field offset: 0x100
+	[SerializeField]
+	private GameObject howItWorksWindow; //Field offset: 0x108
+	private readonly 丂丟丐丌丑丆丂不丒 丄下丒与丟专万丟不; //Field offset: 0x110
+	private 丛丝丌丟丆丕且丐一 丝万丝丞丕丌丟丗丁; //Field offset: 0x118
+	private UIKitPriceBadgeApplier 不与丄丙丁丛专万丂; //Field offset: 0x120
+	private UIKitPriceBadgeApplier 丆丟丅业丐丕三丌上; //Field offset: 0x128
+	private TemplateEventViewComonentCurrencyList 丐丂丐丞丁丏上丂丘; //Field offset: 0x130
+	private GameObject 下世丆七一丄世丘与; //Field offset: 0x138
+	private Coroutine 丗丘丝丕丅丄一万丘; //Field offset: 0x140
+	private 丛不上世世丏丞丕丝 专专丛专丁东上且下; //Field offset: 0x148
+	private Coroutine 丅丈丈丆丙丗丞丝丒; //Field offset: 0x150
 
 	private static WheelV2StateView() { }
 
@@ -142,39 +157,51 @@ internal sealed class WheelV2StateView : TemplateEventProgressViewComonentBase
 
 	public void U_ShowHowItWorks() { }
 
-	private void 一丈丈东丌三丈下东(TimerUI 上世业且丁丝且丆丘, 东下丏丟丕下一一下 丒丕三丗七且丑丄且, bool 七丗丌上七三业七丂) { }
+	private bool 一丘丅丐丌丌丑丝世(WheelProgressView 七丒丗丆丞一丑丆丆, 丛丝丌丟丆丕且丐一 下丙丝业丏世丌下丛) { }
 
-	private bool 七七丞丏丞丛丒丞上(WheelProgressView 丟丏业三专丆七业丌, 丈丌三丏丂上丟东丒 丏丒万东丟一东丅上) { }
+	private GameObject 丁丅丞业丝下下且专(丟丁不丆一丙丏世业 丄三丌丟上东三专丂) { }
 
-	private void 丄上丈丏丁丅丟丝丕(WheelProgressView 丟丏业三专丆七业丌, GameObject 丅一丏丑丛丟丝丅与) { }
+	private void 丁丟丙上丄丆丛与丘(bool 与丞下专下与丕丄一) { }
 
-	private void 三万下东上丂丕丞丟(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, int 丆丝三丐万丂丟七七, 万丝丑丒丘丁专丟丁 丅一丏丑丛丟丝丅与) { }
+	private void 丆丄丟丕丅专上丌一(TimerUI 丗丛与丝丂丟业上丗, 专与丕丘丛丐丕丒丛 且专丆丑与丂丟不与, bool 与丞下专下与丕丄一) { }
 
-	[IteratorStateMachine(typeof(丝丐丅专专丗七丆世))]
-	private IEnumerator 上丒丕丙丐丄下丂丅(WheelProgressView 丟丏业三专丆七业丌, 丈丌三丏丂上丟东丒 丏丒万东丟一东丅上) { }
+	private void 丈丂丙丘业丗丏丞丏(GameObject 丑丈丈丂丄丟东丁丄) { }
 
-	private GameObject 不丅丘业丑丝业丈世(万丝丑丒丘丁专丟丁 丅一丏丑丛丟丝丅与) { }
+	private static string 三万丅万丂丄与下丑(专与丕丘丛丐丕丒丛 且专丆丑与丂丟不与) { }
 
-	private void 与丌丆三东上东丅丆(bool 七丗丌上七三业七丂) { }
+	private void 上业丙丘下不与丁丆(WheelProgressView 七丒丗丆丞一丑丆丆, GameObject 丄三丌丟上东三专丂) { }
 
-	private bool 丑丐业丘丆丌丁丂丛(GameObject 丅一丏丑丛丟丝丅与) { }
+	private void 上丝丅丛丆不三丞七(bool 与丞下专下与丕丄一, 一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private static int 下与上丁丑世万三丁(string 业下七且世下专丌且) { }
 
-	private bool 丒丐与丞下业丒丙三(丈丌三丏丂上丟东丒 丏丒万东丟一东丅上) { }
+	private void 下丑不丏一且不下业(丛丝丌丟丆丕且丐一 万丝丝丗丑上与丄丒) { }
 
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丌上丐丝丆专丘丏丛() { }
 
-	private void 丙丏上丏上丄丟万与(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private 丛丝丌丟丆丕且丐一 丏丙丟东丕东丟下丁() { }
 
-	private static int 业世丛上丑三丌丅丆(string 与丑且丆丌丗丑丗丈) { }
+	private void 丑不丒七丄丒世丏且(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
-	private static string 丛不丕丐丑丛丄丆三(东下丏丟丕下一一下 丒丕三丗七且丑丄且) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 东丗上丞丞丌丘丞业() { }
+	private bool 且万丅世三且丘丗丒(GameObject 丄三丌丟上东三专丂) { }
 
-	private WheelProgressView 丞东一东万专丏东丄() { }
+	private string 且与三专丑万世业丑() { }
 
-	private string 丟丑丈一丘丁丛万丂() { }
+	private void 且东丙丞万七三不世(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, int 与丐丘丏丗丌丁丒丑, 丟丁不丆一丙丏世业 丄三丌丟上东三专丂) { }
+
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+
+	private void 丙业丞万丈丞专丟与(bool 与丞下专下与丕丄一) { }
+
+	private bool 丙丝丂业且丌丘丌三(丛丝丌丟丆丕且丐一 下丙丝业丏世丌下丛) { }
+
+	private void 业丞专万丈丏丒丅丁() { }
+
+	private WheelProgressView 丝丏一丞丙丁下专丛() { }
+
+	[IteratorStateMachine(typeof(丙丗丝丗丆丛丙丅一))]
+	private IEnumerator 丝丞丆丗丑丗丌丗业(WheelProgressView 七丒丗丆丞一丑丆丆, 丛丝丌丟丆丕且丐一 下丙丝业丏世丌下丛) { }
 
 }

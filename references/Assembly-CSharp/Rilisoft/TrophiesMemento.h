@@ -23,10 +23,10 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Rilisoft.TrophiesMemento.TrophiesNegative"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 30, -1},
     {"Rilisoft.TrophiesMemento"sv, "property"sv, "TrophiesPositive"sv, "public int TrophiesPositive"sv, ""sv, 33, -1},
     {"Rilisoft.TrophiesMemento.TrophiesPositive"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 35, -1},
-    {"Rilisoft.TrophiesMemento"sv, "method"sv, "TrophiesMemento"sv, "public TrophiesMemento(int 丆业丌上丄丒丟东专, int 丌丌丏丟世丈丐丞丄, int 丅下丛不丞上丘丟丛) { }"sv, ""sv, 38, -1},
-    {"Rilisoft.TrophiesMemento"sv, "method"sv, "TrophiesMemento"sv, "public TrophiesMemento(int 丆业丌上丄丒丟东专, int 丌丌丏丟世丈丐丞丄, int 丅下丛不丞上丘丟丛, bool 万丝万丅丘丒万丞且) { }"sv, ""sv, 40, -1},
-    {"Rilisoft.TrophiesMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(TrophiesMemento 丙丁不下下丅东丄三) { }"sv, ""sv, 42, -1},
-    {"Rilisoft.TrophiesMemento"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }"sv, ""sv, 44, -1},
+    {"Rilisoft.TrophiesMemento"sv, "method"sv, "TrophiesMemento"sv, "public TrophiesMemento(int 丙上丙业万丈一丁丏, int 丒丞丑丏丕下丟丌丑, int 丘专丈丈丙丛丆丗丅) { }"sv, ""sv, 38, -1},
+    {"Rilisoft.TrophiesMemento"sv, "method"sv, "TrophiesMemento"sv, "public TrophiesMemento(int 丙上丙业万丈一丁丏, int 丒丞丑丏丕下丟丌丑, int 丘专丈丈丙丛丆丗丅, bool 丘丑丞与丈丗丆丛东) { }"sv, ""sv, 40, -1},
+    {"Rilisoft.TrophiesMemento"sv, "method"sv, "Equals"sv, "public override bool Equals(TrophiesMemento 丑丙与与万不世丈三) { }"sv, ""sv, 42, -1},
+    {"Rilisoft.TrophiesMemento"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }"sv, ""sv, 44, -1},
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "get_Conflicted"sv, "public bool get_Conflicted() { }"sv, ""sv, 46, -1},
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "get_Season"sv, "public int get_Season() { }"sv, ""sv, 48, -1},
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "get_Trophies"sv, "public int get_Trophies() { }"sv, ""sv, 50, -1},
@@ -34,6 +34,6 @@ inline constexpr std::array<Declaration, 27> declarations{{
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "get_TrophiesPositive"sv, "public int get_TrophiesPositive() { }"sv, ""sv, 54, -1},
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "GetHashCode"sv, "public virtual int GetHashCode() { }"sv, ""sv, 56, -1},
     {"Rilisoft.TrophiesMemento"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 58, -1},
-    {"Rilisoft.TrophiesMemento"sv, "method"sv, "下丆丂丘世世丗且丆"sv, "internal static TrophiesMemento 下丆丂丘世世丗且丆(TrophiesMemento 丅丄丆且丑丕七丂丞, TrophiesMemento 七丅与东与丌与丌丒) { }"sv, ""sv, 60, -1},
+    {"Rilisoft.TrophiesMemento"sv, "method"sv, "业业丙不丝一丕与丈"sv, "internal static TrophiesMemento 业业丙不丝一丕与丈(TrophiesMemento 丙丘丄三丙丗丁丟丑, TrophiesMemento 丒丟丂与下丅丒丅丝) { }"sv, ""sv, 60, -1},
 }};
 }

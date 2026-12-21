@@ -3,31 +3,12 @@
 internal sealed class BingoProgressView : BaseProgressView
 {
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
-	{
-		public Transform spark; //Field offset: 0x10
-		public UIRect rect; //Field offset: 0x18
-
-		public 丁上丁丆不世丌且丄() { }
-
-		internal void 丈丂一丒与东丐丙丝(float factor) { }
-
-		internal void 专丌丞丙不与专丈丝(float factor) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七丏与丞且与万丙丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁世业丐一上上丂三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public bool ball; //Field offset: 0x20
-		public BingoProgressView <>4__this; //Field offset: 0x28
-		public int number; //Field offset: 0x30
-		public bool miss; //Field offset: 0x34
-		public 丙丛下丅丐业丝丑丝 board; //Field offset: 0x38
-		public List<Int32> crossed; //Field offset: 0x40
-		public List<Int32> lineIds; //Field offset: 0x48
+		public BingoProgressView <>4__this; //Field offset: 0x20
+		public string title; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -42,7 +23,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 七丏与丞且与万丙丄(int <>1__state) { }
+		public 丁世业丐一上上丂三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,69 +42,53 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 七东东上下下不丏万
-	{
-		public UIRect rect; //Field offset: 0x10
-		public float alpha; //Field offset: 0x18
-
-		public 七东东上下下不丏万() { }
-
-		internal void 业下上丒丅丆丏东丏(float factor) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七丞丌丅丌业业与丙
-	{
-		public HashSet<Int32> doneBefore; //Field offset: 0x10
-		public Func<Int32, Boolean> <>9__0; //Field offset: 0x18
-
-		public 七丞丌丅丌业业与丙() { }
-
-		internal bool 万丆一丝七丙丄丛丟(int position) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丅且丘七万丑丂丘三
+	private sealed class 丂丌丆丏丄与丌丘丅
 	{
 		public float alpha; //Field offset: 0x10
-		public 丒与丟丝丕世丏丕与 CS$<>8__locals2; //Field offset: 0x18
+		public 七丁一下三丑丐丆丅 CS$<>8__locals2; //Field offset: 0x18
 
-		public 丅且丘七万丑丂丘三() { }
+		public 丂丌丆丏丄与丌丘丅() { }
 
-		internal void 丒且一丙丛丌与丄世(float factor) { }
+		internal void 丘不丁不丑与丟专丝(float factor) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丏丑三丕世且丏专
+	private sealed class 丂丟丞下丒丒一丏丈
 	{
 		public int side; //Field offset: 0x10
 		public int lineId; //Field offset: 0x14
 
-		public 丆丏丑三丕世且丏专() { }
+		public 丂丟丞下丒丒一丏丈() { }
 
-		internal int 丂且七东下且三丁丐(int row) { }
+		internal int 丁丅丞丏世万上丘一(int row) { }
 
-		internal int 丆丙丐丄丆下丞七丘(int row) { }
+		internal int 丅丑七丙丏丆七万丐(int row) { }
 
-		internal int 丏丘丌丘世丟丂与三(int row) { }
+		internal int 业专丌下七丐东三丂(int row) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丏丅世与丂三丁一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丁一下三丑丐丆丅
+	{
+		public Transform ball; //Field offset: 0x10
+		public UIRect ballRect; //Field offset: 0x18
+
+		public 七丁一下三丑丐丆丅() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丄丞丄丟丈专专丗与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BingoProgressView <>4__this; //Field offset: 0x20
-		public int lineId; //Field offset: 0x28
-		private 丕丞丛丙世丝丁丈丑 <>8__1; //Field offset: 0x30
-		private 丝丛丘七丘丐东万业 <>8__2; //Field offset: 0x38
-		private BingoLineRewardView <line>5__2; //Field offset: 0x40
-		private List<Int32> <order>5__3; //Field offset: 0x48
-		private int <index>5__4; //Field offset: 0x50
+		public int number; //Field offset: 0x28
+		public bool miss; //Field offset: 0x2C
+		private 七丁一下三丑丐丆丅 <>8__1; //Field offset: 0x30
+		public BingoProgressCellView target; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -138,7 +103,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 万丏丅世与丂三丁一(int <>1__state) { }
+		public 丄丞丄丟丈专专丗与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -157,135 +122,7 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丂丏不丐世丆丆下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public Transform ball; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丈丂丏不丐世丆丆下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丄丙不万与专业丟 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public float delay; //Field offset: 0x20
-		public GameObject root; //Field offset: 0x28
-		public int group; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丈丄丙不万与专业丟(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈与上东上东丟世丈 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BingoProgressView <>4__this; //Field offset: 0x20
-		public List<Int32> lineIds; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丈与上东上东丟世丈(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈丙业不万丏丟丄丅
-	{
-		public BingoLineRewardView line; //Field offset: 0x10
-
-		public 丈丙业不万丏丟丄丅() { }
-
-		internal bool 一丑丂丝一专丌丘丗(丁且丘丅丒丙丏丄东 cell) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 三丁万丕专专丈丐一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丆东丌丈万不丆丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -306,7 +143,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 三丁万丕专专丈丐一(int <>1__state) { }
+		public 三丆东丌丈万不丆丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -325,7 +162,225 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丙东万三上丐不丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丅不世专万与丟丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public float seconds; //Field offset: 0x20
+		public GameObject root; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 上丅不世专万与丟丝(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 下丅丒丌丕丑丞丂东
+	{
+		public Vector3 from; //Field offset: 0x10
+		public Vector3 to; //Field offset: 0x1C
+		public Vector3 fromScale; //Field offset: 0x28
+		public Vector3 toScale; //Field offset: 0x34
+		public 七丁一下三丑丐丆丅 CS$<>8__locals1; //Field offset: 0x40
+
+		public 下丅丒丌丕丑丞丂东() { }
+
+		internal void 且与专丐丆丞丙丅丂(float factor) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌一丆丝丁丟丅丑丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public float seconds; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丌一丆丝丁丟丅丑丗(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不丆丘不丂一丂不丒
+	{
+		public 丞且一业丐业一世丝 board; //Field offset: 0x10
+
+		public 不丆丘不丂一丂不丒() { }
+
+		internal bool 丏下万丘且一不丕丟(int position) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不丘丕丝万丞东与丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BingoProgressView <>4__this; //Field offset: 0x20
+		public List<Int32> lineIds; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不丘丕丝万丞东与丈(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丏丙丅下专丕丑丄丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public float delay; //Field offset: 0x20
+		public GameObject root; //Field offset: 0x28
+		public int group; //Field offset: 0x30
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丏丙丅下专丕丑丄丛(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐不业丗七丐且丛上
+	{
+		public Transform target; //Field offset: 0x10
+		public Vector3 from; //Field offset: 0x18
+		public Vector3 scale; //Field offset: 0x24
+
+		public 丐不业丗七丐且丛上() { }
+
+		internal void 且丒丁七丟上上丝丂(float factor) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丐丝三丂业丞丝丙三
+	{
+		public HashSet<Int32> doneBefore; //Field offset: 0x10
+		public Func<Int32, Boolean> <>9__0; //Field offset: 0x18
+
+		public 丐丝三丂业丞丝丙三() { }
+
+		internal bool 丅丈丛丘丑丂丝三东(int position) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丁丄七丂丕丌三不
+	{
+		public int lineId; //Field offset: 0x10
+
+		public 丑丁丄七丂丕丌三不() { }
+
+		internal bool 丅上丂业丌万丌丈丟(BingoLineRewardView line) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丅不万丁丂丌专专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -345,7 +400,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 上丙东万三上丐不丙(int <>1__state) { }
+		public 丑丅不万丁丂丌专专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -364,51 +419,13 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 下七丆与业东丙业七 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BingoProgressView <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 下七丆与业东丙业七(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丌丗丄丑不丁丛丈丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丌丕丈丝三丏丗专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Transform spark; //Field offset: 0x20
 		public float delay; //Field offset: 0x28
-		private 丁上丁丆不世丌且丄 <>8__1; //Field offset: 0x30
+		private 丝七与与丟丟丝丕丟 <>8__1; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -423,7 +440,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 丌丗丄丑不丁丛丈丕(int <>1__state) { }
+		public 丑丌丕丈丝三丏丗专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -442,7 +459,7 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丈丕不下三万七上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒专丕丌万东丆丂丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -463,7 +480,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 与丈丕不下三万七上(int <>1__state) { }
+		public 丒专丕丌万东丆丂丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -482,33 +499,11 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丗不不丂七丏丅丅
-	{
-		public 丙丛下丅丐业丝丑丝 board; //Field offset: 0x10
-
-		public 与丗不不丂七丏丅丅() { }
-
-		internal bool 丘三丂丘三且丁丂万(int position) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒与丟丝丕世丏丕与
-	{
-		public Transform ball; //Field offset: 0x10
-		public UIRect ballRect; //Field offset: 0x18
-
-		public 丒与丟丝丕世丏丕与() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丐三丙万丐丞不丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒且丁丘东业不丑丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BingoProgressView <>4__this; //Field offset: 0x20
-		public string title; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -523,7 +518,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 丗丐三丙万丐丞不丂(int <>1__state) { }
+		public 丒且丁丘东业不丑丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -542,189 +537,19 @@ internal sealed class BingoProgressView : BaseProgressView
 	}
 
 	[CompilerGenerated]
-	private sealed class 且世业与三不与七上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BingoProgressView <>4__this; //Field offset: 0x20
-		public int number; //Field offset: 0x28
-		public bool miss; //Field offset: 0x2C
-		private 丒与丟丝丕世丏丕与 <>8__1; //Field offset: 0x30
-		public BingoProgressCellView target; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 且世业与三不与七上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 丗丂丞专东丞一三丟
 	{
 		public BingoProgressView <>4__this; //Field offset: 0x10
 		public Vector3 scale; //Field offset: 0x18
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 丗丂丞专东丞一三丟() { }
 
-		internal Vector3 丗丛一上下丟丄丄专(int position) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 世上丌上丕专世丆丒 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public float seconds; //Field offset: 0x20
-		public GameObject root; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世上丌上丕专世丆丒(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal Vector3 丏三丟丕丌三三丂丂(int position) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丙七专丙丗丗丙丆
-	{
-		public int lineId; //Field offset: 0x10
-
-		public 世丙七专丙丗丗丙丆() { }
-
-		internal bool 不一业丝一丁丛上东(BingoLineRewardView line) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丏丆丑丛万一丗不 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public float seconds; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丙丏丆丑丛万一丗不(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丝丈丙丟丘丄一丒
-	{
-		public Vector3 from; //Field offset: 0x10
-		public Vector3 to; //Field offset: 0x1C
-		public Vector3 fromScale; //Field offset: 0x28
-		public Vector3 toScale; //Field offset: 0x34
-		public 丒与丟丝丕世丏丕与 CS$<>8__locals1; //Field offset: 0x40
-
-		public 丙丝丈丙丟丘丄一丒() { }
-
-		internal void 丒不下世世丛且丏专(float factor) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
-	{
-		public Transform target; //Field offset: 0x10
-		public Vector3 from; //Field offset: 0x18
-		public Vector3 scale; //Field offset: 0x24
-
-		public 业丟丐世万丌一下丑() { }
-
-		internal void 丙丕丈丕业东丞丒丄(float factor) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝丛丘七丘丐东万业
-	{
-		public Transform reward; //Field offset: 0x10
-		public 丕丞丛丙世丝丁丈丑 CS$<>8__locals1; //Field offset: 0x18
-
-		public 丝丛丘七丘丐东万业() { }
-
-		internal void 丁丞丒丑丁丌丈东且(float factor) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞丝丝三丅三万丈东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丛三上丆一丘丆丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -743,7 +568,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		}
 
 		[DebuggerHidden]
-		public 丞丝丝三丅三万丈东(int <>1__state) { }
+		public 丗丛三上丆一丘丆丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -761,25 +586,200 @@ internal sealed class BingoProgressView : BaseProgressView
 
 	}
 
-	private const int 丐不三上且丟丛丟丐; //Field offset: 0x0
-	private static readonly Int32[] 丄丗下丁丐下七丙一; //Field offset: 0x0
-	private const string 丒业专丏丕丕丝一丂; //Field offset: 0x0
-	private const string 丝丁丞不不丕业丈丟; //Field offset: 0x0
-	private const string 下丗丅丏丕东上丙上; //Field offset: 0x0
-	private const string 世丅丞丟丑丁业丞与; //Field offset: 0x0
-	private const string 一丙丘丅丟丟丐丘丝; //Field offset: 0x0
-	private const string 丗丈上丐丄丕丈与丕; //Field offset: 0x0
-	private const string 世万不东专丕丙丗丙; //Field offset: 0x0
-	private const string 东万上丆业丅上七下; //Field offset: 0x0
-	private const int 丘业业且丛丈与万业; //Field offset: 0x0
-	private const int 业丌专丂且丑丈与专; //Field offset: 0x0
-	private const float 丌且丆丂丏丂东丐丅; //Field offset: 0x0
-	private const int 七一丕与世东丐丂丄; //Field offset: 0x0
-	private const int 丌丙丟世七丂丁丕丐; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丑丙一专丐丝业丌丄; //Field offset: 0x130
+	private sealed class 世不丗丒丕丘世专不
+	{
+		public BingoLineRewardView line; //Field offset: 0x10
+
+		public 世不丗丒丕丘世专不() { }
+
+		internal bool 丙丂丅丈丝丝丕丝世(丄东丄丘丒且丗且丗 cell) { }
+
+	}
+
 	[CompilerGenerated]
-	private Action 丛丈且丕下且与专丌; //Field offset: 0x138
+	private sealed class 世丗丐丟丕丑业七下 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BingoProgressView <>4__this; //Field offset: 0x20
+		public int lineId; //Field offset: 0x28
+		private 丗丂丞专东丞一三丟 <>8__1; //Field offset: 0x30
+		private 东丄下丁丛一丄业丐 <>8__2; //Field offset: 0x38
+		private BingoLineRewardView <line>5__2; //Field offset: 0x40
+		private List<Int32> <order>5__3; //Field offset: 0x48
+		private int <index>5__4; //Field offset: 0x50
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 世丗丐丟丕丑业七下(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丄下丁丛一丄业丐
+	{
+		public Transform reward; //Field offset: 0x10
+		public 丗丂丞专东丞一三丟 CS$<>8__locals1; //Field offset: 0x18
+
+		public 东丄下丁丛一丄业丐() { }
+
+		internal void 丝丂下且丝丑东下专(float factor) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丄丞丗丏丈丝丁丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public Transform ball; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东丄丞丗丏丈丝丁丒(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝七与与丟丟丝丕丟
+	{
+		public Transform spark; //Field offset: 0x10
+		public UIRect rect; //Field offset: 0x18
+
+		public 丝七与与丟丟丝丕丟() { }
+
+		internal void 上三丈丝不且丟业丁(float factor) { }
+
+		internal void 世丅丟丕丑丆东丐丈(float factor) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞下丌世业丂丄丙丑
+	{
+		public UIRect rect; //Field offset: 0x10
+		public float alpha; //Field offset: 0x18
+
+		public 丞下丌世业丂丄丙丑() { }
+
+		internal void 与世丘丈丏丈不丆丅(float factor) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟世丛世丗丂专七丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public bool ball; //Field offset: 0x20
+		public BingoProgressView <>4__this; //Field offset: 0x28
+		public int number; //Field offset: 0x30
+		public bool miss; //Field offset: 0x34
+		public 丞且一业丐业一世丝 board; //Field offset: 0x38
+		public List<Int32> crossed; //Field offset: 0x40
+		public List<Int32> lineIds; //Field offset: 0x48
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丟世丛世丗丂专七丘(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private const int 丒世上专丕下丙丑丅; //Field offset: 0x0
+	private static readonly Int32[] 与丕下不丞丗丒丐业; //Field offset: 0x0
+	private const string 三世丒丕与三三丌丞; //Field offset: 0x0
+	private const string 万丁业世三丗丗三东; //Field offset: 0x0
+	private const string 丝丂世与丙丏丗业专; //Field offset: 0x0
+	private const string 丐世一丁七丙丗世丕; //Field offset: 0x0
+	private const string 不且一丄丞一丟丅丘; //Field offset: 0x0
+	private const string 东丁丐且专七丟三丟; //Field offset: 0x0
+	private const string 丅丛丛丘七丙丒下东; //Field offset: 0x0
+	private const string 丌丕上下丁丘七丁丑; //Field offset: 0x0
+	private const int 丏丆丅一不丂且丅丌; //Field offset: 0x0
+	private const int 丈专万丗且丛下万丅; //Field offset: 0x0
+	private const float 丁丏丆丂丝下丞丈三; //Field offset: 0x0
+	private const int 丁丆一上丗丐丁与丑; //Field offset: 0x0
+	private const int 丟丟丈且丛丂丈丁东; //Field offset: 0x0
+	[CompilerGenerated]
+	private Action 丒丑丞丞丐丝七丑丈; //Field offset: 0x130
+	[CompilerGenerated]
+	private Action 丂世丆丄与且专丒万; //Field offset: 0x138
 	[SerializeField]
 	private Transform cellsRoot; //Field offset: 0x140
 	[SerializeField]
@@ -812,29 +812,29 @@ internal sealed class BingoProgressView : BaseProgressView
 	private GameObject notOnBoard; //Field offset: 0x1B0
 	[SerializeField]
 	private BingoSounds sounds; //Field offset: 0x1B8
-	private List<BingoProgressCellView> 丘一丐与业丌一不专; //Field offset: 0x1C0
-	private List<BingoLineRewardView> 丐丏丙专业丛上丅与; //Field offset: 0x1C8
-	private List<SimpleBunner> 丟上丗丄丕丙丌丌丟; //Field offset: 0x1D0
-	private BingoHintView 一丗专丏丐丐丛世世; //Field offset: 0x1D8
-	private Vector3 丗丐三丆下丞丅丆丂; //Field offset: 0x1E0
-	private 与丐丛丏丅不丌世丐 丐三一丛丞丆丙与丕; //Field offset: 0x1F0
-	private 丙丛下丅丐业丝丑丝 丙丌丟丁与丁丌丘丆; //Field offset: 0x1F8
-	private bool 丗七丕丝丐丛不丌丏; //Field offset: 0x200
-	private bool 丏上下与丑万东七丝; //Field offset: 0x201
-	private int 丙一万丄丟万丁丘下; //Field offset: 0x204
-	private Coroutine 丌丑专丄丛万丘丐丂; //Field offset: 0x208
-	private Coroutine 丑丗丅丂丟丂丗丌丈; //Field offset: 0x210
-	private readonly List<Coroutine> 丁丙丂且一丞专万丛; //Field offset: 0x218
-	private readonly HashSet<Int32> 丏一丛丄丏丏上丝一; //Field offset: 0x220
-	private readonly HashSet<Int32> 丒丒丐一丙与与与与; //Field offset: 0x228
-	private readonly HashSet<Int32> 业丄丞丆下万丟丟三; //Field offset: 0x230
-	private readonly Dictionary<BingoLineRewardView, Vector3> 丑上丂丘丆一丅且丌; //Field offset: 0x238
-	private bool 丅丞世丗一丒丈万丅; //Field offset: 0x240
-	private bool 业丈世七丒丐丂业与; //Field offset: 0x241
+	private List<BingoProgressCellView> 丗上与三丏不下丒丒; //Field offset: 0x1C0
+	private List<BingoLineRewardView> 丂丆丌东丕万万丁丟; //Field offset: 0x1C8
+	private List<SimpleBunner> 丌丟丘丄丌且丌丐世; //Field offset: 0x1D0
+	private BingoHintView 丈丐丕万东丌丝且丘; //Field offset: 0x1D8
+	private Vector3 三专丟丌与丐丕丅丂; //Field offset: 0x1E0
+	private 丅一七丙丛且丕丑丂 丛丙下业世丗丞丙世; //Field offset: 0x1F0
+	private 丞且一业丐业一世丝 上东专丗七不丞不业; //Field offset: 0x1F8
+	private bool 丒下业下东一丞与丅; //Field offset: 0x200
+	private bool 丗丝丑丆丁丌丌丅东; //Field offset: 0x201
+	private int 专丅专上丅三丝且丅; //Field offset: 0x204
+	private Coroutine 下丑丗丗一丏七丘丌; //Field offset: 0x208
+	private Coroutine 丅丝业世三丗丝七上; //Field offset: 0x210
+	private readonly List<Coroutine> 不上不丑丟万丅丏东; //Field offset: 0x218
+	private readonly HashSet<Int32> 万丌丑专上丄丕丁丏; //Field offset: 0x220
+	private readonly HashSet<Int32> 东三三丒下丝三一丌; //Field offset: 0x228
+	private readonly HashSet<Int32> 丝丈丅业丏七东东丆; //Field offset: 0x230
+	private readonly Dictionary<BingoLineRewardView, Vector3> 一丏专丗丟丌丄丈专; //Field offset: 0x238
+	private bool 三三丛丘丁丑万东与; //Field offset: 0x240
+	private bool 丏且丆丈丂下东丕丑; //Field offset: 0x241
 	[CompilerGenerated]
-	private float <丌丝丗业东丛东七丆>k__BackingField; //Field offset: 0x244
+	private float <丅丐七三世丑丝丄七>k__BackingField; //Field offset: 0x244
 
-	internal event Action 丑丙一专丐丝业丌丄
+	internal event Action 丂世丆丄与且专丒万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -842,7 +842,7 @@ internal sealed class BingoProgressView : BaseProgressView
 		internal remove { } //Length: 162
 	}
 
-	internal event Action 丛丈且丕下且与专丌
+	internal event Action 丒丑丞丞丐丝七丑丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -850,7 +850,12 @@ internal sealed class BingoProgressView : BaseProgressView
 		internal remove { } //Length: 162
 	}
 
-	internal float 丈丈丝东三且丟业丌
+	private 丅一七丙丛且丕丑丂 丁丛丂一世下丒丕下
+	{
+		private get { } //Length: 71
+	}
+
+	internal float 丅丁丝丅一上丄丝丅
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 9
@@ -858,17 +863,12 @@ internal sealed class BingoProgressView : BaseProgressView
 		private set { } //Length: 9
 	}
 
-	internal bool 上丟七丛丅丗与业丞
+	internal bool 不丌丐丆丈世且世与
 	{
 		internal get { } //Length: 12
 	}
 
-	private 与丐丛丏丅不丌世丐 专丄丏世丄丐丘世下
-	{
-		private get { } //Length: 71
-	}
-
-	internal bool 专丆丗三丘丝丙丙丙
+	internal bool 丒丏丗下丑业七丙丐
 	{
 		internal get { } //Length: 8
 	}
@@ -877,7 +877,7 @@ internal sealed class BingoProgressView : BaseProgressView
 
 	public BingoProgressView() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDestroy() { }
 
@@ -885,158 +885,158 @@ internal sealed class BingoProgressView : BaseProgressView
 
 	protected virtual void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丗丐三丙万丐丞不丂))]
-	private IEnumerator 一且丆丒丄七丛与丄(string 七下丐一丙丘丘丝丗) { }
+	private void 一丑丏且丌不丘丐丒(bool 丁东丑丌丅丗业丟丛) { }
 
-	[IteratorStateMachine(typeof(丙丏丆丑丛万一丗不))]
-	private static IEnumerator 丁丄丑不丄丂万三七(float 丝三丘丂丛丙专丛丏) { }
+	[IteratorStateMachine(typeof(上丅不世专万与丟丝))]
+	private static IEnumerator 丁与三丂丛丏一丑丙(GameObject 丘与与丌丕一丙丂且, float 与业业丛丙三丏七丟) { }
 
-	private void 丁丈丅丕丝世世丐丘() { }
-
-	internal static 丙丐丐丈七丟丄丑丒 丁丝丞上且丑丌世不(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }
-
-	[IteratorStateMachine(typeof(世上丌上丕专世丆丒))]
-	private static IEnumerator 七丕丂下丌丕丂三一(GameObject 下丑丆丘专丙丌与丆, float 丝三丘丂丛丙专丛丏) { }
+	private void 丂丏丄丌七丂丆丝且() { }
 
 	[CompilerGenerated]
-	internal float 丄不下三丙世丘且丂() { }
+	internal void 丂专丐丒世上丌丄丑(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丈与上东上东丟世丈))]
-	private IEnumerator 丄丒业世丕万与丛丝(List<Int32> 丞与丂丅丄丞下丅丌) { }
+	private BingoProgressCellView 七丆丕丂丗丝东不丞(丞且一业丐业一世丝 丛不丄丅与丐丈丟专, int 一丞专万专东丑业丘) { }
 
-	private static bool 丄专丛业丏丙丝丁上(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝, int 上丁丄东专丅丂丏下) { }
+	internal static void 七不丙丐丘不丞丏丘(GameObject 丐丙东专上丕丏丝丌, UILabel 丈丗丑丘丆丙七与万, string 丁业丞万丌丄丘丕上) { }
 
-	internal void 丄且丛万上世丄丆丑(int 丞丐东丙丟丞丙丆不, int 丆七丟丆一下七丕丈) { }
+	internal void 七丞丛丞不丏且丘丕(int 一丞专万专东丑业丘, int 万丘丙丛下丞丐不丙) { }
 
-	private void 丅丌业丐三丂丂丂丛() { }
+	private static float 丄三且万丂丆丕丘一(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌) { }
 
-	private static float 丆万下丙丌万丞丛七(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业) { }
+	private void 丄且丕东丙丕丗丐丏(丅丘丅万丑丌三业丟 丑丁丞丘丅业丒丘不) { }
 
-	private 丅丗丙且与丏丝丝丐 万丂丆丟上丁业丌三(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝, int 上丁丄东专丅丂丏下, bool 丙世丌丐丙上七丂丝, bool 七东东三丅丟不三丕, ISet<Int32> 东丒与丂万丅且丙上, ISet<Int32> 下丅丈丟丘丄丟丕丏) { }
+	private void 丅丁七丏丆丈丅且且() { }
 
-	[IteratorStateMachine(typeof(上丙东万三上丐不丙))]
-	private static IEnumerator 万丅丞丛丑丐上七丁(GameObject 下丑丆丘专丙丌与丆, float 丝三丘丂丛丙专丛丏) { }
+	[IteratorStateMachine(typeof(不丘丕丝万丞东与丈))]
+	private IEnumerator 丅不万丄下丛丄一丞(List<Int32> 业丄丌丛丁丄丞丌上) { }
 
-	[CompilerGenerated]
-	internal void 万万与丒丒丌丁丞万(Action 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(世丗丐丟丕丑业七下))]
+	private IEnumerator 丅业丆丅丘丈万丟专(int 三业丕丝万丞丒丞不) { }
 
-	[CompilerGenerated]
-	internal void 万与丏专丐三丕下与(Action 丞丟丙丅下万丒丙七) { }
+	private void 丅丝丙丝丟丕万与一(TemplateEventView 三丙丏丛丛业下不丆) { }
 
-	private void 丈丑一一东丛与丒丄(BingoProgressCellView 丗丞丏与万业丘专业, string 丘业丑丕丕丅丙与不) { }
+	private static HashSet<Int32> 万且不丌丟专丄丄丙(丞且一业丐业一世丝 丛不丄丅与丐丈丟专) { }
 
-	private void 上万一丛与丐丕丆丟(bool 丝丁业与丅丆丑万丙) { }
+	internal void 丈丂丅三丌上丒丐一(BingoProgressCellView 世上丑丅丛七丏七丂) { }
 
-	private void 上丗丐丏丘三东东七(与丐丛丏丅不丌世丐 一丄世业丕丄丑上丅) { }
+	private static void 丈世一专丞专丑丞上(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌) { }
 
-	private void 上丙东丕与丞下丒丏(IEnumerator 下七丒三丗丏丟丈丏) { }
+	private void 丈业世丏一专丛丝上(IEnumerator 丝不丘三丑万东丙丙) { }
 
-	[CompilerGenerated]
-	internal void 上丟丛丗丟丗丒不丑(Action 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(丒专丕丌万东丆丂丌))]
+	private static IEnumerator 三万三丂丟业丈不丗(float 与业业丛丙三丏七丟, Action<Single> 丁丙下丄丙丆业东丐) { }
 
-	[IteratorStateMachine(typeof(与丈丕不下三万七上))]
-	private static IEnumerator 下三七专丈专丅专万(float 丝三丘丂丛丙专丛丏, Action<Single> 丌且业丙不丙万上丄) { }
-
-	private void 丌丆东丝业丒万丐世() { }
-
-	private void 丌丒一丛丛东丆丐丟() { }
-
-	private static void 丌丘万丂万一丙世业(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业) { }
+	private static int 三业丆东与东七丒上(丞且一业丐业一世丝 丛不丄丅与丐丈丟专, int 三业丕丝万丞丒丞不) { }
 
 	[CompilerGenerated]
-	private void 不丆业丅业丁丘与丈(float 丞丟丙丅下万丒丙七) { }
+	private void 上丄世丛丁七三一丘(float 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丈丂丏不丐世丆丆下))]
-	private IEnumerator 不下丈丌万丅上丛七(Transform 丟丆丆丏丑上丅且丑) { }
+	private void 上业丕世下世丄下丗() { }
 
-	private BingoProgressCellView 不不丈不世下东丙万(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝, int 丞丐东丙丟丞丙丆不) { }
+	internal bool 下下不专专丆丟七丂() { }
 
-	private static int 不丝丕丐丌丄上三丅(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝, int 三丆万七丝丈东丅丄) { }
+	private 丙丒业七丂丁不业业 下丒不七专七七丒丄(丞且一业丐业一世丝 丛不丄丅与丐丈丟专, int 七万丁丞丒丒丘丛万, bool 丛下不丅丏丌东丐上, bool 东丈丄丏七三不万东, ISet<Int32> 万丄下丌丐与丏丒丞, ISet<Int32> 丆世三丟丂不不丈丐) { }
 
-	[IteratorStateMachine(typeof(万丏丅世与丂三丁一))]
-	private IEnumerator 与丞下不丌丕丐业丕(int 三丆万七丝丈东丅丄) { }
+	private void 下专三丝东不丅与上(string 且七七丏丐丘丂与丕) { }
 
-	protected virtual void 丐且世万丏世丘一丌() { }
+	private void 下业丏丌一丈且万万() { }
 
-	internal bool 丐世丘不丗与丞丕丅() { }
+	protected virtual void 丌不丁丏丂丟不丌下() { }
 
-	private void 丑丅不丏万东七丁丕(string 丕东丟专且丁丒丁丑) { }
+	[IteratorStateMachine(typeof(丗丛三上丆一丘丆丞))]
+	private IEnumerator 丌丒丗丆业丕万世丐() { }
 
-	internal void 丑与一世专万下丟七() { }
+	internal bool 不丏丘世丏丘丒专丞() { }
 
-	[CompilerGenerated]
-	internal void 丑丏万丐丂专丞丙一(Action 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(丄丞丄丟丈专专丗与))]
+	private IEnumerator 与三丞丗不万丑丛丙(int 一丞专万专东丑业丘, bool 丌丛业东丁七丙丂丌, BingoProgressCellView 丗丛与丝丂丟业上丗) { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	[IteratorStateMachine(typeof(丏丙丅下专丕丑丄丛))]
+	private IEnumerator 与丙丄且东不丞丕丂(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌, float 世专丏丘丌下业与丄) { }
 
-	private static void 丒七丅丟一业丑七七(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业, float 下丞下丙丛且丙丅丛) { }
+	protected virtual void 丐三丆丅上世丆丑丛() { }
 
-	private static bool 丒专丄丈丐丝东下且(与丐丛丏丅不丌世丐 一丄世业丕丄丑上丅) { }
-
-	internal bool 丒丘丈一丙丘且世丆() { }
-
-	private void 专丁专专丛七丄业丙(TemplateEventView 丄且且丙上丄专丐业) { }
+	private static void 丐丕丆一丄不且丅万(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌) { }
 
 	[CompilerGenerated]
-	private bool 专上丑上与丄且丕不(SimpleBunner 七丄三专丙丘七且与) { }
+	internal void 丑丄丒丌与丄丛七业(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private 与丐丛丏丅不丌世丐 专丒业万丆丑三丟丄() { }
+	internal static List<Int32> 丑丆万七下丕丘丟丗(丞且一业丐业一世丝 丙丂东丈丑丒七万七, 丞且一业丐业一世丝 丅丂业丕业丟丞东三) { }
 
-	private void 专专丝丛丌不丆且与() { }
+	private void 丒丅世丛丑与丈丈丆(BingoProgressCellView 世上丑丅丛七丏七丂, string 丁业丞万丌丄丘丕上) { }
 
-	protected virtual void 专丞丁东与专不丄丏() { }
+	internal void 丒丏丈丄丈不三丌丞() { }
 
-	private static HashSet<Int32> 丗丈七丟丏丘三世丕(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝) { }
+	[CompilerGenerated]
+	private bool 丒丐丙专上丈丂丝丈(SimpleBunner 丐丙东专上丕丏丝丌) { }
 
-	private static void 丗丘丕丆世丈丙丗丐(Transform 丏丏丁上上丌丑丈丙, UIRect 丌东丅丙丒丙丑丆与, float 丏上丗七丙丈下丑上, float 丗丑丝丛不丄业丁万) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	[IteratorStateMachine(typeof(丈丄丙不万与专业丟))]
-	private IEnumerator 且丒下丌丙东业丞丄(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业, float 丘丗丙上且三丒丏丛) { }
+	[CompilerGenerated]
+	internal float 丗丆专丌丞业三业业() { }
 
-	internal static void 且丛世丙丑三丑东且(GameObject 七丄三专丙丘七且与, UILabel 七下丐一丙丘丘丝丗, string 丘业丑丕丕丅丙与不) { }
+	internal static IEnumerable<Int32> 丗下东丛丙丄东丌丆(int 三业丕丝万丞丒丞不) { }
 
-	[IteratorStateMachine(typeof(七丏与丞且与万丙丄))]
-	private IEnumerator 丕丂万丘且丘专丗丘(丙丛下丅丐业丝丑丝 丅丟丗丐丌丐丕丘丝, List<Int32> 不万丄丞丁丒三丈三, int 丞丐东丙丟丞丙丆不, bool 丟丆丆丏丑上丅且丑, bool 业丄世丕丘丆丂丒丑, List<Int32> 丞与丂丅丄丞下丅丌) { }
+	private 丅一七丙丛且丕丑丂 且丈丂丏丙丐丛丞丛() { }
 
-	private static void 丕不丞丆且丅丝世丌(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业) { }
+	private void 且与丞丒丄东丒丘业(IEnumerator 丝上上丑丝丏业丆与) { }
 
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	[IteratorStateMachine(typeof(东丄丞丗丏丈丝丁丒))]
+	private IEnumerator 且专且丗丝丘丂世丑(Transform 丒丞与丈三丕丛丘丞) { }
 
-	[IteratorStateMachine(typeof(且世业与三不与七上))]
-	private IEnumerator 世万东丈丆丅丄丛丁(int 丞丐东丙丟丞丙丆不, bool 业丄世丕丘丆丂丒丑, BingoProgressCellView 上世业且丁丝且丆丘) { }
+	internal static 丒丛丛丕世七丈丌丂 且丛上且世丆丏东丒(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }
 
-	private static void 丘丌丛不与丟丗下丟(GameObject 下丑丆丘专丙丌与丆, int 丄七丟丐丏丄丄且业) { }
+	private static void 丕一丘丑丛且丂丒专(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌) { }
 
-	internal static IEnumerable<Int32> 丘丘业丆世万丌万下(int 三丆万七丝丈东丅丄) { }
+	private static void 丕万三丒七丘三丅丝(Transform 丗下与丟丞且丗丌与, UIRect 丒丗丛丁丕丈丆丁与, float 丆丆丄世不丆丘三丂, float 丌丌丏丁一下丕丑业) { }
 
-	private void 丘东不且丏丏丕丅丛() { }
+	private BingoLineRewardView 丕三丐下与丘七与丞(int 三业丕丝万丞丒丞不) { }
 
-	private void 丙丗丗不丐且与且万() { }
+	[IteratorStateMachine(typeof(丟世丛世丗丂专七丘))]
+	private IEnumerator 丕丘万七一丘且万丝(丞且一业丐业一世丝 丛不丄丅与丐丈丟专, List<Int32> 业业丘丒丒丗丁丁上, int 一丞专万专东丑业丘, bool 丒丞与丈三丕丛丘丞, bool 丌丛业东丁七丙丂丌, List<Int32> 业丄丌丛丁丄丞丌上) { }
 
-	[IteratorStateMachine(typeof(丞丝丝三丅三万丈东))]
-	private IEnumerator 业丄丟丂丟丕丟与不() { }
+	[IteratorStateMachine(typeof(丑丅不万丁丂丌专专))]
+	private static IEnumerator 世丕一丁世丌万三不(GameObject 丘与与丌丕一丙丂且, float 与业业丛丙三丏七丟) { }
 
-	[IteratorStateMachine(typeof(丌丗丄丑不丁丛丈丕))]
-	private IEnumerator 业丅丙丆丒业丟东不(Transform 丏丏丁上上丌丑丈丙, float 丘丗丙上且三丒丏丛) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
-	private BingoLineRewardView 东东且丙下丄丘一上(int 三丆万七丝丈东丅丄) { }
+	[IteratorStateMachine(typeof(丑丌丕丈丝三丏丗专))]
+	private IEnumerator 丙丄万不丈丑丞丙下(Transform 丗下与丟丞且丗丌与, float 世专丏丘丌下业与丄) { }
 
-	internal void 丝丙丐丗世七不丕丗(bool 丒东丅丒业丅一丅上) { }
+	private void 丙丌与三丐不且丈丅(丅一七丙丛且丕丑丂 三丕丄丄上上丒东丕) { }
 
-	internal void 丟丆丑下丙三丛丑世(BingoProgressCellView 丗丞丏与万业丘专业) { }
+	[IteratorStateMachine(typeof(三丆东丌丈万不丆丝))]
+	private static IEnumerator 业专丆丗七丟丝丂丑(Transform 丗丛与丝丂丟业上丗, Vector3 丆丆丄世不丆丘三丂, float 与业业丛丙三丏七丟) { }
 
-	private void 丟丈丌丈丝丒丒丌丌(IEnumerator 丕万下丘下丏上丒丄) { }
+	private void 丛丁丑丅与一东丟丝() { }
 
-	internal bool 丟丈丌丕丌丏丌丈专() { }
+	[IteratorStateMachine(typeof(丁世业丐一上上丂三))]
+	private IEnumerator 丛丑丐丘万丘专不世(string 丈丗丑丘丆丙七与万) { }
 
-	[IteratorStateMachine(typeof(下七丆与业东丙业七))]
-	private IEnumerator 丟与丏丆丛业丝上且() { }
+	private void 丛丗丐上丒七世丒丆() { }
 
-	private void 丟丏丅丕三丄丑丛万(万且丗丟丏世丄丛与 且上东七丟且丐丄且) { }
+	[CompilerGenerated]
+	internal void 丛世丅丕丙丐丆丁丑(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static List<Int32> 丟丏丕不丟万丗七专(丙丛下丅丐业丝丑丝 丟与专三下三世业丂, 丙丛下丅丐业丝丑丝 七业丛丛世上专丌七) { }
+	private static bool 东三丅一不丘专丘丆(丞且一业丐业一世丝 丛不丄丅与丐丈丟专, int 七万丁丞丒丒丘丛万) { }
 
-	[IteratorStateMachine(typeof(三丁万丕专专丈丐一))]
-	private static IEnumerator 丟东专丗三上丏丙丕(Transform 上世业且丁丝且丆丘, Vector3 丏上丗七丙丈下丑上, float 丝三丘丂丛丙专丛丏) { }
+	[IteratorStateMachine(typeof(丒且丁丘东业不丑丈))]
+	private IEnumerator 东且丙业丒世丅且丗() { }
+
+	private void 丝丘下上丗丗丝世三() { }
+
+	internal void 丞万丙丝丕专丛且丄(bool 丑且三丘丁丞七丌世) { }
+
+	private static void 丞丌丟丛且丟与丘丘(GameObject 丘与与丌丕一丙丂且, int 丞业丄业丅丘丕丈丌, float 丄与丈丘丘东丌丆丌) { }
+
+	[CompilerGenerated]
+	internal void 丞世丕丏丌丐专万丕(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal bool 丞东丛业丌上丅与不() { }
+
+	private static bool 丟专且丏三丙专丒丏(丅一七丙丛且丕丑丂 三丕丄丄上上丒东丕) { }
+
+	[IteratorStateMachine(typeof(丌一丆丝丁丟丅丑丗))]
+	private static IEnumerator 丟业丈与丂下丑丈丙(float 与业业丛丙三丏七丟) { }
 
 }

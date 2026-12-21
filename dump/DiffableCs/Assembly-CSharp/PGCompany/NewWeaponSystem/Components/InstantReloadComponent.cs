@@ -4,12 +4,12 @@ public sealed class InstantReloadComponent : WeaponComponent
 {
 	[SerializeField]
 	private int MaxHitCount; //Field offset: 0x58
-	private bool 丒不丞丗丗下丟丁东; //Field offset: 0x5C
-	private int 丆一丁丌世专上丙丙; //Field offset: 0x60
-	private 三东不丁丟丛专一丝 丐万丑丝且一丏丂丂; //Field offset: 0x68
-	private 丛专世七且丕丄丐丂 丙不丌业丟一丗丏丙; //Field offset: 0x70
+	private bool 东万一丆一东丙丁丏; //Field offset: 0x5C
+	private int 且丐丝丏丟丑丌且丄; //Field offset: 0x60
+	private 丞丟东丕丞下一丛丘 丟专丐上上丅丑且丗; //Field offset: 0x68
+	private 丆丌丏上不一丌东丏 丝业丂与丒丌东丈上; //Field offset: 0x70
 
-	public bool 且业丆丂丁上不七下
+	public bool 七丙业下丐丛与丈业
 	{
 		 get { } //Length: 5
 	}
@@ -20,10 +20,10 @@ public sealed class InstantReloadComponent : WeaponComponent
 
 	private void OnDisable() { }
 
-	private void 世丑丕丕与丛丗下丄() { }
+	internal void 丄丁一丒一丅业丝丒(丞丟东丕丞下一丛丘 三丞丂丆三业专丂丈, 丆丌丏上不一丌东丏 丗丛世与专且万丕丁) { }
 
-	internal void 世丞且丑丁丙一丑丄() { }
+	internal void 下丁丙丂世一丒业丞() { }
 
-	internal void 丝丞丄下丝且丞丙丒(三东不丁丟丛专一丝 丙一下丒丗万一三丐, 丛专世七且丕丄丐丂 丙万丏丛丟一丈丗丟) { }
+	private void 业丂丄与丕世一丙丅() { }
 
 }

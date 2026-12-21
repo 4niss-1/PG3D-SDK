@@ -31,10 +31,10 @@ internal sealed class WeaponSkinsDataStorage : ScriptableObject
 
 	internal static WeaponSkinsDataStorage get_Instance() { }
 
-	internal List<Int32> 与丘丕丏上丂丄丈东(int 不丒下丕丑七丈丘下) { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private static WeaponSkinsDataStorage 业丞丁不丟丛东东不() { }
+	internal List<Int32> 丈不丂且不丟丘七上(int 丗丘丄丄丁丘业丟丂) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	private static WeaponSkinsDataStorage 且下丒世丑丁业丁业() { }
 
 }

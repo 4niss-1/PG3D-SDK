@@ -12,21 +12,21 @@ internal sealed class ConnectToSquadButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 东丄丙丟业不丏丗万() { }
+		internal void 上业一万丌与丁专世() { }
 
 	}
 
-	private string 丅且丒万丈东万世不; //Field offset: 0x20
-	private int 不不下丁丏丁东丏上; //Field offset: 0x28
+	private string 丁丌丏丅专一丛七东; //Field offset: 0x20
+	private int 丐七一丙与丞不丙且; //Field offset: 0x28
 	public ButtonHandler connectBtn; //Field offset: 0x30
 	public ButtonHandler cancelBtn; //Field offset: 0x38
 	public UILabel labelNickFull; //Field offset: 0x40
 	public UILabel labelNick; //Field offset: 0x48
 	public AchieveBox achieveBox; //Field offset: 0x50
 	public UISprite timeoutProgress; //Field offset: 0x58
-	private UIButton 不丂上三世丕丈丂丟; //Field offset: 0x60
-	private string 下上丏三不世且丑与; //Field offset: 0x68
-	private float 丅丄丗一丅丈业且丕; //Field offset: 0x70
+	private UIButton 东业上丕丆丆上不丂; //Field offset: 0x60
+	private string 七且万世东丒丌丂上; //Field offset: 0x68
+	private float 丘丅丟丛丏不丒且丌; //Field offset: 0x70
 
 	public ConnectToSquadButton() { }
 
@@ -36,24 +36,24 @@ internal sealed class ConnectToSquadButton : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 三丝与丒丝丁丈专丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 一丈丝丏丟丆丕丑上() { }
 
-	private void 丌丂下丙丄丄丒专丈() { }
-
-	internal static bool 不丌丝丅三与下丞丟() { }
-
-	private void 不业下且丕丆且专丞() { }
+	internal static bool 上丏丈上一不七丅丙() { }
 
 	[CompilerGenerated]
-	private void 与丆丐丑下丘与下丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 上丛下丐丒不丒七且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private bool 丑丏世世丆丝丒三不() { }
+	[CompilerGenerated]
+	private void 下七丝丗三丄丈丄丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 专业丘下丌专丒上丗(string 万丏不丂丅一丌丄丆, string 丞丘丌专丑上丕下丐, int 不三丘丝丐下丂丑丄) { }
+	private bool 不丅与不丐丒丙下丘() { }
 
-	internal static bool 丙一丒丞七上丒世一() { }
+	internal void 丒一丞丘丒丕一丂丌(string 不专丆万丅丂丌三丏, string 丈下世与丞丆丛丐丈, int 丁丐丐丏东一丑且七) { }
 
-	private void 丞世丌丙三下下下丂() { }
+	internal static bool 丘丗七丕丙专丆丂丁() { }
+
+	private void 丞丆三专东专丞与丁() { }
+
+	private void 丞丐丞七丅丛丒上上() { }
 
 }

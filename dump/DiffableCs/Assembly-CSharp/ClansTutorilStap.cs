@@ -5,18 +5,18 @@ internal sealed class ClansTutorilStap : PGBehaviour
 	[SerializeField]
 	private bool _needCallHideForOperationBack; //Field offset: 0x50
 	[CompilerGenerated]
-	private 丏丆丄丟不世丑丛丙 <丅万丗丈万丞七丞万>k__BackingField; //Field offset: 0x54
-	private 丞不东丏东一业丅万 丘丝上丟三丞丂丁不; //Field offset: 0x58
-	private 东丞丞丁东丐一一丗 世世丈不丙业丌东丌; //Field offset: 0x5C
+	private 丞丌丑不东丄且丂丂 <世一丄丙上丛东丏丑>k__BackingField; //Field offset: 0x54
+	private 与丆丂丕丛与丄东三 上丅丞下丘丟丗丏万; //Field offset: 0x58
+	private 不且丛丈丝一丞丛三 丄七与丅世不丝丒丛; //Field offset: 0x5C
 	[CompilerGenerated]
-	private Action<丞不东丏东一业丅万> 与一丙上丟东丞丑世; //Field offset: 0x60
+	private Action<与丆丂丕丛与丄东三> 世三丂丅丁丘不三丟; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action<东丞丞丁东丐一一丗> 三三丗丄与丂业丂且; //Field offset: 0x68
+	private Action<不且丛丈丝一丞丛三> 与下上三丈丕丟丂丒; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action<ClansTutorilStap> 丐丙丈万丗三与丏三; //Field offset: 0x70
-	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x78
+	private Action<ClansTutorilStap> 丁丝丑七丏专丕丁与; //Field offset: 0x70
+	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x78
 
-	private event Action<东丞丞丁东丐一一丗> 三三丗丄与丂业丂且
+	private event Action<ClansTutorilStap> 丁丝丑七丏专丕丁与
 	{
 		[CompilerGenerated]
 		private add { } //Length: 172
@@ -24,7 +24,7 @@ internal sealed class ClansTutorilStap : PGBehaviour
 		private remove { } //Length: 172
 	}
 
-	private event Action<丞不东丏东一业丅万> 与一丙上丟东丞丑世
+	private event Action<不且丛丈丝一丞丛三> 与下上三丈丕丟丂丒
 	{
 		[CompilerGenerated]
 		private add { } //Length: 172
@@ -32,7 +32,7 @@ internal sealed class ClansTutorilStap : PGBehaviour
 		private remove { } //Length: 172
 	}
 
-	private event Action<ClansTutorilStap> 丐丙丈万丗三与丏三
+	private event Action<与丆丂丕丛与丄东三> 世三丂丅丁丘不三丟
 	{
 		[CompilerGenerated]
 		private add { } //Length: 172
@@ -40,7 +40,7 @@ internal sealed class ClansTutorilStap : PGBehaviour
 		private remove { } //Length: 172
 	}
 
-	internal 丏丆丄丟不世丑丛丙 丏丆丄丟不世丑丛丙
+	internal 丞丌丑不东丄且丂丂 丞丌丑不东丄且丂丂
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -59,35 +59,35 @@ internal sealed class ClansTutorilStap : PGBehaviour
 	public void U_Hide() { }
 
 	[CompilerGenerated]
-	private void 一丒丁丒万一不东丘(Action<丞不东丏东一业丅万> 丞丟丙丅下万丒丙七) { }
+	private void 丁丁丗丛专丁丛丒下(Action<与丆丂丕丛与丄东三> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丁丒丒不万丟专下下() { }
+	internal void 七业丐丒东丅业丞与(与丆丂丕丛与丄东三 丑丝丌上丆三丆丏专, Action<与丆丂丕丛与丄东三> 丝三丈丅丂三一丛丂) { }
 
-	internal void 七丕三且业世丞一丑(丞不东丏东一业丅万 丑业丛与上专不上丛, Action<丞不东丏东一业丅万> 一丐专丙丘丒丁丆世) { }
-
-	internal void 七丕三且业世丞一丑(东丞丞丁东丐一一丗 丗丞不上丂丏业丆丌, Action<东丞丞丁东丐一一丗> 一丐专丙丘丒丁丆世) { }
+	internal void 七业丐丒东丅业丞与(不且丛丈丝一丞丛三 丒丛丟丙业下丟专丈, Action<不且丛丈丝一丞丛三> 丝三丈丅丂三一丛丂) { }
 
 	[CompilerGenerated]
-	private void 丄丏丁丗丛丆世且丁(Action<东丞丞丁东丐一一丗> 丞丟丙丅下万丒丙七) { }
-
-	internal void 丅不三丐世丌丟丘业(丏丆丄丟不世丑丛丙 丐丝丅世丅丂业丒一, Action<ClansTutorilStap> 丘东丞丐丒丒专丗世) { }
+	internal 丞丌丑不东丄且丂丂 下丁丁东专与丕丟丆() { }
 
 	[CompilerGenerated]
-	private void 万与丏不丂丞丈丟丛(Action<东丞丞丁东丐一一丗> 丞丟丙丅下万丒丙七) { }
+	private void 丐丐丅万三丕上不世(Action<与丆丂丕丛与丄东三> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丌丅丂丘丏丒专一丌(丏丆丄丟不世丑丛丙 丞丟丙丅下万丒丙七) { }
+	internal void 丐专万丈丘丂世丒专(丞丌丑不东丄且丂丂 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丑世不业丌下丄丁世(丞丌丑不东丄且丂丂 世丏丙一丗丛丄丛且, Action<ClansTutorilStap> 丑业丑上世丂丌丈丑) { }
 
 	[CompilerGenerated]
-	private void 世丛丕丘丝专丌丝七(Action<ClansTutorilStap> 丞丟丙丅下万丒丙七) { }
+	private void 专丟七丘一丘下丌不(Action<ClansTutorilStap> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丝丈丄与世丄七丆丑(Action<ClansTutorilStap> 丞丟丙丅下万丒丙七) { }
+	private void 且且丘东丞东丒下丛(Action<ClansTutorilStap> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东丒不丝丙不丒丙丌() { }
 
 	[CompilerGenerated]
-	internal 丏丆丄丟不世丑丛丙 丞丝专丑丏万万上丆() { }
+	private void 丞丐丑丟丛丐下丕丄(Action<不且丛丈丝一丞丛三> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丟丛丙丁丛丑丂与丌(Action<丞不东丏东一业丅万> 丞丟丙丅下万丒丙七) { }
+	private void 丟专专丐与丘东丆专(Action<不且丛丈丝一丞丛三> 丒丂丐丘丂三丅丐丕) { }
 
 }

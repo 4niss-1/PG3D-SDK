@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanStorePromotionSave.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "ClanStorePromotionSave"sv, "internal sealed class ClanStorePromotionSave"sv, ""sv, 3, -1},
-    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_id"sv, "private 丑丑丗丂丝丗丕三专 _id; //Field offset: 0x10"sv, "[JsonProperty(\"id\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 6, 16},
-    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_price"sv, "private 上丕丂业丈丐七丆上 _price; //Field offset: 0x18"sv, "[JsonConverter(typeof(丏丝且三与东丆丏万))] [JsonProperty(\"p\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 9, 24},
-    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_sale"sv, "private 丑丑丗丂丝丗丕三专 _sale; //Field offset: 0x58"sv, "[JsonProperty(\"s\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 11, 88},
-    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_item"sv, "private 上丕丂业丈丐七丆上 _item; //Field offset: 0x60"sv, "[JsonConverter(typeof(丏丝且三与东丆丏万))] [JsonProperty(\"i\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 14, 96},
+    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_id"sv, "private 丅丂丈丄丆丟专丟万 _id; //Field offset: 0x10"sv, "[JsonProperty(\"id\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 6, 16},
+    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_price"sv, "private 七丗丛丁丗与三不万 _price; //Field offset: 0x18"sv, "[JsonConverter(typeof(七丐丞丒业一一三世))] [JsonProperty(\"p\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 9, 24},
+    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_sale"sv, "private 丅丂丈丄丆丟专丟万 _sale; //Field offset: 0x58"sv, "[JsonProperty(\"s\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 11, 88},
+    {"PGCompany.ClanStorePromotionSave"sv, "field"sv, "_item"sv, "private 七丗丛丁丗与三不万 _item; //Field offset: 0x60"sv, "[JsonConverter(typeof(七丐丞丒业一一三世))] [JsonProperty(\"i\", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]"sv, 14, 96},
     {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "ClanStorePromotionSave"sv, "public ClanStorePromotionSave() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "ClanStorePromotionSave"sv, "internal ClanStorePromotionSave(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 18, -1},
-    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "ClanStorePromotionSave"sv, "internal ClanStorePromotionSave(专不下丞一丑丏一丞 丆且丌丑丐丄丂丝下, 上丕丂业丈丐七丆上 万丙且丕丑丛丕下下, 上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业, int 万万丕且丝丝丄丘丅) { }"sv, ""sv, 20, -1},
-    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "业丌上下丗丛丑东不"sv, "internal 丁万丟丒丒丕一丂丝 业丌上下丗丛丑东不() { }"sv, ""sv, 22, -1},
-    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒(专不下丞一丑丏一丞 丆且丌丑丐丄丂丝下, 上丕丂业丈丐七丆上 万丙且丕丑丛丕下下, 上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业, int 万万丕且丝丝丄丘丅) { }"sv, ""sv, 24, -1},
+    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "ClanStorePromotionSave"sv, "internal ClanStorePromotionSave(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 18, -1},
+    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "ClanStorePromotionSave"sv, "internal ClanStorePromotionSave(丞丕丏丕世丞不东丌 业丌丝丈丛业与丒业, 七丗丛丁丗与三不万 丂丛且丒且丈上不东, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专, int 丟丆丆东丙且丙丙专) { }"sv, ""sv, 20, -1},
+    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒(丞丕丏丕世丞不东丌 业丌丝丈丛业与丒业, 七丗丛丁丗与三不万 丂丛且丒且丈上不东, 七丗丛丁丗与三不万 丕业丕丄三丏丗七专, int 丟丆丆东丙且丙丙专) { }"sv, ""sv, 22, -1},
+    {"PGCompany.ClanStorePromotionSave"sv, "method"sv, "不丗丕丐丙丌丒一不"sv, "internal 丗丕一万三丘丏丄丕 不丗丕丐丙丌丒一不() { }"sv, ""sv, 24, -1},
 }};
 }

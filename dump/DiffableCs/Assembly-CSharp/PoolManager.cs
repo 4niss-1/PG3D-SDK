@@ -14,22 +14,22 @@ internal class PoolManager : MonoBehaviour
 
 	}
 
-	public class 与下丅与丏三丐不丅
+	public class 东东丒丑丘丗丟万丟
 	{
-		public GameObject 丂丄丝丂业一丝丆丟; //Field offset: 0x10
-		public bool 丆丟三丌上三不下一; //Field offset: 0x18
-		public bool 与丙丒与三丆七丕丌; //Field offset: 0x19
-		public int 丆丛丏丕丅丟丞丘世; //Field offset: 0x1C
+		public GameObject 东丂东下丂与下丂与; //Field offset: 0x10
+		public bool 丅丗丑世丕且业下丐; //Field offset: 0x18
+		public bool 上东丈丕丅丞七丄丘; //Field offset: 0x19
+		public int 丅丅丈丝丘丐丙丟丅; //Field offset: 0x1C
 
-		public 与下丅与丏三丐不丅() { }
+		public 东东丒丑丘丗丟万丟() { }
 
 	}
 
-	internal static PoolManager 上业三三专丝世业世; //Field offset: 0x0
+	internal static PoolManager 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	private List<PoolEntry> records; //Field offset: 0x20
-	private Dictionary<String, List`1<与下丅与丏三丐不丅>> 丁专丅上丝东东丑丏; //Field offset: 0x28
-	private bool 丕丌丒丁专丁丕一丕; //Field offset: 0x30
+	private Dictionary<String, List`1<东东丒丑丘丗丟万丟>> 万专丒七丂与与丈三; //Field offset: 0x28
+	private bool 七丈丌丘与丁七丅业; //Field offset: 0x30
 
 	public PoolManager() { }
 
@@ -37,18 +37,18 @@ internal class PoolManager : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 一丑丝丝丄且丄丞丑(ref Dictionary<String, List`1<与下丅与丏三丐不丅>>& 丄世与世且万丞丘丕, ref List<PoolEntry>& 万丈七三与且业丌丛) { }
+	private 东东丒丑丘丗丟万丟 一一丟丁七丏丙丙丐(string 丛丒业丑丝一业业与) { }
 
-	private 与下丅与丏三丐不丅 丁专业丅丄丗丛七不(string 丗一丅七专且丐丅丅) { }
+	private void 丁且东丙丗丛万丄丌() { }
 
-	private void 七世丄三丙下丁丄业() { }
+	internal List<东东丒丑丘丗丟万丟> 丗丄丂一三丛丌丂丆(string 丛丒业丑丝一业业与) { }
 
-	internal GameObject 万丟丑丙丒丌世且不(string 丗一丅七专且丐丅丅, Transform 世丞丟一下丕丕丌丏) { }
+	internal void 且丒丗丆专业上东丟(string 丛丒业丑丝一业业与, GameObject 东丂东下丂与下丂与) { }
 
-	internal T 万丟丑丙丒丌世且不(string 丗一丅七专且丐丅丅, Transform 世丞丟一下丕丕丌丏) { }
+	internal GameObject 世丄丗丑世丅专世丁(string 丛丒业丑丝一业业与, Transform 丁业丄丂下丟丙丂丘) { }
 
-	internal List<与下丅与丏三丐不丅> 丑东丕丁世丞下丛丞(string 丗一丅七专且丐丅丅) { }
+	internal T 世丄丗丑世丅专世丁(string 丛丒业丑丝一业业与, Transform 丁业丄丂下丟丙丂丘) { }
 
-	internal void 业丆七丁业不丞七丟(string 丗一丅七专且丐丅丅, GameObject 丂丄丝丂业一丝丆丟) { }
+	private void 丙丞丝丄丆一一丐下(ref Dictionary<String, List`1<东东丒丑丘丗丟万丟>>& 丑一七丟丑与且一三, ref List<PoolEntry>& 丗丐丘且业丞专丏东) { }
 
 }

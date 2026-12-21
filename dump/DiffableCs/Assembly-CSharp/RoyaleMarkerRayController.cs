@@ -2,20 +2,20 @@
 
 public class RoyaleMarkerRayController : MonoBehaviour
 {
-	private static float 丘一丝丑丙业丑丌七; //Field offset: 0x0
-	private static float 丄上且丘丅一三下东; //Field offset: 0x4
-	private static float 丈与下丑丆一丈丑丞; //Field offset: 0x8
-	private static float 丄丘与业丂万下万丒; //Field offset: 0xC
+	private static float 上丌不丒下丙世且三; //Field offset: 0x0
+	private static float 七业丕丞丞丌专丝三; //Field offset: 0x4
+	private static float 专丈七丂三丈丘世不; //Field offset: 0x8
+	private static float 丝丙丏丝丘万丛业不; //Field offset: 0xC
 	[SerializeField]
 	private ParticleSystem rayParticle; //Field offset: 0x20
-	private float 丕丛丞丝丏丞丈万丞; //Field offset: 0x28
-	private Color 下丘下丘七丆丈七丕; //Field offset: 0x2C
-	private float 东丆丄一丞丐丏丙丂; //Field offset: 0x3C
+	private float 丏业下丗丁丑丈丙与; //Field offset: 0x28
+	private Color 上丆丕丏下丞一丘丐; //Field offset: 0x2C
+	private float 丅不与丑丗与丒丌丑; //Field offset: 0x3C
 	[SerializeField]
 	private ParticleSystem ringParticle; //Field offset: 0x40
-	private float 丞丅七丝上专东丙丂; //Field offset: 0x48
-	private Color 丑世丞不丕且丙丛丁; //Field offset: 0x4C
-	private float 丈丈丗丝丞丂丐丆七; //Field offset: 0x5C
+	private float 丒丈不丘丏上一丁东; //Field offset: 0x48
+	private Color 丄丆丁七丕丛丝下丘; //Field offset: 0x4C
+	private float 七丁三丞丛丅丁专万; //Field offset: 0x5C
 
 	private static RoyaleMarkerRayController() { }
 
@@ -25,6 +25,6 @@ public class RoyaleMarkerRayController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 且三丟三业东下业丕(ParticleSystem 丅丛丛专丘丗丘不万, float 专且丆世业丈丂丞丆, float 丝丙专上不丟丏丐专, float 丘丑丏专三丑且东丞, ref float 专丌丒上丈丑丗丐丛, ref Color 且丞丁丞丂丕一丝丗, float 丆丗丆丙丏丆丌东上) { }
+	private void 世专丄一丌世丆丙三(ParticleSystem 丂丞下丟丂万丐业丕, float 丙丗丁丐丟东丒丐丏, float 三万丟丈三丂丑丈世, float 丐丄丏万丗专丝一不, ref float 七上三丈丈业丐丅东, ref Color 丏一丁三专丘三东不, float 业下丝丏三丂丁丙丆) { }
 
 }

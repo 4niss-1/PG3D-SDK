@@ -22,12 +22,12 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"PGCompany.UIKitButtonSizeApplier"sv, "field"sv, "sizes"sv, "public UIKitButtonSizeSettings[] sizes; //Field offset: 0x60"sv, ""sv, 15, 96},
     {"PGCompany.UIKitButtonSizeApplier"sv, "field"sv, "settings"sv, "public UIKitButtonSizeSettings settings; //Field offset: 0x68"sv, ""sv, 16, 104},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "UIKitButtonSizeApplier"sv, "public UIKitButtonSizeApplier() { }"sv, ""sv, 18, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonSizeSettings 且丗丑丁万不不丐上) { }"sv, ""sv, 20, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Apply"sv, "public void Apply(UIKitButtonSizeSettings 丛万下三丐且专丂丆) { }"sv, ""sv, 20, -1},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
     {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "Relayout"sv, "public void Relayout() { }"sv, ""sv, 24, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 东三丑丗丟丟丑丘与) { }"sv, ""sv, 26, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "不下丒丐上丄丙万丁"sv, "internal static bool 不下丒丐上丄丙万丁(GameObject 丑丑东且上不丅丛丙, UILabel 上世业且丁丝且丆丘) { }"sv, ""sv, 28, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丐与一丐一世丌丅丈"sv, "internal bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘) { }"sv, ""sv, 30, -1},
-    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "丐与一丐一世丌丅丈"sv, "internal static bool 丐与一丐一世丌丅丈(UILabel 上世业且丁丝且丆丘, int 丏丆东丁东丗下丆七, int 丙丑丘丌专丆丞丛丌, float 且丂丛且丟一万丑丄) { }"sv, ""sv, 32, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "SetSize"sv, "public void SetSize(int 丄三东丂丘丅丅丄一) { }"sv, ""sv, 26, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "不业丒丙与丟丄丛不"sv, "internal static bool 不业丒丙与丟丄丛不(GameObject 丑丈丈丂丄丟东丁丄, UILabel 丗丛与丝丂丟业上丗) { }"sv, ""sv, 28, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "专上丗丗丙丒上丗丁"sv, "internal bool 专上丗丗丙丒上丗丁(UILabel 丗丛与丝丂丟业上丗) { }"sv, ""sv, 30, -1},
+    {"PGCompany.UIKitButtonSizeApplier"sv, "method"sv, "专上丗丗丙丒上丗丁"sv, "internal static bool 专上丗丗丙丒上丗丁(UILabel 丗丛与丝丂丟业上丗, int 丞丄七丏三东下丄丑, int 不丌丁丛丅下丄丟专, float 丕业东丁丂丁丌丑丁) { }"sv, ""sv, 32, -1},
 }};
 }

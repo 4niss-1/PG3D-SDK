@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_721d16166d5ee9316b19 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ProductPriceView.cs"sv;
 inline constexpr std::array<Declaration, 24> declarations{{
-    {""sv, "class"sv, "ProductPriceView"sv, "internal class ProductPriceView : MonoBehaviour, 丕世丆丐万丆三业丒<且一丕万世丄丘下专>"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ProductPriceView"sv, "internal class ProductPriceView : MonoBehaviour, 丟丛一丙丁上丗丛丕<三不丟丘丆丁且丁丆>"sv, ""sv, 3, -1},
     {"ProductPriceView"sv, "field"sv, "_priceLabels"sv, "private List<UILabel> _priceLabels; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"ProductPriceView"sv, "field"sv, "_oldPriceLabels"sv, "private List<UILabel> _oldPriceLabels; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"ProductPriceView"sv, "field"sv, "_tables"sv, "private List<UITable> _tables; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
@@ -23,14 +23,14 @@ inline constexpr std::array<Declaration, 24> declarations{{
     {"ProductPriceView"sv, "field"sv, "_coinsPriceContainer"sv, "private GameObject _coinsPriceContainer; //Field offset: 0x78"sv, "[SerializeField]"sv, 28, 120},
     {"ProductPriceView"sv, "field"sv, "_coinsPriceObject"sv, "private GameObject _coinsPriceObject; //Field offset: 0x80"sv, "[SerializeField]"sv, 30, 128},
     {"ProductPriceView"sv, "field"sv, "_coinsProfitObject"sv, "private GameObject _coinsProfitObject; //Field offset: 0x88"sv, "[SerializeField]"sv, 32, 136},
-    {"ProductPriceView"sv, "field"sv, "<三丛上万丗丆专与七>k__BackingField"sv, "private 且一丕万世丄丘下专 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 34, 144},
-    {"ProductPriceView"sv, "property"sv, "东三丕东丟万世专丆"sv, "public private override 且一丕万世丄丘下专 东三丕东丟万世专丆"sv, ""sv, 36, -1},
-    {"ProductPriceView.东三丕东丟万世专丆"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 39, -1},
-    {"ProductPriceView.东三丕东丟万世专丆"sv, "accessor"sv, "set"sv, "private set { } //Length: 19"sv, "[CompilerGenerated]"sv, 41, -1},
+    {"ProductPriceView"sv, "field"sv, "<丏丐丙专丘丂上丒万>k__BackingField"sv, "private 三不丟丘丆丁且丁丆 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x90"sv, "[CompilerGenerated]"sv, 34, 144},
+    {"ProductPriceView"sv, "property"sv, "业三下丁不丌丏且东"sv, "public private override 三不丟丘丆丁且丁丆 业三下丁不丌丏且东"sv, ""sv, 36, -1},
+    {"ProductPriceView.业三下丁不丌丏且东"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, "[CompilerGenerated]"sv, 39, -1},
+    {"ProductPriceView.业三下丁不丌丏且东"sv, "accessor"sv, "set"sv, "private set { } //Length: 19"sv, "[CompilerGenerated]"sv, 41, -1},
     {"ProductPriceView"sv, "method"sv, "ProductPriceView"sv, "public ProductPriceView() { }"sv, ""sv, 44, -1},
-    {"ProductPriceView"sv, "method"sv, "get_Context"sv, "public override 且一丕万世丄丘下专 get_Context() { }"sv, "[CompilerGenerated]"sv, 47, -1},
-    {"ProductPriceView"sv, "method"sv, "Setup"sv, "public override void Setup(且一丕万世丄丘下专 丞丄丝丟丙丕丙丟丈) { }"sv, ""sv, 49, -1},
-    {"ProductPriceView"sv, "method"sv, "丁丘丈丝丐丗下七丕"sv, "private void 丁丘丈丝丐丗下七丕(且一丕万世丄丘下专 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 52, -1},
-    {"ProductPriceView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 54, -1},
+    {"ProductPriceView"sv, "method"sv, "get_Context"sv, "public override 三不丟丘丆丁且丁丆 get_Context() { }"sv, "[CompilerGenerated]"sv, 47, -1},
+    {"ProductPriceView"sv, "method"sv, "Setup"sv, "public override void Setup(三不丟丘丆丁且丁丆 丕上丙丆丒与丌丑丆) { }"sv, ""sv, 49, -1},
+    {"ProductPriceView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 51, -1},
+    {"ProductPriceView"sv, "method"sv, "丝丛万一一专丛丐一"sv, "private void 丝丛万一一专丛丐一(三不丟丘丆丁且丁丆 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 54, -1},
 }};
 }

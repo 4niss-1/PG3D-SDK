@@ -6,9 +6,9 @@ internal sealed class EnableWithDelay : PGBehaviour
 	internal GameObject content; //Field offset: 0x50
 	[SerializeField]
 	internal float enableContentDelay; //Field offset: 0x58
-	private string 与丌丕丂丝丘丆丑丁; //Field offset: 0x60
+	private string 东丙下丄不丟丅专与; //Field offset: 0x60
 
-	private string 丙不丈丝东丗丟丛丄
+	private string 且丝与业丁丐丄万丞
 	{
 		private get { } //Length: 165
 	}
@@ -19,9 +19,9 @@ internal sealed class EnableWithDelay : PGBehaviour
 
 	private void OnEnable() { }
 
-	private string 丆丐一世丄与丞世万() { }
-
 	[CompilerGenerated]
-	private void 丏丞且丐丞业东丙丘() { }
+	private void 三业七专丐七一三丝() { }
+
+	private string 专丗丗丝一丑不丂丈() { }
 
 }

@@ -6,18 +6,18 @@ public sealed class CampaignWeaponPickupSessionRuntime : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丂三丕丈且丄丝世丏, Int32> <>9__17_0; //Field offset: 0x8
+		public static Func<丝丒业丛且且东三丅, Int32> <>9__17_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 业且丏丒丙丑不丐丐(丂三丕丈且丄丝世丏 v) { }
+		internal int 三丌丙丏下上与不丏(丝丒业丛且且东三丅 v) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丅丅丌专丗丑丆七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丐一丑一丆丄专丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ public sealed class CampaignWeaponPickupSessionRuntime : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丅丅丌专丗丑丆七(int <>1__state) { }
+		public 丒丐一丑一丆丄专丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,21 +54,21 @@ public sealed class CampaignWeaponPickupSessionRuntime : MonoBehaviour
 
 	}
 
-	internal struct 丂三丕丈且丄丝世丏
+	internal struct 丝丒业丛且且东三丅
 	{
-		public string 丄七七丒丌下丅东丞; //Field offset: 0x0
-		public int 丑万三丑丞丏一丅世; //Field offset: 0x8
-		public int 七上一且与丌丝下丞; //Field offset: 0xC
-		public int 东丐上丐丗与丑七丛; //Field offset: 0x10
+		public string 丒七丒丁上丁丏世专; //Field offset: 0x0
+		public int 不丂东不七丄三业且; //Field offset: 0x8
+		public int 七下与丙丂下丗七三; //Field offset: 0xC
+		public int 专业丆丅丛丄丈一一; //Field offset: 0x10
 
 	}
 
-	private static readonly Dictionary<Int32, 丂三丕丈且丄丝世丏> 丞专一丝丅与七丅丑; //Field offset: 0x0
-	private static string 丈与丛丞丝丘与丑丌; //Field offset: 0x8
-	private static string 上丅东丝丐专丌东丑; //Field offset: 0x10
-	private Coroutine 丅与丆东丝上丒东丅; //Field offset: 0x20
+	private static readonly Dictionary<Int32, 丝丒业丛且且东三丅> 丛丅丝丂与世三丟丐; //Field offset: 0x0
+	private static string 且丞丈丟与不丑一世; //Field offset: 0x8
+	private static string 丆丗丐三丗丂丙丈一; //Field offset: 0x10
+	private Coroutine 七丘七丟丂下丆丌丆; //Field offset: 0x20
 
-	public static bool 一丌丞丗与上万丆丁
+	public static bool 业丘丛丁丟丐丂丂丘
 	{
 		 get { } //Length: 117
 	}
@@ -81,25 +81,25 @@ public sealed class CampaignWeaponPickupSessionRuntime : MonoBehaviour
 
 	public static bool get_HasTemporaryCampaignWeapons() { }
 
-	public static bool HasTemporaryWeaponForCategory(int 与丒业丌丝丕丂丟七) { }
+	public static bool HasTemporaryWeaponForCategory(int 上丂三丏丁东丅丙一) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	public static void Remember(ItemRecord 丄七一业世万万三丌, int 丕丄丏上丝丛丈且丑, int 且丘丛丕丒与丕丑丗) { }
+	public static void Remember(ItemRecord 丕下下东丙丑三丟丝, int 丙丒丈丂三丗丙丄丑, int 三丛一东与丒三丘丟) { }
 
-	[IteratorStateMachine(typeof(丂丅丅丌专丗丑丆七))]
-	private IEnumerator 一七丞一丒丞丌丅万() { }
+	private void 丏丄丛丄丕丕万世丂(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 东世丌东丈丟丝万东) { }
 
-	private void 与且丞一一世丈丆丐() { }
+	private static string 丐世东丌丆丕丟丂丂(string 丑与不丝丅专丌万丏) { }
 
-	private static int 丑丙一丈三上丕丞三(string 三一丑丕丑丌丈丒三) { }
+	private static int 丑丝丄丂丏丙丒一专(string 丑与不丝丅专丌万丏) { }
 
-	private void 专东丄业专丞业丟丅() { }
+	private void 且上七业丘三丞丑业() { }
 
-	private static string 且一与下一万不丁丈(string 三一丑丕丑丌丈丒三) { }
+	private void 东丈丕东东丄万业丒() { }
 
-	private void 丛丗丄丂丗丒丌丈与(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丞东三丈丏不与丟丛) { }
+	[IteratorStateMachine(typeof(丒丐一丑一丆丄专丏))]
+	private IEnumerator 丞丝丑丏不七丌丌丌() { }
 
 }

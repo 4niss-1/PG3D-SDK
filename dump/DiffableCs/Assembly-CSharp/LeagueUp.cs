@@ -9,6 +9,6 @@ public class LeagueUp : MonoBehaviour
 
 	public LeagueUp() { }
 
-	private void 丁且七丐丞丈丗丆丂() { }
+	private void 丅且丝丕丏丑丅且丏() { }
 
 }

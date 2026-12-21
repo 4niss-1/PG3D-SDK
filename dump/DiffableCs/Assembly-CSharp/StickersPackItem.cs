@@ -4,11 +4,11 @@ public class StickersPackItem : MonoBehaviour
 {
 	public GameObject btnAvaliablePack; //Field offset: 0x20
 	public GameObject btnForBuyPack; //Field offset: 0x28
-	private BuySmileBannerController 东且上不丞丌丕丞专; //Field offset: 0x30
+	private BuySmileBannerController 不七丕一与东丟丏丕; //Field offset: 0x30
 	public UILabel priceLabel; //Field offset: 0x38
-	public 丙丄丏与万下丗丛万 typePack; //Field offset: 0x40
+	public 丌丕上与丁与丛丑不 typePack; //Field offset: 0x40
 
-	internal 丞不东丏东一业丅万 丐且丈丄丏丁业丘丂
+	internal 与丆丂丕丛与丄东三 丂丙丟丐丝一丌丒不
 	{
 		internal get { } //Length: 119
 	}
@@ -25,6 +25,6 @@ public class StickersPackItem : MonoBehaviour
 
 	public void TryBuyPack() { }
 
-	internal 丞不东丏东一业丅万 丗三东万万丆丕不丘() { }
+	internal 与丆丂丕丛与丄东三 业丞丕上丐丛丁丟七() { }
 
 }

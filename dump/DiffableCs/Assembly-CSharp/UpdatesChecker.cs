@@ -11,12 +11,12 @@ internal sealed class UpdatesChecker : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丞丗丗丑万丈上丒丅() { }
+		internal void 丟丕丞专丆一丝丑丌() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丑丏专丅丒丐丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丘丄上一下东丄丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丑丏专丅丒丐丛丞(int <>1__state) { }
+		public 与丘丄上一下东丄丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,7 +55,7 @@ internal sealed class UpdatesChecker : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 东三丟不丛丌丅上上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丕专不丆丘丙丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -77,7 +77,7 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东三丟不丛丌丅上上(int <>1__state) { }
+		public 丕丕专不丆丘丙丏丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -93,30 +93,30 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
 	[CompilerGenerated]
-	private static UpdatesChecker <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
-	private const string 专业世上不丞一丐世; //Field offset: 0x0
+	private static UpdatesChecker <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private const string 七丈丂丑下且丈丞与; //Field offset: 0x0
 	[CompilerGenerated]
-	private static bool <业专丑丒丌丆丂丂七>k__BackingField; //Field offset: 0x8
+	private static bool <丄丐世丐丁七东丒丈>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static bool <丁专丅丕三东业且丁>k__BackingField; //Field offset: 0x9
+	private static bool <与丂丛世一业丄丌丄>k__BackingField; //Field offset: 0x9
 	[CompilerGenerated]
-	private static Action 丅丅丑且东丙丞下丆; //Field offset: 0x10
-	private static bool 丌丒且丅七三丝与丆; //Field offset: 0x18
-	private static string 万丗丞东丑世丘不丆; //Field offset: 0x20
-	private static string 丙丘丝七丟丙专丏丝; //Field offset: 0x28
-	private static bool 丒万丌丙丂丟丄丂丁; //Field offset: 0x30
-	private static bool 不万丙专丕世丈丌七; //Field offset: 0x31
-	private static List<VersionChange> 东东东丛三万丈世丂; //Field offset: 0x38
-	private static List<VersionChange> 丕丅一不丂与丅不与; //Field offset: 0x40
-	private string 业丞七业一丘丘业万; //Field offset: 0x20
-	private string 丝且丄与且万丈丈专; //Field offset: 0x28
+	private static Action 丗一且丌丛专且丘丈; //Field offset: 0x10
+	private static bool 丄三丄丐丏丑三丌丒; //Field offset: 0x18
+	private static string 丟专丛三丈丙丁丙三; //Field offset: 0x20
+	private static string 三丒丈丞丙丄丘世丁; //Field offset: 0x28
+	private static bool 且万上丕丐丈三丐丌; //Field offset: 0x30
+	private static bool 丞丞上丂丁不丙不世; //Field offset: 0x31
+	private static List<VersionChange> 丒三丟丒丞丙丅丄丘; //Field offset: 0x38
+	private static List<VersionChange> 丕与丕丁丕万不丟丞; //Field offset: 0x40
+	private string 万东丛丞与上下丄不; //Field offset: 0x20
+	private string 丑一丕不且丕业丌东; //Field offset: 0x28
 
-	internal static event Action 丅丅丑且东丙丞下丆
+	internal static event Action 丗一且丌丛专且丘丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -124,7 +124,7 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal static bool 丈丘丄上丑丝丟业丑
+	internal static bool 丂专丝丕丙丙丅丛丌
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -132,7 +132,7 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		private set { } //Length: 84
 	}
 
-	internal static bool 下丄丞丁丕三与丆丐
+	internal static bool 万丌且丟一专与业万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -140,17 +140,17 @@ internal sealed class UpdatesChecker : MonoBehaviour
 		private set { } //Length: 84
 	}
 
-	internal static string 丏下下丝丘丌不丅丞
-	{
-		internal get { } //Length: 147
-	}
-
-	internal static UpdatesChecker 丑一三丏不丞上丅万
+	internal static UpdatesChecker 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
+	}
+
+	internal static string 丙丑丙丟丈不丒丝丆
+	{
+		internal get { } //Length: 147
 	}
 
 	private static UpdatesChecker() { }
@@ -161,56 +161,56 @@ internal sealed class UpdatesChecker : MonoBehaviour
 
 	private void Start() { }
 
-	internal static bool 丈且不万三丌丁丑丟(string 丂丑丄且丙东丘专专) { }
+	[IteratorStateMachine(typeof(与丘丄上一下东丄丞))]
+	private IEnumerator 丄一七专丌丁上丝丙() { }
 
-	[IteratorStateMachine(typeof(一丑丏专丅丒丐丛丞))]
-	private IEnumerator 三丈丄一丌丗丅一丈() { }
-
-	private bool 三丟上丘丘业丙丆丌(string 一丂丅上世丄上东丛, out string 丝丗丙丛丈专丁丒丙, out bool 丛丟世专丌七且丌万, out bool 业专三丛丁丟三丆万, out List<VersionChange>& 世丂世丂丛丟与丝丆) { }
+	internal void 丅上丗七丙丌丑业三(Dictionary<String, Object> 业丑丞世丝丟丞丂丕) { }
 
 	[CompilerGenerated]
-	internal static UpdatesChecker 丌丗丆丌不丑丝世下() { }
+	private static void 丈三丑丏三丁丘丝上(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(UpdatesChecker 丞丟丙丅下万丒丙七) { }
+	internal static void 丈丟丌东与丁一丐一(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 与丂丟丅上七丅丕下(string 丂丑丄且丙东丘专专) { }
+	internal static List<VersionChange> 下丟上丘丈东专一且() { }
 
-	internal void 与丒世丒不丑丛丅丟(Dictionary<String, Object> 上丗丝万七丅丏万且) { }
-
-	private void 丏东下丌丞三丅业三(string 一丂丅上世丄上东丛) { }
+	internal static Texture2D 不丘丙东丈七且万七(string 一下丄丑丗世丑丝业) { }
 
 	[CompilerGenerated]
-	private static void 丐丗丈丞丞三不丟丅(bool 丞丟丙丅下万丒丙七) { }
+	private static void 丏丂丟丑丈专七丟下(UpdatesChecker 丒丂丐丘丂三丅丐丕) { }
 
-	internal static string 丒丟专七丏七丁丘丂() { }
+	private void 丏上丗且东丘丆丏下(string 一下丄丑丗世丑丝业) { }
 
-	private List<VersionChangeText> 且丂丄一东七东丌丂(object 丕世上丌丆丌丑丆且, string 丈丂丑上且丝丂三丒) { }
-
-	private void 丘下丌下且丙丝丏丌() { }
-
-	internal static List<VersionChange> 丘丟一丕一丕丒丏丙() { }
-
-	internal static Texture2D 丙万下丗丈业丁丆专(string 丂丑丄且丙东丘专专) { }
+	[IteratorStateMachine(typeof(丕丕专不丆丘丙丏丏))]
+	private IEnumerator 丑世丞不东东不丙下(string 一下丄丑丗世丑丝业) { }
 
 	[CompilerGenerated]
-	internal static bool 丙世丕丐万七下丄万() { }
+	internal static UpdatesChecker 专丅丈丅丗七一丕丛() { }
 
-	private void 业丞丌丛丕丐下丗丕() { }
+	private List<VersionChangeText> 且下丞丐丅丟丛丂丟(object 丅丆丏丄七丂丑世七, string 专三丙丁丂不丕专丏) { }
 
-	[CompilerGenerated]
-	internal static void 丞丁丟丅丗丟万丅世(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	private static void 丞三丆丝且丙丘丅世(bool 丞丟丙丅下万丒丙七) { }
+	private void 丕下且丁丝上丟丐丄() { }
 
 	[CompilerGenerated]
-	internal static void 丞丝下丑世一丄且丒(Action 丞丟丙丅下万丒丙七) { }
+	internal static bool 世东与东丈丑且专丝() { }
+
+	internal static bool 丘下七下丒丑丑丘丒(string 一下丄丑丗世丑丝业) { }
+
+	private bool 丘下且三丕丗世七丘(string 丗万丛丁丟万一丂丛, out string 不丘丗丈丌丗万上与, out bool 丈丘丅丌丘丑一丛丂, out bool 丗丘丐丘世丘丏丄三, out List<VersionChange>& 三丝专世不万丘与世) { }
 
 	[CompilerGenerated]
-	internal static bool 丟一丆丂业且一下丕() { }
+	internal static void 丘丒丅七丞丑丕丐丅(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(东三丟不丛丌丅上上))]
-	private IEnumerator 丟丆丘丅丂丈与丏丑(string 丂丑丄且丙东丘专专) { }
+	internal static string 业丒丅七且丌丐专七() { }
+
+	[CompilerGenerated]
+	private static void 业丗专且业上不七丂(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东不专丛与丑丟且丘() { }
+
+	[CompilerGenerated]
+	internal static bool 丞丕丐与丅三与丘不() { }
+
+	private void 丞丛丕丟丙丙与丆丂(string 丗万丛丁丟万一丂丛) { }
 
 }

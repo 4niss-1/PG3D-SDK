@@ -9,8 +9,8 @@ internal sealed class WatchForMobAndSpawn : MonoBehaviour
 	[Header("ID желаемого моба (должен быть указан в CampaignSettings)")]
 	[SerializeField]
 	private string _preferredMobId; //Field offset: 0x28
-	private float 世丐世七丝且丏且丞; //Field offset: 0x30
-	private GameObject 七丈丛丏丘丞专三丌; //Field offset: 0x38
+	private float 丈丑丟丛不丁上丙丏; //Field offset: 0x30
+	private GameObject 七丘丄丈丏专丝专丘; //Field offset: 0x38
 
 	public WatchForMobAndSpawn() { }
 
@@ -22,13 +22,13 @@ internal sealed class WatchForMobAndSpawn : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丈下一丑三丆丟上一() { }
-
 	[CompilerGenerated]
-	private bool 上丂三万丄丁专丂丆(string 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丂三丛丑丆下丄丗丟(string 且三业与丅一丐丒丝) { }
 
-	private void 专丐丌丑丈万丑丌丁() { }
+	private void 上丆丗丐丘丝丙世丙() { }
 
-	private void 丕下丐丘丕丈丞丂丟() { }
+	private void 丑丞丛业一丒丁丐丑() { }
+
+	private void 丝丝万丕上下且丑世() { }
 
 }

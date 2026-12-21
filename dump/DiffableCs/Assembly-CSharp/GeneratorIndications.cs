@@ -13,27 +13,27 @@ internal sealed class GeneratorIndications : PGBehaviour
 
 	}
 
-	private class 丆丛七丁丅丏丂业丗
+	private class 不丗丗丁丗且不下丂
 	{
-		public DamageableObject 上下专七丆丙丞丄与; //Field offset: 0x10
-		public WorldPosIndicatonItem_Filling 丐丘与上七丐丄且丑; //Field offset: 0x18
-		public string 丗专东丂丕丅丐东且; //Field offset: 0x20
-		public string 丛丏三下丅丙丞丗丝; //Field offset: 0x28
-		public float 七丐丈丛丄丁丂丒上; //Field offset: 0x30
-		public bool 且东与丁三丑丂丝与; //Field offset: 0x34
-		public bool 不专专丏七丞丞东丛; //Field offset: 0x35
-		public float 万丞丌丗与丕丑丈且; //Field offset: 0x38
+		public DamageableObject 三业丂三三与丛丐丑; //Field offset: 0x10
+		public WorldPosIndicatonItem_Filling 且丄丁丗三七丂丈丄; //Field offset: 0x18
+		public string 丏丐丈丘上丛东丟不; //Field offset: 0x20
+		public string 丂丙上丛万丄世丏丝; //Field offset: 0x28
+		public float 丂丗七业丕丈丒丞业; //Field offset: 0x30
+		public bool 丌丌下丛丅丐下丕丆; //Field offset: 0x34
+		public bool 七丛业丌与与丄丝丅; //Field offset: 0x35
+		public float 丐一丒专万丑上不丄; //Field offset: 0x38
 
-		public 丆丛七丁丅丏丂业丗() { }
+		public 不丗丗丁丗且不下丂() { }
 
 	}
 
-	private Color 丕下丅且丅丗丆丁丝; //Field offset: 0x50
-	private Color 丘东专丑七丗丌业世; //Field offset: 0x60
+	private Color 丒丁丆丁且丞下上万; //Field offset: 0x50
+	private Color 丌丆丗丙专丄东与丕; //Field offset: 0x60
 	[SerializeField]
 	private List<GeneratorPoints> _listGeneratorPoints; //Field offset: 0x70
-	private bool 上东丟业丑丈丝丕业; //Field offset: 0x78
-	private List<丆丛七丁丅丏丂业丗> 丆不丗不业且不丐丌; //Field offset: 0x80
+	private bool 丑丅不下丂丐丕丂丙; //Field offset: 0x78
+	private List<不丗丗丁丗且不下丂> 一东不丙丘且且丆丐; //Field offset: 0x80
 	[SerializeField]
 	private float deleyTimeChangeColor; //Field offset: 0x88
 	[SerializeField]
@@ -47,18 +47,18 @@ internal sealed class GeneratorIndications : PGBehaviour
 
 	private void Update() { }
 
-	private void 丅丛不万丈丁丑丒下() { }
+	private void 一东丏万万丝丈丘世(DamageableObject 不丝与丄丅世与万丗, WorldPosIndicatonItem_Filling 丞丏业丛与丁丙世丘, string 丟上下不一业东万上, string 丂丙上丛万丄世丏丝) { }
 
-	private void 万一丗三七丂与丏丆(DamageableObject 上下专七丆丙丞丄与) { }
+	private void 丅丙丒丁业丐一丗丞() { }
 
-	private void 下丁丄上丄丂丌丒丅(DamageableObject 丞丏丑丆东丘七不丁, WorldPosIndicatonItem_Filling 丄不丄丗上下丄世丅, string 上丅丟丂丌东丛下丝, string 丛丏三下丅丙丞丗丝) { }
+	private void 丌不丞一丛万丙丛丏() { }
 
-	private void 丏丝丆七丙丟业丑丆() { }
+	private void 丏丁丂且丄丞丏丂丄() { }
 
-	private void 丐东丅七东一丕且丒() { }
+	private void 且丗下丄且丁丟下万(DamageableObject 三业丂三三与丛丐丑) { }
 
-	private void 丒丒丙丑七丟丈丈与() { }
+	private void 世业丅丏丁丙丆丏东() { }
 
-	private void 丞东业丂七业七一丌(DamageableObject 上下专七丆丙丞丄与) { }
+	private void 东丙下万丈丈一上丕(DamageableObject 三业丂三三与丛丐丑) { }
 
 }

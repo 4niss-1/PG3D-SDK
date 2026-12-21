@@ -3,10 +3,10 @@ namespace PGCompany;
 internal sealed class InverseCopyStateOfArmoryInfoScreen : MonoBehaviour
 {
 	[CanBeNull]
-	private GameObject 丐一七万丘丗专且丘; //Field offset: 0x20
+	private GameObject 丞丗东丐丒丝专一业; //Field offset: 0x20
 	[CanBeNull]
-	private Func<Boolean> 且不丕丏不下且丕丄; //Field offset: 0x28
-	private Nullable<Boolean> 丙丂丈世丏不丈万业; //Field offset: 0x30
+	private Func<Boolean> 丝一东丈丑丁丄丙丌; //Field offset: 0x28
+	private Nullable<Boolean> 丕不丏丟丐上与东丗; //Field offset: 0x30
 
 	public InverseCopyStateOfArmoryInfoScreen() { }
 
@@ -18,14 +18,14 @@ internal sealed class InverseCopyStateOfArmoryInfoScreen : MonoBehaviour
 
 	private void Update() { }
 
-	private void 且七丕丈丅世不专下(bool 丒丕三丗七且丑丄且) { }
+	internal void 丅万丙与丟与丁丕丅(Func<Boolean> 丑丆丑丁丘丛且丟丈) { }
 
-	private bool 丕丆丌世丌丑丅丌东() { }
+	private bool 不丁丗丒三丕三丒丞() { }
 
-	internal void 世丑丏不上丁丕丐一(Func<Boolean> 上东七丅业丐丏丟丂) { }
+	internal void 不七丗七丞丛专不上(GameObject 丟上丅丟三丅丞世丕) { }
 
-	private bool 丘与不七丐不世丘丒() { }
+	private void 专丞三下专丗不世丐(bool 且专丆丑与丂丟不与) { }
 
-	internal void 丝丐且三世七与丞且(GameObject 东且丌丙丄业七下专) { }
+	private bool 业一丌七一丌丈丑丟() { }
 
 }

@@ -3,14 +3,14 @@
 internal sealed class ConfrontationEventV2MyTeamView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丐专三丂丕与丄丄丅; //Field offset: 0x50
+	private Action 丝一丗东且七七世且; //Field offset: 0x50
 	[SerializeField]
 	private GameObject my_team_a; //Field offset: 0x58
 	[SerializeField]
 	private GameObject my_team_b; //Field offset: 0x60
-	private 丐丗一丑丞丞下丑丏 丕丟丈丕与丑丅丕三; //Field offset: 0x68
+	private 丄下丛丞丈丄丐丙一 七丏丙丗丙东三丌七; //Field offset: 0x68
 
-	internal event Action 丐专三丂丕与丄丄丅
+	internal event Action 丝一丗东且七七世且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -18,7 +18,7 @@ internal sealed class ConfrontationEventV2MyTeamView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 丐丗一丑丞丞下丑丏 丈三丑丏下丟上东丌
+	internal 丄下丛丞丈丄丐丙一 七不与专东丕丄丐东
 	{
 		internal get { } //Length: 4
 	}
@@ -28,20 +28,20 @@ internal sealed class ConfrontationEventV2MyTeamView : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	private void 丄上丈且丟丒丑丅丝(丗丗丒丕丕丑七丁丙 下丗丞专丂世世东丌) { }
+	internal void 丂丂丄东丒三丑丒世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal 丐丗一丑丞丞下丑丏 丆丌丌丈专业丌三丏() { }
+	internal 丄下丛丞丈丄丐丙一 丈丈丐丄丘丈一丝丑() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丏丗丟下丐上一丌七(与丌上万丆七丙且丂 丞丕丘七丄丟丞丘丌) { }
 
-	private void 丙三上丕丐丆丈东丂(丅一下三三三丈丄丝 丁上一与一业丑丗不) { }
+	private void 丑丛且且丁丅上丂东(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
 
-	[CompilerGenerated]
-	internal void 丙丘与丈丆丐丏丘上(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 东万丗丈丅且丌万专(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
+	private void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	internal void 丟业丈丌丝丙丞丏丆(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丕一专丙丗三下丈不(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private void 业丑万上丙丅东丐丞(东与不上丑丕专一丛 丝丟丗丂丛三丒丙与) { }
 
 }

@@ -3,13 +3,13 @@ namespace PGCompany;
 internal class BankCellColorsSetter : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不一丏丅丗上丐丐丏
+	private sealed class 丆丛丌三丆丟世一丏
 	{
 		public int real; //Field offset: 0x10
 
-		public 不一丏丅丗上丐丐丏() { }
+		public 丆丛丌三丆丟世一丏() { }
 
-		internal bool 与丗且丆东丈丏下三(BankCellColorsSetterData d) { }
+		internal bool 丟专业业丏不三丙七(BankCellColorsSetterData d) { }
 
 	}
 
@@ -18,6 +18,6 @@ internal class BankCellColorsSetter : MonoBehaviour
 
 	public BankCellColorsSetter() { }
 
-	internal void 世丅专与且万丌丗七(int 丒丏丆一丞丛丘丙丐) { }
+	internal void 丘丅业丅不丑丟丗丟(int 丄丘丞下业丟丄丐丗) { }
 
 }

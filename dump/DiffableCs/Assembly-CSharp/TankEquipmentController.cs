@@ -2,16 +2,16 @@
 
 internal class TankEquipmentController : BaseEquipmentController
 {
-	internal static TankEquipmentController 上业三三专丝世业世; //Field offset: 0x0
-	private readonly string 上业专丈丂不三丒三; //Field offset: 0x38
+	internal static TankEquipmentController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	private readonly string 三丁万万与丘下下世; //Field offset: 0x38
 	public bool equipInitialized; //Field offset: 0x40
-	private List<Single> 丂丛丒丁下七丄丈丛; //Field offset: 0x48
-	private List<Single> 丏与七万丘下上丑丟; //Field offset: 0x50
+	private List<Single> 丅丅不丗丄东上丂丐; //Field offset: 0x48
+	private List<Single> 与专丛专丑与丑专丐; //Field offset: 0x50
 	[SerializeField]
 	internal float speedMultipler; //Field offset: 0x58
-	internal DamageableTankResist 下七丅丞下三丒且丑; //Field offset: 0x60
+	internal DamageableTankResist 上上丟下丌东丒丘七; //Field offset: 0x60
 
-	internal int 七上上下丞七七世丛
+	internal int 丛丙丕丘丝丒上丘上
 	{
 		internal get { } //Length: 386
 	}
@@ -20,18 +20,18 @@ internal class TankEquipmentController : BaseEquipmentController
 
 	private void Awake() { }
 
-	public static string GetTankEquipment(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
+	public static string GetTankEquipment(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
 
 	public void Initialize() { }
 
-	public void SetEquip(List<FortEquipObject> 与丄丐丌丑丅丐丙专) { }
+	public void SetEquip(List<FortEquipObject> 且丌与专专七丅丗且) { }
 
-	private void 丁上业丙丛丈丗万七(List<ClanTankEquipInfo> 上丗丝万七丅丏万且) { }
+	private void 丄万丗丂丙一丛丐七(List<ClanTankEquipInfo> 业丑丞世丝丟丞丂丕) { }
 
-	private void 与一丅且万不与一丁(List<ClanTankEquipInfo> 上丗丝万七丅丏万且) { }
+	private void 丆丌丁与丗丁丘不丐(List<ClanTankEquipInfo> 业丑丞世丝丟丞丂丕) { }
 
-	internal int 与与专丐丝丄与丑世() { }
+	protected virtual void 丌丗丐丂丁业专丘丗(float 丌丄丏且丛丝且丞丑, Single[] 丁丝专东丗一丈七三, Single[] 专丏丌丝三丟丆丌不) { }
 
-	protected virtual void 丐丟丗丄丂丘丏丗丌(float 丛世丕一丝且下丂东, Single[] 万丏丌业东丈丏丅丗, Single[] 丌且丛丒不丅不世丝) { }
+	internal int 丛万丑丂专丗丂丏丝() { }
 
 }

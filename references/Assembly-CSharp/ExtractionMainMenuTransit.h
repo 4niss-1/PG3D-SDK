@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ExtractionMainMenuTransit.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "ExtractionMainMenuTransit"sv, "internal sealed class ExtractionMainMenuTransit : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ExtractionMainMenuTransit"sv, "field"sv, "丈与三与丈丛丕丂上"sv, "private static bool 丈与三与丈丛丕丂上; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ExtractionMainMenuTransit"sv, "field"sv, "万丑丌不丒丑万丏丄"sv, "private static DateTime 万丑丌不丒丑万丏丄; //Field offset: 0x8"sv, ""sv, 6, 8},
-    {"ExtractionMainMenuTransit"sv, "field"sv, "丘丒丟上丘丅三万丄"sv, "private static DateTime 丘丒丟上丘丅三万丄; //Field offset: 0x10"sv, ""sv, 7, 16},
-    {"ExtractionMainMenuTransit"sv, "field"sv, "下业丒丈丅一上不丂"sv, "private static bool 下业丒丈丅一上不丂; //Field offset: 0x18"sv, ""sv, 8, 24},
+    {"ExtractionMainMenuTransit"sv, "field"sv, "丄丁丑丌丐丂上丛丒"sv, "private static bool 丄丁丑丌丐丂上丛丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ExtractionMainMenuTransit"sv, "field"sv, "丌丒丅丁七丅不不东"sv, "private static DateTime 丌丒丅丁七丅不不东; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"ExtractionMainMenuTransit"sv, "field"sv, "业丒丕丗丅丏丛世丏"sv, "private static DateTime 业丒丕丗丅丏丛世丏; //Field offset: 0x10"sv, ""sv, 7, 16},
+    {"ExtractionMainMenuTransit"sv, "field"sv, "东丆万下丝世丕丄七"sv, "private static bool 东丆万下丝世丕丄七; //Field offset: 0x18"sv, ""sv, 8, 24},
     {"ExtractionMainMenuTransit"sv, "method"sv, "ExtractionMainMenuTransit"sv, "public ExtractionMainMenuTransit() { }"sv, ""sv, 10, -1},
     {"ExtractionMainMenuTransit"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"ExtractionMainMenuTransit"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 14, -1},
     {"ExtractionMainMenuTransit"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
     {"ExtractionMainMenuTransit"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"ExtractionMainMenuTransit"sv, "method"sv, "丄丝丞东丆三丅丂且"sv, "private static void 丄丝丞东丆三丅丂且() { }"sv, ""sv, 20, -1},
-    {"ExtractionMainMenuTransit"sv, "method"sv, "丛业三七丞丑丙专丙"sv, "private void 丛业三七丞丑丙专丙(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 22, -1},
-    {"ExtractionMainMenuTransit"sv, "method"sv, "东丑丁丝丗丐且丐丙"sv, "internal static bool 东丑丁丝丗丐且丐丙() { }"sv, ""sv, 24, -1},
+    {"ExtractionMainMenuTransit"sv, "method"sv, "丆万专丏东丅丁丗世"sv, "private static void 丆万专丏东丅丁丗世() { }"sv, ""sv, 20, -1},
+    {"ExtractionMainMenuTransit"sv, "method"sv, "丆丌丑三丈下丑专丟"sv, "private void 丆丌丑三丈下丑专丟(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }"sv, ""sv, 22, -1},
+    {"ExtractionMainMenuTransit"sv, "method"sv, "丙一丅丒丁专不丟丛"sv, "internal static bool 丙一丅丒丁专不丟丛() { }"sv, ""sv, 24, -1},
 }};
 }

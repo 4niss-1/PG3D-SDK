@@ -17,8 +17,8 @@ internal sealed class FreePlayTaskProgressView : PGBehaviour
 
 	public void U_OnClick() { }
 
-	internal void 丁丙丗上丏丝丐不且(string 丈不业与东丟丟且一, int 丒丝业专丅丅丗一丐, int 业丈七专丏丁丈不丏) { }
+	internal void 丗丛万且丐业三丁丁(string 丐东三丟丆下丈丝丕) { }
 
-	internal void 与世专下丒丟丌丝东(string 丈不业与东丟丟且一) { }
+	internal void 丘丆不丂丐丆丑丘丁(string 丐东三丟丆下丈丝丕, int 丙丁三专丝丑三下东, int 七七丄丘丛丁丒东上) { }
 
 }

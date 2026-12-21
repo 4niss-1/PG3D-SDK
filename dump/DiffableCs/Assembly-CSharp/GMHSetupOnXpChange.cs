@@ -2,20 +2,20 @@
 
 internal sealed class GMHSetupOnXpChange : PGBehaviour
 {
-	private bool 三东丌丞丆万丝丈丄; //Field offset: 0x50
-	private int 丞丘下一东丏七不且; //Field offset: 0x54
-	private 丐下丐丒专丘丄丁丒 丅丛丛丝万丝丁丛三; //Field offset: 0x58
+	private bool 丄万一不丌下业丛丆; //Field offset: 0x50
+	private int 丛丁丆丗丄丘丅丌世; //Field offset: 0x54
+	private 丐且丛丏万丄丘下万 丁与不丏三丝丈丂专; //Field offset: 0x58
 
 	public GMHSetupOnXpChange() { }
 
 	private void OnDisable() { }
 
-	internal void 丄丛三丗下丁世丛丈() { }
+	internal void 一丕与万专不与丝丘() { }
 
-	internal void 丆丌不丗丙丆且且业(bool 东七七丙世不丙丑丗) { }
+	private void 丆七丈丒丟丟丆丈一() { }
 
-	internal bool 世世三丁丘丕丛一且() { }
+	internal bool 丈三且业不丂与丄丗() { }
 
-	private void 丘不丈七不丙万世丕() { }
+	internal void 丞丄且丌丌与丟丑丏(bool 丂丟丞丑与丁丘丟一) { }
 
 }

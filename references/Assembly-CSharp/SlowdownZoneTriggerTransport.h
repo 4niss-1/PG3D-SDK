@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SlowdownZoneTriggerTransport"sv, "field"sv, "slowCoef"sv, "public float slowCoef; //Field offset: 0x60"sv, "[Header(\"Slowdown zone parameters\")]"sv, 6, 96},
     {"SlowdownZoneTriggerTransport"sv, "field"sv, "ignoreTransportIds"sv, "public String[] ignoreTransportIds; //Field offset: 0x68"sv, ""sv, 7, 104},
     {"SlowdownZoneTriggerTransport"sv, "method"sv, "SlowdownZoneTriggerTransport"sv, "public SlowdownZoneTriggerTransport() { }"sv, ""sv, 9, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 11, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 13, -1},
-    {"SlowdownZoneTriggerTransport"sv, "method"sv, "且丘东一丟丄丁丈世"sv, "private bool 且丘东一丟丄丁丈世(Collider 丙丁不下下丅东丄三, out TransportControllerBase 丌万上丗丝丞东丄丟) { }"sv, ""sv, 15, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 11, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 13, -1},
+    {"SlowdownZoneTriggerTransport"sv, "method"sv, "丏上丂丌下丘丈丐专"sv, "private bool 丏上丂丌下丘丈丐专(Collider 丑丙与与万不世丈三, out TransportControllerBase 丒丗丑丑丁丘丙丙上) { }"sv, ""sv, 15, -1},
 }};
 }

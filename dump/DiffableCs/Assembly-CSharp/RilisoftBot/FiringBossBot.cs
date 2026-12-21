@@ -5,6 +5,6 @@ internal class FiringBossBot : FiringShotBot
 
 	public FiringBossBot() { }
 
-	protected virtual void 上上与丛专丏丒丆业() { }
+	protected virtual void 丒丙丝上世丟丙丏丑() { }
 
 }

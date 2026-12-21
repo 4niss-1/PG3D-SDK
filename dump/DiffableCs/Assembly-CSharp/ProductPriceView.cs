@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal class ProductPriceView : MonoBehaviour, 丕世丆丐万丆三业丒<且一丕万世丄丘下专>
+internal class ProductPriceView : MonoBehaviour, 丟丛一丙丁上丗丛丕<三不丟丘丆丁且丁丆>
 {
 	[SerializeField]
 	private List<UILabel> _priceLabels; //Field offset: 0x20
@@ -31,9 +31,9 @@ internal class ProductPriceView : MonoBehaviour, 丕世丆丐万丆三业丒<且
 	[SerializeField]
 	private GameObject _coinsProfitObject; //Field offset: 0x88
 	[CompilerGenerated]
-	private 且一丕万世丄丘下专 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x90
+	private 三不丟丘丆丁且丁丆 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x90
 
-	public private override 且一丕万世丄丘下专 东三丕东丟万世专丆
+	public private override 三不丟丘丆丁且丁丆 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -44,13 +44,13 @@ internal class ProductPriceView : MonoBehaviour, 丕世丆丐万丆三业丒<且
 	public ProductPriceView() { }
 
 	[CompilerGenerated]
-	public override 且一丕万世丄丘下专 get_Context() { }
+	public override 三不丟丘丆丁且丁丆 get_Context() { }
 
-	public override void Setup(且一丕万世丄丘下专 丞丄丝丟丙丕丙丟丈) { }
+	public override void Setup(三不丟丘丆丁且丁丆 丕上丙丆丒与丌丑丆) { }
+
+	private void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(且一丕万世丄丘下专 丞丟丙丅下万丒丙七) { }
-
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丝丛万一一专丛丐一(三不丟丘丆丁且丁丆 丒丂丐丘丂三丅丐丕) { }
 
 }

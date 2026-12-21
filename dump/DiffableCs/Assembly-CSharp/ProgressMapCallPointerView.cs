@@ -3,7 +3,7 @@
 internal class ProgressMapCallPointerView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丞丕丛丒下不丘丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上上丙东且专与丙丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class ProgressMapCallPointerView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丞丕丛丒下不丘丕(int <>1__state) { }
+		public 上上丙东且专与丙丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,8 +51,8 @@ internal class ProgressMapCallPointerView : MonoBehaviour
 	private List<GameObject> enableOnMoving; //Field offset: 0x38
 	[SerializeField]
 	private MapProgressView mapProgressView; //Field offset: 0x40
-	private readonly Queue<Vector3> 丄上丆丈丒业专且丅; //Field offset: 0x48
-	private bool 东专业专一丕不丕万; //Field offset: 0x50
+	private readonly Queue<Vector3> 世丕丒三丒丁东丌丘; //Field offset: 0x48
+	private bool 一丅业世丏丕一万丏; //Field offset: 0x50
 
 	public ProgressMapCallPointerView() { }
 
@@ -60,17 +60,17 @@ internal class ProgressMapCallPointerView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈业丅丗丐丗丅丑东(int 东三丑丗丟丟丑丘与) { }
+	[IteratorStateMachine(typeof(上上丙东且专与丙丟))]
+	private IEnumerator 七丟下丗丘丕与且专() { }
 
-	private void 丌与与万万丕丕丗专(丟丗丞丅且丆丝丟丕 丗丞丏与万业丘专业) { }
+	private void 丈丒下丛丈世丐丟丆(丈丛丅万东不东丅不 世上丑丅丛七丏七丂) { }
 
-	[IteratorStateMachine(typeof(一丞丕丛丒下不丘丕))]
-	private IEnumerator 丗丄丏丏与丁丐丕丗() { }
+	private void 丕七丂不且丑丘丌上(int 丄三东丂丘丅丅丄一) { }
 
-	private void 且不七一丆丒丄丟与(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	private void 世丅专与且万丌丗七() { }
+	private void 丞丘丁下上丞丛丑丑(int 丄三东丂丘丅丅丄一) { }
 
-	private void 东丝三丂专不丆丘丑(int 东三丑丗丟丟丑丘与) { }
+	private void 丟丈且世丒不丆丌丒(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

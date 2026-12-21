@@ -2,17 +2,17 @@ namespace PGCompany;
 
 public class EventBonus : MonoBehaviour
 {
-	internal Action<EventBonus> 丆丞不丑且丄丒业丕; //Field offset: 0x20
+	internal Action<EventBonus> 万上丞丛丟不三丒丈; //Field offset: 0x20
 	[CompilerGenerated]
-	private int <丞丗下丏丈不丑丁丏>k__BackingField; //Field offset: 0x28
-	private double 丆丑丏丒丂一丏丒丌; //Field offset: 0x30
+	private int <业丑一丆丌丂丘丐丌>k__BackingField; //Field offset: 0x28
+	private double 一丐丙万专上且世且; //Field offset: 0x30
 	[SerializeField]
 	private TextMesh _valueLabel; //Field offset: 0x38
 	[SerializeField]
 	private BlinkerBehavior _blinker; //Field offset: 0x40
-	private int 业丅一万丕丆世丗三; //Field offset: 0x48
+	private int 且丞丐丐七丑丗丏丘; //Field offset: 0x48
 
-	internal int 丂不丅与丒三丐业丒
+	internal int 下丐丙丒丂丑丄丟丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -20,7 +20,7 @@ public class EventBonus : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	internal int 上不丁与下丛丗三丕
+	internal int 丟与万上且上与且丟
 	{
 		internal get { } //Length: 4
 		internal set { } //Length: 219
@@ -28,16 +28,16 @@ public class EventBonus : MonoBehaviour
 
 	public EventBonus() { }
 
-	[CompilerGenerated]
-	internal int 丈丘东七与专丂丗业() { }
-
-	internal int 专世上与专丐东丞且() { }
-
-	internal void 世丅专与且万丌丗七(int 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁, double 专丕丐丂且丌丒丟丆) { }
-
-	internal void 东丛丘丘丄丕丙丐下(int 丞丟丙丅下万丒丙七) { }
+	internal void 丁丐丝丟上丅丛七丘(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丟专丛三丙丗三丛且(int 丞丟丙丅下万丒丙七) { }
+	private void 与世丆丝丟下丑业丝(int 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(int 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与, double 丞丝丁世丐丗不丄东) { }
+
+	[CompilerGenerated]
+	internal int 东丂丑丁丕丂丐上丞() { }
+
+	internal int 东丗丏丗丌丈丒丄丆() { }
 
 }

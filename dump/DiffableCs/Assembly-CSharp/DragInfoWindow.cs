@@ -2,21 +2,21 @@
 
 internal sealed class DragInfoWindow : MonoBehaviour
 {
-	private Vector3 丑丄丁丘丝丞下万丑; //Field offset: 0x20
-	private Rect 丂丅丕丙丒丅丞丈万; //Field offset: 0x2C
-	private Vector3 丐七七下不东且丅丐; //Field offset: 0x3C
-	private Vector3 三七丄丞丂三丆与丞; //Field offset: 0x48
-	private Vector3 与丛丘且与一与丒丏; //Field offset: 0x54
-	private Vector3 万上丗丌丛丌丈丝丞; //Field offset: 0x60
+	private Vector3 丙丏七丑丙万东与不; //Field offset: 0x20
+	private Rect 丂丟丞丝丁与世丙丐; //Field offset: 0x2C
+	private Vector3 丟丒丈丙丟丌不丅东; //Field offset: 0x3C
+	private Vector3 丛丁上丂丈上丒丙丂; //Field offset: 0x48
+	private Vector3 丁丑丁业一丗下丆丞; //Field offset: 0x54
+	private Vector3 丒丘丂丗丑丏丕丟丒; //Field offset: 0x60
 
 	public DragInfoWindow() { }
 
 	private void Awake() { }
 
-	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
+	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
 
 	private void OnEnable() { }
 
-	private Vector2 丕上下丂且丈丂丝三(Vector2 丌丅与丙丈三丟不三) { }
+	private Vector2 上丌丒丙丟丑丈丑一(Vector2 丈万一丗丕专丌丌丑) { }
 
 }

@@ -2,7 +2,7 @@
 
 internal sealed class FrameStopwatchScript : MonoBehaviour
 {
-	private readonly Stopwatch 丐三专一丐丁丟丅与; //Field offset: 0x20
+	private readonly Stopwatch 三下与丂丛丂丘专丌; //Field offset: 0x20
 
 	public FrameStopwatchScript() { }
 

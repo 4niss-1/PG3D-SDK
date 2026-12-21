@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ChasingAreaModifierControllerDungeon.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ChasingAreaModifierControllerDungeon"sv, "internal class ChasingAreaModifierControllerDungeon : ChasingAreaModifierController"sv, ""sv, 3, -1},
-    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丏丑丈丁丌丟业与世"sv, "private Vector3 丏丑丈丁丌丟业与世; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丗丐丒丕丏七七丆万"sv, "private Vector3 丗丐丒丕丏七七丆万; //Field offset: 0x2C"sv, ""sv, 6, 44},
-    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丟丏且业丘丁丕下三"sv, "private List<AreaInfo> 丟丏且业丘丁丕下三; //Field offset: 0x38"sv, ""sv, 7, 56},
-    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "业且世一三丙丞不丘"sv, "private bool 业且世一三丙丞不丘; //Field offset: 0x40"sv, ""sv, 8, 64},
+    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丆丆丂丗丞丟丗丁丝"sv, "private Vector3 丆丆丂丗丞丟丗丁丝; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丌丛一与不七丞丕下"sv, "private Vector3 丌丛一与不七丞丕下; //Field offset: 0x2C"sv, ""sv, 6, 44},
+    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丅丐三丆丙丆不丑一"sv, "private List<AreaInfo> 丅丐三丆丙丆不丑一; //Field offset: 0x38"sv, ""sv, 7, 56},
+    {"ChasingAreaModifierControllerDungeon"sv, "field"sv, "丕丕丑丑丝丗一三丈"sv, "private bool 丕丕丑丑丝丗一三丈; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "ChasingAreaModifierControllerDungeon"sv, "public ChasingAreaModifierControllerDungeon() { }"sv, ""sv, 10, -1},
-    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "世一丝丒丌丈且与丟"sv, "internal void 世一丝丒丌丈且与丟(Vector3 丂三万丞上世世丒丞, Vector3 世丞丞一丒不业丁丟, bool 业且世一三丙丞不丘) { }"sv, ""sv, 12, -1},
-    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "世一丝丒丌丈且与丟"sv, "internal void 世一丝丒丌丈且与丟(List<AreaInfo> 丗丐丈下丝且丌不丙, bool 业且世一三丙丞不丘) { }"sv, ""sv, 14, -1},
-    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "丟丞上丙下丗丒七丛"sv, "internal virtual bool 丟丞上丙下丗丒七丛(Vector3 上丅丟丂丌东丛下丝) { }"sv, ""sv, 16, -1},
+    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "丂下丏三东七丄万丏"sv, "internal void 丂下丏三东七丄万丏(Vector3 与七丄且丒丌丐万与, Vector3 上丟下丈丑丛丂下丁, bool 丕丕丑丑丝丗一三丈) { }"sv, ""sv, 12, -1},
+    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "丂下丏三东七丄万丏"sv, "internal void 丂下丏三东七丄万丏(List<AreaInfo> 丄世丗丁丈万丁下东, bool 丕丕丑丑丝丗一三丈) { }"sv, ""sv, 14, -1},
+    {"ChasingAreaModifierControllerDungeon"sv, "method"sv, "下万下三丝丞丟一丆"sv, "internal virtual bool 下万下三丝丞丟一丆(Vector3 丟上下不一业东万上) { }"sv, ""sv, 16, -1},
 }};
 }

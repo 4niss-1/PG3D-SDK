@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGTweenerAlpha"sv, "field"sv, "toAlpha"sv, "private float toAlpha; //Field offset: 0x54"sv, "[SerializeField]"sv, 8, 84},
     {"PGTweenerAlpha"sv, "field"sv, "_widget"sv, "private UIWidget _widget; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"PGTweenerAlpha"sv, "method"sv, "PGTweenerAlpha"sv, "public PGTweenerAlpha() { }"sv, ""sv, 12, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丂且丑与东七丒东不"sv, "protected virtual void 丂且丑与东七丒东不() { }"sv, ""sv, 14, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 16, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "世丈且丛专丘丂丁七"sv, "internal void 世丈且丛专丘丂丁七(UIWidget 一丟业丝七丕与三东) { }"sv, ""sv, 18, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 20, -1},
-    {"PGTweenerAlpha"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, AnimationCurve 丈三丗万不丙丙一丝 = null) { }"sv, ""sv, 22, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 14, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 16, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丌丐丆专业丟专东丕"sv, "internal void 丌丐丆专业丟专东丕(UIWidget 业丑三丂丕丄与下世) { }"sv, ""sv, 18, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 20, -1},
+    {"PGTweenerAlpha"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 22, -1},
 }};
 }

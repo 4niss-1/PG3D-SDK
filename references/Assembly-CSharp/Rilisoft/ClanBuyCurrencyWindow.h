@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/ClanBuyCurrencyWindow.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "ClanBuyCurrencyWindow"sv, "public class ClanBuyCurrencyWindow : BuySpecialCurrenciesWindowBase"sv, ""sv, 3, -1},
-    {"Rilisoft.ClanBuyCurrencyWindow"sv, "class"sv, "丞丟且丑与丂丐丈丅"sv, "private sealed class 丞丟且丑与丂丐丈丅"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"Rilisoft.ClanBuyCurrencyWindow.丞丟且丑与丂丐丈丅"sv, "field"sv, "<>4__this"sv, "public ClanBuyCurrencyWindow <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"Rilisoft.ClanBuyCurrencyWindow.丞丟且丑与丂丐丈丅"sv, "field"sv, "view"sv, "public ClanCurrencyView view; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"Rilisoft.ClanBuyCurrencyWindow.丞丟且丑与丂丐丈丅"sv, "method"sv, "丞丟且丑与丂丐丈丅"sv, "public 丞丟且丑与丂丐丈丅() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.ClanBuyCurrencyWindow.丞丟且丑与丂丐丈丅"sv, "method"sv, "不丒上丆丆上丂世丙"sv, "internal void 不丒上丆丆上丂世丙() { }"sv, ""sv, 13, -1},
+    {"Rilisoft.ClanBuyCurrencyWindow"sv, "class"sv, "丅丗七丁丏三丂丏丕"sv, "private sealed class 丅丗七丁丏三丂丏丕"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"Rilisoft.ClanBuyCurrencyWindow.丅丗七丁丏三丂丏丕"sv, "field"sv, "<>4__this"sv, "public ClanBuyCurrencyWindow <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"Rilisoft.ClanBuyCurrencyWindow.丅丗七丁丏三丂丏丕"sv, "field"sv, "view"sv, "public ClanCurrencyView view; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"Rilisoft.ClanBuyCurrencyWindow.丅丗七丁丏三丂丏丕"sv, "method"sv, "丅丗七丁丏三丂丏丕"sv, "public 丅丗七丁丏三丂丏丕() { }"sv, ""sv, 11, -1},
+    {"Rilisoft.ClanBuyCurrencyWindow.丅丗七丁丏三丂丏丕"sv, "method"sv, "丐丅不丆上与丞丈上"sv, "internal void 丐丅不丆上与丞丈上() { }"sv, ""sv, 13, -1},
     {"Rilisoft.ClanBuyCurrencyWindow"sv, "field"sv, "_views"sv, "private List<ClanCurrencyView> _views; //Field offset: 0x38"sv, "[SerializeField]"sv, 18, 56},
     {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "ClanBuyCurrencyWindow"sv, "public ClanBuyCurrencyWindow() { }"sv, ""sv, 20, -1},
     {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "Show"sv, "public void Show() { }"sv, "[ContextMenu(\"Setup and swow\")]"sv, 23, -1},
-    {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "丅专业且业下上丟丞"sv, "private void 丅专业且业下上丟丞(GameCurrencyData 丙丌丟丙且丙下丟丆) { }"sv, ""sv, 25, -1},
-    {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "东丄丌丝丏万世业东"sv, "private void 东丄丌丝丏万世业东(ClanCurrencyView 丘丁丌丟专丝业丙丒) { }"sv, ""sv, 27, -1},
+    {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "下丙万三丛一丄与丛"sv, "private void 下丙万三丛一丄与丛(GameCurrencyData 丁丗三丘丄丅上丌与) { }"sv, ""sv, 25, -1},
+    {"Rilisoft.ClanBuyCurrencyWindow"sv, "method"sv, "丒丆丁世不丞丅丄丞"sv, "private void 丒丆丁世不丞丅丄丞(ClanCurrencyView 三下丈丟一丁丘丕丌) { }"sv, ""sv, 27, -1},
 }};
 }

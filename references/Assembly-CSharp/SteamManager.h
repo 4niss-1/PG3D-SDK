@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SteamManager.cs"sv;
 inline constexpr std::array<Declaration, 18> declarations{{
     {""sv, "class"sv, "SteamManager"sv, "public class SteamManager : MonoBehaviour"sv, "[DisallowMultipleComponent]"sv, 4, -1},
-    {"SteamManager"sv, "field"sv, "专丘不丗丆下业丈业"sv, "protected static bool 专丘不丗丆下业丈业; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"SteamManager"sv, "field"sv, "丞丞丂丏七丛丝世丘"sv, "protected static SteamManager 丞丞丂丏七丛丝世丘; //Field offset: 0x8"sv, ""sv, 7, 8},
-    {"SteamManager"sv, "field"sv, "丈且一丞丄丛世丂丝"sv, "protected bool 丈且一丞丄丛世丂丝; //Field offset: 0x20"sv, ""sv, 8, 32},
-    {"SteamManager"sv, "field"sv, "丝上与世丞丗丛丝不"sv, "protected SteamAPIWarningMessageHook_t 丝上与世丞丗丛丝不; //Field offset: 0x28"sv, ""sv, 9, 40},
-    {"SteamManager"sv, "property"sv, "丑一三丏不丞上丅万"sv, "protected static SteamManager 丑一三丏不丞上丅万"sv, ""sv, 11, -1},
-    {"SteamManager.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "get { } //Length: 225"sv, ""sv, 13, -1},
-    {"SteamManager"sv, "property"sv, "丝丝丁丄丈一世丟下"sv, "public static bool 丝丝丁丄丈一世丟下"sv, ""sv, 16, -1},
-    {"SteamManager.丝丝丁丄丈一世丟下"sv, "accessor"sv, "get"sv, "get { } //Length: 231"sv, ""sv, 18, -1},
+    {"SteamManager"sv, "field"sv, "且丗丄丛丑丌三与丑"sv, "protected static bool 且丗丄丛丑丌三与丑; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"SteamManager"sv, "field"sv, "丞世世丟丐下丛丒丌"sv, "protected static SteamManager 丞世世丟丐下丛丒丌; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"SteamManager"sv, "field"sv, "七世丗丐丄丟丑丆丝"sv, "protected bool 七世丗丐丄丟丑丆丝; //Field offset: 0x20"sv, ""sv, 8, 32},
+    {"SteamManager"sv, "field"sv, "下上上丐丟东三丟上"sv, "protected SteamAPIWarningMessageHook_t 下上上丐丟东三丟上; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"SteamManager"sv, "property"sv, "万上且东三不丈丑丗"sv, "public static bool 万上且东三不丈丑丗"sv, ""sv, 11, -1},
+    {"SteamManager.万上且东三不丈丑丗"sv, "accessor"sv, "get"sv, "get { } //Length: 231"sv, ""sv, 13, -1},
+    {"SteamManager"sv, "property"sv, "下专专丆丞下东丂万"sv, "protected static SteamManager 下专专丆丞下东丂万"sv, ""sv, 16, -1},
+    {"SteamManager.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "get { } //Length: 225"sv, ""sv, 18, -1},
     {"SteamManager"sv, "method"sv, "SteamManager"sv, "public SteamManager() { }"sv, ""sv, 21, -1},
     {"SteamManager"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 23, -1},
     {"SteamManager"sv, "method"sv, "get_Initialized"sv, "public static bool get_Initialized() { }"sv, ""sv, 25, -1},
@@ -24,7 +24,7 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"SteamManager"sv, "method"sv, "OnDestroy"sv, "protected override void OnDestroy() { }"sv, ""sv, 30, -1},
     {"SteamManager"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 32, -1},
     {"SteamManager"sv, "method"sv, "Update"sv, "protected override void Update() { }"sv, ""sv, 34, -1},
-    {"SteamManager"sv, "method"sv, "丄丟丘丅丕丌丝上不"sv, "protected static void 丄丟丘丅丕丌丝上不(int 上一与丆专丝丛三丆, StringBuilder 七丆丗丄丌丟丙丑丆) { }"sv, "[MonoPInvokeCallback(typeof(SteamAPIWarningMessageHook_t))]"sv, 37, -1},
-    {"SteamManager"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "protected static SteamManager 丌丗丆丌不丑丝世下() { }"sv, ""sv, 39, -1},
+    {"SteamManager"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "protected static SteamManager 专丅丈丅丗七一丕丛() { }"sv, ""sv, 36, -1},
+    {"SteamManager"sv, "method"sv, "丟下丑与丌丘不丏东"sv, "protected static void 丟下丑与丌丘不丏东(int 丝不专丒丑专东丆丙, StringBuilder 丟丁七丂万丅丌丝丅) { }"sv, "[MonoPInvokeCallback(typeof(SteamAPIWarningMessageHook_t))]"sv, 39, -1},
 }};
 }

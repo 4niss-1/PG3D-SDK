@@ -13,13 +13,13 @@ internal sealed class CompetitionPanel : PGBehaviour
 
 		public <>c() { }
 
-		internal void 与丗上丗丆且丗世七(CompetitionGroupPlayersCell x) { }
+		internal void 丐世丗专三专丂一丈(CompetitionGroupPlayersCell x) { }
 
-		internal UIWidget 丘丘世丂丈丝丙三且(EndlessScrollCellDynamic x) { }
+		internal UIWidget 丞东丒下东上丂丄不(EndlessScrollCellDynamic x) { }
 
 	}
 
-	internal static CompetitionPanel 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static CompetitionPanel 下专专丆丞下东丂万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x50
 	[SerializeField]
@@ -28,16 +28,16 @@ internal sealed class CompetitionPanel : PGBehaviour
 	private TimerUI _disableStateTimer; //Field offset: 0x60
 	[SerializeField]
 	private EndlessScrollDynamic _endlessScroll; //Field offset: 0x68
-	private List<业丑不丐丁下不丙丛> 丌丙丕丌丝不丞丄且; //Field offset: 0x70
-	private 东丗且丝三丒丝丐丞 万不丛丄与七丞丟世; //Field offset: 0x78
-	private CompetitionCell 丞丗与丑丈丝丈丆一; //Field offset: 0x80
-	private List<UIWidget> 丂七丆东丂丁与丄一; //Field offset: 0x88
-	private List<CompetitionGroupPlayersCell> 丏万上三丝三丄业丁; //Field offset: 0x90
+	private List<丙三丕丙与丈三丏丞> 丌丂丏东丅不丄不万; //Field offset: 0x70
+	private 丄下丗丅丌丑丌丝丐 不丐世丕且东一业且; //Field offset: 0x78
+	private CompetitionCell 下丙与丌丌七丞丂下; //Field offset: 0x80
+	private List<UIWidget> 不丝丒一万丆丄丈世; //Field offset: 0x88
+	private List<CompetitionGroupPlayersCell> 不下丙丈丟一三丐七; //Field offset: 0x90
 	[SerializeField]
 	private CompetitionRewardGluedCell _topGluedGameObject; //Field offset: 0x98
 	[SerializeField]
 	private UIPanel _scrollPanel; //Field offset: 0xA0
-	private Vector3[] 业一丛专上上丂丌丅; //Field offset: 0xA8
+	private Vector3[] 丆世丛丏七丅丒丂丈; //Field offset: 0xA8
 
 	public CompetitionPanel() { }
 
@@ -47,46 +47,46 @@ internal sealed class CompetitionPanel : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丂三丁丗丘丛与下丁(List<业丑不丐丁下不丙丛> 专业丐七七丅丈丅丆) { }
+	private void 一丏专丕下上与三丂() { }
 
-	internal void 丄三不丁业上丈丄丗(int 丁与下专丝万万世丐) { }
+	private CompetitionGroupPlayersCell 丂丐丏丄丅丌丗万丏(CompetitionGroupPlayersCell 业丙丁与一下丂丟丁) { }
 
-	internal void 丈不丆不丑东不丕丁() { }
+	private void 丂丘丞下丘与与丕丕() { }
 
-	private void 三丄丞丘且且丟丞与(CompetitionGroupPlayersCell 丆业丑七丛且丐三丘) { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private CompetitionGroupPlayersCell 下丈三丁不丕丆丒东(CompetitionGroupPlayersCell 丛丏丌丙上丂丆丂万) { }
+	private void 丅丏不丁上东丝丏丛() { }
 
-	private void 下丐丄专七丗万丛三() { }
+	private void 万丘与丝丒世丄丞丝(CompetitionGroupPlayersCell 一丐一丄且丄丕与丟) { }
 
-	private 业丑不丐丁下不丙丛 不丘丂且丐世丝丏丘(int 东三丑丗丟丟丑丘与) { }
+	private CompetitionGroupPlayersCell 万东丗世七丌丕丌下() { }
 
-	private void 丏一业万丝丌专丕丘(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
+	private void 丈丄丅丕专丗与不丆(CompetitionGroupPlayersCell 一丐一丄且丄丕与丟) { }
 
-	private void 丐丅世丟丝丏丟七丝() { }
+	internal void 丈与且丅丏丘丆丟丙() { }
 
-	private void 专上丙丆丐万丞不丕() { }
+	private void 上丘丝丁丌不丂丐丝() { }
 
-	private void 丗丅丛丕七七丐下丏(CompetitionGroupPlayersCell 丆业丑七丛且丐三丘) { }
+	private void 下丁上世上丞丕万下() { }
 
-	private void 丕不丂丈一丑丈丑专(CompetitionGroupPlayersCell 一丈丝丞丗丟丐业上) { }
+	internal void 下丘丕万丕丒丁丏三(List<丙三丕丙与丈三丏丞> 丛丒丙丗上七丞一丁) { }
 
-	private void 世丑丕丂世丌丙丗丁() { }
+	private void 丐与丅丅丗万丅丝与() { }
 
-	private void 丘上且丑丈下丙且万(CompetitionGroupPlayersCell 丆业丑七丛且丐三丘) { }
+	private void 丑七丂丑丞不丒丗丂() { }
 
-	private void 丙丕丟丐世丁万万丗() { }
+	private void 丑丑丁丆丙万世丌丐(CompetitionGroupPlayersCell 一丐一丄且丄丕与丟) { }
 
-	private void 业丅专丘丏丑下丞丈() { }
+	private void 专丝丝丑下丙上丈下() { }
 
-	internal void 业上七下东丑丟丛丘(CompetitionCell 丘世丟丑丛丒业丏丛) { }
+	private void 且丒万丐专丒三上丁(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
 
-	private void 业丏不丑丄丁丄丐丏() { }
+	private void 丙丝丙丝下业丅丈下(CompetitionGroupPlayersCell 丞上东专业三丛丄下) { }
 
-	private void 丛丆专丘下丘业丝丙() { }
+	internal void 业丅上丅丝东丂丅丌(CompetitionCell 丏丄三丆丁丑丄丂丙) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	internal void 东丞丞不丛丈七七丛(int 万万万丞丞三丌丛丄) { }
 
-	private CompetitionGroupPlayersCell 丟丕且丂丂且丐丄丄() { }
+	private 丙三丕丙与丈三丏丞 丞七上丆业丆丏丗丏(int 丄三东丂丘丅丅丄一) { }
 
 }

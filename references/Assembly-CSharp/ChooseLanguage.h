@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "ChooseLanguage"sv, "public class ChooseLanguage : MonoBehaviour"sv, ""sv, 3, -1},
     {"ChooseLanguage"sv, "field"sv, "languageButtons"sv, "public UIButton[] languageButtons; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ChooseLanguage"sv, "field"sv, "languageSelectors"sv, "public GameObject[] languageSelectors; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ChooseLanguage"sv, "field"sv, "丌丐与丙丝丝专丗七"sv, "private UIButton 丌丐与丙丝丝专丗七; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"ChooseLanguage"sv, "field"sv, "业丂上上东一不丐丌"sv, "private int 业丂上上东一不丐丌; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"ChooseLanguage"sv, "field"sv, "七丞丅丁丒丌上丒三"sv, "private UIButton 七丞丅丁丒丌上丒三; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ChooseLanguage"sv, "field"sv, "丟且丙丅丆丅上世丛"sv, "private int 丟且丙丅丆丅上世丛; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"ChooseLanguage"sv, "method"sv, "ChooseLanguage"sv, "public ChooseLanguage() { }"sv, ""sv, 10, -1},
     {"ChooseLanguage"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"ChooseLanguage"sv, "method"sv, "SetBrazilLanguage"sv, "public void SetBrazilLanguage() { }"sv, ""sv, 14, -1},
@@ -27,7 +27,7 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"ChooseLanguage"sv, "method"sv, "SetRussianLanguage"sv, "public void SetRussianLanguage() { }"sv, ""sv, 32, -1},
     {"ChooseLanguage"sv, "method"sv, "SetTurkishLanguage"sv, "public void SetTurkishLanguage() { }"sv, ""sv, 34, -1},
     {"ChooseLanguage"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 36, -1},
-    {"ChooseLanguage"sv, "method"sv, "七丆一丏丗业七丌丅"sv, "private void 七丆一丏丗业七丌丅(string 上上丝丁一不丛丌东) { }"sv, ""sv, 38, -1},
-    {"ChooseLanguage"sv, "method"sv, "丝丏丟下不丕丐丐丟"sv, "private void 丝丏丟下不丕丐丐丟() { }"sv, ""sv, 40, -1},
+    {"ChooseLanguage"sv, "method"sv, "万丟丈与三与丂丒不"sv, "private void 万丟丈与三与丂丒不(string 丛丁丏七丄丙丞丄丙) { }"sv, ""sv, 38, -1},
+    {"ChooseLanguage"sv, "method"sv, "世专专丅世丑丏丌七"sv, "private void 世专专丅世丑丏丌七() { }"sv, ""sv, 40, -1},
 }};
 }

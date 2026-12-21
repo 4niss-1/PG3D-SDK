@@ -3,15 +3,15 @@
 internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
+	private sealed class 丐不业丗七丐且丛上
 	{
-		public 且七丗丑丒万业丒业 itemWeapon; //Field offset: 0x10
+		public 且丈丆丕丒丒且丁与 itemWeapon; //Field offset: 0x10
 
-		public 业丟丐世万丌一下丑() { }
+		public 丐不业丗七丐且丛上() { }
 
-		internal bool 七丁丂专丄且丌丛七(丄万丈世丄业丂丅与 x) { }
+		internal bool 一丗丆七万世丌东丏(丅丅下不下世丅丁专 x) { }
 
-		internal bool 下丝下业丙丏上丙丁(丄万丈世丄业丂丅与 x) { }
+		internal bool 一丘丟与与丈一下丝(丅丅下不下世丅丁专 x) { }
 
 	}
 
@@ -31,10 +31,10 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	private GameObject weaponDownLabel; //Field offset: 0x80
 	[SerializeField]
 	private GameObject gadgetDownLabel; //Field offset: 0x88
-	internal bool 一丞万三世丞丝丙七; //Field offset: 0x90
-	private Action 丂上丒专丁丌一丒与; //Field offset: 0x98
-	private bool 丅世丁不丞三七下万; //Field offset: 0xA0
-	private List<GameObject> 世丕专专丁丟丄不丗; //Field offset: 0xA8
+	internal bool 丗三丝且丟丘业与万; //Field offset: 0x90
+	private Action 下丛丘丒丛丁丂三丆; //Field offset: 0x98
+	private bool 一丕下不丄不且不丗; //Field offset: 0xA0
+	private List<GameObject> 丌与丏专三不与丕丈; //Field offset: 0xA8
 
 	public ClanLootBoxCraftWeaponWindow() { }
 
@@ -49,18 +49,18 @@ internal sealed class ClanLootBoxCraftWeaponWindow : PGBehaviour
 	[ContextMenu("Update Scroll")]
 	public void UpdateScroll() { }
 
-	private void 一丒丞丙丈三丗丒丘(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 万丈上丄万丕丌三丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	private bool 丅上丘下丁丕丄丗丂(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三, 丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+	private void 丈与专专不上万丌丛() { }
 
-	private void 下专丑丐丗专丐专丘() { }
+	private bool 三丅丕丁丗丅不丅东(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上, 一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
 
-	private void 不丕一丕丁丂专且丘(GameObject 丏与丂丛丕丈丑上下) { }
+	private void 下且专丑不丈丕丑专(GameObject 丅一世与丞丕与丗丗) { }
 
-	internal void 丏丕丘丒丈业丄丁三() { }
+	private void 丏丌丒丕丁丐一业丁(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	private void 世七丙七丟丘丅丁丁(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	internal void 世丆丐丘丑丌丌丁丅() { }
 
-	internal void 业丏丅七丟一丅世丝(Dictionary<String, 上丕丂业丈丐七丆上> 丗丂下丐东下一三丅, Action 丄丞丏丛上与下七丒) { }
+	internal void 丛丄丏不丘丘业丛丁(Dictionary<String, 七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, Action 丝丌且丄丂丞丟丂且) { }
 
 }

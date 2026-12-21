@@ -3,7 +3,7 @@
 public class ControlsSettingsBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒且下丕万丟万东丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丞不丂下丗下丏丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class ControlsSettingsBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒且下丕万丟万东丘(int <>1__state) { }
+		public 丑丞不丂下丗下丏丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,36 +41,28 @@ public class ControlsSettingsBase : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 丁万丅丛东丘丅丈三; //Field offset: 0x0
+	private static Action 丙丅丕丝丛业七丞不; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丆丄东丏丞丒世丏丛; //Field offset: 0x8
-	internal static string 丑丁且丄七丄丆万丒; //Field offset: 0x10
-	internal static string 业专丛万业下丝丂丐; //Field offset: 0x18
+	private static Action 且丑丅丗丒万丅东丌; //Field offset: 0x8
+	internal static string 一专七丘业丛丂丐丈; //Field offset: 0x10
+	internal static string 三万万七丄丞丘丂万; //Field offset: 0x18
 	public GameObject settingsPanel; //Field offset: 0x20
-	private Dictionary<丄三丙丌丙丟丞丙丟, GameObject> 丂丌三丄三丝一丟丗; //Field offset: 0x28
+	private Dictionary<丞丕丛丛丑不丏丛丘, GameObject> 丞东丕丕丞丙不丈丟; //Field offset: 0x28
 	[CanBeNull]
 	public GameObject SettingsJoysticksPanel; //Field offset: 0x30
 	[CanBeNull]
-	private MainMenuControlSettings 丅丁丕七丈丌丗丆丌; //Field offset: 0x38
-	private 丄上丂丛东不且丙七 三丘丙东与丒丐丛丄; //Field offset: 0x40
-	private 东丒丙业丆丗丝东丒 三丞七东与丒丛且丁; //Field offset: 0x48
-	private bool 丟丏丝丘丄丕丛丟业; //Field offset: 0x50
-	private Vector3[] 丅丁丈与丛三专丏丈; //Field offset: 0x58
-	private List<ButtonJoystickAdjust> 丈丁丕业丙丄丄丏丙; //Field offset: 0x60
-	protected iPhoneXOrientationDetector 丅丗且万丒七三丘丆; //Field offset: 0x68
-	private float 丈丗丅丑丗丄与丑一; //Field offset: 0x70
-	private string 东与不丘丈一专一丒; //Field offset: 0x78
+	private MainMenuControlSettings 万且七下一丆丑丌下; //Field offset: 0x38
+	private 不丙丕下不丙七丏丛 下丐不丞东世丅七丆; //Field offset: 0x40
+	private 丑七丐上丑丏丄丛一 丒丙不丌丞丐三丑世; //Field offset: 0x48
+	private bool 万丆丐丌一与世上不; //Field offset: 0x50
+	private Vector3[] 丗业东丅业丝且世丏; //Field offset: 0x58
+	private List<ButtonJoystickAdjust> 不丆一丝且专丏丘丌; //Field offset: 0x60
+	protected iPhoneXOrientationDetector 东丒丐丂下丂丐丞不; //Field offset: 0x68
+	private float 不东世丐丆三丐丆七; //Field offset: 0x70
+	private string 世丐丂丘下世丝丏三; //Field offset: 0x78
 	public bool _isCancellationRequested; //Field offset: 0x80
 
-	internal static event Action 丁万丅丛东丘丅丈三
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 238
-		[CompilerGenerated]
-		internal remove { } //Length: 238
-	}
-
-	internal static event Action 丆丄东丏丞丒世丏丛
+	internal static event Action 且丑丅丗丒万丅东丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -78,21 +70,29 @@ public class ControlsSettingsBase : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal bool 下丂丌下丄与三专丒
+	internal static event Action 丙丅丕丝丛业七丞不
 	{
-		internal get { } //Length: 140
+		[CompilerGenerated]
+		internal add { } //Length: 238
+		[CompilerGenerated]
+		internal remove { } //Length: 238
 	}
 
-	public bool 下丐丕与丂上丑丈与
+	public bool 丈丒丅世七业丙丘丒
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	internal 丄上丂丛东不且丙七 丏万丂万丈万且下不
+	internal 不丙丕下不丙七丏丛 丑业丙丒下且丈下三
 	{
 		internal get { } //Length: 4
 		internal set { } //Length: 976
+	}
+
+	internal bool 丛丂丁东丞丛丑丑与
+	{
+		internal get { } //Length: 140
 	}
 
 	private static ControlsSettingsBase() { }
@@ -105,67 +105,67 @@ public class ControlsSettingsBase : MonoBehaviour
 
 	protected void OnEnable() { }
 
-	public void set_IsBattleRoyaleSet(bool 丞丟丙丅下万丒丙七) { }
+	public void set_IsBattleRoyaleSet(bool 丒丂丐丘丂三丅丐丕) { }
 
 	public void SetCancellationRequested() { }
 
-	public void SetControlsCoords(bool 业丏丟丝丄丑丅丕丈 = true) { }
+	public void SetControlsCoords(bool 丏上丂丁一丈丂丙丗 = true) { }
 
-	private void 一丘丂丗且专三丈七() { }
-
-	[CompilerGenerated]
-	internal static void 丂三与一专丕业丅不(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丂丐专丛业且三世丆(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丂丝且东丁丏丅世丅(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丂丘业万丏丌丕丌丙(Action 丒丂丐丘丂三丅丐丕) { }
 
-	protected override void 丄丁七万一丗七丅丄(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丄丐且丁一丟下三业() { }
 
-	private void 丅三丅且业丘丛一不() { }
+	private void 丆丐上丝丈东丒丟丟() { }
 
-	internal void 丆专丘丅丑丗丆下上(丄上丂丛东不且丙七 丞丟丙丅下万丒丙七) { }
+	private void 丆丝万东丄万上上上() { }
 
-	[IteratorStateMachine(typeof(丒且下丕万丟万东丘))]
-	private IEnumerator 丆丟丌且丂丑且丆世() { }
-
-	private void 上丕丆丞且丏下万且(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	internal 丄上丂丛东不且丙七 下丂丁丑丑一丕丛丄() { }
-
-	protected void 下丞不丁丕丟丈丁丂() { }
-
-	internal bool 丌三下丌丒一丟丘丁() { }
-
-	private void 与世不东丁丝丈丈丂() { }
-
-	internal void 与丞七一丙丆三丏丞(bool 丞丟丙丅下万丒丙七) { }
+	private void 丈业丐东丞丄丆七世() { }
 
 	[CompilerGenerated]
-	internal static void 丏下一丝丑上丕业丛(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丐丌丅丈丙与丒且不() { }
-
-	protected override void 丑三世东丒丄丑不丘() { }
-
-	private void 丑丏丘业丛与三下丁() { }
+	internal static void 下丂且丙下丅丄世丙(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丒与世丕万下丁丄丑(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丙丐丁丝下万丕丟(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丙丄丞三丅丏与丟下() { }
+	protected override void 丌不丛丅丞一丁不丑(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	protected void 丙丅东丅丞不丛丟丏(MainMenuControlSettings 丂丏丑丞东丈丛丒丅) { }
+	private void 丌丞不不不且一与专() { }
 
-	private void 丛上丐业丁丗七丛下(bool 业丏丟丝丄丑丅丕丈 = true) { }
+	internal void 不丆万三下与丏七丗(不丙丕下不丙七丏丛 丒丂丐丘丂三丅丐丕) { }
 
-	protected override void 丛专万丆丙专丆丂丅(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 不丟丅与七三丟丘丟(bool 丏上丂丁一丈丂丙丗 = true) { }
 
-	protected private void 丝丑丗丅丅丏七下东() { }
+	internal void 与丆丄丞丛上丏万丟() { }
 
-	private void 丞三丁丞丂丁万下丐() { }
+	private void 丑不丞且丆丂丁业丐() { }
 
-	private void 丞丗丆丑下丞丗丕丞() { }
+	private void 丒专丒丆丒丙下丗丙() { }
 
-	private void 丟丘丄丌与丂一东与() { }
+	protected override void 专不业一丈丝丟东上() { }
+
+	[CompilerGenerated]
+	internal static void 专丐丒丕丄丞丘与丟(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗七不万丑丞丙且丅() { }
+
+	internal 不丙丕下不丙七丏丛 丗丐一世不丞三上丞() { }
+
+	protected void 且丁且世业三不丆万(MainMenuControlSettings 丒丒丁丛世与丄上丝) { }
+
+	protected override void 丙上上丄丌三不业丛(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	protected void 丙丒丗丆丈下业丏不() { }
+
+	[IteratorStateMachine(typeof(丑丞不丂下丗下丏丁))]
+	private IEnumerator 丞丗万东东丅丅丙丁() { }
+
+	private void 丞且丗丅七七丛丏丙(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	internal bool 丞丕丌三丐丁世丐丗() { }
+
+	protected private void 丟丕专专丙丆下业上() { }
 
 }

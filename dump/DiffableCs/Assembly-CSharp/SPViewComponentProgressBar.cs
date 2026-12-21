@@ -6,13 +6,13 @@ internal sealed class SPViewComponentProgressBar : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__7_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__7_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 下丟丙东丙丝丞丂万(上丕丂业丈丐七丆上 it) { }
+		internal bool 丘丞东丂业三万丄丑(七丗丛丁丗与三不万 it) { }
 
 	}
 
@@ -31,10 +31,10 @@ internal sealed class SPViewComponentProgressBar : SPViewComponentBase
 
 	public SPViewComponentProgressBar() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 三丟一丆丗不丛与丙(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private void 丌一三上业东三丐丅(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 世七上丛丈丞与七世(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private void 业丁一丁业丘丙东丌(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 }

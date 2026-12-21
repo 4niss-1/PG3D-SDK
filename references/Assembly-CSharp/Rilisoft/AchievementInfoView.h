@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/AchievementInfoView.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "AchievementInfoView"sv, "public class AchievementInfoView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.AchievementInfoView"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.AchievementInfoView"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Rilisoft.AchievementInfoView"sv, "field"sv, "_labelDesc"sv, "private UILabel _labelDesc; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"Rilisoft.AchievementInfoView"sv, "field"sv, "_spriteIcon"sv, "private UISprite _spriteIcon; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"Rilisoft.AchievementInfoView"sv, "field"sv, "_textName"sv, "private TextGroup _textName; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft.AchievementInfoView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 17, -1},
     {"Rilisoft.AchievementInfoView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"Rilisoft.AchievementInfoView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.AchievementInfoView"sv, "method"sv, "Show"sv, "public void Show(业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.AchievementInfoView"sv, "method"sv, "Show"sv, "public void Show(丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }"sv, ""sv, 23, -1},
 }};
 }

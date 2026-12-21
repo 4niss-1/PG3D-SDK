@@ -18,6 +18,6 @@ public class UIToggledObjects : MonoBehaviour
 
 	public void Toggle() { }
 
-	private void 丈不万丟东专丟业丒(GameObject 丂丄丝丂业一丝丆丟, bool 丒丕三丗七且丑丄且) { }
+	private void 万下丈丈丈丕丒七与(GameObject 东丂东下丂与下丂与, bool 且专丆丑与丂丟不与) { }
 
 }

@@ -1,0 +1,10 @@
+namespace PGCompany.LeaderboardWinter2023GameMode;
+
+internal sealed class 丘丗丒丗三丐丒丟丂 : 丘七专世丈东丌上丝
+{
+
+	public 丘丗丒丗三丐丒丟丂() { }
+
+	public override void 万不丌丄一丅且下万(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
+
+}

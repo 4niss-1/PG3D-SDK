@@ -7,14 +7,14 @@ internal sealed class LoopedScrollItemSelector : SelectableButtonController
 	[SerializeField]
 	private Transform buttonsContainer; //Field offset: 0x70
 
-	internal 丟七世丄一世一丘上 一三丞一与东丅上一
-	{
-		internal get { } //Length: 169
-	}
-
-	internal 上丕丂业丈丐七丆上 丕万丌丌丏丞丕丞丌
+	internal 七丗丛丁丗与三不万 七丏丏丈丞丑且丗丐
 	{
 		internal get { } //Length: 501
+	}
+
+	internal 一丟丙与丝丛不丈且 丗丗上丘与且丕不专
+	{
+		internal get { } //Length: 169
 	}
 
 	public LoopedScrollItemSelector() { }
@@ -25,14 +25,14 @@ internal sealed class LoopedScrollItemSelector : SelectableButtonController
 
 	private void OnEnable() { }
 
-	internal void 与上丟东丌丕下丆丈() { }
+	private void 丁丁丞且丈一不丙一() { }
 
-	internal 上丕丂业丈丐七丆上 丏丘丗世一不业不丄() { }
+	internal void 丁下丞丂丒专万业东() { }
 
-	internal void 丐万丝丟丝丅丈东一() { }
+	internal void 丁丑丑业不上丗世且() { }
 
-	private void 丐与丑丆世且丞丛专() { }
+	internal 一丟丙与丝丛不丈且 上丌丙丈丗与丑丌丌() { }
 
-	internal 丟七世丄一世一丘上 丞上丟丒丘世世不丈() { }
+	internal 七丗丛丁丗与三不万 与丅东丛丆丁不丁丘() { }
 
 }

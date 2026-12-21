@@ -3,11 +3,11 @@
 public abstract class BaseConditionEndRound : MonoBehaviour
 {
 	[SerializeField]
-	private 东丄一与上业丌丒丏 _resultMatch; //Field offset: 0x20
+	private 丆丆丐下丕丒丟不一 _resultMatch; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<BaseConditionEndRound> 丂下与丂下三东与丐; //Field offset: 0x28
+	private Action<BaseConditionEndRound> 上丕丕专丌不东丙丕; //Field offset: 0x28
 
-	internal event Action<BaseConditionEndRound> 丂下与丂下三东与丐
+	internal event Action<BaseConditionEndRound> 上丕丕专丌不东丙丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -15,7 +15,7 @@ public abstract class BaseConditionEndRound : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal override 东丄一与上业丌丒丏 东丙丆丛丘东下且丗
+	internal override 丆丆丐下丕丒丟不一 世丘业丙丆丕丒三专
 	{
 		internal get { } //Length: 4
 	}
@@ -23,19 +23,19 @@ public abstract class BaseConditionEndRound : MonoBehaviour
 	protected BaseConditionEndRound() { }
 
 	[CompilerGenerated]
-	internal void 一七下丄七丐丘丈且(Action<BaseConditionEndRound> 丞丟丙丅下万丒丙七) { }
+	internal void 丁不丗丒下丁丑丑三(Action<BaseConditionEndRound> 丒丂丐丘丂三丅丐丕) { }
 
-	internal override void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }
+	internal override void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
 
-	internal abstract void 三丛丑丈丘世专丈下() { }
+	internal override 丆丆丐下丕丒丟不一 下丟丅丑丁丝三一丛() { }
 
-	protected override void 下专不丛东丛七丙丆() { }
-
-	internal override 东丄一与上业丌丒丏 不丞丒下不丈丑不丅() { }
+	internal abstract void 不丞丂丈与下丌丕丏() { }
 
 	[CompilerGenerated]
-	internal void 丙丌丘丒丄丒丛东丌(Action<BaseConditionEndRound> 丞丟丙丅下万丒丙七) { }
+	internal void 与丌一三丐一丙丈业(Action<BaseConditionEndRound> 丒丂丐丘丂三丅丐丕) { }
 
-	internal abstract void 丝丝丙万一丏丛丁世() { }
+	protected override void 世一丁上上丐丛丒丕() { }
+
+	internal abstract void 丟丙七万丟丂丐三丙() { }
 
 }

@@ -17,6 +17,6 @@ public class PetsScriptableObject_GENERATED : ScriptableObject
 
 	public PetsScriptableObject_GENERATED() { }
 
-	public void 丑万丆丈丁丕丟丁丒() { }
+	public void 丗丌上上丂丐七丂东() { }
 
 }

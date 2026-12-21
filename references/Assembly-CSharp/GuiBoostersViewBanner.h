@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GuiBoostersViewBanner.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "GuiBoostersViewBanner"sv, "internal sealed class GuiBoostersViewBanner : PGBehaviour"sv, ""sv, 3, -1},
-    {"GuiBoostersViewBanner"sv, "field"sv, "且万丙与且万一三万"sv, "private const float 且万丙与且万一三万; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"GuiBoostersViewBanner"sv, "field"sv, "世丄专丕上丄丄丏丂"sv, "private const float 世丄专丕上丄丄丏丂; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"GuiBoostersViewBanner"sv, "field"sv, "且丒三世丈东丄万万"sv, "private const float 且丒三世丈东丄万万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GuiBoostersViewBanner"sv, "field"sv, "三上丛世丗丑一丆丐"sv, "private const float 三上丛世丗丑一丆丐; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"GuiBoostersViewBanner"sv, "field"sv, "gemBooster"sv, "private GameObject gemBooster; //Field offset: 0x50"sv, "[SerializeField]"sv, 8, 80},
     {"GuiBoostersViewBanner"sv, "field"sv, "notifActivated"sv, "private GameObject notifActivated; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"GuiBoostersViewBanner"sv, "field"sv, "boosterCountLabel"sv, "private UILabel boosterCountLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
     {"GuiBoostersViewBanner"sv, "field"sv, "progressBar"sv, "private UISprite progressBar; //Field offset: 0x68"sv, "[SerializeField]"sv, 14, 104},
-    {"GuiBoostersViewBanner"sv, "field"sv, "丗丒丗丞上丌丅丟且"sv, "private float 丗丒丗丞上丌丅丟且; //Field offset: 0x70"sv, ""sv, 15, 112},
-    {"GuiBoostersViewBanner"sv, "field"sv, "与世丌七万丘丟丐丕"sv, "private bool 与世丌七万丘丟丐丕; //Field offset: 0x74"sv, ""sv, 16, 116},
+    {"GuiBoostersViewBanner"sv, "field"sv, "上丑丈丅丂丅世丞丆"sv, "private float 上丑丈丅丂丅世丞丆; //Field offset: 0x70"sv, ""sv, 15, 112},
+    {"GuiBoostersViewBanner"sv, "field"sv, "丟不万上丏丑丕丒专"sv, "private bool 丟不万上丏丑丕丒专; //Field offset: 0x74"sv, ""sv, 16, 116},
     {"GuiBoostersViewBanner"sv, "method"sv, "GuiBoostersViewBanner"sv, "public GuiBoostersViewBanner() { }"sv, ""sv, 18, -1},
     {"GuiBoostersViewBanner"sv, "method"sv, "Activate"sv, "public void Activate() { }"sv, ""sv, 20, -1},
     {"GuiBoostersViewBanner"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
     {"GuiBoostersViewBanner"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 24, -1},
     {"GuiBoostersViewBanner"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"GuiBoostersViewBanner"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
-    {"GuiBoostersViewBanner"sv, "method"sv, "世下丞丏七丂丑丙丘"sv, "private void 世下丞丏七丂丑丙丘(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }"sv, ""sv, 30, -1},
+    {"GuiBoostersViewBanner"sv, "method"sv, "万丆下不万与万丆专"sv, "private void 万丆下不万与万丆专(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }"sv, ""sv, 30, -1},
 }};
 }

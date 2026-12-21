@@ -10,10 +10,10 @@ public class PlayerEggs
 
 	public virtual string ToString() { }
 
-	public static List<Object> 一丂业且七业业丝丄(PlayerEggs 丅专丏世业丑丟丄上) { }
+	public static PlayerEggs 丕丝丟东丕丛上丁丝(List<Object> 业丑丞世丝丟丞丂丕) { }
 
-	internal static PlayerEggs 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }
+	public static List<Object> 丝丗下丌万丌丈世三(PlayerEggs 丁丑丟丕丑不业一丞) { }
 
-	public static PlayerEggs 专七与丛丈业上东丌(List<Object> 上丗丝万七丅丏万且) { }
+	internal static PlayerEggs 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }
 
 }

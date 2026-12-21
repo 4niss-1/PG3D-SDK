@@ -9,12 +9,12 @@ internal sealed class GMHModeTab : GMHEntityTab
 	[SerializeField]
 	private GMHModeRewardsView gmhModeRewardsView; //Field offset: 0xA8
 
-	internal GMHModeSelector 丕丘丝丕下丒上丛世
+	internal GMHModeSelector 三东丝三万丆东丆丑
 	{
 		internal get { } //Length: 68
 	}
 
-	internal 三丅丈业丁专丟丟丄 丞丕丄丟丈丞丁丕丑
+	internal 下丝丙丒丕与丈三丘 丙专下万东丝丙不万
 	{
 		internal get { } //Length: 117
 	}
@@ -23,10 +23,10 @@ internal sealed class GMHModeTab : GMHEntityTab
 
 	public virtual void OnClick() { }
 
-	internal 三丅丈业丁专丟丟丄 丄丌丂丗丄七专丅丒() { }
+	internal GMHModeSelector 丂丝专丁丈下丝专上() { }
 
-	internal GMHModeSelector 不丈丈下丘下专丂丛() { }
+	internal virtual void 丘丅业丅不丑丟丗丟(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
 
-	internal virtual void 世丅专与且万丌丗七(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
+	internal 下丝丙丒丕与丈三丘 业业丕丛丄专丂丏丄() { }
 
 }

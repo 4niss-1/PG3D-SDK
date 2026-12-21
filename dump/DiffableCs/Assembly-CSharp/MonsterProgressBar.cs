@@ -13,6 +13,6 @@ internal sealed class MonsterProgressBar : PGBehaviour
 
 	private void Awake() { }
 
-	private void 且丐丅东丐专万丏不() { }
+	private void 丁丞丙世丏业七丙专() { }
 
 }

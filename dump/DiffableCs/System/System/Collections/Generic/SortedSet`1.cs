@@ -125,7 +125,7 @@ public class SortedSet : ISet<T>, ICollection<T>, IEnumerable<T>, IEnumerable, I
 			[CompilerGenerated]
 			 get { } //Length: 11
 			[CompilerGenerated]
-			 set { } //Length: 317
+			 set { } //Length: 18
 		}
 
 		public Node<T> Left

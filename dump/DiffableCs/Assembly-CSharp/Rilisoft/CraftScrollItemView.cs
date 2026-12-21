@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
+public class CraftScrollItemView : MonoBehaviour, 丐丕万丘专世业丈丐
 {
 	[CompilerGenerated]
-	private sealed class 丐七万万与丗丅七丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丞丒丂丅不七与丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 		}
 
 		[DebuggerHidden]
-		public 丐七万万与丗丅七丝(int <>1__state) { }
+		public 丒丞丒丂丅不七与丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,11 +41,11 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 
 	}
 
-	private bool 丂丘上丞东丐上丙不; //Field offset: 0x20
+	private bool 丂丆丄丌一业丈丂丕; //Field offset: 0x20
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
-	private 丁下丝丕丞丈不丘与 _item; //Field offset: 0x28
-	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x30
+	[丟世世三下一七丆丄]
+	private 丈丌丗丟万丄丐丛丗 _item; //Field offset: 0x28
+	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x30
 	[SerializeField]
 	private UILabel _labelName; //Field offset: 0x38
 	[SerializeField]
@@ -91,16 +91,16 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 	[SerializeField]
 	private UILabel _itemsCountLabel; //Field offset: 0xE0
 	[CompilerGenerated]
-	private bool <丘与丈丈丁丂丟丐丝>k__BackingField; //Field offset: 0xE8
+	private bool <丟三且世与三丂不丏>k__BackingField; //Field offset: 0xE8
 	[CompilerGenerated]
-	private bool <丌丗丒丝专丗丟丂丄>k__BackingField; //Field offset: 0xE9
+	private bool <世七丗丂丟三业一丂>k__BackingField; //Field offset: 0xE9
 
-	public override 丁下丝丕丞丈不丘与 丁下丝丕丞丈不丘与
+	public override 丈丌丗丟万丄丐丛丗 丈丌丗丟万丄丐丛丗
 	{
 		 get { } //Length: 5
 	}
 
-	public override bool 丆与且与丌丕专丐丆
+	public override bool 下丄下万丂丁丈丕丅
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -108,7 +108,7 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 		 set { } //Length: 7
 	}
 
-	public override bool 丈丈上丟丁与一与丙
+	public override bool 与三丈丅丈丄丟丝丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -116,14 +116,14 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 		 set { } //Length: 7
 	}
 
-	private UIBasicSprite 丌丕丅丄且丙下且一
-	{
-		private get { } //Length: 107
-	}
-
-	private UIWidget 丟丒下业且丐上丌丂
+	private UIWidget 且丂一丈丐丞丛专丕
 	{
 		private get { } //Length: 141
+	}
+
+	private UIBasicSprite 世丕丁七丞丑丗丐丒
+	{
+		private get { } //Length: 107
 	}
 
 	public CraftScrollItemView() { }
@@ -134,7 +134,7 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 	[CompilerGenerated]
 	public override bool get_IsSelected() { }
 
-	public override 丁下丝丕丞丈不丘与 get_LobbyItem() { }
+	public override 丈丌丗丟万丄丐丛丗 get_LobbyItem() { }
 
 	public override void Hide() { }
 
@@ -149,32 +149,32 @@ public class CraftScrollItemView : MonoBehaviour, 丄下下丒丗丄丝丗丘
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void set_IsCrafting(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsCrafting(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_IsSelected(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsSelected(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(Transform 下丑丆丘专丙丌与丆, 丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }
+	public override void Setup(Transform 丘与与丌丕一丙丂且, 丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
 
 	public override void UpdateView() { }
 
-	private void 丂丅丐专下东东东丌() { }
+	private void 丁丁丑上丐下丗丁丝() { }
 
-	private void 丄丐与一丑不丟丟万() { }
+	private void 丄丏丌丞丁丟与丘上() { }
 
-	[IteratorStateMachine(typeof(丐七万万与丗丅七丝))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	private UIWidget 丅丑丗丁丑上丕丅丈() { }
 
-	private UIWidget 丌丘丞七专丌东世丅() { }
+	private void 三丙丞三且专三丗丘() { }
 
-	private UIBasicSprite 丑丁丒专且丐丐三专() { }
+	private UIBasicSprite 下专丆丙丟丑丈丁且() { }
 
-	private void 且丛丐上丄且丄不丂() { }
+	private void 丐上与专丑丏丟丌丑() { }
 
-	private void 业一丒丗万丘丑丅且() { }
+	private void 丑丑丞丈丈丏丗丟与() { }
 
-	private void 丛万世丘丝丕丛丕丆() { }
+	[IteratorStateMachine(typeof(丒丞丒丂丅不七与丙))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
-	private void 东丗丈不一不丁下丒() { }
+	private void 丝丏丄丙丅且且丗丕() { }
 
 }

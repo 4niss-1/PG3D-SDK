@@ -3,7 +3,7 @@
 public class Lightning : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 东丆丘不万丂三丙丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丒丙丘且丞专丌东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class Lightning : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丆丘不万丂三丙丕(int <>1__state) { }
+		public 丒丒丙丘且丞专丌东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,7 +50,7 @@ public class Lightning : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(东丆丘不万丂三丙丕))]
-	private IEnumerator 不丟丟业东丏丛七七() { }
+	[IteratorStateMachine(typeof(丒丒丙丘且丞专丌东))]
+	private IEnumerator 丘丐丌上丘丕丞丅丒() { }
 
 }

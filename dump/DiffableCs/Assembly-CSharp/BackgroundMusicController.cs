@@ -2,18 +2,18 @@
 
 internal sealed class BackgroundMusicController : MonoBehaviour
 {
-	internal static BackgroundMusicController 上业三三专丝世业世; //Field offset: 0x0
+	internal static BackgroundMusicController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	private AudioClip[] MusicClips; //Field offset: 0x20
-	private int 丄丁丐三七专专万丑; //Field offset: 0x28
-	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x30
+	private int 与丞丙丟丘丅丒丂丅; //Field offset: 0x28
+	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x30
 
-	internal AudioSource 丈且丏丞丘丞丄下一
+	internal AudioSource 七上世丒与上与丆丅
 	{
 		internal get { } //Length: 5
 	}
 
-	private bool 丌丝丞一丘丁丕七万
+	private bool 三丆万丅丌丑三专三
 	{
 		private get { } //Length: 22
 	}
@@ -28,12 +28,12 @@ internal sealed class BackgroundMusicController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 三不与东不丌丑专丘() { }
+	internal void 丄与丝上一业丄不丗() { }
 
-	private bool 丒丂下业万丞上世万() { }
+	private AudioClip 世丗下丄三七丞东丒(AudioClip[] 丕丕丛丟丕丝与三业, ref int 丆且三丏七丙三丟丕) { }
 
-	internal AudioSource 丒下丈丅专与丑丝丑() { }
+	internal AudioSource 世且下丕丗东丗丕丆() { }
 
-	private AudioClip 丒丒下丛与丁一丅丁(AudioClip[] 业丆丞丂上三丗丞不, ref int 丆丝丄丁三丌丌丆万) { }
+	private bool 丟三丞丂不上且丄丙() { }
 
 }

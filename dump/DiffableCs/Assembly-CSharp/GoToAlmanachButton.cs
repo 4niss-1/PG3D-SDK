@@ -2,17 +2,17 @@
 
 public class GoToAlmanachButton : MonoBehaviour
 {
-	private int 不丒下丕丑七丈丘下; //Field offset: 0x20
-	internal 丄万丈世丄业丂丅与 与丗丈丌丅世丅丙丆; //Field offset: 0x28
-	internal CategoryNames 丈且丏丙业不丕上七; //Field offset: 0x30
-	internal FilterMaps 丙丙丌丆丘业丛丟丐; //Field offset: 0x34
+	private int 丗丘丄丄丁丘业丟丂; //Field offset: 0x20
+	internal 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0x28
+	internal CategoryNames 丟三丟东丕三丁东丕; //Field offset: 0x30
+	internal FilterMaps 丁丂万世下丛丝业丛; //Field offset: 0x34
 
 	public GoToAlmanachButton() { }
 
 	public void GoToAlmanach() { }
 
-	internal void 世丅专与且万丌丗七(int 东三丑丗丟丟丑丘与) { }
+	internal void 丘丅业丅不丑丟丗丟(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 世丅专与且万丌丗七(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, CategoryNames 丒丟丝一丛丂丄丝丘, FilterMaps 七三丑下丐丆丄丗丘) { }
+	internal void 丘丅业丅不丑丟丗丟(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂, CategoryNames 东丙业七丂上丙丘丐, FilterMaps 丅且万丅丐下与丁丞) { }
 
 }

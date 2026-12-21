@@ -2,16 +2,16 @@ namespace PGCompany.AddressablesSystem.Diagnostics;
 
 internal sealed class AddressablesDebugPanel : MonoBehaviour
 {
-	private const int 不丄丞丕上丕与丑丄; //Field offset: 0x0
-	private const float 与丗上丂丒万世丆丘; //Field offset: 0x0
-	private const float 一业丄一丆东专丅东; //Field offset: 0x0
-	private static AddressablesDebugPanel 丞丞丂丏七丛丝世丘; //Field offset: 0x0
-	private bool 业丁丕丟东东丕不七; //Field offset: 0x20
-	private int 丕丘丐丛丐与丕丑丞; //Field offset: 0x24
-	private float 丗丁丗丒丁丞丑丛丝; //Field offset: 0x28
-	private string 丑丐丁丌丐丕丟丏丆; //Field offset: 0x30
-	private Vector2 丑丗三业丄丄丂丑上; //Field offset: 0x38
-	private string 下丝三七丄丕上丁丗; //Field offset: 0x40
+	private const int 不三下与丑下三丛业; //Field offset: 0x0
+	private const float 丈丞丕丅丈业丈三丆; //Field offset: 0x0
+	private const float 三不七专且与丈丈上; //Field offset: 0x0
+	private static AddressablesDebugPanel 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private bool 丂丐不丙丂一业不丙; //Field offset: 0x20
+	private int 丈丏业丘世丐丏丗七; //Field offset: 0x24
+	private float 业万且丏一与专丘丟; //Field offset: 0x28
+	private string 丈丙世丑东三世丏丌; //Field offset: 0x30
+	private Vector2 丕与专上丆与丟万下; //Field offset: 0x38
+	private string 东与万丗丂丏一世丟; //Field offset: 0x40
 
 	public AddressablesDebugPanel() { }
 
@@ -22,30 +22,30 @@ internal sealed class AddressablesDebugPanel : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄丗上丘且丒丘与丛() { }
+	private void 一丝丂业与丙上万丁(丌丒业丁丛丞丒丅专 丈丟丅丙丙丅一丒业, string 丈丗丑丘丆丙七与万) { }
 
-	private static string 丅万丗上丕丝下丈且() { }
+	private void 丂丒丞丘丆三与专丄(int 与下一东丟丕业丞丑) { }
 
-	private bool 丅丈丞丒丝世丒丟丒() { }
+	private bool 七专三万丝丏下东专() { }
 
-	private void 三丅丏丂丟丟丑丈丂() { }
+	private void 丄丝世七丌丈世下丏() { }
 
-	private void 丐丞丟上丙丏七丌丗() { }
-
-	private void 丒丝东丄丞丈丑丌丝(int 丐万丘业不一丏且上) { }
-
-	private void 丘丛丕丆丆一丗丙业() { }
+	private void 万且且业万丕丌丏丂() { }
 
 	[CompilerGenerated]
-	private void 丙一丄丅下丌丟下丆(int 丗丟世下不不丂丄丁) { }
+	private void 上万下丙丒丂且丁丅(bool 丁丏一世丗丗万丝业) { }
 
-	private void 业丏丅七丟一丅世丝() { }
+	private void 上东万丄丐丞丄丅丕() { }
+
+	private void 不丑丗东丝丂七丘丅() { }
+
+	private static string 丐丐上东且且丟丒丌() { }
+
+	private void 专丙丕丕且丅上业万() { }
 
 	[CompilerGenerated]
-	private void 东丄不丘丘不丟丏丘(bool 三丙与丑丐丐东丞世) { }
+	private void 丙专丗丟丂三与丈上(int 世丟下丝万丆丂且与) { }
 
-	private void 丝专与一业且不丆丒(丅丘东与丆不七一丟 丂丛丙七且东丝丈丂, string 七下丐一丙丘丘丝丗) { }
-
-	private void 丞丞丈七丈一丟丕丏() { }
+	private void 丛丄丏不丘丘业丛丁() { }
 
 }

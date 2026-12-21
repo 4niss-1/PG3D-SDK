@@ -5,11 +5,11 @@ internal class ClanLootBoxData
 	public class DivisionConfig
 	{
 		[JsonProperty("cmin")]
-		internal 丑丑丗丂丝丗丕三专 CurrencyMin; //Field offset: 0x10
+		internal 丅丂丈丄丆丟专丟万 CurrencyMin; //Field offset: 0x10
 		[JsonProperty("cmax")]
-		internal 丑丑丗丂丝丗丕三专 CurrencyMax; //Field offset: 0x18
+		internal 丅丂丈丄丆丟专丟万 CurrencyMax; //Field offset: 0x18
 		[JsonProperty("p")]
-		internal 丑丑丗丂丝丗丕三专 Points; //Field offset: 0x20
+		internal 丅丂丈丄丆丟专丟万 Points; //Field offset: 0x20
 		[JsonProperty("ci")]
 		internal string CurrencyId; //Field offset: 0x28
 		[JsonProperty("cpr")]
@@ -44,11 +44,11 @@ internal class ClanLootBoxData
 	[JsonProperty("id")]
 	internal string Id; //Field offset: 0x10
 	[JsonProperty("sid")]
-	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x18
+	private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x18
 	[JsonProperty("t")]
-	internal 与丆丂丆丝丌丞丗丑 Type; //Field offset: 0x20
+	internal 丐丁丝与丟丆丗丅且 Type; //Field offset: 0x20
 	[JsonProperty("sc")]
-	internal Dictionary<且丑丙丘与专上丟丘, Int32> Slots; //Field offset: 0x28
+	internal Dictionary<业丏专七上不丒丐丑, Int32> Slots; //Field offset: 0x28
 	[JsonProperty("dc")]
 	internal Dictionary<Int32, DivisionConfig> Divisions; //Field offset: 0x30
 
@@ -62,8 +62,8 @@ internal class ClanLootBoxData
 
 	internal int get_Index() { }
 
-	internal void set_Index(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal DivisionConfig 丕与丂业万丂丆与丁(int 丗丏丏丛丈丞东丅万) { }
+	internal DivisionConfig 万东丅丐丁丒丁丈业(int 世丗丐不业专丘万丒) { }
 
 }

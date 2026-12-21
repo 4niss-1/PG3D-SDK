@@ -33,7 +33,7 @@ public class HexTileData
 		private set { } //Length: 13
 	}
 
-	public HexTileData(HexPosition 上丁丄东专丅丂丏下, float 丒丘丆丁丗丕丑丅丝, Material 丑业三丛丞丝丑丈三) { }
+	public HexTileData(HexPosition 七万丁丞丒丒丘丛万, float 世东丕与丂丒七丄丝, Material 丏与丆丁世一丅丂丌) { }
 
 	[CompilerGenerated]
 	public float get_Diameter() { }
@@ -45,12 +45,12 @@ public class HexTileData
 	public HexPosition get_Position() { }
 
 	[CompilerGenerated]
-	private void set_Diameter(float 丞丟丙丅下万丒丙七) { }
+	private void set_Diameter(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_Material(Material 丞丟丙丅下万丒丙七) { }
+	private void set_Material(Material 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_Position(HexPosition 丞丟丙丅下万丒丙七) { }
+	private void set_Position(HexPosition 丒丂丐丘丂三丅丐丕) { }
 
 }

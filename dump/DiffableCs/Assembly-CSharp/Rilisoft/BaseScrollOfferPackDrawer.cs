@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 丂丑且丅业丁不丅丁
+public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 且丘丌丙万且与丘丘
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -15,18 +15,18 @@ public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 丂丑且
 
 		public <>c() { }
 
-		internal bool 万丂丂丞丁丘不下丘(OfferItem i) { }
+		internal bool 专一七丏与丆丒丒丈(OfferItem i) { }
 
-		internal bool 与不丌专丂业丐业三(OfferItem i) { }
+		internal bool 且丁丈业丞丗三丞与(OfferItem i) { }
 
-		internal bool 丐丘七东丏且世丈丂(OfferItem t) { }
+		internal bool 丛丗丘且上三丛上丁(OfferItem t) { }
 
-		internal bool 丙丛丐专丂丕七一丒(OfferItem i) { }
+		internal bool 丟丘上丙丆上丕专业(OfferItem i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丘丁丐万丙万丞丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丕丕业丆且丅且丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -45,7 +45,7 @@ public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 丂丑且
 		}
 
 		[DebuggerHidden]
-		public 且丘丁丐万丙万丞丕(int <>1__state) { }
+		public 丈丕丕业丆且丅且丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -67,18 +67,18 @@ public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 丂丑且
 	protected BaseOfferItemCellView _cellItemPrefab; //Field offset: 0x150
 	[SerializeField]
 	protected UICenterOnChild _centerOnChild; //Field offset: 0x158
-	private bool 不丁丛丙与丈丈丝丁; //Field offset: 0x160
-	private float 丂三丄丟东七丞丛丂; //Field offset: 0x164
+	private bool 丛东东丒丛丈业丈七; //Field offset: 0x160
+	private float 丒三七丅丈丟丂丞丒; //Field offset: 0x164
 	[SerializeField]
 	protected UIScrollView _scroll; //Field offset: 0x168
 	[SerializeField]
 	protected Transform _scrollCenterObject; //Field offset: 0x170
 	[SerializeField]
 	protected int _scrollVisibleItemsCount; //Field offset: 0x178
-	private Color 不丛与丈丛丌丄一丘; //Field offset: 0x17C
+	private Color 世且下七丁丄丕丙与; //Field offset: 0x17C
 	[SerializeField]
 	protected UIWrapContent _wrap; //Field offset: 0x190
-	private bool 丙丏一东专丞与上丞; //Field offset: 0x198
+	private bool 业丘丆丁丏不丙不专; //Field offset: 0x198
 
 	protected BaseScrollOfferPackDrawer() { }
 
@@ -88,39 +88,39 @@ public abstract class BaseScrollOfferPackDrawer : BaseOfferPackDrawer, 丂丑且
 
 	protected virtual void OnEnable() { }
 
-	public virtual bool Show(丈丌不丟丟万丌上世 丌丈上丈不丛丁丕一, BonusData 丄丝丁业且丙丛丈丐) { }
+	public virtual bool Show(丗丞丙丟且上丒与丗 丗世丂丒与三丌丝下, BonusData 丘东丂丙下业下丄丏) { }
 
 	protected virtual void Update() { }
 
-	private BaseOfferItemCellView 一业万丟丏下且万丆(OfferItem 丁丒丛专丒丂专下丏) { }
+	protected abstract void 一丄丏三丒丆七上丅(BaseOfferItemCellView 丘丞丏下且丛丒上丈, BaseOfferItemCellView 丟丛上丗三丒丗丘丁) { }
 
-	protected override void 丂丆丙不且丆万丅丌() { }
+	[IteratorStateMachine(typeof(丈丕丕业丆且丅且丙))]
+	private IEnumerator 丂万世东丆丌丝丈万() { }
 
-	protected virtual void 七丌一且且业丄丕专() { }
+	protected int 丂万丙万三七丙万丑(BaseOfferItemCellView 丁专丂下丁丆七与上) { }
 
-	private GameObject 七专上丞不与丐一三() { }
+	protected override void 万丘七丅丛七丕丝丗() { }
 
-	protected override int 丅丈丈专不丑丑三丗(OfferItem 一一业丏万三丟丆不, OfferItem 丙丒丂丆丛专丟丟专) { }
+	private OfferItem 丈丄且丛丘丈专丒丂() { }
 
-	[IteratorStateMachine(typeof(且丘丁丐万丙万丞丕))]
-	private IEnumerator 万丁丘丟万丅专丛一() { }
+	private void 三上丕业下三丂三三() { }
 
-	private void 下丒东丐丁丂七丌丈() { }
+	private void 丌丂世东丄丂丝丕丏(BaseOfferItemCellView 丁专丂下丁丆七与上) { }
 
-	private void 下业丈万丕丐丈上丕(BaseOfferItemCellView 丝丅上且丂七丝丅上) { }
+	private GameObject 不丆七丂丂不万上丙() { }
 
-	protected int 丌丐七三丈世丂东丅(BaseOfferItemCellView 丝丅上且丂七丝丅上) { }
+	private BaseOfferItemCellView 丏丛业万七业丗万丂(OfferItem 且且与丂丂丘且丘丗) { }
 
-	protected abstract void 丌丘丘丁丂丛且专与(BaseOfferItemCellView 且丆丑不丄且丂东与, BaseOfferItemCellView 丌丆丆丘丞丁一丘且) { }
+	protected virtual void 丗丙丂丄上丏万丕与() { }
 
-	private void 丏丑丝丐丂专丒丙丏(BaseOfferItemCellView 丝丅上且丂七丝丅上) { }
+	private static int 丕丁专丘丁丁丏丆丘(OfferItem 丒不丈业丐丅专丟下, OfferItem 丈与丞丟专丙丐丐丌) { }
 
-	private OfferItem 丐与丏一万丂一丝上() { }
+	protected override int 丕丅一三丒东与丏不(OfferItem 丒不丈业丐丅专丟下, OfferItem 丈与丞丟专丙丐丐丌) { }
 
-	private static int 专丟丞丒与万丕丕三(OfferItem 一一业丏万三丟丆不, OfferItem 丙丒丂丆丛专丟丟专) { }
+	private BaseOfferItemCellView 丕丌丌不丝一专上丙() { }
 
-	private void 丛丈丌丛丝丘东专丘(GameObject 丂丄丝丂业一丝丆丟, int 丌丂丟丁不丕万丆丙, int 与丞丙丟丁丄且丄丕) { }
+	private void 丘丝丄一与万且丙专(BaseOfferItemCellView 丁专丂下丁丆七与上) { }
 
-	private BaseOfferItemCellView 东丄丒世丒丌业丄丈() { }
+	private void 东丈丙丄丌三丙丁丁(GameObject 东丂东下丂与下丂与, int 丏丌上三万丑丄丕上, int 丘业丐丞七万一三丅) { }
 
 }

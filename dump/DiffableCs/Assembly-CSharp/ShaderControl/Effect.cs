@@ -3,12 +3,12 @@ namespace ShaderControl;
 [ExecuteInEditMode]
 public class Effect : MonoBehaviour
 {
-	private Material 丈丝丁业东一丘丙与; //Field offset: 0x20
-	private String[] 丘丕丂世且丁丞上丒; //Field offset: 0x28
+	private Material 丆丏丘业一且丝丘丕; //Field offset: 0x20
+	private String[] 三三专不丞万东丗丐; //Field offset: 0x28
 
 	public Effect() { }
 
-	private void OnRenderImage(RenderTexture 丕万世丒专丄业不丝, RenderTexture 丁丆丞丒世一丂丐丄) { }
+	private void OnRenderImage(RenderTexture 丛丞七不上丘丒丆上, RenderTexture 不丌万丙世丁丞丁丄) { }
 
 	private void Start() { }
 

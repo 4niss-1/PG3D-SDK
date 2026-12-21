@@ -13,9 +13,9 @@ internal sealed class NearbyFriendScript : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 下丘且与专世世下不(UIRect h) { }
+		internal void 且下业不丂丆丄丅丟(UIRect g) { }
 
-		internal void 丑丐丛丕丞专丅丑世(UIRect g) { }
+		internal void 业业万丁丁丟丌东丁(UIRect h) { }
 
 	}
 
@@ -24,7 +24,7 @@ internal sealed class NearbyFriendScript : MonoBehaviour
 	public UIRect otherFriendHeader; //Field offset: 0x30
 	public UIRect otherFriendGrid; //Field offset: 0x38
 
-	private bool 丈与丟丒不丒丏一丐
+	private bool 丙丏下与丞丗丗丒下
 	{
 		private get { } //Length: 22
 	}
@@ -33,6 +33,6 @@ internal sealed class NearbyFriendScript : MonoBehaviour
 
 	private void Start() { }
 
-	private bool 丈丗上东专业七丝专() { }
+	private bool 丗丕丐东上不丗业丘() { }
 
 }

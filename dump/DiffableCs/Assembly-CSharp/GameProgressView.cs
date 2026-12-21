@@ -23,6 +23,6 @@ internal class GameProgressView : ProgressViewBase
 
 	public GameProgressView() { }
 
-	protected virtual void 三丐丅丘丅七丝丅丟(丘丆业上丟上业三万 上丗丝万七丅丏万且) { }
+	protected virtual void 丑丈丟丕专丞丘专丒(东丟丝一丑丘丄丅丐 业丑丞世丝丟丞丂丕) { }
 
 }

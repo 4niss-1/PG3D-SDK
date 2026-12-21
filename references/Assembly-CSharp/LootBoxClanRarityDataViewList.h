@@ -11,12 +11,12 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "LootBoxClanRarityDataViewList"sv, "internal sealed class LootBoxClanRarityDataViewList : SPViewComponentBase"sv, ""sv, 3, -1},
     {"LootBoxClanRarityDataViewList"sv, "field"sv, "_layout"sv, "private WidgetLayout _layout; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"LootBoxClanRarityDataViewList"sv, "field"sv, "_pool"sv, "private MiniPoolMonoBehaviour _pool; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
-    {"LootBoxClanRarityDataViewList"sv, "field"sv, "万世一丐丒东丞业丏"sv, "private List<丙丛丙丒丗世丝且丗> 万世一丐丒东丞业丏; //Field offset: 0x68"sv, ""sv, 9, 104},
-    {"LootBoxClanRarityDataViewList"sv, "field"sv, "丙丕不丅丆丏上丌丏"sv, "private List<LootBoxClanRarityDataView> 丙丕不丅丆丏上丌丏; //Field offset: 0x70"sv, ""sv, 10, 112},
+    {"LootBoxClanRarityDataViewList"sv, "field"sv, "专丂东丞业丒七丂且"sv, "private List<丛一丛丄丞丗东丞与> 专丂东丞业丒七丂且; //Field offset: 0x68"sv, ""sv, 9, 104},
+    {"LootBoxClanRarityDataViewList"sv, "field"sv, "下丗丌与与上东丞丑"sv, "private List<LootBoxClanRarityDataView> 下丗丌与与上东丞丑; //Field offset: 0x70"sv, ""sv, 10, 112},
     {"LootBoxClanRarityDataViewList"sv, "method"sv, "LootBoxClanRarityDataViewList"sv, "public LootBoxClanRarityDataViewList() { }"sv, ""sv, 12, -1},
-    {"LootBoxClanRarityDataViewList"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 14, -1},
-    {"LootBoxClanRarityDataViewList"sv, "method"sv, "丐且世万丏世丘一丌"sv, "private void 丐且世万丏世丘一丌() { }"sv, ""sv, 16, -1},
-    {"LootBoxClanRarityDataViewList"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
-    {"LootBoxClanRarityDataViewList"sv, "method"sv, "专丞丁东与专不丄丏"sv, "private void 专丞丁东与专不丄丏() { }"sv, ""sv, 20, -1},
+    {"LootBoxClanRarityDataViewList"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
+    {"LootBoxClanRarityDataViewList"sv, "method"sv, "丌不丁丏丂丟不丌下"sv, "private void 丌不丁丏丂丟不丌下() { }"sv, ""sv, 16, -1},
+    {"LootBoxClanRarityDataViewList"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "private void 丐三丆丅上世丆丑丛() { }"sv, ""sv, 18, -1},
+    {"LootBoxClanRarityDataViewList"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
 }};
 }

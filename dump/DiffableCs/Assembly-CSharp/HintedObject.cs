@@ -3,7 +3,7 @@
 [ExecuteInEditMode]
 public class HintedObject : MonoBehaviour
 {
-	internal enum 丐丈专一丁专一丛丑 : int
+	internal enum 专丁丟丆下丄丐专丟 : int
 	{
 		botRight = 0,
 		botCenter = 1,
@@ -24,19 +24,19 @@ public class HintedObject : MonoBehaviour
 	public float timeToShowHint; //Field offset: 0x30
 	public MenuHintObject hintObj; //Field offset: 0x38
 	public Vector3 position; //Field offset: 0x40
-	public 丐丈专一丁专一丛丑 arrowPos; //Field offset: 0x4C
+	public 专丁丟丆下丄丐专丟 arrowPos; //Field offset: 0x4C
 	public bool showOnPress; //Field offset: 0x50
 	public bool preview; //Field offset: 0x51
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x54
-	private bool 且不丘丞七丞丐七丛; //Field offset: 0x58
-	private Transform 丘丗丙丞世且丕丁且; //Field offset: 0x60
-	private bool 丛东丅丑丅且丒丕与; //Field offset: 0x68
+	private float 且丞丅业下下世丛丆; //Field offset: 0x54
+	private bool 丌业且丟丕业丏丕丏; //Field offset: 0x58
+	private Transform 丝上且丘丘且丁东丟; //Field offset: 0x60
+	private bool 丒丝丌丈丞丗专上专; //Field offset: 0x68
 
 	public HintedObject() { }
 
 	public void CloseHint() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
 	public void ShowHint() { }
 

@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ProgressRoadLevelUpView.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "ProgressRoadLevelUpView"sv, "internal sealed class ProgressRoadLevelUpView : PGBehaviour"sv, ""sv, 3, -1},
-    {"ProgressRoadLevelUpView"sv, "field"sv, "丄丟上丘丗下丟丁一"sv, "private static Action 丄丟上丘丗下丟丁一; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"ProgressRoadLevelUpView"sv, "field"sv, "丐丞一丝世上丟世丟"sv, "private static Action 丐丞一丝世上丟世丟; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"ProgressRoadLevelUpView"sv, "field"sv, "newLevelLabel"sv, "private UILabel newLevelLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 8, 80},
     {"ProgressRoadLevelUpView"sv, "field"sv, "rewardsView"sv, "private ProgressRoadPointRewardsView rewardsView; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"ProgressRoadLevelUpView"sv, "field"sv, "showTime"sv, "private float showTime; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
-    {"ProgressRoadLevelUpView"sv, "event"sv, "丄丟上丘丗下丟丁一"sv, "internal static event Action 丄丟上丘丗下丟丁一"sv, ""sv, 14, -1},
-    {"ProgressRoadLevelUpView.丄丟上丘丗下丟丁一"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
-    {"ProgressRoadLevelUpView.丄丟上丘丗下丟丁一"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"ProgressRoadLevelUpView"sv, "event"sv, "丐丞一丝世上丟世丟"sv, "internal static event Action 丐丞一丝世上丟世丟"sv, ""sv, 14, -1},
+    {"ProgressRoadLevelUpView.丐丞一丝世上丟世丟"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 17, -1},
+    {"ProgressRoadLevelUpView.丐丞一丝世上丟世丟"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 19, -1},
     {"ProgressRoadLevelUpView"sv, "method"sv, "ProgressRoadLevelUpView"sv, "public ProgressRoadLevelUpView() { }"sv, ""sv, 22, -1},
     {"ProgressRoadLevelUpView"sv, "method"sv, "Hide"sv, "public void Hide() { }"sv, ""sv, 24, -1},
-    {"ProgressRoadLevelUpView"sv, "method"sv, "Show"sv, "public void Show(丕七世丏万丙丅与丐 丞丈且一与丌且丝业) { }"sv, ""sv, 26, -1},
-    {"ProgressRoadLevelUpView"sv, "method"sv, "丆丅丈一世七东丘丘"sv, "internal static void 丆丅丈一世七东丘丘(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 29, -1},
-    {"ProgressRoadLevelUpView"sv, "method"sv, "丏下丁下丛丛且丂与"sv, "internal static void 丏下丁下丛丛且丂与(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"ProgressRoadLevelUpView"sv, "method"sv, "Show"sv, "public void Show(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }"sv, ""sv, 26, -1},
+    {"ProgressRoadLevelUpView"sv, "method"sv, "下丂丙丏丟丒东世不"sv, "internal static void 下丂丙丏丟丒东世不(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"ProgressRoadLevelUpView"sv, "method"sv, "不丘丅丑东丟丂专丌"sv, "internal static void 不丘丅丑东丟丂专丌(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 32, -1},
 }};
 }

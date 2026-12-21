@@ -4,13 +4,13 @@ namespace Rilisoft;
 public class AreaVisitMonitor : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private List<AreaBase> _activeAreas; //Field offset: 0x20
-	private Vector3 丛一三丂丟丌下一且; //Field offset: 0x28
-	private Transform 丁一丈三一丄丂丟东; //Field offset: 0x38
-	private Transform 一丞且下七三丄丑丒; //Field offset: 0x40
+	private Vector3 丏丁丅下丈丈丏与丟; //Field offset: 0x28
+	private Transform 七丄丄业丘丑丈世丆; //Field offset: 0x38
+	private Transform 世丙一丑丐上上下丑; //Field offset: 0x40
 
-	private Transform 丅世世丐三万世三三
+	private Transform 丆丈丟下丏丗下丟下
 	{
 		private get { } //Length: 124
 	}
@@ -23,13 +23,13 @@ public class AreaVisitMonitor : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
-
-	private Transform 与丕世且丞丄丝七丗() { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
 	[CompilerGenerated]
-	private void 业丅丏丈丒丄不七丞(AreaBase 专丈且七世丐不三丕) { }
+	private void 丑且丌丛丝丄丙丒丕(AreaBase 丒丄丈丌丘七丐丈丙) { }
+
+	private Transform 专丐丈七丅丌且丆丂() { }
 
 }

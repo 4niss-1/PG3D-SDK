@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FreePlayTaskProgressView"sv, "field"sv, "_progressSprite"sv, "private UISprite _progressSprite; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"FreePlayTaskProgressView"sv, "method"sv, "FreePlayTaskProgressView"sv, "public FreePlayTaskProgressView() { }"sv, ""sv, 16, -1},
     {"FreePlayTaskProgressView"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 18, -1},
-    {"FreePlayTaskProgressView"sv, "method"sv, "丁丙丗上丏丝丐不且"sv, "internal void 丁丙丗上丏丝丐不且(string 丈不业与东丟丟且一, int 丒丝业专丅丅丗一丐, int 业丈七专丏丁丈不丏) { }"sv, ""sv, 20, -1},
-    {"FreePlayTaskProgressView"sv, "method"sv, "与世专下丒丟丌丝东"sv, "internal void 与世专下丒丟丌丝东(string 丈不业与东丟丟且一) { }"sv, ""sv, 22, -1},
+    {"FreePlayTaskProgressView"sv, "method"sv, "丗丛万且丐业三丁丁"sv, "internal void 丗丛万且丐业三丁丁(string 丐东三丟丆下丈丝丕) { }"sv, ""sv, 20, -1},
+    {"FreePlayTaskProgressView"sv, "method"sv, "丘丆不丂丐丆丑丘丁"sv, "internal void 丘丆不丂丐丆丑丘丁(string 丐东三丟丆下丈丝丕, int 丙丁三专丝丑三下东, int 七七丄丘丛丁丒东上) { }"sv, ""sv, 22, -1},
 }};
 }

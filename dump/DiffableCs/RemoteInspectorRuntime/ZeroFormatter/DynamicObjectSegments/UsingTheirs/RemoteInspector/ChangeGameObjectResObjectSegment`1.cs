@@ -12,7 +12,7 @@ public class ChangeGameObjectResObjectSegment : ChangeGameObjectRes, IZeroFormat
 	public virtual string error
 	{
 		 get { } //Length: 24
-		 set { } //Length: 82
+		 set { } //Length: 24
 	}
 
 	private static ChangeGameObjectResObjectSegment`1() { }

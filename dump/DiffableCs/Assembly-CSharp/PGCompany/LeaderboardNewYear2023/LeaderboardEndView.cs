@@ -23,7 +23,7 @@ public class LeaderboardEndView : AbstractLeaderboardEndView
 	[SerializeField]
 	private UILabel _labelToInsertTopNumber; //Field offset: 0x70
 	[CanBeNull]
-	private 丗丗丒丕丕丑七丁丙 丒东丆且不丆不丟丞; //Field offset: 0x78
+	private 东与不上丑丕专一丛 世丁丟丞业上丂上丄; //Field offset: 0x78
 	[SerializeField]
 	private List<GameObject> state_place_1; //Field offset: 0x80
 	[SerializeField]
@@ -37,14 +37,14 @@ public class LeaderboardEndView : AbstractLeaderboardEndView
 
 	public void U_ItemClick() { }
 
-	internal virtual void 七专丕丝丅下一丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }
+	private void 丁专丂下七丌丞三丄(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, bool 丝丌丂上世丗丒丞丟) { }
 
-	private void 丌丐东丆专丛丒丟丌(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	private void 丄下专专丗丂丑且丐(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
 
-	private void 丐丌丅一世不丗丈丗(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅, bool 丘一丐丛世丌丟丗世) { }
+	internal virtual void 与东世三与丞丒三东(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }
 
-	private List<上丕丂业丈丐七丆上> 丕丈丞丗七七丛且与(丅丙且丟且东一世专 丒三且丗丂丐专不与) { }
+	private List<七丗丛丁丗与三不万> 丒丄不丄东业丌上丞(上东万丞丐丗与丌三 一丑与业丅丒下不丐) { }
 
-	private void 丛丐七丄万三东丆七(bool 丘一丐丛世丌丟丗世, List<上丕丂业丈丐七丆上> 一丗丒且不丆三专丏) { }
+	private void 丘丛丅丘丅一与丛与(bool 丝丌丂上世丗丒丞丟, List<七丗丛丁丗与三不万> 三东丄丕下丅万丈业) { }
 
 }

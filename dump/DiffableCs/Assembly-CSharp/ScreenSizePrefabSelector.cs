@@ -39,7 +39,7 @@ internal sealed class ScreenSizePrefabSelector : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丅东且丛上丞一丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丐丐且丞丄丛丛七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -58,7 +58,7 @@ internal sealed class ScreenSizePrefabSelector : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上丅东且丛上丞一丐(int <>1__state) { }
+		public 丝丐丐且丞丄丛丛七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -88,13 +88,13 @@ internal sealed class ScreenSizePrefabSelector : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(上丅东且丛上丞一丐))]
-	private IEnumerator 一丑丝与专丌丘丛与() { }
+	private void 丅丈丝丐丘丄世丌业() { }
 
-	private float 丑丞丄丏不七丗丄丗(float 丞丟丙丅下万丒丙七, int 三丗丛七且世丈丝与) { }
+	[IteratorStateMachine(typeof(丝丐丐且丞丄丛丛七))]
+	private IEnumerator 丐丂丅不丅丛丞丕丐() { }
 
-	private void 丒丒丄丆世丂专丂丆() { }
+	private float 丐丕丒世丅不丕丌丄(float 丒丂丐丘丂三丅丐丕, int 一不丞丐丑专业业丛) { }
 
-	private bool 专业丝上丅丐丂丞世(Selection 东万上丆业丁万丘丏, float 丁万丏丒丑且丕丂与) { }
+	private bool 丟丞业专业丒业丌丟(Selection 丑丁丂且东且上丗丗, float 丄下七一三丄丛丘丂) { }
 
 }

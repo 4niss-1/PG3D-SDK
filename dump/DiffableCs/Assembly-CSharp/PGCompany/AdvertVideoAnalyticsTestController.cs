@@ -3,10 +3,10 @@ namespace PGCompany;
 internal sealed class AdvertVideoAnalyticsTestController : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丈丗丗丛丗丗丟丝一; //Field offset: 0x0
-	private static AdvertVideoAnalyticsTestController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	private static Action 与丙丆丝丕丘丈与丂; //Field offset: 0x0
+	private static AdvertVideoAnalyticsTestController 丏世丑丌且丂业丒世; //Field offset: 0x8
 
-	internal static event Action 丈丗丗丛丗丗丟丝一
+	internal static event Action 与丙丆丝丕丘丈与丂
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -14,7 +14,7 @@ internal sealed class AdvertVideoAnalyticsTestController : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal static AdvertVideoAnalyticsTestController 丑一三丏不丞上丅万
+	internal static AdvertVideoAnalyticsTestController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 299
 	}
@@ -23,12 +23,12 @@ internal sealed class AdvertVideoAnalyticsTestController : PGBehaviour
 
 	private void Awake() { }
 
-	internal static AdvertVideoAnalyticsTestController 丌丗丆丌不丑丝世下() { }
+	[CompilerGenerated]
+	internal static void 上丄与丟与丗丞业且(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static AdvertVideoAnalyticsTestController 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	internal static void 丐丗东万丂七且一丁(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal static void 丙且丞丒专东一丈且(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丟丐万专专下丂专下(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

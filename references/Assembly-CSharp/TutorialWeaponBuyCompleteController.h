@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TutorialWeaponBuyCompleteController.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "TutorialWeaponBuyCompleteController"sv, "public class TutorialWeaponBuyCompleteController : BannerWindow"sv, ""sv, 3, -1},
-    {"TutorialWeaponBuyCompleteController"sv, "field"sv, "丅三丏丂且丘丒丁丘"sv, "private static Action 丅三丏丂且丘丒丁丘; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"TutorialWeaponBuyCompleteController"sv, "field"sv, "丟三丛丟丆丒丝丟丅"sv, "private bool 丟三丛丟丆丒丝丟丅; //Field offset: 0x1A0"sv, ""sv, 7, 416},
-    {"TutorialWeaponBuyCompleteController"sv, "event"sv, "丅三丏丂且丘丒丁丘"sv, "internal static event Action 丅三丏丂且丘丒丁丘"sv, ""sv, 9, -1},
-    {"TutorialWeaponBuyCompleteController.丅三丏丂且丘丒丁丘"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"TutorialWeaponBuyCompleteController.丅三丏丂且丘丒丁丘"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"TutorialWeaponBuyCompleteController"sv, "property"sv, "丏丑丕上上丟专七丕"sv, "internal virtual bool 丏丑丕上上丟专七丕"sv, ""sv, 17, -1},
-    {"TutorialWeaponBuyCompleteController.丏丑丕上上丟专七丕"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 19, -1},
+    {"TutorialWeaponBuyCompleteController"sv, "field"sv, "业与丙万丝上东世丌"sv, "private static Action 业与丙万丝上东世丌; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"TutorialWeaponBuyCompleteController"sv, "field"sv, "丌丕业丁丁丈三丟下"sv, "private bool 丌丕业丁丁丈三丟下; //Field offset: 0x1A0"sv, ""sv, 7, 416},
+    {"TutorialWeaponBuyCompleteController"sv, "event"sv, "业与丙万丝上东世丌"sv, "internal static event Action 业与丙万丝上东世丌"sv, ""sv, 9, -1},
+    {"TutorialWeaponBuyCompleteController.业与丙万丝上东世丌"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"TutorialWeaponBuyCompleteController.业与丙万丝上东世丌"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"TutorialWeaponBuyCompleteController"sv, "property"sv, "丗且丙丄丒丆丏丑万"sv, "internal virtual bool 丗且丙丄丒丆丏丑万"sv, ""sv, 17, -1},
+    {"TutorialWeaponBuyCompleteController.丗且丙丄丒丆丏丑万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 3"sv, ""sv, 19, -1},
     {"TutorialWeaponBuyCompleteController"sv, "method"sv, "TutorialWeaponBuyCompleteController"sv, "public TutorialWeaponBuyCompleteController() { }"sv, ""sv, 22, -1},
     {"TutorialWeaponBuyCompleteController"sv, "method"sv, "HideSelf"sv, "public virtual void HideSelf() { }"sv, ""sv, 24, -1},
-    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "一丌丕上丆丕一丘不"sv, "internal static void 一丌丕上丆丕一丘不(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "丏丙三丕七一丁东丌"sv, "internal static void 丏丙三丕七一丁东丌(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "丑丕丗丕丐七丕上丅"sv, "internal virtual bool 丑丕丗丕丐七丕上丅() { }"sv, ""sv, 32, -1},
+    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "丄且丕世丆丄业丂丑"sv, "internal static void 丄且丕世丆丄业丂丑(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "丗丁丟丌丗丝一丁丁"sv, "internal static void 丗丁丟丌丗丝一丁丁(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"TutorialWeaponBuyCompleteController"sv, "method"sv, "业丞丏且丏丄东丏与"sv, "internal virtual bool 业丞丏且丏丄东丏与() { }"sv, ""sv, 32, -1},
 }};
 }

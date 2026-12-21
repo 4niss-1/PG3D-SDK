@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModuleCont
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleContextCluesTest"sv, "internal class ModuleContextCluesTest : ModuleContextCluesBase"sv, ""sv, 3, -1},
     {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "ModuleContextCluesTest"sv, "public ModuleContextCluesTest() { }"sv, ""sv, 6, -1},
-    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "上丗丐丏丘三东东七"sv, "internal virtual void 上丗丐丏丘三东东七() { }"sv, ""sv, 8, -1},
-    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "丗丟丙世专丙上丗丟"sv, "internal virtual void 丗丟丙世专丙上丗丟() { }"sv, ""sv, 10, -1},
-    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "丛丂丏不丄丗丐丗三"sv, "internal virtual string 丛丂丏不丄丗丐丗三() { }"sv, ""sv, 12, -1},
+    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "丗七丏万丟下一丅丅"sv, "internal virtual string 丗七丏万丟下一丅丅() { }"sv, ""sv, 8, -1},
+    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "internal virtual void 丘上上丕三丒专丛丁() { }"sv, ""sv, 10, -1},
+    {"PGCompany.ModuleContextCluesTest"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "internal virtual void 丙丌与三丐不且丈丅() { }"sv, ""sv, 12, -1},
 }};
 }

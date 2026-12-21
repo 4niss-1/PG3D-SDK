@@ -12,44 +12,44 @@ public class CampaignBuildAreaLabel : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丝丑丆上丈丑业丘丂(UILabel x) { }
+		internal void 万丛丄上专丌丕丛丞(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
-	{
-		public string levelName; //Field offset: 0x10
-		public int level; //Field offset: 0x18
-
-		public 丁上丁丆不世丌且丄() { }
-
-		internal void 丑业万丄丐业丟专丗(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万不世丏业不丆丕上
+	private sealed class 丅业丈丞丁丗丗万丅
 	{
 		public int count; //Field offset: 0x10
 		public int needCount; //Field offset: 0x14
 
-		public 万不世丏业不丆丕上() { }
+		public 丅业丈丞丁丗丗万丅() { }
 
-		internal void 丌万上丌丕七一丏丌(UILabel x) { }
+		internal void 一与世专丆东上丄专(UILabel x) { }
 
-		internal void 丛丙下丒丒上丞丛丘(UILabel x) { }
+		internal void 丟七丛上丌丁丏与上(UILabel x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丞丆丗丞丒丂专丟
+	private sealed class 三一丟丗业丐丑丒丐
 	{
 		public string nameKey; //Field offset: 0x10
 
-		public 不丞丆丗丞丒丂专丟() { }
+		public 三一丟丗业丐丑丒丐() { }
 
-		internal void 与丗且丆东丈丏下三(UILabel x) { }
+		internal void 丟专业业丏不三丙七(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝七与与丟丟丝丕丟
+	{
+		public string levelName; //Field offset: 0x10
+		public int level; //Field offset: 0x18
+
+		public 丝七与与丟丟丝丕丟() { }
+
+		internal void 丕丏且丒丄下上丑丘(UILabel x) { }
 
 	}
 
@@ -74,10 +74,10 @@ public class CampaignBuildAreaLabel : PGBehaviour
 
 	public void SetMaxLevel() { }
 
-	public void Setup(上下丘业且丙丛丟丂 世万丞丌东丑丄丂丏, string 一丛上丗丝丆不且世) { }
+	public void Setup(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, string 丈专丕丙上东丐世丁) { }
 
-	public void UpdateLevel(int 丝下丏丕丆丂万丑上) { }
+	public void UpdateLevel(int 丈丐丑丌丕丒丏丂与) { }
 
-	public void UpdateResourcesCount(int 丗丟世下不不丂丄丁, int 丘与下丌丛不世世丗) { }
+	public void UpdateResourcesCount(int 世丟下丝万丆丂且与, int 上万不丞世丕丘丛丞) { }
 
 }

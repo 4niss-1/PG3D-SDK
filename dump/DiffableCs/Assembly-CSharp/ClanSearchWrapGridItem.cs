@@ -3,19 +3,19 @@
 public class ClanSearchWrapGridItem : DynamicWrapGridItem
 {
 	[CompilerGenerated]
-	private sealed class 丌丙丌丌丄业丛丞丕
+	private sealed class 丈丘丆丕丌世丘丝东
 	{
 		public Action backHandler; //Field offset: 0x10
 		public ClanSearchWrapGridItem <>4__this; //Field offset: 0x18
 
-		public 丌丙丌丌丄业丛丞丕() { }
+		public 丈丘丆丕丌世丘丝东() { }
 
-		internal void 丗丛丝丅丗丝丁且世() { }
+		internal void 且三七丘丒丏丘丂丗() { }
 
 	}
 
-	private bool 丈专丈且丁东丏丑丆; //Field offset: 0x30
-	private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x38
+	private bool 丟三丅丐丆丐丝丗丘; //Field offset: 0x30
+	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x38
 	[SerializeField]
 	private UILabel capacityLabelForClanMember; //Field offset: 0x40
 	[SerializeField]
@@ -41,9 +41,15 @@ public class ClanSearchWrapGridItem : DynamicWrapGridItem
 	[SerializeField]
 	private UILabel sloganLabel; //Field offset: 0x98
 	[CompilerGenerated]
-	private 丞丛丁专丙丕七丟一 <与丝丐丆丟三丕丑丝>k__BackingField; //Field offset: 0xA0
+	private 丞上东丌丗丂三丑丐 <丛丞丝万丘不世丘且>k__BackingField; //Field offset: 0xA0
 
-	internal 丞丛丁专丙丕七丟一 万丑丆丆丄丁丏世丕
+	public bool 三且丘丆七东一丞一
+	{
+		 get { } //Length: 5
+		 set { } //Length: 142
+	}
+
+	internal 丞上东丌丗丂三丑丐 丘七业丆丕丒丑丟丞
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -51,17 +57,11 @@ public class ClanSearchWrapGridItem : DynamicWrapGridItem
 		private set { } //Length: 19
 	}
 
-	public bool 丗三丛丄与丁丆丗丆
-	{
-		 get { } //Length: 5
-		 set { } //Length: 142
-	}
-
 	public ClanSearchWrapGridItem() { }
 
 	public bool get_isEnabled() { }
 
-	public void set_isEnabled(bool 丞丟丙丅下万丒丙七) { }
+	public void set_isEnabled(bool 丒丂丐丘丂三丅丐丕) { }
 
 	public void U_JoinClick() { }
 
@@ -69,12 +69,12 @@ public class ClanSearchWrapGridItem : DynamicWrapGridItem
 
 	public void U_SendRequestClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
 	[CompilerGenerated]
-	internal 丞丛丁专丙丕七丟一 业丟东上丘世丞万丕() { }
+	internal 丞上东丌丗丂三丑丐 下丌丛丄丕丄丕丕丝() { }
 
 	[CompilerGenerated]
-	private void 丟丝丒丞丆万丘下丏(丞丛丁专丙丕七丟一 丞丟丙丅下万丒丙七) { }
+	private void 丌丅丅世东与且丟丞(丞上东丌丗丂三丑丐 丒丂丐丘丂三丅丐丕) { }
 
 }

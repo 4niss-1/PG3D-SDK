@@ -21,9 +21,9 @@ public class PetCardController : MonoBehaviour
 	[SerializeField]
 	private UIBasicSprite sprite; //Field offset: 0x60
 	[CompilerGenerated]
-	private int <丟丑丛丌丝不丏下且>k__BackingField; //Field offset: 0x68
+	private int <丟丗丘一丘丒且与业>k__BackingField; //Field offset: 0x68
 
-	public private int 丈丝万丞丙丅丟丁丟
+	public private int 丄万三上丞一丂与上
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -36,11 +36,11 @@ public class PetCardController : MonoBehaviour
 	[CompilerGenerated]
 	public int get_SettedCount() { }
 
-	public void SetupPetCard(string 丒专一丗万丈丗不东, int 丗丟世下不不丂丄丁) { }
+	public void SetupPetCard(string 丘业丒下丁专丑三且, int 世丟下丝万丆丂且与) { }
 
 	public void U_ShowInfo() { }
 
 	[CompilerGenerated]
-	private void 专丘丘专丏丟与丙丗(int 丞丟丙丅下万丒丙七) { }
+	private void 丆七丙且专且丛丑七(int 丒丂丐丘丂三丅丐丕) { }
 
 }

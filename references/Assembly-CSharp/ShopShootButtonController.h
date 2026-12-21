@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ShopShootButtonController.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "ShopShootButtonController"sv, "public class ShopShootButtonController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ShopShootButtonController"sv, "field"sv, "<上万丗丗业业丘丙下>k__BackingField"sv, "private bool <上万丗丗业业丘丙下>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"ShopShootButtonController"sv, "property"sv, "丁丟丗丏丑丙七丑不"sv, "public private bool 丁丟丗丏丑丙七丑不"sv, ""sv, 8, -1},
-    {"ShopShootButtonController.丁丟丗丏丑丙七丑不"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"ShopShootButtonController.丁丟丗丏丑丙七丑不"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"ShopShootButtonController"sv, "field"sv, "<丙与不丐丆三下丌世>k__BackingField"sv, "private bool <丙与不丐丆三下丌世>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"ShopShootButtonController"sv, "property"sv, "丘丟七丘一一丏丝业"sv, "public private bool 丘丟七丘一一丏丝业"sv, ""sv, 8, -1},
+    {"ShopShootButtonController.丘丟七丘一一丏丝业"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"ShopShootButtonController.丘丟七丘一一丏丝业"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
     {"ShopShootButtonController"sv, "method"sv, "ShopShootButtonController"sv, "public ShopShootButtonController() { }"sv, ""sv, 16, -1},
     {"ShopShootButtonController"sv, "method"sv, "get_isPressed"sv, "public bool get_isPressed() { }"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"ShopShootButtonController"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }"sv, ""sv, 21, -1},
+    {"ShopShootButtonController"sv, "method"sv, "OnApplicationPause"sv, "private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }"sv, ""sv, 21, -1},
     {"ShopShootButtonController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 23, -1},
-    {"ShopShootButtonController"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 25, -1},
-    {"ShopShootButtonController"sv, "method"sv, "丝不丅丈丗专不丗丆"sv, "private void 丝不丅丈丗专不丗丆(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"ShopShootButtonController"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 东丕与丒丅不丟丈上) { }"sv, ""sv, 25, -1},
+    {"ShopShootButtonController"sv, "method"sv, "万且丝业丛丌业丞丁"sv, "private void 万且丝业丛丌业丞丁(bool 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

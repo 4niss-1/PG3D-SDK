@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NewWeaponSystem/Components/BlindWeaponComponent.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.NewWeaponSystem.Components"sv, "class"sv, "BlindWeaponComponent"sv, "public sealed class BlindWeaponComponent : WeaponComponent"sv, "[DisallowMultipleComponent]"sv, 4, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "field"sv, "blindEffect"sv, "private 丙不丄丗丐丗东与三 blindEffect; //Field offset: 0x58"sv, "[Header(\"Blind Effect\")] [SerializeField] [Tooltip(\"Which Player_move_c.PlayerEffect to send to the victim (e.g. blindBrownSand).\")]"sv, 9, 88},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "field"sv, "blindEffect"sv, "private 丐丆丙万专丞丕丄世 blindEffect; //Field offset: 0x58"sv, "[Header(\"Blind Effect\")] [SerializeField] [Tooltip(\"Which Player_move_c.PlayerEffect to send to the victim (e.g. blindBrownSand).\")]"sv, 9, 88},
     {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "field"sv, "isBlindEffectTime"sv, "private float isBlindEffectTime; //Field offset: 0x5C"sv, "[SerializeField] [Tooltip(\"How long the blind effect lasts on the victim, in seconds.\")]"sv, 12, 92},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "property"sv, "丘丏丈丂丈上三七且"sv, "internal 丙不丄丗丐丗东与三 丘丏丈丂丈上三七且"sv, ""sv, 14, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent.丘丏丈丂丈上三七且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 16, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "property"sv, "丞丆丅丂下丂丈与业"sv, "public float 丞丆丅丂下丂丈与业"sv, ""sv, 19, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent.丞丆丅丂下丂丈与业"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "property"sv, "业丛丈专丌丘万丗丘"sv, "internal 丐丆丙万专丞丕丄世 业丛丈专丌丘万丗丘"sv, ""sv, 14, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent.业丛丈专丌丘万丗丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 16, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "property"sv, "丟世丗丕丐业丌万丟"sv, "public float 丟世丗丕丐业丌万丟"sv, ""sv, 19, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent.丟世丗丕丐业丌万丟"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 21, -1},
     {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "BlindWeaponComponent"sv, "public BlindWeaponComponent() { }"sv, ""sv, 24, -1},
     {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "get_IsBlindEffectTime"sv, "public float get_IsBlindEffectTime() { }"sv, ""sv, 26, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "丕丟丌丁丌上丐丗丆"sv, "internal void 丕丟丌丁丌上丐丗丆(GameObject 上世业且丁丝且丆丘, string 一丐丅世丑丑丙丞且, float 丈丅三丗丘丅上东与, PixelView 万与万丐丅一下丌丌) { }"sv, ""sv, 28, -1},
-    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "东且业世丛万丞三丟"sv, "internal 丙不丄丗丐丗东与三 东且业世丛万丞三丟() { }"sv, ""sv, 30, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "丏丙丟丒与且丗世三"sv, "internal 丐丆丙万专丞丕丄世 丏丙丟丒与且丗世三() { }"sv, ""sv, 28, -1},
+    {"PGCompany.NewWeaponSystem.Components.BlindWeaponComponent"sv, "method"sv, "丛丈上丁丗丗丑万上"sv, "internal void 丛丈上丁丗丗丑万上(GameObject 丗丛与丝丂丟业上丗, string 丕丘专丝万丟丂丐丟, float 丘丈与丝丟丛与三丝, PixelView 丗丂与丅下丙丂丕丕) { }"sv, ""sv, 30, -1},
 }};
 }

@@ -9,6 +9,6 @@ internal class BasePointSpawnExtractionMobSettings : MonoBehaviour
 
 	public BasePointSpawnExtractionMobSettings() { }
 
-	internal override String[] 丅与丅丁丐一丟丆业() { }
+	internal override String[] 一丏丞丂三世下世三() { }
 
 }

@@ -9,7 +9,7 @@ public class Task : Task
 
 	public static TaskFactory<TResult> Factory
 	{
-		 get { } //Length: 388
+		 get { } //Length: 336
 	}
 
 	[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]

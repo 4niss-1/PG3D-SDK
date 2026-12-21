@@ -13,31 +13,31 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 
 		public <>c() { }
 
-		internal int 一万丗与上丑专万与(ClanWarV2AttackInfoView x) { }
+		internal int 丏东丘丟且丕且丛丝(ClanWarV2AttackInfoView x) { }
 
-		internal bool 七丘一与不上丑不丒(ClanWarV2AttackInfoView x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丈万丒丅与一不专业
-	{
-		public 不丆丙上丝丄丐下世 fortRaidInfo; //Field offset: 0x10
-
-		public 丈万丒丅与一不专业() { }
-
-		internal bool 与丌一丁东丒东丘万(ClanWarV2AttackInfoView x) { }
+		internal bool 丐丗万丏七一丄上丐(ClanWarV2AttackInfoView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丙七业上不丕三万
+	private sealed class 世丛丞丐丐丝丁业丅
 	{
 		public string lastClanId; //Field offset: 0x10
 
-		public 丟丙七业上不丕三万() { }
+		public 世丛丞丐丐丝丁业丅() { }
 
-		internal bool 不丆业七丒七东丏三(ClanWarV2AttackInfoView x) { }
+		internal bool 七不丝丒与世丆丘丘(ClanWarV2AttackInfoView x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丞丏丟丘一丙三丐
+	{
+		public 丌丈东丅三业丐丘丆 fortRaidInfo; //Field offset: 0x10
+
+		public 丟丞丏丟丘一丙三丐() { }
+
+		internal bool 专下东丂丁世丌世丕(ClanWarV2AttackInfoView x) { }
 
 	}
 
@@ -77,16 +77,16 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 	private SimpleTweenePlayer collectRewardAnimaValor; //Field offset: 0xE8
 	[SerializeField]
 	private SimpleTweenePlayer collectRewardAnimaSilver; //Field offset: 0xF0
-	private 丞丆丕与下下丝丝东 丏万丒七丑专东丒丙; //Field offset: 0xF8
-	private List<ClanWarV2AttackInfoView> 世丌丑丐丄丁万上丒; //Field offset: 0x100
-	private 不专丛丑上不丞上东 丞丒丈丌专上丈丑丗; //Field offset: 0x108
+	private 下且丛七东三丅丆不 与丛丄丗上丕丞下不; //Field offset: 0xF8
+	private List<ClanWarV2AttackInfoView> 且三东丈下丘丙丘丑; //Field offset: 0x100
+	private 丟丅下世丗丏丛丅与 丌丂丕丄丟丆丅世下; //Field offset: 0x108
 
-	internal 丞丆丕与下下丝丝东 丄丏丌东一丝万七丟
+	internal 下且丛七东三丅丆不 丅丐一三丞上不丟丑
 	{
 		internal get { } //Length: 8
 	}
 
-	private ClanWarV2AttackInfoView 不丟专丄且丈七丝丂
+	private ClanWarV2AttackInfoView 丙专丁下一三丄业世
 	{
 		private get { } //Length: 213
 	}
@@ -101,7 +101,7 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 
 	private void OnSelect() { }
 
-	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
+	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
 
 	public void U_AttackAct() { }
 
@@ -111,33 +111,33 @@ internal sealed class ClanWarV2AtakListView : SelectableButtonController
 
 	public void U_VizitOld() { }
 
-	private ClanWarV2AttackInfoView 丄万丐丘丙丑丝丑与() { }
+	private void 丂丙丏一丟东丆三上() { }
 
-	private void 丅三丐丝三丑世丆丟() { }
+	private void 丂丞丈一东一丒七专() { }
 
-	private void 丆丁业业丗丏丌丏丑() { }
+	private void 万丟且丗不不丒与专(ClanWarV2AttackInfoView 丐丆丘丙下三丐丁七) { }
 
-	private void 万七丆丟丟专丂东丈(不丆丙上丝丄丐下世 一东与与不丞丞丁丟) { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal 丞丆丕与下下丝丝东 上丂与丂下丁丐万且() { }
+	internal 下且丛七东三丅丆不 不不七与专丆万丕丂() { }
 
 	[CompilerGenerated]
-	private bool 上上且丏丝丂丑下丘(ClanWarV2AttackInfoView 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丏丘与丐丂丆七丛丛(ClanWarV2AttackInfoView 且三业与丅一丐丒丝) { }
 
-	private void 与丄丒丞丟丏丄丅东() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丏与丆丐七丏下丙丁(ClanWarV2AttackInfoView 丒不丐丕丄上丙丁七) { }
+	private void 丐丑丏丘丄业万丘下() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丒丅一丐丑东丛且专(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 专与丆丄下一丅丆丏() { }
+	private ClanWarV2AttackInfoView 专丅与丑丗与万丈三() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 世且丒世丞丌丟丁丂() { }
 
-	internal void 世丅专与且万丌丗七(不丆丙上丝丄丐下世 一东与与不丞丞丁丟) { }
+	internal void 丘丅业丅不丑丟丗丟(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
 
-	internal void 丘七下丒丕七上丆丝(不丆丙上丝丄丐下世 一东与与不丞丞丁丟) { }
+	internal void 业万丂丈一上丛丄丄(丌丈东丅三业丐丘丆 上且下万丑丞丒不三) { }
 
 }

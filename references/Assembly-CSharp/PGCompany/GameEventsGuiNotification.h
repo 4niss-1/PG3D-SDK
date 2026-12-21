@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameEventsGuiNotification.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "GameEventsGuiNotification"sv, "internal class GameEventsGuiNotification : GuiNotification"sv, ""sv, 3, -1},
-    {"PGCompany.GameEventsGuiNotification"sv, "field"sv, "_gameEventType"sv, "private 丄丄与丌丅万丛一丝 _gameEventType; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
+    {"PGCompany.GameEventsGuiNotification"sv, "field"sv, "_gameEventType"sv, "private 与丒丘丏丛七丆七丅 _gameEventType; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PGCompany.GameEventsGuiNotification"sv, "method"sv, "GameEventsGuiNotification"sv, "public GameEventsGuiNotification() { }"sv, ""sv, 8, -1},
-    {"PGCompany.GameEventsGuiNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 10, -1},
+    {"PGCompany.GameEventsGuiNotification"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 10, -1},
 }};
 }

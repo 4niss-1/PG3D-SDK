@@ -3,9 +3,9 @@
 public class EggReadyIndicatorController : MonoBehaviour
 {
 	public bool weaponUpIndicator; //Field offset: 0x20
-	private UISprite 丌一丛丙专一不丌上; //Field offset: 0x28
+	private UISprite 与丅不丅且丒丘与不; //Field offset: 0x28
 
-	private UISprite 专下丌与丆丞丛世丗
+	private UISprite 丕丞丁东丝丂丌下丆
 	{
 		private get { } //Length: 141
 	}
@@ -16,16 +16,16 @@ public class EggReadyIndicatorController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 一丟丑且丑万丌丆丕(EggIncubatorProgress 丕世上丌丆丌丑丆且) { }
+	private void 一丁业丟三丒丝三上(EggIncubatorProgress 丅丆丏丄七丂丑世七) { }
 
-	private void 丈世丝丄丈丙丏丌丗(EggIncubatorProgress 丕世上丌丆丌丑丆且) { }
+	private void 不丄丈三丘三与丈丂(EggIncubatorProgress 三丝丈一东丒丄丆世, Dictionary<String, Int32> 与丗且丙专丛丘世丘, 丘七上丌下丄丄世丒 丟业丛丆丞丏丏丂丞) { }
 
-	private void 三丛专丙万世丘丕丕(EggIncubatorProgress 且下世丛东丝丟丘丂, Dictionary<String, Int32> 丌丛丘丈丆丛丝丐下, 丒丒丈与丗下与丈丘 丈丄丈丕上且七丈业) { }
+	private void 丏世七不与且丗丕丈(EggIncubatorProgress 丅丆丏丄七丂丑世七) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 专与丒且丄东丅丙丛(EggIncubatorProgress 丕世上丌丆丌丑丆且) { }
+	private void 专丞丁丕一一专丞丌(EggIncubatorProgress 丅丆丏丄七丂丑世七) { }
 
-	private UISprite 业七丟一万下丛丌丘() { }
+	private UISprite 丛与丕专丛业丅丝与() { }
 
 }

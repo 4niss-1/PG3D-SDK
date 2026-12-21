@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ScopeViewGameEventGuiItem.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "ScopeViewGameEventGuiItem"sv, "public class ScopeViewGameEventGuiItem : MonoBehaviour"sv, "[RequireComponent(typeof(UIWidget))]"sv, 4, -1},
-    {"ScopeViewGameEventGuiItem"sv, "field"sv, "且三丐东丝丛丁专丆"sv, "private Transform 且三丐东丝丛丁专丆; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"ScopeViewGameEventGuiItem"sv, "field"sv, "丛且丞七丈丑七东业"sv, "private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"ScopeViewGameEventGuiItem"sv, "field"sv, "七七专世东七丕三下"sv, "private Transform 七七专世东七丕三下; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"ScopeViewGameEventGuiItem"sv, "field"sv, "丆世丂丐一上丌丛丐"sv, "private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"ScopeViewGameEventGuiItem"sv, "field"sv, "coloredSprites"sv, "private UIWidget[] coloredSprites; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
-    {"ScopeViewGameEventGuiItem"sv, "field"sv, "eventType"sv, "public 一丞与丁丐丝丙专七 eventType; //Field offset: 0x38"sv, "[HideInInspector]"sv, 11, 56},
+    {"ScopeViewGameEventGuiItem"sv, "field"sv, "eventType"sv, "public 丅丂上丞丄专丄与世 eventType; //Field offset: 0x38"sv, "[HideInInspector]"sv, 11, 56},
     {"ScopeViewGameEventGuiItem"sv, "field"sv, "freezeRotationObjects"sv, "private GameObject[] freezeRotationObjects; //Field offset: 0x40"sv, "[SerializeField]"sv, 13, 64},
-    {"ScopeViewGameEventGuiItem"sv, "property"sv, "一丟业丝七丕与三东"sv, "private UIWidget 一丟业丝七丕与三东"sv, ""sv, 15, -1},
-    {"ScopeViewGameEventGuiItem.一丟业丝七丕与三东"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 17, -1},
+    {"ScopeViewGameEventGuiItem"sv, "property"sv, "业丑三丂丕丄与下世"sv, "private UIWidget 业丑三丂丕丄与下世"sv, ""sv, 15, -1},
+    {"ScopeViewGameEventGuiItem.业丑三丂丕丄与下世"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 17, -1},
     {"ScopeViewGameEventGuiItem"sv, "method"sv, "ScopeViewGameEventGuiItem"sv, "public ScopeViewGameEventGuiItem() { }"sv, ""sv, 20, -1},
-    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetAlpha"sv, "public void SetAlpha(float 丗丑丝丛不丄业丁万) { }"sv, ""sv, 22, -1},
-    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetColor"sv, "public void SetColor(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 24, -1},
-    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetRotation"sv, "public void SetRotation(float 丏东丞丗丈七丁丐万) { }"sv, ""sv, 26, -1},
-    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetTarget"sv, "public void SetTarget(Transform 上世业且丁丝且丆丘) { }"sv, ""sv, 28, -1},
-    {"ScopeViewGameEventGuiItem"sv, "method"sv, "丟不丛不下三上丄一"sv, "private UIWidget 丟不丛不下三上丄一() { }"sv, ""sv, 30, -1},
+    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetAlpha"sv, "public void SetAlpha(float 丌丌丏丁一下丕丑业) { }"sv, ""sv, 22, -1},
+    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetColor"sv, "public void SetColor(Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 24, -1},
+    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetRotation"sv, "public void SetRotation(float 七丁七丆一丗丛丅丛) { }"sv, ""sv, 26, -1},
+    {"ScopeViewGameEventGuiItem"sv, "method"sv, "SetTarget"sv, "public void SetTarget(Transform 丗丛与丝丂丟业上丗) { }"sv, ""sv, 28, -1},
+    {"ScopeViewGameEventGuiItem"sv, "method"sv, "不下不丄且丐丙丒丑"sv, "private UIWidget 不下不丄且丐丙丒丑() { }"sv, ""sv, 30, -1},
 }};
 }

@@ -8,13 +8,13 @@ namespace pg3d::sdk_reference::file_1114d45aa18f8d04bf24 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/ScrollOfferPackDrawer.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
-    {"Rilisoft"sv, "class"sv, "ScrollOfferPackDrawer"sv, "internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 丂丑且丅业丁不丅丁"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "class"sv, "ScrollOfferPackDrawer"sv, "internal class ScrollOfferPackDrawer : BaseScrollOfferPackDrawer, 且丘丌丙万且与丘丘"sv, ""sv, 3, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "field"sv, "_itemExtendedView"sv, "private ScrollOfferPackItemExtendedView _itemExtendedView; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "property"sv, "丂不丅与丒三丐业丒"sv, "public virtual int 丂不丅与丒三丐业丒"sv, ""sv, 8, -1},
-    {"Rilisoft.ScrollOfferPackDrawer.丂不丅与丒三丐业丒"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "property"sv, "下丐丙丒丂丑丄丟丗"sv, "public virtual int 下丐丙丒丂丑丄丟丗"sv, ""sv, 8, -1},
+    {"Rilisoft.ScrollOfferPackDrawer.下丐丙丒丂丑丄丟丗"sv, "accessor"sv, "get"sv, "get { } //Length: 6"sv, ""sv, 10, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "ScrollOfferPackDrawer"sv, "public ScrollOfferPackDrawer() { }"sv, ""sv, 13, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 15, -1},
     {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "get_Id"sv, "public virtual int get_Id() { }"sv, ""sv, 17, -1},
-    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "丌丘丘丁丂丛且专与"sv, "protected virtual void 丌丘丘丁丂丛且专与(BaseOfferItemCellView 且丆丑不丄且丂东与, BaseOfferItemCellView 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 19, -1},
+    {"Rilisoft.ScrollOfferPackDrawer"sv, "method"sv, "一丄丏三丒丆七上丅"sv, "protected virtual void 一丄丏三丒丆七上丅(BaseOfferItemCellView 丘丞丏下且丛丒上丈, BaseOfferItemCellView 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 19, -1},
 }};
 }

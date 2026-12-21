@@ -17,38 +17,38 @@ public class UISpriteAnimation : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	protected bool mSnap; //Field offset: 0x31
-	protected UISprite 三丟丛丙丄专不三世; //Field offset: 0x38
-	protected float 丑下与三丂业不下丙; //Field offset: 0x40
-	protected int 丘丙东丏且业丟丘丛; //Field offset: 0x44
-	protected bool 业丈丅丛丄丂下丕丆; //Field offset: 0x48
-	protected List<String> 丈与丕下丅丛上丑上; //Field offset: 0x50
+	protected UISprite 丗丗丄丈丝丄与专且; //Field offset: 0x38
+	protected float 丝丏丌一七七丆丗与; //Field offset: 0x40
+	protected int 业丌丟丝丑丞业下丝; //Field offset: 0x44
+	protected bool 上丗丏专丌业丟专丞; //Field offset: 0x48
+	protected List<String> 丙业东丁且东不丅不; //Field offset: 0x50
 
-	public int 丂丐丌专丟丌上上专
-	{
-		 get { } //Length: 60
-	}
-
-	public bool 丌不丄万丈丙专丆丟
-	{
-		 get { } //Length: 5
-		 set { } //Length: 4
-	}
-
-	public string 丑世丐丅且下丘丄业
+	public string 丄丝万丝丐丈丑丂丅
 	{
 		 get { } //Length: 5
 		 set { } //Length: 69
 	}
 
-	public int 专丏丏专下丈丈世世
+	public bool 丏丈丌丘丛丏丘专且
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 丑丒丂万三世丕丒丘
+	{
+		 get { } //Length: 5
+		 set { } //Length: 4
+	}
+
+	public int 丟且万东一不上东丙
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
 	}
 
-	public bool 丕下丈上丁下丁七丟
+	public int 丟丟不丂东且上专业
 	{
-		 get { } //Length: 5
+		 get { } //Length: 60
 	}
 
 	public UISpriteAnimation() { }
@@ -71,11 +71,11 @@ public class UISpriteAnimation : MonoBehaviour
 
 	public void ResetToBeginning() { }
 
-	public void set_framesPerSecond(int 丞丟丙丅下万丒丙七) { }
+	public void set_framesPerSecond(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_loop(bool 丞丟丙丅下万丒丙七) { }
+	public void set_loop(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_namePrefix(string 丞丟丙丅下万丒丙七) { }
+	public void set_namePrefix(string 丒丂丐丘丂三丅丐丕) { }
 
 	protected override void Start() { }
 

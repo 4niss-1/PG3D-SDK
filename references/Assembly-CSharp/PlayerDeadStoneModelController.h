@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/PlayerDeadStoneModel
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PlayerDeadStoneModelController"sv, "internal class PlayerDeadStoneModelController : PlayerDeadRigidbodyModelController"sv, ""sv, 3, -1},
     {"PlayerDeadStoneModelController"sv, "field"sv, "timeBetweenImpulseForStone"sv, "private float timeBetweenImpulseForStone; //Field offset: 0xB0"sv, "[SerializeField] [Tooltip(\"Время между импульсами\")]"sv, 7, 176},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "丄丙丌丞专丛丐不下"sv, "private bool 丄丙丌丞专丛丐不下; //Field offset: 0xB4"sv, ""sv, 8, 180},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "丈东丞且丄丟不丑业"sv, "private float 丈东丞且丄丟不丑业; //Field offset: 0xB8"sv, ""sv, 9, 184},
-    {"PlayerDeadStoneModelController"sv, "field"sv, "丁丌业丝丒丅丈丆丝"sv, "private int 丁丌业丝丒丅丈丆丝; //Field offset: 0xBC"sv, ""sv, 10, 188},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "丌丅世丐丈世丑丗丘"sv, "private bool 丌丅世丐丈世丑丗丘; //Field offset: 0xB4"sv, ""sv, 8, 180},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "丙丘丄下一下丞丐丂"sv, "private float 丙丘丄下一下丞丐丂; //Field offset: 0xB8"sv, ""sv, 9, 184},
+    {"PlayerDeadStoneModelController"sv, "field"sv, "且丂丌业丙丄丅业一"sv, "private int 且丂丌业丙丄丅业一; //Field offset: 0xBC"sv, ""sv, 10, 188},
     {"PlayerDeadStoneModelController"sv, "method"sv, "PlayerDeadStoneModelController"sv, "public PlayerDeadStoneModelController() { }"sv, ""sv, 12, -1},
     {"PlayerDeadStoneModelController"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 14, -1},
-    {"PlayerDeadStoneModelController"sv, "method"sv, "上丙东丕与丞下丒丏"sv, "protected virtual void 上丙东丕与丞下丒丏() { }"sv, ""sv, 16, -1},
-    {"PlayerDeadStoneModelController"sv, "method"sv, "专丞丐丌丄丟丒丟七"sv, "private void 专丞丐丌丄丟丒丟七() { }"sv, ""sv, 18, -1},
+    {"PlayerDeadStoneModelController"sv, "method"sv, "丁丟丂丐丘业丛丁丆"sv, "private void 丁丟丂丐丘业丛丁丆() { }"sv, ""sv, 16, -1},
+    {"PlayerDeadStoneModelController"sv, "method"sv, "且与丞丒丄东丒丘业"sv, "protected virtual void 且与丞丒丄东丒丘业() { }"sv, ""sv, 18, -1},
 }};
 }

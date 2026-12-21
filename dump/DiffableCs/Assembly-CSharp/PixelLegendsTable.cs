@@ -16,18 +16,18 @@ internal sealed class PixelLegendsTable : MonoBehaviour
 	internal UILabel teamOneLabel; //Field offset: 0x48
 	[SerializeField]
 	internal UILabel teamTwoLabel; //Field offset: 0x50
-	private Vector3 丈三一丅丆丂丕万丗; //Field offset: 0x58
-	private Vector3 一且专丌与丄丙丈且; //Field offset: 0x64
+	private Vector3 丁东丕丗丅丘丛丗上; //Field offset: 0x58
+	private Vector3 上世丑丐丟丗不三丕; //Field offset: 0x64
 
-	internal ActionInTableButton[] 三丏七丛丞丙世丙丌
+	internal ActionInTableButton[] 丟丁丌不丐丕丘丆专
 	{
 		internal get { } //Length: 5
 	}
 
 	public PixelLegendsTable() { }
 
-	internal void 丄一丐一万丐业且丁(bool 一丕丝且丌业丕不业, int 不丑世丅丝丐丏丘丂 = 0) { }
+	internal void 丄丒丙专丕丕世下丑(bool 丟丁丈世丒丌上世丄, int 丞与专上七丒丝丆上 = 0) { }
 
-	internal ActionInTableButton[] 丞丁丟丙上且七七丕() { }
+	internal ActionInTableButton[] 下丛一且万丕丌下丐() { }
 
 }

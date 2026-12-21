@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SetRectResolution.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "SetRectResolution"sv, "public class SetRectResolution : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SetRectResolution"sv, "field"sv, "一丟业丝七丕与三东"sv, "private UIWidget 一丟业丝七丕与三东; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"SetRectResolution"sv, "field"sv, "丗丅不丝万丝丂丁上"sv, "private int 丗丅不丝万丝丂丁上; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"SetRectResolution"sv, "field"sv, "丟且丗与丙丛七丗万"sv, "private int 丟且丗与丙丛七丗万; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"SetRectResolution"sv, "field"sv, "update"sv, "public 丌不丁丘且丅丕丁且 update; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"SetRectResolution"sv, "field"sv, "业丑三丂丕丄与下世"sv, "private UIWidget 业丑三丂丕丄与下世; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SetRectResolution"sv, "field"sv, "业丙丕丒丈东万丙丘"sv, "private int 业丙丕丒丈东万丙丘; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"SetRectResolution"sv, "field"sv, "丗丕丒丏业丐三丗丟"sv, "private int 丗丕丒丏业丐三丗丟; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"SetRectResolution"sv, "field"sv, "update"sv, "public 且丙下一丘丈丂业三 update; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"SetRectResolution"sv, "method"sv, "SetRectResolution"sv, "public SetRectResolution() { }"sv, ""sv, 10, -1},
     {"SetRectResolution"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"SetRectResolution"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
     {"SetRectResolution"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"SetRectResolution"sv, "method"sv, "万丞世丐且丅丕丌丈"sv, "private void 万丞世丐且丅丕丌丈() { }"sv, ""sv, 18, -1},
+    {"SetRectResolution"sv, "method"sv, "下丌丑万且万丐不丞"sv, "private void 下丌丑万且万丐不丞() { }"sv, ""sv, 18, -1},
 }};
 }

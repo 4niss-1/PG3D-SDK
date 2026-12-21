@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"TaskUIImposterModeFillCanister"sv, "field"sv, "audioSource"sv, "public AudioSource audioSource; //Field offset: 0xA0"sv, ""sv, 10, 160},
     {"TaskUIImposterModeFillCanister"sv, "method"sv, "TaskUIImposterModeFillCanister"sv, "public TaskUIImposterModeFillCanister() { }"sv, ""sv, 12, -1},
     {"TaskUIImposterModeFillCanister"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterModeFillCanister"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterModeFillCanister"sv, "method"sv, "专丘专下下下业世丁"sv, "protected virtual void 专丘专下下下业世丁(bool 丁丟丗丏丑丙七丑不) { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterModeFillCanister"sv, "method"sv, "下丛丂七丟丌丑丗七"sv, "protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterModeFillCanister"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 18, -1},
 }};
 }

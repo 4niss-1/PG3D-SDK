@@ -12,25 +12,25 @@ public class AreaPlayerStepsSounds : AreaBase
 
 		public <>c() { }
 
-		internal bool 丘丙世丆丕三丄下丅(GameObject a) { }
+		internal bool 三下丐不专与丝三丂(GameObject a) { }
 
 	}
 
-	private static readonly Dictionary<Int32, SkinName> 丑下业丝丁丝业丟丆; //Field offset: 0x0
+	private static readonly Dictionary<Int32, SkinName> 丒丂丆丙专一丏东丌; //Field offset: 0x0
 	[SerializeField]
 	private PlayerStepsSoundsData _sounds; //Field offset: 0x60
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private PlayerStepsSoundsData _soundsOriginal; //Field offset: 0x68
 
 	private static AreaPlayerStepsSounds() { }
 
 	public AreaPlayerStepsSounds() { }
 
-	public virtual void CheckIn(GameObject 丌丆丆丘丞丁一丘且) { }
+	public virtual void CheckIn(GameObject 丟丛上丗三丒丗丘丁) { }
 
-	public virtual void CheckOut(GameObject 且丆丑不丄且丂东与) { }
+	public virtual void CheckOut(GameObject 丘丞丏下且丛丒上丈) { }
 
-	private SkinName 丁丒专丒丌丝丞丁丅(GameObject 丂丄丝丂业一丝丆丟) { }
+	private SkinName 丌与下与丅丗三丆丄(GameObject 东丂东下丂与下丂与) { }
 
 }

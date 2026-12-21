@@ -12,7 +12,7 @@ internal sealed class TapOnTankPointGesture : TapGesture
 
 		public <>c__2`1() { }
 
-		internal float 丘上丆丟丒丏丝东丆(RaycastHit h) { }
+		internal float 丌且一丑丈三丞万丅(RaycastHit h) { }
 
 	}
 
@@ -21,8 +21,8 @@ internal sealed class TapOnTankPointGesture : TapGesture
 
 	private void Update() { }
 
-	private T 丏丄丒与丟丐丆且丙() { }
+	protected virtual void 丕与丐丆丗丂且世丈(Touch 东万丗上下丂丏与专) { }
 
-	protected virtual void 丒丄丟丌业七丄业丏(Touch 不丂万丕上丛丌丝丗) { }
+	private T 业七丝丏业丌业丘丌() { }
 
 }

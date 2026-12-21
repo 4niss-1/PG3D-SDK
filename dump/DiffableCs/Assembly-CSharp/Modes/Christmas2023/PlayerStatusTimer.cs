@@ -4,16 +4,16 @@ internal class PlayerStatusTimer : MonoBehaviour
 {
 	[SerializeField]
 	private UILabel _timerLabel; //Field offset: 0x20
-	private double 丙丟丁丑丒业丑不七; //Field offset: 0x28
+	private double 丆丈东丗丘世业上万; //Field offset: 0x28
 
 	public PlayerStatusTimer() { }
 
 	private void Update() { }
 
-	private double 丆万丝丂丗丆丘万丄() { }
+	internal void 丄丈丗丛东丑丕丁七(丏丒丛七专丒丗丅上 世丐丏丛东丈丒与万) { }
 
-	internal void 丏与世东三丟丏丟丞() { }
+	private double 丌丁丈丐丞丒上丟七() { }
 
-	internal void 丟丂专丄丁丟且丁丏(丐丂不丁丁专丛丟业 上丈丂丒丒丆丑丝东) { }
+	internal void 丏业万不一上丝丄万() { }
 
 }

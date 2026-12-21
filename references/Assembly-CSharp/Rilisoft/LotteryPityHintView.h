@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft.LotteryPityHintView"sv, "field"sv, "_widget"sv, "private UIWidget _widget; //Field offset: 0x38"sv, "[SerializeField]"sv, 6, 56},
     {"Rilisoft.LotteryPityHintView"sv, "field"sv, "_label"sv, "private UILabel _label; //Field offset: 0x40"sv, "[SerializeField]"sv, 8, 64},
     {"Rilisoft.LotteryPityHintView"sv, "method"sv, "LotteryPityHintView"sv, "public LotteryPityHintView() { }"sv, ""sv, 10, -1},
-    {"Rilisoft.LotteryPityHintView"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }"sv, ""sv, 12, -1},
+    {"Rilisoft.LotteryPityHintView"sv, "method"sv, "与东世三与丞丒三东"sv, "protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }"sv, ""sv, 12, -1},
 }};
 }

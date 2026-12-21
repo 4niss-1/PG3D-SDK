@@ -15,6 +15,6 @@ public class TimePotionUpdate : MonoBehaviour
 
 	public void UpdateTime() { }
 
-	private void 丌丙丅不下且丙东丛() { }
+	private void 丆下丗丑三丐且丐丒() { }
 
 }

@@ -3,29 +3,29 @@
 internal sealed class EggInfoView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专与丑丑上丒丈业丁
+	private sealed class 下丐业万专丁丝与丙
 	{
 		public ReusableRewardedVideo rewardedVideo; //Field offset: 0x10
 		public EggInfoView <>4__this; //Field offset: 0x18
 		public DateTime universalTime; //Field offset: 0x20
-		public 丏丂丕丙丗丞一丏东 videoHolder; //Field offset: 0x28
+		public 世一丁七且丟三万上 videoHolder; //Field offset: 0x28
 
-		public 专与丑丑上丒丈业丁() { }
+		public 下丐业万专丁丝与丙() { }
 
-		internal void 七世专丛丘下丞丝丘(object sender, 丒业丌丏丒丌三七丘 e) { }
+		internal void 专丂业丛七丝不不上(object sender, 与丑丕丂丐丑万丝丌 e) { }
 
-		internal void 丆丟丆丁万丁丘丑下(object sender, EventArgs e) { }
+		internal void 丗丞与丝且万上丁世(object sender, EventArgs e) { }
 
 	}
 
-	private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x50
+	private 不三不丑丐丕与万世 上丝丕下丛丄丑万万; //Field offset: 0x50
 	[SerializeField]
 	private GameObject trainingHintToIncubator; //Field offset: 0x58
 	[SerializeField]
 	private HatchEggUI hatchEggUI; //Field offset: 0x60
 	[SerializeField]
 	private HatchingEggRefsHolder eggExample; //Field offset: 0x68
-	internal HatchingEggRefsHolder 丂丝丙丛丒下东丈丞; //Field offset: 0x70
+	internal HatchingEggRefsHolder 万丒丑丄万丐三上丏; //Field offset: 0x70
 	[SerializeField]
 	private InventoryItemView eggItemView; //Field offset: 0x78
 	[SerializeField]
@@ -56,21 +56,21 @@ internal sealed class EggInfoView : PGBehaviour
 	private TimerUI button_SpeedUpPaid_TimerUI; //Field offset: 0xE0
 	[SerializeField]
 	private EggDropView eggDropView; //Field offset: 0xE8
-	private 丏丂丕丙丗丞一丏东 丄丏上世上丅七丁业; //Field offset: 0xF0
+	private 世一丁七且丟三万上 丕丘专与丏丛三不七; //Field offset: 0xF0
 
-	private static bool 丄世丒不与丆丂三一
+	private static bool 七丘丒丙丄东与丞丛
 	{
 		private get { } //Length: 64
 	}
 
-	public 世丘下丅不丗丂丗丌 世丘下丅不丗丂丗丌
+	public 不三不丑丐丕与万世 不三不丑丐丕与万世
 	{
 		 get { } //Length: 5
 	}
 
 	public EggInfoView() { }
 
-	public 世丘下丅不丗丂丗丌 get_ItemEgg() { }
+	public 不三不丑丐丕与万世 get_ItemEgg() { }
 
 	private void OnDestroy() { }
 
@@ -84,29 +84,29 @@ internal sealed class EggInfoView : PGBehaviour
 
 	public void U_StratTimer() { }
 
-	private static bool 下世丝丘与丞丁丐丄() { }
+	private bool 丁东丟丌不不下丕世(out 世一丁七且丟三万上 丅一下丈丘上专丁且) { }
+
+	private void 丅丝丂丛上丏世丌东() { }
+
+	private void 丆丘丕专丙与专丂下() { }
+
+	private static bool 上不世且丆世丟丌丘() { }
 
 	[CompilerGenerated]
-	private void 不万专七上丆丁丐丅() { }
+	private void 与丑专上七丈业丞丛() { }
 
-	private void 不丘丘业丝丄丒丄丁() { }
-
-	private void 丐万丛丆丐丁丗丄丐() { }
-
-	private bool 丐世丑下与世三丞与(out 丏丂丕丙丗丞一丏东 业丅业丁丛丕丕丌丗) { }
+	private void 与丛一丌与丝丏丅丝() { }
 
 	[CompilerGenerated]
-	private void 丐丝丌专丒且丑丒丌() { }
+	private void 丒下下丘丞丈与丂丝() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丅丟丕丒业专丁下() { }
-
-	internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }
+	private void 丗丑丄丈下丅上丗丑() { }
 
 	[CompilerGenerated]
-	private void 丘世丈上三丘丈丝七() { }
+	private void 且丑丂丁业丟上丐丛() { }
 
-	private void 丞丟专且丂上七世丐() { }
+	internal void 丘丅业丅不丑丟丗丟(不三不丑丐丕与万世 丛专丝丝且丕七东丞) { }
 
 }

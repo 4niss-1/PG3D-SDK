@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"Rilisoft.CuttedOfferItem"sv, "property"sv, "UniqueId"sv, "internal string UniqueId"sv, ""sv, 11, -1},
     {"Rilisoft.CuttedOfferItem.UniqueId"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 13, -1},
     {"Rilisoft.CuttedOfferItem"sv, "method"sv, "CuttedOfferItem"sv, "internal CuttedOfferItem() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "CuttedOfferItem"sv, "internal CuttedOfferItem(OfferItemType 丐丄丈业丆七丆不丕, string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁 = 1) { }"sv, ""sv, 18, -1},
-    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }"sv, ""sv, 20, -1},
-    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "Equals"sv, "public override bool Equals(CuttedOfferItem 丙丁不下下丅东丄三) { }"sv, ""sv, 22, -1},
+    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "CuttedOfferItem"sv, "internal CuttedOfferItem(OfferItemType 丟丆丆丐丝丙万丑且, string 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与 = 1) { }"sv, ""sv, 18, -1},
+    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }"sv, ""sv, 20, -1},
+    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "Equals"sv, "public override bool Equals(CuttedOfferItem 丑丙与与万不世丈三) { }"sv, ""sv, 22, -1},
     {"Rilisoft.CuttedOfferItem"sv, "method"sv, "get_UniqueId"sv, "internal string get_UniqueId() { }"sv, ""sv, 24, -1},
     {"Rilisoft.CuttedOfferItem"sv, "method"sv, "OnAfterDeserialize"sv, "public override void OnAfterDeserialize() { }"sv, ""sv, 26, -1},
     {"Rilisoft.CuttedOfferItem"sv, "method"sv, "OnBeforeSerialize"sv, "public override void OnBeforeSerialize() { }"sv, ""sv, 28, -1},
     {"Rilisoft.CuttedOfferItem"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 30, -1},
-    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "丌不七丈丞丐丈丞三"sv, "internal static CuttedOfferItem 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }"sv, ""sv, 32, -1},
+    {"Rilisoft.CuttedOfferItem"sv, "method"sv, "丟丄丗丑不三丏丄万"sv, "internal static CuttedOfferItem 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }"sv, ""sv, 32, -1},
 }};
 }

@@ -11,7 +11,7 @@ internal sealed class RedLightSoundSystem : PGBehaviour
 
 	public RedLightSoundSystem() { }
 
-	public void PlayRunForTime(float 丏一丒上丛丝丏三丌) { }
+	public void PlayRunForTime(float 丄且丙丐上丞丅且丅) { }
 
 	public void PlayStop() { }
 

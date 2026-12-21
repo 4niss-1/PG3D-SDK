@@ -33,7 +33,7 @@ inline constexpr std::array<Declaration, 30> declarations{{
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance) { }"sv, "[ExcludeFromDocs]"sv, 71, -1},
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask) { }"sv, "[ExcludeFromDocs] [RequiredByNativeCode]"sv, 75, -1},
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask, float minDepth) { }"sv, "[ExcludeFromDocs]"sv, 78, -1},
-    {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, List<RaycastHit2D> results, float distance = Infinity) { }"sv, ""sv, 80, -1},
+    {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, List<RaycastHit2D> results, float distance = ∞) { }"sv, ""sv, 80, -1},
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static int Raycast(Vector2 origin, Vector2 direction, ContactFilter2D contactFilter, RaycastHit2D[] results, float distance) { }"sv, ""sv, 82, -1},
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction) { }"sv, "[ExcludeFromDocs]"sv, 85, -1},
     {"UnityEngine.Physics2D"sv, "method"sv, "Raycast"sv, "public static RaycastHit2D Raycast(Vector2 origin, Vector2 direction, float distance, int layerMask, float minDepth, float maxDepth) { }"sv, ""sv, 87, -1},

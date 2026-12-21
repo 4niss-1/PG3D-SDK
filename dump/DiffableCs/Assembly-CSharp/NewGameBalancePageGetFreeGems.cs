@@ -7,7 +7,7 @@ internal class NewGameBalancePageGetFreeGems : NewGameBalancePage
 	[SerializeField]
 	private UILabel _rewardCountLabel; //Field offset: 0x68
 
-	public virtual bool 丄丑三丄丌丐丝丌且
+	public virtual bool 业丗上丏丏丑丒丑丄
 	{
 		 get { } //Length: 67
 	}
@@ -22,6 +22,6 @@ internal class NewGameBalancePageGetFreeGems : NewGameBalancePage
 
 	protected virtual void Update() { }
 
-	protected virtual void 东丌丏丄丐专丕丛丗() { }
+	protected virtual void 丌丒丕东业七三丞丑() { }
 
 }

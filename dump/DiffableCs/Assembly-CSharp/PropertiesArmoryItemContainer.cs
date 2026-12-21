@@ -229,7 +229,7 @@ public sealed class PropertiesArmoryItemContainer : MonoBehaviour
 	public float CurDPS; //Field offset: 0x6B8
 	public float NextDPS; //Field offset: 0x6BC
 	public float SettingsDPS; //Field offset: 0x6C0
-	internal ItemRarity 下丐丆且丆与丝丁上; //Field offset: 0x6C4
+	internal ItemRarity 丕丆丐专丅一专上专; //Field offset: 0x6C4
 	public bool isItemCurrentTier; //Field offset: 0x6C8
 	public PriceContainer armoryPrice; //Field offset: 0x6D0
 	public UILabel descriptionText; //Field offset: 0x6D8
@@ -245,57 +245,57 @@ public sealed class PropertiesArmoryItemContainer : MonoBehaviour
 	public UILabel skinNameText; //Field offset: 0x728
 	public GameObject skinDescriptionContainer; //Field offset: 0x730
 
-	internal UIButton 丁丏业上丝丝七专丆
+	internal PropertiesPopupController 丁东丈丈丒丛七一下
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UIButton 万不且业丏上丟丞丐
+	internal List<FreeUpCategoryGuiNotification> 丂丕丒丏七一万丕与
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<FreeUpCategoryGuiNotification> 上丐丑东丌一丏世丗
+	internal UIButton 丆上一丐丒丏世丁丄
 	{
 		internal get { } //Length: 5
 	}
 
-	internal FreeUpCategoryGuiNotification 丒世不丙业上东下专
+	internal UIButton 丆丘丆丆丙且东丌丛
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UIButton 业丌与丛丘不丁上上
+	internal FreeUpCategoryGuiNotification 丈丘丅不七万丂丆丌
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UIButton 丛丐业万东丟丁丕专
+	internal UIButton 不丛不丘丏上不业丁
 	{
 		internal get { } //Length: 5
 	}
 
-	internal PropertiesPopupController 丟丙丕不丘丂丝丁丄
+	internal UIButton 丐七且一七丕业丐丙
 	{
 		internal get { } //Length: 5
 	}
 
 	public PropertiesArmoryItemContainer() { }
 
-	public void ToggleRightInfo(bool 专丙丏丒不三三三与) { }
+	public void ToggleRightInfo(bool 丟丕丝丏丏丞一世七) { }
 
-	internal UIButton 丁不七万丛丁三丕丙() { }
+	internal UIButton 七业丄丆丛丑丂专丞() { }
 
-	internal UIButton 丆丛丗丒世上丐一丆() { }
+	internal PropertiesPopupController 丅丞上专下与丛丝专() { }
 
-	internal FreeUpCategoryGuiNotification 万丛世丑不丆丐丛丗() { }
+	internal UIButton 丗世丐七丈七万不丗() { }
 
-	internal List<FreeUpCategoryGuiNotification> 丗丒业丘上丌丞专丏() { }
+	internal UIButton 丕万丆丙丗丄丗丘丙() { }
 
-	internal UIButton 丝丘专丒丞丏七不下() { }
+	internal FreeUpCategoryGuiNotification 业万丑丑丈丞与丁丕() { }
 
-	internal UIButton 丝丘丞丏丕丕丝丒丟() { }
+	internal List<FreeUpCategoryGuiNotification> 东东下丌丆三丐丝三() { }
 
-	internal PropertiesPopupController 丞七丙一七丑丌丞下() { }
+	internal UIButton 丞不丛丝上世丅三三() { }
 
 }

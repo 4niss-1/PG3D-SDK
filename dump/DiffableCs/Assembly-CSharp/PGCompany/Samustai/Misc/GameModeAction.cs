@@ -6,7 +6,7 @@ public class GameModeAction : PGBehaviour
 	{
 		[CompilerGenerated]
 		[SerializeField]
-		private List<与丁东一丛丕不丄丞> <GameModes>k__BackingField; //Field offset: 0x10
+		private List<丅丐不丈丐下丒丝丈> <GameModes>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
 		[SerializeField]
 		private UnityEvent <Action>k__BackingField; //Field offset: 0x18
@@ -19,7 +19,7 @@ public class GameModeAction : PGBehaviour
 			private set { } //Length: 13
 		}
 
-		public private List<与丁东一丛丕不丄丞> GameModes
+		public private List<丅丐不丈丐下丒丝丈> GameModes
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -33,13 +33,13 @@ public class GameModeAction : PGBehaviour
 		public UnityEvent get_Action() { }
 
 		[CompilerGenerated]
-		public List<与丁东一丛丕不丄丞> get_GameModes() { }
+		public List<丅丐不丈丐下丒丝丈> get_GameModes() { }
 
 		[CompilerGenerated]
-		private void set_Action(UnityEvent 丞丟丙丅下万丒丙七) { }
+		private void set_Action(UnityEvent 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		private void set_GameModes(List<与丁东一丛丕不丄丞> 丞丟丙丅下万丒丙七) { }
+		private void set_GameModes(List<丅丐不丈丐下丒丝丈> 丒丂丐丘丂三丅丐丕) { }
 
 	}
 
@@ -54,6 +54,6 @@ public class GameModeAction : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅万丑丕丅丕上丝丕(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑) { }
+	private void 丞丄专丂业下丞丐丟(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万) { }
 
 }

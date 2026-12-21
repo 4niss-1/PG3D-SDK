@@ -8,33 +8,33 @@ internal sealed class ClanLobbyWarLeaderboardViewItem : DynamicWrapGridItem
 	public UITexture LogoTexture; //Field offset: 0x48
 	public UITexture ShieldCenterTexture; //Field offset: 0x50
 	public UITexture ShieldOutlineTexture; //Field offset: 0x58
-	private 一一与三下三万丙与 万丅与丘丏业三丘丄; //Field offset: 0x60
-	private Color 丕东丁东丑丈三丞丂; //Field offset: 0x68
+	private 丞一丗丆丘且丏丘丞 且丈丄丅下专丄丆丛; //Field offset: 0x60
+	private Color 丄丞丙丝丛丂且一丂; //Field offset: 0x68
 
-	public 不专丛丑上不丞上东 不专丛丑上不丞上东
-	{
-		 get { } //Length: 15
-	}
-
-	public int 丝丌丗丒丄七丙不七
+	public int 丗丏上不丕丝丌三丂
 	{
 		 get { } //Length: 14
+	}
+
+	public 丟丅下世丗丏丛丅与 丟丅下世丗丏丛丅与
+	{
+		 get { } //Length: 15
 	}
 
 	public ClanLobbyWarLeaderboardViewItem() { }
 
 	protected virtual void Awake() { }
 
-	public 不专丛丑上不丞上东 get_Clan() { }
+	public 丟丅下世丗丏丛丅与 get_Clan() { }
 
 	public int get_ClanPlace() { }
 
 	public void OnClickHandler() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
-	private void 三不丘丈丄丟丂丛丅() { }
+	private void 丅七丑丙丐丄丑丛丑(丞一丗丆丘且丏丘丞 丈三丕丄丛不丑丏丏) { }
 
-	private void 上丞丟丑且丘下丞一(一一与三下三万丙与 丕丁丄丞丁丟丈丅丂) { }
+	private void 丘丆丄不丏丟不丏上() { }
 
 }

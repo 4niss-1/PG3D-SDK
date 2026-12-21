@@ -15,14 +15,14 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"RoadConnector"sv, "field"sv, "currentConnection"sv, "public int currentConnection; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"RoadConnector"sv, "field"sv, "currentRoad"sv, "public int currentRoad; //Field offset: 0x2C"sv, ""sv, 10, 44},
     {"RoadConnector"sv, "field"sv, "mf"sv, "public MeshFilter mf; //Field offset: 0x30"sv, ""sv, 11, 48},
-    {"RoadConnector"sv, "field"sv, "上丆丄丛丌七丒上丞"sv, "private float 上丆丄丛丌七丒上丞; //Field offset: 0x38"sv, ""sv, 12, 56},
+    {"RoadConnector"sv, "field"sv, "丐丛丒一世丘丌丛丝"sv, "private float 丐丛丒一世丘丌丛丝; //Field offset: 0x38"sv, ""sv, 12, 56},
     {"RoadConnector"sv, "method"sv, "RoadConnector"sv, "private static RoadConnector() { }"sv, ""sv, 14, -1},
     {"RoadConnector"sv, "method"sv, "RoadConnector"sv, "public RoadConnector() { }"sv, ""sv, 16, -1},
-    {"RoadConnector"sv, "method"sv, "ClosestConnection"sv, "public static RoadConnector ClosestConnection(Vector3 丆丝七上丗丕丘丟丞) { }"sv, ""sv, 18, -1},
-    {"RoadConnector"sv, "method"sv, "Connect"sv, "public void Connect(Waipoint 丆丟与丈丄丅与且下, bool 丗丑万丂不丈丅三丙) { }"sv, ""sv, 20, -1},
+    {"RoadConnector"sv, "method"sv, "ClosestConnection"sv, "public static RoadConnector ClosestConnection(Vector3 丈万世世丌万丄与丕) { }"sv, ""sv, 18, -1},
+    {"RoadConnector"sv, "method"sv, "Connect"sv, "public void Connect(Waipoint 丌不丁丑丛一不丐丟, bool 万专丕丝丙三业丝丁) { }"sv, ""sv, 20, -1},
     {"RoadConnector"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 22, -1},
     {"RoadConnector"sv, "method"sv, "OnDrawGizmos"sv, "private void OnDrawGizmos() { }"sv, ""sv, 24, -1},
     {"RoadConnector"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
-    {"RoadConnector"sv, "method"sv, "丛丑丆与丝东丒丞丏"sv, "private void 丛丑丆与丝东丒丞丏() { }"sv, ""sv, 28, -1},
+    {"RoadConnector"sv, "method"sv, "丗丕丝丒专丄一丄世"sv, "private void 丗丕丝丒专丄一丄世() { }"sv, ""sv, 28, -1},
 }};
 }

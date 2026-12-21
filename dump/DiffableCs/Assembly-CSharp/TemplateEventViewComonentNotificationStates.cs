@@ -12,12 +12,12 @@ internal class TemplateEventViewComonentNotificationStates : TemplateEventViewCo
 
 		public <>c() { }
 
-		internal void 万丕丟且一丆丕下丌(ItemRewardSelectableButton b) { }
+		internal void 丌七丛丒丏丂丏世丛(ItemRewardSelectableButton b) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<丄丝七丙丏丐丗下丗> 世万世丐丅万不三下; //Field offset: 0x0
+	private static Action<丗不世一丟七丙丂丘> 丈丙丁丏世三与丙丘; //Field offset: 0x0
 	[SerializeField]
 	private ItemRewardSelectorView itemRewardSelectorView; //Field offset: 0x70
 	[SerializeField]
@@ -50,7 +50,7 @@ internal class TemplateEventViewComonentNotificationStates : TemplateEventViewCo
 	[SerializeField]
 	private GameObject endEventHolder; //Field offset: 0xD0
 
-	internal static event Action<丄丝七丙丏丐丗下丗> 世万世丐丅万不三下
+	internal static event Action<丗不世一丟七丙丂丘> 丈丙丁丏世三与丙丘
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -66,22 +66,22 @@ internal class TemplateEventViewComonentNotificationStates : TemplateEventViewCo
 
 	public void U_GoToEvent() { }
 
-	private void 丁丑丅不世丟丁丐丆() { }
+	private void 丂丑且专丏丑专三与() { }
 
-	private void 三丙丁丂七丐东丞不() { }
-
-	private void 不丂丑丝一世丄丗丙() { }
-
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 万世七丏世专丏东丑(GameObject 且专丆丑与丂丟不与) { }
 
 	[CompilerGenerated]
-	internal static void 丒与丑丙丄丘上丒与(Action<丄丝七丙丏丐丗下丗> 丞丟丙丅下万丒丙七) { }
+	internal static void 三丈不丆丂丗丅丞且(Action<丗不世一丟七丙丂丘> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丗丞七七丅丟业丙丑() { }
+	private void 丑丙丑丛丅丄丏丝丄() { }
 
-	private void 世丒丄且丟丆且丆丐(GameObject 丒丕三丗七且丑丄且) { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	internal static void 世丗上七一丞丌丄丗(Action<丄丝七丙丏丐丗下丗> 丞丟丙丅下万丒丙七) { }
+	internal static void 丗丌下丒丕丏丑丏丒(Action<丗不世一丟七丙丂丘> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 业丏上丅专丟业丙丄() { }
+
+	private void 业丟丈丙丅万丝不七() { }
 
 }

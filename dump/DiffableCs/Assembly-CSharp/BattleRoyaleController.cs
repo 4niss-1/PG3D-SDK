@@ -1,69 +1,69 @@
 //Type is in global namespace
 
-internal sealed class BattleRoyaleController : MonoBehaviour, 丌三业丗丞与丕下丅
+internal sealed class BattleRoyaleController : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<String, 丆不一专万丒下上丅>, String> <>9__84_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, 丆不一专万丒下上丅>, Boolean> <>9__84_3; //Field offset: 0x10
-		public static Func<KeyValuePair`2<String, 丆不一专万丒下上丅>, String> <>9__86_0; //Field offset: 0x18
+		public static Func<KeyValuePair`2<String, 丅一三丝丅丗丅不三>, String> <>9__84_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<String, 丅一三丝丅丗丅不三>, Boolean> <>9__84_3; //Field offset: 0x10
+		public static Func<KeyValuePair`2<String, 丅一三丝丅丗丅不三>, String> <>9__86_0; //Field offset: 0x18
 		public static Func<String, Boolean> <>9__86_1; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 万丌丗上丒下丏且丄(KeyValuePair<String, 丆不一专万丒下上丅> z) { }
+		internal bool 万与三丄丆丏七丟且(KeyValuePair<String, 丅一三丝丅丗丅不三> z) { }
 
-		internal string 专不丘万业专丈丒一(KeyValuePair<String, 丆不一专万丒下上丅> x) { }
+		internal string 专业丟万丌丝业丄丞(KeyValuePair<String, 丅一三丝丅丗丅不三> x) { }
 
-		internal bool 专丒丘丙丒且一丒与(string x) { }
+		internal bool 丗三与丅东上上万丅(string x) { }
 
-		internal string 丞丏万上且丁专业丒(KeyValuePair<String, 丆不一专万丒下上丅> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不上且丁丐丑一丁丛
-	{
-		public string x; //Field offset: 0x10
-
-		public 不上且丁丐丑一丁丛() { }
-
-		internal bool 丙七专丕与一业丏业(KeyValuePair<String, 丆不一专万丒下上丅> y) { }
+		internal string 丞丕上丌丐万丂丌丕(KeyValuePair<String, 丅一三丝丅丗丅不三> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丒丄丘七七丛下下
+	private sealed class 丆专丑丑丛世七不上
 	{
 		public string playerSquadId; //Field offset: 0x10
 		public bool amIDead; //Field offset: 0x18
 
-		public 专丒丄丘七七丛下下() { }
+		public 丆专丑丑丛世七不上() { }
 
-		internal bool 业七万丘丅不丒东丘(丆不一专万丒下上丅 x) { }
+		internal bool 三丄与丆丅丕丏丆丈(丅一三丝丅丗丅不三 x) { }
 
-		internal bool 丟丌丗丅丞三丂丂世(丆不一专万丒下上丅 x) { }
+		internal bool 丑一东专东东且丁丝(丅一三丝丅丗丅不三 x) { }
 
 	}
 
-	internal enum 且丒丁且三丗三上专 : int
+	[CompilerGenerated]
+	private sealed class 三丈丄丞专丌上三专
+	{
+		public string x; //Field offset: 0x10
+
+		public 三丈丄丞专丌上三专() { }
+
+		internal bool 万丆且丟世丞丁一丝(KeyValuePair<String, 丅一三丝丅丗丅不三> y) { }
+
+	}
+
+	internal enum 丌丄丑丌丙万丝与丑 : int
 	{
 		None = 0,
 		Closed = 1,
 	}
 
-	private const bool 丒丒丌丟东丕丛丗七; //Field offset: 0x0
-	internal const int 丙且七丛丄丕且丕丑; //Field offset: 0x0
-	private static BattleRoyaleController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	internal static float 万上丏业七上不丒三; //Field offset: 0x8
-	internal static float 一丂丕业下丁丌丂下; //Field offset: 0xC
-	internal static float 丞丅不丐一丙三丞丑; //Field offset: 0x10
-	internal static float 丞丞丝丙丌丟丘丛三; //Field offset: 0x14
-	internal static float 丘丐丝丈丄丘丙丒丂; //Field offset: 0x18
+	private const bool 上七且丄丘丗世万丌; //Field offset: 0x0
+	internal const int 丁丅三丝丘与丛丅三; //Field offset: 0x0
+	private static BattleRoyaleController 丏世丑丌且丂业丒世; //Field offset: 0x0
+	internal static float 丒七不下丏丄上丑业; //Field offset: 0x8
+	internal static float 丕丛丁丕东丌丏丞万; //Field offset: 0xC
+	internal static float 与丐丆丌丈丟丒丒丒; //Field offset: 0x10
+	internal static float 七丟丂丄丐丂丑丒世; //Field offset: 0x14
+	internal static float 丁丐专专丌丕一丗业; //Field offset: 0x18
 	[SerializeField]
 	private AudioClip killZoneStartMovesAudioClip; //Field offset: 0x20
 	[SerializeField]
@@ -77,49 +77,49 @@ internal sealed class BattleRoyaleController : MonoBehaviour, 丌三业丗丞与
 	public bool theEnd; //Field offset: 0x60
 	public bool isRunPlayer; //Field offset: 0x61
 	public float startTimer; //Field offset: 0x64
-	private float 世不丙丞丆丗丅三丈; //Field offset: 0x68
-	private float 一与丑业且丄业丝丗; //Field offset: 0x6C
-	private bool 丗丕丛世丐丁与丂万; //Field offset: 0x70
+	private float 不丟丏业丁丆丞丌三; //Field offset: 0x68
+	private float 三且三下丈丁丐丑丛; //Field offset: 0x6C
+	private bool 业丑丆万丝世万丂业; //Field offset: 0x70
 	public float startZoneTimeShow; //Field offset: 0x74
 	public float startZoneTimeStay; //Field offset: 0x78
 	public bool playerDead; //Field offset: 0x7C
-	private Vector3[] 且丅丛丐丗丈丑丐丟; //Field offset: 0x80
+	private Vector3[] 东丈丌七丈丌东丞丅; //Field offset: 0x80
 	[HideInInspector]
 	public float timeInGame; //Field offset: 0x88
-	private float 下丟且丒东专丙业丈; //Field offset: 0x8C
-	private 丗丌丒上专东丐与丝 七一丞一丏丟丟三丛; //Field offset: 0x90
+	private float 丟丕丁东专丆东丄丑; //Field offset: 0x8C
+	private 丟业与丅丈上丐丄丄 丏丞丟丌丆丂且丆丌; //Field offset: 0x90
 	public int minCountPlayer; //Field offset: 0x98
 	public bool isEnd; //Field offset: 0x9C
 	public bool isDraw; //Field offset: 0x9D
-	private int 丗丕一七丌一三丝上; //Field offset: 0xA0
+	private int 丙丂丗丏与上丐丏丈; //Field offset: 0xA0
 	public bool fadeMusic; //Field offset: 0xA4
-	private bool 丝丝丞丞丑下丑一丏; //Field offset: 0xA5
+	private bool 丅三丘丗七东丑丟一; //Field offset: 0xA5
 	[HideInInspector]
 	public PhotonView photonView; //Field offset: 0xA8
-	internal Dictionary<String, 丆不一专万丒下上丅> 丝且丂丒丛不丕业下; //Field offset: 0xB0
+	internal Dictionary<String, 丅一三丝丅丗丅不三> 丞世丁丐专丅丄丐丏; //Field offset: 0xB0
 	public Transform shutle; //Field offset: 0xB8
 	public Transform[] shutlePaths; //Field offset: 0xC0
 	public Transform tutorialShuttlePath; //Field offset: 0xC8
-	private int 丌万丌世丟丌丅丏丝; //Field offset: 0xD0
+	private int 下且七丑万丁与三丅; //Field offset: 0xD0
 	public float timeFlyShutle; //Field offset: 0xD4
 	public Vector3 startPathPoint; //Field offset: 0xD8
 	public Vector3 endPathPoint; //Field offset: 0xE4
-	private string 丞七业下世丙丞丛不; //Field offset: 0xF0
-	private string 一且丒丙丂东三不不; //Field offset: 0xF8
-	private string 丝丅丛丐丕东丅不万; //Field offset: 0x100
-	private string 东专三丝上不丄丈丛; //Field offset: 0x108
-	private bool 丂且丆与丐丞下丁丁; //Field offset: 0x110
-	private bool 且丕专丄东丁丅丅上; //Field offset: 0x111
-	private float 万世且丟丛三东丙丌; //Field offset: 0x114
-	private bool 丌丐一丘丕且丁丐丈; //Field offset: 0x118
-	private bool 万专丕下三丛丄业业; //Field offset: 0x119
+	private string 丛丛丌丈丟三丛丗不; //Field offset: 0xF0
+	private string 丑与丈丅丏一上丘三; //Field offset: 0xF8
+	private string 丐上丘丁丑丐专与丗; //Field offset: 0x100
+	private string 丗丕七丛丈丒三三不; //Field offset: 0x108
+	private bool 业七丏丘丟丘丒丈丑; //Field offset: 0x110
+	private bool 丅丈丏东丕丙七丌丒; //Field offset: 0x111
+	private float 业丌专专不丒丐丐丑; //Field offset: 0x114
+	private bool 丑丐丒丗丑上丕丗且; //Field offset: 0x118
+	private bool 上世一丙万七丞三上; //Field offset: 0x119
 	[SerializeField]
 	private float backgroundMusicOffPlayerPositionY; //Field offset: 0x11C
 	[Header("Партикл тучи над игроком")]
 	[SerializeField]
 	private GameObject _outOfZoneParticles; //Field offset: 0x120
-	internal bool 一业丆与丁万丙丈丞; //Field offset: 0x128
-	internal bool 丟不下三丆丆东下丏; //Field offset: 0x129
+	internal bool 与东七丑丝专万丂三; //Field offset: 0x128
+	internal bool 三下万丏且丛世东丈; //Field offset: 0x129
 	[Space(10)]
 	public string mySquadID; //Field offset: 0x130
 	[SerializeField]
@@ -135,58 +135,58 @@ internal sealed class BattleRoyaleController : MonoBehaviour, 丌三业丗丞与
 	public float markersRingsDisableDistance; //Field offset: 0x170
 	public float markersRingsStartDisableDistance; //Field offset: 0x174
 	public Dictionary<String, Int32> SquadPlaces; //Field offset: 0x178
-	internal bool 丁专丕一丁丒丘丈丞; //Field offset: 0x180
-	private HashSet<String> 专丌丐丕专丙东丂丕; //Field offset: 0x188
+	internal bool 丝丒万丏与丘丕下一; //Field offset: 0x180
+	private HashSet<String> 三一丐世丅专不丗丗; //Field offset: 0x188
 	[SerializeField]
-	internal List<业丒丕一丝丐丄丝丆> squadInfo; //Field offset: 0x190
-	private Dictionary<String, List`1<Int32>> 丄丑丗丆与丟丞丟丗; //Field offset: 0x198
-	private WorldPosIndicationItem_RoyaleSquad[] 下业丏丞丌且丑丑丛; //Field offset: 0x1A0
+	internal List<且且与丑万丄上丗丛> squadInfo; //Field offset: 0x190
+	private Dictionary<String, List`1<Int32>> 丄且万丘丄与万丌丛; //Field offset: 0x198
+	private WorldPosIndicationItem_RoyaleSquad[] 丙上丆业上丒与丝业; //Field offset: 0x1A0
 
-	internal static int 丆丝不不丁上丄一丈
-	{
-		internal get { } //Length: 386
-	}
-
-	public int 丈丒与丂丝与丗三万
-	{
-		 get { } //Length: 406
-	}
-
-	public GameObject 上丘丞三七丈丕丗丏
-	{
-		 get { } //Length: 8
-	}
-
-	internal static BattleRoyaleController 丑一三丏不丞上丅万
-	{
-		internal get { } //Length: 78
-	}
-
-	public int 丑不丝不丛丛专一丌
-	{
-		 get { } //Length: 520
-	}
-
-	internal bool 世丑丄丂下万丄丞丑
-	{
-		internal get { } //Length: 12
-	}
-
-	public 且丒丁且三丗三上专 业且丕丙三丕丁丝丒
+	public 丌丄丑丌丙万丝与丑 丅专且丘丕丘三三丁
 	{
 		 get { } //Length: 260
 		 set { } //Length: 259
 	}
 
-	internal static double 业丙丛世丟丟丒丅与
+	public int 三三世且丗丛丐丛丄
+	{
+		 get { } //Length: 520
+	}
+
+	public GameObject 下丅三丏丞专三丐丕
+	{
+		 get { } //Length: 8
+	}
+
+	internal static BattleRoyaleController 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 78
+	}
+
+	internal bool 丌东丕丈丑丒丑丞丈
+	{
+		internal get { } //Length: 12
+	}
+
+	internal static double 与丛三专七丘丕七丛
 	{
 		internal get { } //Length: 387
 		internal set { } //Length: 379
 	}
 
-	internal 丗丌丒上专东丐与丝 丛专上丕七业七丒丗
+	internal 丟业与丅丈上丐丄丄 丏丌丛世丌丘丕丛且
 	{
 		internal get { } //Length: 8
+	}
+
+	internal static int 丗丐一专七丗丑丛且
+	{
+		internal get { } //Length: 386
+	}
+
+	public int 丝丆丗丐上不不专丈
+	{
+		 get { } //Length: 406
 	}
 
 	private static BattleRoyaleController() { }
@@ -199,7 +199,7 @@ internal sealed class BattleRoyaleController : MonoBehaviour, 丌三业丗丞与
 
 	public GameObject get_OutOfZoneParticles() { }
 
-	public 且丒丁且三丗三上专 get_roomStatus() { }
+	public 丌丄丑丌丙万丝与丑 get_roomStatus() { }
 
 	public int get_TotalSquadsCount() { }
 
@@ -213,88 +213,88 @@ internal sealed class BattleRoyaleController : MonoBehaviour, 丌三业丗丞与
 
 	private void OnDisable() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	public void OnPlayerRespawn() { }
 
-	public void set_roomStatus(且丒丁且三丗三上专 丞丟丙丅下万丒丙七) { }
+	public void set_roomStatus(丌丄丑丌丙万丝与丑 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
 	public void UpdatePlayerScores() { }
 
-	internal 丗丌丒上专东丐与丝 丁一丟丗不丕东丝丛() { }
-
-	private void 丂专丘一丘丂三丟三() { }
-
-	internal void 七七丙丘丏丛一业下(float 丄专丛丗与与丒丌丁) { }
-
-	private void 七专七三一不丆三丞() { }
-
-	internal bool 丅丆丅丐专丐世丛丗() { }
-
-	private Color 丆丄东万丆三东丟三(int 丆七丟丄丁丝丕丕丌) { }
+	private void 一丅丅丆丈丗三丐世(NetworkStartTable 且丈丂下万专丆丅丅) { }
 
 	[CompilerGenerated]
-	private bool 丈丗丝丑丒丒丞丅丄(string 丛丟丆丅丆丞丟丗丁) { }
+	private bool 一丞七丗丗丄且丆丏(Transform 且三业与丅一丐丒丝) { }
 
-	private void 三上丒七丐丈下东世() { }
+	private void 丂上丄丄丈丘丞丙丗(bool 丏丁丟丅丙丏与与丅 = false) { }
 
-	private void 三丟丑世业丐丈丞丙() { }
+	private void 丂下下丛丘七上世丝(万不丝丐丝丘丈且丌 丑专七丟丒三专东且) { }
 
-	internal void 上与万丂丑丝丟丄丐(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
-
-	internal static int 上丙丙丄丌业丞丛丗() { }
-
-	internal static float 下三丝与不丅且丟丘(int 丞丄丆丌且丂下丞万) { }
-
-	internal void 下丙一一丛东丑三丗() { }
-
-	internal static BattleRoyaleController 丌丗丆丌不丑丝世下() { }
-
-	private void 不丙丗丅丂万丕丁丆(NetworkStartTable 一丐丈世丐世丙丙一) { }
-
-	private void 与与上一东不丈丞丆() { }
+	internal static double 丂专丌七丈丞丟丅丟() { }
 
 	[CompilerGenerated]
-	private bool 与丐且一与与丛丕丟(Transform 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丂丝丈丘七丝下丏丘(string 且三业与丅一丐丒丝) { }
 
-	internal void 丏与丄万丘三万丌丈(int 业丏丁丆上三丌三丁) { }
+	private void 七丄七丌丘三业丆丝() { }
 
-	internal void 丏丝丛丂丕且丟下三() { }
+	private void 丆丂丄业一丞丑丁丘() { }
 
-	internal void 丏丞丈且丄丘一一丛(bool 万三业业下与万丄丛) { }
+	private void 丆世丅专业丗丟七丒() { }
 
-	private void 丑丘一业丒丒上丝万() { }
+	internal static int 丆东丄业丆专不一丟(int 三丈东丈一丙万东丅) { }
 
-	internal static int 丒丒丕丘丈丙丑一与(int 丞丄丆丌且丂下丞万) { }
+	internal bool 万不上世丂业三丂丈() { }
 
-	internal void 专下东丛丛丛丌丞丌(PlayerBotInstance 丐丂与三三三且丐七) { }
+	private void 万丞丝丟业丗业丝丆(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅, string 上丗丗丒东丑丈丄丏) { }
 
-	private int 专丙下丘一丏丑丒丛(NetworkStartTable 一丐丈世丐世丙丙一) { }
+	private void 丈东丞世丌业丄与丌() { }
 
-	private void 丕专丝丏三东且丈三(bool 不一丂上丛丅丕与专 = false) { }
+	internal bool 三丂丘东一丝丆上丌(string 丒丂丄丂世丐丅业丘) { }
 
-	internal static double 丕东且丕丞专万丏丞() { }
+	internal void 丌七丏丗专世下与丒(int 下下丏丅丒世丌丞丛) { }
 
-	private void 世丐万世一不不与丌(丐下丏丘三丙上三三 上丄丈丁丘丗丐丗丅) { }
+	internal void 不丗丛丑丝与三丈丂(PlayerBotInstance 丘丗丝丞丄丐且世丘) { }
 
-	internal void 丙丗丞丅且丈丝上与() { }
+	internal void 与不丈世一下丗丅丙(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	internal bool 业一丛丈丘丒业三七(string 丝与丝万丕不丟丟一) { }
+	private void 丏丈下世专专丁丗丟() { }
 
-	internal static void 业东三且丌东丛丆丂(double 丞丟丙丅下万丒丙七) { }
+	private void 丐丌丆世丏丘世丏丁() { }
 
-	private void 东与丆与且丆丕丝丁() { }
+	internal void 专丅丄世丒东下与丞() { }
 
-	private void 丝七且下三丐不丅业() { }
+	internal static BattleRoyaleController 专丅丈丅丗七一丕丛() { }
 
-	private void 丞万东万丘三东丞丑() { }
+	internal static void 专丆下丘丕丙丌丁丌(double 丒丂丐丘丂三丅丐丕) { }
 
-	internal int 丟万丗万丄一丝与丆() { }
+	internal static float 专丐丒丑世丒下一丕(int 三丈东丈一丙万东丅) { }
 
-	private void 丟丙且业不丞丑七丙(丐下丏丘三丙上三三 一丐丈世丐世丙丙一, string 丑丌且一不丁丈丏专) { }
+	private void 丗丑万丁丅丌丝丞丆() { }
 
-	internal void 丟东丞丙与一丅上丑(PlayerBotInstance 丌丂丌一丏下丆专丑) { }
+	internal void 丗丞万业丂丈丌专丛() { }
+
+	private int 且丄丈下丛一丈一丑(NetworkStartTable 且丈丂下万专丆丅丅) { }
+
+	private void 丕一丑丏丗专丛丞七() { }
+
+	internal void 丕丏丄丙丙丗世丒专(float 丐上丅丏丑丐丐业丙) { }
+
+	internal int 丘丐与丑东丞丆万丐() { }
+
+	internal 丟业与丅丈上丐丄丄 丘且丒世丟万丂丑丂() { }
+
+	private Color 业且世丕丒不丏不丈(int 丙专丐专且一丈丙不) { }
+
+	internal void 业丙丙丟不东三丙业() { }
+
+	internal void 丛东与丗丒丆丌一东(PlayerBotInstance 丈丛丞丌一东丅不丙) { }
+
+	private void 东丝七且丕丅世丘不() { }
+
+	internal static int 丝七万上东世东丂丐() { }
+
+	internal void 丟丐万下丞三下丘与(bool 且丁丈丁与丁丄丞丐) { }
 
 }

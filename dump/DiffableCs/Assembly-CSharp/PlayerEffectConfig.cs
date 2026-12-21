@@ -17,6 +17,6 @@ internal sealed class PlayerEffectConfig : ScriptableObject
 
 	internal static PlayerEffectConfig get_Instance() { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
 }

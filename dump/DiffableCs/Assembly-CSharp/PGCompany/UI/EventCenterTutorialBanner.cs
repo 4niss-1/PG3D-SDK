@@ -9,6 +9,6 @@ public class EventCenterTutorialBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	internal static bool 丄丑三丄丌丐丝丌且() { }
+	internal static bool 业丗上丏丏丑丒丑丄() { }
 
 }

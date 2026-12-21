@@ -3,14 +3,14 @@
 internal sealed class CoinBonus : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丈丕业丙与丆丄七东; //Field offset: 0x0
+	private static Action 上一丞专丕丆下下丅; //Field offset: 0x0
 	public GameObject player; //Field offset: 0x20
 	public AudioClip CoinItemUpAudioClip; //Field offset: 0x28
-	private Player_move_c 丙丅丛丒丞丘丛上丑; //Field offset: 0x30
+	private Player_move_c 丒与丂专丌丅下不丞; //Field offset: 0x30
 	[CompilerGenerated]
-	private 上丕丗丑丂丈丗丌与 <丕丅东丂七丞丌丙丝>k__BackingField; //Field offset: 0x38
+	private 丏丌且丏丄不丗三专 <丂丕丝丗丕东丝丏业>k__BackingField; //Field offset: 0x38
 
-	internal static event Action 丈丕业丙与丆丄七东
+	internal static event Action 上一丞专丕丆下下丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -18,7 +18,7 @@ internal sealed class CoinBonus : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public private 上丕丗丑丂丈丗丌与 东丈丞丂丅丑丅专丐
+	public private 丏丌且丏丄不丗三专 丆东丞丗丟丆下世丏
 	{
 		[CompilerGenerated]
 		private get { } //Length: 4
@@ -29,31 +29,31 @@ internal sealed class CoinBonus : MonoBehaviour
 	public CoinBonus() { }
 
 	[CompilerGenerated]
-	public void set_BonusType(上丕丗丑丂丈丗丌与 丞丟丙丅下万丒丙七) { }
+	public void set_BonusType(丏丌且丏丄不丗三专 丒丂丐丘丂三丅丐丕) { }
 
 	public void SetPlayer() { }
 
 	private void Update() { }
 
-	private void 丄丞丙丏丌三丐上万() { }
+	[CompilerGenerated]
+	private 丏丌且丏丄不丗三专 丂东丑下下世业万丌() { }
 
 	[CompilerGenerated]
-	internal static void 丆丑丟丌三丙与丂七(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 七不上丕与丐万丞丞(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static String[] 丄丆丕一丝三丕丙丟() { }
+
+	private static void 丌丑东且丙三丌与专(string 丘万丗丙丆丟丒丂万, int 一丏万且丕丞且丄丟) { }
+
+	internal static List<String> 丌丙丁丕丆丕且丐丘(丏丌且丏丄不丗三专 丝专世一专丌丅万丟) { }
+
+	private void 与丈丕丏业丂丆丙丙() { }
+
+	internal static bool 与丌丝丅丘丒丝专万(List<String> 丆丁万丌丙业丌丙不, 丏丌且丏丄不丗三专 丝专世一专丌丅万丟) { }
 
 	[CompilerGenerated]
-	private 上丕丗丑丂丈丗丌与 与丅丑丆丆丑丌且丅() { }
+	internal static void 丒下一世三丏且世世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static List<String> 与上世丟丘下业丄丗(上丕丗丑丂丈丗丌与 不丘东丁且专七且丅) { }
-
-	[CompilerGenerated]
-	internal static void 丑丂丄丛且丌丑丏丄(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static bool 专丟丅丕丐万丛丟丟(List<String> 丂万丗丌丈一下一三, 上丕丗丑丂丈丗丌与 不丘东丁且专七且丅) { }
-
-	internal static String[] 且丐万丑丟一专丛七() { }
-
-	internal static IEnumerable<String> 世丝丁丘三业丕丄丄() { }
-
-	private static void 东丘世丄丟丈丘丐专(string 丕丑丂丛业丅东丐丙, int 三丗丑下丒丅丌不丕) { }
+	internal static IEnumerable<String> 丘丛丄丁丅下丟上丒() { }
 
 }

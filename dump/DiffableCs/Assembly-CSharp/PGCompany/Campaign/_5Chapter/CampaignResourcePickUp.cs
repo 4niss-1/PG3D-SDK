@@ -2,8 +2,8 @@ namespace PGCompany.Campaign._5Chapter;
 
 internal sealed class CampaignResourcePickUp : PGBehaviour
 {
-	private Action 丟丙丙丒三丆且上丆; //Field offset: 0x50
-	private bool 世丐且丂丕业七世丆; //Field offset: 0x58
+	private Action 丟丏万世与三业上丁; //Field offset: 0x50
+	private bool 万上上世七下一丕三; //Field offset: 0x58
 
 	public CampaignResourcePickUp() { }
 
@@ -11,10 +11,10 @@ internal sealed class CampaignResourcePickUp : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	internal void 世丅专与且万丌丗七(Action 丄丟丏丐丝不丘业专) { }
+	internal void 且丟东丌丈一丙丅不() { }
 
-	internal void 丙一丕丅丂业不丅丆() { }
+	internal void 丘丅业丅不丑丟丗丟(Action 一丌丘丗丝专丏业丆) { }
 
 }

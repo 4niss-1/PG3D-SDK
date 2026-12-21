@@ -12,65 +12,65 @@ internal sealed class PlayerProfileGeneralView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丈丟丐丟一丌丝丒东(GameObject frame, bool active) { }
+		internal void 世且与下专丝下丗下(GameObject frame, bool active) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丁丒丆丆下丑丌丅
-	{
-		public PlayerProfileGeneralView <>4__this; //Field offset: 0x10
-		public PlayerData playerData; //Field offset: 0x18
-
-		public 丗丁丒丆丆下丑丌丅() { }
-
-		internal void 一丗上与丒丑丘丟丁() { }
-
-		internal void 丁专七上丛不上丌万() { }
-
-		internal void 丄上丕丁且丛丞不不() { }
-
-		internal void 丄东丙世丌一丅丂万() { }
-
-		internal void 丅与丙不丐丁丁专丅() { }
-
-		internal void 上下丂专东万丆上丝() { }
-
-		internal void 上丑丂丙丐丝丌丁上() { }
-
-		internal void 下专且业丝丏丁丕丛() { }
-
-		internal void 与丗且丆东丈丏下三() { }
-
-		internal void 丐丏万丛丞丌丐专且() { }
-
-		internal void 专丁丗丞丝下下且丐() { }
-
-		internal void 且一丆与七丏上丅丞() { }
-
-		internal void 且下丙万丗丐下丝丑() { }
-
-		internal void 东七丄与丝不丌丄丑() { }
-
-		internal void 东不东丞三丒丏不且() { }
-
-		internal void 丝丕丐丆与丄丐与世() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛世下丆丑万且丝东
+	private sealed class 七丝东且不上丌不丏
 	{
 		public PlayerProfileGeneralView <>4__this; //Field offset: 0x10
 		public string playerID; //Field offset: 0x18
 
-		public 丛世下丆丑万且丝东() { }
+		public 七丝东且不上丌不丏() { }
 
-		internal void 一专丂丛丗丟上丏丞(int place) { }
+		internal void 不丛丑一不三丄丅丁(int place) { }
 
 	}
 
-	internal static readonly Dictionary<CategoryNames, String> 丗不丌丞专丛东丌丘; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 下七万下丟丅丞丘丂
+	{
+		public PlayerProfileGeneralView <>4__this; //Field offset: 0x10
+		public PlayerData playerData; //Field offset: 0x18
+
+		public 下七万下丟丅丞丘丂() { }
+
+		internal void 一丏丑丝丈丒丁东世() { }
+
+		internal void 七丌丒上业上三上丄() { }
+
+		internal void 丅丒丆丟丝丗丐丅丈() { }
+
+		internal void 丆丅东丂下与丒不丆() { }
+
+		internal void 丈丁一丈丏丞丒丞丐() { }
+
+		internal void 丈丐业丕丁丄丌丑七() { }
+
+		internal void 三三上丘丈丏丕万业() { }
+
+		internal void 三与丐世上上与三丘() { }
+
+		internal void 三丐下丐一丕万丂业() { }
+
+		internal void 上世丏丅丝三专丈丟() { }
+
+		internal void 丑七丆且丌下丂上丂() { }
+
+		internal void 丒丌丅丙丗丁丆专丕() { }
+
+		internal void 且丌且丈且丗丒丅东() { }
+
+		internal void 世丟丟上丟丟丝丒且() { }
+
+		internal void 丛丅东丟丙丕丅且丄() { }
+
+		internal void 丟专业业丏不三丙七() { }
+
+	}
+
+	internal static readonly Dictionary<CategoryNames, String> 万万丁丅丁丕世与七; //Field offset: 0x0
 	[SerializeField]
 	private UILabel killsLabel; //Field offset: 0x50
 	[SerializeField]
@@ -135,12 +135,12 @@ internal sealed class PlayerProfileGeneralView : PGBehaviour
 	private VeteranBadgeView veteranBadgeView; //Field offset: 0x140
 	[SerializeField]
 	private GameObject[] tournamentFrames; //Field offset: 0x148
-	private bool 丐丟且专丝丛下丝丏; //Field offset: 0x150
-	private string 丟丒三丐下万三丈丂; //Field offset: 0x158
+	private bool 丛三下与丑丑丑丗丒; //Field offset: 0x150
+	private string 下七丐丝不丛丁丛丕; //Field offset: 0x158
 	[CompilerGenerated]
-	private Action<Boolean> 三丞丏丙与三丁丘业; //Field offset: 0x160
+	private Action<Boolean> 丟三万七七丏丁丁丛; //Field offset: 0x160
 
-	internal event Action<Boolean> 三丞丏丙与三丁丘业
+	internal event Action<Boolean> 丟三万七七丏丁丁丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -148,7 +148,7 @@ internal sealed class PlayerProfileGeneralView : PGBehaviour
 		internal remove { } //Length: 186
 	}
 
-	private string 丁与下丂丑三丘丏丝
+	private string 万业丒上七丕丒丛丕
 	{
 		private get { } //Length: 167
 	}
@@ -159,30 +159,30 @@ internal sealed class PlayerProfileGeneralView : PGBehaviour
 
 	private void OnDisable() { }
 
-	public void ShowInfoAboutItem(int 三丈不丆世不一世丛) { }
+	public void ShowInfoAboutItem(int 丅丗丆丂丝七专业丟) { }
 
-	public void ShowInfoAboutItemById(Nullable<Int32> 丂丑丐丙不丒丂丑万) { }
+	public void ShowInfoAboutItemById(Nullable<Int32> 丆丕丞且丝上丏三不) { }
 
-	private void 一上业不丑丆丅丅丗(string 万丒丁丒东下一丁丑) { }
+	private void 丂与业丒一丆与业丅() { }
 
-	private Texture 一专七丘丈丅丄万丝(Nullable<Int32> 东三丑丗丟丟丑丘与, CategoryNames 不丆上东丆东丘丆丒) { }
-
-	private string 丅丏丗丒丘丘丛不专() { }
-
-	internal static Nullable<Int32> 丅丘丒七丁世丆丂业(Nullable<Int32> 东三丑丗丟丟丑丘与, CategoryNames 三丈不丆世不一世丛) { }
+	private string 丄一且七丄三丁与且() { }
 
 	[CompilerGenerated]
-	internal void 与丅丌丌丅丌不丝一(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal void 丄世丑丒上与世业东(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丅丗丒丏丄专丞上丘(int 丅东下七世丛丞万七) { }
+
+	private void 丈丏丝丒丕丞不东三(string 世下专上丁丂丘三丌) { }
+
+	private Texture 丈东不丝下丆丌丗与(Nullable<Int32> 丄三东丂丘丅丅丄一, CategoryNames 丏丝业丗东下丁且七) { }
+
+	internal static Nullable<Int32> 三下丘丏丟丈一丐七(Nullable<Int32> 丄三东丂丘丅丅丄一, CategoryNames 丅丗丆丂丝七专业丟) { }
 
 	[CompilerGenerated]
-	internal void 专丑业丌世丆丁丟丆(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal void 丗且丅与丟上丑丐丒(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丕业丁丙丐丌丂下上(int 下丁专七丏东不世世) { }
+	internal void 且上且专且丟丙丙丁() { }
 
-	internal void 世丅专与且万丌丗七(PlayerData 丐丏丅上丟丂丘丏业, string 万丒丁丒东下一丁丑) { }
-
-	internal void 丙七丂丌专世与丈上() { }
-
-	private void 丙丌丒丐丟丆东世丑() { }
+	internal void 丘丅业丅不丑丟丗丟(PlayerData 东一丑丄业丑与丅丂, string 世下专上丁丂丘三丌) { }
 
 }

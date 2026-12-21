@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/UISavedOption.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "UISavedOption"sv, "public class UISavedOption : MonoBehaviour"sv, "[AddComponentMenu(\"NGUI/Interaction/Saved Option\")]"sv, 4, -1},
     {"UISavedOption"sv, "field"sv, "keyName"sv, "public string keyName; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"UISavedOption"sv, "field"sv, "业丕丄丈丐上三丏丆"sv, "private UIPopupList 业丕丄丈丐上三丏丆; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"UISavedOption"sv, "field"sv, "万与且七东丟丒一丞"sv, "private UIToggle 万与且七东丟丒一丞; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"UISavedOption"sv, "field"sv, "丛专丞丛不且丅丝专"sv, "private UIProgressBar 丛专丞丛不且丅丝专; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"UISavedOption"sv, "property"sv, "丁丑上丌下专丈一丆"sv, "private string 丁丑上丌下专丈一丆"sv, ""sv, 11, -1},
-    {"UISavedOption.丁丑上丌下专丈一丆"sv, "accessor"sv, "get"sv, "private get { } //Length: 95"sv, ""sv, 13, -1},
+    {"UISavedOption"sv, "field"sv, "丙丌丈丛丛丑丛丏丐"sv, "private UIPopupList 丙丌丈丛丛丑丛丏丐; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"UISavedOption"sv, "field"sv, "丅丛且丈万且下丟丝"sv, "private UIToggle 丅丛且丈万且下丟丝; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"UISavedOption"sv, "field"sv, "专一丝不丈丟世丙东"sv, "private UIProgressBar 专一丝不丈丟世丙东; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"UISavedOption"sv, "property"sv, "一且丂业丕万且丆与"sv, "private string 一且丂业丕万且丆与"sv, ""sv, 11, -1},
+    {"UISavedOption.一且丂业丕万且丆与"sv, "accessor"sv, "get"sv, "private get { } //Length: 95"sv, ""sv, 13, -1},
     {"UISavedOption"sv, "method"sv, "UISavedOption"sv, "public UISavedOption() { }"sv, ""sv, 16, -1},
     {"UISavedOption"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
     {"UISavedOption"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
@@ -22,6 +22,6 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"UISavedOption"sv, "method"sv, "SaveProgress"sv, "public void SaveProgress() { }"sv, ""sv, 24, -1},
     {"UISavedOption"sv, "method"sv, "SaveSelection"sv, "public void SaveSelection() { }"sv, ""sv, 26, -1},
     {"UISavedOption"sv, "method"sv, "SaveState"sv, "public void SaveState() { }"sv, ""sv, 28, -1},
-    {"UISavedOption"sv, "method"sv, "丕且丕三专丌丘丌丅"sv, "private string 丕且丕三专丌丘丌丅() { }"sv, ""sv, 30, -1},
+    {"UISavedOption"sv, "method"sv, "丑上丞丙丗东丑七下"sv, "private string 丑上丞丙丗东丑七下() { }"sv, ""sv, 30, -1},
 }};
 }

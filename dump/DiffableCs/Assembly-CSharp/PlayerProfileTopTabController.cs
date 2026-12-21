@@ -2,7 +2,18 @@
 
 internal sealed class PlayerProfileTopTabController : PGBehaviour
 {
-	public enum 一与三丘丝丕三丄一 : int
+	[CompilerGenerated]
+	private sealed class 丆上且丂丙三下丗丘
+	{
+		public int number; //Field offset: 0x10
+
+		public 丆上且丂丙三下丗丘() { }
+
+		internal void 丈丕业不世丗世丂丘() { }
+
+	}
+
+	public enum 丘东丗丛下丄丅丈丛 : int
 	{
 		General = 0,
 		Customization = 1,
@@ -10,17 +21,6 @@ internal sealed class PlayerProfileTopTabController : PGBehaviour
 		History = 3,
 		Achievements = 4,
 		League = 5,
-	}
-
-	[CompilerGenerated]
-	private sealed class 下下丆丙丒万丑丝丕
-	{
-		public int number; //Field offset: 0x10
-
-		public 下下丆丙丒万丑丝丕() { }
-
-		internal void 专业丟万一东专与业() { }
-
 	}
 
 	[SerializeField]
@@ -34,8 +34,8 @@ internal sealed class PlayerProfileTopTabController : PGBehaviour
 
 	private void Start() { }
 
-	internal void 丄丗万东且一专专丁(int 丞丐东丙丟丞丙丆不) { }
+	private void 世七东丐丄丛丅丄丟(int 一丞专万专东丑业丘) { }
 
-	private void 丒丙东丒不不丗丂丒(int 丞丐东丙丟丞丙丆不) { }
+	internal void 业三丛丐丂丅丁且且(int 一丞专万专东丑业丘) { }
 
 }

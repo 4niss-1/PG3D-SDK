@@ -6,36 +6,36 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<与丁东一丛丕不丄丞> <>9__53_0; //Field offset: 0x8
+		public static Predicate<丅丐不丈丐下丒丝丈> <>9__53_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丝不且万丒丕下下丟(与丁东一丛丕不丄丞 mode) { }
+		internal bool 上七丞东丌上丝丘丛(丅丐不丈丐下丒丝丈 mode) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒万丁丐三万七丒丌
+	private sealed class 丘丂丑七丗丘丞丁丄
 	{
-		public 丞与下三一丌丕丕丟 response; //Field offset: 0x10
+		public 丌万丆丛上七丁丛丏 response; //Field offset: 0x10
 
-		public 丒万丁丐三万七丒丌() { }
+		public 丘丂丑七丗丘丞丁丄() { }
 
-		internal bool 丄专丗丆丒丛丘丄丄(丘丑丝三专下丑一万 modeParams) { }
+		internal bool 不万丄丒丄丒业丒丗(丂丞丕丏丑丗丐丕丑 modeParams) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丒上丗丟下丌丅七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙不丛丄丈丗丘丙丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string friendId; //Field offset: 0x20
 		public Func<Boolean> isStillJoining; //Field offset: 0x28
 		public string roomName; //Field offset: 0x30
-		private Task<丞与下三一丌丕丕丟> <request>5__2; //Field offset: 0x38
+		private Task<丌万丆丛上七丁丛丏> <request>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -50,7 +50,7 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丒上丗丟下丌丅七(int <>1__state) { }
+		public 丙不丛丄丈丗丘丙丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,48 +68,48 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 
 	}
 
-	private static MatchmakingConnect 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	internal const string 丙且丅丈丘丒上丈丏; //Field offset: 0x0
-	internal static string 世下且丏丕东世丕丞; //Field offset: 0x8
-	internal static string 万上丐丁与世丈三丞; //Field offset: 0x10
-	internal static string 丌三不上丗且丁丌丒; //Field offset: 0x18
-	internal static string 七丐丒丕丝专丁万丗; //Field offset: 0x20
-	internal static string 丐东丂丕丂丌丘丟世; //Field offset: 0x28
-	internal static string 丞丁丏丟丆万万丂丌; //Field offset: 0x30
-	internal static string 专且丗业丟且丗与丄; //Field offset: 0x38
-	internal static string 三丑且丏丆与丆丁三; //Field offset: 0x40
-	internal static string 丟世丆东丙丈丙丒专; //Field offset: 0x48
-	internal static string 丛丐世七丆丕上丁丞; //Field offset: 0x50
-	internal static string 丌不丁丌丐丟丕下下; //Field offset: 0x58
-	internal static string 且丏专丈且丅丄业丗; //Field offset: 0x60
-	internal static string 丙丏丌丏丝丒下丙下; //Field offset: 0x68
-	internal static string 丄丈世丟丘丞丅丘丝; //Field offset: 0x70
-	internal static string 丒丏丝丁丗丕丟一丁; //Field offset: 0x78
-	internal static string 丗丆丝丅且丆七与与; //Field offset: 0x80
-	internal static string 丐丏丁丑丕不丁丛丌; //Field offset: 0x88
-	internal static string 丙与丄上丙不三丗丅; //Field offset: 0x90
-	internal static string 丌不丑丂丗与丛丙丅; //Field offset: 0x98
-	internal static string 丑丝丅丌一丞丅上丘; //Field offset: 0xA0
-	internal static string 丈一丞上丛一下丝与; //Field offset: 0xA8
-	internal static string 且丈上丗与丒丘丂丒; //Field offset: 0xB0
-	internal static string 万专丑丆丂丂丏专丘; //Field offset: 0xB8
-	internal static string 丙丒丒丙丁专丟丑丐; //Field offset: 0xC0
-	internal static string 业丒丛丛下丐下与丑; //Field offset: 0xC8
+	private static MatchmakingConnect 丏世丑丌且丂业丒世; //Field offset: 0x0
+	internal const string 丌丏丐专东丅万丌丏; //Field offset: 0x0
+	internal static string 且丌丕丐万且东七且; //Field offset: 0x8
+	internal static string 丙七丝三上三丐与三; //Field offset: 0x10
+	internal static string 丟世与丙丈世丆丑丕; //Field offset: 0x18
+	internal static string 丞丁丄丘丐丐丛世丟; //Field offset: 0x20
+	internal static string 丄丏专东丑业上丙丞; //Field offset: 0x28
+	internal static string 上丁专丐一与丕丗丌; //Field offset: 0x30
+	internal static string 世七丐丐一世与丅万; //Field offset: 0x38
+	internal static string 丏下丄丛丁业与丕丙; //Field offset: 0x40
+	internal static string 且一三丙丐丏丝丅七; //Field offset: 0x48
+	internal static string 三下丂下不丕丕东丏; //Field offset: 0x50
+	internal static string 丞丂丂丐丌丆丘业丞; //Field offset: 0x58
+	internal static string 丐三丈丝丆丟上丑丒; //Field offset: 0x60
+	internal static string 丗专丆下万丕丏不丁; //Field offset: 0x68
+	internal static string 东丗丆丅万上丆丆丒; //Field offset: 0x70
+	internal static string 丑世与丂丆不与丛丅; //Field offset: 0x78
+	internal static string 丏丑丈丁不东专丒丅; //Field offset: 0x80
+	internal static string 丏万与丟丘丝世丟业; //Field offset: 0x88
+	internal static string 专丄丈上丕丙一丙丈; //Field offset: 0x90
+	internal static string 丟且丟丌东丄丌专丞; //Field offset: 0x98
+	internal static string 三丑丕丐下丐七丅丂; //Field offset: 0xA0
+	internal static string 丌一且丘丈丒丈丄专; //Field offset: 0xA8
+	internal static string 丌丕丞丞且一丈丅业; //Field offset: 0xB0
+	internal static string 丒三丌丒三且丈丌业; //Field offset: 0xB8
+	internal static string 丏且三万上世丄不丛; //Field offset: 0xC0
+	internal static string 一且下丛三丛不丞丌; //Field offset: 0xC8
 	[CompilerGenerated]
-	private Action 一与丕不丙业丈且丞; //Field offset: 0x20
+	private Action 七丙丙上丄专不上丆; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丝丐丛七丏丁丘丁且; //Field offset: 0x28
-	private Task<丞与下三一丌丕丕丟> 丙丈一丆丛七丞上丒; //Field offset: 0x30
-	private 丘丑丝三专下丑一万 丝一与上不世丑下丐; //Field offset: 0x38
-	private 丆丙丈世丘上丟丑丌 七专一三三丁一丝万; //Field offset: 0x40
-	private bool 三不丝丙上丙丗东丆; //Field offset: 0x48
-	private 世丐七万专丙丙一一 不丒万七丁丗与丕丄; //Field offset: 0x50
-	private bool 丟丂丄不丈丏丄丏专; //Field offset: 0x58
-	private Action 丁东业丙且丟七三且; //Field offset: 0x60
-	private 丘丑丝三专下丑一万 三丗业下丂东丆丑丂; //Field offset: 0x68
-	private 丞与下三一丌丕丕丟 下一丞业丆丄丈丐丌; //Field offset: 0x70
+	private Action 丈专丞丅七丄丅且且; //Field offset: 0x28
+	private Task<丌万丆丛上七丁丛丏> 业丟丌丌丞专丂丗与; //Field offset: 0x30
+	private 丂丞丕丏丑丗丐丕丑 丟不丂丘一下丝上丅; //Field offset: 0x38
+	private 丗丄丏丘七专丏七世 丐三与与专丁专下丕; //Field offset: 0x40
+	private bool 且丂丘东丑世丅与专; //Field offset: 0x48
+	private 丏七丙丆东丝丕丛丛 世丞丅且丗丞丏丟三; //Field offset: 0x50
+	private bool 丞丄七丏世下丕业且; //Field offset: 0x58
+	private Action 丌丐丗丛丕丕上丝专; //Field offset: 0x60
+	private 丂丞丕丏丑丗丐丕丑 丑丏丑丐丌丏丆丁丙; //Field offset: 0x68
+	private 丌万丆丛上七丁丛丏 三世丂丙上丝丁丞三; //Field offset: 0x70
 
-	internal event Action 一与丕不丙业丈且丞
+	internal event Action 七丙丙上丄专不上丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -117,7 +117,7 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丝丐丛七丏丁丘丁且
+	internal event Action 丈专丞丅七丄丅且且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -125,14 +125,14 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	public static MatchmakingConnect 上业三三专丝世业世
-	{
-		 get { } //Length: 364
-	}
-
-	public bool 丐世丈一丌丁丈丙业
+	public bool 丅与万且丈世丌丅丅
 	{
 		 get { } //Length: 9
+	}
+
+	public static MatchmakingConnect 三丄丌丛丏丅与丗丏
+	{
+		 get { } //Length: 364
 	}
 
 	private static MatchmakingConnect() { }
@@ -149,51 +149,51 @@ internal sealed class MatchmakingConnect : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丐丕七丏丈丞一万(丞与下三一丌丕丕丟 丂丂业丏丆且万丛丞) { }
-
-	private void 七丞丑丈万业丟丗不(丘丑丝三专下丑一万 七丒不世万三与丙丌, 丞与下三一丌丕丕丟 丂丂业丏丆且万丛丞) { }
-
-	internal void 丄丞丌丂丈丗丅丈上() { }
+	private void 丁上专七丛丅丟上与() { }
 
 	[CompilerGenerated]
-	internal void 万丂下一丐丂丛丁业(Action 丞丟丙丅下万丒丙七) { }
+	internal void 七与上丅丏下丏丞且(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private ValueTuple<Int32[], Int32[], Int32[]> 丄七世一世丟丄万丕(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, 三丙丐万丁丅且丌丄[] 丗丒丞上丘丄三丁业) { }
+
+	internal void 丄七丟且不丈万一与(int 下丛七丝世一丆与丘) { }
 
 	[CompilerGenerated]
-	internal void 万丂丐三下丄丙丈业(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丅三丝丗丅丝一与丘(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 万丛丕丅上丟专丁丘() { }
+	private bool 丅与东不下三丞丌丈(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, out 丂丞丕丏丑丗丐丕丑 丘丞且专上丐且且丏, out 丌万丆丛上七丁丛丏 专丂业七三万东三且) { }
 
-	private void 丌丘丏业丝不丄三专() { }
+	private void 上丅三丘丅上万丏三(丂丞丕丏丑丗丐丕丑 丂不万丛不且七且一, 丌万丆丛上七丁丛丏 专丂业七三万东三且) { }
+
+	private void 不上丄七丝丅丙丗业() { }
+
+	internal bool 与丗专与东丒丒上丕(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, SceneInfo 一世且丅丏丆丒丐丂, int 丑且丑丛丗丐丛丘丂, int 世与不七丅丑丌与丞, float 三与丞东下上东万上, float 丝丗丐业丆丄上丝下, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞 = null, String[] 且七丅丛丏东丑丞不 = null, String[] 丝且七东东丘万丝丌 = null, bool 一下一丝丄上丌丝东 = false) { }
+
+	internal bool 与丗专与东丒丒上丕(bool 丕丄且丆东且丕一丑 = true) { }
+
+	internal void 丐丂丏上丙七丁丄丕() { }
+
+	internal bool 丑丑丗丈不万七丅丗(Action 丂上丆丛丈丞七不丏) { }
+
+	internal static bool 专三一丗丂丅丛与丘() { }
+
+	[IteratorStateMachine(typeof(丙不丛丄丈丗丘丙丁))]
+	internal static IEnumerator 专不与丛丏丂丂丂丂(string 三丆七丗一丁万丄世, string 丈下世与丞丆丛丐丈, Func<Boolean> 丆丘丛丆且不与丏上) { }
+
+	internal static void 丕三与丝专万丛丛丝(string 丕且丌丒不专丂不下, string 专丙不且丂丒丅业丙 = null, string 丂丒丕丏丂丛丂上丝 = null) { }
+
+	private 丂丞丕丏丑丗丐丕丑 丘丆三丛丙丝丗与与(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, SceneInfo 一世且丅丏丆丒丐丂, SceneInfo[] 与万丒丞丆丏上专丅, int 丑且丑丛丗丐丛丘丂, int 世与不七丅丑丌与丞, float 三与丞东下上东万上, float 丝丗丐业丆丄上丝下, 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞, String[] 且七丅丛丏东丑丞不, String[] 丝且七东东丘万丝丌, bool 一下一丝丄上丌丝东) { }
 
 	[CompilerGenerated]
-	internal void 不丂一丙丕七世丛专(Action 丞丟丙丅下万丒丙七) { }
+	internal void 业丄且丗丗丘丈上七(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static void 与丑丒三丙万丏丂丆(string 下丝丛丐丟丒丆与不, string 万三丐专丈丞三丏世 = null, string 丝丑业丝万丌且七三 = null) { }
+	internal bool 丛下上且丛丐丑不丄(Dictionary<丅丐不丈丐下丒丝丈, 三丙丐万丁丅且丌丄[]> 丗丒丞上丘丄三丁业, 丏七丙丆东丝丕丛丛 丛七丁丒且丙三丌丈) { }
 
-	[IteratorStateMachine(typeof(丕丒上丗丟下丌丅七))]
-	internal static IEnumerator 与丒丕丛与丙丌丄丘(string 世丕丒三不一丈丌丕, string 丞丘丌专丑上丕下丐, Func<Boolean> 丌与业上东丆万丏与) { }
+	internal void 丝丑丅丝丕七万丟丟() { }
 
-	internal void 与业丅丐丄丄专不一(int 丘丛下万丆下丑万丄) { }
-
-	private 丘丑丝三专下丑一万 丏上丅丂丅丏丗丄丝(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, SceneInfo 丐东丕且东丑万丑丆, SceneInfo[] 丐一七丞丘丏丏丗丘, int 丑万专丟专东不业丈, int 世丌业丘且万丐丛丗, float 下东一丄丗丞丟三丄, float 不丛业丏丒一丂丙丅, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七, String[] 丈丙丗丘丆丗丙丘丕, String[] 且一丙下不丏世丟丆, bool 世与丄丅丈世三丅不) { }
-
-	internal bool 丒东丘丌与丕丁专一(Dictionary<与丁东一丛丕不丄丞, 丒下一世丗丕与丅万[]> 丁且丞丛丗万专丟丞, 世丐七万专丙丙一一 业万七丘丛七丕且丆) { }
-
-	internal static bool 专与丈丗一丛万丂三() { }
+	private void 丝丙丈丌专丞东丘丙(丌万丆丛上七丁丛丏 专丂业七三万东三且) { }
 
 	[CompilerGenerated]
-	internal void 专丕丗不丘丙丅万且(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 且丙三丞丐丘与东丌() { }
-
-	private bool 丕一丒丘丛丁丝丘万(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, out 丘丑丝三专下丑一万 三上丘万丕丅丐万不, out 丞与下三一丌丕丕丟 丂丂业丏丆且万丛丞) { }
-
-	internal bool 世丗上下丘世不七七(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, SceneInfo 丐东丕且东丑万丑丆, int 丑万专丟专东不业丈, int 世丌业丘且万丐丛丗, float 下东一丄丗丞丟三丄, float 不丛业丏丒一丂丙丅, 世不上丒丈丅三丄丛 丝下丕丕上丌上七七 = null, String[] 丈丙丗丘丆丗丙丘丕 = null, String[] 且一丙下不丏世丟丆 = null, bool 世与丄丅丈世三丅不 = false) { }
-
-	internal bool 世丗上下丘世不七七(bool 丟丅丗下上丏丒丌与 = true) { }
-
-	private ValueTuple<Int32[], Int32[], Int32[]> 丙世与丕丅丘丞丛丈(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, 丒下一世丗丕与丅万[] 丁且丞丛丗万专丟丞) { }
-
-	internal bool 东上丘万丙丛丂七与(Action 三丅万下丄丝丒丕丁) { }
+	internal void 丞三下丗丕丛丅丆丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

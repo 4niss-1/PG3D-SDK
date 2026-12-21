@@ -6,23 +6,23 @@ internal sealed class MatchHistoryItemView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丙丒与丂丒丐业世一, Boolean> <>9__22_0; //Field offset: 0x8
+		public static Func<丒与三丄丞丅丂丘七, Boolean> <>9__22_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 下丑丗丕丄丟丐上七(丙丒与丂丒丐业世一 x) { }
+		internal bool 丒丏丑不丂一丞丟丏(丒与三丄丞丅丂丘七 x) { }
 
 	}
 
-	private const string 丐一业专上三丘丏下; //Field offset: 0x0
-	private const string 且七丙不丄业不丏上; //Field offset: 0x0
-	private const string 丁丄丟丘丐与丌丕东; //Field offset: 0x0
-	private const string 丗丒丌丘不丘上专丈; //Field offset: 0x0
-	private const string 丈丘丛丑丑且丄一丈; //Field offset: 0x0
-	private const string 丞丞丗丌丌三世丙丐; //Field offset: 0x0
-	private const string 丗丛下与一丗专丐丁; //Field offset: 0x0
+	private const string 丅丈专丒丈丐业丟丅; //Field offset: 0x0
+	private const string 丂三丛丝丁丘丑丒业; //Field offset: 0x0
+	private const string 丏丄专一丂丄下丐丏; //Field offset: 0x0
+	private const string 丈丄三丗专丁丛七丈; //Field offset: 0x0
+	private const string 丑丗丗三丟丂丑丌丛; //Field offset: 0x0
+	private const string 丂丙世丙丟丑不丂丟; //Field offset: 0x0
+	private const string 业丈丒丕东丆丝丌丘; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _loadingGO; //Field offset: 0x50
 	[SerializeField]
@@ -49,8 +49,8 @@ internal sealed class MatchHistoryItemView : PGBehaviour
 	private List<GameObject> bluePlayerObjects; //Field offset: 0xA8
 	[SerializeField]
 	private List<GameObject> redPlayerObjects; //Field offset: 0xB0
-	internal 丁丕丟丟丐丐专丈一 丞丛东丞丕且且上且; //Field offset: 0xB8
-	private bool 丁三丂丄且丐不与丏; //Field offset: 0xC0
+	internal 丒丒丙丑东丞与丒丒 丁不世丟丘一丐东且; //Field offset: 0xB8
+	private bool 且上丁东丁与丌丝一; //Field offset: 0xC0
 
 	public MatchHistoryItemView() { }
 
@@ -58,26 +58,26 @@ internal sealed class MatchHistoryItemView : PGBehaviour
 
 	public void ShowHistoryCell10v10Scroll() { }
 
-	private void 七业丄丂万丂丝丂丌() { }
+	private void 一丐专丞丆一丐专丑(bool 丞下万丝丝下丘丑丑) { }
 
-	private void 万丁万下丕万丕丙丑() { }
-
-	internal void 下丘丙丘下丆丕丕七() { }
-
-	private void 下丝丒丅丂不丈万丗() { }
+	private void 丁七丈专一丛东万与() { }
 
 	[CompilerGenerated]
-	internal static void 与业丞且丂一专下万(List<GameObject> 丞世丟丐丄丆一不丞) { }
+	internal static void 丂丄上且丂丅丂丄丌(List<GameObject> 且七且丄上丌丂上东) { }
 
-	private void 与丟丞三三丅七不下(bool 丐丝丅丑与三丐丞丑) { }
+	internal void 与一七丕丁丅丗且三() { }
+
+	private void 与丗丞七万丞专丛世() { }
 
 	[CompilerGenerated]
-	internal static void 丏万丁丘世丘丟丂丆(GameObject 丞七且上丆上丌丅丝) { }
+	internal static void 丘与丘丑丏三丌丞七(GameObject 不业丞丌三丆丏丛丟) { }
 
-	private void 丗丐下专与丁丟专丟() { }
+	private void 业一丕丝下丑丗丝东() { }
 
-	private void 且丙丝丘丝丗一丅业() { }
+	internal void 东丆丅丗丒丐三丅丐(丒丒丙丑东丞与丒丒 不丒上七世丆专丁丒, bool 丞下万丝丝下丘丑丑 = false) { }
 
-	internal void 业万丝不一东丝世万(丁丕丟丟丐丐专丈一 丁丒一丟三丒下丛专, bool 丐丝丅丑与三丐丞丑 = false) { }
+	private void 东与丏丙与三与丞七() { }
+
+	private void 东专不世丗丛丂丕丄() { }
 
 }

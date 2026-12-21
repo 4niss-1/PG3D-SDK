@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlacebleItemsListUI.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "PlacebleItemsListUI"sv, "public class PlacebleItemsListUI : PGBehaviour"sv, ""sv, 3, -1},
-    {"PlacebleItemsListUI"sv, "class"sv, "丄上世丙一丝丟丗东"sv, "private sealed class 丄上世丙一丝丟丗东"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"PlacebleItemsListUI.丄上世丙一丝丟丗东"sv, "field"sv, "item"sv, "public string item; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"PlacebleItemsListUI.丄上世丙一丝丟丗东"sv, "method"sv, "丄上世丙一丝丟丗东"sv, "public 丄上世丙一丝丟丗东() { }"sv, ""sv, 10, -1},
-    {"PlacebleItemsListUI.丄上世丙一丝丟丗东"sv, "method"sv, "丟丕丅丒专丅万万丗"sv, "internal bool 丟丕丅丒专丅万万丗(PlaceableItemButton x) { }"sv, ""sv, 12, -1},
+    {"PlacebleItemsListUI"sv, "class"sv, "丅丗丙丗专丘三下丕"sv, "private sealed class 丅丗丙丗专丘三下丕"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"PlacebleItemsListUI.丅丗丙丗专丘三下丕"sv, "field"sv, "item"sv, "public string item; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"PlacebleItemsListUI.丅丗丙丗专丘三下丕"sv, "method"sv, "丅丗丙丗专丘三下丕"sv, "public 丅丗丙丗专丘三下丕() { }"sv, ""sv, 10, -1},
+    {"PlacebleItemsListUI.丅丗丙丗专丘三下丕"sv, "method"sv, "三丛专业丂丗世三七"sv, "internal bool 三丛专业丂丗世三七(PlaceableItemButton x) { }"sv, ""sv, 12, -1},
     {"PlacebleItemsListUI"sv, "field"sv, "selectableButtonController"sv, "public SelectableButtonController selectableButtonController; //Field offset: 0x50"sv, ""sv, 16, 80},
     {"PlacebleItemsListUI"sv, "field"sv, "miniPool"sv, "private MiniPoolMonoBehaviour miniPool; //Field offset: 0x58"sv, "[SerializeField]"sv, 18, 88},
     {"PlacebleItemsListUI"sv, "field"sv, "scrollView"sv, "private UIScrollView scrollView; //Field offset: 0x60"sv, "[SerializeField]"sv, 20, 96},
     {"PlacebleItemsListUI"sv, "field"sv, "scrollViewHelper"sv, "private ScrollViewHelper scrollViewHelper; //Field offset: 0x68"sv, "[SerializeField]"sv, 22, 104},
-    {"PlacebleItemsListUI"sv, "field"sv, "丂丌三丄三丝一丟丗"sv, "private List<PlaceableItemButton> 丂丌三丄三丝一丟丗; //Field offset: 0x70"sv, ""sv, 23, 112},
+    {"PlacebleItemsListUI"sv, "field"sv, "丞东丕丕丞丙不丈丟"sv, "private List<PlaceableItemButton> 丞东丕丕丞丙不丈丟; //Field offset: 0x70"sv, ""sv, 23, 112},
     {"PlacebleItemsListUI"sv, "method"sv, "PlacebleItemsListUI"sv, "public PlacebleItemsListUI() { }"sv, ""sv, 25, -1},
-    {"PlacebleItemsListUI"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(string 且专丌丄丛丅丛丑丏, string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂, string 万丙且丕丑丛丕下下) { }"sv, ""sv, 27, -1},
-    {"PlacebleItemsListUI"sv, "method"sv, "上不丈世丞三下且下"sv, "internal void 上不丈世丞三下且下() { }"sv, ""sv, 29, -1},
-    {"PlacebleItemsListUI"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒(string 且专丌丄丛丅丛丑丏, string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂) { }"sv, ""sv, 31, -1},
+    {"PlacebleItemsListUI"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁) { }"sv, ""sv, 27, -1},
+    {"PlacebleItemsListUI"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁, string 丂丛且丒且丈上不东) { }"sv, ""sv, 29, -1},
+    {"PlacebleItemsListUI"sv, "method"sv, "专丐丑丆七丑丅一东"sv, "internal void 专丐丑丆七丑丅一东() { }"sv, ""sv, 31, -1},
 }};
 }

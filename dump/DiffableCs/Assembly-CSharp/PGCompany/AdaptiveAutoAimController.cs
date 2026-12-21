@@ -6,21 +6,21 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丆七与丗与丈丆丙三, Int32> <>9__30_0; //Field offset: 0x8
-		public static Func<丈丆丌业三一丛丈七, Decimal> <>9__30_1; //Field offset: 0x10
+		public static Func<下丟且丅丆且丏丐丟, Int32> <>9__30_0; //Field offset: 0x8
+		public static Func<一且丝丏丘上三丈丆, Decimal> <>9__30_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 一不万丆丕丟专丒丄(丆七与丗与丈丆丙三 x) { }
+		internal int 丕七丐七丕世业三下(下丟且丅丆且丏丐丟 x) { }
 
-		internal decimal 丙丞七与万丕世丐丈(丈丆丌业三一丛丈七 x) { }
+		internal decimal 丙业丕丏丙丝七与丂(一且丝丏丘上三丈丆 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 不七万丝丙丁上丕业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丅下三丅专丐丛丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不七万丝丙丁上丕业(int <>1__state) { }
+		public 不丅下三丅专丐丛丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,20 +58,20 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 丞丒丁下上上业与丅; //Field offset: 0x0
-	internal static readonly string 丒不丆丝一丟丟世与; //Field offset: 0x8
-	internal static readonly string 世与万丛丄丅业丅丄; //Field offset: 0x10
-	internal static readonly string 上专一与一丑万业丄; //Field offset: 0x18
-	private static AdaptiveAutoAimController 丛丗丝丌丒专丘丏丂; //Field offset: 0x20
-	private 与丅丑丝丐丈丁丏丟 丗丁下三丁丕丏丈东; //Field offset: 0x50
-	private Dictionary<七丛世丛丒且一丐丞, Single> 七丅专丛丝万丞丐东; //Field offset: 0x58
+	private static Action 专且下上丘丘下丏下; //Field offset: 0x0
+	internal static readonly string 丆丅丄丑丄万丙丂且; //Field offset: 0x8
+	internal static readonly string 丐且丘丌下丂丁丆丆; //Field offset: 0x10
+	internal static readonly string 与丗丞丛东万丏丝丄; //Field offset: 0x18
+	private static AdaptiveAutoAimController 丏世丑丌且丂业丒世; //Field offset: 0x20
+	private 丄丏丌丐且丏丛且丁 丐丂丗丐丞丁七丝上; //Field offset: 0x50
+	private Dictionary<丌与丒丞世丞丆丆世, Single> 七丏丆丛丂丘丕万丌; //Field offset: 0x58
 	[CompilerGenerated]
-	private int <丅丄丞丕丛丄丁丕业>k__BackingField; //Field offset: 0x60
+	private int <丒丈东丑丙丈世丈七>k__BackingField; //Field offset: 0x60
 	[CompilerGenerated]
-	private int <东丑丛丂丅上业丄下>k__BackingField; //Field offset: 0x64
-	private Coroutine 丄业七丌丆丛丐丆丒; //Field offset: 0x68
+	private int <与业丁丆丞不东丒丏>k__BackingField; //Field offset: 0x64
+	private Coroutine 一专丅专丒不丅丞丄; //Field offset: 0x68
 
-	internal static event Action 丞丒丁下上上业与丅
+	internal static event Action 专且下上丘丘下丏下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -79,7 +79,7 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 		internal remove { } //Length: 238
 	}
 
-	internal int 三丞丛不丁丈专丏丗
+	internal int 丈丄不且丁万不三丕
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -87,17 +87,17 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 		private set { } //Length: 4
 	}
 
-	internal static AdaptiveAutoAimController 丑一三丏不丞上丅万
+	internal int 上与丞且丌丘下且丂
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 4
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal static AdaptiveAutoAimController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 340
-	}
-
-	internal int 且丒丌丏业丅丝丟丙
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 4
-		[CompilerGenerated]
-		private set { } //Length: 4
 	}
 
 	private static AdaptiveAutoAimController() { }
@@ -108,51 +108,51 @@ internal sealed class AdaptiveAutoAimController : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 七丌丏丈三且丌丘上() { }
+	private void 七丑丕丕丝丕三丞七(string 丞丌一丅丘丙丁下丂) { }
 
-	private void 七丕丝丞丑上丝七与(DateTime 且与上丘丈丛丌丅一, decimal 东东丒丟丄丗丁丁丑) { }
-
-	private void 丅丟丙丞丙东世七丌() { }
-
-	private float 丆三丌丈不丕一丛不() { }
+	private void 丅丏不丁上东丝丏丛() { }
 
 	[CompilerGenerated]
-	internal static void 万丄丛丞万丗万丏一(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 万丂七丈丙丝丛丄上(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丈专且下丙丑丐丒丏(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
-
-	[CompilerGenerated]
-	internal int 三丄业下丆不丂丅丄() { }
+	private void 万不丅专丏丂丝丞专(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
 	[CompilerGenerated]
-	internal int 三与东丐且丁专丟下() { }
+	private void 丈丗上丂上丞丂万丟(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal static float 上丅三丙丛丘丒丈丂(七丛世丛丒且一丐丞 丙丄丄且丈与七东丁) { }
+	private void 下丌七丕丅不专丘丞(object 丈丌与东不丁丌丏东, 丌丗丘丒丒丗丌七丛 世与丄不丕上世丄丆) { }
 
-	private float 下不丈丑七且丗丐丐(七丛世丛丒且一丐丞 丙丄丄且丈与七东丁) { }
+	private void 下业专下丄丂丝丗丕() { }
 
-	internal static AdaptiveAutoAimController 丌丗丆丌不丑丝世下() { }
+	private float 不业丄一丙丐不丈七(丌与丒丞世丞丆丆世 专丈世丟七丘丅丝与) { }
 
-	[CompilerGenerated]
-	private void 丑丘丝三丙丂下专丄(int 丞丟丙丅下万丒丙七) { }
+	private void 丐与丅丅丗万丅丝与() { }
 
-	private void 丒丂东丒丝丝丈专丘() { }
-
-	private void 丗丐丛丏丛丂丅业丄(string 万丟丈不丅丙丁丄不) { }
+	internal static float 丒丙世不业东世下丁(丌与丒丞世丞丆丆世 专丈世丟七丘丅丝与) { }
 
 	[CompilerGenerated]
-	private void 丕东丆丒丂丆丕与丘(int 丞丟丙丅下万丒丙七) { }
+	internal int 专一丈业下丌丏丅丅() { }
 
-	private void 世丑丕丂世丌丙丗丁() { }
-
-	private void 丛丆专丘下丘业丝丙() { }
+	internal static AdaptiveAutoAimController 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	internal static void 丝丆世丒丗丒丅丕丝(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 且丌丝丂丙丑丙丟丆(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(不七万丝丙丁上丕业))]
-	private IEnumerator 丞丌丄丒七七万丙上() { }
+	[CompilerGenerated]
+	private void 且且丁丈丆上下丌丙(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丟丌三一丏丄不东丟(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
+	private float 丕七丐与且专丈丈丂() { }
+
+	private void 丕下丌丛丞一上丄丙() { }
+
+	private void 丘丞且丕三丝丞丅三(DateTime 丛世三丘且丝世丞丘, decimal 万丆下丛丕丄专不丘) { }
+
+	[IteratorStateMachine(typeof(不丅下三丅专丐丛丂))]
+	private IEnumerator 丛丌丒万丞丅丄七不() { }
+
+	[CompilerGenerated]
+	internal int 丝丆丏丅东七丐业丛() { }
+
+	private void 丝丛丅丒丕丟丐丛丁() { }
 
 }

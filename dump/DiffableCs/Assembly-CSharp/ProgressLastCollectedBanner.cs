@@ -3,7 +3,7 @@
 internal sealed class ProgressLastCollectedBanner : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 东丂丑丂一丁丆丌一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丟丕专丞丏丅丕丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ProgressLastCollectedBanner : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丂丑丂一丁丆丌一(int <>1__state) { }
+		public 丘丟丕专丞丏丅丕丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,8 +42,8 @@ internal sealed class ProgressLastCollectedBanner : PGBehaviour
 
 	[SerializeField]
 	private SimpleBunner lastRewardCollected; //Field offset: 0x50
-	private 与万丒丆丟丏丂丘万 不丛丌丄丙且七丑丂; //Field offset: 0x58
-	private Coroutine 丕丏丅丅丙丈丆丄丛; //Field offset: 0x60
+	private 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x58
+	private Coroutine 七丈丏丟丅一专丝三; //Field offset: 0x60
 
 	public ProgressLastCollectedBanner() { }
 
@@ -51,11 +51,11 @@ internal sealed class ProgressLastCollectedBanner : PGBehaviour
 
 	protected void OnEnable() { }
 
-	private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 业丛丗与丟丄丗丛不) { }
+	private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 与专丐丑且业丄三丛) { }
 
-	[IteratorStateMachine(typeof(东丂丑丂一丁丆丌一))]
-	private IEnumerator 不丗丞丈丈丟丈下业() { }
+	[IteratorStateMachine(typeof(丘丟丕专丞丏丅丕丑))]
+	private IEnumerator 世丐丞万上上丑东且() { }
 
-	internal void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	internal void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

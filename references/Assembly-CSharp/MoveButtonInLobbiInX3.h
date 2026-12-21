@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/MoveButtonInLobbiInX
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MoveButtonInLobbiInX3"sv, "public class MoveButtonInLobbiInX3 : MonoBehaviour"sv, ""sv, 3, -1},
     {"MoveButtonInLobbiInX3"sv, "field"sv, "yX3"sv, "public float yX3; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"MoveButtonInLobbiInX3"sv, "field"sv, "丙业丝业专丂且与一"sv, "private Transform 丙业丝业专丂且与一; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"MoveButtonInLobbiInX3"sv, "field"sv, "丄丛丟丑丁丄丟万东"sv, "private float 丄丛丟丑丁丄丟万东; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"MoveButtonInLobbiInX3"sv, "field"sv, "七下东丁丏万丝下一"sv, "private bool 七下东丁丏万丝下一; //Field offset: 0x34"sv, ""sv, 8, 52},
+    {"MoveButtonInLobbiInX3"sv, "field"sv, "丟丞世专上丆七丑丟"sv, "private Transform 丟丞世专上丆七丑丟; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"MoveButtonInLobbiInX3"sv, "field"sv, "一丌丆不丌且丞东下"sv, "private float 一丌丆不丌且丞东下; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"MoveButtonInLobbiInX3"sv, "field"sv, "丑与万世丛丆丁丝七"sv, "private bool 丑与万世丛丆丁丝七; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"MoveButtonInLobbiInX3"sv, "method"sv, "MoveButtonInLobbiInX3"sv, "public MoveButtonInLobbiInX3() { }"sv, ""sv, 10, -1},
     {"MoveButtonInLobbiInX3"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"MoveButtonInLobbiInX3"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"MoveButtonInLobbiInX3"sv, "method"sv, "丘丛丟丈不专不丌丆"sv, "private void 丘丛丟丈不专不丌丆() { }"sv, ""sv, 16, -1},
+    {"MoveButtonInLobbiInX3"sv, "method"sv, "丗丞丝与一东丂七丂"sv, "private void 丗丞丝与一东丂七丂() { }"sv, ""sv, 16, -1},
 }};
 }

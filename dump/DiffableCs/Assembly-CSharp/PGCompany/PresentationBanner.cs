@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-public class PresentationBanner : BannerWindowWithBack, 丞且世东丟世万丒东
+public class PresentationBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private PresentationContainer presentationContainer; //Field offset: 0x1A8
@@ -21,6 +21,6 @@ public class PresentationBanner : BannerWindowWithBack, 丞且世东丟世万丒
 
 	public override void TurnOn() { }
 
-	internal static void 丑丛丒七七专且三丞(string 世一三丛丁三丏专万, string 丞丂丘丘丌丗丘丛丂) { }
+	internal static void 丈丗丕与业七世丙丕(string 丞丞丙丘丟一且上丐, string 丒丕丟丞丘丑丑且与) { }
 
 }

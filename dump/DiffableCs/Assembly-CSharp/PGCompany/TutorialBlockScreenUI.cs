@@ -12,20 +12,20 @@ internal sealed class TutorialBlockScreenUI : PGBehaviour
 	private List<GameObject> _objectsToDisableOnLoading; //Field offset: 0x68
 	[SerializeField]
 	private bool hideContentOnLoading; //Field offset: 0x70
-	private UIWidget 上丅丌丘丟不一东丈; //Field offset: 0x78
-	private float 丙丏丂三丆丄丙且且; //Field offset: 0x80
+	private UIWidget 且专专丅与丒丛七业; //Field offset: 0x78
+	private float 丅与丟丈丞丅丟丟七; //Field offset: 0x80
 
-	internal float 七丟上丝不丐丛丆丗
-	{
-		internal get { } //Length: 397
-	}
-
-	public UIWidget 下上丐专丈丒七七业
+	public UIPanel 丄丘东丙万丂丂与下
 	{
 		 get { } //Length: 5
 	}
 
-	public UIPanel 业丏东丛丗丛丙丈丒
+	internal float 下东丙丝七丛丒丞世
+	{
+		internal get { } //Length: 397
+	}
+
+	public UIWidget 丐丙丄与下丒丄丆丄
 	{
 		 get { } //Length: 5
 	}
@@ -40,8 +40,8 @@ internal sealed class TutorialBlockScreenUI : PGBehaviour
 
 	private void Update() { }
 
-	internal float 下万丄丙丅丏不丞丞() { }
+	internal void 丆丗丛上丝丆丞下丅(UIWidget 丗丛与丝丂丟业上丗) { }
 
-	internal void 世且不丕丟万世丐三(UIWidget 上世业且丁丝且丆丘) { }
+	internal float 丛专专万丆丏丐东下() { }
 
 }

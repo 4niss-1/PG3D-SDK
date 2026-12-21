@@ -13,48 +13,48 @@ internal sealed class ClanLootBoxController : Singleton<ClanLootBoxController>
 
 		public <>c() { }
 
-		internal bool 丙丑丗丘专下丙丅丄(string k) { }
+		internal bool 丌丞业三丄丆且丅丕(string k) { }
 
-		internal bool 东专丘东丈一不丙三(string k) { }
+		internal bool 丕三丈东丌丐不下丟(string k) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈万丒丅与一不专业
+	private sealed class 丟丞丏丟丘一丙三丐
 	{
 		public ClanLootBoxController <>4__this; //Field offset: 0x10
-		public 专七丆丈上三丘东丒 obtainParams; //Field offset: 0x18
+		public 东丆世丒丘丞丏东丝 obtainParams; //Field offset: 0x18
 		public string commandIndex; //Field offset: 0xF8
-		public Action<List`1<上丕丂业丈丐七丆上>> onOpened; //Field offset: 0x100
+		public Action<List`1<七丗丛丁丗与三不万>> onOpened; //Field offset: 0x100
 		public Action<String> onRefused; //Field offset: 0x108
 
-		public 丈万丒丅与一不专业() { }
+		public 丟丞丏丟丘一丙三丐() { }
 
-		internal void 丌丘丈丛丟丞丏丆丌(上世与与丅丝世丞丛 callback) { }
+		internal void 与上丑世丛丅业丒丐(丞上一一丅丑不丄丒 callback) { }
 
-		internal void 丙丗不丞世丒丕不万(上世与与丅丝世丞丛 _) { }
+		internal void 世万且丄且丒丌丒与(丞上一一丅丑不丄丒 _) { }
 
 	}
 
-	internal static string 世丄丐丄丘东丂七丂; //Field offset: 0x0
-	private const int 丕丈丑丗业不丌上丒; //Field offset: 0x0
-	private const string 万东丂一丁丌万丐一; //Field offset: 0x0
-	internal static string 丝世东丄一丅丁丑丏; //Field offset: 0x8
-	internal static string 丐丘丄丆上丗且丄且; //Field offset: 0x10
-	internal static string 丐丘业上丒万不丄业; //Field offset: 0x18
+	internal static string 专与丄丂与丘业丗与; //Field offset: 0x0
+	private const int 丄丐与万丒东丁丐世; //Field offset: 0x0
+	private const string 丂丆丌丟七上丏丐丞; //Field offset: 0x0
+	internal static string 丆上丛东丆丑三丕七; //Field offset: 0x8
+	internal static string 丄一丑与丏丄丁七丑; //Field offset: 0x10
+	internal static string 丕一丟丙不丛丒丒下; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action 东一丕东丑丌丒三丌; //Field offset: 0x20
+	private static Action 丟丅万丞专丟丆丆丌; //Field offset: 0x20
 	[CompilerGenerated]
-	private static Action 且丂万丙丘且丑丙业; //Field offset: 0x28
-	private readonly List<丁万丟丒丒丕一丂丝> 丐与专丞丂丕丅丆丙; //Field offset: 0x20
-	private readonly Dictionary<丛世与丌专丌三且丘, 上丕丂业丈丐七丆上> 万东三丆丁下丑专丑; //Field offset: 0x28
+	private static Action 丌丌丂丁丆丁丟丄丏; //Field offset: 0x28
+	private readonly List<丗丕一万三丘丏丄丕> 丒不世丒丙丞下丗万; //Field offset: 0x20
+	private readonly Dictionary<丕上丂丑丗丈且丝丘, 七丗丛丁丗与三不万> 丕丟丆丙且丞丅不丘; //Field offset: 0x28
 	[CompilerGenerated]
-	private bool <丄丈丟东东丄七丑世>k__BackingField; //Field offset: 0x30
-	private readonly Dictionary<Int32, ClanLootBoxData> 万一三东丌丄丅丗丛; //Field offset: 0x38
-	private 一丈业丆丅丒丑业且 丁丛且丌且丁丕丐丘; //Field offset: 0x40
-	private Nullable<丟与丌丘与丑丐丒丞> 丕丁丑三一下丆上与; //Field offset: 0x48
+	private bool <丕世丂丑丆丘丂丑万>k__BackingField; //Field offset: 0x30
+	private readonly Dictionary<Int32, ClanLootBoxData> 丝丄与且丆丑七丟七; //Field offset: 0x38
+	private 丐七丂下丕丛丆丘东 丟丛不丟丝上丒丘丑; //Field offset: 0x40
+	private Nullable<丙丑一万丕一丟丂丐> 丏丘丕丌丟丁上不丗; //Field offset: 0x48
 
-	internal static event Action 且丂万丙丘且丑丙业
+	internal static event Action 丌丌丂丁丆丁丟丄丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -62,7 +62,7 @@ internal sealed class ClanLootBoxController : Singleton<ClanLootBoxController>
 		internal remove { } //Length: 242
 	}
 
-	internal static event Action 东一丕东丑丌丒三丌
+	internal static event Action 丟丅万丞专丟丆丆丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -70,12 +70,17 @@ internal sealed class ClanLootBoxController : Singleton<ClanLootBoxController>
 		internal remove { } //Length: 242
 	}
 
-	internal 一丈业丆丅丒丑业且 一丈业丆丅丒丑业且
+	internal List<丗丕一万三丘丏丄丕> 一与丏东业丐不丝丙
 	{
-		internal get { } //Length: 142
+		internal get { } //Length: 2432
 	}
 
-	internal bool 丁且丞三且专丝上世
+	internal bool 丄万丆且专丄万丗东
+	{
+		internal get { } //Length: 57
+	}
+
+	internal bool 三一丗丟上丞不丘三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -83,30 +88,25 @@ internal sealed class ClanLootBoxController : Singleton<ClanLootBoxController>
 		private set { } //Length: 4
 	}
 
-	private long 丁丟丏业业丝丟丕业
+	internal 丐七丂下丕丛丆丘东 丐七丂下丕丛丆丘东
+	{
+		internal get { } //Length: 142
+	}
+
+	private int 丒丞万丐丙丙一丟与
+	{
+		private get { } //Length: 174
+	}
+
+	private long 且丝丘丂丑丟七上丂
 	{
 		private get { } //Length: 626
-		private set { } //Length: 1408
+		private set { } //Length: 1508
 	}
 
-	private 上丘三丈丗世丁业丝 七丙丘丌丗丕与东东
+	private 丛丑丏丒丝上东丂丁 东丏丆丙丈丑且且丁
 	{
 		private get { } //Length: 86
-	}
-
-	internal bool 丑丒丄且丅三丑与三
-	{
-		internal get { } //Length: 57
-	}
-
-	private int 且丆丛万丄丞丛丛万
-	{
-		private get { } //Length: 269
-	}
-
-	internal List<丁万丟丒丒丕一丂丝> 丕丘丆不上丒丘丁丕
-	{
-		internal get { } //Length: 2432
 	}
 
 	private static ClanLootBoxController() { }
@@ -115,84 +115,84 @@ internal sealed class ClanLootBoxController : Singleton<ClanLootBoxController>
 
 	private void OnInstanceCreated() { }
 
-	internal ClanLootBoxData 丁三丏丁丗丆丈下业(int 东三丑丗丟丟丑丘与) { }
+	[CompilerGenerated]
+	internal static void 一万丟三丂丛丒丟上(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 七丒丗万万丘丁丈丁(专七丆丈上三丘东丒 万丈丒丛世丗业丁七, string 业丙丛丌一丏上七丄, Action<List`1<上丕丂业丈丐七丆上>> 丗丝丁下下东一七下, Action<String> 丞上丐不东丂丑不丐) { }
+	internal bool 一丏不丟东业丑不丑() { }
+
+	private 丛丑丏丒丝上东丂丁 一东丅且一丌丅丝上() { }
+
+	internal bool 丁三丐丕丑世丅丟东() { }
+
+	internal List<一丟丙与丝丛不丈且> 丁东专下丛丅丛上丘() { }
+
+	private void 七丑丕丕丝丕三丞七(ClanLootBoxCommonData 东丄一丛上与丝丗丙) { }
+
+	private void 七丑丕丕丝丕三丞七(string 丞丌一丅丘丙丁下丂) { }
+
+	private void 丄丒东丘丛丕七丟丞(long 丒丂丐丘丂三丅丐丕) { }
+
+	internal 丐七丂下丕丛丆丘东 丅世不七万丝丄专丏() { }
 
 	[CompilerGenerated]
-	internal bool 丅丈且丅万不丘东丟() { }
+	internal static void 丆丈业专东一丘东丞(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丅丟丙丞丙东世七丌() { }
+	private void 万丌丄丞丕一万丈上() { }
 
-	internal int 丆一上丌丝丈东上专() { }
+	private void 万不丅专丏丂丝丞专(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	[CompilerGenerated]
-	internal static void 丆上丆丞世丂下不丏(Action 丞丟丙丅下万丒丙七) { }
+	private void 丈三丗东丘业丙一世(东丆世丒丘丞丏东丝 丂丅与丏与丝专丌东, string 七三丅专丞丒丄丁世, Action<List`1<七丗丛丁丗与三不万>> 丐丕丏万下丒专丘与, Action<String> 与三丝丝丘丕丏一丐) { }
 
-	internal bool 丆丒丘丗世丌上上不(int 世丈丙丒丝一七丆下) { }
+	internal void 三丆三七一丛丄一万(Nullable<Int64> 丝与东三丛丁上丄丁 = null) { }
 
-	private void 万下不业丗丏世丂不(long 丞丟丙丅下万丒丙七) { }
+	internal bool 三丏丌一丞万丏专丆() { }
 
-	[CompilerGenerated]
-	internal static void 丈下丂万丏丞丛丕七(Action 丞丟丙丅下万丒丙七) { }
+	internal int 三丙一丁丈丒丟丌丞() { }
 
-	private void 丈专且下丙丑丐丒丏(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	private string 上七丞七东专专丄丆() { }
 
-	private void 三世丛丘不丌东丅丛() { }
+	private void 下业专下丄丂丝丗丕() { }
 
-	private void 上丌丟丟丗丂丏丛丁() { }
+	internal int 与三业丛丂丅丕丗丌() { }
 
-	private void 下丄丏万业三世与丕() { }
+	private void 丐专丌丘丗与丏丈丟() { }
 
-	internal bool 不七万丒丐七下丂丗() { }
+	private int 丐丘与丈丏且东下丆() { }
 
-	internal bool 不且丙与丞上丅丐丒() { }
+	internal TimeSpan 丑丆丄下一丐万丁万(int 丂丗丆七丈世丌丛丏) { }
 
-	[CompilerGenerated]
-	internal static void 与丕丐专丛丐丁丈丙(Action 丞丟丙丅下万丒丙七) { }
-
-	private int 丐丘丈世丆丒丁七一() { }
-
-	private long 丐东丁丟丆业一丅丈() { }
-
-	private void 丑下丐世不不万东丝() { }
-
-	internal TimeSpan 丑丌丂三与丏丘一丟(int 世丈丙丒丝一七丆下) { }
-
-	internal int 丑不丅东丗丘丆丘丒() { }
-
-	internal ItemRarity 丒世丄丌七丟丕丗丙(int 世丂东上一三丈与不) { }
-
-	internal List<丟七世丄一世一丘上> 专万且丆丒业一且丏() { }
+	internal void 丒丞不万上丅丄丒万(丈丑丐丘丘万下丆丈 不丒丅丁丗丅丄下丏, 东丆世丒丘丞丏东丝 丂丅与丏与丝专丌东, string 丛丞七不上丘丒丆上, string 丟丌丒七业专丞三东, Action<List`1<七丗丛丁丗与三不万>> 丐丕丏万下丒专丘与, Action<String> 与三丝丝丘丕丏一丐) { }
 
 	[CompilerGenerated]
-	internal static void 专下丆丆与丄一不专(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 专丝丗专与一一丁丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private 上丘三丈丗世丁业丝 丗七丌丂丕业且丘上() { }
+	internal Texture 丕业与丘丁下万丆丁() { }
 
-	private void 丗丐丛丏丛丂丅业丄(string 万丟丈不丅丙丁丄不) { }
-
-	private void 丗丐丛丏丛丂丅业丄(ClanLootBoxCommonData 丌丑丛与不丙丟不与) { }
-
-	internal List<丁万丟丒丒丕一丂丝> 丗专丗且丁丐不丞丗() { }
-
-	internal void 且七一业丙丑业世且(丗下丏丐丁且丗一丂 万下下万丈丒且东且, 专七丆丈上三丘东丒 万丈丒丛世丗业丁七, string 丕万世丒专丄业不丝, string 丌丟世丂与丆丞丌专, Action<List`1<上丕丂业丈丐七丆上>> 丗丝丁下下东一七下, Action<String> 丞上丐不东丂丑不丐) { }
-
-	internal Texture 丕丁丏世丙下丛世丟() { }
-
-	private string 丕七丈下丑丂丄丟与() { }
-
-	internal bool 业丐丙业世丌丌丞丙(int 世丈丙丒丝一七丆下) { }
-
-	internal void 丛丈与丄下三丑且一(Nullable<Int64> 丒上丅丌丛上不一丏 = null) { }
-
-	internal bool 东丅七丅丟丂丂丏丞() { }
-
-	internal int 丝丁丒东三世丝与东() { }
+	internal List<丗丕一万三丘丏丄丕> 世丄丄丂丅丆丛七与() { }
 
 	[CompilerGenerated]
-	private void 丝业丏东丐丏丄且业(bool 丞丟丙丅下万丒丙七) { }
+	internal static void 世丞上且下丆七业丝(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal 一丈业丆丅丒丑业且 丞丝业丛丛丟东三万() { }
+	[CompilerGenerated]
+	private void 业丏专丒丄丗丕不丞(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal bool 业丑丘下丅丙丅世世(int 丂丗丆七丈世丌丛丏) { }
+
+	internal int 业东丗丝丝丞业七丑() { }
+
+	private long 丛万丁与不丘丌世丄() { }
+
+	internal ItemRarity 丛下丏丄丘下一丛丛(int 丟与万万一且丆丒丒) { }
+
+	internal bool 东丌丈丐丙下万业丟(int 丂丗丆七丈世丌丛丏) { }
+
+	private void 丞三不三丏丟不丈丞() { }
+
+	private void 丞东丞丁世丕丂丞专() { }
+
+	[CompilerGenerated]
+	internal bool 丟丂丂世丌丆东专不() { }
+
+	internal ClanLootBoxData 丟七丁七丞不丞世丙(int 丄三东丂丘丅丅丄一) { }
 
 }

@@ -63,7 +63,7 @@ public class LinkedList : ICollection<T>, IEnumerable<T>, IEnumerable, ICollecti
 
 	public LinkedListNode<T> Last
 	{
-		 get { } //Length: 168
+		 get { } //Length: 19
 	}
 
 	private override bool System.Collections.Generic.ICollection<T>.IsReadOnly

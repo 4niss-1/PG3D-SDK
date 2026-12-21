@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GameModeHu
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany.GameModeHub"sv, "class"sv, "GMHEntityLockedByDisableInConfigComponent"sv, "internal sealed class GMHEntityLockedByDisableInConfigComponent : ViewComponentGMHEntityBase"sv, ""sv, 3, -1},
     {"PGCompany.GameModeHub.GMHEntityLockedByDisableInConfigComponent"sv, "method"sv, "GMHEntityLockedByDisableInConfigComponent"sv, "public GMHEntityLockedByDisableInConfigComponent() { }"sv, ""sv, 6, -1},
-    {"PGCompany.GameModeHub.GMHEntityLockedByDisableInConfigComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }"sv, ""sv, 8, -1},
-    {"PGCompany.GameModeHub.GMHEntityLockedByDisableInConfigComponent"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 10, -1},
+    {"PGCompany.GameModeHub.GMHEntityLockedByDisableInConfigComponent"sv, "method"sv, "Setup"sv, "public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }"sv, ""sv, 8, -1},
+    {"PGCompany.GameModeHub.GMHEntityLockedByDisableInConfigComponent"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 10, -1},
 }};
 }

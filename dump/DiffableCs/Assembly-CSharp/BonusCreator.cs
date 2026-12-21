@@ -3,7 +3,7 @@
 internal sealed class BonusCreator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丞丆下丕丆三丈丂 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝上一与专与丈业丌 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class BonusCreator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丞丆下丕丆三丈丂(int <>1__state) { }
+		public 丝上一与专与丈业丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,12 +51,12 @@ internal sealed class BonusCreator : MonoBehaviour
 	public GameObject[] bonusPrefabs; //Field offset: 0x20
 	public float creationInterval; //Field offset: 0x28
 	public float weaponCreationInterval; //Field offset: 0x2C
-	private bool 丐丄丗与丟丞万丗丁; //Field offset: 0x30
-	private ArrayList 丘上与业丆七业丌不; //Field offset: 0x38
-	private ArrayList 上丁上丅丆丌丒丟丌; //Field offset: 0x40
-	private WeaponManager 丗丟丙东万丗丏不丞; //Field offset: 0x48
-	private ZombieCreator 上东七丙丗万丆不丕; //Field offset: 0x50
-	private ArrayList 万世与且与丈一业与; //Field offset: 0x58
+	private bool 且七丒丗丁丂丕专上; //Field offset: 0x30
+	private ArrayList 丆世丛东一丅丅且丐; //Field offset: 0x38
+	private ArrayList 七丏专丟丙且丟一与; //Field offset: 0x40
+	private WeaponManager 丕业上丆丝世丒丕丒; //Field offset: 0x48
+	private ZombieCreator 丏七丆丅丁丐丕丆丆; //Field offset: 0x50
+	private ArrayList 且丛与东七东丘世丛; //Field offset: 0x58
 
 	public BonusCreator() { }
 
@@ -64,25 +64,25 @@ internal sealed class BonusCreator : MonoBehaviour
 
 	private void Start() { }
 
-	internal static GameObject 三丕丏世与丕上丅且(string 且丅且万且丏丟下上, Vector3 丌丅与丙丈三丟不三) { }
+	internal void 一丁与上丌丝丑丞丕(int 与丏丛一不丆七丅丞, int 丈上丄丂丗万世丝世, Vector3 上下万一丌东丄七且, Quaternion 丗丈东丟七三丞丟且) { }
 
-	private int 丌万专一丈丙丅业丕() { }
+	internal static GameObject 丆丟下且下世丗丟丗(string 业丗丛与丏丞万丙丂) { }
 
-	private int 丒丘与世丝三三丆不(int 丐丄丈业丆七丆不丕) { }
+	private int 丈世丆东业专丄下丙() { }
 
-	internal static GameObject 专东丂丐东丂丑丂三(string 且丅且万且丏丟下上) { }
+	internal static string 三丒上东三丐丏丁专(string 丕丘专丝万丟丂丐丟) { }
 
-	internal static GameObject 且专丐一丒万丂丑七(object 丂丑下丌丌专东下三, Vector3 丌丅与丙丈三丟不三) { }
+	[IteratorStateMachine(typeof(丝上一与专与丈业丌))]
+	private IEnumerable 下丁业丁世丌丈一丂() { }
 
-	internal void 且丗丕下下丄丞万七() { }
+	private int 世七丛丒丗世丙丞丞(int 丟丆丆丐丝丙万丑且) { }
 
-	internal void 业丟下业专丐丑且丌(int 下丕丆三丅丁丝丄丘, int 丑世丒丗七丞丛一东, Vector3 与东专丞丁三专业丘, Quaternion 下上丑丝丘丌且丈不) { }
+	internal static GameObject 丘且丆与丌丈丑丝业(object 丆丕东丛万业丗业下, Vector3 丈万一丗丕专丌丌丑) { }
 
-	private float 丛丕丙丌丁丑丂业七() { }
+	internal static GameObject 丛丅丈丗上世丒三丟(string 业丗丛与丏丞万丙丂, Vector3 丈万一丗丕专丌丌丑) { }
 
-	internal static string 丛东丏与业三丏丗专(string 一丐丅世丑丑丙丞且) { }
+	private float 丛丟丐丌一丏丘丌丄() { }
 
-	[IteratorStateMachine(typeof(与丞丆下丕丆三丈丂))]
-	private IEnumerable 丝世丗丂丘东丟东上() { }
+	internal void 丛丟世一丝东三丁丗() { }
 
 }

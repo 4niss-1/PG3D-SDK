@@ -2,27 +2,27 @@
 
 internal sealed class FreeplayCarsharingSpawnsController : MonoBehaviour
 {
-	private readonly Dictionary<TransportControllerBase, UInt32> 三丏丁丅下专且丅丈; //Field offset: 0x20
-	private readonly HashSet<TransportControllerBase> 一三丙三三丒专丞专; //Field offset: 0x28
-	private readonly HashSet<FreeplayVehicleSpawnPoint> 丝丛丒丙丛丟丌丒丄; //Field offset: 0x30
-	private List<FreeplayVehicleSpawnPoint> 丂丙丒不丐不七丄丌; //Field offset: 0x38
-	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x40
-	private int 专丕专丒丕不丑丛丏; //Field offset: 0x44
-	private readonly int 与丂丏丙丛丄与丕下; //Field offset: 0x48
-	private readonly int 丟专丄丒丛七专上与; //Field offset: 0x4C
+	private readonly Dictionary<TransportControllerBase, UInt32> 与丄丅丌丙丒业丛丏; //Field offset: 0x20
+	private readonly HashSet<TransportControllerBase> 丕专丕与丑丂丏且丅; //Field offset: 0x28
+	private readonly HashSet<FreeplayVehicleSpawnPoint> 丌丝专丂万世丁丈丛; //Field offset: 0x30
+	private List<FreeplayVehicleSpawnPoint> 丂丈丕不丞一丄丙东; //Field offset: 0x38
+	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x40
+	private int 丝丈世万丐丙一万丕; //Field offset: 0x44
+	private readonly int 丁丆丁丛丈丅万东丘; //Field offset: 0x48
+	private readonly int 下丅丒丗丒丐丌丏三; //Field offset: 0x4C
 
 	public FreeplayCarsharingSpawnsController() { }
 
 	private void Update() { }
 
-	private int 丂丗丝东上东下丏丁(FreeplayVehicleSpawnPoint 丛丟丆丅丆丞丟丗丁, FreeplayVehicleSpawnPoint 世下业丈东丟万丝丂) { }
+	internal void 丅丒丆一丘丁丅丈世(FreeplayVehicleOwner 丄丂丒三业七丝丟世) { }
 
-	internal void 丐专丈专丕上丝丟丝(FreeplayVehicleOwner 丕丙丏三不丈丈下丄) { }
+	private void 丆一丘万且上丅丗丘(FreeplayVehicleSpawnPoint 丂上丐业丗丈丁丈与) { }
 
-	internal void 专丂丟专丅丘丈丑丂(FreeplayVehicleOwner 丕丙丏三不丈丈下丄) { }
+	internal void 下下丁丑丗丕丟丐与(FreeplayVehicleOwner 丄丂丒三业七丝丟世) { }
 
-	internal void 丙丁丅世丑下丈丂丒(FreeplayVehicleSpawnPoint[] 丈丏万丏丑万万一丝) { }
+	internal void 下丑丘业丙万丂万丞(FreeplayVehicleSpawnPoint[] 专与万专丘丐一东七) { }
 
-	private void 丟丐不万业丒与丝丗(FreeplayVehicleSpawnPoint 丏丕丅且丂丄丙下业) { }
+	private int 且丝下三丂丝丙丝且(FreeplayVehicleSpawnPoint 且三业与丅一丐丒丝, FreeplayVehicleSpawnPoint 丞丘丞丒丅三三丞丅) { }
 
 }

@@ -5,6 +5,6 @@ internal sealed class TriggerDestructingByPlayer : PGBehaviour
 
 	public TriggerDestructingByPlayer() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
 }

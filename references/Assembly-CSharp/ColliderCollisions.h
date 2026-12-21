@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ColliderCollisions"sv, "public class ColliderCollisions : MonoBehaviour"sv, ""sv, 3, -1},
     {"ColliderCollisions"sv, "field"sv, "isCollision"sv, "public bool isCollision; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ColliderCollisions"sv, "field"sv, "thisTransform"sv, "public Transform thisTransform; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"ColliderCollisions"sv, "field"sv, "下丟丐七丏不丆丄不"sv, "private int 下丟丐七丏不丆丄不; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"ColliderCollisions"sv, "field"sv, "丌且不丐丌万丅丞丟"sv, "private int 丌且不丐丌万丅丞丟; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"ColliderCollisions"sv, "method"sv, "ColliderCollisions"sv, "public ColliderCollisions() { }"sv, ""sv, 9, -1},
     {"ColliderCollisions"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"ColliderCollisions"sv, "method"sv, "OnTriggerStay"sv, "private void OnTriggerStay(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 13, -1},
+    {"ColliderCollisions"sv, "method"sv, "OnTriggerStay"sv, "private void OnTriggerStay(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 13, -1},
     {"ColliderCollisions"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 15, -1},
 }};
 }

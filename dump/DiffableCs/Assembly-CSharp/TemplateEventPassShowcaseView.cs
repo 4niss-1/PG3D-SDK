@@ -6,49 +6,53 @@ internal sealed class TemplateEventPassShowcaseView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<TemplateEventPremiumOfferView> <>9__51_0; //Field offset: 0x8
-		public static Predicate<上丕丂业丈丐七丆上> <>9__67_0; //Field offset: 0x10
+		public static Predicate<TemplateEventPremiumOfferView> <>9__55_0; //Field offset: 0x8
+		public static Converter<UIScrollView, GameObject> <>9__61_0; //Field offset: 0x10
+		public static Predicate<七丗丛丁丗与三不万> <>9__78_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丅一三丘丑丗丞丅丘(TemplateEventPremiumOfferView offer) { }
+		internal GameObject 一丅上丗一丗丟下丅(UIScrollView scroll) { }
 
-		internal bool 业丕丕业丌一丏丑丏(上丕丂业丈丐七丆上 item) { }
+		internal bool 丕上不丂丆上万一丅(七丗丛丁丗与三不万 item) { }
+
+		internal bool 丟不下丙丒不丞丒丏(TemplateEventPremiumOfferView offer) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三且东世丑丒丁三丆
+	private sealed class 丌丗丁与下丑一丂东
 	{
 		public string instantly; //Field offset: 0x10
 		public string purchased; //Field offset: 0x18
 
-		public 三且东世丑丒丁三丆() { }
+		public 丌丗丁与下丑一丂东() { }
 
-		internal void 丅丘万不专一与丌丗(UILabel label) { }
+		internal void 丂丗丈万丕丑丘丝丁(UILabel label) { }
 
-		internal void 上丑三一上丘一丁丐(UILabel label) { }
+		internal void 世丏丛丈与丏丐三丗(UILabel label) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丙丕丕万上丒丕丘
+	private sealed class 东丅三东与世一不丅
 	{
-		public 丁万丟丒丒丕一丂丝 promotion; //Field offset: 0x10
+		public 丗丕一万三丘丏丄丕 promotion; //Field offset: 0x10
 
-		public 丐丙丕丕万上丒丕丘() { }
+		public 东丅三东与世一不丅() { }
 
-		internal bool 东丘丝丕丂丏丈东丅(一丟且不一丑丂丙专 offer) { }
+		internal bool 丌下世七丁丙丞三与(下丗东丙丑丅丒七与 offer) { }
 
 	}
 
-	private const string 与东专且丛丙东一上; //Field offset: 0x0
-	private const string 丝下丈丘丅丗丒世丒; //Field offset: 0x0
-	private const string 丏丏与丁丛业丁丗业; //Field offset: 0x0
-	private const string 丅丘丏万丂丗七丅丐; //Field offset: 0x0
-	private const string 丂七丘丘丈业七七丐; //Field offset: 0x0
+	private const string 丗专丁丄东丆丕丒下; //Field offset: 0x0
+	private const string 三丟丈丌丅世与七七; //Field offset: 0x0
+	private const string 不万丂丟丝丐东丗丒; //Field offset: 0x0
+	private const string 东丄七专丂丐业丞三; //Field offset: 0x0
+	private const string 与下丅专丝且丐丂丙; //Field offset: 0x0
+	private const string 丞丝丈丂丏专不不上; //Field offset: 0x0
 	[SerializeField]
 	private TemplateEventPassRewardCardView cardPrefab; //Field offset: 0x50
 	[SerializeField]
@@ -108,19 +112,24 @@ internal sealed class TemplateEventPassShowcaseView : PGBehaviour
 	private List<UILabel> instantlyLabels; //Field offset: 0x120
 	[SerializeField]
 	private UILabel plusBasicLabel; //Field offset: 0x128
-	private readonly List<TemplateEventPassRewardCardView> 东不丌丗丙与丛专万; //Field offset: 0x130
-	private readonly List<List`1<TemplateEventPassRewardCardView>> 丙上丑丛丝丕丆且丘; //Field offset: 0x138
-	private readonly List<UISprite> 丘不丂东且丐万丌丒; //Field offset: 0x140
-	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x148
-	private 丞一专丑三下丙万一 丘丆丞且丗丄丑丁丛; //Field offset: 0x150
-	private List<一丟且不一丑丂丙专> 专丑与丟丐东丌丝专; //Field offset: 0x158
-	private float 丅丑七丆丌上丞丘与; //Field offset: 0x160
-	private int 丙丛上丟丈丈丂丞丑; //Field offset: 0x164
-	private int 七三丄业丆丈丗七丛; //Field offset: 0x168
-	private Nullable<Single> 世东一业丒丅业丌丘; //Field offset: 0x16C
-	private int 不丒丛丌一万丞且丌; //Field offset: 0x174
+	[SerializeField]
+	private List<UIScrollView> splitTierScrolls; //Field offset: 0x130
+	[SerializeField]
+	private List<UIScrollBar> splitTierScrollBars; //Field offset: 0x138
+	private readonly List<TemplateEventPassRewardCardView> 丙不且丂丆丙丄丁丄; //Field offset: 0x140
+	private readonly List<List`1<TemplateEventPassRewardCardView>> 下世三丁七丏不丛丆; //Field offset: 0x148
+	private readonly List<UISprite> 东丕三丆下与且世丅; //Field offset: 0x150
+	private readonly Dictionary<GameObject, Vector3> 丐三世下丏且三丗业; //Field offset: 0x158
+	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x160
+	private 世丂丐丑七世一专丛 丑丝丟丘丝与下丝专; //Field offset: 0x168
+	private List<下丗东丙丑丅丒七与> 丈万丗专丕丗丏东丌; //Field offset: 0x170
+	private float 丟丐丆丘丛丅丅万七; //Field offset: 0x178
+	private int 丁丒丑丛万七丄丞丑; //Field offset: 0x17C
+	private int 丟丞业丝丗且丝丂七; //Field offset: 0x180
+	private Nullable<Single> 世万丗丗丘丐丐丝与; //Field offset: 0x184
+	private int 丝丙丑丑丈三万丈业; //Field offset: 0x18C
 
-	internal int 丒丑丅丅丕与丟丘丂
+	internal int 一丐丑专丆上丂丑丅
 	{
 		internal get { } //Length: 7
 	}
@@ -137,71 +146,85 @@ internal sealed class TemplateEventPassShowcaseView : PGBehaviour
 
 	public void U_RibbonPrev() { }
 
-	private void 一丆丈丟丁丌丒丏丄() { }
-
-	internal void 一丝丌丁丟上且丒世(List<TemplateEventPremiumOfferView> 丏丒上万专且丝丆万) { }
-
-	private List<ValueTuple`2<上丕丂业丈丐七丆上, Boolean>> 丁专且丐丗丅与与丛() { }
-
-	private static void 丂丅丛丅下丕丕专丗(List<GameObject> 丛丂且与丆一且万丆, TemplateEventPremiumOfferView 与丘丒丌下丘丝丁上, string 丟丆丙丁丗上丄东丆) { }
-
-	internal void 丂丈丏世丒与且一丘() { }
-
-	private void 丄丏一丅丂业丗丆丞(丏不万丙丒丙丒与丑 专不丏与丞专且丌丑) { }
-
-	internal void 丆丁丙下万丛且丟一() { }
-
-	private void 万丐专世丈不丙丅东(List<TemplateEventPremiumOfferView> 丏丒上万专且丝丆万) { }
-
-	private void 万丑丌丛上专丟万丐() { }
-
-	private void 上丆丟丁一专东与丑() { }
-
-	private static void 上丞丕且丄丂丐丈丟(UIPanel 丂七世与万不丞丑上, UIPanel 一万丞丘丈丛万丌且) { }
-
-	internal int 丌丟丅丌丁业专丒丈() { }
-
-	private void 不丛东丘七丂专丏东() { }
-
-	internal void 丐丄三丅与丂上丏丘(int 下丗东丛且丏丗丙丘) { }
-
-	private void 丐专丌世丘丂下世丛(int 丅丙不丞不三丙丗不) { }
-
-	private void 丒世丝丙丞丈万世世(丏不万丙丒丙丒与丑 专不丏与丞专且丌丑) { }
-
-	private void 丗万丂丛一一丒丌丞() { }
-
-	private void 丗丑且丝世万丂丝丛(int 东三丑丗丟丟丑丘与) { }
-
-	private void 且丁丘丂丄世万丂七(TemplateEventPassRewardCardView 上丆丏丕丗一业与丏) { }
-
-	private void 且丑专丙且专丌且丆(string 丆不丕丝丆丏丄上丟) { }
-
-	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丞一专丑三下丙万一 丘丁丌丟专丝业丙丒, List<一丟且不一丑丂丙专> 丏丌与专丒丙丐丈丝) { }
-
-	private int 丘丂丒丈丝万丒丘且(List<TemplateEventPassRewardCardView> 且丄丅丗丑世上下丗, UIGrid 上丐丄丞丏七且丂丈, List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
-
-	private string 丘不上东且专不东丙() { }
-
-	private static void 丘与世丈丂丟世与丈(GameObject 且世丈丈专与丞不下, float 丛丟丆丅丆丞丟丗丁) { }
-
-	private void 丙东且丐丝丄且丕丆(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
-
-	private static void 业万东业丅丐业丝丑(UIPanel 丂七世与万不丞丑上) { }
-
-	private bool 丛丐丏丈东丁丏专且(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private static bool 一专丌不丘丙上东七(UILabel 七万丆东丒丂丐丈丂, Transform 丂七东丈丁七丁丁丕, out float 下丅三丑丅丙丛与世, out float 丂丗丄丝丆丑万丝丘) { }
 
 	[CompilerGenerated]
-	private bool 东丑丈丁丝不且丛丌(丘上七丐世一业万且 丘万丄丘丐业丝不下) { }
+	private bool 一丞丏丆丞丈与与丈(丈与东专丟丌万丗且 丅专丆专丈一丂与且) { }
 
-	private void 东东丐且且丙不丂丄() { }
+	private void 丁与丝不七丐上丕丌() { }
 
-	private void 丝丟下一丂七丒一万(UIPanel 丂七世与万不丞丑上, UIPanel 一万丞丘丈丛万丌且) { }
+	private int 七丘与七丕丁丄东万(List<TemplateEventPassRewardCardView> 丕丅丝不丑丘七丟丑, UIGrid 丏下丕丙丗丐丘丕三, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
 
-	private void 丞一丝丌一丌丂丌与() { }
+	private List<ValueTuple`2<七丗丛丁丗与三不万, Boolean>> 丄丁与丕丟万丒丛世() { }
 
-	private static void 丞丌丕丌丈丙万上丑(List<GameObject> 丆丛丞丑上丒丘丐丆, int 丗与东七丂丂不世万) { }
+	private void 丆丂丏丆丙丑丆丞三(int 丑且丑丛丗丐丛丘丂) { }
 
-	private void 丟上不丝东七万上专(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private static void 万七上万丛丝丂世专(UIPanel 丅一下丈上丕丞万万, UIPanel 丏不一丗一丛丙丕丁) { }
+
+	internal void 万丈丘丛丕丞与专丘() { }
+
+	private void 万世丅丟东丐丈丂丙(UIPanel 丅一下丈上丕丞万万, UIPanel 丏不一丗一丛丙丕丁) { }
+
+	internal int 丈丑丙专丘三丆丟上() { }
+
+	private static void 三丂丑丄世丗专丈丝(List<GameObject> 丁丆丁丛丆丐丙丘丑, TemplateEventPremiumOfferView 丗上丑丒丐丗丘丄丅, string 与丐丒丒与专上丕东) { }
+
+	private void 三万丕上丂丑丐丌丑(int 不丞丙七世丌三三丆) { }
+
+	private void 上丌丟下下丅下丙丕() { }
+
+	private void 上专丆丏丞丅丂丂万(int 一丘丟丁丏丐丄丏丕) { }
+
+	private bool 丌上丝下丏与东丙丐(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+
+	private static void 不丄三丕上丐丌不丏(GameObject 丛不丟丛丁丝三丅丅, float 且三业与丅一丐丒丝) { }
+
+	internal void 不不七丌丕上三业万() { }
+
+	private void 不丒丌一丁丂丈与世(int 丄三东丂丘丅丅丄一) { }
+
+	private void 与丅下不丟七丐丘三(上丟丄丂丄一丁丌丘 世丑丁七丞三上丙丌) { }
+
+	private void 与丅与与丈丈与世三() { }
+
+	private void 与丆丅丘丕东万丅丝(上丟丄丂丄一丁丌丘 世丑丁七丞三上丙丌) { }
+
+	private void 丐万丘七丑丒丙上丗(TemplateEventPassRewardCardView 丆丕一不丐三丁丄丌) { }
+
+	private void 丑丅丏丝丆丗丄丟丌(List<TemplateEventPremiumOfferView> 丄一丁丞世丟世三业) { }
+
+	private static void 丑丝万且丝丒丁丕丝(UIPanel 丅一下丈上丕丞万万) { }
+
+	private void 丒丂丄七丒丘丈上丘() { }
+
+	internal void 丒丅丑上丄丌丙专丄(List<TemplateEventPremiumOfferView> 丄一丁丞世丟世三业) { }
+
+	private void 丒丐丏丅丁丒丌业丘() { }
+
+	private void 丒丟万丘世一丂丛丒(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+
+	private void 专丕丒丂丈丒丄丘丟(bool 丒万且丒世万专世丙) { }
+
+	internal void 且七与丈丟丂下且业(int 丄丒丈丘东丞七丘万) { }
+
+	private static T 且七丟丝丕丒丌丞专(List<T> 丁丆丁丛丆丐丙丘丑, int 丑且丑丛丗丐丛丘丂) { }
+
+	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 世丂丐丑七世一专丛 三下丈丟一丁丘丕丌, List<下丗东丙丑丅丒七与> 与丁丒与丆业不丙丝) { }
+
+	private void 业丞丌丆不七七丑丞(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
+
+	private static void 丛专万世丗不与丕丑(List<GameObject> 丈丙与七不与不丘丛, int 一丗与丕丌丙业三丒) { }
+
+	private void 东业丞上丏东上七下() { }
+
+	private static bool 东丟丌丂丙丘丘与丁(Transform 丗专业丈丝上七丅丆, Transform 丂七东丈丁七丁丁丕, out float 下丅三丑丅丙丛与世) { }
+
+	private static void 丝丟不且万丕丝丆丝(UIScrollView 且下丅丞世丑丌丑丛, UIScrollBar 丞丅上丄丝丅三与丞, float 丂丗丄丝丆丑万丝丘, float 下丅三丑丅丙丛与世) { }
+
+	private void 丟丗与东不一丛丞丙(string 万且丝丅丝专与世丕) { }
+
+	private void 丟丕一丒丗丘下丕丒() { }
+
+	private string 丟丙丁业世丐丙下下() { }
 
 }

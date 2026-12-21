@@ -8,11 +8,11 @@ namespace pg3d::sdk_reference::file_7e01e5b22da248b4c49e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PixelPassBanner.cs"sv;
 inline constexpr std::array<Declaration, 20> declarations{{
-    {""sv, "class"sv, "PixelPassBanner"sv, "internal sealed class PixelPassBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
-    {"PixelPassBanner"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static PixelPassBanner 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {""sv, "class"sv, "PixelPassBanner"sv, "internal sealed class PixelPassBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
+    {"PixelPassBanner"sv, "field"sv, "下专专丆丞下东丂万"sv, "internal static PixelPassBanner 下专专丆丞下东丂万; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PixelPassBanner"sv, "field"sv, "pixelPassView"sv, "private PixelPassView pixelPassView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 7, 424},
-    {"PixelPassBanner"sv, "field"sv, "丂丙丛丟丟业丗丁下"sv, "private readonly List<GameObject> 丂丙丛丟丟业丗丁下; //Field offset: 0x1B0"sv, ""sv, 8, 432},
-    {"PixelPassBanner"sv, "field"sv, "一业丝三万丆丘七丂"sv, "private Coroutine 一业丝三万丆丘七丂; //Field offset: 0x1B8"sv, ""sv, 9, 440},
+    {"PixelPassBanner"sv, "field"sv, "丆万丄丙与丗下丂东"sv, "private readonly List<GameObject> 丆万丄丙与丗下丂东; //Field offset: 0x1B0"sv, ""sv, 8, 432},
+    {"PixelPassBanner"sv, "field"sv, "丌专丑上三丅丗丌丈"sv, "private Coroutine 丌专丑上三丅丗丌丈; //Field offset: 0x1B8"sv, ""sv, 9, 440},
     {"PixelPassBanner"sv, "method"sv, "PixelPassBanner"sv, "public PixelPassBanner() { }"sv, ""sv, 11, -1},
     {"PixelPassBanner"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 13, -1},
     {"PixelPassBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 15, -1},
@@ -24,9 +24,9 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"PixelPassBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 27, -1},
     {"PixelPassBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 29, -1},
     {"PixelPassBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 31, -1},
-    {"PixelPassBanner"sv, "method"sv, "丁丂丏丛丛丅世丑且"sv, "private void 丁丂丏丛丛丅世丑且(string 七丌丝丂丁丁丄丄丌) { }"sv, ""sv, 33, -1},
-    {"PixelPassBanner"sv, "method"sv, "万丌东业丟丁世上丐"sv, "private void 万丌东业丟丁世上丐() { }"sv, ""sv, 35, -1},
-    {"PixelPassBanner"sv, "method"sv, "丐丈丐丝上丗专下丛"sv, "private void 丐丈丐丝上丗专下丛() { }"sv, ""sv, 37, -1},
-    {"PixelPassBanner"sv, "method"sv, "业丆世丘丈丁丑世丟"sv, "private void 业丆世丘丈丁丑世丟() { }"sv, ""sv, 39, -1},
+    {"PixelPassBanner"sv, "method"sv, "丄丌万丂丌丕一不世"sv, "private void 丄丌万丂丌丕一不世() { }"sv, ""sv, 33, -1},
+    {"PixelPassBanner"sv, "method"sv, "专丑丌七与七七万丒"sv, "private void 专丑丌七与七七万丒(string 且三与不万专丛一下) { }"sv, ""sv, 35, -1},
+    {"PixelPassBanner"sv, "method"sv, "丗东丙三丁业与丒且"sv, "private void 丗东丙三丁业与丒且() { }"sv, ""sv, 37, -1},
+    {"PixelPassBanner"sv, "method"sv, "业丂七丑世世东东世"sv, "private void 业丂七丑世世东东世() { }"sv, ""sv, 39, -1},
 }};
 }

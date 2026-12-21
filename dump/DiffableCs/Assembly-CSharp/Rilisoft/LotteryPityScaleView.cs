@@ -3,13 +3,13 @@ namespace Rilisoft;
 internal sealed class LotteryPityScaleView : LotteryPityViewBase
 {
 	[CompilerGenerated]
-	private sealed class 万三专丆丙丕且丅丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丒三丌丙与丝不丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 与丑万丙丒丟丑丒丟 show; //Field offset: 0x20
+		public 丌丁丞世一丛东业丏 show; //Field offset: 0x20
 		public LotteryPityScaleView <>4__this; //Field offset: 0x28
-		public 丝丒七不丟丄丕下丄 gameEvent; //Field offset: 0x30
+		public 业丕丆三丁丏丒且丒 gameEvent; //Field offset: 0x30
 		private int <i>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -25,7 +25,7 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 		}
 
 		[DebuggerHidden]
-		public 万三专丆丙丕且丅丏(int <>1__state) { }
+		public 万丒三丌丙与丝不丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,7 +63,7 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 	private GameObject _nextGunTag; //Field offset: 0x78
 	[SerializeField]
 	private GameObject _markMoveFx; //Field offset: 0x80
-	private readonly HashSet<Int32> 上丗丒丑丙丑丏世丅; //Field offset: 0x88
+	private readonly HashSet<Int32> 丒丞丄万丈专丛丘丐; //Field offset: 0x88
 
 	public LotteryPityScaleView() { }
 
@@ -71,13 +71,13 @@ internal sealed class LotteryPityScaleView : LotteryPityViewBase
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
+	private static string 丂七不丆丁丛与且丛(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
 
-	private bool 万丙一丒丗丒三丆丁(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
+	[IteratorStateMachine(typeof(万丒三丌丙与丝不丁))]
+	protected virtual IEnumerator 七丅丗万专七世丘丝(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 丌丁丞世一丛东业丏 丟丕丝丏丏丞一世七) { }
 
-	[IteratorStateMachine(typeof(万三专丆丙丕且丅丏))]
-	protected virtual IEnumerator 专下上东丒丘丕丘业(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 与丑万丙丒丟丑丒丟 专丙丏丒不三三三与) { }
+	protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
 
-	private static string 丞丄丛丕丟丒万丛下(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }
+	private bool 东丏东业七业丗丈丝(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }
 
 }

@@ -1,78 +1,79 @@
 //Type is in global namespace
 
-internal class PlayerBotInstance : VTableHolder, 丌三业丗丞与丕下丅
+internal class PlayerBotInstance : VTableHolder, 丂丘东丈三丏专丈专
 {
-	internal PhotonView 世丄与丛丌丑且世业; //Field offset: 0x30
-	internal NetworkStartTable 丑丑且东七丑七丟且; //Field offset: 0x38
-	internal PlayerBotController 丞丛三丞丙世万三丝; //Field offset: 0x40
-	internal string 上丗一丄三一丂三丐; //Field offset: 0x48
-	private string 且丟丕上丗丏丘丛不; //Field offset: 0x50
-	internal bool 丕丒丁丄丝一丟丙丄; //Field offset: 0x58
-	internal int 东下丙不东七丄万丛; //Field offset: 0x5C
-	internal int 丟丒丐丟丝世丘丗丞; //Field offset: 0x60
+	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x30
+	internal NetworkStartTable 丂丘丁不丈丅丕丕丝; //Field offset: 0x38
+	internal PlayerBotController 丙丗业丑丅丞丅七丄; //Field offset: 0x40
+	internal string 且丕万丗丞丌业与世; //Field offset: 0x48
+	private string 丆丌七丐业丑丈专一; //Field offset: 0x50
+	internal bool 三丁一三丘且丏丘三; //Field offset: 0x58
+	internal int 七上丗丆业丟丛与下; //Field offset: 0x5C
+	internal int 丝丌万与丈丐丗世与; //Field offset: 0x60
+	internal int 与丝万丆世丟丘丑七; //Field offset: 0x64
 	[Header("Scenario Bot Settings")]
-	public bool isScenarioBot; //Field offset: 0x64
-	public int scenarioAILevel; //Field offset: 0x68
-	public float scenarioFirstSpawnTime; //Field offset: 0x6C
-	internal string 丅丏丅业丂与丕业丝; //Field offset: 0x70
-	internal int 万丘丁丈丑丕丌丌丂; //Field offset: 0x78
-	private float 丞与丞一三丁专一丛; //Field offset: 0x7C
-	public string controllerPrefab; //Field offset: 0x80
-	private int 一丐三下一丅丄不丟; //Field offset: 0x88
-	internal string 丟丈下七一丅万丁一; //Field offset: 0x90
-	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x98
-	private bool 丙丐不丆与三丘丞东; //Field offset: 0x99
-	internal bool 丈丘丁东上专上丘一; //Field offset: 0x9A
-	private int 丞丆万丄不一丒丙不; //Field offset: 0x9C
-	private 丟丙丐丛万且丐七万 且专丅丐三上丞与专; //Field offset: 0xA0
-	internal bool 一丕丝丞上丏业不下; //Field offset: 0xA8
-	internal 且世丈万业丛业丈且 且丄丕七丟丄东丘万; //Field offset: 0xB0
-	public 三东不丁丟丛专一丝[] charWeapon; //Field offset: 0xB8
-	public 三东不丁丟丛专一丝 charWeaponCurrent; //Field offset: 0xC0
-	internal 丙业丆不世业一不丏 丑不丑业丒三丛丆丙; //Field offset: 0xC8
-	private Dictionary<String, Object> 业丄丄上丝丒与丕丘; //Field offset: 0xD0
-	internal bool 丘丈下专丐丂一丑丑; //Field offset: 0xD8
-	private 丑丑丗丂丝丗丕三专 丁丕丅丈丂且丙业丁; //Field offset: 0xDC
-	internal int 丁世丘丝专东丘丘丁; //Field offset: 0xE4
-	private 丑丑丗丂丝丗丕三专 且上丒丒一与丞三上; //Field offset: 0xE8
-	internal int 专七丏丗专一丑丕丘; //Field offset: 0xF0
-	private 丑丑丗丂丝丗丕三专 丁丟丑丝且下丑丗丈; //Field offset: 0xF4
-	internal int 丆丌且丞丙丆丗丌丙; //Field offset: 0xFC
-	private float 东七丐丗一丌丆丄丗; //Field offset: 0x100
-	private int 丝下丄下与专东且专; //Field offset: 0x104
-	private int 丛丂丞丞丕世与上丆; //Field offset: 0x108
+	public bool isScenarioBot; //Field offset: 0x68
+	public int scenarioAILevel; //Field offset: 0x6C
+	public float scenarioFirstSpawnTime; //Field offset: 0x70
+	internal string 三丏丁丗丗丌一万丗; //Field offset: 0x78
+	internal int 丌丌七丒丗下丆丑丆; //Field offset: 0x80
+	private float 丕万丕丄丞丁与丁丆; //Field offset: 0x84
+	public string controllerPrefab; //Field offset: 0x88
+	private int 不丐上丈专万丐丝丒; //Field offset: 0x90
+	internal string 不不丁一丒三丌三七; //Field offset: 0x98
+	private bool 丈一丝七世丈丝丈丙; //Field offset: 0xA0
+	private bool 专丛丄丟丛万且丆丙; //Field offset: 0xA1
+	internal bool 万万丌丛丙七丛丞丘; //Field offset: 0xA2
+	private int 与丐丂七丁七丌丑丂; //Field offset: 0xA4
+	private 与东一丝一丞三三世 丝丅丒丆丒丌丛东丛; //Field offset: 0xA8
+	internal bool 丙不万一丌丞丗与与; //Field offset: 0xB0
+	internal 丛丆丒丗专丙万丟丁 七万下丂丟业丅三三; //Field offset: 0xB8
+	public 丞丟东丕丞下一丛丘[] charWeapon; //Field offset: 0xC0
+	public 丞丟东丕丞下一丛丘 charWeaponCurrent; //Field offset: 0xC8
+	internal 丑丟丞上丕丗丁丄丑 丆丛且丟丐一丒与七; //Field offset: 0xD0
+	private Dictionary<String, Object> 与丛丝丙丑且丌丑丄; //Field offset: 0xD8
+	internal bool 丈丂丘丒丌万专丙丈; //Field offset: 0xE0
+	private 丅丂丈丄丆丟专丟万 业丗丒业与上丐东丄; //Field offset: 0xE4
+	internal int 下丈上丗丛丑丂下丞; //Field offset: 0xEC
+	private 丅丂丈丄丆丟专丟万 丑丈丑下丕丈丆丟丂; //Field offset: 0xF0
+	internal int 下且丐丗丈专丐专丌; //Field offset: 0xF8
+	private 丅丂丈丄丆丟专丟万 三丅丝万丅三丄与丄; //Field offset: 0xFC
+	internal int 世三下丁丈丅丙丂丌; //Field offset: 0x104
+	private float 丑万一丞三丈丌丈三; //Field offset: 0x108
+	private int 丒一三世丒丙一万与; //Field offset: 0x10C
+	private int 三不三不东下丆与丅; //Field offset: 0x110
 
-	internal int 丄与三丟丙丄三丝丕
+	internal int 丂丒丏专一丅丟丝丒
 	{
 		internal get { } //Length: 14
 		internal set { } //Length: 72
 	}
 
-	internal int 下丕三东丑丐世不丑
-	{
-		internal get { } //Length: 14
-		internal set { } //Length: 72
-	}
-
-	public int 丌丈丈丞丗上丛东与
+	public int 丐丝丞丕万丝丒丛丂
 	{
 		 get { } //Length: 7
 	}
 
-	internal int 丌且三且专丆专丐一
+	internal bool 专万丟万世丕丏丏丆
+	{
+		internal get { } //Length: 11
+	}
+
+	internal int 丛丗丁丙丈一业一丈
 	{
 		internal get { } //Length: 14
 		internal set { } //Length: 72
 	}
 
-	internal bool 丐丂专七丒丈万丏七
+	internal int 丞专三丘丐丟与丄丁
 	{
-		internal get { } //Length: 11
+		internal get { } //Length: 14
+		internal set { } //Length: 72
 	}
 
 	internal PlayerBotInstance() { }
 
-	public void ApplyCharacterProperties(且世丈万业丛业丈且 且丄丕七丟丄东丘万) { }
+	public void ApplyCharacterProperties(丛丆丒丗专丙万丟丁 七万下丂丟业丅三三) { }
 
 	private void Awake() { }
 
@@ -80,120 +81,120 @@ internal class PlayerBotInstance : VTableHolder, 丌三业丗丞与丕下丅
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnMasterClientSwitched(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丁丏丒丏且丈丒专丅(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, 丙业丆不世业一不丏 丏万世丐丕丈丈且丒) { }
+	internal bool 一专专丆丅万上不且() { }
 
-	internal FortBotSet 丁丒业丆丞丑专东丐() { }
+	internal int 丁丘三丙丆上丝丝丏() { }
 
-	private void 丁丙上丂三东七丙丛() { }
+	internal bool 丂七丅丕一丏丁丕丘() { }
 
-	internal void 丂丁不丐不不丌丌丄() { }
+	internal FortAttackBotSet 七丈与丑专丂上万不() { }
 
-	internal void 丂不丒东下一丂丙丂() { }
+	internal void 七丘七七丐丛丏七下(bool 丞丞丝丟丗不丑丒与 = false) { }
 
-	private void 七七万一丁丒丘一与(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	private void 丄上丗丁东不丕与丑(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	private void 七万丄一且与不且东(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	internal void 丄丘丂与一丒丟丛世(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	private void 丄丐业丙世丘丐丘丅() { }
+	internal void 丆丐业丂丛三丏且丁(丅丁丈丈丗与丈丌与 丌世丕丞丝专不下不, float 丗丟丟丁丁一丛专丐 = 1) { }
 
-	private void 丄且丆七三专与与丐(int 上三丐一丙丙上丞丙, int 丐丗丟且丑丌七丏丅) { }
+	private void 万三万丆与丗下丁东() { }
 
-	internal void 丅丕丕七丘世且万丅(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, float 丒丘丈丌丁丟丞丗丆) { }
+	internal void 万丏丞丝一下世一丕(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, 丑丟丞上丕丗丁丄丑 丑三三下丘世丕丞丝) { }
 
-	private void 丆丂下丕丒丆丆业丝(丗专业上丛专且且下 丏丑与东丁丘万三不, PhotonTargets 上世业且丁丝且丆丘, Object[] 万丈且不世业不丌丕) { }
+	private void 万丒上丞万丟三丁丂() { }
 
-	private void 丆丂下丕丒丆丆业丝(丗专业上丛专且且下 丏丑与东丁丘万三不, 丐下丏丘三丙上三三 上世业且丁丝且丆丘, Object[] 万丈且不世业不丌丕) { }
+	internal void 丈丁与丙丂丈丛丁丈() { }
 
-	internal void 丆丐丕万一丟下丕丟(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal static string 丈上丞万业丛丅丟丈() { }
 
-	internal void 丆丑丂丑丅专丏丐一(int 丞丟丙丅下万丒丙七) { }
+	internal void 丈东下丕东与不丛业(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且) { }
 
-	internal int 丆丟丆丒三且丁丙丙() { }
+	private void 三丄丛上专丅东丞丑() { }
 
-	internal void 万一丒丈丕专丂丌专(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	private void 三丘一丙七丑丘东丕() { }
 
-	private void 丈丕丒下丆丂与专不(int 下丙丒业丑专丌与丗, int 丕与丑丂丗丆丛业丌) { }
+	private int 三业丈丑丏丛下上丁() { }
 
-	private void 上世丛丘业三丛业业() { }
+	private void 三丟丑世丆丅丐丛丌() { }
 
-	internal static string 下丈丈丆丁不丄与丕() { }
+	private void 下丝丏且世万七丁丄() { }
 
-	private void 丌七丛丘与丂丗世丕() { }
+	private void 丌丄丌一丌万丑丏七() { }
 
-	internal void 丌丏丘不三丂万丟不(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	internal void 丌丅七丗一万丄丌丄(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丌丝下丞丅丁丈一丆() { }
+	private void 不七丁丆丛专三一丕(int 丟丕丈业专丗丛丙专, int 丙丙万万七丄七万丛) { }
 
-	private void 与七丟与丐业不丛万() { }
+	private void 不丆丄丈丁三世三且(Object[] 丝丌丌丆专丄丝业丈) { }
 
-	internal bool 与丅丒丕丘专不丝丄() { }
+	private void 不丌丛丁丅丛丛万不(int 丐丑丟丁与丙丙丑东, int 丞三万三丈丐专丈丐) { }
 
-	private void 与不专丅丕丄丘丞丗() { }
+	internal void 不丞丛下丄丛丁万上(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	internal void 与丟丕专上上一且业(丄丒丙不丞丁丆丅丗 丅业丈丅不丆一七丘, float 丕业丗世丕丘三丆丙 = 1) { }
+	private void 与丈且三丈丆专丙丗(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	internal void 丏上丘丁不七上丂丌(PlayerBotController 丂丄丁丑万与丞丈丁) { }
+	private void 与业丆万一业丏上丞(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	internal void 丏丒东丌丞三丝丙丙() { }
+	internal FortBotSet 丏七丝丝丝丞丗丁丙() { }
 
-	private void 丏业丝丞丆丆丂丝业() { }
+	internal void 丏专丛业丏丐一业下(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丏丛不且世丟丆丈丟() { }
+	private void 丑万上世下丟丒丐丐() { }
 
-	internal void 丐丐世丌丌丑丏丁丟() { }
+	internal void 丒丁丁不东丘万丁且() { }
 
-	private void 丐丘丝三丝与丐七丌() { }
+	internal void 丗且丆丒业丌与丐万(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	private void 丐业世丗丞丝丑丌丏(int 丁丟丑丝且下丑丗丈, int 业万丑且丈丈七上丌) { }
+	private void 且一七专七丂东丛不(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, 万不丝丐丝丘丈且丌 丗丛与丝丂丟业上丗, Object[] 七丅专丝丞丐丂东丌) { }
 
-	private void 丐东丏丈一丄丞上一() { }
+	private void 且一七专七丂东丛不(与丞七不丑丌丕丘丂 丈上丁丛不丘丅丈七, PhotonTargets 丗丛与丝丂丟业上丗, Object[] 七丅专丝丞丐丂东丌) { }
 
-	internal void 丑一且与丛丐一丅丂(int 丞丟丙丅下万丒丙七) { }
+	internal void 且丂下丏丄且万丟丈() { }
 
-	private void 丒东丏三专丞丝三丌(int 万与丁三丒丂不丝三, int 丝下丕万丗丈丘且丈) { }
+	internal void 且丑丁一丁丏东丕丆() { }
 
-	internal void 丒东丑一一不丑丕丛() { }
+	internal void 且丗丗一丕下丈专上() { }
 
-	private void 丗东丁专丅万专丌丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	internal void 丕一专且三丙丐丄丄() { }
 
-	internal 丟丙丐丛万且丐七万 丕七上丒丁七丗丂七() { }
+	internal int 丕东与丝丅业丏且丄() { }
 
-	private void 丕世且丈丒三丁丙丒() { }
+	private void 丘下业丏不丐东丗丝() { }
 
-	internal int 世丁丏丆专一丁下业() { }
+	internal 与东一丝一丞三三世 丙丆丌且丕不丙丐丝() { }
 
-	private void 世丄丄丈下丘丞世东(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	internal void 丙丗丏丛与丅上丒丛(bool 丞丞丝丟丗不丑丒与 = false) { }
 
-	internal bool 世世不七丅丁专上一() { }
+	internal void 丙丙丞丏丏且丙丝丗(int 丄万三丝七丘一下丅) { }
 
-	internal void 丙与丁丐丟七七丏专(bool 丑丒下丈丏万丆丑丌 = false) { }
+	private void 业专东丙丂丙丄世三() { }
 
-	internal void 丙世万东丗丈丙丑丈() { }
+	private void 丛且丂下丗丙丏丝丂(int 三丅丝万丅三丄与丄, int 下丌丄七万且丞丆丄) { }
 
-	internal int 业丞七丂七丂丑七与() { }
+	private void 丛业且一丂丏丒与不(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	internal void 东丄专丒世丂东丄万(int 专下业一丙七丟丘丏) { }
+	private void 丛东专与丗三丝专与(int 丌丑丏不丞丆丗丞丟, int 丆丌专丁丕丟丙丕东) { }
 
-	internal void 东不丙丑丅万丏丁丒(bool 丑丒下丈丏万丆丑丌 = false) { }
+	internal void 丛东专丙七丏丒不三() { }
 
-	internal void 东丗丒丌下丐世上丝(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不) { }
+	internal void 丝丁丑丗丁丝丕且且(PlayerBotController 且丘丝专丐丙丝业与) { }
 
-	internal FortAttackBotSet 东丕丂丛万下业丒丈() { }
+	internal void 丟丌下丅丒东丙丄丏(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, float 丈不一丟丆七且丟丁) { }
 
-	internal void 丞丒丆丆丏一丏丘丒(int 丞丟丙丅下万丒丙七) { }
+	private void 丟丕丂丁丆丗丒一下() { }
 
-	private int 丟丑丌世业丑丐丟丅() { }
+	internal void 丟丝丄丑七专丙丄丏(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丟丗丗不万丛丏丅丐(Object[] 三三丝丁丂万丏丆丟) { }
+	internal int 丟丟专不业丙七丌丆() { }
 
 }

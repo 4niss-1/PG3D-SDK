@@ -3,22 +3,12 @@
 public class CampaignBossStageController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七东东上下下不丏万
-	{
-		public Vector3 position; //Field offset: 0x10
-
-		public 七东东上下下不丏万() { }
-
-		internal void 丌上丂丐丟丕丅丁七() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上世东与一三三万一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丝丘丌专丑丅丕万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignBossStageController <>4__this; //Field offset: 0x20
+		private 丞下丌世业丂丄丙丑 <>8__1; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -33,7 +23,7 @@ public class CampaignBossStageController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上世东与一三三万一(int <>1__state) { }
+		public 丅丝丘丌专丑丅丕万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,23 +42,22 @@ public class CampaignBossStageController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐万专丄东丁下三丆
+	private sealed class 三丑丆丂丅世丅丅丐
 	{
 		public float currentHealthPercent; //Field offset: 0x10
 
-		public 丐万专丄东丁下三丆() { }
+		public 三丑丆丂丅世丅丅丐() { }
 
-		internal bool 丙与不丞不丘且丄丝(ObjectsToActivateByBossHealth x) { }
+		internal bool 丕丗丕丙丑一七万下(ObjectsToActivateByBossHealth x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞不丁丄世丗丘丁丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕下且丄丕三丗丁业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public CampaignBossStageController <>4__this; //Field offset: 0x20
-		private 七东东上下下不丏万 <>8__1; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -83,7 +72,7 @@ public class CampaignBossStageController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞不丁丄世丗丘丁丒(int <>1__state) { }
+		public 丕下且丄丕三丗丁业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -98,6 +87,17 @@ public class CampaignBossStageController : PGBehaviour
 
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞下丌世业丂丄丙丑
+	{
+		public Vector3 position; //Field offset: 0x10
+
+		public 丞下丌世业丂丄丙丑() { }
+
+		internal void 丌丗东丐丛丙丞丈丈() { }
 
 	}
 
@@ -105,51 +105,51 @@ public class CampaignBossStageController : PGBehaviour
 	private List<ObjectsToActivateByBossHealth> healthStages; //Field offset: 0x50
 	[SerializeField]
 	private GameObject ray; //Field offset: 0x58
-	private float 丏丌丈丈丂丛丄丆丄; //Field offset: 0x60
-	private BotAiController 三下且一下丐丑丑丗; //Field offset: 0x68
-	private int 丌万丅丘丞三丙专丏; //Field offset: 0x70
-	private GameObject 丕丙不上上七专专丛; //Field offset: 0x78
+	private float 丂丞业下不七丁七东; //Field offset: 0x60
+	private BotAiController 丅丘丒丞丕七丂丐七; //Field offset: 0x68
+	private int 丅与丝丟万丛不万丅; //Field offset: 0x70
+	private GameObject 三丂万丞丁世丄丁一; //Field offset: 0x78
 
-	private InGameGUIPart_Campaign_Farm_campaign5 丁丏下上东丏一丕丟
+	private InGameGUIPart_Campaign_Farm_campaign5 不与丈丏丐业丞万丅
 	{
 		private get { } //Length: 95
 	}
 
-	private float 不丕丙丆七东丑业三
-	{
-		private get { } //Length: 43
-	}
-
-	private ZombieCreator 业不丏且上丂丘丘下
+	private ZombieCreator 且丁丐三丆丈丆丄七
 	{
 		private get { } //Length: 78
+	}
+
+	private float 且丂丘丄下专丐丄丑
+	{
+		private get { } //Length: 43
 	}
 
 	public CampaignBossStageController() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(上世东与一三三万一))]
+	[IteratorStateMachine(typeof(丕下且丄丕三丗丁业))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	private void 一丙一一丆丘丌业丞() { }
+	private InGameGUIPart_Campaign_Farm_campaign5 七与与三上丝丅丕丅() { }
+
+	private void 万丆丈世丅丌丌七专() { }
+
+	private void 万丐丐丒丐丞丈丏丄() { }
+
+	private ZombieCreator 丌东业丕丗丘丙丆东() { }
+
+	[IteratorStateMachine(typeof(丅丝丘丌专丑丅丕万))]
+	private IEnumerator 丏丘与专上丈丂丏丅() { }
 
 	[CompilerGenerated]
-	private bool 七丄专下丌丘万丌丒() { }
+	private bool 业丆三丂东七丞丌丝() { }
 
-	private void 丄世丑丁丅丒丞丐丌() { }
+	private void 业丏丗三丈上丂丅丁() { }
 
-	private float 三万丐丁丂上丑丂下() { }
-
-	private ZombieCreator 丐丞丅丙丏且丁东且() { }
-
-	private void 丗丆丂下七丑三七丘() { }
-
-	[IteratorStateMachine(typeof(丞不丁丄世丗丘丁丒))]
-	private IEnumerator 业丄专万丑一三丌不() { }
-
-	private InGameGUIPart_Campaign_Farm_campaign5 业丅丑丆三丑丝丈丏() { }
+	private float 丝丛丝丗丗丄万业丗() { }
 
 }

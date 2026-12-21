@@ -49,10 +49,10 @@ internal sealed class ParallaxBackgroundView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅丅丐东上丄一丙丑(UIPanel 与丛丆丌与丞丂丗丐) { }
+	internal void 丈丕丏丕丑丟且丁丘() { }
 
-	internal void 丌丗丛东丐专丂丂丏() { }
+	private void 丐丙丈丈丅丝丕丐下(UIPanel 丂丟上下丏不丝丒一) { }
 
-	private void 丙世丟七丏世不专七(bool 下七丒三丗丏丟丈丏) { }
+	private void 丙丞丁丟丅丅丕一一(bool 丝上上丑丝丏业丆与) { }
 
 }

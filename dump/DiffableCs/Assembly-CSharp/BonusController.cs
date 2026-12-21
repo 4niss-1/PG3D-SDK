@@ -1,21 +1,20 @@
 //Type is in global namespace
 
-internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
+internal class BonusController : VTableHolder, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 丄丌丁丝丟不不业丆
+	private sealed class 下七万下丟丅丞丘丂
 	{
-		public int _ownerId; //Field offset: 0x10
-		public int _previewId; //Field offset: 0x14
+		public int _index; //Field offset: 0x10
 
-		public 丄丌丁丝丟不不业丆() { }
+		public 下七万下丟丅丞丘丂() { }
 
-		internal bool 丏丈世世东丁丌丈丌(WeaponBonusItem _item) { }
+		internal bool 七丁万丗东丁不世丕(WeaponBonusPreview p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆且丘丑丐丏丘下上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丄丆丕上丏丙上丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -34,7 +33,7 @@ internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
 		}
 
 		[DebuggerHidden]
-		public 丆且丘丑丐丏丘下上(int <>1__state) { }
+		public 丑丄丆丕上丏丙上丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,13 +52,25 @@ internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丂丐上下丝业万与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丁世丄七上与丘丘
+	{
+		public int _ownerId; //Field offset: 0x10
+		public int _previewId; //Field offset: 0x14
+
+		public 丗丁世丄七上与丘丘() { }
+
+		internal bool 丌丈丝丂七丁专万世(WeaponBonusItem _item) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗丆丑专专丙丒丘丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public int step; //Field offset: 0x20
 		public BonusController <>4__this; //Field offset: 0x28
-		public 与万丗与丑丐丑七丙 parameters; //Field offset: 0x30
+		public 业丈丆丒丂丆丂与专 parameters; //Field offset: 0x30
 		public Vector3 force; //Field offset: 0x48
 		public ItemRecord rec; //Field offset: 0x58
 		public Vector3 pos; //Field offset: 0x60
@@ -77,7 +88,7 @@ internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
 		}
 
 		[DebuggerHidden]
-		public 丌丂丐上下丝业万与(int <>1__state) { }
+		public 丗丆丑专专丙丒丘丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -95,68 +106,57 @@ internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
 
 	}
 
-	internal struct 与万丗与丑丐丑七丙
-	{
-		internal 丕丅万万丕上世三一 丈丙丕丕上丅丗丁一; //Field offset: 0x0
-		public string 丈专丘丄丈丛东丛丞; //Field offset: 0x8
-		public int 丕丄丏上丝丛丈且丑; //Field offset: 0x10
-		public int 丙丑世丝丗且丐三丄; //Field offset: 0x14
-
-		public int 且万且丂丆丁三业丘() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 丗丁丒丆丆下丑丌丅
-	{
-		public int _index; //Field offset: 0x10
-
-		public 丗丁丒丆丆下丑丌丅() { }
-
-		internal bool 丒丆专且且丐万丟丒(WeaponBonusPreview p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丂丟丒丐世丁且一
+	private sealed class 丗丘与丌且丕丛丑丟
 	{
 		public int owner; //Field offset: 0x10
 		public int _index; //Field offset: 0x14
 
-		public 丗丂丟丒丐世丁且一() { }
+		public 丗丘与丌且丕丛丑丟() { }
 
-		internal bool 丏万七与丝丄丄丛丑(WeaponBonusItem _item) { }
+		internal bool 丑且丕专丐丌一丕丌(WeaponBonusItem _item) { }
 
 	}
 
-	internal static BonusController 丘下一丐丕丑与东丝; //Field offset: 0x0
-	internal static List<BonusCreationZone> 丛下丆丞丛丆一业丕; //Field offset: 0x8
+	internal struct 业丈丆丒丂丆丂与专
+	{
+		internal 丏丄丘丁上丌东业丂 丛丘丄丕丏不上丛丛; //Field offset: 0x0
+		public string 丐业三三丛丙丗丁丟; //Field offset: 0x8
+		public int 丙丒丈丂三丗丙丄丑; //Field offset: 0x10
+		public int 丝丝丗丈与丌丕丌业; //Field offset: 0x14
+
+		public int 专三且丂且一丝丙丕() { }
+
+	}
+
+	internal static BonusController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
+	internal static List<BonusCreationZone> 且丒丁万丟三丅丛下; //Field offset: 0x8
 	public GameObject bonusPrefab; //Field offset: 0x30
 	public BonusItem[] bonusStack; //Field offset: 0x38
-	internal List<SettingBonus> 下万丐专专七丝上与; //Field offset: 0x40
+	internal List<SettingBonus> 且丝丟丄丛丌丘丟丄; //Field offset: 0x40
 	public GameObject bonusWeaponPrefab; //Field offset: 0x48
 	public List<WeaponBonusItem> bonusWeaponStack; //Field offset: 0x50
-	private float 三万丅丄上丗不业丗; //Field offset: 0x58
+	private float 丗丑与丙丘丁丙丘专; //Field offset: 0x58
 	public float timerToAddBonus; //Field offset: 0x5C
-	private bool 丑丐东且不丁上丛丛; //Field offset: 0x60
-	private bool 丛专丆丏上丒丙丆丌; //Field offset: 0x61
-	private bool 东专丄且丗丁不丛下; //Field offset: 0x62
+	private bool 万丐丝三且丁七世丐; //Field offset: 0x60
+	private bool 丙丏且丅一丟东丛丕; //Field offset: 0x61
+	private bool 丈不丏丌丞专丆丕丘; //Field offset: 0x62
 	public bool isBeginCreateBonuses; //Field offset: 0x63
-	private WeaponManager 丗丟丙东万丗丏不丞; //Field offset: 0x68
-	private ZombieCreator 万下一万七万丑与丄; //Field offset: 0x70
-	private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x78
+	private WeaponManager 丕业上丆丝世丒丕丒; //Field offset: 0x68
+	private ZombieCreator 丈丐丂上丙下丕丛丁; //Field offset: 0x70
+	private PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x78
 	public int maxCountBonus; //Field offset: 0x80
 	public int startCountBonus; //Field offset: 0x84
-	private int 丘丂丐丑丂与三丙不; //Field offset: 0x88
-	private int 业丅七丕业丞与一丒; //Field offset: 0x8C
-	private Dictionary<Int32, Int32> 与一与丁丈且丄丄与; //Field offset: 0x90
-	private Dictionary<Int32, Dictionary`2<String, Int32>> 丑丈丘丁丌上丏丒丘; //Field offset: 0x98
-	private int 丙丈丏不丟东万七丂; //Field offset: 0xA0
-	private bool 业与丆上丌丂丕上丁; //Field offset: 0xA4
-	private readonly List<CampaignWeaponPickup> 丗丅七丝下丟丆下丛; //Field offset: 0xA8
-	private List<WeaponBonusPreview> 丆丈丅世丝专丁下丈; //Field offset: 0xB0
-	private int 万专一上丘丝三丄丁; //Field offset: 0xB8
-	private int 与世七丟不三丝东丛; //Field offset: 0xBC
+	private int 专丁丄丅专丂丈丙下; //Field offset: 0x88
+	private int 丏丕丄丌下不丛与丂; //Field offset: 0x8C
+	private Dictionary<Int32, Int32> 丗丙丏不丂丕业丟丌; //Field offset: 0x90
+	private Dictionary<Int32, Dictionary`2<String, Int32>> 丙丈上丅不丗下丅且; //Field offset: 0x98
+	private int 万丙丏东东丒丁丘丏; //Field offset: 0xA0
+	private bool 丁业丗丕丑丒丈与专; //Field offset: 0xA4
+	private readonly List<CampaignWeaponPickup> 丘且丈丈且三专丞丆; //Field offset: 0xA8
+	private List<WeaponBonusPreview> 业丄三且丕且丆丙万; //Field offset: 0xB0
+	private int 世上丏丆东丗丗下丑; //Field offset: 0xB8
+	private int 上东世七丘与七丏丐; //Field offset: 0xBC
 
 	private static BonusController() { }
 
@@ -166,106 +166,106 @@ internal class BonusController : VTableHolder, 丌三业丗丞与丕下丅
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	[IteratorStateMachine(typeof(丆且丘丑丐丏丘下上))]
+	[IteratorStateMachine(typeof(丑丄丆丕上丏丙上丝))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	internal void 丂世丑丏且一七丏下(CampaignWeaponPickup 万丙且丕丑丛丕下下) { }
+	private int 一下且上丈一丒丅七() { }
 
-	private void 七不丌一丗世丐丂丄(int 丑世丒丗七丞丛一东, Vector3 与东专丞丁三专业丘, float 丘丕丏丂丂丝业三丕 = 0) { }
+	internal void 丁三下三三且丅丟一(string 业丗丛与丏丞万丙丂, Vector3 上下万一丌东丄七且) { }
 
-	private void 七不丌一丗世丐丂丄(Vector3 与东专丞丁三专业丘) { }
+	internal void 丁丑丏不丝丑七丁丈(Vector3 一东下丈丒丙丙丗丌) { }
 
-	private int 丄丞丙丆丏下世丝丏() { }
+	private static ValueTuple<Boolean, Vector3> 丁东丘下与东丌与世(Vector3 七万丁丞丒丒丘丛万) { }
 
-	private bool 丅世丝丏丛一丄业一(Vector3 丌丅与丙丈三丟不三, int 丑世丒丗七丞丛一东, float 丘丕丏丂丂丝业三丕 = 0) { }
+	internal void 丂丁丘丕丟七丝丅专(WeaponBonusPreview 丌丏下下丁一七专七) { }
 
-	private static bool 丆丏三与东专丐丕世(int 丐丄丈业丆七丆不丕) { }
+	internal void 丅丌丞丐丄七丟丝丅(string 业丗丛与丏丞万丙丂, int 上丁与丟丂丑丈一丘 = -1, int 丁丞一东业业丆丏丕 = -1, float 丝一丌丈专丐丞丗丂 = -1000, 丏丄丘丁上丌东业丂 七丑东不丙丁丌不上 = 1) { }
 
-	private void 丈丏且上万不丂丐丂(与万丗与丑丐丑七丙 万丈且不世业不丌丕, Vector3 丛丝丄丄丅万一不与, ItemRecord 丄七一业世万万三丌, Vector3 丌丅与丙丈三丟不三) { }
+	private void 丅世一下丆丏丐丑一() { }
 
-	internal void 三专丟丙丁丌丌丘丈(int 东三丑丗丟丟丑丘与) { }
+	private void 丆七丂丄一丌万丟丌(万不丝丐丝丘丈且丌 丈丌与东不丁丌丏东, int 丄三东丂丘丅丅丄一) { }
 
-	internal void 三丞丕丗且丒丟丒丟(Vector3 丄丄丁丌东丝世丙一, string 世丅上东东下丒万丟) { }
+	internal void 万丌业丛下丞世三丟(string 业丗丛与丏丞万丙丂, WeaponBonusPreview 丒下丒丘丌丛东三丘) { }
 
-	internal void 上丈丛三丅丘丛丙丑(CampaignWeaponPickup 万丙且丕丑丛丕下下) { }
+	internal void 丈丑三一丗丈七业与(CampaignWeaponPickup 丂丛且丒且丈上不东) { }
 
-	private void 下三丛丙丞下东丑专(int 东三丑丗丟丟丑丘与) { }
+	private void 三且一丌丈丝丕上万(string 业丗丛与丏丞万丙丂, Vector3 上下万一丌东丄七且, float 与七丒一丗专万丗丐, int 业不丈丒丏上丌丏业, int 丗上丌世丗丛丅丈东) { }
 
-	private void 下不万丗上丙丞万一(丐下丏丘三丙上三三 丑丝东不且丂七且丞, int 东三丑丗丟丟丑丘与) { }
+	internal void 三业丅丌万丐丌丝东() { }
 
-	private void 不丆且与且丁丒丟丞(Vector3 上东丙丐丝丏丝上丅, int 丗丟世下不不丂丄丁) { }
+	private void 上专不东丐万三丒三(int 丄三东丂丘丅丅丄一, int 丟丆丆丐丝丙万丑且, Vector3 七万丁丞丒丒丘丛万, float 一丐且丗丅万丝三丑, int 丐丆不一一丘丞丆丙) { }
 
-	internal void 不丌丝丟丗丆丄且丌(string 且丅且万且丏丟下上, int 下一丁丁专万丆世专 = -1, int 且丘丕丗丒东丑专一 = -1, float 丂丙丞东丕三与丘丛 = -1000, 丕丅万万丕上世三一 业丙丗丁丞一一丈丛 = 1) { }
+	internal void 上丗业丈上丄丒丈丅(Vector3 丈万一丗丕专丌丌丑, int 丈上丄丂丗万世丝世) { }
 
-	private void 与世丏三且丒丂丐丑(string 且丅且万且丏丟下上, Vector3 与东专丞丁三专业丘) { }
+	private void 丌丑上一与丁上世东(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 丐丂且上且丆丑丟丒(Vector3 与东专丞丁三专业丘) { }
+	private double 丌业丕丞丏丕与丕与(float 丑丕下东不世丂丟一 = 0) { }
 
-	internal void 丐丅丂丙丅万丘上不(string 且丅且万且丏丟下上, Vector3 与东专丞丁三专业丘) { }
+	internal void 丌东丄丅丘丘丂丙万(int 丄三东丂丘丅丅丄一) { }
 
-	private 且丂丄且丈丂丂丆丒 丐下专丂不丐丒专丐() { }
+	internal void 不丅下丏七下三丒丐(int 丒丛丙丈七丌下丐一, int 丐丄七丅丑世丙东丐, int 丝丑七丌万丁丆七丏) { }
 
-	internal void 丐丐丅丈丅且丏丟丞() { }
+	private void 不丑丅丐丟丛东丂丙(int 丄三东丂丘丅丅丄一) { }
 
-	private bool 丐丗丞与专丑丝丟与() { }
+	internal void 与丁不丑丐且丈东丑(CampaignWeaponPickup 丂丛且丒且丈上不东) { }
 
-	private void 丐丕丂世万丝且一且(int 东三丑丗丟丟丑丘与, int 丐丄丈业丆七丆不丕, Vector3 上丁丄东专丅丂丏下, float 丝东丟丕丛丘丌丑丅, int 丒丑不不与丐丌丆世) { }
+	internal void 与丘上丄三丙三丘丒() { }
 
-	internal void 丑丂丅东上丈丈业丕(int 丟丈专一丄与一与三, int 丗世丄丂业且丅业丒, int 丙丁丆专丘丆与丌上) { }
+	internal void 丐万七下丏世丆世丗() { }
 
-	private static ValueTuple<Boolean, Vector3> 丑丌丐东丕丕东丞丄(Vector3 上丁丄东专丅丂丏下) { }
+	internal void 丑七丙专丅丝丂丁一(int 丘丅丂丌东丌业丈世, Vector3 上下万一丌东丄七且, float 丟丘丛一且丟丒七七) { }
 
-	internal void 丑丐丙东丝上丆与专(int 东三丑丗丟丟丑丘与) { }
+	internal void 丑且专丛世与丄丌丛() { }
 
-	internal void 丑世一且丒下万丌丅() { }
+	internal void 专七世丑丅专丁丂万(int 丗上丌世丗丛丅丈东, WeaponBonusItem 丅丐丆万丙不一不丝 = null) { }
 
-	internal void 丒东丗丞丟丂丈且专(int 丙上丝丄三不且丅下, Vector3 与东专丞丁三专业丘, float 丂丂下丑丑七不丌七) { }
+	private bool 专丗丘丑三三丙三与() { }
 
-	internal void 专下丌世且七下七丕() { }
+	private 丆一专丅丏一丂丞丒 专丘三丈丆与丏丞三() { }
 
-	private void 专丌丙七丁丈丂专丘() { }
+	internal void 且丆丆丂上丒一丏丏(Vector3 上下万一丌东丄七且) { }
 
-	[IteratorStateMachine(typeof(丌丂丐上下丝业万与))]
-	private IEnumerator 专丝丑且业三丏丞东(与万丗与丑丐丑七丙 万丈且不世业不丌丕, Vector3 丛丝丄丄丅万一不与, ItemRecord 丄七一业世万万三丌, int 丅丙不丞不三丙丗不, Vector3 丌丅与丙丈三丟不三) { }
+	private void 且丈丝三丑丝且业丈(业丈丆丒丂丆丂与专 七丅专丝丞丐丂东丌, Vector3 东三丅东丂下丐与世, ItemRecord 丕下下东丙丑三丟丝, Vector3 丈万一丗丕专丌丌丑) { }
 
-	internal void 丕下丝丒丟三丘万丒(int 上丏丄丙丏丏丈与丝, WeaponBonusItem 丆与不丙不丁七丌丝 = null) { }
+	internal void 且与丙丏世世三丘丗(Vector3 七万丁丞丒丒丘丛万, float 下丐丝丈丄丌丏丘丏, Dictionary<丆一专丅丏一丂丞丒, Single> 丁丂一万丕丙东丟三, float 丟丘丛一且丟丒七七) { }
 
-	internal void 丕丌三业丝丞下丄上(int 丟丈专一丄与一与三, int 丗世丄丂业且丅业丒, int 丙丁丆专丘丆与丌上) { }
+	private void 丕不丂丞万丄丁上东(int 丈上丄丂丗万世丝世, Vector3 上下万一丌东丄七且, float 东丒丟丙上丞丌三上 = 0) { }
 
-	internal void 世丏丐业专丆丞丌丏(Vector3 丌丅与丙丈三丟不三, int 丑世丒丗七丞丛一东, int 世丕一丛三七丕世丙) { }
+	private void 丕不丂丞万丄丁上东(Vector3 上下万一丌东丄七且) { }
 
-	internal void 世丐且不万丛万丄世() { }
+	private bool 世专丐丕不丐丝专世(Vector3 丈万一丗丕专丌丌丑, int 丈上丄丂丗万世丝世, float 东丒丟丙上丞丌三上 = 0) { }
 
-	internal void 丘下且七丌丘丆专丗(List<与万丗与丑丐丑七丙> 丒丐丛丞世丘丗丛丟, float 丑丟上万且丑丘丏丑 = -1000) { }
+	internal void 世世丕丝丈丒三专丗(List<业丈丆丒丂丆丂与专> 丘一三丁丒下专丐世, float 丅一三与丆丅丐上万 = -1000) { }
 
-	internal void 丘下且七丌丘丆专丗(List<与万丗与丑丐丑七丙> 丒丐丛丞世丘丗丛丟, Transform 上丏丗丝三丟下丘丑, Transform 丟专丝丂上三丗七不, float 丑丟上万且丑丘丏丑 = -1000) { }
+	internal void 世世丕丝丈丒三专丗(List<业丈丆丒丂丆丂与专> 丘一三丁丒下专丐世, Transform 七丛丝丛丁与世丂不, Transform 三上丅丝丙丘与丄万, float 丅一三与丆丅丐上万 = -1000) { }
 
-	private void 丘丛丝东丄万三丅专() { }
+	internal void 丙丄丝丂丕世丈丒与(Vector3 丈万一丗丕专丌丌丑, int 丈上丄丂丗万世丝世, int 丕万丛世业丝万丛世) { }
 
-	internal void 丙丐丒不丐业丟丛丅(Vector3 上丁丄东专丅丂丏下, float 且七一且丟丁一丄上, Dictionary<且丂丄且丈丂丂丆丒, Single> 丆丈与丕丄丒丝丞丄, float 丂丂下丑丑七不丌七) { }
+	[IteratorStateMachine(typeof(丗丆丑专专丙丒丘丆))]
+	private IEnumerator 丙世丏丕丑丌丆丘丕(业丈丆丒丂丆丂与专 七丅专丝丞丐丂东丌, Vector3 东三丅东丂下丐与世, ItemRecord 丕下下东丙丑三丟丝, int 不丞丙七世丌三三丆, Vector3 丈万一丗丕专丌丌丑) { }
 
-	internal void 业丂丘丞专上丒业丏(WeaponBonusPreview 丆世丈丗东下东丗丛) { }
+	private void 业一东丁业万一丕丈(Vector3 丆业与丒丘与丂专不, int 世丟下丝万丆丂且与) { }
 
-	private void 业三丈丒丗七丏丟丑(string 且丅且万且丏丟下上, Vector3 与东专丞丁三专业丘, float 且专丈丕东上业丄且, int 万丙丕下丏三丐七丘, int 上丏丄丙丏丏丈与丝) { }
+	internal void 业东丒丄一丛丗且丄(int 丒丛丙丈七丌下丐一, int 丐丄七丅丑世丙东丐, int 丝丑七丌万丁丆七丏) { }
 
-	private void 业丙丁丏七业丑丟丑(int 东三丑丗丟丟丑丘与, 丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void 丛丂丏业不丈丂丒专(int 丄三东丂丘丅丅丄一, 万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	internal void 丛丅三三丛丝东万丄(Vector3 丌丅与丙丈三丟不三, int 丑世丒丗七丞丛一东) { }
+	internal void 丛丗七不专丂丅丞丄(Vector3 业丟丆丂丗下万业丕, string 丐专丕丟丟一丞丌万) { }
 
-	private double 丛丆丏丟且万丄丝丅(float 丛丙且丅丘一丈丘丞 = 0) { }
+	internal void 丛丕与不丗一丌丈且(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 丛丏与专丈丘世专不() { }
+	private void 丛丟专与丝丕上丛丒(string 业丗丛与丏丞万丙丂, Vector3 上下万一丌东丄七且) { }
 
-	internal void 丝上丕丛万丟丝丒下(string 且丅且万且丏丟下上, WeaponBonusPreview 且业丙上万丑万三丁) { }
+	private static bool 东不丝不下不丐丄丟(int 丟丆丆丐丝丙万丑且) { }
 
-	private void 丟下丏下丑丐丑下万(int 东三丑丗丟丟丑丘与) { }
+	internal void 东丑丟与一丛下与丞() { }
 
-	internal void 丟丏世下丛丅丟丅丂(Vector3 业丘丌丞丕丙不七万) { }
+	private void 丟上不且东七丗丒丂() { }
 
 }

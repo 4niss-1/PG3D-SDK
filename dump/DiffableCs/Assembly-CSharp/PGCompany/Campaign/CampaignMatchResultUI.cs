@@ -1,8 +1,8 @@
 namespace PGCompany.Campaign;
 
-internal sealed class CampaignMatchResultUI : MonoBehaviour, 不丑丞专不丛丘丘丏<且上丌丄世业专东丈>
+internal sealed class CampaignMatchResultUI : MonoBehaviour, 万丐且一下三万丄丅<东丄丕上丅丁丘丘丛>
 {
-	private 丕七丄不世丛丁丁丁<且上丌丄世业专东丈> 丅丐丅丕丒丈丟下业; //Field offset: 0x20
+	private 上东丄丝丄下丐东且<东丄丕上丅丁丘丘丛> 三下丏丕且丅丏丅丟; //Field offset: 0x20
 
 	public CampaignMatchResultUI() { }
 
@@ -10,6 +10,6 @@ internal sealed class CampaignMatchResultUI : MonoBehaviour, 不丑丞专不丛�
 
 	private void OnEnable() { }
 
-	public override void Setup(且上丌丄世业专东丈 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(东丄丕上丅丁丘丘丛 丅且下丛一丏世丗不) { }
 
 }

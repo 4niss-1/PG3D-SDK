@@ -7,20 +7,20 @@ public class PortalQuestController : MonoBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Action <>9__19_0; //Field offset: 0x8
-		public static Func<PortalQuestList, 丒万七丂且丆下丐丐> <>9__20_0; //Field offset: 0x10
+		public static Func<PortalQuestList, 丘丏丕丒三上三且万> <>9__20_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丂丌三丁丞三丒东与() { }
+		internal 丘丏丕丒三上三且万 丕与丏丛丕丆七丄丂(PortalQuestList list) { }
 
-		internal 丒万七丂且丆下丐丐 且丕一丟丒三丛丐丌(PortalQuestList list) { }
+		internal void 丛七三丐丘下丁丂世() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏七丑丅专丒丛丛东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丗东丁丑丈丆丛下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -39,7 +39,7 @@ public class PortalQuestController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏七丑丅专丒丛丛东(int <>1__state) { }
+		public 丂丗东丁丑丈丆丛下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,18 +58,18 @@ public class PortalQuestController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
+	private sealed class 丐不业丗七丐且丛上
 	{
 		public Random random; //Field offset: 0x10
 
-		public 业丟丐世万丌一下丑() { }
+		public 丐不业丗七丐且丛上() { }
 
-		internal int 丏丙丈且丛且一丙丌(PortalQuestList _) { }
+		internal int 丗东丒丛专丘世三七(PortalQuestList _) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东上丙丞三丅丆七丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丆丌丂一丂丂业丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -89,7 +89,7 @@ public class PortalQuestController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东上丙丞三丅丆七丑(int <>1__state) { }
+		public 业丆丌丂一丂丂业丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -107,9 +107,9 @@ public class PortalQuestController : MonoBehaviour
 
 	}
 
-	private const float 丈丐七丙丏丑丝上丝; //Field offset: 0x0
-	private const int 丝丁丕丞万丙丆丝东; //Field offset: 0x0
-	private const string 七且丌丗丌丑丙丝丛; //Field offset: 0x0
+	private const float 丐世东丕丈丂一丑丁; //Field offset: 0x0
+	private const int 丂丗与下丁丕丛丆丅; //Field offset: 0x0
+	private const string 丄与不万万丑一丟丈; //Field offset: 0x0
 	public static bool HasMistake; //Field offset: 0x0
 	[SerializeField]
 	private string _correctOverlayPath; //Field offset: 0x20
@@ -123,31 +123,31 @@ public class PortalQuestController : MonoBehaviour
 	private bool _randomizePortals; //Field offset: 0x40
 	[SerializeField]
 	private bool _showArrowAfterFinalPortal; //Field offset: 0x41
-	private List<PortalQuestList> 丌万且丆丕东业三丈; //Field offset: 0x48
-	private PortalQuestList 专丈万东丈专专专丙; //Field offset: 0x50
-	private GameObject 丒丘丙与上与与丞丄; //Field offset: 0x58
-	private GameObject 丞丟专丈且一万丞业; //Field offset: 0x60
-	private Coroutine 丅七丗专丛三业丘丕; //Field offset: 0x68
-	private int 丈丌七丈丏丐三丑丗; //Field offset: 0x70
+	private List<PortalQuestList> 丈丏一万丂丙丘丁世; //Field offset: 0x48
+	private PortalQuestList 上万丑一且东丒丞丝; //Field offset: 0x50
+	private GameObject 专丞丄专丛世丛丈丅; //Field offset: 0x58
+	private GameObject 丈丌且专三丞丐上丄; //Field offset: 0x60
+	private Coroutine 业丗丝丟世专丂七丘; //Field offset: 0x68
+	private int 丒丙丏业业不七丝丟; //Field offset: 0x70
 
 	public PortalQuestController() { }
 
 	private void Awake() { }
 
-	public void EnterTrigger(PortalQuestList 丈丙丑丅一丂丒丈七) { }
+	public void EnterTrigger(PortalQuestList 丝与不三丘丙不下与) { }
 
 	public void EnterWrongTrigger() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丏七丑丅专丒丛丛东))]
-	private IEnumerator 丌丑下丞专一丑业丝() { }
+	private void 丅世业丈万三丐一丟(GameObject 丑丄丈丒三丄一东专) { }
 
-	private void 丏业丕下上三七世丄(GameObject 与丈世下三专三丈三) { }
+	[IteratorStateMachine(typeof(业丆丌丂一丂丂业丐))]
+	private IEnumerator 万万世丛丙丘丝丘下(GameObject 丑丄丈丒三丄一东专) { }
 
-	[IteratorStateMachine(typeof(东上丙丞三丅丆七丑))]
-	private IEnumerator 丒专丗丞与丐且丙丒(GameObject 与丈世下三专三丈三) { }
+	private void 丙丁且丁丅丝丌丑丙() { }
 
-	private void 丛万丁与丒三世万丗() { }
+	[IteratorStateMachine(typeof(丂丗东丁丑丈丆丛下))]
+	private IEnumerator 丛丁丌丅丒丏丙丗丏() { }
 
 }

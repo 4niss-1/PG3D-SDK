@@ -3,7 +3,7 @@
 public class BlickButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 专且丆不丕丁丁世七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂东丕业丐丏且丝东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class BlickButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专且丆不丕丁丁世七(int <>1__state) { }
+		public 丂东丕业丐丏且丝东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ public class BlickButton : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟与丘业丙丈丐一丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丌丆不丞丗丗丘且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ public class BlickButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟与丘业丙丈丐一丆(int <>1__state) { }
+		public 上丌丆不丞丗丗丘且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -90,14 +90,14 @@ public class BlickButton : MonoBehaviour
 
 	public BlickButton() { }
 
-	[IteratorStateMachine(typeof(专且丆不丕丁丁世七))]
-	public IEnumerator MyWaitForSeconds(float 丏一且世不丟三丒东) { }
+	[IteratorStateMachine(typeof(丂东丕业丐丏且丝东))]
+	public IEnumerator MyWaitForSeconds(float 丏下丑丒丂丑与丙丘) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丟与丘业丙丈丐一丆))]
-	private IEnumerator 下丙丗丏丒不且丅丐() { }
+	[IteratorStateMachine(typeof(上丌丆不丞丗丗丘且))]
+	private IEnumerator 万专丘丝且丝丙东丟() { }
 
 }

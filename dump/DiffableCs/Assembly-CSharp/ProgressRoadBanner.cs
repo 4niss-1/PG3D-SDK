@@ -2,7 +2,7 @@
 
 internal sealed class ProgressRoadBanner : BannerWindowWithBack
 {
-	private enum 与东不丒丂万不丌丟 : int
+	private enum 与丟丛丁丏下与世丛 : int
 	{
 		None = 0,
 		GamePause = 1,
@@ -11,18 +11,18 @@ internal sealed class ProgressRoadBanner : BannerWindowWithBack
 	}
 
 	[CompilerGenerated]
-	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0
 	[SerializeField]
 	private ProgressRoadView progressRoadView; //Field offset: 0x1A8
 	[SerializeField]
 	private GameObject backButton; //Field offset: 0x1B0
 	[SerializeField]
 	private GameObject continueButtonForTutor; //Field offset: 0x1B8
-	private 丌丞丒丑丞丘下丛丘 丗与丝丑七丘丁丘丂; //Field offset: 0x1C0
-	private 与东不丒丂万不丌丟 业丂业丙丟世丌专丗; //Field offset: 0x1C8
-	private bool 下丌万与丞丙上不东; //Field offset: 0x1CC
+	private 丂东丏丅丗丈丏一上 世万丒丒丗丕丅丕丒; //Field offset: 0x1C0
+	private 与丟丛丁丏下与世丛 丐上丌丘丌世一丆丟; //Field offset: 0x1C8
+	private bool 丐丗丘丏丟丛丁与三; //Field offset: 0x1CC
 
-	internal static event Action 丞与丕丙上专不丗丗
+	internal static event Action 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -42,16 +42,16 @@ internal sealed class ProgressRoadBanner : BannerWindowWithBack
 
 	public void U_ContinueTutor() { }
 
-	private void 丄专七丁丕丞丐世丒() { }
+	protected virtual void 下且丟丕万丌下丟丏() { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	protected virtual void 三丂一丑业专丒上丄() { }
+	private void 丐丅丑丂七丄下丂万() { }
 
 	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丛与丏万丕七丘丘丄() { }
+	private void 丘丗且丘丄下世业丄() { }
 
 }

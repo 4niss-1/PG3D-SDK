@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RefundBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "RefundBanner"sv, "internal sealed class RefundBanner : BannerWindow"sv, ""sv, 3, -1},
-    {"RefundBanner"sv, "field"sv, "<三专丞丑业丒三三七>k__BackingField"sv, "private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"RefundBanner"sv, "field"sv, "<万与专下丞丒丑丌上>k__BackingField"sv, "private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"RefundBanner"sv, "field"sv, "refundSldesUI"sv, "private RefundSldesUI refundSldesUI; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 8, 416},
-    {"RefundBanner"sv, "field"sv, "丛三世丟东丑丏丗专"sv, "private IDisposable 丛三世丟东丑丏丗专; //Field offset: 0x1A8"sv, ""sv, 9, 424},
-    {"RefundBanner"sv, "property"sv, "丁不七且丞世一三与"sv, "internal static bool 丁不七且丞世一三与"sv, ""sv, 11, -1},
-    {"RefundBanner.丁不七且丞世一三与"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 14, -1},
-    {"RefundBanner.丁不七且丞世一三与"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 16, -1},
+    {"RefundBanner"sv, "field"sv, "丒业丄丑上且丕与丈"sv, "private IDisposable 丒业丄丑上且丕与丈; //Field offset: 0x1A8"sv, ""sv, 9, 424},
+    {"RefundBanner"sv, "property"sv, "丁丏七世丑丝一丕七"sv, "internal static bool 丁丏七世丑丝一丕七"sv, ""sv, 11, -1},
+    {"RefundBanner.丁丏七世丑丝一丕七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"RefundBanner.丁丏七世丑丝一丕七"sv, "accessor"sv, "set"sv, "private set { } //Length: 59"sv, "[CompilerGenerated]"sv, 16, -1},
     {"RefundBanner"sv, "method"sv, "RefundBanner"sv, "public RefundBanner() { }"sv, ""sv, 19, -1},
     {"RefundBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 21, -1},
     {"RefundBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 23, -1},
     {"RefundBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 25, -1},
     {"RefundBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 27, -1},
-    {"RefundBanner"sv, "method"sv, "丂丌专七丘三不丐丂"sv, "private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"RefundBanner"sv, "method"sv, "且丕丕丈一下业下丅"sv, "internal static bool 且丕丕丈一下业下丅() { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"RefundBanner"sv, "method"sv, "丘世丝丅丟上上丌丏"sv, "private List<下丄与丛七上丝万一> 丘世丝丅丟上上丌丏() { }"sv, ""sv, 35, -1},
+    {"RefundBanner"sv, "method"sv, "丏丂丐世且东上丅丈"sv, "internal static bool 丏丂丐世且东上丅丈() { }"sv, "[CompilerGenerated]"sv, 30, -1},
+    {"RefundBanner"sv, "method"sv, "丝不丗丒丕丛业丒七"sv, "private List<丐业丑上丗业丛丑一> 丝不丗丒丕丛业丒七() { }"sv, ""sv, 32, -1},
+    {"RefundBanner"sv, "method"sv, "丟丒专丕丗丂丗且丌"sv, "private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 35, -1},
 }};
 }

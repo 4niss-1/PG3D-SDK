@@ -3,7 +3,7 @@
 public class SpeedrunTrackController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且丌丐丏丕东丐丛上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丙丑且丌丈三且丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -28,7 +28,7 @@ public class SpeedrunTrackController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丌丐丏丕东丐丛上(int <>1__state) { }
+		public 一丙丑且丌丈三且丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,8 +46,8 @@ public class SpeedrunTrackController : MonoBehaviour
 
 	}
 
-	internal static SpeedrunTrackController 上业三三专丝世业世; //Field offset: 0x0
-	internal const int 丐丗丈下业丞丘丝世; //Field offset: 0x0
+	internal static SpeedrunTrackController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal const int 与一万丄七丄专业且; //Field offset: 0x0
 	public int visiblePartsCount; //Field offset: 0x20
 	public int visibleCenter; //Field offset: 0x24
 	public int partsBeforeHard; //Field offset: 0x28
@@ -59,14 +59,14 @@ public class SpeedrunTrackController : MonoBehaviour
 	public SpeedrunTrackPart[] tutorialParts; //Field offset: 0x48
 	public Transform startTrackPoint; //Field offset: 0x50
 	public GameObject followPlayerGO; //Field offset: 0x58
-	private List<List`1<List`1<SpeedrunTrackPart>>>[] 业不东万丂丗上丕丟; //Field offset: 0x60
-	private List<SpeedrunTrackPart> 丄丅一丞一世与丝上; //Field offset: 0x68
-	private int 丄不世丌七丄东上专; //Field offset: 0x70
-	private int 世且丈丑世与丞丒丟; //Field offset: 0x74
-	private int 丁业丒一丅丁丂上万; //Field offset: 0x78
-	private 不世下丈一丅不丐一 上一丞业业丆丐丛世; //Field offset: 0x80
-	private float 丒世丘不丟世丄丙与; //Field offset: 0x88
-	private float 丆丈丛三万丁丈丂丝; //Field offset: 0x8C
+	private List<List`1<List`1<SpeedrunTrackPart>>>[] 丈丅万丒丝丗不丗丘; //Field offset: 0x60
+	private List<SpeedrunTrackPart> 丅且丛丛丟东丄不丂; //Field offset: 0x68
+	private int 丑七丛专丕丝下丞业; //Field offset: 0x70
+	private int 丛万丒丐丂丙丌丐丙; //Field offset: 0x74
+	private int 万业丗丕丕东丂丘丑; //Field offset: 0x78
+	private 丟丞专丕丕与三三业 东丑上丌丕丙万不丘; //Field offset: 0x80
+	private float 丙丏丈丛丌丅丕七东; //Field offset: 0x88
+	private float 丝与丂东丛万丗三东; //Field offset: 0x8C
 	public float startPlayerSpeed; //Field offset: 0x90
 	public float distanceToAddSpeed; //Field offset: 0x94
 	public float playerAddSpeed; //Field offset: 0x98
@@ -75,40 +75,40 @@ public class SpeedrunTrackController : MonoBehaviour
 	public float currentPlayerSpeed; //Field offset: 0xA8
 	[HideInInspector]
 	public bool runStarted; //Field offset: 0xAC
-	private bool 且丘丌丅业与丅丞七; //Field offset: 0xAD
-	private bool 不业世东业业七一丙; //Field offset: 0xAE
-	private bool 专丁丅专东丄丆丆专; //Field offset: 0xAF
+	private bool 三与下丞不丘七丛丟; //Field offset: 0xAD
+	private bool 丈万丛与丟丂丈上下; //Field offset: 0xAE
+	private bool 与丐不丄丛丝东世丟; //Field offset: 0xAF
 	public float goTimer; //Field offset: 0xB0
-	private float 丌丈丗丁世一丁丆丆; //Field offset: 0xB4
-	private float 丞丌上丝下丆丈且专; //Field offset: 0xB8
+	private float 丑丛丈业丄不三丗丑; //Field offset: 0xB4
+	private float 世且丟万丁丘且丂三; //Field offset: 0xB8
 	[HideInInspector]
 	public bool isShowGo; //Field offset: 0xBC
-	private bool 丆丂丑丈丅丑万世下; //Field offset: 0xBD
+	private bool 丕丁丙丆下丂下丛丛; //Field offset: 0xBD
 
-	public bool 丄一丌丆万三三丞东
+	public bool 下丕业丌丄丒丄专世
 	{
 		 get { } //Length: 208
 	}
 
-	public bool 丆三上丅丟不世且丛
+	private float 丐一丐丏万丞丞丄丄
 	{
-		 get { } //Length: 53
+		private get { } //Length: 32
+		private set { } //Length: 33
 	}
 
-	public bool 与丐世不不丅与丌业
+	public bool 丕一不丆丈一三丅丅
 	{
 		 get { } //Length: 23
 	}
 
-	public bool 丗丂万万丆丕丁丝上
+	public bool 丘丟专丅七七不丄三
 	{
-		 get { } //Length: 79
+		 get { } //Length: 53
 	}
 
-	private float 丞下丕世丏三丕丘丅
+	public bool 业与丒下丗丏丆一丒
 	{
-		private get { } //Length: 32
-		private set { } //Length: 33
+		 get { } //Length: 79
 	}
 
 	public SpeedrunTrackController() { }
@@ -117,7 +117,7 @@ public class SpeedrunTrackController : MonoBehaviour
 
 	private void Awake() { }
 
-	public void ChangeControlScheme(bool 丛丘丑丅与丞丏三丙) { }
+	public void ChangeControlScheme(bool 丅丑丗丌丆三业丑丙) { }
 
 	public bool get_canBuyShield() { }
 
@@ -137,34 +137,34 @@ public class SpeedrunTrackController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丑丑三丏丁丌世丙() { }
-
-	private SpeedrunTrackPart 丁万丑丙下丁丙专不(丄丈业丝丁世丟丈东 丐丄丈业丆七丆不丕, int 丄七丟丐丏丄丄且业, int 丞上下上丕丏且世丝) { }
-
-	private void 丄丟丆丑一丞丂业且(float 丞丟丙丅下万丒丙七) { }
-
-	private SpeedrunTrackPart 万丄丁下丞专三丆七() { }
-
-	private float 丈丞丙丘丒业七丝丌() { }
-
-	private void 上丈丙三业下丒丗丑() { }
-
-	private void 下七专丅丆丝丌下丒() { }
-
 	[CompilerGenerated]
-	private void 专丏一上上东丏丒丛() { }
+	private void 上丏与三丙丒上丆丒() { }
 
-	private SpeedrunTrackPart 世业丒丑丒丙丈丘东() { }
+	private void 不丄与三丒东丗丞丅() { }
 
-	private void 业不丐丗专东丂丆丙(SpeedrunTrackPart 丟丑丙丅丂七丕丛万) { }
+	private SpeedrunTrackPart 不不丂丐丅丙丙丞丏() { }
 
-	[IteratorStateMachine(typeof(且丌丐丏丕东丐丛上))]
-	private IEnumerator 东丅丏丁丟丝业上丂(float 丝丁丙丞三世丑万丙, Vector3 上丅丟丂丌东丛下丝) { }
+	private void 与丁丕丂下丏丕丏万(Vector3 七万丁丞丒丒丘丛万) { }
 
-	private void 东丒丌丙丒丞上一丛(Vector3 上丁丄东专丅丂丏下) { }
+	private void 与业七丁一丗丞且丝() { }
 
-	private SpeedrunTrackPart 丝万世一且丏七七一() { }
+	[IteratorStateMachine(typeof(一丙丑且丌丈三且丁))]
+	private IEnumerator 丒一丝丕三与丘丒业(float 丈丒三丅丛丝丝丄丂, Vector3 丟上下不一业东万上) { }
 
-	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
+	private SpeedrunTrackPart 丒丙丒不丕不丞丝丙() { }
+
+	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+
+	private SpeedrunTrackPart 且丙世丞专丈丗三世(与三世东与不上丑丆 丟丆丆丐丝丙万丑且, int 丞业丄业丅丘丕丈丌, int 业丅丏丅与丁丝下东) { }
+
+	private void 世专东丞七丘一业东(float 丒丂丐丘丂三丅丐丕) { }
+
+	private SpeedrunTrackPart 世丕丈丆业丄丏丕丂() { }
+
+	private void 丘丛上丅丝一业不丏() { }
+
+	private void 东三七专与专专丄一(SpeedrunTrackPart 与丞上丅一丕七丁丟) { }
+
+	private float 东丝丁下丘一丈三世() { }
 
 }

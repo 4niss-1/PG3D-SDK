@@ -5,6 +5,6 @@ internal abstract class BaseIsInside : PGBehaviour
 
 	protected BaseIsInside() { }
 
-	public abstract bool IsInside(Vector3 上丅丟丂丌东丛下丝) { }
+	public abstract bool IsInside(Vector3 丟上下不一业东万上) { }
 
 }

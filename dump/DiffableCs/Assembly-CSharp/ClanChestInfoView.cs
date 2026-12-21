@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
+public class ClanChestInfoView : PGBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
 {
 	[CompilerGenerated]
-	private sealed class 丄丕丞业不世丟不上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下专业丁丙丏下丄丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 		}
 
 		[DebuggerHidden]
-		public 丄丕丞业不世丟不上(int <>1__state) { }
+		public 下专业丁丙丏下丄丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,11 +40,11 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 
 	}
 
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x50
-	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x58
-	private 上丈七丟与丛丘丛专 世丛上丛丙丝丛上丙; //Field offset: 0x68
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x50
+	private Vector4 三丁丛丌东丛且丈丐; //Field offset: 0x58
+	private 丁丁业丏丌丟丒一丒 不丒丄上丑丑且丑丏; //Field offset: 0x68
 	[CompilerGenerated]
-	private Action 丕与下丏丛丛丆一丁; //Field offset: 0x70
+	private Action 万丛丆丏丘七丟东丂; //Field offset: 0x70
 	[SerializeField]
 	private UIBasicSprite _chestTexture; //Field offset: 0x78
 	[SerializeField]
@@ -71,7 +71,7 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 	[SerializeField]
 	private UITable _randomRarityTable; //Field offset: 0xD0
 
-	public event Action 丕与下丏丛丛丆一丁
+	public event Action 万丛丆丏丘七丟东丂
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -79,7 +79,7 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 		 remove { } //Length: 158
 	}
 
-	public override bool 丝丈丌丞一丆下丄丑
+	public override bool 丁丘东丑丅丙丒丂丘
 	{
 		 get { } //Length: 35
 	}
@@ -87,7 +87,7 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 	public ClanChestInfoView() { }
 
 	[CompilerGenerated]
-	public void add_OnClose(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public override bool get___InterfaceEnabled() { }
 
@@ -100,17 +100,17 @@ public class ClanChestInfoView : PGBehaviour, 丝丆专丄丂七一丆丟, 丛�
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnClose(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public void Show(上丈七丟与丛丘丛专 丑且丁世丙下七丏丝) { }
+	public void Show(丁丁业丏丌丟丒一丒 丕七丏丞丕丏业丗万) { }
 
 	public override void ShowWindow() { }
 
 	public void U_BackRequest() { }
 
-	[IteratorStateMachine(typeof(丄丕丞业不世丟不上))]
-	private IEnumerator 丐丅丆丛不丁丒东一() { }
+	[IteratorStateMachine(typeof(下专业丁丙丏下丄丛))]
+	private IEnumerator 丒七丄丅丕丗丌与丕() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

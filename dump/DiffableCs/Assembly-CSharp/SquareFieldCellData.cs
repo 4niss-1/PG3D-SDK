@@ -2,7 +2,7 @@
 
 internal class SquareFieldCellData
 {
-	[JsonConverter(typeof(丘丈丙丁丄专上丛丗))]
+	[JsonConverter(typeof(丈不丟丞东一万丛万))]
 	[JsonProperty("p")]
 	internal Vector3 Position; //Field offset: 0x10
 	[JsonProperty("s")]

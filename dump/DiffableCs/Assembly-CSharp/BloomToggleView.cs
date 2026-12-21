@@ -3,13 +3,13 @@
 [RequireComponent(typeof(UIToggle))]
 internal sealed class BloomToggleView : PGBehaviour
 {
-	private UIToggle 上世业且丁丝且丆丘; //Field offset: 0x50
+	private UIToggle 丗丛与丝丂丟业上丗; //Field offset: 0x50
 
 	public BloomToggleView() { }
 
 	private void OnValidate() { }
 
-	public void SetMotionBlur(bool 丂业上丁七丆丐七且) { }
+	public void SetMotionBlur(bool 丈不丝下丈与业丏丒) { }
 
 	private void Start() { }
 

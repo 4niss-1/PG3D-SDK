@@ -2,8 +2,8 @@
 
 public class GadgetButton : MonoBehaviour
 {
-	internal const int 下丝丘丄不一丗丙丆; //Field offset: 0x0
-	internal const int 丝七丙丈丅一丄七丆; //Field offset: 0x0
+	internal const int 上且下万丘丌业业丕; //Field offset: 0x0
+	internal const int 丂三丞丕丙一世且丆; //Field offset: 0x0
 	public GameObject thirdAvailableGadgetCell; //Field offset: 0x20
 	public GameObject thirdAvailableGadgetFrame; //Field offset: 0x28
 	public GameObject yazichok; //Field offset: 0x30
@@ -37,24 +37,24 @@ public class GadgetButton : MonoBehaviour
 	public Animator gadgetAnimator; //Field offset: 0xC8
 	public bool isOpen; //Field offset: 0xD0
 	public Transform ContainerForScale; //Field offset: 0xD8
-	private UISprite 七丑专与与丗七丒丛; //Field offset: 0xE0
+	private UISprite 丄丘丝一三丒丘三丝; //Field offset: 0xE0
 
-	public UIBasicSprite 丁专专专丟丄丈东丕
+	public UIBasicSprite 丅丆万东丒丑下丁上
 	{
 		 get { } //Length: 119
 	}
 
-	public UIBasicSprite 丑丛丝丕丄丏万一且
+	public UIBasicSprite 万业不丛东丘与丘上
 	{
 		 get { } //Length: 119
 	}
 
-	public UISprite 东丂丏丐丗万丏万丝
+	public UISprite 丒不丂丛万丕世专丐
 	{
 		 get { } //Length: 153
 	}
 
-	public UIBasicSprite 丟丟丛丒上与丙专丏
+	public UIBasicSprite 丟丕丟丟七下丙丏与
 	{
 		 get { } //Length: 119
 	}
@@ -71,7 +71,7 @@ public class GadgetButton : MonoBehaviour
 
 	public void OnPanelOpen() { }
 
-	public void OpenGadgetPanel(bool 丛丄丁与丙丅丄上丝) { }
+	public void OpenGadgetPanel(bool 丆七丂丑丟世万丄丈) { }
 
 	private void Update() { }
 

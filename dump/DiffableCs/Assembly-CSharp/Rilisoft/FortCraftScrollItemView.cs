@@ -1,21 +1,21 @@
 namespace Rilisoft;
 
-public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与丐
+public class FortCraftScrollItemView : MonoBehaviour, 丛丝东丈七丁丄上世
 {
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 东丕丕丗丗丑三专与
 	{
 		public FortCraftScrollItemView <>4__this; //Field offset: 0x10
 		public Action<Boolean> backHandler; //Field offset: 0x18
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal void 世一世业丗不丛丝七(bool state) { }
+		internal void 丄丑世丙丑丘丐万丕(bool state) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丑丈丒丕丘丛丒上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞下丙不且丞与万世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -35,7 +35,7 @@ public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与�
 		}
 
 		[DebuggerHidden]
-		public 丟丑丈丒丕丘丛丒上(int <>1__state) { }
+		public 丞下丙不且丞与万世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,16 +53,16 @@ public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与�
 
 	}
 
-	private FortCraftController 丏丈丆丘丁丒不丕万; //Field offset: 0x20
-	private bool 丂丘上丞东丐上丙不; //Field offset: 0x28
+	private FortCraftController 丒上丁且与丆三丞丙; //Field offset: 0x20
+	private bool 丂丆丄丌一业丈丂丕; //Field offset: 0x28
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
-	private 丐与丘世一一不丁丕 _item; //Field offset: 0x30
+	[丟世世三下一七丆丄]
+	private 上丙丄丙丌丂世丌三 _item; //Field offset: 0x30
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
-	private 丏一七丁丞丈丈丞业 _slot; //Field offset: 0x38
-	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x40
-	private bool 丂不丘丁丁丌七丙专; //Field offset: 0x48
+	[丟世世三下一七丆丄]
+	private 丒丛丒丈丈丕丟丑业 _slot; //Field offset: 0x38
+	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x40
+	private bool 世丂丑丁丗丞丒丁三; //Field offset: 0x48
 	[SerializeField]
 	private string localKey; //Field offset: 0x50
 	[SerializeField]
@@ -114,49 +114,49 @@ public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与�
 	[SerializeField]
 	private UILabel _lockerPointsLabel; //Field offset: 0x110
 	[CompilerGenerated]
-	private bool <丘与丈丈丁丂丟丐丝>k__BackingField; //Field offset: 0x118
+	private bool <丟三且世与三丂不丏>k__BackingField; //Field offset: 0x118
 	[CompilerGenerated]
-	private bool <丌丗丒丝专丗丟丂丄>k__BackingField; //Field offset: 0x119
+	private bool <世七丗丂丟三业一丂>k__BackingField; //Field offset: 0x119
 
-	public override bool 丆与且与丌丕专丐丆
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override bool 丈丈上丟丁与一与丙
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	private UIBasicSprite 丌丕丅丄且丙下且一
-	{
-		private get { } //Length: 107
-	}
-
-	public 丏一七丁丞丈丈丞业 不丙丗丑丞丘丙丒丟
+	public 丒丛丒丈丈丕丟丑业 丅丘三丅丙与丌丑且
 	{
 		 get { } //Length: 4
 	}
 
-	public override 丐与丘世一一不丁丕 丐与丘世一一不丁丕
+	public override 上丙丄丙丌丂世丌三 上丙丄丙丌丂世丌三
 	{
 		 get { } //Length: 5
 	}
 
-	private UIWidget 丟丒下业且丐上丌丂
+	public override bool 下丄下万丂丁丈丕丅
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	public override bool 与三丈丅丈丄丟丝丏
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	private UIWidget 且丂一丈丐丞丛专丕
 	{
 		private get { } //Length: 141
 	}
 
+	private UIBasicSprite 世丕丁七丞丑丗丐丒
+	{
+		private get { } //Length: 107
+	}
+
 	public FortCraftScrollItemView() { }
 
-	public override 丐与丘世一一不丁丕 get_FortItem() { }
+	public override 上丙丄丙丌丂世丌三 get_FortItem() { }
 
 	[CompilerGenerated]
 	public override bool get_IsCrafting() { }
@@ -164,15 +164,15 @@ public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与�
 	[CompilerGenerated]
 	public override bool get_IsSelected() { }
 
-	public 丏一七丁丞丈丈丞业 get_Slot() { }
+	public 丒丛丒丈丈丕丟丑业 get_Slot() { }
 
 	public override void Hide() { }
 
 	public override void Kill() { }
 
-	public override void Kill(bool 丛且丁丆丟丞上与丟) { }
+	public override void Kill(bool 世专丟丌丏下七丙丙) { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
 
 	private void OnClick() { }
 
@@ -181,47 +181,47 @@ public class FortCraftScrollItemView : MonoBehaviour, 丁东丄丁丛丆三与�
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void set_IsCrafting(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsCrafting(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_IsSelected(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsSelected(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(Transform 下丑丆丘专丙丌与丆, FortCraftController 丘丘丂世丄万丛丏世, 丐与丘世一一不丁丕 万丙且丕丑丛丕下下, 丏一七丁丞丈丈丞业 丄七丟丐丏丄丄且业) { }
+	public override void Setup(Transform 丘与与丌丕一丙丂且, FortCraftController 丕丌七丞下丙丞丅丐, 上丙丄丙丌丂世丌三 丂丛且丒且丈上不东, 丒丛丒丈丈丕丟丑业 丞业丄业丅丘丕丈丌) { }
 
 	public override void UpdateView() { }
 
-	private void 丂丅丐专下东东东丌() { }
+	private void 丁丁丑上丐下丗丁丝() { }
 
-	private void 丄丐与一丑不丟丟万() { }
+	private void 丄丏丌丞丁丟与丘上() { }
 
-	[IteratorStateMachine(typeof(丟丑丈丒丕丘丛丒上))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	private UIWidget 丅丑丗丁丑上丕丅丈() { }
 
-	private UIWidget 丌丘丞七专丌东世丅() { }
+	private void 三丙丞三且专三丗丘() { }
 
-	private void 丏七丌专丞丒东丕丟() { }
+	private void 上丟七丆丑七丘丄与() { }
 
-	private void 丐一丛世丛且东丞丘() { }
+	private UIBasicSprite 下专丆丙丟丑丈丁且() { }
 
-	private UIBasicSprite 丑丁丒专且丐丐三专() { }
+	private void 丌丒丛上丅丂下不七() { }
 
-	private void 丗与丂丏下专下且丗() { }
+	private void 与丕丆丞下丛业专丘() { }
 
 	[CompilerGenerated]
-	private bool 丗丒丆丕一下丆丛三(string 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丏丆丑丅丕不丞世与(string 且三业与丅一丐丒丝) { }
 
-	private void 且丛丐上丄且丄不丂() { }
+	private void 丐上与专丑丏丟丌丑() { }
 
-	private void 业一丒丗万丘丑丅且() { }
+	private void 丑丑丞丈丈丏丗丟与() { }
 
-	private void 丛万世丘丝丕丛丕丆() { }
+	private void 丑丕丗业丈丐丆丌与() { }
 
-	private void 东丗丈不一不丁下丒() { }
+	private void 且丐东与丑丙不丏丛() { }
 
-	private void 东世且丑丏世丏万上() { }
+	[IteratorStateMachine(typeof(丞下丙不且丞与万世))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
-	private void 丝不丙丑丄丄丒丏业() { }
+	private void 丛丑丗丈丟丏世七丗() { }
 
-	private void 丟丛下丘世七丄与丆() { }
+	private void 丝丏丄丙丅且且丗丕() { }
 
 }

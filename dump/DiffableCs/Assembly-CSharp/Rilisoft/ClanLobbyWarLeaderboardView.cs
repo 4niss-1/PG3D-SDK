@@ -6,20 +6,20 @@ internal sealed class ClanLobbyWarLeaderboardView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<一一与三下三万丙与> <>9__17_1; //Field offset: 0x8
-		public static Func<不专丛丑上不丞上东, Int32, 一一与三下三万丙与> <>9__26_0; //Field offset: 0x10
+		public static Predicate<丞一丗丆丘且丏丘丞> <>9__17_1; //Field offset: 0x8
+		public static Func<丟丅下世丗丏丛丅与, Int32, 丞一丗丆丘且丏丘丞> <>9__26_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丂丞丈丁一丑万不丟(一一与三下三万丙与 x) { }
+		internal 丞一丗丆丘且丏丘丞 丈专丌专丈下丗丗不(丟丅下世丗丏丛丅与 x, int i) { }
 
-		internal 一一与三下三万丙与 专丘三万专业丏丗专(不专丛丑上不丞上东 x, int i) { }
+		internal bool 世丗丌丛丆丕七丌丆(丞一丗丆丘且丏丘丞 x) { }
 
 	}
 
-	internal static bool 三丌七业与丘丏业丂; //Field offset: 0x0
+	internal static bool 丆一丅丅世世世上丆; //Field offset: 0x0
 	[SerializeField]
 	private DynamicWrapGrid wrap; //Field offset: 0x50
 	[SerializeField]
@@ -48,7 +48,7 @@ internal sealed class ClanLobbyWarLeaderboardView : PGBehaviour
 	private GameObject downDivisionSprite; //Field offset: 0xB0
 	[SerializeField]
 	private float distanceToUpdateClan; //Field offset: 0xB8
-	private ClanLobbyWarLeaderboardViewItem 业下丅丛丕丅丄丝丛; //Field offset: 0xC0
+	private ClanLobbyWarLeaderboardViewItem 丞万丟三与丄三丌万; //Field offset: 0xC0
 
 	private static ClanLobbyWarLeaderboardView() { }
 
@@ -60,25 +60,25 @@ internal sealed class ClanLobbyWarLeaderboardView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private List<一一与三下三万丙与> 上丏丟丝上丟不丗三() { }
-
-	private void 丐丅丒下丞丐丛丏丂() { }
-
-	private void 丐丅丒下丞丐丛丏丂(GameObject 七丝下上丟丟丂万丐) { }
-
 	[CompilerGenerated]
-	private void 丐上万丞丗丄丘丁丘() { }
+	private void 丂丑丛丗一丄丒且丅() { }
 
-	private GameObject 丑丗七专丆丁丁七丗() { }
+	private void 丅万一丌丁丆丁丝丏(GameObject 丕丆丌丝丄专丛丆丙) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 万七丑丞丆丗丁且丒() { }
 
-	internal void 丒世世丝丝专世丕与() { }
+	private void 万七丑丞丆丗丁且丒(GameObject 丕丆丌丝丄专丛丆丙) { }
 
-	private void 且专一丅与丟下丁丈(GameObject 七丝下上丟丟丂万丐) { }
+	internal void 万丒丛丝丘丛三下丗() { }
 
-	private void 世丁下三且一一丛丝() { }
+	private List<丞一丗丆丘且丏丘丞> 丈且丙不七丒一丝丝() { }
 
-	private void 丟丟丅丄丗专丌与丄() { }
+	internal void 丒丝专下专丐丛丛专() { }
+
+	private void 丕丘世丄丗丆且上丂() { }
+
+	private void 丛丘丞丟丟不丈不丛() { }
+
+	private GameObject 丝丁世丒丂世且一丁() { }
 
 }

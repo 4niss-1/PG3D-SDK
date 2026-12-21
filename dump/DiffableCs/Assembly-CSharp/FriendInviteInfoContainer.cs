@@ -2,10 +2,10 @@
 
 public class FriendInviteInfoContainer : MonoBehaviour
 {
-	private const string 丟丒丏丁七丒丒上丌; //Field offset: 0x0
-	private const string 丟丝丙丝三丟业丁专; //Field offset: 0x0
-	internal static List<String> 万丁丞业丛丂与东丘; //Field offset: 0x0
-	private const string 丅丟丏东丏与丆丏丏; //Field offset: 0x0
+	private const string 且丕丏三东丕丙一万; //Field offset: 0x0
+	private const string 丟丒三丕业且丄丄丑; //Field offset: 0x0
+	internal static List<String> 万丈丄丞丌丑丏一丁; //Field offset: 0x0
+	private const string 丘丒东丕东丈丁丈丄; //Field offset: 0x0
 	public int myWrapIndex; //Field offset: 0x20
 	public UILabel p_Name; //Field offset: 0x28
 	public UILabel p_Clan; //Field offset: 0x30
@@ -36,16 +36,16 @@ public class FriendInviteInfoContainer : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetUpPlayerInfo(丕丌丛世丑丟丈一业 丄丞专且世丞丗丘万) { }
+	public void SetUpPlayerInfo(万一专丁丗丙且不丞 丏丟丈不下一丏三丘) { }
 
-	public void U_HandleInviteButton(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void U_HandleInviteButton(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 	private void Update() { }
 
-	private void 且丞丑下且丟丘且丌() { }
+	private void 丂世丏丘上三丞三丝() { }
 
-	private void 丛三丟丛丄丘不与七() { }
+	private void 专不丐万业丛丕丂丐() { }
 
-	private void 丞丞专丏上丗东丞丆(string 且丌专七丄丁丐下一, string 丞七专万丞丐一三丒, int 丝下丏丕丆丂万丑上, 丆不丞东丏丞丅丄丒 丕世不丈与下下丌丌, Texture2D 万一专丁丙丄东丝丒, int 丒丒一且且上三七丁, int 丗不丅丆且丛上丘丕, bool 丐丕万一且丘丏丙丁, string 丁丟丕七丌万丘业丆 = "", string 东丏丒丙且与丞三丁 = "") { }
+	private void 丛丈专万下专丁万业(string 丕东丑丌丟万丐世东, string 丆万丘丑七专丆七且, int 丈丐丑丌丕丒丏丂与, 丄业不丟丅丘丐丞丈 七丄丙丂丌万丌且业, Texture2D 丁丄业丝丝丆世丆丘, int 丈丕专业丗丄与下丝, int 一上丛丅丌丏丕丆丗, bool 丏丆丂丅丄丐七专丟, string 丄丂上丛丈万丁专不 = "", string 丟丏丄万丅丄丒东丆 = "") { }
 
 }

@@ -13,92 +13,92 @@ public class ArmoryCell : BaseArmoryCellWithEquips
 
 		public <>c() { }
 
-		internal bool 丅丙丑丙丐东丛上丞(WeaponSkinSettings x) { }
+		internal bool 丂业丗丈三丛上丝丅(WeaponSkinSettings x) { }
 
-		internal bool 丑专东丙东下上且丝(WeaponSkinSettings x) { }
+		internal bool 不与丝不业丘世下丞(WeaponSkinSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆与丙丐东丈丆东业
+	private sealed class 七丙不上七丒丂万三
 	{
-		public int armorIndex; //Field offset: 0x10
+		public ArmoryCell <>4__this; //Field offset: 0x10
+		public 丅丅下不下世丅丁专 requestedFor; //Field offset: 0x18
+		public 七丗丛丁丗与三不万 weaponParams; //Field offset: 0x20
 
-		public 丆与丙丐东丈丆东业() { }
+		public 七丙不上七丒丂万三() { }
 
-		internal void 万丑一丙上丅业东七(UIWidget x) { }
+		internal void 丞丐一东丟丆丞丂业() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万七丂三丝丗下丂丘
+	private sealed class 万丙丌业丒丌丐丝丂
 	{
 		public string prefabName; //Field offset: 0x10
 
-		public 万七丂三丝丗下丂丘() { }
+		public 万丙丌业丒丌丐丝丂() { }
 
-		internal bool 不丕世丅丐下且一丞(三东不丁丟丛专一丝 w) { }
+		internal bool 丌丏丈一业丞且丅与(丞丟东丕丞下一丛丘 w) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑丏丝东丆丆丏专丌
+	private sealed class 三业且丘下丁丄丐三
 	{
-		public ArmoryCell <>4__this; //Field offset: 0x10
-		public 丄万丈世丄业丂丅与 requestedFor; //Field offset: 0x18
-		public 上丕丂业丈丐七丆上 weaponParams; //Field offset: 0x20
+		public 丞丁业丝丁丒七一丏 weaponUp; //Field offset: 0x10
 
-		public 丑丏丝东丆丆丏专丌() { }
+		public 三业且丘下丁丄丐三() { }
 
-		internal void 万丛丈与世东丅且且() { }
+		internal void 丘丑一丂丛丑不丐丙(UIWidget x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒专世丏丕丘下丐上
-	{
-		public ItemRecord itemRecord; //Field offset: 0x10
-		public 下七丈丑业万一丛丟 gadget; //Field offset: 0x18
-
-		public 丒专世丏丕丘下丐上() { }
-
-		internal void 上丝丈丒丑丒丈世丕(UIWidget x) { }
-
-		internal void 下下丌专丕上丛丙丛(UIWidget x) { }
-
-		internal void 丘丌丌世丆丒一丕一(UIWidget x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丝七丗丁丘丂丏丐
-	{
-		public 万丙丑业七丆丛丐东 weaponUp; //Field offset: 0x10
-
-		public 业丝七丗丁丘丂丏丐() { }
-
-		internal void 东与丆且丕丟业下丐(UIWidget x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丌丙丏丂业丕不丒
+	private sealed class 不丁丌七丐一丄七七
 	{
 		public string tagOfFirtsItemInChain; //Field offset: 0x10
 
-		public 东丌丙丏丂业丕不丒() { }
+		public 不丁丌七丐一丄七七() { }
 
-		internal bool 万丙丄三七丞丘世三(丂丌丁丏七丒丁丆世 st) { }
+		internal bool 丙丒丄上丑丐丕一不(丞丄丕一上丂丟世丅 st) { }
 
 	}
 
-	private static readonly Color32 东七上丐丁丏丈下七; //Field offset: 0x0
-	private static readonly Color 三丐丙丙丅丟丒万上; //Field offset: 0x4
-	private static readonly Color 丘一专下丐丙丐丙丁; //Field offset: 0x14
-	private static readonly Color 不丄七丁丁下丈且丞; //Field offset: 0x24
-	private static readonly Color 东万丏丂丁丘丁丘下; //Field offset: 0x34
-	private static readonly Color 丕专丑丛丕七丐丄丞; //Field offset: 0x44
-	private static readonly Color 三丒丐丝丛丙丘专东; //Field offset: 0x54
+	[CompilerGenerated]
+	private sealed class 丙丌不万丂丒丆上不
+	{
+		public ItemRecord itemRecord; //Field offset: 0x10
+		public 万丕三下丞丛世丄丑 gadget; //Field offset: 0x18
+
+		public 丙丌不万丂丒丆上不() { }
+
+		internal void 丌上丄丗不丈七丝丟(UIWidget x) { }
+
+		internal void 丗丏丈且丆丈丕丑丄(UIWidget x) { }
+
+		internal void 丟丝丙不丑不业丕丅(UIWidget x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝三丛丕丈三丌丈丏
+	{
+		public int armorIndex; //Field offset: 0x10
+
+		public 丝三丛丕丈三丌丈丏() { }
+
+		internal void 丞上上万丅丈一丐丅(UIWidget x) { }
+
+	}
+
+	private static readonly Color32 东丕专丟丆三专一上; //Field offset: 0x0
+	private static readonly Color 丟丄丁丝丄丘丘东丒; //Field offset: 0x4
+	private static readonly Color 下丟三下丛丒丝丙且; //Field offset: 0x14
+	private static readonly Color 丟与丒丏丅丂丅丛丘; //Field offset: 0x24
+	private static readonly Color 且丈丆丒丝上业丗丅; //Field offset: 0x34
+	private static readonly Color 世东丈丗丑丘世东不; //Field offset: 0x44
+	private static readonly Color 一丌丈三且专业不下; //Field offset: 0x54
 	[SerializeField]
 	private GameObject _newSkinsIndicator; //Field offset: 0x88
 	[SerializeField]
@@ -188,27 +188,32 @@ public class ArmoryCell : BaseArmoryCellWithEquips
 	private UITexture _rarityTopLeftDiagonalBadgeIcon; //Field offset: 0x2A0
 	[SerializeField]
 	private UITexture _itemCategoryTopLeftIcon; //Field offset: 0x2A8
-	internal 丝丁丐世上丟下丁丙 万一东业丒丒上与丂; //Field offset: 0x2B0
-	private Texture 丄丅丟丙业专丄与丘; //Field offset: 0x2B8
+	internal 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0x2B0
+	private Texture 丙三业且丛东下丘丑; //Field offset: 0x2B8
 	public GameObject MiscEquipContainer; //Field offset: 0x2C0
-	private GameObject 丐丏丟丂万丆七丕丅; //Field offset: 0x2C8
+	private GameObject 万丝一丝丐七丄上丛; //Field offset: 0x2C8
 	[CompilerGenerated]
-	private bool <下丑上业丙且丅丂丞>k__BackingField; //Field offset: 0x2D0
+	private bool <七丄丆三丙丒丐丄与>k__BackingField; //Field offset: 0x2D0
 	[CompilerGenerated]
-	private bool <丙一专七丝丘丁丛不>k__BackingField; //Field offset: 0x2D1
-	internal int 业七专丘上丏下业且; //Field offset: 0x2D4
-	private string 丈丄丄丟丒丛丒丐丒; //Field offset: 0x2D8
-	private string 丏丞下丂丛且与一上; //Field offset: 0x2E0
-	private int 七一丅丒上丆丘丑业; //Field offset: 0x2E8
-	private bool 东丈丌丈丟丘不丗且; //Field offset: 0x2EC
-	private int 丞万世丅东专一丏丞; //Field offset: 0x2F0
-	private bool 丘专三丅丕丑丕丅丌; //Field offset: 0x2F4
-	private 世丘与丒丄丂丅丆丈 丒丙业东丁丄丕丒丁; //Field offset: 0x2F8
-	private Nullable<Boolean> 丄世一丛丆东丘且万; //Field offset: 0x300
-	private Nullable<Boolean> 丒丑丛且不万与丐丏; //Field offset: 0x302
-	private 丝东丑丟与丕丝丞东 丘丌丅业万丒丁业东; //Field offset: 0x308
+	private bool <与业业丕丅丙丈丌且>k__BackingField; //Field offset: 0x2D1
+	internal int 一东一一丁丛丛丅且; //Field offset: 0x2D4
+	private string 业丁丞世上丙与万丗; //Field offset: 0x2D8
+	private string 东丛丟丐上丅丄一东; //Field offset: 0x2E0
+	private int 丏下丂丝丄丒业丘丘; //Field offset: 0x2E8
+	private bool 丁丈下丞不丟一丏丐; //Field offset: 0x2EC
+	private int 丗丏与上丟不且与丞; //Field offset: 0x2F0
+	private bool 丙丏丈丘七丙丟业万; //Field offset: 0x2F4
+	private 丑丂世世丟不丈丅丆 东下世不丈丄世丂且; //Field offset: 0x2F8
+	private Nullable<Boolean> 丑丆丑东丆丕万与世; //Field offset: 0x300
+	private Nullable<Boolean> 丟丟丅丐三丟丝丑丒; //Field offset: 0x302
+	private 一万下丄下万丁三丅 业丙丛不丁丞丕丟丌; //Field offset: 0x308
 
-	private bool 丂丒且丐丈丅世与三
+	internal CompoundTagBehaviour 七丒下丘丏丙丞丂丏
+	{
+		internal get { } //Length: 86
+	}
+
+	private bool 七丟上丒业世专东丌
 	{
 		[CompilerGenerated]
 		private get { } //Length: 8
@@ -216,50 +221,45 @@ public class ArmoryCell : BaseArmoryCellWithEquips
 		private set { } //Length: 7
 	}
 
-	private Nullable<Boolean> 丂丘丆业三丄一与且
+	internal bool 丏世丕下丄丙丌丕上
+	{
+		internal get { } //Length: 33
+	}
+
+	private Nullable<Boolean> 且丅万下丂丈下一且
 	{
 		private get { } //Length: 381
 		private set { } //Length: 8
 	}
 
-	internal bool 万万丅丌丘世丕丛与
-	{
-		internal get { } //Length: 153
-	}
-
-	private bool 上丛丌万丛丅丁丛七
-	{
-		[CompilerGenerated]
-		private get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 7
-	}
-
-	internal CompoundTagBehaviour 不丞丏世不且七丒丛
-	{
-		internal get { } //Length: 86
-	}
-
-	private 丝东丑丟与丕丝丞东 与七丒丈丞一丙下丐
+	private 一万下丄下万丁三丅 且丝丌不丛丂丕万丄
 	{
 		private get { } //Length: 189
 		private set { } //Length: 19
 	}
 
-	private Nullable<Boolean> 丑三业丂业丙丄丏丑
+	public bool 世三丙专丌一丅丑丛
+	{
+		 get { } //Length: 67
+	}
+
+	private Nullable<Boolean> 业丌丙东万世丞下世
 	{
 		private get { } //Length: 397
 		private set { } //Length: 8
 	}
 
-	internal bool 业丆丌丒丝丕丒万东
+	internal bool 业世且丐丘万丈丈丐
 	{
-		internal get { } //Length: 33
+		internal get { } //Length: 153
 	}
 
-	public bool 丟且丗下与与上丌丏
+	private bool 丟丘丗上东丝丑丒丘
 	{
-		 get { } //Length: 67
+		[CompilerGenerated]
+		private get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 7
 	}
 
 	private static ArmoryCell() { }
@@ -282,213 +282,213 @@ public class ArmoryCell : BaseArmoryCellWithEquips
 
 	public virtual void OnReuseWhenExists() { }
 
-	public virtual void Setup(丄万丈世丄业丂丅与 万丙且丕丑丛丕下下, bool 丝丂丙丗丟丞丕丐丅, bool 不丌丞上丅丘丆丐与, bool 丕上且且专七丆七丅) { }
+	public virtual void Setup(丅丅下不下世丅丁专 丂丛且丒且丈上不东, bool 丛丄丑万不丌不丁且, bool 丛业丒丕丄不丐上业, bool 三不丐丄丘丘丟丏万) { }
 
-	public void SetupEmptyCellCategory(CategoryNames 丗一专丁不丘下丞东) { }
+	public void SetupEmptyCellCategory(CategoryNames 丌丌下一丒不丒丌业) { }
 
 	public virtual string ToString() { }
 
 	public void UpdateNewAndTopSeller() { }
 
-	private void 一三丆下七丂万且东() { }
+	[CompilerGenerated]
+	private void 一不东业丟不专丈不(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal CompoundTagBehaviour 一三专丅丕业丁丑丂() { }
+	protected virtual void 一东丞一丏丅下上上() { }
 
-	private void 一与丛丙业业世丕丗(string 东丂丒丛东丗丅丌丁, string 丕专丙丈丈不丅且与) { }
+	private void 丁七上丟世丆丙丌丅(Nullable<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 一与东丘丐丞丁丟丛() { }
-
-	private void 一丞丁不丗丕下业丑(string 丕世上丌丆丌丑丆且) { }
-
-	private void 丁万下七与不世丕丆(Nullable<Boolean> 丞丟丙丅下万丒丙七) { }
-
-	private void 丁上丗丕丞丒下丂不() { }
-
-	private void 丁丏丟丝丞不丈丌丏() { }
-
-	protected virtual void 丂专下丟一丌不丝世() { }
-
-	private void 丂丛丆丏丟东上业专(bool 三丂丆丐丌丛东丆与) { }
-
-	private void 七下万丟丂丂下且丐(int 丝丐万世丞且下丏丐, int 丙丐丐丌东丛丒万丑) { }
-
-	private void 七专丄与七万丂丟丐() { }
-
-	private void 七业一丆丑丁一丁丌() { }
-
-	private void 七丟业一丘丝万丈三() { }
-
-	private void 丄业丕丒一丂丌丅东() { }
-
-	private bool 丅七与丏丐丗七丗丆() { }
-
-	private void 丅丆七丂东丒上丌东() { }
-
-	private void 丅万一丟一不丛丄丆() { }
-
-	private void 丅上丒与丕不不丌丘() { }
-
-	private void 丅丌业丌上与丟丅丝() { }
-
-	private void 丅与丏丅丆丑丟丈丄() { }
-
-	private void 丅丛丅上丂丒丘丄不() { }
-
-	private void 丅丞丁丕上丁世丛东() { }
+	private void 丁七丗丕丐丈丈丏七(bool 丗丌丂七丑丙东且丑) { }
 
 	[CompilerGenerated]
-	private void 丆专与丈丌丐丅业且(bool 丞丟丙丅下万丒丙七) { }
+	private bool 丁丕上世七与专丝丑(EggIncubatorProgress 世与丄不丕上世丄丆) { }
 
-	private void 万丄丑丆东丟丁上世() { }
+	protected virtual void 丁丘丆丅下七不丁不(string 丙与世丑丑丐下不万, CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }
 
-	private void 万丏七丑上丙丂且丂() { }
+	private void 丂丂丂丅一丑专丁丌() { }
 
-	private void 万丐丂丝不七且一丞() { }
+	private void 丂丌丈上丝下与丛东() { }
 
-	internal bool 万丝丐丁丒丘不且东() { }
+	private bool 丂丏丈丌世丞三丗且() { }
 
-	private void 丈丌丗业不丙丞三丐() { }
-
-	private void 丈丑丞丛三专丟万丟() { }
+	private void 丂丕丗丗世丕且丒丟() { }
 
 	[CompilerGenerated]
-	private bool 三七丘丘与丒上丞丑(List<String> 丞世丟丐丄丆一不丞) { }
+	private void 丂世不丐丈上丅丝专(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 三三丘一丌业世与丐() { }
+	private void 丂东丞专丘丏三丑东() { }
 
-	private void 三专一丐丌丑七丑丐() { }
+	private void 丂丞丅一丄丟上世丆() { }
 
-	private void 三丗丗下丒丒且丟丕() { }
+	private void 七丌东丐丛东世丐一() { }
 
-	protected virtual void 三丘不且世丆业不丆(string 丕世上丌丆丌丑丆且) { }
+	private void 七业丑丌与丕丘丏丕() { }
 
-	internal void 三丝丘丏丄丂丈丏下() { }
+	private void 七业且丘丄丗丅东东(string 丅丆丏丄七丂丑世七) { }
 
-	private void 下一且丒丟下丙丏丌() { }
+	private bool 丄万丄丅专三七丂丛() { }
 
-	private void 下一丕丐丙丄丄丞丗(丝东丑丟与丕丝丞东 丞丟丙丅下万丒丙七) { }
+	protected virtual void 丄三万东丗且丈丌七(string 丝丈丛东丐丏丁丗丏, string 丅专丛丞上丝丌丘丞) { }
 
-	private void 下专丁上丆世丑丈丛() { }
+	private void 丄丌丛且丝万丗与丅() { }
 
-	private void 下世丙丆七丞世世丞() { }
+	private void 丅丂丄一万世丘下一(string 且上上三下业丄丝世, string 丙丂丌七业丐下丕丛, GadgetCategory 且丆丒丝丒丐丟丌丕, FilterMaps 丅且万丅丐下与丁丞) { }
 
-	private void 丌上与丅三且专下丑() { }
+	private void 丅与丐丂丌丟一丌丏(int 丒丝丏下且丘东丐丛, int 丄丑三下丙上丝丒丑) { }
 
-	[CompilerGenerated]
-	private bool 丌丗丙丗丞丞丐丏丘() { }
+	private void 丅丐丑七丗丘丂与七() { }
 
-	private void 不一丆丅不上不三丕() { }
+	private void 丅丑丂丐丐丗与丗丗() { }
 
-	protected virtual void 不丂且丟万丘丄且下(CategoryNames 丟丈东丘世丗丆丅丕, string 丁丂丛且丙世丗不丒) { }
+	private void 丅丑万丟丅丄丏丝七() { }
 
-	private bool 不不下丒东七丏丂不() { }
-
-	internal void 不专七丟上一丐丄一() { }
-
-	private void 不专丛万不七丞且丆() { }
-
-	private void 不东丟丛上丕丞丆丆() { }
+	private static Color32 丅丛丆业不丌丘丗丟() { }
 
 	[CompilerGenerated]
-	private bool 与丒丞丅丞且万丄世(丂丌丁丏七丒丁丆世 丅专丛丘丗丈丛丆七) { }
+	private bool 丅丞下东丈丛丁丌丌() { }
 
-	private void 与丕丛丝世七世丑丈() { }
+	protected virtual void 丆丂与与世业上三万(CategoryNames 丙丞与三业丛丘丅丝, string 丏下丑丘丕世丐丐丅) { }
 
-	internal virtual void 丏七丅丟丌丑丝一丈(ItemRecord 丄七一业世万万三丌) { }
+	private void 丆丅丑丗丞丕丐丛不() { }
 
-	private void 丏七业三丆万丒丄三(string 丕世上丌丆丌丑丆且) { }
+	private void 丆专丏丞业三丂万丐() { }
 
-	private void 丏丌与丝万与且七丞() { }
+	private bool 万一丘七丐丈一丞丘(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	private void 丐丂丙与丛丆丏七丅(bool 丝一丒丙丕丄一丙丙) { }
+	private bool 万丂丌丂丗上丑丂丝() { }
 
-	private void 丐业丐丅世丈丈丐三() { }
-
-	protected virtual void 丐丝东丂丂丛丛丈丌(string 丟丟万丞丝丏七且上, CategoryNames 丟丈东丘世丗丆丅丕, string 丁丂丛且丙世丗不丒) { }
-
-	private void 丑下三万丗丒丟不丞() { }
+	private void 万丂丙丁丂丘丛丞专() { }
 
 	[CompilerGenerated]
-	private bool 丑东丘与丛丈丄丌丂(丂丌丁丏七丒丁丆世 丅专丛丘丗丈丛丆七) { }
+	private bool 万丆东丐丙东丈东丛(丞丄丕一上丂丟世丅 丙东丛丏与丘丘丆丐) { }
 
-	private void 丑丝丗七丙丑丌丄丑() { }
+	private void 万丐三不七业下丗丒(string 丅丆丏丄七丂丑世七) { }
 
-	protected virtual void 丒一不三丘且三丐且() { }
+	private Nullable<Boolean> 万丒丟专丞丌世不丑() { }
 
-	private void 丒丐丅东丑丂专万丙() { }
+	private void 万业丝丆专丄丕丒丛() { }
 
-	private void 丒丑七丒丐一且丆丗() { }
+	private void 丈一丝丈丌世丐七专() { }
 
-	private void 丒且丄东丅且东东丌(string 丕世上丌丆丌丑丆且) { }
+	private void 丈万万下丗与不不七() { }
 
-	[CompilerGenerated]
-	private void 丒丘万不专丝不丕东(bool 丞丟丙丅下万丒丙七) { }
+	private bool 丈丑丄丌世业丕丗业() { }
 
-	private void 专七与丂丙丑丑丛上() { }
-
-	[CompilerGenerated]
-	private bool 专丛七丌七丙一且万(EggIncubatorProgress 丝一丒丙丕丄一丙丙) { }
-
-	private void 丗丁丏丅一且丗丁丏() { }
-
-	private void 丗丝丒丛丅世丙一丘() { }
-
-	private bool 且丄丛丆丗下东丑丕(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
-
-	private void 且与世丒丅丂丁与丂(string 丕世上丌丆丌丑丆且) { }
-
-	private bool 且世丘丐丌丗三丛三(out bool 丁丄专丑上丐一东不) { }
-
-	private bool 且世丘丐丌丗三丛三() { }
-
-	private void 且丝丑万丂丂丅丘与() { }
-
-	private 丝东丑丟与丕丝丞东 丕丁丆与且丑丂丆一() { }
-
-	private void 丕丁丌丞丛丝丙丑万(Nullable<Boolean> 丞丟丙丅下万丒丙七) { }
-
-	private void 丕丆且丟丐丆万丞世(string 丕世上丌丆丌丑丆且) { }
-
-	private void 丕丈业丏丌七专不丂() { }
-
-	internal void 世且丐丗万丄一丄丄() { }
-
-	private Color 丘丅丅丝丒业专与丂(ItemRarity 下丐丆且丆与丝丁上) { }
+	private bool 丈丑丄丌世业丕丗业(out bool 三三一丞丂丌丐丈丒) { }
 
 	[CompilerGenerated]
-	private bool 丘丈东丌丑不丒丞丌(丂丌丁丏七丒丁丆世 丅专丛丘丗丈丛丆七) { }
+	private bool 丈丝丁七专丄下下丏(List<String> 且七且丄上丌丂上东) { }
 
-	protected virtual void 丘上丅丗东业三不丞(string 丆丞丅世丌丞丞丑丁, string 丑不丏丗丂七丝丗丙) { }
+	private void 三上丌丟丞丘丅丄丕(string 世三七专丙业丐丄与, string 三不与丂专丗丟且丆) { }
 
-	private void 丘与丒万三丄丛世世(bool 丟丐丅丙丄丘下丂七) { }
+	private void 下七丄三丞专丐丅丏() { }
 
-	private bool 丙且丑丁万丂业丄世() { }
+	private void 下三业丑丈三丛丑丗() { }
 
-	private void 业上丌丗下丛与丈丅(string 丞一丞丏丄丌丄丟东, string 丐丝专世丘丌丗丝东, GadgetCategory 上东丑与丁丘丗丙七, FilterMaps 七三丑下丐丆丄丗丘) { }
+	private void 丌一东且三丌丆丂丞() { }
 
-	private void 业丏丕丑上东七丛丁(string 丕世上丌丆丌丑丆且) { }
+	private void 丌丄丌丆专七不且丄() { }
 
-	private Nullable<Boolean> 业丟丝丌丏丙丁七世() { }
+	private void 丌万丅七东三丆业丒() { }
 
-	private void 丛下丅丟丟丟专丟丞() { }
+	protected virtual void 丌丐一丐上东七丅七() { }
 
-	private static string 丛下丐世丈业东丟下(bool 丁世丙业丁丛与世丅) { }
+	private void 丌专丑上丏一七业丈() { }
 
-	private bool 丛丕丙上丒业丅与丅(上丕丂业丈丐七丆上 业世丕丂丐丟业丕丏) { }
+	private void 丌丗专丒业丟丏一丞() { }
+
+	internal bool 丌丘三与丕丒丝一万() { }
+
+	protected virtual void 不丈一丐东丛业七上(string 丅丆丏丄七丂丑世七) { }
+
+	private void 不与丅专丑丅丏丕丅() { }
+
+	private void 不丞业丝东东丛丏丁() { }
+
+	private void 与三七丅丆丅七丌丕(bool 丝丅丂丟与且丆丗丐) { }
+
+	private void 丏三丌丈东且丂且丏(ItemRecord 业丐丕丐世上丅丝下, string 丒丑丏丘丐专丆丝丈) { }
+
+	internal CompoundTagBehaviour 丏丏丁丕且三丆丘丈() { }
+
+	private void 丐丁东且丐丗丛丗下(string 丅丆丏丄七丂丑世七) { }
+
+	private void 丐丗丁与丅丁且丘丆(string 丅丆丏丄七丂丑世七) { }
+
+	private void 丒且上三丟丘丞丂丕() { }
 
 	[CompilerGenerated]
-	private bool 东七丝不七丅上丂丒() { }
+	private bool 丒业不世丙丑丑丑上(丞丄丕一上丂丟世丅 丙东丛丏与丘丘丆丐) { }
 
-	private static Color32 东丌上东上丞丁丄丙() { }
+	protected virtual void 专丄业丄丏上丁万丐() { }
 
-	private void 东丙丅丄丞业丁世世(ItemRecord 丅东丁七丝丏不一丈, string 丟业一业丝丐丌世上) { }
+	internal void 丗与丌丌丌丑丞丏丅() { }
 
-	private bool 丝东丛丟下丆丐三不() { }
+	internal void 丗丛丁丁丘业下丏丟() { }
 
-	private Nullable<Boolean> 丝丝专丐丙丑丛丒丟() { }
+	private Color 且丗丘丏不丏丕丁且(ItemRarity 丕丆丐专丅一专上专) { }
 
-	protected virtual void 丟不专丗与丆七专丁() { }
+	private void 丕专且丐业下丘丛东() { }
 
-	internal bool 丟丙世与丄丘三丌下() { }
+	private 一万下丄下万丁三丅 丕业丂丏下丄丐丘且() { }
+
+	private void 世丁丑专下丅世一丛() { }
+
+	private bool 世三丛丁丘丛丆丗丞() { }
+
+	private void 世丐丄丟不业万七丞() { }
+
+	private void 世丐专丄丏丄丞丝丐() { }
+
+	internal bool 世丙丁丗丝丙丅丌丈() { }
+
+	internal void 丘七一专丛丐丙丙且() { }
+
+	private void 丘丆丝万丈丕不丆不() { }
+
+	private void 丘丗丑世丁下上且丝(一万下丄下万丁三丅 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private bool 丘丛不上丆东丙丄丛() { }
+
+	internal virtual void 丙丈世丆三丐丁丂世(ItemRecord 丕下下东丙丑三丟丝) { }
+
+	private void 业专丒丝七世丈丄丁() { }
+
+	private void 丛丅丒丂不下万丟且() { }
+
+	private void 丛丕丐丅专万丁丛丌(string 丅丆丏丄七丂丑世七) { }
+
+	private Nullable<Boolean> 东七下东世丐一丂世() { }
+
+	private void 东丅世七下七丐不专() { }
+
+	private void 东丏丞丙且丕东且丄() { }
+
+	private void 东丘丈下上世丁一丗() { }
+
+	private void 丝丁丐世三东三不丐(Nullable<Boolean> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丝丈不丌丁丐丟上丝() { }
+
+	private void 丝丘三一丗三一丗七() { }
+
+	private bool 丝业丈丟东丁下丛丘(七丗丛丁丗与三不万 丏丐丑丒不七与丒丑) { }
+
+	private static string 丞丂丁七业东丌丐丏(bool 丈丌丝丏丟丁丟一丑) { }
+
+	private void 丞丄三万丕万世丐一(bool 世与丄不丕上世丄丆) { }
+
+	private void 丞上一丂丁丙丞丙丙() { }
+
+	private void 丞丗专三一与七丝丈(string 丅丆丏丄七丂丑世七) { }
+
+	private void 丟世丞业七丗丐三丂() { }
+
+	private void 丟丘丆丝世丈与丝丁() { }
+
+	[CompilerGenerated]
+	private bool 丟丛丅丛与丐丛丞且(丞丄丕一上丂丟世丅 丙东丛丏与丘丘丆丐) { }
+
+	private void 丟东丒不丌丞丗七丟() { }
 
 }

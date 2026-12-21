@@ -3,7 +3,7 @@
 internal sealed class ChatViewrController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丈丟三丞丁万万丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下专丘东丙丑业业与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ChatViewrController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏丈丟三丞丁万万丝(int <>1__state) { }
+		public 下专丘东丙丑业业与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,12 +40,12 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	}
 
-	internal static ChatViewrController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static ChatViewrController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	public MyUIInput sendMessageInput; //Field offset: 0x20
 	public MyUIInput sendMessageInputDater; //Field offset: 0x28
 	public GameObject fastCommands; //Field offset: 0x30
 	public Transform chatLabelsHolder; //Field offset: 0x38
-	private List<ChatLabel> 丝丕丙丕丄上丆且不; //Field offset: 0x40
+	private List<ChatLabel> 丛丛丄业丟丛丒业万; //Field offset: 0x40
 	public GameObject buySmileBannerPrefab; //Field offset: 0x48
 	public Transform smilePanelTransform; //Field offset: 0x50
 	public GameObject smilesPanel; //Field offset: 0x58
@@ -62,10 +62,10 @@ internal sealed class ChatViewrController : MonoBehaviour
 	[SerializeField]
 	private BuySmileBannerController _smileController; //Field offset: 0xB0
 	public bool isBuySmile; //Field offset: 0xB8
-	private float 上丅丗下丘丙与丈丌; //Field offset: 0xBC
+	private float 世东下丌丞与业业且; //Field offset: 0xBC
 	public bool isShowSmilePanel; //Field offset: 0xC0
-	private bool 丕丅东丗万专丆丌且; //Field offset: 0xC1
-	private IDisposable 一三丂丁专一丄丞丌; //Field offset: 0xC8
+	private bool 丂下丘一下丗丁丅丞; //Field offset: 0xC1
+	private IDisposable 下丝丏上丛丄丟万丈; //Field offset: 0xC8
 
 	public ChatViewrController() { }
 
@@ -75,7 +75,7 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	public void CancelSendPrivateMessage() { }
 
-	public void CloseChat(bool 丌三丄丈丏丒丑丌丌 = false, bool 不业丝丄丄丌万丂丆 = true) { }
+	public void CloseChat(bool 丞不专不丛且丐丝丙 = false, bool 三丛丗丌三下丟不丌 = true) { }
 
 	public void HandleBackCloseChat() { }
 
@@ -97,7 +97,7 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	public void OnKeyboardVisible() { }
 
-	public void PostChat(string 不丗丘业丕丞丛丟丙) { }
+	public void PostChat(string 世丑丅丄丘专一丗丑) { }
 
 	public void SendMessageFromInput() { }
 
@@ -107,13 +107,13 @@ internal sealed class ChatViewrController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂且丟丛丕丅世丄丂() { }
+	private void 下丛丝丘丘专丌七三() { }
 
-	[IteratorStateMachine(typeof(丏丈丟三丞丁万万丝))]
-	private IEnumerator 下丝下与丅丘丒丕丄() { }
+	[IteratorStateMachine(typeof(下专丘东丙丑业业与))]
+	private IEnumerator 不丆专万七与东七上() { }
 
-	private void 丌与丘丌业丁丒丐丏() { }
+	private void 丘丞且丑丌丈丐丝丛() { }
 
-	private void 丝丌丁丄丝丘丄丒与() { }
+	private void 业丛丁丛七七不丛专() { }
 
 }

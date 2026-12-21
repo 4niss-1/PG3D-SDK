@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClansSeasonTimer.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "ClansSeasonTimer"sv, "public class ClansSeasonTimer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ClansSeasonTimer"sv, "field"sv, "与丙丈三丞丑丁丒丘"sv, "private const float 与丙丈三丞丑丁丒丘; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ClansSeasonTimer"sv, "field"sv, "且丟上上丕上丌丟丏"sv, "private const float 且丟上上丕上丌丟丏; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"ClansSeasonTimer"sv, "field"sv, "noInternetConnectionLabel"sv, "private UILabel noInternetConnectionLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
-    {"ClansSeasonTimer"sv, "field"sv, "丘丙万丒不丐丙下丗"sv, "private float 丘丙万丒不丐丙下丗; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"ClansSeasonTimer"sv, "field"sv, "丂丈上丟三业与丞丞"sv, "private float 丂丈上丟三业与丞丞; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"ClansSeasonTimer"sv, "field"sv, "timeLeftLabel"sv, "private UILabel timeLeftLabel; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"ClansSeasonTimer"sv, "method"sv, "ClansSeasonTimer"sv, "public ClansSeasonTimer() { }"sv, ""sv, 12, -1},
     {"ClansSeasonTimer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"ClansSeasonTimer"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"ClansSeasonTimer"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 18, -1},
+    {"ClansSeasonTimer"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 18, -1},
 }};
 }

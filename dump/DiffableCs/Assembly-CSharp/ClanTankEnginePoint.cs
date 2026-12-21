@@ -5,8 +5,8 @@ public class ClanTankEnginePoint : ClanTankPlaceableItemPoint
 
 	public ClanTankEnginePoint() { }
 
-	public virtual void Init(ClanTankBuildBase 三东丈丆丌丏专与丂, int 业丂一丛丈不且业丈) { }
+	public virtual void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }
 
-	public virtual bool Setup(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 }

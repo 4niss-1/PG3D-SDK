@@ -9,9 +9,9 @@ internal class PlayerLike
 	[JsonProperty("timeToDel")]
 	internal long timeToDelete; //Field offset: 0x20
 	[JsonProperty("lType")]
-	internal 丙下且东万下与且万 likeType; //Field offset: 0x28
+	internal 丁丄丆丙丑下上丈三 likeType; //Field offset: 0x28
 
 	[JsonConstructor]
-	internal PlayerLike(string 三丒丗丙丂一下万万, string 与业世丗不丕丌丆丐, long 不下丝七丂丂丁丄丗, 丙下且东万下与且万 东丅业且丒丄丅下东) { }
+	internal PlayerLike(string 丂丏丏丄丈丙丙且丆, string 三与丑世丄丆丑专丈, long 不丌丙下七万丏丌丗, 丁丄丆丙丑下上丈三 上丞丞丞丙三丂一丘) { }
 
 }

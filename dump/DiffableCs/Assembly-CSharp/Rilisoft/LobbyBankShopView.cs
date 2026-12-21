@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class LobbyBankShopView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟丑三丐下丑三丈丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丌丐丂专丟不一三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class LobbyBankShopView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟丑三丐下丑三丈丟(int <>1__state) { }
+		public 丘丌丐丂专丟不一三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,10 +53,10 @@ public class LobbyBankShopView : MonoBehaviour
 	[SerializeField]
 	private GameObject _animationHolder; //Field offset: 0x48
 	[SerializeField]
-	private List<丌丗丈下丟丈丙世丙> _availableTabs; //Field offset: 0x50
-	private Coroutine 不上丛东丆且业丂丒; //Field offset: 0x58
-	private string 丐世丁丞下上丈丛业; //Field offset: 0x60
-	private GameObject 业下丘三丂七丂与丆; //Field offset: 0x68
+	private List<丌丏丈丘丟丒丁且丆> _availableTabs; //Field offset: 0x50
+	private Coroutine 丘丗丈丕下且丗上丅; //Field offset: 0x58
+	private string 且且丛且丛一丕丞业; //Field offset: 0x60
+	private GameObject 下丌丟七不七丄业丒; //Field offset: 0x68
 
 	public LobbyBankShopView() { }
 
@@ -68,19 +68,19 @@ public class LobbyBankShopView : MonoBehaviour
 
 	private void Start() { }
 
-	private static bool 一下丛丕丁丝不丝丗() { }
+	private static bool 一丙丐丄万三一丗三() { }
 
-	private static bool 丏丑丌与丂丐丑万与() { }
+	private static bool 七丂不丙丂丂丏丂业() { }
 
-	private GameObject 专丘万与万丙三世丑(string 丗丅世丕世且丏世不) { }
+	private void 丄丛丁专七丕且丙不() { }
 
-	private static bool 且丁一丅丙丘丂丝丂() { }
+	[IteratorStateMachine(typeof(丘丌丐丂专丟不一三))]
+	private IEnumerator 丈东专七丏上丙不业() { }
 
-	private void 丛丟丑东丟丝且不三() { }
+	private void 下丒业丑丅丏东丘丅() { }
 
-	private void 丞丂与东丏丟丘丛丄() { }
+	private static bool 丗业丌且世世东丅上() { }
 
-	[IteratorStateMachine(typeof(丟丑三丐下丑三丈丟))]
-	private IEnumerator 丟丐丌丞七丟丆丛丞() { }
+	private GameObject 且丅丆且丗丞三世世(string 丕丄丅不丁一七丂下) { }
 
 }

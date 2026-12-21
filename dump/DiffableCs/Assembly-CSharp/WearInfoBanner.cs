@@ -15,8 +15,8 @@ internal sealed class WearInfoBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	internal static void 丁丂三丐丏东一丙丅(上丕丂业丈丐七丆上 不丗且丑业世丐丅丝, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
+	internal static void 丗丟丕丕丘丟不不丐(七丗丛丁丗与三不万 丒丙丙丟丛丆且万丒, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }
 
-	private void 丒世业东丂且与丕业() { }
+	private void 东丞三业丗丕丂丈东() { }
 
 }

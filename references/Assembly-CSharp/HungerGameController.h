@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/HungerGameController
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "HungerGameController"sv, "internal sealed class HungerGameController : MiniGamesController"sv, ""sv, 3, -1},
     {"HungerGameController"sv, "method"sv, "HungerGameController"sv, "public HungerGameController() { }"sv, ""sv, 6, -1},
-    {"HungerGameController"sv, "method"sv, "丕专丝丏三东且丈三"sv, "protected virtual void 丕专丝丏三东且丈三() { }"sv, ""sv, 8, -1},
+    {"HungerGameController"sv, "method"sv, "丂上丄丄丈丘丞丙丗"sv, "protected virtual void 丂上丄丄丈丘丞丙丗() { }"sv, ""sv, 8, -1},
 }};
 }

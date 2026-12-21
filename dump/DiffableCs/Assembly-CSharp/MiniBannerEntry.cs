@@ -7,6 +7,6 @@ internal sealed class MiniBannerEntry
 	[SerializeField]
 	internal UniversalMiniBannerView view; //Field offset: 0x18
 
-	internal MiniBannerEntry(UniversalMiniBannerData 上丗丝万七丅丏万且, UniversalMiniBannerView 丘丁丌丟专丝业丙丒) { }
+	internal MiniBannerEntry(UniversalMiniBannerData 业丑丞世丝丟丞丂丕, UniversalMiniBannerView 三下丈丟一丁丘丕丌) { }
 
 }

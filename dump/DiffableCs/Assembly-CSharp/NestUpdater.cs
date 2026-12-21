@@ -7,6 +7,6 @@ internal sealed class NestUpdater : PGBehaviour
 
 	private void Awake() { }
 
-	private void 且丐业丛丛丗丝万丐() { }
+	private void 丄东丏不专丏丈丌丌() { }
 
 }

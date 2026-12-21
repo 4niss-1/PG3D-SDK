@@ -3,45 +3,7 @@
 internal sealed class AttackingWaves : FortMobWavesController
 {
 	[CompilerGenerated]
-	private sealed class 丁一丂丐一与丄丘丘 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public AttackingWaves <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丁一丂丐一与丄丘丘(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丑与一丗丟丈且丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄不丕丑丒三业一丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -61,7 +23,7 @@ internal sealed class AttackingWaves : FortMobWavesController
 		}
 
 		[DebuggerHidden]
-		public 上丑与一丗丟丈且丗(int <>1__state) { }
+		public 丄不丕丑丒三业一丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -79,20 +41,58 @@ internal sealed class AttackingWaves : FortMobWavesController
 
 	}
 
-	internal const string 丄三丆东丐丙上东丁; //Field offset: 0x0
-	internal static List<万丙丑丞不丞与丗丝> 一丒专丒七与丏丕丟; //Field offset: 0x0
-	internal const string 丄上丆与万不丌丄万; //Field offset: 0x0
-	private const int 与丄丛上丐东丘上下; //Field offset: 0x0
-	private const float 与丂丕不上丛万且丅; //Field offset: 0x0
-	private 丙万专丛丂七丛丂七 丆下一丟丅丁丙业且; //Field offset: 0x80
-	private Coroutine 丂丏丝丄东丄丈丕丆; //Field offset: 0x88
+	[CompilerGenerated]
+	private sealed class 丞丄丟七丛丒万丙下 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public AttackingWaves <>4__this; //Field offset: 0x20
 
-	private DefendTheTowerLinks 丏丁且丙丙丘丂丞丄
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丞丄丟七丛丒万丙下(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	internal const string 丗丅丂丝丞与丛丕丙; //Field offset: 0x0
+	internal static List<专丌一丅业上丘七七> 七世丒丗丂一丏丐丝; //Field offset: 0x0
+	internal const string 一下丅七丘世丞世万; //Field offset: 0x0
+	private const int 丅万丒丟丘东不下七; //Field offset: 0x0
+	private const float 丁丆丅丈专丕七一丒; //Field offset: 0x0
+	private 专丅东丑丌丝丁丛丄 专一东丒丗丛丁东丝; //Field offset: 0x80
+	private Coroutine 三丌七丑丏丆万万丞; //Field offset: 0x88
+
+	private DefendTheTowerLinks 一丅丄三丁丝业丟下
 	{
 		private get { } //Length: 267
 	}
 
-	internal static float 丕与丐丅且七丕丒丅
+	internal static float 丗上丁丞丆丕丆丅丑
 	{
 		internal get { } //Length: 259
 	}
@@ -103,36 +103,36 @@ internal sealed class AttackingWaves : FortMobWavesController
 
 	protected virtual void Update() { }
 
-	protected virtual void 一丁世丆丏丑东丙丑() { }
+	protected virtual void 丁一专一丛一与丈下() { }
 
-	protected virtual void 丁一丟丛七三丛丒丙(Hashtable 丕世上丌丆丌丑丆且) { }
+	private DefendTheTowerLinks 七丐世七且丁三东丅() { }
 
-	internal virtual void 丂万专专业丄东丌世() { }
+	internal static float 万丘一与丏不万丈一() { }
 
-	protected virtual void 丂下与丂下三东与丐(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
+	internal static float 丈丟万与专万万丆不(float 丒丕与丄不丞业业丁, int 丌丐丝下丕丗且丈不) { }
 
-	protected virtual void 七丙丌丄丄丑丙丙丕() { }
+	protected virtual void 上丕丕专丌不东丙丕(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
 
-	protected virtual void 丆专万丒丘专丅丏丕() { }
+	protected virtual void 丌丂丐上丒丄七且专() { }
 
-	private void 万不丁专世丝丗专万() { }
+	protected virtual string 不丅业下丟丈业丄万() { }
 
-	internal virtual void 上上与丛专丏丒丆业() { }
+	[IteratorStateMachine(typeof(丄不丕丑丒三业一丟))]
+	private IEnumerator 丒丑丄丏世三丌世丞() { }
 
-	private DefendTheTowerLinks 下与丆丒丙万丁上丑() { }
+	internal virtual void 丒丙丝上世丟丙丏丑() { }
 
-	[IteratorStateMachine(typeof(丁一丂丐一与丄丘丘))]
-	protected virtual IEnumerator 丌丈丅丅丗丌丐丅下() { }
+	protected virtual void 专丏丅丅丅丟三丟丝() { }
 
-	[IteratorStateMachine(typeof(上丑与一丗丟丈且丗))]
-	private IEnumerator 与丞不不丛丑丙丅三() { }
+	protected virtual void 专丏上丏业丛丈丅丌(Hashtable 丅丆丏丄七丂丑世七) { }
 
-	protected virtual string 且万与与且丗丒丘世() { }
+	internal void 丗东且丝丕丞丘一丁(int 专丙丆丌一丛下丅与) { }
 
-	internal void 丕丐丟丅业东丒丅丙(int 丈丕丛丛丁三丑与七) { }
+	private void 且丛一丁专东丈东丙() { }
 
-	internal static float 丛丘与丅三丏丛不丆() { }
+	internal virtual void 世丗丁丆丟下丌万与() { }
 
-	internal static float 丝丏丈世三上且丌不(float 丒丒与丕丈不与上丑, int 下与专丅且丟丆下丕) { }
+	[IteratorStateMachine(typeof(丞丄丟七丛丒万丙下))]
+	protected virtual IEnumerator 丙丑丏丂丛丛丘丌丁() { }
 
 }

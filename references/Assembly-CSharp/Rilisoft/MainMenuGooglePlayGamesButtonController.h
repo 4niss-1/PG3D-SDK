@@ -23,10 +23,10 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 27, -1},
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 29, -1},
     {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 31, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "一上世丙下下丝不丌"sv, "private void 一上世丙下下丝不丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 33, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丂丕七丞世三上万丂"sv, "private void 丂丕七丞世三上万丂(bool 且丙丆一丑不丙三丈) { }"sv, ""sv, 35, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丌丟丈丗丟上丝丝一"sv, "private void 丌丟丈丗丟上丝丝一() { }"sv, ""sv, 37, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "不丏东丙与世与丗与"sv, "private void 不丏东丙与世与丗与(object 丑丝东不且丂七且丞, 丙丐不丅丗丏一一一 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 39, -1},
-    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "业一丟一丘丐丄丅丑"sv, "private void 业一丟一丘丐丄丅丑(bool 丆与且专专丆丟丑丅) { }"sv, "[CompilerGenerated]"sv, 42, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丈且丑丞丁万三世丁"sv, "private void 丈且丑丞丁万三世丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 33, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "下丗不丙丕丙丕与丕"sv, "private void 下丗不丙丕丙丕与丕(bool 七一三专丞丆东丑万) { }"sv, "[CompilerGenerated]"sv, 36, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丏丑丝不丙丑丁东丝"sv, "private void 丏丑丝不丙丑丁东丝(object 丈丌与东不丁丌丏东, 丙东业丈丈三丏上下 世与丄不丕上世丄丆) { }"sv, ""sv, 38, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丑丟下丑东丕上丕丙"sv, "private void 丑丟下丑东丕上丕丙(bool 三丒丆三丈三丐丞丑) { }"sv, ""sv, 40, -1},
+    {"Rilisoft.MainMenuGooglePlayGamesButtonController"sv, "method"sv, "丘丕丛业下万丆丞丙"sv, "private void 丘丕丛业下万丆丞丙() { }"sv, ""sv, 42, -1},
 }};
 }

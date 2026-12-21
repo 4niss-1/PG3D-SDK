@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "NeedSquadLevelConnectScene"sv, "public NeedSquadLevelConnectScene() { }"sv, ""sv, 10, -1},
     {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
     {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "RefreshNeedSquadLevelLabel"sv, "public void RefreshNeedSquadLevelLabel() { }"sv, ""sv, 14, -1},
-    {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "丛丝七丄专丟专丞丛"sv, "private void 丛丝七丄专丟专丞丛() { }"sv, ""sv, 16, -1},
-    {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "丝丗丐万丐丘七丘丕"sv, "private void 丝丗丐万丐丘七丘丕() { }"sv, ""sv, 18, -1},
+    {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "丅丂丌丗丞不丑丂丈"sv, "private void 丅丂丌丗丞不丑丂丈() { }"sv, ""sv, 16, -1},
+    {"Rilisoft.NeedSquadLevelConnectScene"sv, "method"sv, "丝丟下丞万丄专且丝"sv, "private void 丝丟下丞万丄专且丝() { }"sv, ""sv, 18, -1},
 }};
 }

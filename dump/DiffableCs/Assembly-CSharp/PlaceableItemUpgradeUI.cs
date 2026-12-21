@@ -3,7 +3,7 @@
 public class PlaceableItemUpgradeUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七丒下不丐丙丁丁丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丐且三三上丁丄丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class PlaceableItemUpgradeUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七丒下不丐丙丁丁丌(int <>1__state) { }
+		public 丛丐且三三上丁丄丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ public class PlaceableItemUpgradeUI : PGBehaviour
 
 	}
 
-	private PlaceableItemSettings 下丄一一丆丆丅丕丘; //Field offset: 0x50
+	private PlaceableItemSettings 专丝丑业丆丅丁与一; //Field offset: 0x50
 	[SerializeField]
 	protected UILabel titleLabel; //Field offset: 0x58
 	[SerializeField]
@@ -69,19 +69,19 @@ public class PlaceableItemUpgradeUI : PGBehaviour
 	protected UILabel speedUpLabel; //Field offset: 0xB8
 	[SerializeField]
 	protected UILabel clanRankExpLabel; //Field offset: 0xC0
-	private Coroutine 不七丟世丝一上世丁; //Field offset: 0xC8
+	private Coroutine 丛丛丞丁专丞丗丑丅; //Field offset: 0xC8
 
-	private 上丕丂业丈丐七丆上 一丂与专世丏七与丏
+	private 七丗丛丁丗与三不万 丗丘丝丁丅万丂丕业
 	{
 		private get { } //Length: 129
 	}
 
-	private 丘丘丏丅丂三与业丐 七丛丑一丄丕丙丞丂
+	private 一丘专业丈丂丝业丐 丙丈丌丄上丅丘东丒
 	{
 		private get { } //Length: 77
 	}
 
-	private 上丕丂业丈丐七丆上 三丑丛丁丐业上丐丑
+	private 七丗丛丁丗与三不万 丙东一丕丗丟七不丄
 	{
 		private get { } //Length: 129
 	}
@@ -90,26 +90,26 @@ public class PlaceableItemUpgradeUI : PGBehaviour
 
 	public void FinishButtonPressed() { }
 
-	public void Setup(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public void Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public void SpeedUpButtonPressed() { }
 
-	private void 下上丈丌丛东丙业且() { }
+	private void 丆丘丕专丙与专丂下() { }
 
-	private 丘丘丏丅丂三与业丐 丏丒三下下万丟业丆() { }
+	private void 丌丐下与丐与丛丈丒() { }
 
-	private 上丕丂业丈丐七丆上 丏丘丙东丆业丘与万() { }
+	private void 丐不丟丗丄与丅丆丛() { }
 
-	private void 丐万丛丆丐丁丗丄丐() { }
+	private 七丗丛丁丗与三不万 丑丘下丐丙丄丝丏东() { }
+
+	private 一丘专业丈丂丝业丐 专丝丞丐丑丙丗丝丄() { }
 
 	[CompilerGenerated]
-	private void 专一丐不丁丗丞不专(ItemCurrencyUI 丛丟丆丅丆丞丟丗丁) { }
+	private void 丕且不丞万丏不丈丂(ItemCurrencyUI 且三业与丅一丐丒丝) { }
 
-	private void 丕丗丄丕丑不丑一三() { }
+	private 七丗丛丁丗与三不万 丕东丝丁丘丅丆丆丝() { }
 
-	private 上丕丂业丈丐七丆上 丞下丂丁一一丈丘上() { }
-
-	[IteratorStateMachine(typeof(七丒下不丐丙丁丁丌))]
-	private IEnumerator 丞不丅七万丙丛专丑() { }
+	[IteratorStateMachine(typeof(丛丐且三三上丁丄丛))]
+	private IEnumerator 丙丕丄丈丟下东三丑() { }
 
 }

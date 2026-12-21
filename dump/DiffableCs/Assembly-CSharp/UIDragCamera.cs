@@ -10,10 +10,10 @@ public class UIDragCamera : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
+	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
 
-	private void OnPress(bool 丁丟丗丏丑丙七丑不) { }
+	private void OnPress(bool 丘丟七丘一一丏丝业) { }
 
-	private void OnScroll(float 一丏上丌丈丈丘万丁) { }
+	private void OnScroll(float 世丙丅丙业丛七丆上) { }
 
 }

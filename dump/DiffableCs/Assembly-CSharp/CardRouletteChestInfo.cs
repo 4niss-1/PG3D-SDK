@@ -8,19 +8,19 @@ internal sealed class CardRouletteChestInfo : PGBehaviour
 	private UILabel itesLeftLabel; //Field offset: 0x58
 	[SerializeField]
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x60
-	private 业丗丙丝丛丐七丕丌 世丛上丛丙丝丛上丙; //Field offset: 0x68
+	private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x68
 
-	internal 业丗丙丝丛丐七丕丌 丏且丏丟丝丟万一丆
+	internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘
 	{
 		internal get { } //Length: 5
 	}
 
 	public CardRouletteChestInfo() { }
 
-	internal 业丗丙丝丛丐七丕丌 丐业不丙上丒丕丙丕() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }
 
-	internal void 世丅专与且万丌丗七(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }
+	internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }
 
 }

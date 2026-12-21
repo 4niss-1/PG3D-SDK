@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DestroyDamageableObjectConditionEndRound.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "DestroyDamageableObjectConditionEndRound"sv, "internal sealed class DestroyDamageableObjectConditionEndRound : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "field"sv, "丌且一丙七丞三业世"sv, "private DamageableObject 丌且一丙七丞三业世; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"DestroyDamageableObjectConditionEndRound"sv, "field"sv, "丏丁丛丄东且丛上丒"sv, "private DamageableObject 丏丁丛丄东且丛上丒; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "DestroyDamageableObjectConditionEndRound"sv, "public DestroyDamageableObjectConditionEndRound() { }"sv, ""sv, 7, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丈不万丟东专丟业丒"sv, "internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }"sv, ""sv, 9, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 11, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "上丝七丝东三丑丛丄"sv, "private void 上丝七丝东三丑丛丄() { }"sv, ""sv, 13, -1},
-    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 15, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "万下丈丈丈丕丒七与"sv, "internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }"sv, ""sv, 9, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 11, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "专世业丕丞丒丟丏丕"sv, "private void 专世业丕丞丒丟丏丕() { }"sv, ""sv, 13, -1},
+    {"DestroyDamageableObjectConditionEndRound"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 15, -1},
 }};
 }

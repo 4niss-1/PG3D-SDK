@@ -3,7 +3,7 @@
 public class RubickCubeController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丕上且丁丟丗丗丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌与与丛丑丕丟业丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class RubickCubeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丕上且丁丟丗丗丅(int <>1__state) { }
+		public 丌与与丛丑丕丟业丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,23 +42,13 @@ public class RubickCubeController : MonoBehaviour
 
 	}
 
-	internal enum 丑丙万丝业下丞世三 : int
-	{
-		Blue = 0,
-		Red = 1,
-		Orange = 2,
-		Green = 3,
-		Violet = 4,
-		White = 5,
-	}
-
 	[CompilerGenerated]
-	private sealed class 业下丅丏丏上丑且丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丕丒七丝丒上专丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RubickCubeController <>4__this; //Field offset: 0x20
-		public 丑丙万丝业下丞世三 face; //Field offset: 0x28
+		public 世丆丄丁丐下丝丙七 face; //Field offset: 0x28
 		private Transform <targetTransform>5__2; //Field offset: 0x30
 		private float <duration>5__3; //Field offset: 0x38
 
@@ -75,7 +65,7 @@ public class RubickCubeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业下丅丏丏上丑且丅(int <>1__state) { }
+		public 与丕丒七丝丒上专丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -91,6 +81,16 @@ public class RubickCubeController : MonoBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
+	}
+
+	internal enum 世丆丄丁丐下丝丙七 : int
+	{
+		Blue = 0,
+		Red = 1,
+		Orange = 2,
+		Green = 3,
+		Violet = 4,
+		White = 5,
 	}
 
 	[Header("Behavior settings")]
@@ -109,22 +109,22 @@ public class RubickCubeController : MonoBehaviour
 	[Header("Random behaviour settings")]
 	public bool enableRandom; //Field offset: 0x80
 	public float intervalBetweenConstructions; //Field offset: 0x84
-	private IEnumerator 丕丆与不一丐且一丛; //Field offset: 0x88
+	private IEnumerator 丙丟丄丅丄丐丁与丏; //Field offset: 0x88
 	public Transform Center; //Field offset: 0x90
 	public float rotationDuration; //Field offset: 0x98
 
 	public RubickCubeController() { }
 
-	public void ConstructFace(丑丙万丝业下丞世三 丝与丅一专与丌上丘) { }
+	public void ConstructFace(世丆丄丁丐下丝丙七 一丁丘且丏业丆丗丆) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(万丕上且丁丟丗丗丅))]
+	[IteratorStateMachine(typeof(丌与与丛丑丕丟业丒))]
 	public IEnumerator RandomRoutine() { }
 
-	[IteratorStateMachine(typeof(业下丅丏丏上丑且丅))]
-	private IEnumerator 且丄丘三丆丌丗下一(丑丙万丝业下丞世三 丝与丅一专与丌上丘) { }
+	[IteratorStateMachine(typeof(与丕丒七丝丒上专丒))]
+	private IEnumerator 丁世丑丗七七一世丟(世丆丄丁丐下丝丙七 一丁丘且丏业丆丗丆) { }
 
 }

@@ -1,9 +1,85 @@
 namespace Rilisoft;
 
-internal sealed class TrainingEnemy : MonoBehaviour, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈
+internal sealed class TrainingEnemy : MonoBehaviour, 专东与丐丛丈丌丏丙, 丑丁丏丝丗丁丛丈丈
 {
 	[CompilerGenerated]
-	private sealed class 与丏丝世丈不丈丗丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌东万丌丄专下丐不 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TrainingEnemy <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丌东万丌丄专下丐不(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不丘下丑丝丑丘丝丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TrainingEnemy <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 不丘下丑丝丑丘丝丄(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘东丆三丁丏丝与丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +99,7 @@ internal sealed class TrainingEnemy : MonoBehaviour, 世一世丝三丅丗东丏
 		}
 
 		[DebuggerHidden]
-		public 与丏丝世丈不丈丗丆(int <>1__state) { }
+		public 丘东丆三丁丏丝与丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,135 +117,49 @@ internal sealed class TrainingEnemy : MonoBehaviour, 世一世丝三丅丗东丏
 
 	}
 
-	private enum 丏丏丁不下专且丆东 : int
+	private enum 丝世丁丌丘下丙丁丈 : int
 	{
 		None = 0,
 		Awakened = 1,
 		Dead = 2,
 	}
 
-	[CompilerGenerated]
-	private sealed class 丒丛与丐丕万丅与一 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public TrainingEnemy <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丒丛与丐丕万丅与一(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专丞七专丗丈丕上丛 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public TrainingEnemy <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 专丞七专丗丈丕上丛(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
 	public Collider _bodyCollider; //Field offset: 0x20
-	internal 七业丅业丅丞丘丂丈 丙丘丝丙丟丒丛与且; //Field offset: 0x28
-	private Animation 且丟业不丌万丕丈一; //Field offset: 0x30
-	private AudioSource 丏丁且下三丗丏七丕; //Field offset: 0x38
-	private 丏丏丁不下专且丆东 业丑专丛三世丈丞丟; //Field offset: 0x40
-	private Collider 丁丌丒丐东三丌专丛; //Field offset: 0x48
+	internal 丑丁丏丝丗丁丛丈丈 与不东三七丝丛万丝; //Field offset: 0x28
+	private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x30
+	private AudioSource 丗不丞专丝世丟丆丞; //Field offset: 0x38
+	private 丝世丁丌丘下丙丁丈 世不丕丁丟丑且且丅; //Field offset: 0x40
+	private Collider 万丈万万业丅丗丏三; //Field offset: 0x48
 	public GameObject DamageZone; //Field offset: 0x50
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	public int baseHitPoints; //Field offset: 0x58
 	public AudioClip dieAudioClip; //Field offset: 0x60
 	public float heightFlyOutHitEffect; //Field offset: 0x68
 	public int hitPoints; //Field offset: 0x6C
 	public Texture hitTexture; //Field offset: 0x70
-	private SkinnedMeshRenderer 东丗丁七丅三丕丒丆; //Field offset: 0x78
-	private Texture 丑丘丐丁丑丗丘世丐; //Field offset: 0x80
+	private SkinnedMeshRenderer 业丛专丗丌且丟丐丌; //Field offset: 0x78
+	private Texture 一且丌下丒东上专丌; //Field offset: 0x80
 	public AudioClip wakeUpAudioClip; //Field offset: 0x88
-	private Transform 一丞且下七三丄丑丒; //Field offset: 0x90
+	private Transform 世丙一丑丐上上下丑; //Field offset: 0x90
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x98
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x98
 
-	public override bool 七专业丈丗丏丈三丘
-	{
-		 get { } //Length: 3
-	}
-
-	public override Vector3 丄三丏与与丛丏丁丑
-	{
-		 get { } //Length: 74
-	}
-
-	private Transform 丅世世丐三万世三三
-	{
-		private get { } //Length: 136
-	}
-
-	public override Transform 丆丕丞万丁丗东且丝
-	{
-		 get { } //Length: 7
-	}
-
-	public override bool 丆业丁一丌下且丒专
+	public override bool 丂丑丏丛丟丛丒丄丌
 	{
 		 get { } //Length: 102
 	}
 
-	public override int 丐丏专专三丂丄且万
+	private Transform 丆丈丟下丏丗下丟下
+	{
+		private get { } //Length: 136
+	}
+
+	public override Collider 万丆丌上丞丒丟丄业
+	{
+		 get { } //Length: 7
+	}
+
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -177,41 +167,51 @@ internal sealed class TrainingEnemy : MonoBehaviour, 世一世丝三丅丗东丏
 		 set { } //Length: 7
 	}
 
-	private Collider 专丘丈下且丏丌一下
+	public override Collider 下万丝专丁且三世丁
+	{
+		 get { } //Length: 7
+	}
+
+	public override Vector3 丐上丝丅丒世三丕丛
+	{
+		 get { } //Length: 74
+	}
+
+	private Collider 丗丁业下丗三丝丟三
 	{
 		private get { } //Length: 259
 	}
 
-	public override Collider 丕丛丟丑丞七丙东丟
-	{
-		 get { } //Length: 7
-	}
-
-	public override Collider 丙丗丆丐丂专丐丟且
-	{
-		 get { } //Length: 7
-	}
-
-	public override bool 业下不业丏丐专丂业
+	public override bool 世且不丏丌万东丁丒
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 9
 	}
 
-	public override Collider 丟专专丂三万丛与丏
+	public override Collider 丝丄丌专且一东上且
+	{
+		 get { } //Length: 7
+	}
+
+	public override Transform 丞丈丗下上丕丈七丕
 	{
 		 get { } //Length: 7
 	}
 
 	public TrainingEnemy() { }
 
-	public void ApplyDamage(float 丛东丁业丅一东七丐, bool 且丟丁丈万上不七丈) { }
+	public void ApplyDamage(float 丟丄丒万专丙且丄丙, bool 丕丛丟丏七上丞丁一) { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	private void Awake() { }
 
@@ -238,34 +238,34 @@ internal sealed class TrainingEnemy : MonoBehaviour, 世一世丝三丅丗东丏
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetTexture(Texture 丛专丗下丕专丆丗丌) { }
+	public void SetTexture(Texture 丅七不丐丏丐丟三七) { }
 
 	private void Start() { }
 
-	public void WakeUp(float 与东丆且万丞丁丁丌 = 0) { }
+	public void WakeUp(float 丏丁丐丕丘丒丌丛不 = 0) { }
 
-	private Collider 丅三下丁且丟丒七丗() { }
+	[IteratorStateMachine(typeof(丌东万丌丄专下丐不))]
+	private IEnumerator 七丏丁丕与丘专丄丗() { }
 
-	private void 万一丈三一丒丛东三() { }
+	private void 七丝与丕丈不丘丆丁() { }
 
-	[IteratorStateMachine(typeof(丒丛与丐丕万丅与一))]
-	private IEnumerator 丈丙丛专丄丑七丑丈() { }
+	private Collider 丄三丒上丑丆丄七丞() { }
 
-	private Transform 与丕世且丞丄丝七丗() { }
+	private override Transform 丌一丑丗丒丄丄丌丁() { }
 
-	private void 丑丙丝与丆丕专丛丌() { }
+	[IteratorStateMachine(typeof(不丘下丑丝丑丘丝丄))]
+	private IEnumerator 丐业丂业一丂一丌上() { }
 
-	private override Transform 丒丅下丒丛丅丗丐丛() { }
+	private Transform 专丐丈七丅丌且丆丂() { }
 
-	[IteratorStateMachine(typeof(专丞七专丗丈丕上丛))]
-	private IEnumerator 世丏东丝且丟专东丑() { }
+	[IteratorStateMachine(typeof(丘东丆三丁丏丝与丛))]
+	private IEnumerator 且业丏丙丟专上业业(float 丏丁丐丕丘丒丌丛不 = 0) { }
 
-	[IteratorStateMachine(typeof(与丏丝世丈不丈丗丆))]
-	private IEnumerator 丙三且业丐丞丑世丁(float 与东丆且万丞丁丁丌 = 0) { }
+	private void 丝丌丗业三丈与七丙() { }
 
 }

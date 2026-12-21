@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"WheelSounds"sv, "field"sv, "onSectorSound"sv, "private AudioClip onSectorSound; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"WheelSounds"sv, "field"sv, "onRewardSound"sv, "private AudioClip onRewardSound; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"WheelSounds"sv, "field"sv, "maxDistance"sv, "private float maxDistance; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"WheelSounds"sv, "field"sv, "丅不下与丌万丒业不"sv, "private List<Transform> 丅不下与丌万丒业不; //Field offset: 0x70"sv, ""sv, 13, 112},
-    {"WheelSounds"sv, "field"sv, "七专丄东丑丙丝丅万"sv, "private Transform 七专丄东丑丙丝丅万; //Field offset: 0x78"sv, ""sv, 14, 120},
+    {"WheelSounds"sv, "field"sv, "三七上万丅丟丞丗丟"sv, "private List<Transform> 三七上万丅丟丞丗丟; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"WheelSounds"sv, "field"sv, "丕丁业丙丌丞丒三丒"sv, "private Transform 丕丁业丙丌丞丒三丒; //Field offset: 0x78"sv, ""sv, 14, 120},
     {"WheelSounds"sv, "method"sv, "WheelSounds"sv, "public WheelSounds() { }"sv, ""sv, 16, -1},
     {"WheelSounds"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 18, -1},
-    {"WheelSounds"sv, "method"sv, "与丌丄七丕丒丒上丈"sv, "private void 与丌丄七丕丒丒上丈(Transform 丝丗与且丗丒万丌下) { }"sv, ""sv, 20, -1},
-    {"WheelSounds"sv, "method"sv, "且丐丅东丒丙下丙七"sv, "internal void 且丐丅东丒丙下丙七() { }"sv, ""sv, 22, -1},
-    {"WheelSounds"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(List<Transform> 与上丝三丅丟丅下丐) { }"sv, ""sv, 24, -1},
+    {"WheelSounds"sv, "method"sv, "丏世丐与丏下丗丆七"sv, "internal void 丏世丐与丏下丗丆七() { }"sv, ""sv, 20, -1},
+    {"WheelSounds"sv, "method"sv, "丕与丟丆丁丆丂丞丏"sv, "private void 丕与丟丆丁丆丂丞丏(Transform 丄丙上丞下世丒丁丌) { }"sv, ""sv, 22, -1},
+    {"WheelSounds"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(List<Transform> 丌专丒与丏上七东上) { }"sv, ""sv, 24, -1},
 }};
 }

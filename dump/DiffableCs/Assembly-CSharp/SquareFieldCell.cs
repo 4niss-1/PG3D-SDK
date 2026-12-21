@@ -12,97 +12,97 @@ internal class SquareFieldCell : PGBehaviour
 
 		public <>c() { }
 
-		internal int 丄丒三上且万丑丈世(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 三三丙七三业下专下(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private Vector3 _coordinate; //Field offset: 0x50
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private int _rotation; //Field offset: 0x5C
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private SquareFieldCellSize _size; //Field offset: 0x60
 	[SerializeField]
 	private Transform _body; //Field offset: 0x68
 	[SerializeField]
 	protected GameObject _cellObject; //Field offset: 0x70
-	internal bool 丗七与万丅一丈丗七; //Field offset: 0x78
-	internal bool 万丏丙丙且丕且丐丆; //Field offset: 0x79
-	private bool 丘七与丑丆丝业且丛; //Field offset: 0x7A
-	internal bool 丟丟丙丝三世丁与丅; //Field offset: 0x7B
-	internal GameObject 丝与丑丄丄丐丕丁七; //Field offset: 0x80
-	internal bool 丛上丒丟丗丂且东三; //Field offset: 0x88
+	internal bool 丛丁丙丑丆丘三不与; //Field offset: 0x78
+	internal bool 丐丁丒不丒丟丙一丌; //Field offset: 0x79
+	private bool 丗丘一世丈丕下丈丄; //Field offset: 0x7A
+	internal bool 丄不东丕丛下下丄丁; //Field offset: 0x7B
+	internal GameObject 丐丗丆丛丁丁丏丂七; //Field offset: 0x80
+	internal bool 丄丑丟丘专丁丁丂业; //Field offset: 0x88
 	[SerializeField]
 	private float cameraZoomAfterSetup; //Field offset: 0x8C
 	[SerializeField]
 	private float cameraZoomSpeed; //Field offset: 0x90
-	internal PlaceableItemSettings 丏丂丈丂三丑丁丛丆; //Field offset: 0x98
+	internal PlaceableItemSettings 业丏丆丐三七丗丑丌; //Field offset: 0x98
 
-	internal int 七丌丗丘丞丝丕丑世
+	internal int 一丑与东东东丘下丁
 	{
 		internal get { } //Length: 4
 		internal set { } //Length: 217
 	}
 
-	internal GameObject 丄东丞与世万上丑丑
-	{
-		internal get { } //Length: 5
-		internal set { } //Length: 678
-	}
-
-	internal SquareFieldCellSize 不丙丝七丅丘丆丞不
-	{
-		internal get { } //Length: 4
-		private set { } //Length: 4
-	}
-
-	internal Vector3 业东丛与丄丝丕上丐
+	internal Vector3 丂下丁丆丆丕丝丘丟
 	{
 		internal get { } //Length: 19
 		internal set { } //Length: 182
 	}
 
+	internal SquareFieldCellSize 不七丙上万专丒且万
+	{
+		internal get { } //Length: 4
+		private set { } //Length: 4
+	}
+
+	internal GameObject 丟专丌丞丑丒丙丄丟
+	{
+		internal get { } //Length: 5
+		internal set { } //Length: 678
+	}
+
 	public SquareFieldCell() { }
 
-	internal GameObject 一三业上不丘丞丌丑() { }
+	internal GameObject 丂业丐下丝与丐世丑() { }
 
-	internal SquareFieldCellSize 丄东业丄专丐丙丁业() { }
+	internal void 七丏业上业专丗丁丂(Vector3 丒丂丐丘丂三丅丐丕) { }
 
-	internal override void 丆丁丙下万丛且丟一() { }
+	internal override void 万丈丘丛丕丞与专丘() { }
 
-	internal override void 万丂与丝上万丙丕一() { }
+	private void 万且丑丐丅东东丕丈(SquareFieldCellSize 丒丂丐丘丂三丅丐丕) { }
 
-	internal int 万丆丌七丌且三丗丑() { }
+	internal Vector3 三丗丅丆丝丂与一丟(Vector3 七万丁丞丒丒丘丛万) { }
 
-	internal void 万丝丁丝丝丟三丒万(int 丞丟丙丅下万丒丙七) { }
+	private void 上万业丟丐世丒丟丟(bool 东丐不丌丁丒丟丄丑) { }
 
-	private void 三丛丈丆丌丂丞丂丁(SquareFieldCellSize 丞丟丙丅下万丒丙七) { }
+	private RaycastHit 上丛上世丘丆丌业丅(Vector3 丟上下不一业东万上) { }
 
-	private RaycastHit 上万丘丐不丑与丌丝(Vector3 上丅丟丂丌东丛下丝) { }
+	internal void 上丝丅东丙七丅丁丒() { }
 
-	internal Vector3 下丄丄丄丘一且丝丟(Vector3 上丁丄东专丅丂丏下) { }
+	internal int 与世一丕与三三世丙() { }
 
-	internal void 丏与丐丕丟世丙七丅(GameObject 丞丟丙丅下万丒丙七) { }
+	internal void 丏丘丙丛丅丗丐丝丑(bool 丒丐丒丅与丛丞丈三 = false) { }
 
-	internal Vector3 专丅丑与丏丌丏丏丛() { }
+	internal override void 丐丅丐丆与丗不丅业() { }
 
-	private List<RaycastHit> 丗丗丂下丝丄世不丏(Vector3 丌丅与丙丈三丟不三) { }
+	internal void 丒丄东上丄丑业丙丞(GameObject 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 且丑丏七三万丝丆丝(Vector3 丞丟丙丅下万丒丙七) { }
+	internal void 专不不丝丘不丞与不(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal Vector2 世丁且丄丂丅丟丏丌() { }
+	private List<RaycastHit> 世上丒下业丘不七万(Vector3 丈万一丗丕专丌丌丑) { }
 
-	internal override void 世丅专与且万丌丗七(Vector3 上丁丄东专丅丂丏下, SquareFieldCellSize 世丞丞一丒不业丁丟, int 丆丗世世丟与一丁下, GameObject 上丈丏一丝丗下与专, PlaceableItemSettings 丏丂丈丂三丑丁丛丆, bool 不不与丒世世七丟丟, bool 丞丏世丌专丏丐下丗, bool 丑丒丆丆不专丕与丞) { }
+	internal override void 丘丅业丅不丑丟丗丟(Vector3 七万丁丞丒丒丘丛万, SquareFieldCellSize 上丟下丈丑丛丂下丁, int 专丐丆七丘丗丘丅丛, GameObject 丄世下丏丈丆丈丁丘, PlaceableItemSettings 业丏丆丐三七丗丑丌, bool 丈丛专丐丈东丑丅三, bool 东丐不丌丁丒丟丄丑, bool 丄丛不东丒丈丟且且) { }
 
-	internal override void 业丆丘专丝丝丛丕丛() { }
+	internal override void 丘丛丆东且与专丆丌() { }
 
-	private void 东丑丏丏下不丌业丟(bool 丞丏世丌专丏丐下丗) { }
+	internal Vector3 丘丛丐与七丅丝丑东() { }
 
-	internal void 丞丌丑专丅丄七且一(bool 丘专万丈不与丙东丄 = false) { }
+	internal SquareFieldCellSize 丙且丟七丒丑丐丛丙() { }
 
-	internal void 丟丌丕业丏七专丕丒() { }
+	internal Vector2 业不万丑丟且丐世不() { }
 
 }

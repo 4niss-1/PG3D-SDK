@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/NotificationMessageManager.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "NotificationMessageManager"sv, "internal sealed class NotificationMessageManager : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.NotificationMessageManager"sv, "field"sv, "丑一三丏不丞上丅万"sv, "internal static NotificationMessageManager 丑一三丏不丞上丅万; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.NotificationMessageManager"sv, "field"sv, "丏上丛三丌丟不业东"sv, "private Dictionary<业丟丂东丘丕丑丄丏, String> 丏上丛三丌丟不业东; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"PGCompany.NotificationMessageManager"sv, "field"sv, "下专专丆丞下东丂万"sv, "internal static NotificationMessageManager 下专专丆丞下东丂万; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.NotificationMessageManager"sv, "field"sv, "丞丄上专丗上七丈上"sv, "private Dictionary<丘丌世丂业丝业丞丅, String> 丞丄上专丗上七丈上; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"PGCompany.NotificationMessageManager"sv, "field"sv, "_holder"sv, "private Transform _holder; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
-    {"PGCompany.NotificationMessageManager"sv, "field"sv, "丁专丅上丝东东丑丏"sv, "private Dictionary<业丟丂东丘丕丑丄丏, NotificationMessageViewBase> 丁专丅上丝东东丑丏; //Field offset: 0x30"sv, ""sv, 9, 48},
+    {"PGCompany.NotificationMessageManager"sv, "field"sv, "万专丒七丂与与丈三"sv, "private Dictionary<丘丌世丂业丝业丞丅, NotificationMessageViewBase> 万专丒七丂与与丈三; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"PGCompany.NotificationMessageManager"sv, "method"sv, "NotificationMessageManager"sv, "public NotificationMessageManager() { }"sv, ""sv, 11, -1},
     {"PGCompany.NotificationMessageManager"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
-    {"PGCompany.NotificationMessageManager"sv, "method"sv, "丙丘专丁丐丒世丂丏"sv, "internal void 丙丘专丁丐丒世丂丏(丁万丐上丒不且丌一 丏下且与丞丒丂丐东) { }"sv, ""sv, 15, -1},
-    {"PGCompany.NotificationMessageManager"sv, "method"sv, "丟丄与七丟东丑专丆"sv, "private NotificationMessageViewBase 丟丄与七丟东丑专丆(丁万丐上丒不且丌一 丏下且与丞丒丂丐东) { }"sv, ""sv, 17, -1},
+    {"PGCompany.NotificationMessageManager"sv, "method"sv, "丏一丑丘万丕七业丒"sv, "internal void 丏一丑丘万丕七业丒(万且丌专丙丕东丑丟 且丁丙丛与且丝一丙) { }"sv, ""sv, 15, -1},
+    {"PGCompany.NotificationMessageManager"sv, "method"sv, "丐丅下且专不丒业丞"sv, "private NotificationMessageViewBase 丐丅下且专不丒业丞(万且丌专丙丕东丑丟 且丁丙丛与且丝一丙) { }"sv, ""sv, 17, -1},
 }};
 }

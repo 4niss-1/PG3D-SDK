@@ -3,7 +3,7 @@
 public class WeaponInfoInRespawnWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丝丄丙丟上专丁丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丑丕丒丑与万丗丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class WeaponInfoInRespawnWindow : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丝丄丙丟上专丁丝(int <>1__state) { }
+		public 丅丑丕丒丑与万丗丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -92,36 +92,36 @@ public class WeaponInfoInRespawnWindow : MonoBehaviour
 	[SerializeField]
 	private GameObject dotBackground; //Field offset: 0xF0
 
-	private UIBasicSprite 专丐不万丞专丐上专
+	private UIBasicSprite 丘三丞万三一丛丆丝
 	{
 		private get { } //Length: 107
 	}
 
 	public WeaponInfoInRespawnWindow() { }
 
-	private string 丅且丌丞丕丐专丞万(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+	private Color 丁丕丟业与丙丛万下(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
 
-	[IteratorStateMachine(typeof(世丝丄丙丟上专丁丝))]
-	private IEnumerator 丈且与万丁世丙丗不(float 丗丙丄丏丕下一丐丆, float 丆丒丂上丌万丟丗丗) { }
+	private UIBasicSprite 上世丏丑丛下丆丄丑() { }
 
-	internal void 丌七丛丒丙不专丁下(丟七世丄一世一丘上 万丙且丕丑丛丕下下, float 丟丑一丏丅东不专丞, bool 丁丄专丑上丐一东不, bool 七丄丄三丆丞世丆万, bool 丝丅丒与丕与丕业东) { }
+	internal void 下丁万万一丂丐丙专(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘, float 丐万丌丅东七业且七, float 丟东丕万上丕丈与业, float 三下丝丆丌丄丈丞丗) { }
 
-	private void 不丒丑丒万不丆东丞(float 丄且丕丕丂丘丝七丈, float 丕丁三丅丑东且业与, bool 丁丄专丑上丐一东不) { }
+	internal void 丌丑东丄丝万丟世丗(bool 丙丆万一丁且丕丆丌) { }
 
-	internal void 丑丁世丕不丕丟丁上(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐, float 丒丁业丆不丄丆丑万, float 丟丑一丏丅东不专丞, float 七丂丕七丗丑丞七丈) { }
+	internal void 不业丗世丗业七一一(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, float 丟东丕万上丕丈与业, bool 三三一丞丂丌丐丈丒, bool 丝丅不丘丅丝丂丗丑, bool 上丁专丅世丝东专七) { }
 
-	internal void 丒且丕不下与丏丐不(bool 丂东丛丂上业一丘丛) { }
+	private string 丏且丁丂丕丙丒丑丟(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
 
-	private string 专东丈专丌丑丞不与(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+	internal void 丑业丈丁丄丛丛丗丕(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, bool 三三一丞丂丌丐丈丒, bool 丘丑下丕丑丗丗上丝) { }
 
-	private Color 且丗丅一丈丏七丑丌(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+	private OfferItemType 且丈下且丒丄业丆东(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
 
-	private OfferItemType 丕丘七东丌丝丙东丒(丄丌丄丁一东丅七东 丈上丅丘丘丂与丌丐) { }
+	private void 世丙丑丘专丂下万且(float 丗业丑上丏上七上丛, float 丆丌东丘与专丈丒丘, bool 世丅丙丏丞下一丑一) { }
 
-	private void 丘一丏丛一丂丌丏上(float 丈丙丏丏丂丑丏与一, float 丕丁三丅丑东且业与, bool 与丗三丘丏且丈且七) { }
+	private string 丘丌丆丝且丐丌丟一(七三丈丅三七丂丈一 丕与丂上丑丄专丈丘) { }
 
-	private UIBasicSprite 丘丅丒丌丟三丟上一() { }
+	[IteratorStateMachine(typeof(丅丑丕丒丑与万丗丄))]
+	private IEnumerator 丘不业东且丝下丌丛(float 万丅丘丅丑一专丙丐, float 上丆丈丗且丝丙丞七) { }
 
-	internal void 丟下丘丝一丒丗世丁(丟七世丄一世一丘上 万丙且丕丑丛丕下下, bool 丁丄专丑上丐一东不, bool 丛丄东世一专丁万丐) { }
+	private void 丟专丈丁丝丅丝丈丈(float 丕一上与丈下世专丅, float 丆丌东丘与专丈丒丘, bool 三三一丞丂丌丐丈丒) { }
 
 }

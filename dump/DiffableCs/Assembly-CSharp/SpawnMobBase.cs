@@ -12,12 +12,12 @@ internal class SpawnMobBase : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 三世丌丕不丟东业丄(BaseBot x) { }
+		internal bool 业三世三丈丑业丌万(BaseBot x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与丕丌且万丆世且丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万不丂专七丌丙世专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal class SpawnMobBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丕丌且万丆世且丑(int <>1__state) { }
+		public 万不丂专七丌丙世专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,11 +58,11 @@ internal class SpawnMobBase : MonoBehaviour
 	public List<String> spawnBot; //Field offset: 0x20
 	public int maxCountSpawnMob; //Field offset: 0x28
 	public float timeForSpawnMob; //Field offset: 0x2C
-	protected PhotonView 丕丐丒业下丏丗丌且; //Field offset: 0x30
-	private List<BaseBot> 丁下丈丁丛丁丕七丑; //Field offset: 0x38
-	private Coroutine 七业丆三不与丌不丙; //Field offset: 0x40
+	protected PhotonView 丁且丄丐上专上丒丒; //Field offset: 0x30
+	private List<BaseBot> 万三丈丁丞丐丙世上; //Field offset: 0x38
+	private Coroutine 丗丞东丕丑丙丛丂丐; //Field offset: 0x40
 
-	internal PhotonView 丙丒丐专专上丞下丞
+	internal PhotonView 且丏世丕丕丅东世一
 	{
 		internal get { } //Length: 5
 	}
@@ -75,17 +75,17 @@ internal class SpawnMobBase : MonoBehaviour
 
 	protected override void Start() { }
 
-	private void 丈下一丑三丆丟上一() { }
+	internal void 万万下三丟丛丅东丂() { }
 
-	private void 丑丝丝丑丂下丈三丟(BotAiController 与丐一丏丌丄业丄一) { }
+	private void 丑丞丛业一丒丁丐丑() { }
 
-	internal void 专七丁丄万丒丛三一() { }
+	[IteratorStateMachine(typeof(万不丂专七丌丙世专))]
+	private IEnumerator 丒丄不丐丂丈丗丑丂() { }
 
-	internal PhotonView 且丟丂丁世万上一丂() { }
+	private void 丒丙丟世丘丛丟丛万(BotAiController 上丗丞丂万一丞丑丗) { }
 
-	[IteratorStateMachine(typeof(与丕丌且万丆世且丑))]
-	private IEnumerator 丙三丄丑不丅丌丝丞() { }
+	internal PhotonView 丒东丌丗丙丐丛世丈() { }
 
-	private void 丞丛丟与丟丄丘丌与() { }
+	private void 丞世丁且上丐丘丌万() { }
 
 }

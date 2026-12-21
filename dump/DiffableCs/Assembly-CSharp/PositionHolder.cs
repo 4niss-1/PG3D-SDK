@@ -24,8 +24,8 @@ public class PositionHolder : MonoBehaviour
 	[ContextMenu("Load")]
 	public void LoadState() { }
 
-	public void SetState(int 丒丕三丗七且丑丄且) { }
+	public void SetState(int 且专丆丑与丂丟不与) { }
 
-	private void 丞七下丞七三丒丑丕() { }
+	private void 丟且丝丅上丕上业业() { }
 
 }

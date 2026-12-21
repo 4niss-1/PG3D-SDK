@@ -21,6 +21,6 @@ public class DragTrigerer : MonoBehaviour
 
 	public void Reset() { }
 
-	private void 世丛世下丈丐丞丗丙() { }
+	private void 上上丕不专丁专世丞() { }
 
 }

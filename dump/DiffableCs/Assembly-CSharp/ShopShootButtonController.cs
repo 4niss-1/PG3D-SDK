@@ -3,9 +3,9 @@
 public class ShopShootButtonController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private bool <上万丗丗业业丘丙下>k__BackingField; //Field offset: 0x20
+	private bool <丙与不丐丆三下丌世>k__BackingField; //Field offset: 0x20
 
-	public private bool 丁丟丗丏丑丙七丑不
+	public private bool 丘丟七丘一一丏丝业
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -18,13 +18,13 @@ public class ShopShootButtonController : MonoBehaviour
 	[CompilerGenerated]
 	public bool get_isPressed() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDisable() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
 	[CompilerGenerated]
-	private void 丝不丅丈丗专不丗丆(bool 丞丟丙丅下万丒丙七) { }
+	private void 万且丝业丛丌业丞丁(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

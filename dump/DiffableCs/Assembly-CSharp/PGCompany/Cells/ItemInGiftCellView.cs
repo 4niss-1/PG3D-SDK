@@ -15,9 +15,9 @@ internal sealed class ItemInGiftCellView : MonoBehaviour
 	[SerializeField]
 	private CellInfoView cellInfoView; //Field offset: 0x48
 	[CompilerGenerated]
-	private 丘下上万丐丈世丅丌 <一与上且不丗业丁丐>k__BackingField; //Field offset: 0x50
+	private 丌丈且丏丙上丘丏且 <与丕世丏且丑丄丅且>k__BackingField; //Field offset: 0x50
 
-	internal 丘下上万丐丈世丅丌 丘丞丞丐万丙东丅丙
+	internal 丌丈且丏丙上丘丏且 且丒丆丂丅丄上丘丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -30,11 +30,11 @@ internal sealed class ItemInGiftCellView : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	internal 丘下上万丐丈世丅丌 丑丐丙丙一丟丌丁专() { }
-
-	internal void 世丅专与且万丌丗七(丘下上万丐丈世丅丌 丗丞丏与万业丘专业) { }
+	private void 不丁上丂丁丈不丐丁(丌丈且丏丙上丘丏且 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丙丒丄丙世丑丘丄业(丘下上万丐丈世丅丌 丞丟丙丅下万丒丙七) { }
+	internal 丌丈且丏丙上丘丏且 与下丛丐丁丆业万丏() { }
+
+	internal void 丘丅业丅不丑丟丗丟(丌丈且丏丙上丘丏且 世上丑丅丛七丏七丂) { }
 
 }

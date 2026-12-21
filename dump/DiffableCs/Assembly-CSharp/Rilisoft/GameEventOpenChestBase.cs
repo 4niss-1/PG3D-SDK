@@ -6,21 +6,36 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丙丁丁丗丌丗丁丘丝, Boolean> <>9__40_0; //Field offset: 0x8
-		public static Func<Int32, 与丐丙丟上一丙丌丌, Boolean> <>9__44_0; //Field offset: 0x10
+		public static Func<丑一丞丏丁万丁一丟, Boolean> <>9__40_0; //Field offset: 0x8
+		public static Func<Int32, 丗七丘丈丞业丕世丏, Boolean> <>9__44_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一下丏丏丑不丕丌七(丙丁丁丗丌丗丁丘丝 c) { }
+		internal bool 七丛丅丅丛丅丏丗且(int chestId, 丗七丘丈丞业丕世丏 type) { }
 
-		internal bool 世丄万丝万丛上七丕(int chestId, 与丐丙丟上一丙丌丌 type) { }
+		internal bool 丏丑三三一丑丈丘丁(丑一丞丏丁万丁一丟 c) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七丘丘丝丝丝不上丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丝东且不上丌不丏
+	{
+		public GameEventOpenChestBase <>4__this; //Field offset: 0x10
+		public 业丕丆三丁丏丒且丒 gameEvent; //Field offset: 0x18
+		public 丑一丞丏丁万丁一丟 chest; //Field offset: 0x20
+		public Action endlessScrollEndAction; //Field offset: 0x28
+		public 丘东丏不丟七丌一一 spinPrice; //Field offset: 0x30
+
+		public 七丝东且不上丌不丏() { }
+
+		internal void 丘丘专丄下与专丝丛(丑丗丘专丏丕世丛丝 result) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌丐丕丁丐丛丙丐丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -41,7 +56,7 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 		}
 
 		[DebuggerHidden]
-		public 七丘丘丝丝丝不上丙(int <>1__state) { }
+		public 丌丐丕丁丐丛丙丐丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,49 +75,34 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛世下丆丑万且丝东
-	{
-		public GameEventOpenChestBase <>4__this; //Field offset: 0x10
-		public 丝丒七不丟丄丕下丄 gameEvent; //Field offset: 0x18
-		public 丙丁丁丗丌丗丁丘丝 chest; //Field offset: 0x20
-		public Action endlessScrollEndAction; //Field offset: 0x28
-		public 丘丒七万丁丅下且丆 spinPrice; //Field offset: 0x30
-
-		public 丛世下丆丑万且丝东() { }
-
-		internal void 业丈丘丕七丆丅丂丛(且丐丟丕丕万世丄丂 result) { }
-
-	}
-
-	[CompilerGenerated]
-	private static Action 丑且丆世万与东丂七; //Field offset: 0x0
-	internal static BannerWindowType 七丗丁丘丛丏三丙丄; //Field offset: 0x8
-	internal static int 丙一丈丕丛一且不丁; //Field offset: 0xC
+	private static Action 丙丝七丁不丏丞东业; //Field offset: 0x0
+	internal static BannerWindowType 丝东专丑丗世专丐东; //Field offset: 0x8
+	internal static int 三丅丏东丆丏上与不; //Field offset: 0xC
 	[SerializeField]
 	private ThreeChestsGameEventView _spinView; //Field offset: 0x1A8
 	[SerializeField]
 	private GEGuiObjectApplyer _chestApplyer; //Field offset: 0x1B0
 	[SerializeField]
 	private TextGroup _chestName; //Field offset: 0x1B8
-	private GameEventRewardView 下世且丞丁不世丘丞; //Field offset: 0x1C0
+	private GameEventRewardView 丂与且丈丞一丘业丏; //Field offset: 0x1C0
 	[CompilerGenerated]
-	private 丝丒七不丟丄丕下丄 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x1C8
+	private 业丕丆三丁丏丒且丒 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x1C8
 	[CompilerGenerated]
-	private 丙丁丁丗丌丗丁丘丝 <丝不丕下丄世七业丈>k__BackingField; //Field offset: 0x1D0
-	private bool 丛万不丑专丌丆丂上; //Field offset: 0x1D8
-	private bool 丌七丈世与上丝丄不; //Field offset: 0x1D9
-	private bool 丞丞丗丂七丛丄丒丆; //Field offset: 0x1DA
-	private bool 东丂丌不丟丅丆丘万; //Field offset: 0x1DB
-	private bool 丙丕丙丐东丂三世丂; //Field offset: 0x1DC
-	private bool 丙东不丕万丑东丄丆; //Field offset: 0x1DD
-	private bool 丛丝丘丝业丒丌丘丘; //Field offset: 0x1DE
-	private bool 东丞且上业丁业丒丌; //Field offset: 0x1DF
-	private Color 丕丁丈专一业丈与丏; //Field offset: 0x1E0
-	private bool 丗丞丑丈上丐丌三丞; //Field offset: 0x1F0
-	protected Nullable<Single> 一丄且丒丆七东丏不; //Field offset: 0x1F4
-	private Coroutine 丟丌丂丁丞丅丅万世; //Field offset: 0x200
+	private 丑一丞丏丁万丁一丟 <丗丝万丑丟丁丝丂世>k__BackingField; //Field offset: 0x1D0
+	private bool 丒且丆七与丑丈丂丏; //Field offset: 0x1D8
+	private bool 丆下丟丟丑世与下丆; //Field offset: 0x1D9
+	private bool 三三三东一丙丕丗丆; //Field offset: 0x1DA
+	private bool 丑与丟丝业丈与丁万; //Field offset: 0x1DB
+	private bool 丆丏丕丆丂丌下丒丑; //Field offset: 0x1DC
+	private bool 与丆丈丒丂丄上七专; //Field offset: 0x1DD
+	private bool 丟丐丞丑丕东丙丆丁; //Field offset: 0x1DE
+	private bool 下丁下丁七丁七丐上; //Field offset: 0x1DF
+	private Color 丘不丞且与丝一一三; //Field offset: 0x1E0
+	private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1F0
+	protected Nullable<Single> 一丗丏丌丌世下一丕; //Field offset: 0x1F4
+	private Coroutine 丂丏丄丐丒上丂丏一; //Field offset: 0x200
 
-	internal static event Action 丑且丆世万与东丂七
+	internal static event Action 丙丝七丁不丏丞东业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -110,17 +110,12 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 		internal remove { } //Length: 238
 	}
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		internal get { } //Length: 82
 	}
 
-	internal static bool 上丏丝世丁丙三丝专
-	{
-		internal get { } //Length: 559
-	}
-
-	internal 丙丁丁丗丌丗丁丘丝 丏且丏丟丝丟万一丆
+	internal 丑一丞丏丁万丁一丟 丐专丐丟下丞丈世丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -128,12 +123,17 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 		private set { } //Length: 19
 	}
 
-	protected bool 世且丒不东万专下三
+	protected bool 专一万三万上一不丕
 	{
 		 get { } //Length: 12
 	}
 
-	internal 丝丒七不丟丄丕下丄 东三丕东丟万世专丆
+	internal static bool 且丅世东下丅东丙业
+	{
+		internal get { } //Length: 559
+	}
+
+	internal 业丕丆三丁丏丒且丒 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -155,59 +155,59 @@ internal abstract class GameEventOpenChestBase : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+	private void 丁丐下专丄上东丅丕() { }
 
-	internal static void 丂三丁丗丘丛与下丁(int 丟万丙丙丘且丛三下, BannerWindowType 丁丒丏丁下丕丝丂丘) { }
+	[IteratorStateMachine(typeof(丌丐丕丁丐丛丙丐丄))]
+	private IEnumerator 七下丘七三丞世丄东() { }
 
-	internal static void 丂三丁丗丘丛与下丁(BankBannersHolder 下丑丆丘专丙丌与丆, int 丟万丙丙丘且丛三下, BannerWindowType 丁丒丏丁下丕丝丂丘, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞 = null, Action<BannerWindow> 丗丝丁下下东一七下 = null, Action 业丛丙丅丗不丕丞上 = null) { }
+	protected override void 丄丁一丒一丅业丝丒() { }
 
-	private void 七丟丐七丕丘上丈万() { }
+	private void 丆丌且不三一丌丗丅() { }
 
-	internal static Nullable<与丐丙丟上一丙丌丌> 丅丐丁与丅丟丈丟且(int 丟万丙丙丘且丛三下, Func<Int32, 与丐丙丟上一丙丌丌, Boolean> 丑丞上丁与专丆丂丑) { }
+	internal static void 下丘丕万丕丒丁丏三(int 万上业丂丘下业丝专, BannerWindowType 丁丝丟丑丆丆丟七七) { }
 
-	protected override void 丅丑丞万丟丑丒万丌(bool 丟一三丘丛专丛丂不) { }
+	internal static void 下丘丕万丕丒丁丏三(BankBannersHolder 丘与与丌丕一丙丂且, int 万上业丂丘下业丝专, BannerWindowType 丁丝丟丑丆丆丟七七, 丒且丅丗与东丏且丁 东丟上与上丝丛丒丟 = null, Action<BannerWindow> 丐丕丏万下丒专丘与 = null, Action 七与一一业丒丄丕一 = null) { }
 
-	private void 三丄专丘上上且且丕() { }
+	private void 下东万丗丟丑丄丒专() { }
 
-	protected override void 三丘七丛东且丕丈世() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	protected abstract void 上世丟丐丈丘丛丝丝() { }
+	protected override void 丏与丞三丗丄丗东丐() { }
 
-	protected bool 下下丑丈丝丁丐丌三() { }
+	internal static bool 丏丝丂万专七丌丂三() { }
 
-	[CompilerGenerated]
-	private void 与丈专丈万丂丑一丘(丙丁丁丗丌丗丁丘丝 丞丟丙丅下万丒丙七) { }
-
-	internal static bool 丏丂丆丅业丅丐专丆() { }
-
-	private void 丏丂丗业丄丂丄丗上() { }
-
-	private void 丐不丈业丗丗不丌丟() { }
+	protected abstract void 丐下与丑丛丘万丄与() { }
 
 	[CompilerGenerated]
-	internal 丙丁丁丗丌丗丁丘丝 丐业不丙上丒丕丙丕() { }
+	internal static void 丑丄万丑东世丟丄与(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丒七一丑七三专丑丝() { }
+	internal static Nullable<丗七丘丈丞业丕世丏> 丒丌丝丏丞丕丐丟丒(int 万上业丂丘下业丝专, Func<Int32, 丗七丘丈丞业丕世丏, Boolean> 丙业丏七一丘丄专丅) { }
 
-	internal static bool 且丕丕丈一下业下丅() { }
+	private void 且万丐丝丁万下不丙() { }
 
-	[CompilerGenerated]
-	internal static void 丕丁丅不丞万丕不丟(Action 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(七丘丘丝丝丝不上丙))]
-	private IEnumerator 世丕且丏丂专丒不且() { }
+	protected bool 丕丟丐丂专万丏专三() { }
 
 	[CompilerGenerated]
-	internal 丝丒七不丟丄丕下丄 业丝下三丝万丐丈万() { }
+	internal 丑一丞丏丁万丁一丟 世与丒丐丘丛不东丂() { }
+
+	private void 世丞丌丑丂丁丁丄三() { }
 
 	[CompilerGenerated]
-	internal static void 丝丄丗丌丄丌丛七万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丘丂东丏七专丈上东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	protected override void 丝丞丄下丝且丞丙丒() { }
+	private void 丘丑丙丈丅世丂专丞() { }
 
-	private void 丞下丟不丘丙丁丞丙() { }
+	protected override void 业世丐丝三丐与丙世(bool 上丗丕丗丞丛丒且世) { }
 
-	private void 丞丞丟丝三丟丁万丝() { }
+	[CompilerGenerated]
+	internal 业丕丆三丁丏丒且丒 丝丏丏丟丟丂丆丂丂() { }
+
+	[CompilerGenerated]
+	private void 丝丛万一一专丛丐一(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丞丛一业丌且丕业丏() { }
+
+	[CompilerGenerated]
+	private void 丟丈丏不下丟丗业丒(丑一丞丏丁万丁一丟 丒丂丐丘丂三丅丐丕) { }
 
 }

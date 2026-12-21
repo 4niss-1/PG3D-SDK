@@ -3,21 +3,21 @@ namespace PGCompany.LeaderboardNewYear2023;
 public sealed class LeaderboardInitialize : MonoBehaviour
 {
 	[SerializeField]
-	private 丐丗一丑丞丞下丑丏 _leaderboardType; //Field offset: 0x20
+	private 丄下丛丞丈丄丐丙一 _leaderboardType; //Field offset: 0x20
 	[SerializeField]
 	private LeaderboardView _leaderboardView; //Field offset: 0x28
-	private 与七丞丕丝下丄万丝 丗上丗专丑与丘丗丆; //Field offset: 0x30
-	private int 丄世与不上万丆丝丒; //Field offset: 0x38
-	private 丐丗一丑丞丞下丑丏 不万丝丅专丗丑丕丌; //Field offset: 0x3C
+	private 专丂丟丈丙丅且业与 东业三三丟且下丈丗; //Field offset: 0x30
+	private int 丆一丆丒不丕世万丅; //Field offset: 0x38
+	private 丄下丛丞丈丄丐丙一 三丑一丒丘上丄丄丐; //Field offset: 0x3C
 
 	public LeaderboardInitialize() { }
 
 	private void OnEnable() { }
 
-	private void 丘上丒丘丐丆一丗与() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	internal void 丛三丗丑业丆三且三(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }
+	internal void 东东丒专与丈东一丏(丄下丛丞丈丄丐丙一 丑万世丁丒丏丈丒丏) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	private void 丟业业丌与丘丙东丟() { }
 
 }

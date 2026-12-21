@@ -13,13 +13,13 @@ public class BuyCraftDetailsWindow : BuySpecialCurrenciesWindowBase
 
 		public <>c() { }
 
-		internal void 丏且丒丂丒丛业且丘(DetailsIcons x) { }
+		internal bool 一丌丏一万东与丁丌(GameCurrencyData d1, GameCurrencyData d2) { }
 
-		internal bool 丕七丙不丅丐业世丒(GameCurrencyData d1, GameCurrencyData d2) { }
+		internal void 丗丝丙与丌丄丝丕丐(DetailsIcons x) { }
 
 	}
 
-	internal enum 丅下丐丌三业丟丟专 : int
+	internal enum 一丟丐专世世一三不 : int
 	{
 		FortCraftItem = 0,
 		WeaponCraft = 1,
@@ -27,7 +27,19 @@ public class BuyCraftDetailsWindow : BuySpecialCurrenciesWindowBase
 		PetCards = 3,
 	}
 
-	internal enum 不丂丕七丁一丐丘丘 : int
+	[CompilerGenerated]
+	private sealed class 上且丞丁万专丛丝上
+	{
+		public BuyCraftDetailsWindow <>4__this; //Field offset: 0x10
+		public CraftDetailsView view; //Field offset: 0x18
+
+		public 上且丞丁万专丛丝上() { }
+
+		internal void 丐丅不丆上与丞丈上() { }
+
+	}
+
+	internal enum 丟丁丅丈且丐万丗丅 : int
 	{
 		None = 0,
 		FortItem = 1,
@@ -37,21 +49,9 @@ public class BuyCraftDetailsWindow : BuySpecialCurrenciesWindowBase
 		PetCards = 5,
 	}
 
-	[CompilerGenerated]
-	private sealed class 专丌七与下丛丘丘丌
-	{
-		public BuyCraftDetailsWindow <>4__this; //Field offset: 0x10
-		public CraftDetailsView view; //Field offset: 0x18
-
-		public 专丌七与下丛丘丘丌() { }
-
-		internal void 不丒上丆丆上丂世丙() { }
-
-	}
-
-	private static 不丂丕七丁一丐丘丘 下丐不丙丈万丐丘且; //Field offset: 0x0
-	private static 丅下丐丌三业丟丟专 三丌东不丞丝丌专丄; //Field offset: 0x4
-	private static BuyCraftDetailsWindow 丂一丅丅丞丅丈丛与; //Field offset: 0x8
+	private static 丟丁丅丈且丐万丗丅 万丑丙丗万丌丂丁三; //Field offset: 0x0
+	private static 一丟丐专世世一三不 丕丅丁丛东东丕上专; //Field offset: 0x4
+	private static BuyCraftDetailsWindow 专丏丒丏三下丌丂一; //Field offset: 0x8
 	[SerializeField]
 	private List<DetailsIcons> _iconVariants; //Field offset: 0x38
 	[SerializeField]
@@ -61,25 +61,25 @@ public class BuyCraftDetailsWindow : BuySpecialCurrenciesWindowBase
 	[SerializeField]
 	private List<UILabel> _windowNameLabels; //Field offset: 0x50
 	[CompilerGenerated]
-	private string <丗丆丙世丄丕丙一丄>k__BackingField; //Field offset: 0x58
-	private List<GameCurrencyData> 下丗三与一丏万业丈; //Field offset: 0x60
+	private string <上丂丟上丟丝丘不上>k__BackingField; //Field offset: 0x58
+	private List<GameCurrencyData> 丐丗丌丕丕业丌丛且; //Field offset: 0x60
 
-	internal static BuyCraftDetailsWindow 一丝丐七丘丞丞丐丄
-	{
-		internal get { } //Length: 79
-	}
-
-	public List<CraftDetailsView> 丑丆业丄丞丗一三丐
+	public List<CraftDetailsView> 丆丞丝一七丕丞上丂
 	{
 		 get { } //Length: 5
 	}
 
-	public private string 丒七丌东不丒不上七
+	public private string 丏丅丟丝丑下专丁丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal static BuyCraftDetailsWindow 丏且且丌丝业与丑上
+	{
+		internal get { } //Length: 79
 	}
 
 	private static BuyCraftDetailsWindow() { }
@@ -95,35 +95,35 @@ public class BuyCraftDetailsWindow : BuySpecialCurrenciesWindowBase
 
 	public bool UpdateView() { }
 
-	internal static bool 丂三丁丗丘丛与下丁(Transform 万下专丙且丙丌不丁, string 丙不业世丁丝丒丟下, List<GameCurrencyData> 丞丄丁丛丂世七丏专, 丅下丐丌三业丟丟专 丒丞三丘且丗丕丂七, 不丂丕七丁一丐丘丘 丞三万丂三世丐丞上) { }
+	private bool 丆上丁丛丐丛万丕丈(GameCurrencyData 业丑丞世丝丟丞丂丕) { }
 
-	private bool 丂三丁丗丘丛与下丁(string 丙不业世丁丝丒丟下, List<GameCurrencyData> 丞丄丁丛丂世七丏专) { }
+	private bool 丆丛与丛丂业丞丟丞(GameCurrencyData 不丒丁丟丒业丘丌丒, GameCurrencyData 万丅丆丛丛丑世世丌) { }
 
-	private void 丅专业且业下上丟丞(GameCurrencyData 丙丌丟丙且丙下丟丆, string 丂不七丄世万丁丆世) { }
+	internal static BuyCraftDetailsWindow 三一丗丞业丅业丗专() { }
 
-	private bool 万东东丑丄丛丗一丟(GameCurrencyData 上丗丝万七丅丏万且) { }
+	private void 三七丝万丙丒丞业丅(丟丁丅丈且丐万丗丅 一万丌丟一丐下丈万) { }
 
-	private bool 丈丒丏丒世不一七丈(GameCurrencyData 丗丆七上丏丁丈丗丌, GameCurrencyData 丘上丂丒丟丛下丘丆) { }
+	private bool 下一且丘东丌丏丌丄(GameCurrencyData 业丑丞世丝丟丞丂丕) { }
 
-	private List<上丕丂业丈丐七丆上> 三丂丕丈东上业三丐(string 丂不七丄世万丁丆世, int 且丙丄丟丕与丆丆上) { }
+	internal static bool 下丘丕万丕丒丁丏三(Transform 丑不丗东丛丂丛下丛, string 七丛丁丏世丒丂下丑, List<GameCurrencyData> 丂一丅丙丕上丂东业, 一丟丐专世世一三不 丟丈业一东世上七丐, 丟丁丅丈且丐万丗丅 一万丌丟一丐下丈万) { }
 
-	private bool 三不丄七东七世一丌(GameCurrencyData 丗丆七上丏丁丈丗丌, GameCurrencyData 丘上丂丒丟丛下丘丆) { }
+	private bool 下丘丕万丕丒丁丏三(string 七丛丁丏世丒丂下丑, List<GameCurrencyData> 丂一丅丙丕上丂东业) { }
 
-	private bool 上丈丂七丌且丁丒万(GameCurrencyData 上丗丝万七丅丏万且) { }
+	private void 下丙万三丛一丄与丛(GameCurrencyData 丁丗三丘丄丅上丌与, string 丅丅丈东三丈且东世) { }
 
-	private void 下三不丂丏业丟丅丒(不丂丕七丁一丐丘丘 丞三万丂三世丐丞上) { }
+	private Func<GameCurrencyData, GameCurrencyData, Boolean> 与丙丟丝业与丅丁业(一丟丐专世世一三不 丟丈业一东世上七丐) { }
 
-	private List<上丕丂业丈丐七丆上> 专丘丈一一七丗且下(string 丂不七丄世万丁丆世, int 不丕业世丗业万丏丁) { }
+	private void 丒丆丁世不丞丅丄丞(CraftDetailsView 三下丈丟一丁丘丕丌) { }
+
+	private List<七丗丛丁丗与三不万> 专与丌且上且丈丗一(string 丅丅丈东三丈且东世, int 丑一丕丕与万丙丂专) { }
+
+	private bool 丛上东丕丁丅丕业与(GameCurrencyData 不丒丁丟丒业丘丌丒, GameCurrencyData 万丅丆丛丛丑世世丌) { }
 
 	[CompilerGenerated]
-	private void 丕丞专万丅且三七丟(string 丞丟丙丅下万丒丙七) { }
+	private void 丝丆丄丞丏下丛三专(string 丒丂丐丘丂三丅丐丕) { }
 
-	private Func<GameCurrencyData, GameCurrencyData, Boolean> 世丌业且丑丗丄丁丑(丅下丐丌三业丟丟专 丒丞三丘且丗丕丂七) { }
+	private bool 丟丒世丒丏丐世丌丂(GameCurrencyData 不丒丁丟丒业丘丌丒, GameCurrencyData 万丅丆丛丛丑世世丌) { }
 
-	private void 东丄丌丝丏万世业东(CraftDetailsView 丘丁丌丟专丝业丙丒) { }
-
-	internal static BuyCraftDetailsWindow 丞丅丏丄不上丐丗一() { }
-
-	private bool 丟世丄丛丙丏丙丗世(GameCurrencyData 丗丆七上丏丁丈丗丌, GameCurrencyData 丘上丂丒丟丛下丘丆) { }
+	private List<七丗丛丁丗与三不万> 丟丞丏丗丕专丟丄丅(string 丅丅丈东三丈且东世, int 丈丞丟丌丐丙丌丗丘) { }
 
 }

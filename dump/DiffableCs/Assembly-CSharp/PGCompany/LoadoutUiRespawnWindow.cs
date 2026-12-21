@@ -8,7 +8,7 @@ public class LoadoutUiRespawnWindow : PGBehaviour
 	private GameObject _cellEmpty; //Field offset: 0x58
 	[SerializeField]
 	private WidgetLayout _widgetLayout; //Field offset: 0x60
-	private List<LoadoutUiCellRespawnWindow> 丄丂丗世丗三且丏万; //Field offset: 0x68
+	private List<LoadoutUiCellRespawnWindow> 丘丆丂丂丙世丏丆不; //Field offset: 0x68
 
 	public LoadoutUiRespawnWindow() { }
 
@@ -20,6 +20,6 @@ public class LoadoutUiRespawnWindow : PGBehaviour
 
 	public void U_Hide() { }
 
-	private void 丟丏世丕丘丗丁丕丒() { }
+	private void 专与不与丘下且丏且() { }
 
 }

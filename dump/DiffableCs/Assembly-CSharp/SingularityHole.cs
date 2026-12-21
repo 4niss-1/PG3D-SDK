@@ -3,7 +3,7 @@
 public class SingularityHole : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Player_move_c <丕丝三丆丙丝丐与丌>k__BackingField; //Field offset: 0x20
+	private Player_move_c <三丙丞丅专丞丘丆七>k__BackingField; //Field offset: 0x20
 	public float outRadius; //Field offset: 0x28
 	public float inRadius; //Field offset: 0x2C
 	public float maxForce; //Field offset: 0x30
@@ -12,17 +12,17 @@ public class SingularityHole : MonoBehaviour
 	public float minDPS; //Field offset: 0x3C
 	public float damageRadius; //Field offset: 0x40
 	public float hitTime; //Field offset: 0x44
-	private float 下且丕丂丂丝上丛丑; //Field offset: 0x48
-	private string 且丅且万且丏丟下上; //Field offset: 0x50
-	private float 丒丁专丝丂丕丛世世; //Field offset: 0x58
-	private bool 万丑丂丆不丏丝丏业; //Field offset: 0x5C
-	private 下业丏丗丅丁丞丁丂 丘丟丗丌丄丁丕丂丒; //Field offset: 0x60
-	private 丆七丂不万万丆与下 丄丌万下丟丞七丛世; //Field offset: 0x64
-	private Transform 丅丈业丐专丝三丆下; //Field offset: 0x68
+	private float 丗丟丕丝一丁上丅世; //Field offset: 0x48
+	private string 业丗丛与丏丞万丙丂; //Field offset: 0x50
+	private float 丒世丌丝丆丈丌丝丒; //Field offset: 0x58
+	private bool 世丝丌七丐丂业丗丝; //Field offset: 0x5C
+	private 世丆业三下丟一丙丈 丑丄丄世丏丘世丁专; //Field offset: 0x60
+	private 丟下丆三丈三丞丆三 丘与丄丕丘丗丁丘丆; //Field offset: 0x64
+	private Transform 专一且丕丞与七丄丂; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丛不且世丆丈万丏丘>k__BackingField; //Field offset: 0x70
+	private bool <且丙丑且丆丐一丟七>k__BackingField; //Field offset: 0x70
 
-	internal Player_move_c 丕丝丛丈丙丗不且丟
+	internal Player_move_c 丘丕丂丑丐专三丝且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -30,7 +30,7 @@ public class SingularityHole : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public private bool 丟世丄丝三七丗世丐
+	public private bool 业丆七丛下丟丈丟丒
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -49,31 +49,31 @@ public class SingularityHole : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetDPS(float 丟不丏丐三丈丏不业) { }
+	public void SetDPS(float 东万丝丗东丏七丅丆) { }
 
 	private void Update() { }
 
-	private void 丂与一丄下丆丅一业() { }
+	internal float 七丌丌丙丌丏丙业丝(float 一丘丄一丆三丛丝丏, PlayerBotController 丙丗业丑丅丞丅七丄) { }
 
-	internal float 三丙且丅丆世东且且(float 丅不七丛丁丒丗丄丅) { }
+	internal void 下丁丞丂万丑丝丘丟(float 丏专万七丛专且丒业, string 丕丘专丝万丟丂丐丟, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅, Player_move_c 丅业世丞上丌丅丛丞, bool 业丐丕丒丕万不丈丈 = false) { }
 
-	private float 上丄丈一丌丗丕丄丑(float 丅不七丛丁丒丗丄丅) { }
-
-	[CompilerGenerated]
-	private void 下丅丑丕丛专专与丈(Player_move_c 丞丟丙丅下万丒丙七) { }
-
-	internal void 不丕专世丏下丐丌丄(Player_move_c 上下业三下丂丝丕不) { }
-
-	internal void 丗丐丐丂上丄丘丕丌(float 丄与丂丂丆丅七与丟, string 一丐丅世丑丑丙丞且, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下, Player_move_c 上下业三下丂丝丕不, bool 万丌丘丕丝丟丅东上 = false) { }
+	private float 丏丝丄丂七上丅一丑(float 一丘丄一丆三丛丝丏) { }
 
 	[CompilerGenerated]
-	private void 丙丑上丂七丞丝丟丄(bool 丞丟丙丅下万丒丙七) { }
+	internal Player_move_c 丐七丑丁丅世丏丂丈() { }
 
-	internal void 业丄丏丕东丛七与丏(Player_move_c 万丙丕下丏三丐七丘) { }
-
-	internal float 东专丕丛下丕东万东(float 丅不七丛丁丒丗丄丅, PlayerBotController 丞丛三丞丙世万三丝) { }
+	private void 丐万丒丆丂丝丒丘丙() { }
 
 	[CompilerGenerated]
-	internal Player_move_c 丝丐与丛丁丕丅且丆() { }
+	private void 丒下上丄丝丙丁上下(Player_move_c 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private void 专丙丞与丟与三下丏(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丗上一万上七不丗丁(Player_move_c 丅业世丞上丌丅丛丞) { }
+
+	internal float 世世丘丐且丞东三丛(float 一丘丄一丆三丛丝丏) { }
+
+	internal void 丘丅丏且丐丑丝丝丅(Player_move_c 业不丈丒丏上丌丏业) { }
 
 }

@@ -10,10 +10,10 @@ inline constexpr std::string_view source = "Assembly-CSharp/GadgetRecipesCategor
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "GadgetRecipesCategoryButton"sv, "public class GadgetRecipesCategoryButton : SelectableButton"sv, ""sv, 3, -1},
     {"GadgetRecipesCategoryButton"sv, "field"sv, "icon"sv, "private UISprite icon; //Field offset: 0x80"sv, "[SerializeField]"sv, 6, 128},
-    {"GadgetRecipesCategoryButton"sv, "field"sv, "万丏丈丆专世丗世丐"sv, "internal CaptionView 万丏丈丆专世丗世丐; //Field offset: 0x88"sv, ""sv, 7, 136},
-    {"GadgetRecipesCategoryButton"sv, "field"sv, "丝丛丏东丘丂丕丒丏"sv, "private GadgetRecipesUI 丝丛丏东丘丂丕丒丏; //Field offset: 0x90"sv, ""sv, 8, 144},
+    {"GadgetRecipesCategoryButton"sv, "field"sv, "丆世不专丟世丏三丛"sv, "internal CaptionView 丆世不专丟世丏三丛; //Field offset: 0x88"sv, ""sv, 7, 136},
+    {"GadgetRecipesCategoryButton"sv, "field"sv, "丆丁丂丌丝丌丝上丒"sv, "private GadgetRecipesUI 丆丁丂丌丝丌丝上丒; //Field offset: 0x90"sv, ""sv, 8, 144},
     {"GadgetRecipesCategoryButton"sv, "method"sv, "GadgetRecipesCategoryButton"sv, "public GadgetRecipesCategoryButton() { }"sv, ""sv, 10, -1},
     {"GadgetRecipesCategoryButton"sv, "method"sv, "OnClick"sv, "public virtual void OnClick() { }"sv, ""sv, 12, -1},
-    {"GadgetRecipesCategoryButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(CaptionView 万丏丈丆专世丗世丐, string 与丒丛丝丗世不不万, GadgetRecipesUI 丝丛丏东丘丂丕丒丏) { }"sv, ""sv, 14, -1},
+    {"GadgetRecipesCategoryButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(CaptionView 丆世不专丟世丏三丛, string 世七丈下丗丄丂丗丄, GadgetRecipesUI 丆丁丂丌丝丌丝上丒) { }"sv, ""sv, 14, -1},
 }};
 }

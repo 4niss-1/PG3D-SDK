@@ -2,19 +2,8 @@
 
 public class InGameGUIPartItem : MonoBehaviour
 {
-	public enum 不丂丕七丁一丐丘丘 : int
-	{
-		Root = 0,
-		Interface = 1,
-		Scope = 2,
-		Notification = 3,
-		InGameNotification = 4,
-		ScoreContainer = 5,
-		TopLeftAnchor = 6,
-	}
-
 	[CompilerGenerated]
-	private sealed class 丑下下丕与丒丘丁丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丝丈丟丏下丏丁丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -33,7 +22,7 @@ public class InGameGUIPartItem : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑下下丕与丒丘丁丄(int <>1__state) { }
+		public 丈丝丈丟丏下丏丁丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,10 +40,21 @@ public class InGameGUIPartItem : MonoBehaviour
 
 	}
 
+	public enum 丟丁丅丈且丐万丗丅 : int
+	{
+		Root = 0,
+		Interface = 1,
+		Scope = 2,
+		Notification = 3,
+		InGameNotification = 4,
+		ScoreContainer = 5,
+		TopLeftAnchor = 6,
+	}
+
 	[SerializeField]
-	internal 不丂丕七丁一丐丘丘 itemType; //Field offset: 0x20
-	private UIPanel 与丛丆丌与丞丂丗丐; //Field offset: 0x28
-	private Coroutine 上丏丞下万丄七丌万; //Field offset: 0x30
+	internal 丟丁丅丈且丐万丗丅 itemType; //Field offset: 0x20
+	private UIPanel 丂丟上下丏不丝丒一; //Field offset: 0x28
+	private Coroutine 丂七丘一世丏丏业丈; //Field offset: 0x30
 
 	public InGameGUIPartItem() { }
 
@@ -62,7 +62,7 @@ public class InGameGUIPartItem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丑下下丕与丒丘丁丄))]
-	private IEnumerator 世丅丘丟丄专丅丁丗() { }
+	[IteratorStateMachine(typeof(丈丝丈丟丏下丏丁丒))]
+	private IEnumerator 丟丑七三丘丞东丁丘() { }
 
 }

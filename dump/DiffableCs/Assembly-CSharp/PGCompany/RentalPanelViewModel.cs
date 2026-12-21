@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class RentalPanelViewModel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丌丄丑丐三与业三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆丆一业东专丗丌不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class RentalPanelViewModel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丌丄丑丐三与业三(int <>1__state) { }
+		public 丆丆一业东专丗丌不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,62 +40,62 @@ internal sealed class RentalPanelViewModel : MonoBehaviour
 
 	}
 
-	private static readonly RentalOptionViewModel[] 不丅业丅丄三万世万; //Field offset: 0x0
-	private static WaitForSecondsRealtime 丝下丌丌丈丌下丈丒; //Field offset: 0x8
-	private static WaitForSecondsRealtime 一丙一不丂丄丌与上; //Field offset: 0x10
+	private static readonly RentalOptionViewModel[] 丈丟东与丏丒世丙与; //Field offset: 0x0
+	private static WaitForSecondsRealtime 丕丛丂丏业丏丑三丗; //Field offset: 0x8
+	private static WaitForSecondsRealtime 丌丕丐丅丏且丌丂一; //Field offset: 0x10
 	[SerializeField]
 	private RentalOptionViewModel[] _options; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _timerLabel; //Field offset: 0x28
-	private int 丁七专丟不丅丂万丛; //Field offset: 0x30
-	private Coroutine 丑丅上与业万专丐丄; //Field offset: 0x38
+	private int 专丄丛丈丙丘不丌丕; //Field offset: 0x30
+	private Coroutine 丄丁丁丆丘丄世丕丁; //Field offset: 0x38
 
-	private static WaitForSecondsRealtime 下丛丌三丝且专丛不
-	{
-		private get { } //Length: 208
-	}
-
-	private static WaitForSecondsRealtime 丛丝丐丗丘下丘不丅
-	{
-		private get { } //Length: 208
-	}
-
-	internal RentalOptionViewModel[] 丞丛专丌东东丟七丁
+	internal RentalOptionViewModel[] 丅丕丂世丂丛下丅丗
 	{
 		internal get { } //Length: 93
+	}
+
+	private static WaitForSecondsRealtime 下七丈丛世丝东丙上
+	{
+		private get { } //Length: 208
+	}
+
+	private static WaitForSecondsRealtime 与下丙上丌东不三丞
+	{
+		private get { } //Length: 208
 	}
 
 	private static RentalPanelViewModel() { }
 
 	public RentalPanelViewModel() { }
 
-	public void OnClick(RentalOptionViewModel 专丏七丟专世丘且世) { }
+	public void OnClick(RentalOptionViewModel 东丗丝业丝丛丌丒一) { }
 
 	private void OnEnable() { }
 
-	internal ItemRecord 丂丝世东且业上丆丏() { }
+	private void 丁万丝丝万丂丏丙丅(int 丑专丕丁丕丛万丙万, bool 丅丝丄与丞丙丂万丒) { }
 
-	internal RentalOptionViewModel[] 七万与一丅丂三世丗() { }
+	private bool 丆丈与不上丁丅世一(out ItemRecord 丁丆丑丝丟丑丄丞丒) { }
 
-	internal bool 七业不丐东上丌丛丈(out ItemRecord 丛丁丐丈不下丑丈丈) { }
+	private bool 上一上万丏东万丒业(string 丁业丞万丌丄丘丕上) { }
 
-	internal void 丅丝丞万丞世丐下丙(IList<ItemRecord> 丟丘一业上丗丟不业) { }
+	internal bool 下下七丈且丗业业丒(out ItemRecord 丁丆丑丝丟丑丄丞丒) { }
 
-	private static WaitForSecondsRealtime 丈七上丘丂世丟丕业() { }
+	private static WaitForSecondsRealtime 丌丝上丘丟业丝丗上() { }
 
-	private bool 丏与丘丈丌丝下丈三() { }
+	private static WaitForSecondsRealtime 丒丏一下丁世丘丕且() { }
 
-	private bool 丑丅丁与且丘丛丙世() { }
+	internal ItemRecord 世万业专丕丝一丕丒() { }
 
-	[IteratorStateMachine(typeof(丙丌丄丑丐三与业三))]
-	private IEnumerator 丑上丄且与丁丐且东() { }
+	internal void 世丛七专丁与丁丁丈(IList<ItemRecord> 丐万丞丛丘丆丕丈丆) { }
 
-	private bool 专丟丛万不世丂业丝(string 丘业丑丕丕丅丙与不) { }
+	private bool 丛丌下丑丆丌万丏丈() { }
 
-	private void 且丞丅上丂一丞上丑(int 东万七丑且万丕世丏, bool 丑丁七丂丗丘专业丟) { }
+	[IteratorStateMachine(typeof(丆丆一业东专丗丌不))]
+	private IEnumerator 东专丛丄下丈丆世且() { }
 
-	private bool 世专丆下万丞丅丘下(out ItemRecord 丛丁丐丈不下丑丈丈) { }
+	private bool 丝万丏丙丑一万丅三() { }
 
-	private static WaitForSecondsRealtime 丞丌丙丛丙丂丌与丄() { }
+	internal RentalOptionViewModel[] 丟丏丒不丛丞与专丌() { }
 
 }

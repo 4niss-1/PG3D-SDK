@@ -3,7 +3,7 @@
 internal sealed class ReviewHUDWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上丄丆丑七三上上丒 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丟丘专丏丗东业上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ReviewHUDWindow : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上丄丆丑七三上上丒(int <>1__state) { }
+		public 丗丟丘专丏丗东业上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,18 +40,18 @@ internal sealed class ReviewHUDWindow : MonoBehaviour
 
 	}
 
-	private static ReviewHUDWindow 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	internal static bool 丗与七丏丝丄丙上丅; //Field offset: 0x8
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
-	private bool 丙不七七丂东丕三七; //Field offset: 0x28
+	private static ReviewHUDWindow 丏世丑丌且丂业丒世; //Field offset: 0x0
+	internal static bool 且丁三不丈专丒专丏; //Field offset: 0x8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
+	private bool 下丞专丘丗不业东业; //Field offset: 0x28
 	[Header("Добавить все звезды в список в их порядке активации при нажатии")]
 	public StarReview[] arrStarByOrder; //Field offset: 0x30
 	public UIButton btnSendMsg; //Field offset: 0x38
 	public int countStarForReview; //Field offset: 0x40
 	[Header("Другое")]
 	public UIInput inputMsg; //Field offset: 0x48
-	private bool 与丗东一丗丟东不丄; //Field offset: 0x50
-	private bool 三丗东不丌丕丐丞业; //Field offset: 0x51
+	private bool 丄下丂丘业专丙丌丏; //Field offset: 0x50
+	private bool 丄丙上上丟丄丗七丂; //Field offset: 0x51
 	public UILabel lbTitle5Stars; //Field offset: 0x58
 	public GameObject objThanks; //Field offset: 0x60
 	public GameObject objWindowEnterMsg; //Field offset: 0x68
@@ -59,20 +59,20 @@ internal sealed class ReviewHUDWindow : MonoBehaviour
 	[Header("Окна")]
 	public GameObject objWindowRating; //Field offset: 0x78
 
-	public string 丁与东丁专丆丈一丈
-	{
-		 get { } //Length: 44
-	}
-
-	public bool 三丌丗丁丁东七丟七
+	public bool 一丁丏丝丂三丄丟丛
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
 	}
 
-	internal static ReviewHUDWindow 丑一三丏不丞上丅万
+	internal static ReviewHUDWindow 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 255
+	}
+
+	public string 丛丙七专丒丂丗业上
+	{
+		 get { } //Length: 44
 	}
 
 	public ReviewHUDWindow() { }
@@ -97,35 +97,35 @@ internal sealed class ReviewHUDWindow : MonoBehaviour
 
 	public void OnSendMsgWithRating() { }
 
-	public void set_NeedShowThanks(bool 丞丟丙丅下万丒丙七) { }
+	public void set_NeedShowThanks(bool 丒丂丐丘丂三丅丐丕) { }
 
 	public void ShowWindowRating() { }
 
-	private void 丂上世万丕丟丐丄丕(bool 丟不丏丐三丈丏不业) { }
+	private void 丂下丂丝丆丘丌丛不() { }
 
-	private void 七丑一丗不丞业下下() { }
+	private void 丅丙专丒与丐丘丒万(bool 专丑一东一业七丁丐 = true) { }
 
-	private void 丈丁丝丝与万丙丑丑() { }
+	[IteratorStateMachine(typeof(丗丟丘专丏丗东业上))]
+	private IEnumerator 万丐丏丟丒万丒不一() { }
 
-	private void 下丈丈丅与丂丌业三() { }
+	private void 万丛丙丘东世东丘丗() { }
 
-	[IteratorStateMachine(typeof(上丄丆丑七三上上丒))]
-	private IEnumerator 丌丁万丂丅丐丙丄与() { }
+	private void 三东丈丆一世丙丙丅() { }
 
-	internal static ReviewHUDWindow 丌丗丆丌不丑丝世下() { }
+	private void 上业丙七丅丅下丑丐() { }
 
-	private void 不丙丗丈世且三丞丟() { }
+	internal static ReviewHUDWindow 专丅丈丅丗七一丕丛() { }
 
-	private void 丏上不三不丞丄丝丒() { }
+	private void 专丕丒丝丏丞丂丞专(bool 东万丝丗东丏七丅丆) { }
 
-	private void 丐专丏一丆三丐丟丑() { }
+	private void 业七不丂不丟世丂丈() { }
 
-	internal void 丑东丅丈丒不丅丙丆(StarReview 丟丂且丏上丟专世且) { }
+	private void 业万丛七七上丐丞丅() { }
 
-	private void 专丗专丄专丄丗三丛(bool 丂七与丏不丆丌丈丕 = true) { }
+	private void 丛丟丝丂丅丅丕丝丌() { }
 
-	private void 专丛丝丅丄一业下丒() { }
+	internal void 丝丆世丁不不且丌业(StarReview 三一丆丄丈丄与丝丘) { }
 
-	private void 东丅丙七丝与丛丆丝() { }
+	private void 丝与七七丒丐东一丛() { }
 
 }

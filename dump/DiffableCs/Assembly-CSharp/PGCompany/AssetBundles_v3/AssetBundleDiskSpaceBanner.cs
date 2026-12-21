@@ -23,6 +23,6 @@ public class AssetBundleDiskSpaceBanner : BannerWindow
 
 	public void U_TryAgain() { }
 
-	private static void 丛且丌丟一丏丂丌丁() { }
+	private static void 丈丛丕七业丞不丛丄() { }
 
 }

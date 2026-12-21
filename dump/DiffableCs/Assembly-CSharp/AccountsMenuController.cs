@@ -12,12 +12,12 @@ public class AccountsMenuController : MonoBehaviour
 	private GameObject _huaweiAccountItem; //Field offset: 0x38
 	[SerializeField]
 	private GameObject _steamAccountItem; //Field offset: 0x40
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x48
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x48
 
 	public AccountsMenuController() { }
 
 	private void OnEnable() { }
 
-	private void 丗丁丟上丞丞丞丁丕() { }
+	private void 三丄万且与七七丞专() { }
 
 }

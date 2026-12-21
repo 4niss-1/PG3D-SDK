@@ -2,7 +2,7 @@
 
 public class BaseWindowController : MonoBehaviour
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 
 	public BaseWindowController() { }
 
@@ -12,6 +12,6 @@ public class BaseWindowController : MonoBehaviour
 
 	protected override void OnDestroy() { }
 
-	private void 丄丂与丅一丁万丈丞() { }
+	private void 东下不与丌丛世丗下() { }
 
 }

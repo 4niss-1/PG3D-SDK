@@ -2,13 +2,13 @@
 
 internal sealed class LifetimeEventsRaiser : MonoBehaviour
 {
-	private static LifetimeEventsRaiser 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private static LifetimeEventsRaiser 丞世世丟丐下丛丒丌; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<Boolean> 一东丈丈丈丟七且丐; //Field offset: 0x20
+	private Action<Boolean> 丆三丙东上丘丗万丗; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丘与丛世丄丂世世一; //Field offset: 0x28
+	private Action 万一丕丂丏丒万丛且; //Field offset: 0x28
 
-	internal event Action<Boolean> 一东丈丈丈丟七且丐
+	internal event Action<Boolean> 丆三丙东上丘丗万丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -16,7 +16,7 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal event Action 丘与丛世丄丂世世一
+	internal event Action 万一丕丂丏丒万丛且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -24,7 +24,7 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal static LifetimeEventsRaiser 丑一三丏不丞上丅万
+	internal static LifetimeEventsRaiser 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 500
 	}
@@ -33,22 +33,26 @@ internal sealed class LifetimeEventsRaiser : MonoBehaviour
 
 	public LifetimeEventsRaiser() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void Awake() { }
 
 	private void OnApplicationQuit() { }
 
-	[CompilerGenerated]
-	internal void 丅一丁丒丄东丝丛丆(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static LifetimeEventsRaiser 丌丗丆丌不丑丝世下() { }
+	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	internal void 且丑丗且万丞丄下万(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal void 一与丕不丝专万东丘(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 且丒七丝丕丙丏与丏(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal void 下丘七丞丌丝丌丗丁(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丛丟丈一丈丞不丄丆(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丒上丈业不丘丙专三(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+
+	internal static LifetimeEventsRaiser 专丅丈丅丗七一丕丛() { }
+
+	private void 丗下丑且丛丘专专一(bool 七丟丄一三丆与丏不) { }
+
+	[CompilerGenerated]
+	internal void 且丄丅丄丂一下丏丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 14, -1},
     {"PGCompany.BoosterEventBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 16, -1},
     {"PGCompany.BoosterEventBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "丅上丗丏万下丐丐丐"sv, "private void 丅上丗丏万下丐丐丐() { }"sv, ""sv, 20, -1},
-    {"PGCompany.BoosterEventBanner"sv, "method"sv, "万业上丆三丕丂一丝"sv, "private void 万业上丆三丕丂一丝() { }"sv, ""sv, 22, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "七丕不七丝丘丒万丝"sv, "private void 七丕不七丝丘丒万丝() { }"sv, ""sv, 20, -1},
+    {"PGCompany.BoosterEventBanner"sv, "method"sv, "丌丈丈丕丟丛业专丞"sv, "private void 丌丈丈丕丟丛业专丞() { }"sv, ""sv, 22, -1},
 }};
 }

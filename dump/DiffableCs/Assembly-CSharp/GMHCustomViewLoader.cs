@@ -4,17 +4,17 @@ internal sealed class GMHCustomViewLoader : PGBehaviour
 {
 	[SerializeField]
 	private MiniPoolGroup pool; //Field offset: 0x50
-	private 丐下丐丒专丘丄丁丒 世丆一丒丈丌丑丐上; //Field offset: 0x58
-	private GMHCustomViewBase 丈万上不丘三上丟丙; //Field offset: 0x80
+	private 丐且丛丏万丄丘下万 一丌丟丂万丑七丐万; //Field offset: 0x58
+	private GMHCustomViewBase 丝三东七丗三丌丂世; //Field offset: 0x80
 
-	internal string 丆丑不丞丐且丒上丙
-	{
-		internal get { } //Length: 148
-	}
-
-	internal 丐下丐丒专丘丄丁丒 丐下丐丒专丘丄丁丒
+	internal 丐且丛丏万丄丘下万 丐且丛丏万丄丘下万
 	{
 		internal get { } //Length: 29
+	}
+
+	internal string 且万世丄丗丕三上丙
+	{
+		internal get { } //Length: 148
 	}
 
 	public GMHCustomViewLoader() { }
@@ -23,14 +23,14 @@ internal sealed class GMHCustomViewLoader : PGBehaviour
 
 	private void OnDestroy() { }
 
-	internal void 丅三丏丂且丘丒丁丘() { }
+	internal void 七丂万三丈且万七丕(丐且丛丏万丄丘下万 丈丐一丞业丙丕与丞) { }
 
-	internal 丐下丐丒专丘丄丁丒 下丄世东不丙业丛三() { }
+	internal string 丆一下丌丘不不专万() { }
 
-	internal string 世丞上丅三世丏丐丏() { }
+	private void 丘丗且丘丄下世业丄(GMHCustomViewBase 丈丕丟丈丂东丟丅丗) { }
 
-	internal void 丛七世且且丞三东丟(丐下丐丒专丘丄丁丒 万一丒三东业丕丑丒) { }
+	internal void 业与丙万丝上东世丌() { }
 
-	private void 丛与丏万丕七丘丘丄(GMHCustomViewBase 丈丁丈丐不东业七丟) { }
+	internal 丐且丛丏万丄丘下万 丟上三上丂一丂丁丈() { }
 
 }

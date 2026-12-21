@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CheckAvalibleCategory"sv, "public class CheckAvalibleCategory : MonoBehaviour"sv, ""sv, 3, -1},
     {"CheckAvalibleCategory"sv, "field"sv, "backgroundBlock"sv, "public GameObject backgroundBlock; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"CheckAvalibleCategory"sv, "field"sv, "currentCategory"sv, "public int currentCategory; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"CheckAvalibleCategory"sv, "field"sv, "丕丏丄丅丈丝丁且上"sv, "private UISprite 丕丏丄丅丈丝丁且上; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"CheckAvalibleCategory"sv, "property"sv, "业丐七一丂丆业丄丈"sv, "private UISprite 业丐七一丂丆业丄丈"sv, ""sv, 9, -1},
-    {"CheckAvalibleCategory.业丐七一丂丆业丄丈"sv, "accessor"sv, "get"sv, "private get { } //Length: 152"sv, ""sv, 11, -1},
+    {"CheckAvalibleCategory"sv, "field"sv, "丁丒上下业丐丑业丌"sv, "private UISprite 丁丒上下业丐丑业丌; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"CheckAvalibleCategory"sv, "property"sv, "丈丆丐丝专丁专丄丌"sv, "private UISprite 丈丆丐丝专丁专丄丌"sv, ""sv, 9, -1},
+    {"CheckAvalibleCategory.丈丆丐丝专丁专丄丌"sv, "accessor"sv, "get"sv, "private get { } //Length: 152"sv, ""sv, 11, -1},
     {"CheckAvalibleCategory"sv, "method"sv, "CheckAvalibleCategory"sv, "public CheckAvalibleCategory() { }"sv, ""sv, 14, -1},
     {"CheckAvalibleCategory"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 16, -1},
-    {"CheckAvalibleCategory"sv, "method"sv, "丏丟丙丒丝丄七丈专"sv, "private UISprite 丏丟丙丒丝丄七丈专() { }"sv, ""sv, 18, -1},
+    {"CheckAvalibleCategory"sv, "method"sv, "业三丟丙丒业丌丛不"sv, "private UISprite 业三丟丙丒业丌丛不() { }"sv, ""sv, 18, -1},
 }};
 }

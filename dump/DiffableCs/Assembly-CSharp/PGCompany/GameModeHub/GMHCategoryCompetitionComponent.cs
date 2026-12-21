@@ -29,8 +29,8 @@ internal sealed class GMHCategoryCompetitionComponent : ViewComponentGMHEntityBa
 
 	private void OnEnable() { }
 
-	public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
+	public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

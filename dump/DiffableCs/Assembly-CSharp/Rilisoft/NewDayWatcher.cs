@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class NewDayWatcher : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝丕丆三丅上七丛丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丛丒丂专上丞丘三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class NewDayWatcher : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丕丆三丅上七丛丌(int <>1__state) { }
+		public 东丛丒丂专上丞丘三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,12 +42,12 @@ internal sealed class NewDayWatcher : MonoBehaviour
 
 	}
 
-	private CancellationTokenSource 丌业七丂丐丆不丂丏; //Field offset: 0x20
-	private Nullable<DateTime> 丈专且一专不三丛丟; //Field offset: 0x28
+	private CancellationTokenSource 一且七万丄丏万丅丗; //Field offset: 0x20
+	private Nullable<DateTime> 丘万丑丈一与丗丒丘; //Field offset: 0x28
 	[CompilerGenerated]
-	private EventHandler 丏专七丈三三不丛东; //Field offset: 0x38
+	private EventHandler 七上世丌丕丈万专七; //Field offset: 0x38
 
-	internal event EventHandler 丏专七丈三三不丛东
+	internal event EventHandler 七上世丌丕丈万专七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -63,13 +63,13 @@ internal sealed class NewDayWatcher : MonoBehaviour
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	internal void 万丙丆七丆专丏三丟(EventHandler 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(东丛丒丂专上丞丘三))]
+	private IEnumerator 丂一丘丈丝东七丘丌(CancellationToken 与七业丆丈三专业一) { }
 
 	[CompilerGenerated]
-	internal void 三丘丌丗丐丐丗丄不(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 不丟不丑丕业丒丁丌(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丝丕丆三丅上七丛丌))]
-	private IEnumerator 丝丐东丙且与丈丄丄(CancellationToken 丝世丄三丅下七丙上) { }
+	[CompilerGenerated]
+	internal void 丘丏丆丗丛丐丙丅东(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 }

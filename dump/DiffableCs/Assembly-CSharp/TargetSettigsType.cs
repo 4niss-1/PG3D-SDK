@@ -2,7 +2,7 @@
 
 public struct TargetSettigsType
 {
-	public 丝丐不丈下丂且专丑 mobtargetType; //Field offset: 0x0
-	public List<万丙丑丞不丞与丗丝> targets; //Field offset: 0x8
+	public 丄丂下丈丒丟丟丒且 mobtargetType; //Field offset: 0x0
+	public List<专丌一丅业上丘七七> targets; //Field offset: 0x8
 
 }

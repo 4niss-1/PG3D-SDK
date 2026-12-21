@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
+public class LeaderboardsGui : MonoBehaviour, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,25 +12,11 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 
 		public <>c() { }
 
-		internal bool 丝与丐东一丞业下不() { }
+		internal bool 下丑不丌丏丒丛丏七() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丈丑丕丐丐专下一丞
-	{
-		public Color color; //Field offset: 0x10
-		public Color darkenColor; //Field offset: 0x20
-
-		public 丈丑丕丐丐专下一丞() { }
-
-		internal void 丘丗丌丈一丘丌专丁(UILabel x) { }
-
-		internal void 丘丙上丈丒东丕丌丘(UILabel x) { }
-
-	}
-
-	internal enum 不东丑东专丗三丂丕 : int
+	internal enum 丒三丘不丑专丗丞业 : int
 	{
 		TopPlayers = 0,
 		TopClans = 1,
@@ -38,15 +24,29 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 		Tournament = 3,
 	}
 
-	private const string 丁丂且下丏丟万丟万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static LeaderboardsGui <丈专丌丁丏丒与丘丝>k__BackingField; //Field offset: 0x0
-	private static readonly int 丙丏丁丞不丆丁与七; //Field offset: 0x8
+	private sealed class 丙丕丐万世丆丞丟一
+	{
+		public Color color; //Field offset: 0x10
+		public Color darkenColor; //Field offset: 0x20
+
+		public 丙丕丐万世丆丞丟一() { }
+
+		internal void 丁七丈世丁丙丞丌与(UILabel x) { }
+
+		internal void 丑东丁业丛与丟丆万(UILabel x) { }
+
+	}
+
+	private const string 下丂丒丄世丂七丆东; //Field offset: 0x0
 	[CompilerGenerated]
-	private static 不东丑东专丗三丂丕 <不不丟丑丄东丙上专>k__BackingField; //Field offset: 0xC
-	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x20
-	[Header("Common")]
+	private static LeaderboardsGui <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0
+	private static readonly int 万一世丗丝丘丌丆丙; //Field offset: 0x8
+	[CompilerGenerated]
+	private static 丒三丘不丑专丗丞业 <丆丂且七一丕丈丆丗>k__BackingField; //Field offset: 0xC
+	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x20
 	[Header("--ACTUAL--")]
+	[Header("Common")]
 	[SerializeField]
 	private RadioToggle tournamentToggleButton; //Field offset: 0x28
 	[SerializeField]
@@ -88,8 +88,8 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 	private TimerUI _competitionTimerInContainerPlayOneMatch; //Field offset: 0xB8
 	[SerializeField]
 	private UILabel _registrationEndsMessageInContainerPlayOneMatch; //Field offset: 0xC0
-	private bool 业七东下不丑丐丅丑; //Field offset: 0xC8
-	private Action 不业丐丑七丐且丛三; //Field offset: 0xD0
+	private bool 丄丌丅丒东丐丆世世; //Field offset: 0xC8
+	private Action 东丏业丑下不丈丌七; //Field offset: 0xD0
 	[Header("TopPlayers")]
 	[SerializeField]
 	private GameObject topPlayersTabContainer; //Field offset: 0xD8
@@ -100,10 +100,10 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 	private GameObject storeTabContainer; //Field offset: 0xE8
 	[SerializeField]
 	private StoreInfoInCompetition storeInfoInCompetition; //Field offset: 0xF0
-	private List<丛不一丁丆丟丛万丛> 丗且下下与下不丂不; //Field offset: 0xF8
-	private List<不专丛丑上不丞上东> 丘丕世专丈一上三丑; //Field offset: 0x100
+	private List<三丅丁不丞不丏丒下> 丟丆丙丈丅丆世丟丂; //Field offset: 0xF8
+	private List<丟丅下世丗丏丛丅与> 三与丄丂七丑丁丗丂; //Field offset: 0x100
 
-	internal static 不东丑东专丗三丂丕 一丝且丂丙丒丝丁丗
+	internal static 丒三丘不丑专丗丞业 丆丏丞丐丕三丆业丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -111,17 +111,17 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 		private set { } //Length: 83
 	}
 
-	internal static LeaderboardsGui 上业三三专丝世业世
+	internal static bool 丈丐世世丁且丝丟丙
+	{
+		internal get { } //Length: 301
+	}
+
+	internal static LeaderboardsGui 三丄丌丛丏丅与丗丏
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
 		[CompilerGenerated]
 		private set { } //Length: 105
-	}
-
-	internal static bool 专丅丛丝丝丙与丈丂
-	{
-		internal get { } //Length: 301
 	}
 
 	private static LeaderboardsGui() { }
@@ -160,69 +160,69 @@ public class LeaderboardsGui : MonoBehaviour, 丞且世东丟世万丒东
 
 	private void Update() { }
 
-	private void 丁丞丒下丆东上丘丈(不东丑东专丗三丂丕 万万丁丝丄丕不且一, bool 万世七东丕上与丟丁 = false) { }
-
-	private void 丅丁丁业丅丘丝丘丄(Action 七丏与七丆丐丞丞下) { }
+	[CompilerGenerated]
+	internal static LeaderboardsGui 一世丝东丒与丗且丘() { }
 
 	[CompilerGenerated]
-	private static void 丅丂七与下世丐东万(LeaderboardsGui 丞丟丙丅下万丒丙七) { }
+	private static void 丁七丙三丗丈七丞上(丒三丘不丑专丗丞业 丒丂丐丘丂三丅丐丕) { }
 
-	private void 万丝丄丗丌丟丌丌七() { }
-
-	internal static void 丈不丆不丑东不丕丁() { }
+	private void 丂丗业七丏丆丆丑业() { }
 
 	[CompilerGenerated]
-	internal static string 上世丌世丐且丈丙丅(int 万东丌世三丂丁业丁) { }
+	private void 七丅丈世丂一丏东丄() { }
 
-	private bool 上丟不世丗不丘丑丄() { }
+	private void 丄丑丁丏世丘不丁丗(Action 丌且丁丘丈丗丅丒丅) { }
 
-	private void 下且丘业丐下丈业东() { }
+	private void 丄丗丄世丕丗丌与且() { }
 
-	private void 下东丐丄万丈丕丆丕() { }
+	private void 丅世丐业且专丏丄与() { }
 
-	private void 丌丁东丘丏丈丗专丆(不东丑东专丗三丂丕 万万丁丝丄丕不且一) { }
+	private bool 丆丂一且丄丕不丅丁() { }
 
-	[CompilerGenerated]
-	internal static LeaderboardsGui 丌七丟丏万丟丁丟业() { }
+	private void 万丞丟业丏专且不丂() { }
 
-	private void 丌丞丅丑丆世丑万一() { }
+	internal static void 丈与且丅丏丘丆丟丙() { }
 
-	private void 不丂且丏万丁世万丄() { }
+	private bool 三下丗且丛东丐丒业() { }
 
-	internal static bool 与丂专东万丏万不丅() { }
+	private void 三丌丗丘三不丈世世() { }
 
-	private void 与业丄业丞东上东丌() { }
-
-	private void 丑七丁三丐一丙丈且(bool 万世七东丕上与丟丁 = false) { }
-
-	private void 丑丅丈丄世丌丈不丞() { }
-
-	private bool 丒万下上丕丒三丙专() { }
-
-	private void 丒丏万丞丛万丅专丈() { }
-
-	private void 丗七丅丝丗专丄三一() { }
+	private void 上三且丁业丄三上丞() { }
 
 	[CompilerGenerated]
-	private void 且不三丌东丅丐丅丙() { }
+	private static void 丌丄一下不东丛丈丆(LeaderboardsGui 丒丂丐丘丂三丅丐丕) { }
+
+	internal static bool 丌丌下丑丂丝三丕三() { }
+
+	private void 丌业丈世不下东丏东() { }
+
+	private void 与丞丗且丂三与丙丌() { }
+
+	private void 丏丙丄上东丝世上丘(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌, bool 丐业丝丂丛丟丆丄丛 = false) { }
+
+	private void 专万丅丌业不一万丗() { }
+
+	private void 专丈丝东丅世业不丞(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌) { }
+
+	private void 专且丒丑不丂丄丙丝() { }
 
 	[CompilerGenerated]
-	private static void 丕世不丞丞丝丘丝丁(不东丑东专丗三丂丕 丞丟丙丅下万丒丙七) { }
+	internal static string 且专丒上七丞丅丑七(int 丑上丐丟丑业丂上不) { }
+
+	private void 丕丈丙专丙丛丕丒上() { }
+
+	private void 业上且下丑丅丛专七() { }
+
+	private void 业专下丄丝业与不不(bool 丐业丝丂丛丟丆丄丛 = false) { }
 
 	[CompilerGenerated]
-	private void 丙上东业下下专丞丌() { }
+	internal static 丒三丘不丑专丗丞业 业丛上丗丛丞丄东丗() { }
 
-	private void 丙业且丝丗丙丂丂丈() { }
+	internal static void 丛丄丏不丘丘业丛丁(丒三丘不丑专丗丞业 丅丁丐丘丕上丌丞丌, Action 丗丄丟丟丒丄丏丙三) { }
 
-	private void 业三丄丄丆三三专丙() { }
-
-	private void 业丌丑丗且丞万不丏() { }
-
-	internal static void 业丏丅七丟一丅世丝(不东丑东专丗三丂丕 万万丁丝丄丕不且一, Action 丝丁丘丙世丐东丅下) { }
+	private void 东丄与丗下万世不东() { }
 
 	[CompilerGenerated]
-	internal static 不东丑东专丗三丂丕 丛丅万丟且世七丁丂() { }
-
-	private void 丞丌丅上丑丆与丁丘() { }
+	private void 丞下丕与丘丅丘且丙() { }
 
 }

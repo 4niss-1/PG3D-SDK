@@ -8,6 +8,6 @@ internal sealed class GlobalShaderPropertyPlayableAsset : PlayableAsset
 
 	public GlobalShaderPropertyPlayableAsset() { }
 
-	public virtual Playable CreatePlayable(PlayableGraph 丕丅丗丌三丄东万下, GameObject 万丙丕下丏三丐七丘) { }
+	public virtual Playable CreatePlayable(PlayableGraph 丂专丌丙丈下丌丟丟, GameObject 业不丈丒丏上丌丏业) { }
 
 }

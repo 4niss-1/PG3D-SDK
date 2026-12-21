@@ -3,29 +3,29 @@
 public class TasksWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七东东上下下不丏万
+	private sealed class 东丕丕丗丗丑三专与
 	{
-		public String[] variants; //Field offset: 0x10
-		public int defaultIndex; //Field offset: 0x18
+		public 丘丂丗丙业业七丂丛 task; //Field offset: 0x10
 
-		public 七东东上下下不丏万() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal bool 七丅丟丄丆丕丅丒七(丁下丝丕丞丈不丘与 i) { }
+		internal bool 丂一丗丞三丌下东上(丈丌丗丟万丄丐丛丗 i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 丞下丌世业丂丄丙丑
 	{
-		public 丘业丗丆三专丙与丂 task; //Field offset: 0x10
+		public String[] variants; //Field offset: 0x10
+		public int defaultIndex; //Field offset: 0x18
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 丞下丌世业丂丄丙丑() { }
 
-		internal bool 专丙东下东丂丏丑三(丁下丝丕丞丈不丘与 i) { }
+		internal bool 丘丘丏丁丙丆丘丅专(丈丌丗丟万丄丐丛丗 i) { }
 
 	}
 
-	internal static Dictionary<String, String[]> 专七丞丟丌东丏万丏; //Field offset: 0x0
+	internal static Dictionary<String, String[]> 七丘丟丙丗专丆与丟; //Field offset: 0x0
 	public UISprite indicator; //Field offset: 0x20
 	public UILabel indicatorPercents; //Field offset: 0x28
 	public GameObject taskWindow; //Field offset: 0x30
@@ -36,10 +36,10 @@ public class TasksWindow : MonoBehaviour
 	public UIBasicSprite taskItemIcon; //Field offset: 0x58
 	public ButtonHandler taskItemButton; //Field offset: 0x60
 	public UILabel taskItemDescription; //Field offset: 0x68
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x70
-	private bool 万丌业三七丙不丈丏; //Field offset: 0x78
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x70
+	private bool 丐万丝丛丒丑一丞东; //Field offset: 0x78
 
-	private UIBasicSprite 丌不一万丐不丘不丐
+	private UIBasicSprite 丟一一专世丐一万东
 	{
 		private get { } //Length: 107
 	}
@@ -64,12 +64,12 @@ public class TasksWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 万三一丗丘丌丌丑丅(丘业丗丆三专丙与丂 丞业一下丕丟丒丒丝) { }
+	private void 丅专七丁丘丟丑丗三(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 上丆上东丕丑丂业丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private UIBasicSprite 万丑丘丄丈丈丛且丐() { }
 
-	private UIBasicSprite 丌丈丗丑且专七一丈() { }
+	private void 三下丗且丛东丐丒业() { }
 
-	private void 丒万下上丕丒三丙专() { }
+	internal static bool 三丗七丄丛丘与丑下(丘丂丗丙业业七丂丛 业丞丁丅专东丌三专) { }
 
 }

@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"PGCompany.TreasureHuntingEventGiftView"sv, "field"sv, "_refreshTimer"sv, "private TimerUI _refreshTimer; //Field offset: 0x78"sv, "[SerializeField]"sv, 8, 120},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "field"sv, "_stateAvailable"sv, "private GameObject _stateAvailable; //Field offset: 0x80"sv, "[SerializeField]"sv, 10, 128},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "field"sv, "_stateUnvailable"sv, "private GameObject _stateUnvailable; //Field offset: 0x88"sv, "[SerializeField]"sv, 12, 136},
-    {"PGCompany.TreasureHuntingEventGiftView"sv, "property"sv, "专丆丛丛丅丅丘上下"sv, "private 下丑丂丛丄丙丟不一 专丆丛丛丅丅丘上下"sv, ""sv, 14, -1},
-    {"PGCompany.TreasureHuntingEventGiftView.专丆丛丛丅丅丘上下"sv, "accessor"sv, "get"sv, "private get { } //Length: 7"sv, ""sv, 16, -1},
+    {"PGCompany.TreasureHuntingEventGiftView"sv, "property"sv, "丂东丙一丈丈丌丄丞"sv, "private 丏丛世下丈丛丆丗专 丂东丙一丈丈丌丄丞"sv, ""sv, 14, -1},
+    {"PGCompany.TreasureHuntingEventGiftView.丂东丙一丈丈丌丄丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 7"sv, ""sv, 16, -1},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "TreasureHuntingEventGiftView"sv, "public TreasureHuntingEventGiftView() { }"sv, ""sv, 19, -1},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 21, -1},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 23, -1},
     {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "U_OpenGiftWindow"sv, "public void U_OpenGiftWindow() { }"sv, ""sv, 25, -1},
-    {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "丂东丕且丅丞且丆丄"sv, "private 下丑丂丛丄丙丟不一 丂东丕且丅丞且丆丄() { }"sv, ""sv, 27, -1},
-    {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 29, -1},
+    {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "丁三一三丝丗丟丂万"sv, "private 丏丛世下丈丛丆丗专 丁三一三丝丗丟丂万() { }"sv, ""sv, 27, -1},
+    {"PGCompany.TreasureHuntingEventGiftView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 29, -1},
 }};
 }

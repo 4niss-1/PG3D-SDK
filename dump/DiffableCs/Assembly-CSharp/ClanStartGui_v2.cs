@@ -15,58 +15,18 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 
 		public <>c() { }
 
-		internal void 与丛世丗丐下东万世(GameObject i) { }
+		internal void 万丐上丄丞一丒下丗(GameObject i) { }
 
-		internal void 丙丆专专万与丘且丑() { }
+		internal void 三丄专七丌丟一丆丂(GameObject i) { }
 
-		internal void 丞丏丗丅丂万丈丕丗(GameObject i) { }
+		internal void 下丟丞上丏丏丄一丐() { }
 
-		internal void 丟世丌且丟丅丁丅丏(GameObject i) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下一丅丙下丙丄上上 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public CancellationToken token; //Field offset: 0x20
-		public ClanStartGui_v2 <>4__this; //Field offset: 0x28
-		private Task<丙业七万丙与与丏一> <findClanServerTask>5__2; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 下一丅丙下丙丄上上(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal void 丛丅三丒丞一丙丐丐(GameObject i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丅丛丘丁丙丈丐丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三一与业专三与世丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -85,7 +45,7 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 		}
 
 		[DebuggerHidden]
-		public 业丅丛丘丁丙丈丐丙(int <>1__state) { }
+		public 三一与业专三与世丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -104,23 +64,63 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 	}
 
 	[CompilerGenerated]
-	private static ClanStartGui_v2 <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
-	internal static bool 世丌专东丟丙丘丟丈; //Field offset: 0x8
-	private bool 丒丟东丛丅东丒与七; //Field offset: 0x50
-	private List<丞丛丁专丙丕七丟一> 东丟丐丂丐丞丗上丛; //Field offset: 0x58
-	private List<丞丛丁专丙丕七丟一> 下不丛丌丕丕与东丐; //Field offset: 0x60
-	private ClanSearchWrapGridItem 丟丒丝下与丝不一丗; //Field offset: 0x68
-	private string 丁与七不丙与丏一上; //Field offset: 0x70
-	private List<不专丛丑上不丞上东> 与丄丒丏丂下丑丂丑; //Field offset: 0x78
-	private List<String> 上丁一且上丞专丗丄; //Field offset: 0x80
-	private bool 丘丁专丝七专丅三丏; //Field offset: 0x88
-	private bool 上丂丕丘东与丄不且; //Field offset: 0x89
-	private Action 不业丐丑七丐且丛三; //Field offset: 0x90
-	private bool 丝丝丞且丟万丘东丄; //Field offset: 0x98
-	private Coroutine 丞丒丞万一丄丛丙丞; //Field offset: 0xA0
-	private long 且丘三丗丈东丘丛丅; //Field offset: 0xA8
-	private Coroutine 丟丘与丞七丗世万世; //Field offset: 0xB0
-	private CancellationTokenSource 不七不丝丈下丂下与; //Field offset: 0xB8
+	private sealed class 且丈丄丒丒丗丙丟丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CancellationToken token; //Field offset: 0x20
+		public ClanStartGui_v2 <>4__this; //Field offset: 0x28
+		private Task<丗与世丟世三丟丈不> <findClanServerTask>5__2; //Field offset: 0x30
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 且丈丄丒丒丗丙丟丙(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private static ClanStartGui_v2 <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	internal static bool 丗丞东丏业与丝丅万; //Field offset: 0x8
+	private bool 丒丟丅三丗丙丐丗丞; //Field offset: 0x50
+	private List<丞上东丌丗丂三丑丐> 丏丕东丁丌丁丄丅丅; //Field offset: 0x58
+	private List<丞上东丌丗丂三丑丐> 丐上丒万丑丘丕丟丝; //Field offset: 0x60
+	private ClanSearchWrapGridItem 丝上丙丗丆丅丄丐丟; //Field offset: 0x68
+	private string 一一丘七丈丒世丟丄; //Field offset: 0x70
+	private List<丟丅下世丗丏丛丅与> 丄丁丈专丁东专三丘; //Field offset: 0x78
+	private List<String> 七三丘且丅丌东万业; //Field offset: 0x80
+	private bool 丁下丈丞上且不丅丒; //Field offset: 0x88
+	private bool 七丈世万丟丏世三丝; //Field offset: 0x89
+	private Action 东丏业丑下不丈丌七; //Field offset: 0x90
+	private bool 世丅丄丟丛丈丝万丌; //Field offset: 0x98
+	private Coroutine 东丆上丆下丒世丝丏; //Field offset: 0xA0
+	private long 下业与三丗专与丄三; //Field offset: 0xA8
+	private Coroutine 丛丐丘丂世丒丟丑丙; //Field offset: 0xB0
+	private CancellationTokenSource 丟不七丒丟丞不万丂; //Field offset: 0xB8
 	[SerializeField]
 	private SimpleBunner _findAndJoinClanAwaitBanner; //Field offset: 0xC0
 	[SerializeField]
@@ -163,9 +163,9 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 	[Header("Hard interface disabled")]
 	[SerializeField]
 	private List<GameObject> disabledUnHardUI; //Field offset: 0x150
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x158
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x158
 
-	internal static ClanStartGui_v2 丑一三丏不丞上丅万
+	internal static ClanStartGui_v2 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -173,7 +173,7 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 		private set { } //Length: 81
 	}
 
-	private bool 业丙万万丕业且世丂
+	private bool 丙七丄世丗丏丏与丗
 	{
 		private get { } //Length: 8
 		private set { } //Length: 7
@@ -187,7 +187,7 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 
 	public void ForceShowTutorial() { }
 
-	public virtual void JoinClanFromSearch(string 一丛丛丑七丛丒丙丝) { }
+	public virtual void JoinClanFromSearch(string 万专万丄丐业世丐东) { }
 
 	private void OnDestroy() { }
 
@@ -199,7 +199,7 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 
 	public void OpenInvitesTab() { }
 
-	public virtual void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 上丈七丑丏丆丑三七) { }
+	public virtual void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丗丁丌丕世与一专丏) { }
 
 	public void U_BackRequest() { }
 
@@ -221,103 +221,103 @@ internal sealed class ClanStartGui_v2 : ClanMainSearchGui
 
 	public void U_SendJoinRequestButtonClick() { }
 
-	private void 一业丞万下丞丟不丅() { }
+	private void 一丁丁丁东丙万丏丐() { }
+
+	private void 丁丛丌上世万下丄七() { }
+
+	private void 丁丟上丗丏丙丝世与(bool 丏丅丙丁丈丈不丆东) { }
+
+	private void 丂七丗下上东丈丒丌(int 世七丟丄丟丈丕丏丝, int 丄且丙丐上丞丅且丅) { }
+
+	private void 丂丄丟东丑丟不丂丞(string 丅丆丏丄七丂丑世七) { }
+
+	[IteratorStateMachine(typeof(且丈丄丒丒丗丙丟丙))]
+	private IEnumerator 七一丗东丄丂丒丙业(CancellationToken 丏丙七丙丘与丅丏不) { }
+
+	private void 丄丅丛三丕丄丆丏丁() { }
+
+	private void 丅丄丈丆业上上不上(string 丅丆丏丄七丂丑世七) { }
+
+	internal void 丅丈与东与丈业万丄() { }
+
+	private void 丆七丝丝上丄丞万丅(int 丘一万一上丒七丌与, string 业丑丞世丝丟丞丂丕) { }
+
+	private void 丆丆业万丘与三丛丆() { }
+
+	private void 丆丆东丂丏丌丈丟丛() { }
+
+	private void 丆丑丒丗不下丟七丝(int 丘一万一上丒七丌与, string 不丅万丌下丁丌东丆) { }
+
+	private void 丆丘丏世丑丒丈一丏(一上丗上丒不丒丈与 丁万东丅丟东丗丅丌) { }
+
+	private void 万专丛且丘丝且与丗(string 丅丆丏丄七丂丑世七) { }
+
+	private void 三丘一丆丄且丒万丈() { }
+
+	private void 上七专丗东一三丟东(List<丟丅下世丗丏丛丅与> 一丂且丏丞三丄且与) { }
+
+	private void 上丏且东丂七三丂且(string 丅丆丏丄七丂丑世七) { }
+
+	private void 下上丁专丙一丝丟丞() { }
+
+	private bool 丌丂一丅丆丘丌丙不() { }
+
+	private void 与丈七丕丁且三世丂() { }
 
 	[CompilerGenerated]
-	private void 丁丄上万丕三丗丒丛() { }
-
-	private void 丁丌丘丒丕丏丏丏与() { }
-
-	private void 七不万丟丟丄丂丕丟() { }
-
-	private void 七专丅丂下万三丝万(string 丕世上丌丆丌丑丆且) { }
-
-	[IteratorStateMachine(typeof(下一丅丙下丙丄上上))]
-	private IEnumerator 七且丆丛丙丏万业丏(CancellationToken 世丙上丙与不三上且) { }
-
-	private void 丅丙丟丁丆丒丕丒一(七丞丅丘丅丝一七丗 且上丆世丈丘东丗丏) { }
-
-	private void 丆丅丂东万丄业丏不() { }
-
-	private void 丆丌丗三丆丟一一业() { }
-
-	private bool 丈丄丟三世丟丗丕丁() { }
-
-	private void 丈丐丐丂业丕七七世() { }
-
-	internal void 丈且丟丑丕丘三东一() { }
-
-	private bool 丈丘世七丞七丒且丟() { }
-
-	private void 丈丙下业丟丟丛一丘(int 丙丟丆丕丅丐丛七丈, int 丏一丒上丛丝丏三丌) { }
-
-	private void 下七丏万丝世丆七丌() { }
-
-	private void 下丏丏万与丘丟世七(UILabel 丏丂与下一丏上丑丒, string 丘业丑丕丕丅丙与不) { }
+	private static void 丏丂丟丑丈专七丟下(ClanStartGui_v2 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static ClanStartGui_v2 丌丗丆丌不丑丝世下() { }
+	private void 丐丄丞七世万丒丗三() { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(ClanStartGui_v2 丞丟丙丅下万丒丙七) { }
+	internal static ClanStartGui_v2 专丅丈丅丗七一丕丛() { }
 
-	private void 不丆七业丁丙丁丈下() { }
+	private void 专丐丁下万七丄一不() { }
 
-	private void 丏万丁丕丗丘丄丗业(int 三万丒丁与丕一一丘, string 上丗丝万七丅丏万且) { }
+	private void 专丐丆丅丄丌世丈上(UILabel 七万丆东丒丂丐丈丂, string 丁业丞万丌丄丘丕上) { }
 
-	private void 丏与专且丘丘三丗丑() { }
+	private void 专世且下丒丏丏专七(一上丗上丒不丒丈与 丁万东丅丟东丗丅丌) { }
 
-	private void 丏丒世丟丝万东丏上() { }
+	private void 且七丐丝七丒丞丕丑() { }
 
-	private void 丏丟丐丄丝丛丂丆丞(丘丑丆丗丐丐与丑且 丕世上丌丆丌丑丆且) { }
+	private void 世一与与丏丈丟业三() { }
 
-	private void 丑世丁丟与丙万丙丈(string 丕世上丌丆丌丑丆且) { }
+	private void 世万丁不不丅丈丒丕() { }
 
-	private void 丑丝丁七丈丅丐丄丈() { }
+	private void 世上丝不一世丁丒丌() { }
 
-	private void 丒丌丄丏丄下下丟丛() { }
+	private void 丘一丅丌丑上丆上业() { }
 
-	private void 丒丏丂丛专三世丛丙(string 丒丝与丗业丟丞丞万) { }
+	private void 丘丏七与专丅七丘东(丄丏丌万专丂下下丟 丅丆丏丄七丂丑世七) { }
 
-	private void 专丂专不丒丛不与下() { }
+	private void 丙丈丁且东三一丛丑(与丗丅与丛上丗丂且 上丙下丞丐丌丟丑专) { }
 
-	private void 专丑且世业丞丕下一(与丒下东丑上丟一世 丕丛丐丄不丙丐丌丁) { }
+	private void 业一丝不下丘丏一上() { }
 
-	private void 丗东丛业丆世丂丐三() { }
+	internal void 业丈七下丛上丙不丕(bool 不万万丏专丏丁业丆) { }
 
-	private void 且上丅丁丅丆一丝上() { }
+	private void 丛丁一不丑丘丞丅丙(List<丟丅下世丗丏丛丅与> 一丂且丏丞三丄且与) { }
 
-	private void 且丕世丁世上丙万丆() { }
+	private void 丛丗丈丘上丟丟专丞(UILabel 七万丆东丒丂丐丈丂) { }
 
-	private void 丕丒丌上下丅专丁东(string 丕世上丌丆丌丑丆且) { }
+	private void 丛世丕丕丑丒且专专() { }
 
-	private void 丕丞下七丟丂丁丆业(int 三万丒丁与丕一一丘, string 三业不丄下丞丑三世) { }
+	private void 东不丗丄丞丞丁下上(string 丑丕万丂不上丟与且) { }
 
-	private void 世丌丕一上七丁丛丁(List<不专丛丑上不丞上东> 与上丛丝专丈与丘下) { }
+	private void 东世与丒且丅且不丒(string 丏丏丆丂丒一万世丆) { }
 
-	private void 世不丒与一丁丐丞业(List<不专丛丑上不丞上东> 与上丛丝专丈与丘下) { }
+	private void 丝丄丛东丂一丗丅三() { }
 
-	private void 丙东丘丘一丁丙丈丁(UILabel 丏丂与下一丏上丑丒) { }
+	private void 丝世业丂万下丑且丅() { }
 
-	private void 业丙丑丁丕丘丐丏丒(string 丈丂丕七专丛丄丑东) { }
+	private void 丝丙一丁丗七万丁下(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丛丑七丘不业丒丒丂(bool 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(三一与业专三与世丙))]
+	private IEnumerator 丞且丛专一丅业专专() { }
 
-	internal void 丛专三丅丟丟丐一丛(bool 丒丟丄万一丕丁丂与) { }
+	private void 丟丄丙丞下七丂丞丙() { }
 
-	private void 丛且不世丐一丘且七() { }
-
-	private void 东上三且专丂丙丕丄() { }
-
-	private void 东丙七世且丝下万且(bool 丐丌世丈下七丐丙七) { }
-
-	private void 东丞下丑不丌一丈丛(string 丕世上丌丆丌丑丆且) { }
-
-	[IteratorStateMachine(typeof(业丅丛丘丁丙丈丐丙))]
-	private IEnumerator 丝丙丁丌一丌丐丕丟() { }
-
-	private void 丟与世丗且三丌丈业(与丒下东丑上丟一世 丕丛丐丄不丙丐丌丁) { }
-
-	private void 丟丕丞不丐不丂业丆() { }
+	private bool 丟丈世丞丏丒丟专丈() { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RocketStack.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RocketStack"sv, "internal sealed class RocketStack : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RocketStack"sv, "field"sv, "丘下一丐丕丑与东丝"sv, "internal static RocketStack 丘下一丐丕丑与东丝; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"RocketStack"sv, "field"sv, "丟丗且三丘丏业丂丞"sv, "private List<GameObject> 丟丗且三丘丏业丂丞; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"RocketStack"sv, "field"sv, "万丅丌专丘丄不丕不"sv, "private float 万丅丌专丘丄不丕不; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"RocketStack"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static RocketStack 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RocketStack"sv, "field"sv, "丐丐丒丈丌丄三丂丅"sv, "private List<GameObject> 丐丐丒丈丌丄三丂丅; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"RocketStack"sv, "field"sv, "丛且丕与东一专丆丄"sv, "private float 丛且丕与东一专丆丄; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"RocketStack"sv, "field"sv, "mytranform"sv, "public Transform mytranform; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"RocketStack"sv, "method"sv, "RocketStack"sv, "public RocketStack() { }"sv, ""sv, 10, -1},
     {"RocketStack"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"RocketStack"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
-    {"RocketStack"sv, "method"sv, "下丘丆丞世下丙丌上"sv, "internal GameObject 下丘丆丞世下丙丌上() { }"sv, ""sv, 16, -1},
-    {"RocketStack"sv, "method"sv, "丞丕丅丙丄上丐丁上"sv, "internal void 丞丕丅丙丄上丐丁上(GameObject 丁丕丑丅一下丂东东) { }"sv, ""sv, 18, -1},
+    {"RocketStack"sv, "method"sv, "丄丐丗丗丅上丆丑上"sv, "internal GameObject 丄丐丗丗丅上丆丑上() { }"sv, ""sv, 16, -1},
+    {"RocketStack"sv, "method"sv, "丒丛丒丟丂世丙丑丘"sv, "internal void 丒丛丒丟丂世丙丑丘(GameObject 丙下丐丑上东丆丈丑) { }"sv, ""sv, 18, -1},
 }};
 }

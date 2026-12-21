@@ -4,7 +4,7 @@ public class GameEventRewardData
 {
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty("m")]
-	internal 与丁东一丛丕不丄丞 GameMode; //Field offset: 0x10
+	internal 丅丐不丈丐下丒丝丈 GameMode; //Field offset: 0x10
 	[JsonIgnore]
 	private Nullable<Boolean> _isMiniGame; //Field offset: 0x14
 	[JsonProperty(PropertyName = "Sc", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
@@ -25,6 +25,6 @@ public class GameEventRewardData
 
 	public bool get_IsMiniGame() { }
 
-	public void set_IsMiniGame(bool 丞丟丙丅下万丒丙七) { }
+	public void set_IsMiniGame(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,7 +3,7 @@
 public class ForceOpaqueFramebufferAlpha : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丛万丕东丄东丂丝三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丁丐不不与与丗与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class ForceOpaqueFramebufferAlpha : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛万丕东丄东丂丝三(int <>1__state) { }
+		public 下丁丐不不与与丗与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,11 +41,11 @@ public class ForceOpaqueFramebufferAlpha : MonoBehaviour
 
 	}
 
-	private Material 丛丏世丂世万且与丙; //Field offset: 0x20
+	private Material 丌丗丁丁世丐丛丒不; //Field offset: 0x20
 
 	public ForceOpaqueFramebufferAlpha() { }
 
-	[IteratorStateMachine(typeof(丛万丕东丄东丂丝三))]
+	[IteratorStateMachine(typeof(下丁丐不不与与丗与))]
 	private IEnumerator Start() { }
 
 }

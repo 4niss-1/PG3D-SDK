@@ -3,7 +3,7 @@
 public sealed class RewardWindowBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丛丁七丑三与丄七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七上丛业丗业上丙上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class RewardWindowBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业丛丁七丑三与丄七(int <>1__state) { }
+		public 七上丛业丗业上丙上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,8 +42,8 @@ public sealed class RewardWindowBase : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 业丛丁业丛三上且丞; //Field offset: 0x0
-	private const string 业下下丛丙下丌丆丌; //Field offset: 0x0
+	private static Action 丐丐三丝丐七业一丙; //Field offset: 0x0
+	private const string 丈丈丁三东丏万丕丂; //Field offset: 0x0
 	public bool ShowLoginsButton; //Field offset: 0x20
 	public GameObject connectToSocialContainer; //Field offset: 0x28
 	public List<UILabel> connectToSocial; //Field offset: 0x30
@@ -84,20 +84,20 @@ public sealed class RewardWindowBase : MonoBehaviour
 	public Action shareAction; //Field offset: 0x120
 	public Action customHide; //Field offset: 0x128
 	[CompilerGenerated]
-	private Func<String> <专七丞丘丂丗丝丞七>k__BackingField; //Field offset: 0x130
+	private Func<String> <丛丑丒丟丅丘丕且丑>k__BackingField; //Field offset: 0x130
 	[CompilerGenerated]
-	private bool <下三三丕丘丄丐丌一>k__BackingField; //Field offset: 0x138
-	private bool 丄下与丏丄丗万丐丆; //Field offset: 0x139
+	private bool <七东丙丁丛丈与丁且>k__BackingField; //Field offset: 0x138
+	private bool 丐一丒业丈丗丛丑丕; //Field offset: 0x139
 	[CompilerGenerated]
-	private string <一不丕一一丄丛与丝>k__BackingField; //Field offset: 0x140
+	private string <丞丅丏丅与丟丏丆万>k__BackingField; //Field offset: 0x140
 	[HideInInspector]
 	public Animator animatorLevel; //Field offset: 0x148
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x150
-	private float 丘丄不上丅丌丌丟丟; //Field offset: 0x158
-	private 与丒东专上与上丗下 丈且丗丘丙丙丆专丞; //Field offset: 0x15C
-	private 与丒东专上与上丗下 专丛丗丏丏丘丝丟丙; //Field offset: 0x160
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x150
+	private float 丁丁世丅与一三丌丘; //Field offset: 0x158
+	private 东东万上丁且丐丈三 上业业与丅丂丐丗丆; //Field offset: 0x15C
+	private 东东万上丁且丐丈三 丆丈丄业丘丕丈丛与; //Field offset: 0x160
 
-	internal static event Action 业丛丁业丛三上且丞
+	internal static event Action 丐丐三丝丐七业一丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -105,56 +105,56 @@ public sealed class RewardWindowBase : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public bool 一世丅东丏下丄七丅
+	public bool 丁丏丙世丁专丕丝七
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	public Func<String> 丂不丙丆世丗丂与丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
+	}
+
+	public bool 丅丐东丅丛业世东不
 	{
 		 get { } //Length: 8
 		 set { } //Length: 7
 	}
 
-	internal 与丒东专上与上丗下 万下丗不专丒东丛丛
+	internal 东东万上丁且丐丈三 上丆丆专业丆业丝丕
+	{
+		internal get { } //Length: 7
+		internal set { } //Length: 7
+	}
+
+	public string 丑丞丛丆与三上一丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 19
+	}
+
+	internal 东东万上丁且丐丈三 且丝丝东丆丌丗丙与
+	{
+		internal get { } //Length: 7
+		internal set { } //Length: 7
+	}
+
+	internal 东东万上丁且丐丈三 业丛丕下一业丒丞丂
 	{
 		internal set { } //Length: 13
 	}
 
-	public Func<String> 下七丏丆丄上丑丅下
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 19
-	}
-
-	private string 丏丟下七与三上丞丏
+	private string 丝丅丂丑一丟丕世专
 	{
 		private get { } //Length: 114
-	}
-
-	internal 与丒东专上与上丗下 丒丒丁世丘东丞专丄
-	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
-	}
-
-	public bool 专一不丅丆丕丐丘丘
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	internal 与丒东专上与上丗下 丕丟丒丁丛丄丕下三
-	{
-		internal get { } //Length: 7
-		internal set { } //Length: 7
-	}
-
-	public string 丙且专丏东丕丟七丞
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 19
 	}
 
 	public RewardWindowBase() { }
@@ -178,7 +178,7 @@ public sealed class RewardWindowBase : MonoBehaviour
 
 	public void HandleFacebookButton() { }
 
-	public void HandleShareToggle(UIToggle 丒丐丕三丌丛丂一七) { }
+	public void HandleShareToggle(UIToggle 上丙与丟丑丈丄丞万) { }
 
 	public void HandleTwitterButton() { }
 
@@ -190,16 +190,16 @@ public sealed class RewardWindowBase : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_CollectOnlyNoShare(bool 丞丟丙丅下万丒丙七) { }
+	public void set_CollectOnlyNoShare(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_EventTitle(string 丞丟丙丅下万丒丙七) { }
+	public void set_EventTitle(string 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_HasReward(bool 丞丟丙丅下万丒丙七) { }
+	public void set_HasReward(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_twitterStatus(Func<String> 丞丟丙丅下万丒丙七) { }
+	public void set_twitterStatus(Func<String> 丒丂丐丘丂三丅丐丕) { }
 
 	public void ShowAuthorizationFailed() { }
 
@@ -213,52 +213,52 @@ public sealed class RewardWindowBase : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	internal static void 丂三与丙丈业丏丄丅(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 万不丈丄且丘下丂丏(与丒东专上与上丗下 丞丟丙丅下万丒丙七) { }
+	internal void 一丌专与与丌丛丏丝(东东万上丁且丐丈三 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丈七丘丆世丂丞丑丁() { }
+	private void 一专丘丙丈丞丕万丝() { }
+
+	internal 东东万上丁且丐丈三 丂一丟一东丞丂世万() { }
 
 	[CompilerGenerated]
-	internal static void 丌丂丙丑东三丈与丞(Action 丞丟丙丅下万丒丙七) { }
+	private void 丄丄且丁丘丄万业丌() { }
 
-	internal void 丌且丙丏万东东丘三(与丒东专上与上丗下 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	private void 不丕丅且丙上三一丑() { }
-
-	private void 与丕丁且丏丕丄万丞() { }
+	internal void 丅丝丑丙丗丅且不丘(东东万上丁且丐丈三 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丐万丈丞世丈三丐丙() { }
+	internal static void 丆丛且丛七丞丈丌丗(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 专丌丏一七丕丑丂与() { }
+	private void 万丂丘丒下丟丁丟丝(bool 世丈丙丕一丙丙丁不) { }
 
-	private string 丗万丁丒丈丗丙丌丂() { }
-
-	private void 且万丄上丟世丅东丑() { }
-
-	internal 与丒东专上与上丗下 世万业世丕丝丝丅丏() { }
+	internal 东东万上丁且丐丈三 万丄丛上业丆丝丘丆() { }
 
 	[CompilerGenerated]
-	private void 世上业业丌与丕丗不() { }
+	private void 万丏一丘万万且与丏() { }
+
+	private void 丌不丑业丙丁且丌世() { }
 
 	[CompilerGenerated]
-	private void 丙丛丝丞丕丈丘丞丂() { }
+	internal static void 不丅丕丑丏丑且且东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 业万丟丞丂东万丒丐(bool 丘丂丌不丝丅世万丁) { }
+	internal void 与丅丙丞业丆丏丅东(东东万上丁且丐丈三 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 业且丏丕东丝丘专丒() { }
+	private void 与世丐丕世三丟丕专() { }
 
-	internal void 东丟丆丏上且业丌丒(与丒东专上与上丗下 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(七上丛业丗业上丙上))]
+	private IEnumerator 丏丗专万丌下丑丅丐() { }
 
-	private void 丝业丅业丂上专丝丆() { }
+	private void 丏业丘上丕万丂一下() { }
 
-	internal 与丒东专上与上丗下 丞丘丙丑丙与丝丛东() { }
+	[CompilerGenerated]
+	private void 丐丅丙丝丅一丗丈东() { }
 
-	[IteratorStateMachine(typeof(业丛丁七丑三与丄七))]
-	private IEnumerator 丟专专丑与丑下丈丝() { }
+	private bool 丒丈专丑丒丐丞万丈() { }
+
+	private string 且丅丞世三且丝丝丟() { }
+
+	[CompilerGenerated]
+	private void 丕丁丘与丐业业丙三() { }
+
+	private bool 丞丟且丅丑业万丗丙() { }
 
 }

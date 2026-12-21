@@ -12,12 +12,12 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 
 		public <>c() { }
 
-		internal float 丆丗一七丞万丝丗丁(MiniBannerEntry entry) { }
+		internal float 与丄丁丈丄丐丝万丂(MiniBannerEntry entry) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丛丛丞不丆丆七上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丗业丈丄不丘丈丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丛丛丞不丆丆七上(int <>1__state) { }
+		public 丏丗业丈丄不丘丈丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,7 +55,7 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒丁丞东下与丈丅七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世业丟丏丞世丐丅上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -74,7 +74,7 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒丁丞东下与丈丅七(int <>1__state) { }
+		public 世业丟丏丞世丐丅上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -93,18 +93,18 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 东丕丕丗丗丑三专与
 	{
 		public GameObject centerd; //Field offset: 0x10
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal bool 丆上三丌丙丆丈且丗(MiniBannerEntry x) { }
+		internal bool 丛与与丐上丄丌丑东(MiniBannerEntry x) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 万不业丞不一丟不丙; //Field offset: 0x50
+	private Action 丆丞丑丁丛与一七丅; //Field offset: 0x50
 	[SerializeField]
 	private bool smooth; //Field offset: 0x58
 	[SerializeField]
@@ -118,12 +118,12 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 	public MiniPoolGroup poolGroup; //Field offset: 0x80
 	[SerializeField]
 	private List<MiniBannerEntry> bannersList; //Field offset: 0x88
-	private MiniBannerEntry 丛丛专丘七丂丞不丘; //Field offset: 0x90
-	private Coroutine 一丏丌丐上丕丟业丈; //Field offset: 0x98
-	private float 专且丒专三万不三丞; //Field offset: 0xA0
-	private Coroutine 丈且丂专且不世丕一; //Field offset: 0xA8
+	private MiniBannerEntry 丌丘丄丗丐丐丞丂东; //Field offset: 0x90
+	private Coroutine 三丙丙东不丏一业丗; //Field offset: 0x98
+	private float 丐丂专上丙丒上丄丏; //Field offset: 0xA0
+	private Coroutine 丁丙丞三丐丙丕一上; //Field offset: 0xA8
 
-	internal event Action 万不业丞不一丟不丙
+	internal event Action 丆丞丑丁丛与一七丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -137,38 +137,38 @@ internal sealed class UniversalMiniBannerListUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
-	internal void 七丗丕丁丌丒上业世(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丁丂丙下丏丅一七丆(List<MiniBannerEntry> 丑丈丏丞丝与且丄丗) { }
 
-	internal void 丄与万丛丟万丗丙一(MiniBannerEntry 且下丗丟丅丐丘丐万) { }
+	internal void 丄不丙专东世丄下丌() { }
 
-	private bool 万丆与丗不下一丅下(MiniBannerEntry 且下丗丟丅丐丘丐万) { }
+	private void 万丌且丘与不一下丝(bool 东丕与丒丅不丟丈上) { }
 
-	[IteratorStateMachine(typeof(丒丁丞东下与丈丅七))]
-	private IEnumerator 上丕丂东丘丈业世丁() { }
+	[IteratorStateMachine(typeof(世业丟丏丞世丐丅上))]
+	private IEnumerator 万丑与东丙丏一丞万() { }
 
-	[IteratorStateMachine(typeof(下丛丛丞不丆丆七上))]
-	private IEnumerator 上丘丐一丘丞丝丞丏() { }
-
-	internal bool 丌上丙业东三万且万(MiniBannerEntry 且下丗丟丅丐丘丐万) { }
-
-	private bool 与不丞业丂下丛丑丐(MiniBannerEntry 且下丗丟丅丐丘丐万) { }
-
-	private void 丑世丝丏丛丞丝与万(GameObject 丅丝不丑丌丌丙不业) { }
+	private bool 上丆丌丝丆下丗丂丘(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
 
 	[CompilerGenerated]
-	internal void 丒丆专丝丗丙丒丝丄(Action 丞丟丙丅下万丒丙七) { }
+	internal void 上丘丑丞一上丟丑丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	private void 丗丝丞与不七万丒且() { }
+	private void 丐与一丏丄万七上丁() { }
 
-	private void 世丐下丕七丐与三一() { }
+	internal bool 丐丙丒业丅东且丆下(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
 
-	internal void 业丄丏下丂下丄丘上(List<MiniBannerEntry> 丝丄不丄丅丛丌万与) { }
+	[IteratorStateMachine(typeof(丏丗业丈丄不丘丈丄))]
+	private IEnumerator 且三业丂丟万丞丘三() { }
 
-	private void 业丈丅七丁三万万丈(bool 上丝上丏丟丑万丘丂) { }
+	internal void 且丞且丏不业一丟丝(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
 
-	internal void 丟丁丒丙丄丘万万丟() { }
+	[CompilerGenerated]
+	internal void 世三世丟下丂不东丆(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 业丒丕上丈丐与下丝(GameObject 不世丁且丝三一不丈) { }
+
+	private bool 丛丞丂丒下不东丏世(MiniBannerEntry 丅丈丒丗三上丗丝万) { }
+
+	private void 丞丞丕上与世丝下丄() { }
 
 }

@@ -12,23 +12,23 @@ internal sealed class UniversalRewardView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丁七丞丌丘丞丌一世() { }
+		internal void 与不丏三下下上丗丞() { }
 
 	}
 
-	internal static bool 丁不七且丞世一三与; //Field offset: 0x0
+	internal static bool 丁丏七世丑丝一丕七; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丆丈丟丅丏上丌万不; //Field offset: 0x50
+	private Action 丐下且丂世丛丘且专; //Field offset: 0x50
 	public UILabel titleLabrl; //Field offset: 0x58
 	public UniversalRewardAnimationView animationView; //Field offset: 0x60
 	public UniversalRewardOneByOneView oneByOneView; //Field offset: 0x68
 	public UniversalRewardFinalView finalView; //Field offset: 0x70
 	public List<GameObject> collectButton; //Field offset: 0x78
-	private 下丒丏丘东万专丙且 下世丄丗三丏丟丏丞; //Field offset: 0x80
-	internal bool 丁东业上业丑丌三丂; //Field offset: 0x88
-	private IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x90
+	private 丂万丏上三丕东东丗 丑东与丆丑丏上丙专; //Field offset: 0x80
+	internal bool 丘不丒七丝丒丑丂世; //Field offset: 0x88
+	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x90
 
-	internal event Action 丆丈丟丅丏上丌万不
+	internal event Action 丐下且丂世丛丘且专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -44,24 +44,24 @@ internal sealed class UniversalRewardView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(下丒丏丘东万专丙且 丂丁与丆丅丂东丂丕) { }
+	public void Setup(丂万丏上三丕东东丗 丌丈丆上不上丅万万) { }
 
 	public void U_CollectButtonPressed() { }
 
-	internal static string 一丙不三丕丘丞丌三(丛与丆丂世丞上丕万 下丁专七丏东不世世) { }
+	[CompilerGenerated]
+	internal void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丂丁丕丂丌下下丁丝(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丌丌丑丅不丈东丂丈() { }
+	internal static string 七丘丂业丑丆丘丏世(丞专丝不丒丂万东东 丅东下七世丛丞万七) { }
 
-	private string 丐丁业丕丄丏三丈丆(下丒丏丘东万专丙且 丂丁与丆丅丂东丂丕) { }
+	private string 万丙丏且丝不一丘丟(丂万丏上三丕东东丗 丌丈丆上不上丅万万) { }
 
-	[CompilerGenerated]
-	internal void 丐不丈丈丞丟丈丄与(Action 丞丟丙丅下万丒丙七) { }
+	private void 丐丆世且与丄丂上丅() { }
 
-	private void 丐丙且丂上丟与丟东() { }
+	private void 丑丈丟丆七东丟下丞() { }
 
-	private void 丘丕且丁丝丟丅丟且() { }
+	private void 丘丙丂丁世丗业丄三() { }
 
 }

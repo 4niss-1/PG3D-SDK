@@ -4,11 +4,11 @@ public class WeaponSkinChanger : MonoBehaviour
 {
 	public Renderer weaponMeshRenderer; //Field offset: 0x20
 	[CompilerGenerated]
-	private 七丌丆一丒上一丏丕 <丌一丅且丁上丏丗东>k__BackingField; //Field offset: 0x28
-	private Material[] 丕世丕丝丕丅且业丄; //Field offset: 0x30
-	private Renderer 丌业丕丐三丒丙丕丕; //Field offset: 0x38
+	private 七丌万不七丕丌且丈 <东丌与七东丐丅一丟>k__BackingField; //Field offset: 0x28
+	private Material[] 三丒丗丟丆上丒丟世; //Field offset: 0x30
+	private Renderer 丕一不万丞三丗丛业; //Field offset: 0x38
 
-	internal 七丌丆一丒上一丏丕 丐不丈丕丘丆丟且丁
+	internal 七丌万不七丕丌且丈 丁不与丁丙三丕丏丏
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -20,12 +20,12 @@ public class WeaponSkinChanger : MonoBehaviour
 
 	private void Start() { }
 
-	internal void 丄丘丅专丌三丞丒专(七丌丆一丒上一丏丕 丝丒丆丝丅一丐丞世, string 丞丛上专丏丛丞且丗 = null) { }
+	[CompilerGenerated]
+	private void 丅丌专上丟七一七万(七丌万不七丕丌且丈 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal 七丌丆一丒上一丏丕 丅丝一不且且不七丘() { }
+	internal 七丌万不七丕丌且丈 上七丟丕丙不七丅丌() { }
 
-	[CompilerGenerated]
-	private void 丏丛丗丂不丆且丂东(七丌丆一丒上一丏丕 丞丟丙丅下万丒丙七) { }
+	internal void 丟且专丞东丛与东丈(七丌万不七丕丌且丈 丌与丗丆丁下丈业三, string 东与下丏业丘丌丐丈 = null) { }
 
 }

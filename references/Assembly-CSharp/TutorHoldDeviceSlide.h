@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TutorHoldDeviceSlide.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "TutorHoldDeviceSlide"sv, "public sealed class TutorHoldDeviceSlide : MonoBehaviour"sv, ""sv, 3, -1},
-    {"TutorHoldDeviceSlide"sv, "field"sv, "<丙丒且丈下与丐丛丝>k__BackingField"sv, "private bool <丙丒且丈下与丐丛丝>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"TutorHoldDeviceSlide"sv, "property"sv, "不不丝丝丆丑丘丆万"sv, "internal bool 不不丝丝丆丑丘丆万"sv, ""sv, 8, -1},
-    {"TutorHoldDeviceSlide.不不丝丝丆丑丘丆万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"TutorHoldDeviceSlide.不不丝丝丆丑丘丆万"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"TutorHoldDeviceSlide"sv, "field"sv, "<上下丑丘且东丆丟丟>k__BackingField"sv, "private bool <上下丑丘且东丆丟丟>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"TutorHoldDeviceSlide"sv, "property"sv, "丒丌丛不丌丙七丟丅"sv, "internal bool 丒丌丛不丌丙七丟丅"sv, ""sv, 8, -1},
+    {"TutorHoldDeviceSlide.丒丌丛不丌丙七丟丅"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"TutorHoldDeviceSlide.丒丌丛不丌丙七丟丅"sv, "accessor"sv, "set"sv, "private set { } //Length: 4"sv, "[CompilerGenerated]"sv, 13, -1},
     {"TutorHoldDeviceSlide"sv, "method"sv, "TutorHoldDeviceSlide"sv, "public TutorHoldDeviceSlide() { }"sv, ""sv, 16, -1},
     {"TutorHoldDeviceSlide"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 18, -1},
-    {"TutorHoldDeviceSlide"sv, "method"sv, "下丅与不丌万丄丆丈"sv, "private void 下丅与不丌万丄丆丈(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"TutorHoldDeviceSlide"sv, "method"sv, "与丆丝下丄专丆丏上"sv, "internal bool 与丆丝下丄专丆丏上() { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"TutorHoldDeviceSlide"sv, "method"sv, "丈丈丁东一三丝不丟"sv, "private void 丈丈丁东一三丝不丟(bool 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"TutorHoldDeviceSlide"sv, "method"sv, "下丒丑丅丝一东丂业"sv, "internal bool 下丒丑丅丝一东丂业() { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

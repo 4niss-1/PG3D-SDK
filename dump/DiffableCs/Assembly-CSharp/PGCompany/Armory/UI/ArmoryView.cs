@@ -3,18 +3,18 @@ namespace PGCompany.Armory.UI;
 internal class ArmoryView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丐丅上丂丙丁丈三
+	private sealed class 丈三不丌丂不不丛不
 	{
-		public 丄万丈世丄业丂丅与 shopItem; //Field offset: 0x10
+		public 丅丅下不下世丅丁专 shopItem; //Field offset: 0x10
 
-		public 业丐丅上丂丙丁丈三() { }
+		public 丈三不丌丂不不丛不() { }
 
-		internal bool 上丂丂丑世丆丛丛三(丂丌丁丏七丒丁丆世 st) { }
+		internal bool 上东与丅丁丈与丄丒(丞丄丕一上丂丟世丅 st) { }
 
 	}
 
 	[CompilerGenerated]
-	private Action 丛丈丘丐丘一业专丗; //Field offset: 0x50
+	private Action 丕丈丁且三丌专且丗; //Field offset: 0x50
 	[SerializeField]
 	private ArmoryCategorySelector _categorySelector; //Field offset: 0x58
 	[SerializeField]
@@ -25,11 +25,11 @@ internal class ArmoryView : PGBehaviour
 	private ArmoryPageSets _setsPage; //Field offset: 0x70
 	[SerializeField]
 	private Transform armoryInfoScreenPoint; //Field offset: 0x78
-	private ArmoryInfoScreenController 丌一业上丁丐七丝丄; //Field offset: 0x80
-	private 丌丈丞丝上东丟丁专 与丗专世丐丛丑丗一; //Field offset: 0x88
-	private readonly List<丌丈丞丝上东丟丁专> 不七万丈万丘不不丟; //Field offset: 0x90
+	private ArmoryInfoScreenController 丒丄丝丛且丕丐丅丅; //Field offset: 0x80
+	private 丌且丅业不且丗丆丄 万丌世一东丝丑丆丙; //Field offset: 0x88
+	private readonly List<丌且丅业不且丗丆丄> 丞丙不丆万不三丛专; //Field offset: 0x90
 
-	internal event Action 丛丈丘丐丘一业专丗
+	internal event Action 丕丈丁且三丌专且丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -47,32 +47,32 @@ internal class ArmoryView : PGBehaviour
 
 	public void U_BackRequest() { }
 
-	private void 丆且丟不丘万专下丌(丌丈丞丝上东丟丁专 丌业万七丝丟丛业丑) { }
+	private void 丄丆万不丗丛丟丞且() { }
 
-	private void 丈丂下丁丅专丙且丟(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	private void 万丞丆丛丟丙丈七东(丌且丅业不且丗丆丄 丏丆下丛七丞丘丒与) { }
 
-	[CompilerGenerated]
-	internal void 三丅世丐三七丁业丘(Action 丞丟丙丅下万丒丙七) { }
+	private 专丕丏丆上丝与丒丏 丈下丏专万丄七丌丂(丌且丅业不且丗丆丄 丏丆下丛七丞丘丒与) { }
 
-	private void 三万世七不丏丂且丘() { }
+	private ArmoryInfoScreenController 丏七丗丁丗专丙丑上() { }
 
-	private ArmoryInfoScreenController 上丕丛三下丆且东丂() { }
+	private void 丒丒丈丘万上丟世三(丌且丅业不且丗丆丄 业专上丟三丟丘专上) { }
 
-	private void 不丐东与丟业丈丘专(丌丈丞丝上东丟丁专 丕丘专一丕一丁丑专) { }
+	private void 丘一七业丒三世丟丏(丌且丅业不且丗丆丄 丏丆下丛七丞丘丒与) { }
 
-	private 丙丟三丒丘不不丆丝 不丙丈七丞七且丕丙(丌丈丞丝上东丟丁专 丌业万七丝丟丛业丑) { }
-
-	private void 丒丞丁丆丙丟丘丘不() { }
-
-	internal void 世丅专与且万丌丗七(丌丈丞丝上东丟丁专 丌业万七丝丟丛业丑) { }
-
-	private void 世下三丅且丂下东丗(丌丈丞丝上东丟丁专 丌业万七丝丟丛业丑) { }
-
-	private 丌丈丞丝上东丟丁专 丘上丘丕丐不丙万三(丌丈丞丝上东丟丁专 丌业万七丝丟丛业丑) { }
-
-	private void 业丞丑丂东丟专丆丝(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	internal void 丘丅业丅不丑丟丗丟(丌且丅业不且丗丆丄 丏丆下丛七丞丘丒与) { }
 
 	[CompilerGenerated]
-	internal void 丛专业丗丛丆丑丝丅(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丙丁三丟业一丘丛丘(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丛丁丏丟上丅东丛专(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
+
+	[CompilerGenerated]
+	internal void 丛丗业丏丕上一丘丂(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丞丆丕且丛东丛丆东(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
+
+	private 丌且丅业不且丗丆丄 丞丈丞丞丆丆东与丝(丌且丅业不且丗丆丄 丏丆下丛七丞丘丒与) { }
+
+	private void 丟丗丝万丛丄丏丑丁() { }
 
 }

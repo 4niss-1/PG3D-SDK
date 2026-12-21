@@ -7,10 +7,11 @@
 namespace pg3d::sdk_reference::file_5225a653a6f1534a8315 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Banners/ClanAnnouncementBanner.cs"sv;
-inline constexpr std::array<Declaration, 4> declarations{{
+inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.Banners"sv, "class"sv, "ClanAnnouncementBanner"sv, "public class ClanAnnouncementBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
     {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "ClanAnnouncementBanner"sv, "public ClanAnnouncementBanner() { }"sv, ""sv, 6, -1},
-    {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "TryOpen"sv, "public void TryOpen() { }"sv, ""sv, 8, -1},
-    {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 8, -1},
+    {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "TryOpen"sv, "public void TryOpen() { }"sv, ""sv, 10, -1},
+    {"PGCompany.Banners.ClanAnnouncementBanner"sv, "method"sv, "U_Back"sv, "public void U_Back() { }"sv, ""sv, 12, -1},
 }};
 }

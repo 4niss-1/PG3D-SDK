@@ -13,45 +13,45 @@ public class LeagueItemsView : MonoBehaviour
 
 		public <>c() { }
 
-		internal SkinItem 一丑丅丈下丆业丗丁(KeyValuePair<String, SkinItem> kvp) { }
+		internal SkinItem 下世丌丙丁不丈世世(KeyValuePair<String, SkinItem> kvp) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
-	{
-		public Dictionary<丘上三东三且丏一且, List`1<String>> items; //Field offset: 0x10
-		public string itemId; //Field offset: 0x18
-		public List<丘上三东三且丏一且> res; //Field offset: 0x20
-
-		public 丆世丂丒东丙丙上丄() { }
-
-		internal void 丆丄七七丒业丗一下(丘上三东三且丏一且 val) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丌丒三丗万万丈丅
+	private sealed class 丈丈丏丐丗且丟丕丗
 	{
 		public RatingLeague league; //Field offset: 0x10
 
-		public 下丌丒三丗万万丈丅() { }
+		public 丈丈丏丐丗且丟丕丗() { }
 
-		internal bool 丌业专一丘丘丄丝丅(KeyValuePair<String, SkinItem> kvp) { }
+		internal bool 丁业不东丐丑三丝且(KeyValuePair<String, SkinItem> kvp) { }
 
 	}
 
-	private UIGrid 丝丕丗一丈万丞丛丂; //Field offset: 0x20
+	[CompilerGenerated]
+	private sealed class 上东下七上丛丏一东
+	{
+		public Dictionary<七丝且丈三上与丝且, List`1<String>> items; //Field offset: 0x10
+		public string itemId; //Field offset: 0x18
+		public List<七丝且丈三上与丝且> res; //Field offset: 0x20
+
+		public 上东下七上丛丏一东() { }
+
+		internal void 丙丁丆丂丆丞丈丐丄(七丝且丈三上与丝且 val) { }
+
+	}
+
+	private UIGrid 东丅七丞三丐丁丆专; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _headerText; //Field offset: 0x28
-	private LeagueItemStot[] 丂丙世与丝不丌丆业; //Field offset: 0x30
+	private LeagueItemStot[] 丌丕丒丘三专丅专丝; //Field offset: 0x30
 
 	public LeagueItemsView() { }
 
 	private void Awake() { }
 
-	public void Repaint(RatingLeague 丟丅丄与专上丆丙三) { }
+	public void Repaint(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private List<丘上三东三且丏一且> 丝七三丆丘一丁丗丛(string 丂不七丄世万丁丆世) { }
+	private List<七丝且丈三上与丝且> 七且丞东丒且一丝丏(string 丅丅丈东三丈且东世) { }
 
 }

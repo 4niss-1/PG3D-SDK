@@ -13,9 +13,9 @@ internal sealed class HFMTransformationClip : MonoBehaviour
 
 	}
 
-	private static HFMTransformationClip 上业三三专丝世业世; //Field offset: 0x0
+	private static HFMTransformationClip 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
-	internal 三七丌丝专业丁丄不 color; //Field offset: 0x20
+	internal 丐丈丕丆丟世万丗东 color; //Field offset: 0x20
 	[SerializeField]
 	private RoyaleAvatar avatarBeforeTransform; //Field offset: 0x28
 	[SerializeField]
@@ -36,10 +36,10 @@ internal sealed class HFMTransformationClip : MonoBehaviour
 	private Renderer[] weaponRenderers; //Field offset: 0x68
 	[SerializeField]
 	private Material basePlayerMaterial; //Field offset: 0x70
-	private bool 丛丘世丁丐业七丙丆; //Field offset: 0x78
-	private int 丙丘丅上丅丅上专且; //Field offset: 0x7C
+	private bool 丌丕七丁下三丛丈东; //Field offset: 0x78
+	private int 丝丑丂丈上下丏三三; //Field offset: 0x7C
 
-	internal static HFMTransformationClip 丑一三丏不丞上丅万
+	internal static HFMTransformationClip 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 54
 	}
@@ -54,12 +54,12 @@ internal sealed class HFMTransformationClip : MonoBehaviour
 
 	internal void Update() { }
 
-	internal static HFMTransformationClip 丌丗丆丌不丑丝世下() { }
+	internal void 丒丅丛丁丑丏丆一七() { }
 
-	internal void 丒丞丞丏专丂专上下() { }
+	internal static HFMTransformationClip 专丅丈丅丗七一丕丛() { }
 
-	internal void 丘万七上丙丛丑丒丛() { }
+	internal void 丕丟丑丏东不七丒万() { }
 
-	internal void 东万丂丝丁东三丗丂() { }
+	internal void 丟且上七丗专丗下丏() { }
 
 }

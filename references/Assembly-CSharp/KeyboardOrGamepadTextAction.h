@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"KeyboardOrGamepadTextAction"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
     {"KeyboardOrGamepadTextAction"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 20, -1},
     {"KeyboardOrGamepadTextAction"sv, "method"sv, "UpdateText"sv, "public void UpdateText() { }"sv, ""sv, 22, -1},
-    {"KeyboardOrGamepadTextAction"sv, "method"sv, "七与丙丕丕丅丌专丟"sv, "private void 七与丙丕丕丅丌专丟(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 24, -1},
+    {"KeyboardOrGamepadTextAction"sv, "method"sv, "丂三丆与东丟与丞三"sv, "private void 丂三丆与东丟与丞三(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 24, -1},
 }};
 }

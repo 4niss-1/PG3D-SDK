@@ -3,15 +3,15 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class WeaponSpeedUpController : AdsRewardWatchController
 {
-	private const string 丑丅丝丌丙丒上丟世; //Field offset: 0x0
-	private static WeaponSpeedUpController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private const string 万上七专丝丗丕丛丏; //Field offset: 0x0
+	private static WeaponSpeedUpController 丞世世丟丐下丛丒丌; //Field offset: 0x0
 
-	internal static WeaponSpeedUpController 丑一三丏不丞上丅万
+	internal static WeaponSpeedUpController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 78
 	}
 
-	protected virtual string 且丙丐丙丞丗丞七丕
+	protected virtual string 东丈丕丘丟丅丒三丙
 	{
 		 get { } //Length: 44
 	}
@@ -20,25 +20,25 @@ internal sealed class WeaponSpeedUpController : AdsRewardWatchController
 
 	private WeaponSpeedUpController() { }
 
-	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
+	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
 
 	public bool AreAdcAvailable() { }
 
 	private void Awake() { }
 
-	public virtual void ResetReward(int 与丟丒下上世丒丗上) { }
+	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
 
-	public void SetRewardParent(GameObject 不丘丗世丛丗丈不丏) { }
+	public void SetRewardParent(GameObject 上丈丛丕丙三丆下丙) { }
 
 	public virtual bool TryShowAdcInterface() { }
 
-	protected virtual string 丌丂上丘丟丌丗东丒() { }
+	internal static KeyValuePair<DateTime, Int32> 七与专且且丏与上丄() { }
 
-	internal static WeaponSpeedUpController 丌丗丆丌不丑丝世下() { }
+	protected virtual string 丒且万业丒不丌业丛() { }
+
+	internal static WeaponSpeedUpController 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	private void 丕丁下丗丏丂下丗丗(object 丑丝东不且丂七且丞, 丒业丌丏丒丌三七丘 丝一丒丙丕丄一丙丙) { }
-
-	internal static KeyValuePair<DateTime, Int32> 丞丈七东且业丟丈丝() { }
+	private void 业丈世丈丞业万与丐(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
 
 }

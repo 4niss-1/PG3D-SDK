@@ -2,14 +2,25 @@ namespace Rilisoft;
 
 public class WindowAnimator : MonoBehaviour
 {
-	internal enum 一下下下与丈丅业七 : int
+	internal enum 丄丌三丟专丗丁丄东 : int
 	{
 		Forward = 0,
 		Backward = 1,
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丆七丙丙世上与三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丘丆丕丌世丘丝东
+	{
+		public bool isPlaying; //Field offset: 0x10
+
+		public 丈丘丆丕丌世丘丝东() { }
+
+		internal void 丈丗万丏东与专丑三(GameObject o) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丕三丘与丟丈丈丈东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +41,7 @@ public class WindowAnimator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丆七丙丙世上与三(int <>1__state) { }
+		public 丕三丘与丟丈丈丈东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,7 +60,7 @@ public class WindowAnimator : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丆丅下丒三丌不七丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丁丒丕丞丝丄丞世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -70,7 +81,7 @@ public class WindowAnimator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆丅下丒三丌不七丅(int <>1__state) { }
+		public 丛丁丒丕丞丝丄丞世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -88,33 +99,22 @@ public class WindowAnimator : MonoBehaviour
 
 	}
 
+	private Coroutine 丟丂丛丐丄业业三东; //Field offset: 0x20
+	private Coroutine 丙下与且东丏丟且丑; //Field offset: 0x28
+	private 丒丝丗丕下专丞丘丄[] 丏业且世一丟与丈丞; //Field offset: 0x30
 	[CompilerGenerated]
-	private sealed class 丌丙丌丌丄业丛丞丕
-	{
-		public bool isPlaying; //Field offset: 0x10
-
-		public 丌丙丌丌丄业丛丞丕() { }
-
-		internal void 丏丛下丐东丒丛丘丝(GameObject o) { }
-
-	}
-
-	private Coroutine 丐丂丄丙七且下丒丌; //Field offset: 0x20
-	private Coroutine 丒七丒丘东丈丄三一; //Field offset: 0x28
-	private 丛七上专丄七丁与丈[] 丝丕丆三且丘丅东与; //Field offset: 0x30
+	private 丄丌三丟专丗丁丄东 <丂七丐丏丈丈丈丛丑>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private 一下下下与丈丅业七 <丟丙不丙专丙丁丁且>k__BackingField; //Field offset: 0x38
+	private float <且专丟丄不丟下东丗>k__BackingField; //Field offset: 0x3C
 	[CompilerGenerated]
-	private float <丑且丑上一丁丝七丗>k__BackingField; //Field offset: 0x3C
-	[CompilerGenerated]
-	private Action<Boolean, 一下下下与丈丅业七> 下丙丒丒丏丒丄丒业; //Field offset: 0x40
+	private Action<Boolean, 丄丌三丟专丗丁丄东> 丁丄丕下丕丄丁丛上; //Field offset: 0x40
 	[SerializeField]
 	private float _animationTime; //Field offset: 0x48
 	[SerializeField]
 	private AnimationCurve _scaleCurve; //Field offset: 0x50
-	private GameObject[] 丐丗且业丙丅丙专丝; //Field offset: 0x58
+	private GameObject[] 七东丂东丈丙专丏丏; //Field offset: 0x58
 
-	public event Action<Boolean, 一下下下与丈丅业七> 下丙丒丒丏丒丄丒业
+	public event Action<Boolean, 丄丌三丟专丗丁丄东> 丁丄丕下丕丄丁丛上
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -122,20 +122,7 @@ public class WindowAnimator : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public bool 丈丘且丘丏七丗丅与
-	{
-		 get { } //Length: 9
-	}
-
-	public private 一下下下与丈丅业七 上七七丑丂丌下丛丌
-	{
-		[CompilerGenerated]
-		 get { } //Length: 4
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	public private float 丗万丄不丞丙专丈丆
+	public private float 丁上丁丌丒丙上丟丂
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -143,19 +130,32 @@ public class WindowAnimator : MonoBehaviour
 		private set { } //Length: 6
 	}
 
+	public bool 七丐丘丑丐丁丅丆丐
+	{
+		 get { } //Length: 9
+	}
+
+	public private 丄丌三丟专丗丁丄东 东丂丁丏专且上丙与
+	{
+		[CompilerGenerated]
+		 get { } //Length: 4
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
 	public WindowAnimator() { }
 
 	[CompilerGenerated]
-	public void add_OnAnimationStateChanged(Action<Boolean, 一下下下与丈丅业七> 丞丟丙丅下万丒丙七) { }
+	public void add_OnAnimationStateChanged(Action<Boolean, 丄丌三丟专丗丁丄东> 丒丂丐丘丂三丅丐丕) { }
 
-	public void Animate(Vector3 丌丆丆丘丞丁一丘且, 一下下下与丈丅业七 下上专丟专丐丅丅丐, bool 丄丁丏上七丅丕丒丂 = false) { }
+	public void Animate(Vector3 丟丛上丗三丒丗丘丁, 丄丌三丟专丗丁丄东 三与丙丘丕上丝业丅, bool 丙下专丑丐丘三丌三 = false) { }
 
-	public void Animate(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, 一下下下与丈丅业七 下上专丟专丐丅丅丐, bool 丄丁丏上七丅丕丒丂 = false) { }
+	public void Animate(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, 丄丌三丟专丗丁丄东 三与丙丘丕上丝业丅, bool 丙下专丑丐丘三丌三 = false) { }
 
 	public bool get_AnimationPlaying() { }
 
 	[CompilerGenerated]
-	public 一下下下与丈丅业七 get_Direction() { }
+	public 丄丌三丟专丗丁丄东 get_Direction() { }
 
 	[CompilerGenerated]
 	public float get_PlayProgress() { }
@@ -163,20 +163,20 @@ public class WindowAnimator : MonoBehaviour
 	private void OnDisable() { }
 
 	[CompilerGenerated]
-	public void remove_OnAnimationStateChanged(Action<Boolean, 一下下下与丈丅业七> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnAnimationStateChanged(Action<Boolean, 丄丌三丟专丗丁丄东> 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(丕三丘与丟丈丈丈东))]
+	private IEnumerator 丂丝丏丅丙丞与丘七(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁) { }
+
+	private void 七东丗七万世万丐下(bool 丏丈丌丘丛丏丘专且) { }
+
+	[IteratorStateMachine(typeof(丛丁丒丕丞丝丄丞世))]
+	private IEnumerator 丗不丕丟丁丄世上丙(bool 三丏丁不丟丁丑丞丝) { }
 
 	[CompilerGenerated]
-	private void 一丟一丄七丐丗丙丕(一下下下与丈丅业七 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(丁丆七丙丙世上与三))]
-	private IEnumerator 丄丁丒丁丂上丏丈丌(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且) { }
-
-	[IteratorStateMachine(typeof(丆丅下丒三丌不七丅))]
-	private IEnumerator 下七丅丛一与七丝丂(bool 丗丌不丛丅丄丝丈丝) { }
+	private void 丕七丆一丝丑业与与(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 与丂世丂丈丕丅专丏(float 丞丟丙丅下万丒丙七) { }
-
-	private void 丐丑丝七丟七丞丂七(bool 丕下丈上丁下丁七丟) { }
+	private void 东下丘丂下丘丆丂丑(丄丌三丟专丗丁丄东 丒丂丐丘丂三丅丐丕) { }
 
 }

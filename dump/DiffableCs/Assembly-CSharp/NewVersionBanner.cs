@@ -3,7 +3,7 @@
 internal sealed class NewVersionBanner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈东丈业不且丄不三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丂专世万与丘丅丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class NewVersionBanner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈东丈业不且丄不三(int <>1__state) { }
+		public 丒丂专世万与丘丅丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,14 +42,14 @@ internal sealed class NewVersionBanner : MonoBehaviour
 
 	}
 
-	internal static bool 不丈丈丟东丛东且丛; //Field offset: 0x0
-	private const string 东丁东丅丕丄丆三丟; //Field offset: 0x0
-	internal static bool 丆上三一丐丘丄丑丝; //Field offset: 0x1
+	internal static bool 丒丑丏七丑丅上丆一; //Field offset: 0x0
+	private const string 丛丙丂业下丗丁丗丐; //Field offset: 0x0
+	internal static bool 三万丙且丁业三丐七; //Field offset: 0x1
 	[CompilerGenerated]
-	private static bool <丌万丄三丛丈七丘三>k__BackingField; //Field offset: 0x2
+	private static bool <丕丌丝上且不万上丏>k__BackingField; //Field offset: 0x2
 	[CompilerGenerated]
-	private static bool <且且不丝且三丂丑丙>k__BackingField; //Field offset: 0x3
-	private static Action 世丕七丑且丙上万不; //Field offset: 0x8
+	private static bool <丅丐与丘丁丟世丑专>k__BackingField; //Field offset: 0x3
+	private static Action 丘丈七丒世丞丌下丄; //Field offset: 0x8
 	[SerializeField]
 	private GameObject buttonUpdateNow; //Field offset: 0x20
 	[SerializeField]
@@ -68,27 +68,27 @@ internal sealed class NewVersionBanner : MonoBehaviour
 	private UITexture _texture; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _steamUpdateHint; //Field offset: 0x60
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x68
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x68
 
-	internal static bool 上丂业丂且世丘上七
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 79
-		[CompilerGenerated]
-		private set { } //Length: 84
-	}
-
-	internal static bool 不丈丈业丌丙七丟丘
+	internal static bool 丙丐丐业丗丟且不东
 	{
 		internal get { } //Length: 776
 	}
 
-	internal static bool 丟上丛丁丄世丘丒丐
+	internal static bool 东与丄下不丒丆丈丙
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
 		[CompilerGenerated]
 		internal set { } //Length: 84
+	}
+
+	internal static bool 丟丞且丆丐丕丝丄丄
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 79
+		[CompilerGenerated]
+		private set { } //Length: 84
 	}
 
 	private static NewVersionBanner() { }
@@ -124,32 +124,32 @@ internal sealed class NewVersionBanner : MonoBehaviour
 	public void U_Youtube() { }
 
 	[CompilerGenerated]
-	internal static bool 丁一上七世丑丒下丌() { }
-
-	[IteratorStateMachine(typeof(丈东丈业不且丄不三))]
-	private IEnumerator 丁专丘丘丄下丞丏丈(VersionChange 七且丏东丛丅专且且) { }
-
-	internal static void 丂三丁丗丘丛与下丁(Transform 上丅丟丂丌东丛下丝, Action 丞丏丙丛丛丘上与丘 = null) { }
+	internal static bool 一一专七与丒丙丕丅() { }
 
 	[CompilerGenerated]
-	internal static bool 七上上三万业专东丄() { }
-
-	private void 丅三丏丂且丘丒丁丘() { }
-
-	private static void 丅丕世世丌丏上丞且() { }
-
-	private void 丈万世业丞世丝业丘(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
+	internal static bool 丁世丏七丂丗丒不丁() { }
 
 	[CompilerGenerated]
-	internal static void 三丞丅丟丞丟丗丝丞(bool 丞丟丙丅下万丒丙七) { }
+	internal static void 丅丘丝丛丟七一丗七(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丆丘丕专丙与专丂下(bool 丐万丒丏丐上三东丛) { }
+
+	private static void 上丅丄专丘世丘丒不() { }
+
+	internal static void 下丘丕万丕丒丁丏三(Transform 丟上下不一业东万上, Action 丈丝丛上业丅丂丛丗 = null) { }
+
+	[IteratorStateMachine(typeof(丒丂专世万与丘丅丐))]
+	private IEnumerator 不下且业下万丙丟丈(VersionChange 专丂丛丑上丒丄丏丑) { }
 
 	[CompilerGenerated]
-	private static void 不丒丕丑业丂丝七一(bool 丞丟丙丅下万丒丙七) { }
+	private static void 丑丑三丗丝丟丘丅下(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 与丞丑丒七丁丅丅下() { }
+	private void 专三丌东丑业丄下三(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
 
-	private void 丐万丛丆丐丁丗丄丐(bool 丝丝东丛丝与丟丁七) { }
+	private static void 丘下丟丏丐丐万下七() { }
 
-	private static void 世丏丝丈丌三丈丅业() { }
+	private void 业与丙万丝上东世丌() { }
+
+	internal static bool 丞一丌专丄业丏丄丘() { }
 
 }

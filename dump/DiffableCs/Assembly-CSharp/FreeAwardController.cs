@@ -2,23 +2,23 @@
 
 internal class FreeAwardController : MonoBehaviour
 {
-	private static FreeAwardController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private static FreeAwardController 丞世世丟丐下丛丒丌; //Field offset: 0x0
 	public Camera renderCamera; //Field offset: 0x20
-	private UICamera 业上丘世上专三业与; //Field offset: 0x28
+	private UICamera 上丄丆丘丗丞丄丆丗; //Field offset: 0x28
 
-	internal static bool 丁丒上一丒万上丆业
-	{
-		internal get { } //Length: 3
-	}
-
-	internal static FreeAwardController 丑一三丏不丞上丅万
+	internal static FreeAwardController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 78
 	}
 
-	internal UICamera 丕丏丆丌丟丝上丏下
+	internal UICamera 与丂丂丁丅丛丈七业
 	{
 		internal get { } //Length: 194
+	}
+
+	internal static bool 丘不丘与丅丂且丙丄
+	{
+		internal get { } //Length: 3
 	}
 
 	private static FreeAwardController() { }
@@ -29,12 +29,12 @@ internal class FreeAwardController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal bool 丁丟丑丄下丒丅丒丌() { }
+	internal UICamera 丄丄不丟丐丟下一丝() { }
 
-	internal static FreeAwardController 丌丗丆丌不丑丝世下() { }
+	internal static bool 上丒丗业专且世三丟() { }
 
-	internal UICamera 不七七丈三东丈且丕() { }
+	internal static FreeAwardController 专丅丈丅丗七一丕丛() { }
 
-	internal static bool 丙丏业丙丂丄世一丅() { }
+	internal bool 世丛与不丝丞丆丄与() { }
 
 }

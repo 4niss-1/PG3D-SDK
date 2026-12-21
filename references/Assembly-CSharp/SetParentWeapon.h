@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SetParentWeapon.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "SetParentWeapon"sv, "internal sealed class SetParentWeapon : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SetParentWeapon"sv, "field"sv, "丘丌三丝丆丙一专丈"sv, "private bool 丘丌三丝丆丙一专丈; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"SetParentWeapon"sv, "field"sv, "丛专丆丏上丒丙丆丌"sv, "private bool 丛专丆丏上丒丙丆丌; //Field offset: 0x21"sv, ""sv, 6, 33},
-    {"SetParentWeapon"sv, "field"sv, "丑丐东且不丁上丛丛"sv, "private bool 丑丐东且不丁上丛丛; //Field offset: 0x22"sv, ""sv, 7, 34},
-    {"SetParentWeapon"sv, "field"sv, "世丄与丛丌丑且世业"sv, "private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"SetParentWeapon"sv, "field"sv, "专丗丆丈丏三丆丝丏"sv, "private bool 专丗丆丈丏三丆丝丏; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SetParentWeapon"sv, "field"sv, "丙丏且丅一丟东丛丕"sv, "private bool 丙丏且丅一丟东丛丕; //Field offset: 0x21"sv, ""sv, 6, 33},
+    {"SetParentWeapon"sv, "field"sv, "万丐丝三且丁七世丐"sv, "private bool 万丐丝三且丁七世丐; //Field offset: 0x22"sv, ""sv, 7, 34},
+    {"SetParentWeapon"sv, "field"sv, "丙一丝丑下丑丞丈与"sv, "private PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"SetParentWeapon"sv, "method"sv, "SetParentWeapon"sv, "public SetParentWeapon() { }"sv, ""sv, 10, -1},
     {"SetParentWeapon"sv, "method"sv, "SetParent"sv, "private void SetParent() { }"sv, ""sv, 12, -1},
     {"SetParentWeapon"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},

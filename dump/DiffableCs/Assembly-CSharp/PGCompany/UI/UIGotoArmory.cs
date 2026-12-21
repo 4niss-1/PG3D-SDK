@@ -12,22 +12,22 @@ internal sealed class UIGotoArmory : ViewComponent<Object>
 
 		public <>c() { }
 
-		internal void 七且丘丟不东丞丝与() { }
+		internal void 丕丛丂丘丑专丅丘丐() { }
 
 	}
 
 	[SerializeField]
 	private CategoryNames _shopCategory; //Field offset: 0x30
-	private ShopNGUIController 丝丕丞丘丑丐丞丁三; //Field offset: 0x38
+	private ShopNGUIController 不万不丐丘且丅丙下; //Field offset: 0x38
 
 	public UIGotoArmory() { }
 
 	public void U_Click() { }
 
-	private void 丆丐丒丄世七一丒业() { }
+	private void 丂不三不三丐丐丒丏() { }
 
-	protected virtual void 丒世丕丞丛丂三丒丆() { }
+	protected virtual void 不万丐业丄丘丁不丝() { }
 
-	private void 丕丗丘三丟丌不东丄() { }
+	private void 不丐丑业业丆丑丝丈() { }
 
 }

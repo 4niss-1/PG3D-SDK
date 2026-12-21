@@ -2,9 +2,9 @@
 
 internal sealed class ClanTank_BuildingUI_Controller : Base_BuildingUI_Controller
 {
-	private ClanTestMatchBanner 丐丟不世丕上丐丛丝; //Field offset: 0x78
+	private ClanTestMatchBanner 且一三业东丐丛万七; //Field offset: 0x78
 
-	private ClanTestMatchBanner 丐丏业万业丄丕丐丗
+	private ClanTestMatchBanner 东丙丟业且丟且世丞
 	{
 		private get { } //Length: 367
 	}
@@ -17,15 +17,15 @@ internal sealed class ClanTank_BuildingUI_Controller : Base_BuildingUI_Controlle
 
 	public virtual int GetCurrentEnergy() { }
 
-	public virtual float GetCurrentEnergyMagnifier(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual float GetCurrentEnergyMagnifier(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual int GetCurrentItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetCurrentItemEnergy(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual int GetInstalledItemsCount(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetInstalledItemsCount(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public virtual int GetMaxEnegrgy() { }
 
-	public virtual int GetPreviousItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetPreviousItemEnergy(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public virtual void OnBackButton() { }
 
@@ -33,27 +33,27 @@ internal sealed class ClanTank_BuildingUI_Controller : Base_BuildingUI_Controlle
 
 	public virtual void OnItemUpgrade() { }
 
-	public virtual void PlaceButtonPressed(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual void PlaceButtonPressed(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual bool PlacedOnSelected(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual bool PlacedOnSelected(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual void RemoveButtonPressed(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual void RemoveButtonPressed(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	protected virtual void Start() { }
 
 	public virtual void TestConnect() { }
 
-	internal virtual bool 丁丅丝上世丗丈丞丘(string 上东丏世丄业七丄世) { }
+	private ClanTestMatchBanner 一业下丁业丌丈丕一() { }
 
-	private ClanTestMatchBanner 下东丂世与丅丞一丆() { }
+	internal virtual 三丑丏丑丕丅丕与不 不一丈业专丛丟丁丄() { }
 
-	internal virtual 丁丗七丛丑万三丙三 丌丄丁不丕丄丏丙丙() { }
+	private void 不丅一三三世丞丒丘() { }
 
-	internal virtual void 且丒丈万丁七丂一丞() { }
+	internal virtual void 不丘万丛下丆丘万丂() { }
 
 	[CompilerGenerated]
-	private void 且丛下七丝不丘丌丌() { }
+	private void 丏丈万丂丗丘三丘丁() { }
 
-	private void 丛丙丘七业与且与丆() { }
+	internal virtual bool 丕丐世丅丘丈丌丝且(string 丂丏丙丛丈一不丅上) { }
 
 }

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UIKitTimer.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "UIKitTimer"sv, "public class UIKitTimer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.UIKitTimer"sv, "field"sv, "丂且丝不七丁上三丒"sv, "private const float 丂且丝不七丁上三丒; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.UIKitTimer"sv, "field"sv, "丘丈丝丘且七丛七与"sv, "private const int 丘丈丝丘且七丛七与; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"PGCompany.UIKitTimer"sv, "field"sv, "丒丁丛三丗丞专丑丘"sv, "private const int 丒丁丛三丗丞专丑丘; //Field offset: 0x0"sv, ""sv, 7, 0},
-    {"PGCompany.UIKitTimer"sv, "field"sv, "丞丕丌且丏丄万丁三"sv, "private const int 丞丕丌且丏丄万丁三; //Field offset: 0x0"sv, ""sv, 8, 0},
+    {"PGCompany.UIKitTimer"sv, "field"sv, "丐东一上丆丕下万与"sv, "private const float 丐东一上丆丕下万与; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.UIKitTimer"sv, "field"sv, "丗下丆世三下下七丒"sv, "private const int 丗下丆世三下下七丒; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PGCompany.UIKitTimer"sv, "field"sv, "丛丈丈丅不上丏丂丁"sv, "private const int 丛丈丈丅不上丏丂丁; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"PGCompany.UIKitTimer"sv, "field"sv, "七万丘下丕丘丌专丟"sv, "private const int 七万丘下丕丘丌专丟; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"PGCompany.UIKitTimer"sv, "method"sv, "UIKitTimer"sv, "public UIKitTimer() { }"sv, ""sv, 10, -1},
-    {"PGCompany.UIKitTimer"sv, "method"sv, "SetSize"sv, "public void SetSize(int 丟且丗与丙丛七丗万, int 丐万丘业不一丏且上) { }"sv, ""sv, 12, -1},
-    {"PGCompany.UIKitTimer"sv, "method"sv, "SetText"sv, "public void SetText(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 14, -1},
-    {"PGCompany.UIKitTimer"sv, "method"sv, "丐不丐丞业丘一世世"sv, "private UILabel 丐不丐丞业丘一世世() { }"sv, ""sv, 16, -1},
+    {"PGCompany.UIKitTimer"sv, "method"sv, "SetSize"sv, "public void SetSize(int 丗丕丒丏业丐三丗丟, int 与下一东丟丕业丞丑) { }"sv, ""sv, 12, -1},
+    {"PGCompany.UIKitTimer"sv, "method"sv, "SetText"sv, "public void SetText(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 14, -1},
+    {"PGCompany.UIKitTimer"sv, "method"sv, "业丄丐丛丄丘丏丅丏"sv, "private UILabel 业丄丐丛丄丘丏丅丏() { }"sv, ""sv, 16, -1},
 }};
 }

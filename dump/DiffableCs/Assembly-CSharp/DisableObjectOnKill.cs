@@ -13,6 +13,6 @@ internal sealed class DisableObjectOnKill : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 世丏丏七丒丘丄东丏() { }
+	private void 丙与丕丅万丄七丐一() { }
 
 }

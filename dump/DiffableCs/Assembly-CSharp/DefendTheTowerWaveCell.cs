@@ -31,6 +31,6 @@ internal sealed class DefendTheTowerWaveCell : PGBehaviour
 
 	public void SetCellStateAsSelected() { }
 
-	private void 丗丆丝丈丝专丐丄丈() { }
+	private void 业丗不丟七三丕丏丁() { }
 
 }

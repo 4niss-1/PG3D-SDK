@@ -12,72 +12,72 @@ public class WidgetLayoutBearingWidget : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丄丞丛一丞专且专丞(ValueTuple<UIWidget, GameObject> x) { }
+		internal bool 丝丟丅丌丝丌三不东(ValueTuple<UIWidget, GameObject> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七一万不丁丐与丕三
-	{
-		public float result; //Field offset: 0x10
-		public int activeCount; //Field offset: 0x14
-
-		public 七一万不丁丐与丕三() { }
-
-		internal void 丛万丗丗丄丁万上丏(ValueTuple<UIWidget, GameObject> x) { }
-
-		internal void 丝不世且专一东专七(ValueTuple<UIWidget, GameObject> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
+	private sealed class 丅丗丙丗专丘三下丕
 	{
 		public UIWidget elementBearingWidget; //Field offset: 0x10
 
-		public 丄上世丙一丝丟丗东() { }
+		public 丅丗丙丗专丘三下丕() { }
 
-		internal bool 丟业不丗丁上上丐东(ValueTuple<UIWidget, GameObject> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
-	{
-		public GameObject element; //Field offset: 0x10
-
-		public 丆世丂丒东丙丙上丄() { }
-
-		internal bool 丟业不丗丁上上丐东(ValueTuple<UIWidget, GameObject> x) { }
+		internal bool 丈丟三东丗世下丂丝(ValueTuple<UIWidget, GameObject> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丌丒三丗万万丈丅
+	private sealed class 丈丈丏丐丗且丟丕丗
 	{
 		public UIWidget elementBearingWidget; //Field offset: 0x10
 		public GameObject element; //Field offset: 0x18
 
-		public 下丌丒三丗万万丈丅() { }
+		public 丈丈丏丐丗且丟丕丗() { }
 
-		internal bool 丞专丁丄丂丆丁丂丈(ValueTuple<UIWidget, GameObject> x) { }
+		internal bool 丝世丑丟丌丏七丅丌(ValueTuple<UIWidget, GameObject> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 上东下七上丛丏一东
 	{
-		public int activeCount; //Field offset: 0x10
+		public GameObject element; //Field offset: 0x10
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 上东下七上丛丏一东() { }
 
-		internal void 丐东丁丌丛七丛万丐(ValueTuple<UIWidget, GameObject> x) { }
-
-		internal void 东丕与丈丁丈专丅与(ValueTuple<UIWidget, GameObject> x) { }
+		internal bool 丈丟三东丗世下丂丝(ValueTuple<UIWidget, GameObject> x) { }
 
 	}
 
-	public 丏万丂万丈万且下不 layoutType; //Field offset: 0x50
+	[CompilerGenerated]
+	private sealed class 丗丂丞专东丞一三丟
+	{
+		public int activeCount; //Field offset: 0x10
+
+		public 丗丂丞专东丞一三丟() { }
+
+		internal void 丂丆丌丑丝下丟业丐(ValueTuple<UIWidget, GameObject> x) { }
+
+		internal void 且丒丑不不丒与丌丘(ValueTuple<UIWidget, GameObject> x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝丗丒丏丛三业丛丒
+	{
+		public float result; //Field offset: 0x10
+		public int activeCount; //Field offset: 0x14
+
+		public 丝丗丒丏丛三业丛丒() { }
+
+		internal void 丐不下丅三丝丌丁丙(ValueTuple<UIWidget, GameObject> x) { }
+
+		internal void 东丛一丘三丏丕世丟(ValueTuple<UIWidget, GameObject> x) { }
+
+	}
+
+	public 丑业丙丒下且丈下三 layoutType; //Field offset: 0x50
 	public float spacing; //Field offset: 0x54
 	[FormerlySerializedAs("useHalfSize")]
 	public bool elementPivotAtCenter; //Field offset: 0x58
@@ -85,27 +85,27 @@ public class WidgetLayoutBearingWidget : PGBehaviour
 
 	public WidgetLayoutBearingWidget() { }
 
-	public void AddElement(UIWidget 丐下专与丁丞上一专, GameObject 与丘丒丑丅且丟丄丑) { }
+	public void AddElement(UIWidget 丄丗与丘丙丗七丟下, GameObject 丑丝上丘丄丗一东万) { }
 
 	public void CollectWidgets() { }
 
 	public int GetCount() { }
 
-	public float GetSize(UIWidget 一丟业丝七丕与三东) { }
+	public float GetSize(UIWidget 业丑三丂丕丄与下世) { }
 
 	public float GetSize() { }
 
-	public void RemoveAll(bool 专与丂丙丅万东丂丘) { }
+	public void RemoveAll(bool 丁丅丆丁丘七丟专丗) { }
 
-	public void RemoveElement(GameObject 与丘丒丑丅且丟丄丑, bool 专与丂丙丅万东丂丘) { }
+	public void RemoveElement(GameObject 丑丝上丘丄丗一东万, bool 丁丅丆丁丘七丟专丗) { }
 
-	public void RemoveElement(UIWidget 丐下专与丁丞上一专, bool 专与丂丙丅万东丂丘) { }
+	public void RemoveElement(UIWidget 丄丗与丘丙丗七丟下, bool 丁丅丆丁丘七丟专丗) { }
 
 	[ContextMenu("Reposition")]
 	public void Reposition() { }
 
-	private void 上丆且丈东丆丑业七(float 丞丟丙丅下万丒丙七) { }
+	private void 丑一丐丄丘与业丏专(float 丒丂丐丘丂三丅丐丕) { }
 
-	private Vector3 丒世丁丁专丌业丄世(UIWidget 一丟业丝七丕与三东) { }
+	private Vector3 丙丈七三丝丈七世上(UIWidget 业丑三丂丕丄与下世) { }
 
 }

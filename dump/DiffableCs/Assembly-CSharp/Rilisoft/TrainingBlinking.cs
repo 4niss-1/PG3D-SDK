@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 internal sealed class TrainingBlinking : MonoBehaviour
 {
-	private TouchButton 丅业丅丑丂丒丕下世; //Field offset: 0x20
+	private TouchButton 上丁丁且下丒丙丛业; //Field offset: 0x20
 
 	public TrainingBlinking() { }
 
@@ -12,6 +12,6 @@ internal sealed class TrainingBlinking : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetButton(TouchButton 丑丑东且上不丅丛丙) { }
+	public void SetButton(TouchButton 丑丈丈丂丄丟东丁丄) { }
 
 }

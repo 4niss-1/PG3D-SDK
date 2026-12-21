@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PlacebleItemSubcategoryButton"sv, "field"sv, "icon"sv, "private UISprite icon; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"PlacebleItemSubcategoryButton"sv, "field"sv, "notifContainer"sv, "private GameObject notifContainer; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
     {"PlacebleItemSubcategoryButton"sv, "field"sv, "notifCountLabel"sv, "private UILabel notifCountLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 13, 112},
-    {"PlacebleItemSubcategoryButton"sv, "field"sv, "丁万专世不下七三丞"sv, "private int 丁万专世不下七三丞; //Field offset: 0x78"sv, ""sv, 14, 120},
+    {"PlacebleItemSubcategoryButton"sv, "field"sv, "万丗且丄丑且一丈丞"sv, "private int 万丗且丄丑且一丈丞; //Field offset: 0x78"sv, ""sv, 14, 120},
     {"PlacebleItemSubcategoryButton"sv, "method"sv, "PlacebleItemSubcategoryButton"sv, "public PlacebleItemSubcategoryButton() { }"sv, ""sv, 16, -1},
-    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丈丑丆东丄丙万一丛"sv, "internal void 丈丑丆东丄丙万一丛() { }"sv, ""sv, 18, -1},
-    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丌丏丘丅七丙丑万丐"sv, "internal void 丌丏丘丅七丙丑万丐(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 20, -1},
-    {"PlacebleItemSubcategoryButton"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 丝丞丌上丟丏丁一丂, int 上不与三丂丙一丑丕 = 0) { }"sv, ""sv, 22, -1},
-    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丙丑丐下世丕且下丕"sv, "internal void 丙丑丐下世丕且下丕() { }"sv, ""sv, 24, -1},
+    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丅世万丘丛上丆东丄"sv, "internal void 丅世万丘丛上丆东丄(int 世丟下丝万丆丂且与) { }"sv, ""sv, 18, -1},
+    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 三一丗与丒丘丞东丁, int 丟且丗不丟丞七不丆 = 0) { }"sv, ""sv, 20, -1},
+    {"PlacebleItemSubcategoryButton"sv, "method"sv, "丘丝丆七丟且丗丆丕"sv, "internal void 丘丝丆七丟且丗丆丕() { }"sv, ""sv, 22, -1},
+    {"PlacebleItemSubcategoryButton"sv, "method"sv, "东丝不丘三丛三万丒"sv, "internal void 东丝不丘三丛三万丒() { }"sv, ""sv, 24, -1},
 }};
 }

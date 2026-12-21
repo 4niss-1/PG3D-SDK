@@ -5,16 +5,16 @@ public class FixedSlider : MonoBehaviour
 {
 	public UIProgressBar Slider; //Field offset: 0x20
 	[CompilerGenerated]
-	private Vector3 <世丆丒业丕丗丁丒丁>k__BackingField; //Field offset: 0x28
+	private Vector3 <丕丗丌丌丒东丏业丛>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Vector3 <丏万丌上丘丛世与丐>k__BackingField; //Field offset: 0x34
+	private Vector3 <上丙东上丂丆下丕专>k__BackingField; //Field offset: 0x34
 	[CompilerGenerated]
-	private Vector3 <丄丅七丗且丏丗丕丙>k__BackingField; //Field offset: 0x40
-	private UIScrollView 一世丅丄上一丕上丒; //Field offset: 0x50
-	private UIWidget 丑丆且丑上世专东三; //Field offset: 0x58
-	private float 丌丒丈丁丟丙丑丅万; //Field offset: 0x60
+	private Vector3 <七丆丘丈世万丕丕且>k__BackingField; //Field offset: 0x40
+	private UIScrollView 不丄丅一丆万不专不; //Field offset: 0x50
+	private UIWidget 一不丕万丛丙上世上; //Field offset: 0x58
+	private float 不业业万丐丐丗三一; //Field offset: 0x60
 
-	public Vector3 丌且丗丛丘丞丟丑丆
+	public Vector3 万专丝与丈丒下丁丌
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -22,13 +22,13 @@ public class FixedSlider : MonoBehaviour
 		 set { } //Length: 16
 	}
 
-	public UIScrollView 与丈丛丌丒世丒丏不
+	public UIScrollView 不丒丙丞与下丑专丌
 	{
 		 get { } //Length: 5
 		 set { } //Length: 37
 	}
 
-	public Vector3 与丘丄专丕世丛万丌
+	public Vector3 业丑业业不丗丄且丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -36,7 +36,7 @@ public class FixedSlider : MonoBehaviour
 		 set { } //Length: 16
 	}
 
-	public Vector3 丝丆丁七世丘丅专七
+	public Vector3 丛一丌七三丂丒丟丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 19
@@ -62,22 +62,22 @@ public class FixedSlider : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void set_ContentSize(Vector3 丞丟丙丅下万丒丙七) { }
+	public void set_ContentSize(Vector3 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_ScrollView(UIScrollView 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	public void set_StartContentPosition(Vector3 丞丟丙丅下万丒丙七) { }
+	public void set_ScrollView(UIScrollView 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_ViewSize(Vector3 丞丟丙丅下万丒丙七) { }
+	public void set_StartContentPosition(Vector3 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	public void set_ViewSize(Vector3 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
-	public void UpdateSlider(Vector3 世丏下下不一一东丑) { }
+	public void UpdateSlider(Vector3 东下业丙七丞下丞丆) { }
 
-	private void 万与丏专上且丐丗丁() { }
+	private void 丆丐丒丙丌不丅丄不() { }
 
-	private void 万丕七丌丄丌业丈且() { }
+	private void 丐丆丕丈与丁丝世世() { }
 
 }

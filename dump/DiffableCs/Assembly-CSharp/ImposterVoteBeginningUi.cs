@@ -3,7 +3,7 @@
 public class ImposterVoteBeginningUi : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝下丌丕上世与业丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丕下丒丕世丙丗丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class ImposterVoteBeginningUi : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝下丌丕上世与业丏(int <>1__state) { }
+		public 专丕下丒丕世丙丗丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,7 +40,7 @@ public class ImposterVoteBeginningUi : PGBehaviour
 
 	}
 
-	private static readonly int 丕丙三与七三丅上专; //Field offset: 0x0
+	private static readonly int 上上三丛专七丒专万; //Field offset: 0x0
 	[SerializeField]
 	private UILabel[] _topTextLabel; //Field offset: 0x50
 	[SerializeField]
@@ -53,7 +53,7 @@ public class ImposterVoteBeginningUi : PGBehaviour
 	private GameObject _buttonPressedContainer; //Field offset: 0x70
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x78
-	private ImposterVoteController 业丞丙丘与丙丅丘丁; //Field offset: 0x80
+	private ImposterVoteController 丛且下上丅七东丞东; //Field offset: 0x80
 
 	private static ImposterVoteBeginningUi() { }
 
@@ -66,15 +66,15 @@ public class ImposterVoteBeginningUi : PGBehaviour
 	public void OnStartOutroAnimationEvent() { }
 
 	[CompilerGenerated]
-	private bool 丈丕世丂丗丈不丑三() { }
+	private bool 丁丙一专业丙丄丌丌() { }
 
-	internal void 与上丒丐丏丟丆且且(ImposterVoteController 上丈万丄丛丂一一且) { }
+	internal void 丈丕丄丏不专丅专七(ImposterVoteController 丟丑丙丅丌业丆丂丆) { }
 
-	private void 世与丝三丐丞丛丈下() { }
+	private void 丒下一丐丟丝上丁丟() { }
 
-	private void 丛三丄丄万万三万丘() { }
+	private void 丘一下丈丝丞丕丌东() { }
 
-	[IteratorStateMachine(typeof(丝下丌丕上世与业丏))]
-	private IEnumerator 丝万丙且万不丂丘不() { }
+	[IteratorStateMachine(typeof(专丕下丒丕世丙丗丗))]
+	private IEnumerator 丘一丛一丐丘丛丒丝() { }
 
 }

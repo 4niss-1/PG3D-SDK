@@ -3,13 +3,13 @@
 [RequireComponent(typeof(SphereCollider))]
 internal sealed class DirectionalProjectileBarrier : MonoBehaviour
 {
-	private SphereCollider 丌丛七一东丒万下丗; //Field offset: 0x20
-	private float 且丝丒七专丙丙丁丏; //Field offset: 0x28
+	private SphereCollider 丕丒丞上东丟业丑丐; //Field offset: 0x20
+	private float 丁且丐业万世万丛下; //Field offset: 0x28
 
 	public DirectionalProjectileBarrier() { }
 
 	private void Awake() { }
 
-	internal bool 且三丄丟丅三丙业上(Vector3 丄丞上专丑与七丘且) { }
+	internal bool 丟丅与丅专业上丙丙(Vector3 业东丕丛丟不丐万丈) { }
 
 }

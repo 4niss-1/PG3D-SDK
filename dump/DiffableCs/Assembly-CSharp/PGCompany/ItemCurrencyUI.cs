@@ -3,18 +3,18 @@ namespace PGCompany;
 internal sealed class ItemCurrencyUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不一丏丅丗上丐丐丏
+	private sealed class 丆丛丌三丆丟世一丏
 	{
-		public 东业丞丝一丝丑丈丞 currencyIndex; //Field offset: 0x10
+		public 上一不与三东丌丈丟 currencyIndex; //Field offset: 0x10
 
-		public 不一丏丅丗上丐丐丏() { }
+		public 丆丛丌三丆丟世一丏() { }
 
-		internal bool 专上丛丟丗丙丒丕且(ItemCurrencyUI i) { }
+		internal bool 丐专丈专万丕丅丘上(ItemCurrencyUI i) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞万三丐丑丑丒一丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丂万上世丈丈且丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -34,7 +34,7 @@ internal sealed class ItemCurrencyUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞万三丐丑丑丒一丛(int <>1__state) { }
+		public 丐丂万上世丈丈且丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,23 +50,23 @@ internal sealed class ItemCurrencyUI : PGBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
-	private static readonly List<ItemCurrencyUI> 丆世万东丏专且丆专; //Field offset: 0x0
+	private static readonly List<ItemCurrencyUI> 丑专丒东世丂丕上丟; //Field offset: 0x0
 	[SerializeField]
 	private WidgetLayout widgetLayout; //Field offset: 0x50
 	[SerializeField]
 	private UIWidget widget; //Field offset: 0x58
-	private Coroutine 丒与丙下丕丂一三丝; //Field offset: 0x60
-	private Color 丕丟与丝丟专丗丌丘; //Field offset: 0x68
-	private Color 三一丟丄丕业丌上丏; //Field offset: 0x78
+	private Coroutine 万万与三一世丆丟丞; //Field offset: 0x60
+	private Color 且七丂丑三丒东丛丏; //Field offset: 0x68
+	private Color 丅丕丈业丞丗丕丆丏; //Field offset: 0x78
 	[SerializeField]
 	internal bool useItemTexure; //Field offset: 0x88
 	public RewardParticlesReceiver rewardParticlesReceiver; //Field offset: 0x90
-	private 丁下七丅下丙下丝专 且专丆与丞丐业且丑; //Field offset: 0x98
-	private int 业丅一万丕丆世丗三; //Field offset: 0xA0
+	private 丅下丏不丘丐丛丆不 丙丏丟丞丕丏丟不丙; //Field offset: 0x98
+	private int 且丞丐丐七丑丗丏丘; //Field offset: 0xA0
 	[SerializeField]
 	private UIBasicSprite _icon; //Field offset: 0xA8
 	[SerializeField]
@@ -78,15 +78,15 @@ internal sealed class ItemCurrencyUI : PGBehaviour
 	[SerializeField]
 	private float _blinkTime; //Field offset: 0xC4
 
-	internal int 上不丁与下丛丗三丕
+	internal 丅下丏不丘丐丛丆不 与上万丞丒专丟七丘
+	{
+		internal get { } //Length: 8
+	}
+
+	internal int 丟与万上且上与且丟
 	{
 		internal get { } //Length: 7
 		internal set { } //Length: 322
-	}
-
-	internal 丁下七丅下丙下丝专 世丄丞万上丞丞丄丆
-	{
-		internal get { } //Length: 8
 	}
 
 	private static ItemCurrencyUI() { }
@@ -101,29 +101,29 @@ internal sealed class ItemCurrencyUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal static List<ItemCurrencyUI> 一业东业丗丕丁丑丛(东业丞丝一丝丑丈丞 业丅专七丅且丘且丗) { }
+	private void 一丙丏丈丞丌丙三不() { }
 
-	private void 上万下下丗丐且丆丏() { }
+	internal void 丁丐丝丟上丅丛七丘(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal 丁下七丅下丙下丝专 丌丁丌丒丈三丐三丒() { }
+	internal 丅下丏不丘丐丛丆不 三东丕世上丆上且丙() { }
 
-	[IteratorStateMachine(typeof(丞万三丐丑丑丒一丛))]
-	private IEnumerator 丐与丘丞丄丟业三且() { }
+	[IteratorStateMachine(typeof(丐丂万上世丈丈且丄))]
+	private IEnumerator 与世上丝丕丌丌丑不() { }
 
-	private void 丑丞不与丄世丏丕世() { }
+	internal static List<ItemCurrencyUI> 丒专三丁丐业丗丑上(上一不与三东丌丈丟 丑丄丆丆丁不丂丛丁) { }
 
-	internal int 专世上与专丐东丞且() { }
+	private void 且丟一专丂三丌丛一(string 丟丂丄万丘七一丙丘) { }
 
-	private void 丗丂丗不丘东专专丂(string 丒丕东丕丏丒丆丁且) { }
+	private void 丕丏丟世丑丈万丛丂() { }
 
-	private void 且世与业丛业丐丝下() { }
+	internal void 丘丅业丅不丑丟丗丟(丅下丏不丘丐丛丆不 与丏丅七下丝专丘三, int 世丟下丝万丆丂且与, bool 丗且丒三丑丒丂丆三 = false) { }
 
-	internal void 世丅专与且万丌丗七(丁下七丅下丙下丝专 上丆专一三丟丙三专, int 丗丟世下不不丂丄丁, bool 丒丗丂丝丝丆丁丅丅 = false) { }
+	internal void 丘丅业丅不丑丟丗丟(丘东丏不丟七丌一一 下丘丕丄丄一业丅丛, bool 丗且丒三丑丒丂丆三 = false) { }
 
-	internal void 世丅专与且万丌丗七(丘丒七万丁丅下且丆 丆业丞与丑丘一丌专, bool 丒丗丂丝丝丆丁丅丅 = false) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, bool 丗且丒三丑丒丂丆三 = false) { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东, bool 丒丗丂丝丝丆丁丅丅 = false) { }
+	private void 东专一丞三丏丗丒丛() { }
 
-	internal void 东丛丘丘丄丕丙丐下(int 丞丟丙丅下万丒丙七) { }
+	internal int 东丗丏丗丌丈丒丄丆() { }
 
 }

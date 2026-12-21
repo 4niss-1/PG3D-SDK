@@ -3,7 +3,7 @@ namespace Rilisoft;
 public abstract class FortItemEffectPerInterval : FortItemEffectHandler
 {
 	[CompilerGenerated]
-	private sealed class 丒业丆丈丁下丐丘丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丝万丛丌东丘丈丆 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public abstract class FortItemEffectPerInterval : FortItemEffectHandler
 		}
 
 		[DebuggerHidden]
-		public 丒业丆丈丁下丐丘丟(int <>1__state) { }
+		public 世丝万丛丌东丘丈丆(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,12 +41,12 @@ public abstract class FortItemEffectPerInterval : FortItemEffectHandler
 
 	}
 
-	protected 丝世万专不且丑七丕 丄丈丟丈丙下且丘且; //Field offset: 0x30
+	protected 丛丝上丂世丁丒万丝 上丟七丒东丁丙三上; //Field offset: 0x30
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	protected float TimeLeft; //Field offset: 0x38
 
-	protected abstract long 丐丗专东七且丈三丝
+	protected abstract long 丅丁丅一且丗丁丆丁
 	{
 		 get { } //Length: 0
 	}
@@ -57,13 +57,13 @@ public abstract class FortItemEffectPerInterval : FortItemEffectHandler
 
 	public virtual void Remove() { }
 
-	protected abstract bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
+	protected abstract bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
 
-	[IteratorStateMachine(typeof(丒业丆丈丁下丐丘丟))]
-	private IEnumerator 丅万丞丂东七与丂丌() { }
+	protected abstract long 专且业丆丙丙丒丒丙() { }
 
-	protected abstract long 三丘东丛与丁三不丕() { }
+	protected virtual void 丘丅业丅不丑丟丗丟() { }
 
-	protected virtual void 世丅专与且万丌丗七() { }
+	[IteratorStateMachine(typeof(世丝万丛丌东丘丈丆))]
+	private IEnumerator 东丅丐丄丞丛且丏丅() { }
 
 }

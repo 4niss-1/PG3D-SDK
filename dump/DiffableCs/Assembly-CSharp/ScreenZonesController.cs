@@ -14,44 +14,44 @@ internal sealed class ScreenZonesController : MonoBehaviour
 
 	}
 
-	private class 丂丕七丞丕丏丄丁七
+	private class 丂上下不丕丒且万丘
 	{
-		internal Vector3 上丁丄东专丅丂丏下; //Field offset: 0x10
-		internal Vector2[] 一丟丏丐丏丗且丌丛; //Field offset: 0x20
-		internal bool 丝丒且丟丕丟且一与; //Field offset: 0x28
+		internal Vector3 七万丁丞丒丒丘丛万; //Field offset: 0x10
+		internal Vector2[] 与不丟不丞下且丝丟; //Field offset: 0x20
+		internal bool 丄丕丂丕专丁丅上丘; //Field offset: 0x28
 
-		public 丂丕七丞丕丏丄丁七() { }
+		public 丂上下不丕丒且万丘() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 七东东上下下不丏万
-	{
-		public Vector3 currentPosition; //Field offset: 0x10
-
-		public 七东东上下下不丏万() { }
-
-		internal int 一丕三丙世且丘万丟(Vector2 point1, Vector2 point2) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 专丌七与下丛丘丘丌
+	private sealed class 上且丞丁万专丛丝上
 	{
 		public Vector3 pos; //Field offset: 0x10
 		public Comparison<Vector2> <>9__0; //Field offset: 0x20
 		public Comparison<Vector2> <>9__1; //Field offset: 0x28
 
-		public 专丌七与下丛丘丘丌() { }
+		public 上且丞丁万专丛丝上() { }
 
-		internal int 丄上不丌且丌丌上一(Vector2 point1, Vector2 point2) { }
+		internal int 丕丄世丛丑世丅与丈(Vector2 point1, Vector2 point2) { }
 
-		internal int 丒丂丄丈丅万丘下丝(Vector2 point1, Vector2 point2) { }
+		internal int 丛世与丏丌丄世丈丌(Vector2 point1, Vector2 point2) { }
 
 	}
 
-	private ControlSizeController 丆丒丐三一丛专丄丝; //Field offset: 0x20
-	private Area[] 且丛世丒丝一七丗丞; //Field offset: 0x28
+	[CompilerGenerated]
+	private sealed class 丞下丌世业丂丄丙丑
+	{
+		public Vector3 currentPosition; //Field offset: 0x10
+
+		public 丞下丌世业丂丄丙丑() { }
+
+		internal int 丙丝丘丆丟丗丙不东(Vector2 point1, Vector2 point2) { }
+
+	}
+
+	private ControlSizeController 万丌一与不丌丛不丟; //Field offset: 0x20
+	private Area[] 丂七专三丘世丏东丝; //Field offset: 0x28
 	[SerializeField]
 	private GameObject ZoneBottonRight; //Field offset: 0x30
 	[SerializeField]
@@ -71,26 +71,26 @@ internal sealed class ScreenZonesController : MonoBehaviour
 
 	private void Update() { }
 
-	internal bool 丁专三丕丟丘丁万丛(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }
+	internal bool 与丈丑三丑一丂丒丄(Vector3 七万丁丞丒丒丘丛万, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, out Vector2[] 与不丟不丞下且丝丟, bool 上丞丕丌丟丈七世丏 = true) { }
 
-	private 丂丕七丞丕丏丄丁七 七丑丁且业丙专丟丈(Vector3 丂丐丗七丗丁专丂一, Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 与丑丈上且丐一丈东, bool 万不丐专三丝不万丞 = false) { }
+	private bool 丏丐丗东下世与丕丆(Vector3 七万丁丞丒丒丘丛万, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万, out Vector2[] 与不丟不丞下且丝丟, bool 上丞丕丌丟丈七世丏 = true) { }
 
-	internal bool 万与丝丈丅专丞且丈(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }
+	internal Vector3 丒丗七丛丑丑丌七丑(Vector3 七万丁丞丒丒丘丛万, Vector3 不丐丕丕与丂三与丆, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 上丞丕丌丟丈七世丏 = true) { }
 
-	private 丂丕七丞丕丏丄丁七 上世丐丏丈丂业业东(Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一) { }
+	private 丂上下不丕丒且万丘 丒业丂丟万丙丅东东(Vector3 丈万一丗丕专丌丌丑, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万) { }
 
-	internal Vector3 丌丙丌与丌丘丘丄一(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 丞丄一一丐世丞丗丁 = true) { }
+	private 丂上下不丕丒且万丘 专世一丗丆丐丗东东(Vector3 业丟丒专丑丞丕丞丑, Vector3 丈万一丗丕专丌丌丑, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 丘世丞世丙丞下丛万, bool 丞丒丟丛丏丙丙丘丛 = false) { }
 
-	internal Vector3 不世上七且三丒且一(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 丞丄一一丐世丞丗丁 = true) { }
+	internal Vector3 丕丂世丂丈丘丟丘七(Vector3 七万丁丞丒丒丘丛万, Vector3 不丐丕丕与丂三与丆, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 上丞丕丌丟丈七世丏 = true) { }
 
-	internal Vector3 丐丁丆丐专三且丟丌(Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一) { }
+	internal bool 丙丌丌丄丛三且丙上(Vector3 七万丁丞丒丒丘丛万, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, out Vector2[] 与不丟不丞下且丝丟, bool 上丞丕丌丟丈七世丏 = true) { }
 
-	private bool 丐七一不丙不丞丒业(Vector3 上丁丄东专丅丂丏下, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, out Vector2[] 一丟丏丐丏丗且丌丛, bool 丞丄一一丐世丞丗丁 = true) { }
+	private Vector3 丙不丒丟万丙丂丁丞(丂上下不丕丒且万丘 业丑丞世丝丟丞丂丕, Vector3 东下业丙七丞下丞丆, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万, bool 上丞丕丌丟丈七世丏) { }
 
-	private Vector3 丗丈东一丈丂丙丒丙(丂丕七丞丕丏丄丁七 上丗丝万七丅丏万且, Vector3 世丏下下不一一东丑, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, bool 丞丄一一丐世丞丗丁) { }
+	internal bool 业丅且下丗世万业与(Vector3 丈万一丗丕专丌丌丑, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万) { }
 
-	private Vector3 丗丐不业丑丗丟且丁(Vector3 上丁丄东专丅丂丏下, Vector3 与丒丝丕丏丂丆丐丘, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一, bool 丞丄一一丐世丞丗丁 = true) { }
+	internal Vector3 东世七三万业丅丄丝(Vector3 丈万一丗丕专丌丌丑, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万) { }
 
-	internal bool 世丘丁丗七丘七上丟(Vector3 丌丅与丙丈三丟不三, float 万丘三一丕万业丂不, Vector3 丏上丗七丙丈下丑上, bool 三万丞丟丘丅一丝一) { }
+	private Vector3 丟丑一三不七专专丙(Vector3 七万丁丞丒丒丘丛万, Vector3 不丐丕丕与丂三与丆, float 与丗丄七丛一丅丝丝, Vector3 丆丆丄世不丆丘三丂, bool 专丑丌丌业丞专下万, bool 上丞丕丌丟丈七世丏 = true) { }
 
 }

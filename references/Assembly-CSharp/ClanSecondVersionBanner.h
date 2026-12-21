@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanSecondVersionBanner.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "ClanSecondVersionBanner"sv, "internal sealed class ClanSecondVersionBanner : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClanSecondVersionBanner"sv, "field"sv, "<丌丄丑业丐下且业丐>k__BackingField"sv, "private static bool <丌丄丑业丐下且业丐>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"ClanSecondVersionBanner"sv, "field"sv, "<丝丂专丛丙丞丟丟丗>k__BackingField"sv, "private static bool <丝丂专丛丙丞丟丟丗>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"ClanSecondVersionBanner"sv, "field"sv, "_closeButtons"sv, "private List<UIButton> _closeButtons; //Field offset: 0x50"sv, "[SerializeField]"sv, 8, 80},
     {"ClanSecondVersionBanner"sv, "field"sv, "_updateButton"sv, "private UIButton _updateButton; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"ClanSecondVersionBanner"sv, "field"sv, "_twoButtonsContainer"sv, "private GameObject _twoButtonsContainer; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
     {"ClanSecondVersionBanner"sv, "field"sv, "_oneButtonContainer"sv, "private GameObject _oneButtonContainer; //Field offset: 0x68"sv, "[SerializeField]"sv, 14, 104},
-    {"ClanSecondVersionBanner"sv, "property"sv, "丑丏且丑丄与丅上七"sv, "internal static bool 丑丏且丑丄与丅上七"sv, ""sv, 16, -1},
-    {"ClanSecondVersionBanner.丑丏且丑丄与丅上七"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 19, -1},
-    {"ClanSecondVersionBanner.丑丏且丑丄与丅上七"sv, "accessor"sv, "set"sv, "internal set { } //Length: 59"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"ClanSecondVersionBanner"sv, "property"sv, "丄丐上东专丈丁东一"sv, "internal static bool 丄丐上东专丈丁东一"sv, ""sv, 16, -1},
+    {"ClanSecondVersionBanner.丄丐上东专丈丁东一"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, "[CompilerGenerated]"sv, 19, -1},
+    {"ClanSecondVersionBanner.丄丐上东专丈丁东一"sv, "accessor"sv, "set"sv, "internal set { } //Length: 59"sv, "[CompilerGenerated]"sv, 21, -1},
     {"ClanSecondVersionBanner"sv, "method"sv, "ClanSecondVersionBanner"sv, "public ClanSecondVersionBanner() { }"sv, ""sv, 24, -1},
     {"ClanSecondVersionBanner"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"ClanSecondVersionBanner"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 28, -1},
     {"ClanSecondVersionBanner"sv, "method"sv, "U_Update"sv, "public void U_Update() { }"sv, ""sv, 30, -1},
-    {"ClanSecondVersionBanner"sv, "method"sv, "丌丏丗丆丆东丒丈丄"sv, "internal static void 丌丏丗丆丆东丒丈丄(bool 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"ClanSecondVersionBanner"sv, "method"sv, "丌丝不业丆丛丐丝丝"sv, "internal static bool 丌丝不业丆丛丐丝丝() { }"sv, "[CompilerGenerated]"sv, 36, -1},
-    {"ClanSecondVersionBanner"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 38, -1},
+    {"ClanSecondVersionBanner"sv, "method"sv, "丂丅丌丌丅丂下丆丌"sv, "internal static bool 丂丅丌丌丅丂下丆丌() { }"sv, "[CompilerGenerated]"sv, 33, -1},
+    {"ClanSecondVersionBanner"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 35, -1},
+    {"ClanSecondVersionBanner"sv, "method"sv, "丛上丘丏丞丗丄三丄"sv, "internal static void 丛上丘丏丞丗丄三丄(bool 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 38, -1},
 }};
 }

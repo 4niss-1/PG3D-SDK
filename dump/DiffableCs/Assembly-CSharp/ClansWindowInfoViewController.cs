@@ -1,74 +1,74 @@
 //Type is in global namespace
 
-public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世万丒东
+public class ClansWindowInfoViewController : MonoBehaviour, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<东上丁不不丐与万丑, String> <>9__121_0; //Field offset: 0x8
-		public static Func<东上丁不不丐与万丑, Int32> <>9__122_0; //Field offset: 0x10
+		public static Func<万且丆一丆专上且丆, String> <>9__121_0; //Field offset: 0x8
+		public static Func<万且丆一丆专上且丆, Int32> <>9__122_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丁丘一丙且丆丒丙丅(东上丁不不丐与万丑 x) { }
+		internal string 丌与丙不与丕业丕东(万且丆一丆专上且丆 x) { }
 
-		internal int 与且丒不丁丒丑丌丛(东上丁不不丐与万丑 x) { }
+		internal int 丏与上丕下丘丙丛丐(万且丆一丆专上且丆 x) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丑丒世且丞一与业丑
+	private class 一丙业一且丂三丄丛 : EventArgs
 	{
-		public ClansWindowInfoViewController <>4__this; //Field offset: 0x10
-		public Action okHandler; //Field offset: 0x18
+		public bool 且丙丕与丙丁上丏丏; //Field offset: 0x10
 
-		public 丑丒世且丞一与业丑() { }
-
-		internal void 不丙且丗世与丑世丛() { }
+		public 一丙业一且丂三丄丛() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒与丏丛丆下万丐丟
+	private sealed class 与世丘丑下丙丒丒丈
 	{
 		public ClansWindowInfoViewController <>4__this; //Field offset: 0x10
 		public Action sendRequestToJoinClan; //Field offset: 0x18
 
-		public 丒与丏丛丆下万丐丟() { }
+		public 与世丘丑下丙丒丒丈() { }
 
-		internal void 丏丐专丄专丈丐丕丙() { }
+		internal void 七与专万丕丆业下七() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丙丑丗丑丐丞丌万
+	private sealed class 东丅三东与世一不丅
+	{
+		public ClansWindowInfoViewController <>4__this; //Field offset: 0x10
+		public Action okHandler; //Field offset: 0x18
+
+		public 东丅三东与世一不丅() { }
+
+		internal void 七丈不丐世不丝丙丘() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丗丒丙丕丈且丘且
 	{
 		public Action backHandler; //Field offset: 0x10
 		public ClansWindowInfoViewController <>4__this; //Field offset: 0x18
 
-		public 丕丙丑丗丑丐丞丌万() { }
+		public 丟丗丒丙丕丈且丘且() { }
 
-		internal void 丂与丑丏业丂丈万丄() { }
-
-	}
-
-	private class 丟下丌三丂七丆与丛 : EventArgs
-	{
-		public bool 丅上丂丛业丟丝丌与; //Field offset: 0x10
-
-		public 丟下丌三丂七丆与丛() { }
+		internal void 丗丝丟一丂丗七丄上() { }
 
 	}
 
-	private static GameObject 丒丏丕业丘七丛丟且; //Field offset: 0x0
-	private const string 丒丘丅丛且下丏丄下; //Field offset: 0x0
-	internal static ClansWindowInfoViewController 上业三三专丝世业世; //Field offset: 0x8
-	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x20
-	private bool 业下丒不丄丐丄丒丆; //Field offset: 0x28
-	private GameObject 丁丞丕丂下丟七三丗; //Field offset: 0x30
+	private static GameObject 丙丑丞丑专丏丅万丟; //Field offset: 0x0
+	private const string 丛丈业七丏丙丄世丄; //Field offset: 0x0
+	internal static ClansWindowInfoViewController 三丄丌丛丏丅与丗丏; //Field offset: 0x8
+	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x20
+	private bool 专万万丗丞丟丝丂丏; //Field offset: 0x28
+	private GameObject 丘上丒丅上东东丑世; //Field offset: 0x30
 	[SerializeField]
 	private GameObject _loadingCircule; //Field offset: 0x38
 	[Header("Scroll")]
@@ -144,18 +144,18 @@ public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世�
 	private UILabel joinConditionInfoLabel; //Field offset: 0x148
 	[SerializeField]
 	private UISprite joinConditionInfoSprite; //Field offset: 0x150
-	private 不专丛丑上不丞上东 丙下专且世一丐丂丗; //Field offset: 0x158
+	private 丟丅下世丗丏丛丅与 与丛丗丗丟与不丌丒; //Field offset: 0x158
 	[SerializeField]
 	private DialogWindowController deleteClan; //Field offset: 0x160
-	private DialogWindowController 丐丐丞丝丕丏丂丟且; //Field offset: 0x168
+	private DialogWindowController 丈万东七丈三丙丄万; //Field offset: 0x168
 	[SerializeField]
 	private DialogWindowController ExtendClan; //Field offset: 0x170
 	public GameObject FindButton; //Field offset: 0x178
 	public AudioClip findButtonSound; //Field offset: 0x180
-	private bool 丁一万丆丛七世七且; //Field offset: 0x188
-	private bool 丙丐丌丑世专上丅三; //Field offset: 0x189
-	private bool 丙丟丆丘丐丗不丟丅; //Field offset: 0x18A
-	private bool 业丟丞万丕丟丑丘丑; //Field offset: 0x18B
+	private bool 七丐丗丆丁不丆且丁; //Field offset: 0x188
+	private bool 东丐且丅东丝上与不; //Field offset: 0x189
+	private bool 丐丈万一东丂丄一不; //Field offset: 0x18A
+	private bool 业丒丞丈丛丕丁丐一; //Field offset: 0x18B
 	[SerializeField]
 	private UILabel levelRequiredLable; //Field offset: 0x190
 	[SerializeField]
@@ -192,14 +192,14 @@ public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世�
 	[SerializeField]
 	private UILabel continentLabel; //Field offset: 0x200
 	[Space(10)]
-	private HashSet<String> 世丄且丝丗世下丙丑; //Field offset: 0x208
+	private HashSet<String> 不丟丟丁且三丘业不; //Field offset: 0x208
 	[CompilerGenerated]
-	private Action 丕与下丏丛丛丆一丁; //Field offset: 0x210
-	private List<UIButton> 东业不丄丌丈丅丝且; //Field offset: 0x218
-	private int 且下丌丈且丂丛丘一; //Field offset: 0x220
-	private bool 专上丝丞丕丗丕丒丒; //Field offset: 0x224
+	private Action 万丛丆丏丘七丟东丂; //Field offset: 0x210
+	private List<UIButton> 丒与丌丆世丐丞不下; //Field offset: 0x218
+	private int 丗丙丂丏丝与丝丆丄; //Field offset: 0x220
+	private bool 丛丂丐一丗专丐一丌; //Field offset: 0x224
 
-	public event Action 丕与下丏丛丛丆一丁
+	public event Action 万丛丆丏丘七丟东丂
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -210,7 +210,7 @@ public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世�
 	public ClansWindowInfoViewController() { }
 
 	[CompilerGenerated]
-	public void add_OnClose(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
 
 	private void Awake() { }
 
@@ -233,7 +233,7 @@ public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世�
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnClose(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnClose(Action 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
@@ -249,98 +249,98 @@ public class ClansWindowInfoViewController : MonoBehaviour, 丞且世东丟世�
 
 	private void Update() { }
 
-	public void UpdateItemInfo(ClansInfoMemberView 万丙且丕丑丛丕下下) { }
+	public void UpdateItemInfo(ClansInfoMemberView 丂丛且丒且丈上不东) { }
 
 	public void UpdateMembersScroll() { }
 
-	private void 一一丗丅丅世不丙万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 一丈丘上丐丄丗丏丞() { }
 
-	private void 一丈丁三世丆专丕丟(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
+	private void 一丐业丘七丒东丂万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丂丏丛丌与丌丙东丂(int 三万丒丁与丕一一丘, string 上丗丝万七丅丏万且) { }
+	private void 丁丘上丗丑丟七丗东(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 七丄丟且丘专丑丆丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丂丞丈一东一丒七专() { }
 
-	private void 丄丗上且丂下丏丄世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丂丞丏万下丂丒丕丁() { }
 
-	private void 丅丌丈七丗丛丑七丆() { }
+	private void 七丕丙丛丝万七丟万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	[CompilerGenerated]
-	private void 丅丛丈丛丑七业丅东() { }
+	private void 七丙业七丟丕七丌七(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
 
-	private void 丆丒上与不与不丈下() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private void 丆丞丑丏丁且业且丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丄丁三丌丏一丗丛丆() { }
 
-	private void 万丝东三下丘东丑不() { }
-
-	private void 上丁丅丄与丁丘万丂() { }
-
-	private void 上丟丂一丕丐丛丐丒() { }
-
-	internal static int 下上丛与丙丟上丒不(GameObject 丟丅丂东业不三丙三, 不专丛丑上不丞上东 丐上丗丞丏丙丗且东, Action 丗丅专下业丏丏丗七, bool 七丁丞丆世丁丑丐世 = true, bool 丘且业丗上丙丄丞丑 = false, bool 与专不丝丝丆一上下 = false) { }
-
-	private void 不专三丗下下一丑丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 不专丕丌丑下丟东下(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 与丄丒丞丟丏丄丅东() { }
-
-	private void 与丒丆专丄与上丐丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 与丒丝专丕丌丄丁丘() { }
-
-	internal static void 与丘上一七丟丙丑丆(int 丗与东七丂丂不世万) { }
-
-	private void 丐且丑三丟不丈丗丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 丐世与万丐丑七丆专() { }
-
-	private void 丐丛且丏丂丒一丅三(int 丙丟丆丕丅丐丛七丈, string 上丗丝万七丅丏万且) { }
-
-	private void 丒丁七且且丆丐丆丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 丒丐专丁丏东丕一丏(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
-
-	private void 丒丙下丒七东丐不一(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	internal static void 丒丝丈下万丕丘一东(不专丛丑上不丞上东 丁丟丕七丌万丘业丆) { }
-
-	private void 专与丆丄下一丅丆丏() { }
+	internal void 丄不东丒丛丄丛下一() { }
 
 	[CompilerGenerated]
-	private void 丗万丄七丈丗丑丛丒() { }
+	private void 丄丑丗丁不丞丑丏且() { }
 
-	private void 丗丗丅丌专世丟丒丆(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丅万丐丌丈业丒且与(GameObject 东丂东下丂与下丂与, int 与丄丂丐丐丁丞万丆, int 丘丏丙万东丆万下与) { }
 
-	[CompilerGenerated]
-	private void 世丁一丆不上丅丅丒() { }
+	private void 丅丛丙丌丌丘丝丛三(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丘丆七丏丒丞丈一东() { }
+	private void 丆上丛万三丑丈丐丘(int 丘一万一上丒七丌与, string 业丑丞世丝丟丞丂丕) { }
 
-	private void 丘丑丗世专一丅七丁(与丒下东丑上丟一世 丕丛丐丄不丙丐丌丁) { }
+	private void 丆丙丌丂丐一不丈与() { }
 
-	private void 丘丑丝三丕丝丏专丌() { }
-
-	private void 丙丑丅万丑丑丈丙世() { }
-
-	private void 业上丒丂且丙三丞丁() { }
-
-	private void 业丑丟业业万且七一(GameObject 丂丄丝丂业一丝丆丟, int 丗一一丙丁丏万不七, int 七丑丁不一丂丑丒东) { }
-
-	private void 丛丌丞万东东丁丘与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 丝七一丙丁丄丙丅丙(List<东上丁不不丐与万丑> 丞世丟丐丄丆一不丞) { }
-
-	private void 丝丞丄下丝且丞丙丒() { }
-
-	private void 丞丂丟不丏不丙世且() { }
-
-	internal void 丞丐不丁与世丐丟且() { }
+	internal static void 万专丗业丗专丒不与(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
 
 	[CompilerGenerated]
-	private void 丟丏下三丄丆上七丅() { }
+	private void 丈不丟丕丝丅丞东丈() { }
 
-	private void 丟丐丐一三下丅丈丝(int 丙丟丆丕丅丐丛七丈, int 丏一丒上丛丝丏三丌) { }
+	private void 三下一丄丑丝丝丌且() { }
+
+	private void 三丕且丗丟丞丟丝丐() { }
+
+	private void 上丛丑丆丕七丛丟丘() { }
+
+	internal static void 下丁专丏丝丅世万丞(int 一丗与丕丌丙业三丒) { }
+
+	private void 丌丄丙三万下丐七丅(List<万且丆一丆专上且丆> 且七且丄上丌丂上东) { }
+
+	private void 丐丑丏丘丄业万丘下() { }
+
+	private void 丑丁丄丏七一丅丑丐(int 世七丟丄丟丈丕丏丝, string 业丑丞世丝丟丞丂丕) { }
+
+	private void 丑且专丞丂丗丐丕业(一上丗上丒不丒丈与 丁万东丅丟东丗丅丌) { }
+
+	[CompilerGenerated]
+	private void 丑丟不七世下且丛业() { }
+
+	private void 丒丑万丛丏丙丅丁丟() { }
+
+	private void 丒丕丒丒丑丘丕丞下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 专万丟丄万丒丙且丘() { }
+
+	[CompilerGenerated]
+	private void 专丕丏丕丏不一不东() { }
+
+	private void 且丕东七三专业与上() { }
+
+	private void 丕丁丈丛业专三且丈() { }
+
+	private void 丕上丞丆丝丌丐三丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 世业东丌业丝万世丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	internal static int 丘世丈三专丗世丟万(GameObject 下丗且丏丞丕世丝丌, 丟丅下世丗丏丛丅与 上业七与下丒与丆丘, Action 丘且丑丟丂丟专专且, bool 丐丙丝且且不上丕丆 = true, bool 且东丑丒下一丌七专 = false, bool 丅丏三下上世丁一丒 = false) { }
+
+	private void 丘丘与丆世丝丟丛万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 丙丞丕世丅丗三丘丟(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 业丛世不世丐丞且丐(int 世七丟丄丟丈丕丏丝, int 丄且丙丐上丞丅且丅) { }
+
+	private void 丛丆丝三丅与丝东与() { }
+
+	private void 丛丛丗丟丅下丘不三(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 丞万丙丏与丛世不丏(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 丞且丒业丝上三三丑(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	private void 丟且三东七丈七上专(丟丅下世丗丏丛丅与 丄丂上丛丈万丁专不) { }
 
 }

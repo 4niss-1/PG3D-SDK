@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RoadSaver.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "RoadSaver"sv, "public class RoadSaver : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RoadSaver"sv, "field"sv, "丑东世丅丟丆世东丘"sv, "private MeshFilter[] 丑东世丅丟丆世东丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"RoadSaver"sv, "field"sv, "业丐与下世丕上丅东"sv, "private MeshFilter[] 业丐与下世丕上丅东; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"RoadSaver"sv, "method"sv, "RoadSaver"sv, "public RoadSaver() { }"sv, ""sv, 7, -1},
-    {"RoadSaver"sv, "method"sv, "东丐丈丆且丝丛丘专"sv, "private void 东丐丈丆且丝丛丘专(Mesh 丙丐丝下丘丑万一业, int 丐丅丙丗与业丌上丅) { }"sv, ""sv, 9, -1},
-    {"RoadSaver"sv, "method"sv, "丞七下丞七三丒丑丕"sv, "private void 丞七下丞七三丒丑丕() { }"sv, ""sv, 11, -1},
+    {"RoadSaver"sv, "method"sv, "专丞丛世七丒东一不"sv, "private void 专丞丛世七丒东一不(Mesh 丑丛丝业丝世上与不, int 一丌万丈丝丗不丕丞) { }"sv, ""sv, 9, -1},
+    {"RoadSaver"sv, "method"sv, "丟且丝丅上丕上业业"sv, "private void 丟且丝丅上丕上业业() { }"sv, ""sv, 11, -1},
 }};
 }

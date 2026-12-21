@@ -2,7 +2,7 @@
 
 internal sealed class PlayerTaskImposterMode : PGBehaviour
 {
-	public enum 丌三且丗三万丁上丌 : int
+	public enum 丆丝业丁丑丒丝丂丈 : int
 	{
 		None = 0,
 		NumSequence = 1,
@@ -26,7 +26,7 @@ internal sealed class PlayerTaskImposterMode : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 与与下丛丐丏东业丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丙丕三不丛丑丕下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -45,7 +45,7 @@ internal sealed class PlayerTaskImposterMode : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与与下丛丐丏东业丞(int <>1__state) { }
+		public 丙丙丕三不丛丑丕下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,45 +63,45 @@ internal sealed class PlayerTaskImposterMode : PGBehaviour
 
 	}
 
-	private GameObject 丄丁丞丁丐丞丟丗丅; //Field offset: 0x50
-	internal bool 丄丐丌专万丅丛丆七; //Field offset: 0x58
+	private GameObject 七丙丗丕丑丅万丂与; //Field offset: 0x50
+	internal bool 丒丞丛丅丄一七丆丄; //Field offset: 0x58
 	[SerializeField]
 	private ImposterRoomLocalization _roomLocalization; //Field offset: 0x60
 	[SerializeField]
 	internal GameObject hightlightObject; //Field offset: 0x68
 	[SerializeField]
-	internal 丌三且丗三万丁上丌 taskType; //Field offset: 0x70
+	internal 丆丝业丁丑丒丝丂丈 taskType; //Field offset: 0x70
 	[SerializeField]
 	private string taskLocalization; //Field offset: 0x78
 	[SerializeField]
 	internal string taskDescription; //Field offset: 0x80
 	[SerializeField]
 	internal bool dontFollow; //Field offset: 0x88
-	internal Action<Int32> 丅丏丒丕丙与丂丆丝; //Field offset: 0x90
-	private int 丏上与万丈丂丈专丄; //Field offset: 0x98
-	private 丑丑丗丂丝丗丕三专 丟世丑丗丁丟七丟东; //Field offset: 0x9C
+	internal Action<Int32> 万丟丒万一东不专丁; //Field offset: 0x90
+	private int 丅一丁东丌七丛七不; //Field offset: 0x98
+	private 丅丂丈丄丆丟专丟万 丝七丟业丗业业三世; //Field offset: 0x9C
 	[SerializeField]
 	private ParticleSystem particlesEffect; //Field offset: 0xA8
 
-	internal Vector3 丁丛不丑丏丛世丙万
-	{
-		internal get { } //Length: 71
-	}
-
-	public ImposterRoomLocalization 万丕丆丐业且丂东丗
+	public ImposterRoomLocalization 丄丐三下丄丝丙丌丐
 	{
 		 get { } //Length: 5
 	}
 
-	internal int 三七丕丒丑丐且丁与
+	internal int 丐与丁下丐丟一丁丞
 	{
 		internal get { } //Length: 14
 		internal set { } //Length: 33
 	}
 
-	internal Transform 丞上丛丏丏丒丏丑丕
+	internal Transform 丑丈丅丗丗丏七且丗
 	{
 		internal get { } //Length: 7
+	}
+
+	internal Vector3 丛丘不下一丐上丛丗
+	{
+		internal get { } //Length: 71
 	}
 
 	public PlayerTaskImposterMode() { }
@@ -112,25 +112,25 @@ internal sealed class PlayerTaskImposterMode : PGBehaviour
 
 	private void Update() { }
 
-	internal Transform 丄丒丈丞丝丌专丌丑() { }
+	internal void 丂丁业一丅丁丘世丈(Action<Int32> 丕且丆丑丛业三三下, int 丛丑七丘丒丐丝丝丘 = -1) { }
 
-	internal void 丆东三丙丏三不丐丗(int 丞丟丙丅下万丒丙七) { }
+	internal void 丄丐丒七且丘丝七世() { }
 
-	internal void 丈一万丅且专丛丕与() { }
+	internal void 丅丝专与丘丐丄丘世() { }
 
-	internal void 下下丝丏下不丆丐丕() { }
+	internal Vector3 丆一与丗丙丏与业与() { }
 
-	internal Vector3 不丟丟丟丆世世上七() { }
+	internal void 不下丞丘丏三丈丘丈(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丐下丝丐东三丌丏丕() { }
+	internal void 与丆丌丄丂三七丆丗() { }
 
-	internal void 丕丌丄丏一丐丗丝丐(Action<Int32> 与丑丘丌七不专丕丏, int 七丌一专不丅丐下丁 = -1) { }
+	[IteratorStateMachine(typeof(丙丙丕三不丛丑丕下))]
+	private IEnumerator 丗丄下一丒丗丐且丌() { }
 
-	internal int 丛丄业七丛丆且丒丟() { }
+	internal int 丗丛丝丟丝丛丁丑与() { }
 
-	[IteratorStateMachine(typeof(与与下丛丐丏东业丞))]
-	private IEnumerator 东七丗丛丆丏丆一三() { }
+	internal Transform 且丅业三丕下东丁东() { }
 
-	internal void 丝且万丈丏且丕丅一() { }
+	internal void 丘丐七一专世丑丑与() { }
 
 }

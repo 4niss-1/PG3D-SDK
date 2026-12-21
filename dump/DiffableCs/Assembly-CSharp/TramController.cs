@@ -1,23 +1,23 @@
 //Type is in global namespace
 
-public class TramController : MonoBehaviour, 丌三业丗丞与丕下丅
+public class TramController : MonoBehaviour, 丂丘东丈三丏专丈专
 {
-	internal static TramController 上业三三专丝世业世; //Field offset: 0x0
+	internal static TramController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	public TramPath startPath; //Field offset: 0x20
 	[HideInInspector]
 	public List<TramPath> allPath; //Field offset: 0x28
 	[HideInInspector]
 	public List<TramPath> checkpoints; //Field offset: 0x30
 	public TramObject tramObject; //Field offset: 0x38
-	internal PhotonView 世丄与丛丌丑且世业; //Field offset: 0x40
-	private List<Player_move_c> 下丈丑一丒七丌世丏; //Field offset: 0x48
+	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x40
+	private List<Player_move_c> 丘丙丂丟丄三一丘丂; //Field offset: 0x48
 	public float timeToSyncTram; //Field offset: 0x50
 	public float timeToMoveBack; //Field offset: 0x54
-	private double 丂丐与丑上丈一丙丁; //Field offset: 0x58
-	private float 丈丘丈丄业丕上丄且; //Field offset: 0x60
-	private float 丌丘丁且上丐丈三丁; //Field offset: 0x64
-	private int 丛丈丘丞丂丒丁丘丙; //Field offset: 0x68
-	private float 丆丅丕丝丅一世丗丞; //Field offset: 0x6C
+	private double 上丌且丞丆丆丙丞丅; //Field offset: 0x58
+	private float 东丏丈丁下丘上丗世; //Field offset: 0x60
+	private float 一七丕丈丗业丈且世; //Field offset: 0x64
+	private int 丙丐一丈丆万且丏丘; //Field offset: 0x68
+	private float 丈丏丄丙丙丆丂丗丞; //Field offset: 0x6C
 
 	public TramController() { }
 
@@ -25,31 +25,31 @@ public class TramController : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	private void Awake() { }
 
-	public 丏丏丒丘丙丞下万下 GetCheckpointsProgress() { }
+	public 业东丘且丕一专专丞 GetCheckpointsProgress() { }
 
-	public 丏丏丒丘丙丞下万下 GetCheckpointsProgressFor(float 世丄万丂业丒丆丝专) { }
+	public 业东丘且丕一专专丞 GetCheckpointsProgressFor(float 业丈且丞三与丟丙丞) { }
 
 	public float GetCurrentDistanceProgress() { }
 
 	public float GetCurrentProgress() { }
 
-	public float GetDistanceProgressFor(float 丈丞上万丈丁东专丐) { }
+	public float GetDistanceProgressFor(float 丟丁丆丗丆丂丆与丐) { }
 
-	public TramPath GetPathByIndex(int 东三丑丗丟丟丑丘与) { }
+	public TramPath GetPathByIndex(int 丄三东丂丘丅丅丄一) { }
 
-	public void OnCheckpointReached(TramPath 丟丆丙丁丗上丄东丆) { }
+	public void OnCheckpointReached(TramPath 与丐丒丒与专上丕东) { }
 
 	private void OnDestroy() { }
 
-	public void OnEndReached(TramPath 丟丆丙丁丗上丄东丆) { }
+	public void OnEndReached(TramPath 与丐丒丒与专上丕东) { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	public void RegisterMyPlayerInTram(bool 丞不东专三且丗世丟) { }
+	public void RegisterMyPlayerInTram(bool 丗丘丕与丑丗且丐丛) { }
 
-	public void RegisterTramObject(TramObject 专丗不丘丈下世丅丄) { }
+	public void RegisterTramObject(TramObject 丒且三丗丗丁丟丌专) { }
 
 	public void ResetForNewMatch() { }
 
@@ -57,18 +57,18 @@ public class TramController : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	private void Update() { }
 
-	private bool 丂丏七丐丆一业丟丂(Player_move_c 一丐丈世丐世丙丙一) { }
+	private void 丆世丞丄与东一丂万(double 丄且丙丐上丞丅且丅) { }
 
-	private void 丑丈三上丌丝丟下丒(float 丌一下且丘丗下丙世) { }
+	private void 三不丝一丙上丐丙三(int 世下专上丁丂丘三丌) { }
 
-	private void 专万丅一丐业丌丗万(int 万丒丁丒东下一丁丑) { }
+	private void 三丑丕上一丙丙上丒(float 丅丆七世不丝丁丝丂) { }
 
-	private bool 且丏丁丑上丄丝丑丏(Player_move_c 一丐丈世丐世丙丙一) { }
+	private void 下不丒上丛上丐丘丅(int 世下专上丁丂丘三丌) { }
 
-	private void 丙一丞丈七一丗丌且(double 丏一丒上丛丝丏三丌) { }
+	private bool 丒下丝上丗丗一丂丈(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	private void 丛丈与丘东丆丕丗且(int 万丒丁丒东下一丁丑) { }
+	private void 丕不丄且丞丗丛丄业(float 丟丁丆丗丆丂丆与丐) { }
 
-	private void 丟专丐丏丒丅与丏丁(float 丈丞上万丈丁东专丐) { }
+	private bool 丕世业上丈丕且与丕(Player_move_c 且丈丂下万专丆丅丅) { }
 
 }

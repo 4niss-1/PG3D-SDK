@@ -1,26 +1,26 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class InRoomChat : MonoBehaviour, 丌三业丗丞与丕下丅
+public class InRoomChat : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 	public static readonly string ChatRPC; //Field offset: 0x0
 	public Rect GuiRect; //Field offset: 0x28
 	public bool IsVisible; //Field offset: 0x38
 	public bool AlignBottom; //Field offset: 0x39
 	public List<String> messages; //Field offset: 0x40
-	private string 三丗丌丑丁丝三丆丕; //Field offset: 0x48
-	private Vector2 丛万业丏上丒丏丐专; //Field offset: 0x50
+	private string 丁丗七丅丑与万丆丑; //Field offset: 0x48
+	private Vector2 上丄丒七丁业丝丌丌; //Field offset: 0x50
 
 	private static InRoomChat() { }
 
 	public InRoomChat() { }
 
-	public void AddLine(string 且丐丑丒七与丟丒丑) { }
+	public void AddLine(string 丒丂丆专万丕专丂丕) { }
 
-	[业丟世丏丈丆东丐丒]
-	internal void Chat(string 且丐丑丒七与丟丒丑, 业且东丕三丁丟与世 丞丕丐不一丗上世且) { }
+	[丝丝丙且上专专七丑]
+	internal void Chat(string 丒丂丆专万丕专丂丕, 丑一业丂丛丁专丛万 丑一丝丄丝丆不专上) { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	public void OnGUI() { }
 

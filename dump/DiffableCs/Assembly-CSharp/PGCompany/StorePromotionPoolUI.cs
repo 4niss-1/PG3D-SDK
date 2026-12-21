@@ -8,8 +8,8 @@ internal sealed class StorePromotionPoolUI : PGBehaviour
 
 	public StorePromotionPoolUI() { }
 
-	public T Get(Action<MonoBehaviour> 丟丛丈丂丌七丄丟丛 = null) { }
+	public T Get(Action<MonoBehaviour> 东上丏且且丗世丈丒 = null) { }
 
-	public void Return(MonoBehaviour 丕世上丌丆丌丑丆且) { }
+	public void Return(MonoBehaviour 丅丆丏丄七丂丑世七) { }
 
 }

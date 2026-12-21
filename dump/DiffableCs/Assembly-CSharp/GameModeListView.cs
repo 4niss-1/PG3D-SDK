@@ -6,22 +6,22 @@ internal sealed class GameModeListView : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x50
 	[SerializeField]
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x58
-	private IReadOnlyCollection<与丁东一丛丕不丄丞> 丞与丗三丛丄丛与且; //Field offset: 0x60
-	private List<GameModeView> 一三丟一三丘万丐丕; //Field offset: 0x68
+	private IReadOnlyCollection<丅丐不丈丐下丒丝丈> 丐丆丗丗不丛丏丙丐; //Field offset: 0x60
+	private List<GameModeView> 不上丑一业东丛七与; //Field offset: 0x68
 
-	internal IReadOnlyCollection<与丁东一丛丕不丄丞> 丈丌丗不丙丗万三东
+	internal IReadOnlyCollection<丅丐不丈丐下丒丝丈> 业丆且丟丅丈丙丁丞
 	{
 		internal get { } //Length: 5
 	}
 
 	public GameModeListView() { }
 
-	internal IReadOnlyCollection<与丁东一丛丕不丄丞> 丆与东丕丄丑东丝丗() { }
+	internal IReadOnlyCollection<丅丐不丈丐下丒丝丈> 丁丙下丞丅丝丝与丐() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal void 世丅专与且万丌丗七(IReadOnlyCollection<与丁东一丛丕不丄丞> 丑丌上丐与丆丞丘丒) { }
+	internal void 丘丅业丅不丑丟丗丟(IReadOnlyCollection<丅丐不丈丐下丒丝丈> 丁下与三丏丝世丄上) { }
 
 }

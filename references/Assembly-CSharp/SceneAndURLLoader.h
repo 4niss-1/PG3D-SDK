@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SceneAndURLLoader.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "SceneAndURLLoader"sv, "public class SceneAndURLLoader : MonoBehaviour"sv, ""sv, 3, -1},
-    {"SceneAndURLLoader"sv, "field"sv, "丄一丗丌且与丐万不"sv, "private PauseMenu 丄一丗丌且与丐万不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"SceneAndURLLoader"sv, "field"sv, "丐万丁业丅丅丅丗丝"sv, "private PauseMenu 丐万丁业丅丅丅丗丝; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SceneAndURLLoader"sv, "method"sv, "SceneAndURLLoader"sv, "public SceneAndURLLoader() { }"sv, ""sv, 7, -1},
     {"SceneAndURLLoader"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
-    {"SceneAndURLLoader"sv, "method"sv, "LoadURL"sv, "public void LoadURL(string 丙丘东丗丄三丁且丟) { }"sv, ""sv, 11, -1},
-    {"SceneAndURLLoader"sv, "method"sv, "SceneLoad"sv, "public void SceneLoad(string 三一丑丕丑丌丈丒三) { }"sv, ""sv, 13, -1},
+    {"SceneAndURLLoader"sv, "method"sv, "LoadURL"sv, "public void LoadURL(string 专丒上丆丅丈丕丝丛) { }"sv, ""sv, 11, -1},
+    {"SceneAndURLLoader"sv, "method"sv, "SceneLoad"sv, "public void SceneLoad(string 丑与不丝丅专丌万丏) { }"sv, ""sv, 13, -1},
 }};
 }

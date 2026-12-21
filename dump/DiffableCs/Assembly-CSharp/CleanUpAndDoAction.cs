@@ -3,7 +3,7 @@
 public class CleanUpAndDoAction : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丁业丁丞上丌专丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class CleanUpAndDoAction : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丁业丁丞上丌专丑(int <>1__state) { }
+		public 丄丁丑丒丘丞专专上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,14 +41,14 @@ public class CleanUpAndDoAction : MonoBehaviour
 
 	}
 
-	internal static Action 七丏与七丆丐丞丞下; //Field offset: 0x0
+	internal static Action 丌且丁丘丈丗丅丒丅; //Field offset: 0x0
 	public Texture blackPixel; //Field offset: 0x20
 
 	public CleanUpAndDoAction() { }
 
 	private void OnGUI() { }
 
-	[IteratorStateMachine(typeof(丙丁业丁丞上丌专丑))]
+	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
 	private IEnumerator Start() { }
 
 }

@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.InventoryItemInfoController"sv, "field"sv, "moduleChestInfo"sv, "private InventoryItemModuleChestInfo moduleChestInfo; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.InventoryItemInfoController"sv, "field"sv, "moduleInfo"sv, "internal InventoryItemModuleInfo moduleInfo; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.InventoryItemInfoController"sv, "method"sv, "InventoryItemInfoController"sv, "public InventoryItemInfoController() { }"sv, ""sv, 12, -1},
-    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "丅三丏丂且丘丒丁丘"sv, "internal void 丅三丏丂且丘丒丁丘() { }"sv, ""sv, 14, -1},
-    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }"sv, ""sv, 16, -1},
+    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }"sv, ""sv, 14, -1},
+    {"PGCompany.InventoryItemInfoController"sv, "method"sv, "业与丙万丝上东世丌"sv, "internal void 业与丙万丝上东世丌() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ItemStackUI"sv, "field"sv, "stackLayout"sv, "private WidgetLayout stackLayout; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ItemStackUI"sv, "field"sv, "maxItemCount"sv, "internal int maxItemCount; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"ItemStackUI"sv, "field"sv, "showLast"sv, "internal bool showLast; //Field offset: 0x74"sv, "[SerializeField]"sv, 16, 116},
-    {"ItemStackUI"sv, "field"sv, "丘丒万业丟丌与丄上"sv, "private List<UIWidget> 丘丒万业丟丌与丄上; //Field offset: 0x78"sv, ""sv, 17, 120},
+    {"ItemStackUI"sv, "field"sv, "丅不丅七丙业丘上东"sv, "private List<UIWidget> 丅不丅七丙业丘上东; //Field offset: 0x78"sv, ""sv, 17, 120},
     {"ItemStackUI"sv, "method"sv, "ItemStackUI"sv, "public ItemStackUI() { }"sv, ""sv, 19, -1},
-    {"ItemStackUI"sv, "method"sv, "专丞丁东与专不丄丏"sv, "private void 专丞丁东与专不丄丏() { }"sv, ""sv, 21, -1},
-    {"ItemStackUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }"sv, ""sv, 23, -1},
+    {"ItemStackUI"sv, "method"sv, "丌不丁丏丂丟不丌下"sv, "private void 丌不丁丏丂丟不丌下() { }"sv, ""sv, 21, -1},
+    {"ItemStackUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(List<七丗丛丁丗与三不万> 丂丐与丑下丒丁世丆) { }"sv, ""sv, 23, -1},
 }};
 }

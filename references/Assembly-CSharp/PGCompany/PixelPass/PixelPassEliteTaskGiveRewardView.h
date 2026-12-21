@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.PixelPass.PixelPassEliteTaskGiveRewardView"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.PixelPass.PixelPassEliteTaskGiveRewardView"sv, "method"sv, "PixelPassEliteTaskGiveRewardView"sv, "public PixelPassEliteTaskGiveRewardView() { }"sv, ""sv, 8, -1},
     {"PGCompany.PixelPass.PixelPassEliteTaskGiveRewardView"sv, "method"sv, "U_Hide"sv, "public void U_Hide() { }"sv, ""sv, 10, -1},
-    {"PGCompany.PixelPass.PixelPassEliteTaskGiveRewardView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }"sv, ""sv, 12, -1},
+    {"PGCompany.PixelPass.PixelPassEliteTaskGiveRewardView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }"sv, ""sv, 12, -1},
 }};
 }

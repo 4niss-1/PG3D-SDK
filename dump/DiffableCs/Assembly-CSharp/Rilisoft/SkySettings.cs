@@ -9,8 +9,8 @@ public class SkySettings
 
 	public SkySettings() { }
 
-	public SkySettings 万丒丟与丈丁丆上下(Material 丑业三丛丞丝丑丈三) { }
+	public SkySettings 丝七丂丆三上东丝丁(Material 丏与丆丁世一丅丂丌) { }
 
-	public void 上丝丑丂丕不丒上丕() { }
+	public void 丞东丌丞丌丟丐丄不() { }
 
 }

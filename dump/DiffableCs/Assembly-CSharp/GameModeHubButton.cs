@@ -11,6 +11,6 @@ internal sealed class GameModeHubButton : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
 }

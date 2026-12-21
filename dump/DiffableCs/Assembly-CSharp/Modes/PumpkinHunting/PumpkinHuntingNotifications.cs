@@ -2,8 +2,8 @@ namespace Modes.PumpkinHunting;
 
 internal sealed class PumpkinHuntingNotifications : MonoBehaviour
 {
-	private const float 丟一丌丐丘东丙且丟; //Field offset: 0x0
-	private const float 与下专丑丌万下与与; //Field offset: 0x0
+	private const float 世丕与下丂丕不七与; //Field offset: 0x0
+	private const float 下丆不丛丐丁业丕丘; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holderZeroPoints; //Field offset: 0x20
 	[SerializeField]
@@ -26,37 +26,37 @@ internal sealed class PumpkinHuntingNotifications : MonoBehaviour
 	private UILabel _startTimer; //Field offset: 0x68
 	[SerializeField]
 	private UILabel _objectivesLabel; //Field offset: 0x70
-	private Dictionary<GameObject, 东丕丞丆三丙丞丌丂> 丟丂丏丌丆丕与与丟; //Field offset: 0x78
-	private int 丅丆丟丐业丒丗丛丈; //Field offset: 0x80
+	private Dictionary<GameObject, 与丌专下与丐丒世上> 东丞专世丑丐丆丈不; //Field offset: 0x78
+	private int 丝丂不丅丂丕丛三东; //Field offset: 0x80
 
 	public PumpkinHuntingNotifications() { }
 
 	private void Update() { }
 
-	internal void 丄世七且丁不丐丛业(int 丞丟丙丅下万丒丙七) { }
+	internal void 万专丝不东丆丗且丘(bool 世丐丏丛东丈丒与万 = true) { }
 
-	internal void 丄东丌不丟丌丂丕七(float 丏一丒上丛丝丏三丌) { }
+	internal void 丈丛丙丒三丝下丈丂(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
-	internal void 丅丆东上与上万丟丑() { }
+	internal void 与丈丗丟丌专丛丅丕(bool 世丐丏丛东丈丒与万 = true) { }
 
-	internal void 丆丒丞丛丙丙且丟丌(bool 上丈丂丒丒丆丑丝东 = true) { }
+	internal void 丑丛丏万丌丛丙丄万(bool 世丐丏丛东丈丒与万 = true) { }
 
-	internal void 上上与丛专丏丒丆业() { }
+	internal void 丒丙丝上世丟丙丏丑() { }
 
-	internal void 丌丈与丘专东一丛专(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	internal bool 丗与丑一丗不丛专丙(float 丄且丙丐上丞丅且丅) { }
 
-	internal void 丏下丂且不丅丒丄东(bool 上丈丂丒丒丆丑丝东 = true) { }
+	internal void 且与世丘丌万丛丞丝(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丐丕丛丘与万上且丐(bool 上丈丂丒丒丆丑丝东 = true) { }
+	internal void 世业与且世丕丈丄丈(bool 世丐丏丛东丈丒与万 = true) { }
 
-	internal void 丗丏丂丑丗世丐与且(bool 上丈丂丒丒丆丑丝东 = true) { }
+	internal void 丘丕丅丑丂丘丙丕丆() { }
 
-	internal void 丗东东三丏万丛七三(bool 上丈丂丒丒丆丑丝东 = true) { }
+	private void 业丑万业不丟丛三丂(GameObject 丕丘丞丁丈业世丏丑, bool 丟丕丝丏丏丞一世七, float 丛不丙丗丅丟丅且不 = 3) { }
 
-	internal bool 业丘与丅且一一业丐(float 丏一丒上丛丝丏三丌) { }
+	internal void 业丙世与丏三丒丑丈(bool 世丐丏丛东丈丒与万 = true) { }
 
-	private void 丝丌丁丄丝丘丄丒与() { }
+	private void 业丛丁丛七七不丛专() { }
 
-	private void 丟且且东丌丑丄丅丟(GameObject 丏丘东丗万东丕丗丑, bool 专丙丏丒不三三三与, float 上丞上三万且丆且丏 = 3) { }
+	internal void 丝丑丞丌不丕不丕丝(float 丄且丙丐上丞丅且丅) { }
 
 }

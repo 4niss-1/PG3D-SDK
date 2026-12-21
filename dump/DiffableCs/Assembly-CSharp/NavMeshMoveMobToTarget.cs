@@ -3,13 +3,13 @@
 internal class NavMeshMoveMobToTarget : MoveMobToTarget
 {
 	[CompilerGenerated]
-	private Action 三丙丑丈且丁业下丑; //Field offset: 0x38
+	private Action 万一丑丅丂丈万不丅; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 丕丘丙丏丝业丘丂万; //Field offset: 0x40
-	private float 丏丒万万丗业丈丂丈; //Field offset: 0x48
-	private Vector3 一丈丅丈丏丞且丕世; //Field offset: 0x4C
+	private Action 且且专丒丅丟一不七; //Field offset: 0x40
+	private float 三丘丏丁丟丂世丝丌; //Field offset: 0x48
+	private Vector3 丏上且万丂丂东上丄; //Field offset: 0x4C
 
-	internal event Action 三丙丑丈且丁业下丑
+	internal event Action 万一丑丅丂丈万不丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -17,7 +17,7 @@ internal class NavMeshMoveMobToTarget : MoveMobToTarget
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丕丘丙丏丝业丘丂万
+	internal event Action 且且专丒丅丟一不七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -29,18 +29,18 @@ internal class NavMeshMoveMobToTarget : MoveMobToTarget
 
 	public virtual void MoveToTarget() { }
 
-	public virtual void SetTarget(Transform 上世业且丁丝且丆丘, Object[] 丏丏丄世丂东专丘世) { }
+	public virtual void SetTarget(Transform 丗丛与丝丂丟业上丗, Object[] 丑世丄万且丐丈丘丌) { }
 
 	[CompilerGenerated]
-	internal void 万上一丅丗丄丁丅丕(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丙丛丟与与丗丞且万(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丏七丟七三丆丄丙且(Action 丞丟丙丅下万丒丙七) { }
+	internal void 东一丒丗东东与丗丐(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丙丝万丄丆丐东东一(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丝世丟丗丁且丐三七(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丟丝丁丙世万丒与一(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丞丑丘丕丕丞丄七丈(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

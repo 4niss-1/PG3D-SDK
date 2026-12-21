@@ -13,9 +13,9 @@ internal sealed class TurretControllerScene_TeslaCoil : TurretControllerScene_To
 
 		public <>c() { }
 
-		internal void 七丈一丁丒丝丌三丝(Transform t) { }
+		internal void 丁专且且丈丄丌不丂(Transform t) { }
 
-		internal void 丅且丌丞丛且丟丝七(Transform t) { }
+		internal void 丂丘七丗世丙丘丌丐(Transform t) { }
 
 	}
 
@@ -30,14 +30,14 @@ internal sealed class TurretControllerScene_TeslaCoil : TurretControllerScene_To
 
 	public TurretControllerScene_TeslaCoil() { }
 
-	protected virtual void 三丟丟丄丅专与业丕() { }
+	protected virtual void 丐上丐丘世丘丄丞丆() { }
 
-	internal static void 丌丛丄丄丒丌上不不(GameObject 丕世上丌丆丌丑丆且, Action<Transform> 不且下专且丙丑丘丏) { }
+	protected virtual void 丒三丘丆丛一东专丐() { }
 
-	protected virtual void 不丘上不丄不东丘丅() { }
+	internal static void 专丁丛丗丗丙一丁丅(GameObject 丅丆丏丄七丂丑世七, Action<Transform> 丒一丅丁下丗丞丒与) { }
 
-	private void 丑世且一丏丑丘万丁(string 丟丆丙丁丗上丄东丆) { }
+	private void 世上下东丑丑万丂业(string 与丐丒丒与专上丕东) { }
 
-	protected virtual void 丝丁世丘世上七丙丑() { }
+	protected virtual void 丝丁东万丌丟丄丝丄() { }
 
 }

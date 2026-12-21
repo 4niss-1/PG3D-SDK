@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/VehicleTurnTouchButton.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "VehicleTurnTouchButton"sv, "public class VehicleTurnTouchButton : VehiclePedalTouchButton"sv, ""sv, 3, -1},
-    {"VehicleTurnTouchButton"sv, "field"sv, "丅上丒业丄一丕一上"sv, "private bool 丅上丒业丄一丕一上; //Field offset: 0x88"sv, ""sv, 5, 136},
-    {"VehicleTurnTouchButton"sv, "field"sv, "丞丌世专丏上丄丑丛"sv, "private int 丞丌世专丏上丄丑丛; //Field offset: 0x8C"sv, ""sv, 6, 140},
+    {"VehicleTurnTouchButton"sv, "field"sv, "且丆丅世一丁七东丄"sv, "private bool 且丆丅世一丁七东丄; //Field offset: 0x88"sv, ""sv, 5, 136},
+    {"VehicleTurnTouchButton"sv, "field"sv, "丛丞业丄丆三三专丄"sv, "private int 丛丞业丄丆三三专丄; //Field offset: 0x8C"sv, ""sv, 6, 140},
     {"VehicleTurnTouchButton"sv, "method"sv, "VehicleTurnTouchButton"sv, "public VehicleTurnTouchButton() { }"sv, ""sv, 8, -1},
     {"VehicleTurnTouchButton"sv, "method"sv, "ButtonUpdate"sv, "public virtual void ButtonUpdate() { }"sv, ""sv, 10, -1},
-    {"VehicleTurnTouchButton"sv, "method"sv, "OnPress"sv, "public virtual bool OnPress(bool 丘东丌丌丌万丕丗丝, Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 12, -1},
+    {"VehicleTurnTouchButton"sv, "method"sv, "OnPress"sv, "public virtual bool OnPress(bool 丌丁丅专丁丐丏丒丈, Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 12, -1},
 }};
 }

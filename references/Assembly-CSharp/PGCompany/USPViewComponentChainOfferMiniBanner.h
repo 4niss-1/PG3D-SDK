@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.USPViewComponentChainOfferMiniBanner"sv, "field"sv, "priceLabel"sv, "private UILabel priceLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"PGCompany.USPViewComponentChainOfferMiniBanner"sv, "field"sv, "countLabel"sv, "private UILabel countLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"PGCompany.USPViewComponentChainOfferMiniBanner"sv, "method"sv, "USPViewComponentChainOfferMiniBanner"sv, "public USPViewComponentChainOfferMiniBanner() { }"sv, ""sv, 10, -1},
-    {"PGCompany.USPViewComponentChainOfferMiniBanner"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 12, -1},
+    {"PGCompany.USPViewComponentChainOfferMiniBanner"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PauseMenu.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "PauseMenu"sv, "public class PauseMenu : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PauseMenu"sv, "field"sv, "下一东丁丄丗丞一丂"sv, "private Toggle 下一东丁丄丗丞一丂; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PauseMenu"sv, "field"sv, "丛世丁丄丕丛与丙丏"sv, "private float 丛世丁丄丕丛与丙丏; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PauseMenu"sv, "field"sv, "丑不丙世一不丈丙丆"sv, "private float 丑不丙世一不丈丙丆; //Field offset: 0x2C"sv, ""sv, 7, 44},
-    {"PauseMenu"sv, "field"sv, "丑丙万丝丐丝丙丝与"sv, "private bool 丑丙万丝丐丝丙丝与; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"PauseMenu"sv, "field"sv, "专丗七丘丑七三丝不"sv, "private Toggle 专丗七丘丑七三丝不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PauseMenu"sv, "field"sv, "丟丅丂下丅丈业丙丗"sv, "private float 丟丅丂下丅丈业丙丗; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PauseMenu"sv, "field"sv, "丟丈丏丘三丂丆丛丅"sv, "private float 丟丈丏丘三丂丆丛丅; //Field offset: 0x2C"sv, ""sv, 7, 44},
+    {"PauseMenu"sv, "field"sv, "丆丙丞丌丟万专丏丁"sv, "private bool 丆丙丞丌丟万专丏丁; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"PauseMenu"sv, "method"sv, "PauseMenu"sv, "public PauseMenu() { }"sv, ""sv, 10, -1},
     {"PauseMenu"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"PauseMenu"sv, "method"sv, "MenuOff"sv, "public void MenuOff() { }"sv, ""sv, 14, -1},
     {"PauseMenu"sv, "method"sv, "OnMenuStatusChange"sv, "public void OnMenuStatusChange() { }"sv, ""sv, 16, -1},
     {"PauseMenu"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"PauseMenu"sv, "method"sv, "丘丌东不丝丟丆丏一"sv, "private void 丘丌东不丝丟丆丏一() { }"sv, ""sv, 20, -1},
+    {"PauseMenu"sv, "method"sv, "丅丘万上不丕丞丆丙"sv, "private void 丅丘万上不丕丞丆丙() { }"sv, ""sv, 20, -1},
 }};
 }

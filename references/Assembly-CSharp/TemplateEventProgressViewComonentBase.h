@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventProgressViewComonentBase.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "TemplateEventProgressViewComonentBase"sv, "internal class TemplateEventProgressViewComonentBase : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventProgressViewComonentBase"sv, "field"sv, "不丛丌丄丙且七丑丂"sv, "protected 与万丒丆丟丏丂丘万 不丛丌丄丙且七丑丂; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"TemplateEventProgressViewComonentBase"sv, "property"sv, "且丅丞丙丌丄丈丒丄"sv, "internal 与万丒丆丟丏丂丘万 且丅丞丙丌丄丈丒丄"sv, ""sv, 7, -1},
-    {"TemplateEventProgressViewComonentBase.且丅丞丙丌丄丈丒丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
+    {"TemplateEventProgressViewComonentBase"sv, "field"sv, "丝丝七丅东丆下丛丗"sv, "protected 丌丞丂丕丘丌万不丆 丝丝七丅东丆下丛丗; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"TemplateEventProgressViewComonentBase"sv, "property"sv, "丌丑与丆不丄丂丕万"sv, "internal 丌丞丂丕丘丌万不丆 丌丑与丆不丄丂丕万"sv, ""sv, 7, -1},
+    {"TemplateEventProgressViewComonentBase.丌丑与丆不丄丂丕万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 9, -1},
     {"TemplateEventProgressViewComonentBase"sv, "method"sv, "TemplateEventProgressViewComonentBase"sv, "public TemplateEventProgressViewComonentBase() { }"sv, ""sv, 12, -1},
-    {"TemplateEventProgressViewComonentBase"sv, "method"sv, "万丟与丝世三丝丈丌"sv, "internal 与万丒丆丟丏丂丘万 万丟与丝世三丝丈丌() { }"sv, ""sv, 14, -1},
-    {"TemplateEventProgressViewComonentBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal override void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 16, -1},
+    {"TemplateEventProgressViewComonentBase"sv, "method"sv, "丄丈专不且丗与一一"sv, "internal 丌丞丂丕丘丌万不丆 丄丈专不且丗与一一() { }"sv, ""sv, 14, -1},
+    {"TemplateEventProgressViewComonentBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal override void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 16, -1},
 }};
 }

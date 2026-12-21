@@ -2,14 +2,14 @@
 
 public sealed class RespawnWindowItemToBuy : MonoBehaviour
 {
-	private static Color 上丘丝下丞丗丑专业; //Field offset: 0x0
-	private static Color 一丂丙丗丏丘不下丘; //Field offset: 0x10
+	private static Color 业丑世上丈专丟三上; //Field offset: 0x0
+	private static Color 丕世丑丒丞丒丌下丌; //Field offset: 0x10
 	public UIButton btnBuy; //Field offset: 0x20
 	public int itemCategory; //Field offset: 0x28
 	[SerializeField]
 	private UIBasicSprite itemImage; //Field offset: 0x30
 	public UILabel itemNameLabel; //Field offset: 0x38
-	internal 丘丒七万丁丅下且丆 丆业丞与丑丘一丌专; //Field offset: 0x40
+	internal 丘东丏不丟七丌一一 下丘丕丄丄一业丅丛; //Field offset: 0x40
 	public GameObject itemPriceBtnBuyContainer; //Field offset: 0x48
 	public UISprite itemPriceIcon; //Field offset: 0x50
 	public UILabel itemPriceLabel; //Field offset: 0x58
@@ -17,7 +17,7 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 	public UILabel needTierLabel; //Field offset: 0x68
 	public string nonLocalizedName; //Field offset: 0x70
 
-	private UIBasicSprite 专丐不万丞专丐上专
+	private UIBasicSprite 丘三丞万三一丛丆丝
 	{
 		private get { } //Length: 107
 	}
@@ -28,14 +28,14 @@ public sealed class RespawnWindowItemToBuy : MonoBehaviour
 
 	public void Reset() { }
 
-	internal static string 丁万下专丆丄下丘一(string 丙不业世丁丝丒丟下, CategoryNames 丌世丄上丅丐上丛丑, int 丕丁丒上上东上一丐 = 0) { }
+	private static void 丁下丒丟丙不世丈丙(UISprite 丗丐丘丁丟东丒世丂, UILabel 丌丞丕下东与丐丏上, 丘东丏不丟七丌一一 丕业丕丄三丏丗七专) { }
 
-	internal void 丁丕世一丈丟丐世丙(string 丙不业世丁丝丒丟下, Nullable<Int32> 丕丁丒上上东上一丐 = null, string 上丑东丙丁丞一世与 = "") { }
+	internal static string 丂丘下丝丛万丝上世(string 七丛丁丏世丒丂下丑, CategoryNames 丂丅东且下一下东七, int 不丐业丈丒丞且丈丈 = 0) { }
 
-	internal static string 且一丂下丁丗丂一上(string 丙不业世丁丝丒丟下, CategoryNames 丌世丄上丅丐上丛丑, int 丕丁丒上上东上一丐 = 0) { }
+	private UIBasicSprite 上世丏丑丛下丆丄丑() { }
 
-	private static void 世丑丆丁业专丈丘世(UISprite 丞丟丝丐三不丛丁且, UILabel 丝丛业丙丌三下业丕, 丘丒七万丁丅下且丆 丈丁不丟丅丙丌丄业) { }
+	internal void 丌丗丈业一丌丈专下(string 七丛丁丏世丒丂下丑, Nullable<Int32> 不丐业丈丒丞且丈丈 = null, string 丕丟丆丅丞上丞丅丏 = "") { }
 
-	private UIBasicSprite 丘丅丒丌丟三丟上一() { }
+	internal static string 丛丛丛业世上丈丕丌(string 七丛丁丏世丒丂下丑, CategoryNames 丂丅东且下一下东七, int 不丐业丈丒丞且丈丈 = 0) { }
 
 }

@@ -3,15 +3,15 @@
 internal class BaseGesture : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丈丆丛下下丞丅下且; //Field offset: 0x50
+	private Action 下三丐丄七万丞丘丆; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丗丗丐丈丗丅业上一; //Field offset: 0x58
+	private Action 丆丄业世丐三七丅丅; //Field offset: 0x58
 	public UIRect uiRect; //Field offset: 0x60
-	protected List<Int32> 且丂上丞丁丛东丈世; //Field offset: 0x68
-	protected bool 丑不丌丅丌专专东丝; //Field offset: 0x70
-	private bool 下三丄丕丂丑与丟三; //Field offset: 0x71
+	protected List<Int32> 丁不丄且上七丁一东; //Field offset: 0x68
+	protected bool 丆业丝万丛与丕丆丈; //Field offset: 0x70
+	private bool 且三与丘上丂丒七丄; //Field offset: 0x71
 
-	public event Action 丈丆丛下下丞丅下且
+	public event Action 丆丄业世丐三七丅丅
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -19,7 +19,7 @@ internal class BaseGesture : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public event Action 丗丗丐丈丗丅业上一
+	public event Action 下三丐丄七万丞丘丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -27,7 +27,7 @@ internal class BaseGesture : PGBehaviour
 		 remove { } //Length: 158
 	}
 
-	public override bool 丈丈丒丄一丄丄且丑
+	public override bool 三丂丂业丗丕与东专
 	{
 		 get { } //Length: 5
 	}
@@ -35,45 +35,45 @@ internal class BaseGesture : PGBehaviour
 	public BaseGesture() { }
 
 	[CompilerGenerated]
-	public void add_onEnd(Action 丞丟丙丅下万丒丙七) { }
+	public void add_onEnd(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void add_onStart(Action 丞丟丙丅下万丒丙七) { }
+	public void add_onStart(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public override void CancelGesture() { }
 
 	public override bool get_Occurring() { }
 
-	public Nullable<Touch> GetTouch(int 东三丑丗丟丟丑丘与) { }
+	public Nullable<Touch> GetTouch(int 丄三东丂丘丅丅丄一) { }
 
 	protected override void LateUpdate() { }
 
-	protected override void OnApplicationFocus(bool 丞丐丘丟丙三丞丛专) { }
+	protected override void OnApplicationFocus(bool 丒丌丄丛丈丏丁万丘) { }
 
-	protected override void OnApplicationPause(bool 三丄丁丞丗丛上丁业) { }
+	protected override void OnApplicationPause(bool 丟上丁七上丐七丅丐) { }
 
 	protected override void OnDisable() { }
 
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_onEnd(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_onEnd(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void remove_onStart(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_onStart(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 一丗丞专丟且丁丒丄(Touch 不丂万丕上丛丌丝丗) { }
+	protected override void 丂丌丁丟三丂丐与丅(Touch 东万丗上下丂丏与专) { }
 
-	private void 丁丑万丌一丑不丏丗(Touch 不丂万丕上丛丌丝丗) { }
+	protected override void 三丐丟下一丄丄丒丝() { }
 
-	protected override void 丑丒丆丝丝上丁丌丄() { }
+	protected override void 与丕世丁丅丆丄丑七() { }
 
-	protected override void 丗一丈丕丙丝下丞一() { }
+	protected override void 丒上丅丈专丟三东丑(Touch 东万丗上下丂丏与专) { }
 
-	protected override void 世丘丛丐丕丏世丙丅(Touch 不丂万丕上丛丌丝丗) { }
+	private void 且丒丄丘丕丟丟丐丐(Touch 东万丗上下丂丏与专) { }
 
-	protected override void 丙丁丌下丟东下丐丞(Touch 不丂万丕上丛丌丝丗) { }
+	protected override void 丘丛上不丟丐丛不丕() { }
 
-	protected override void 丞丂丄七丛不丗专丁() { }
+	private void 东一丛丁丂一丞与丈(Touch 东万丗上下丂丏与专) { }
 
 }

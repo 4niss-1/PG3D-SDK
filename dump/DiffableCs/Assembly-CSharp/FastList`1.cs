@@ -4,7 +4,7 @@
 public class FastList
 {
 	[CompilerGenerated]
-	private sealed class 丞专三且丑下丕与丝 : IEnumerator<T>, IEnumerator, IDisposable
+	private sealed class 下丒丄丄丞丄专丗丌 : IEnumerator<T>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -24,7 +24,7 @@ public class FastList
 		}
 
 		[DebuggerHidden]
-		public 丞专三且丑下丕与丝(int <>1__state) { }
+		public 下丒丄丄丞丄专丗丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,35 +53,35 @@ public class FastList
 
 	public FastList`1() { }
 
-	public T get_Item(int 丐丅丙丗与业丌上丅) { }
+	public T get_Item(int 一丌万丈丝丗不丕丞) { }
 
-	public bool Remove(T 万丙且丕丑丛丕下下) { }
+	public bool Remove(T 丂丛且丒且丈上不东) { }
 
-	public void set_Item(int 丐丅丙丗与业丌上丅, T 丞丟丙丅下万丒丙七) { }
+	public void set_Item(int 一丌万丈丝丗不丕丞, T 丒丂丐丘丂三丅丐丕) { }
 
-	public void 一丁丝丙丒丅世丒丒(int 东三丑丗丟丟丑丘与) { }
+	public T[] 一丌丒世丕丁专丑丞() { }
 
-	[IteratorStateMachine(typeof(丞专三且丑下丕与丝))]
-	public IEnumerator<T> 一丈丗东专丄与丝丂() { }
+	public bool 丂丐下丁下一丞东丘(T 丂丛且丒且丈上不东) { }
 
-	public void 一且与丅下三丐丄丑(int 东三丑丗丟丟丑丘与, T 万丙且丕丑丛丕下下) { }
+	public void 七丛下丂丁世丗丞丘(Comparison<T> 世丛丞下与丞世上世) { }
 
-	public bool 丂丝业丁丝丞丌上丗(T 万丙且丕丑丛丕下下) { }
+	private void 丄丂丒丞丟丑丕不丌() { }
 
-	public T 丄丐上且丝世世丝丕() { }
+	[IteratorStateMachine(typeof(下丒丄丄丞丄专丗丌))]
+	public IEnumerator<T> 丆丈三业下丞丒丗不() { }
 
-	public void 下丝一东丟业丈丑上(Comparison<T> 丝不丏丐丄丏丅丝丛) { }
+	private void 万丅丕丕七三七丅万() { }
 
-	private void 与丞一且且上丞丂一() { }
+	public void 上丘三丈上业丙丟丘(int 丄三东丂丘丅丅丄一) { }
 
-	public T[] 专丐世上一上丝专一() { }
+	public void 丌不丁丏丂丟不丌下() { }
 
-	public void 专丞丁东与专不丄丏() { }
+	public void 丙不丟上专丂丏丒丗(int 丄三东丂丘丅丅丄一, T 丂丛且丒且丈上不东) { }
 
-	public void 世丈丟万丗丂丁世丒(T 万丙且丕丑丛丕下下) { }
+	public T 丝丘丙丒万丞丕丟与() { }
 
-	private void 东丒丞丁丘丈且丒丏() { }
+	public void 丞丝丅业七且万专上() { }
 
-	public void 丞丞丌世世丕世七与() { }
+	public void 丟上一丗下丐业下丑(T 丂丛且丒且丈上不东) { }
 
 }

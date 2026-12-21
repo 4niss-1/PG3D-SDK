@@ -2,24 +2,16 @@
 
 public sealed class StoreKitEventListener : MonoBehaviour
 {
-	public sealed class 丛丈丅丟丅丂丂上一
+	public sealed class 业丏且专丕丗专丕丁
 	{
 		[CompilerGenerated]
-		private string <万与不丞七一丞丕东>k__BackingField; //Field offset: 0x10
+		private string <丗世下与丟世上丌丞>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private string <一业丈不丞丌丑且业>k__BackingField; //Field offset: 0x18
+		private string <丝丄丂丙下七下东丝>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private IDictionary<String, String> <丒专东一丘丆丑下丘>k__BackingField; //Field offset: 0x20
+		private IDictionary<String, String> <丘丑丆上丏与丝且丝>k__BackingField; //Field offset: 0x20
 
-		internal string 丈丈丈丝不丐丗世业
-		{
-			[CompilerGenerated]
-			internal get { } //Length: 5
-			[CompilerGenerated]
-			internal set { } //Length: 13
-		}
-
-		internal IDictionary<String, String> 丛三丆丈丘万下丁丐
+		internal IDictionary<String, String> 与上万丆丏业上专一
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
@@ -27,7 +19,7 @@ public sealed class StoreKitEventListener : MonoBehaviour
 			private set { } //Length: 13
 		}
 
-		internal string 丞丕丄丟丈丞丁丕丑
+		internal string 丙丈丁丛丛丁丞丐丌
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
@@ -35,55 +27,55 @@ public sealed class StoreKitEventListener : MonoBehaviour
 			internal set { } //Length: 13
 		}
 
-		internal 丛丈丅丟丅丂丂上一() { }
+		internal string 丙专下万东丝丙不万
+		{
+			[CompilerGenerated]
+			internal get { } //Length: 5
+			[CompilerGenerated]
+			internal set { } //Length: 13
+		}
+
+		internal 业丏且专丕丗专丕丁() { }
 
 		[CompilerGenerated]
-		internal string 一丄丌下业丛丆丟丌() { }
+		internal void 七东丗业丂世丒丛丘(string 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		internal void 丁丟一专东丁七专专(string 丞丟丙丅下万丒丙七) { }
+		internal string 丌丐七丌丞丐丌丏东() { }
 
 		[CompilerGenerated]
-		internal string 丄丌丂丗丄七专丅丒() { }
+		internal IDictionary<String, String> 与七丕丛业与丟三丒() { }
 
 		[CompilerGenerated]
-		private void 丕不丄不丘丘丄不三(IDictionary<String, String> 丞丟丙丅下万丒丙七) { }
+		private void 丏丛丂丝一业上丒丕(IDictionary<String, String> 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		internal void 业不与丐七且丘丁丗(string 丞丟丙丅下万丒丙七) { }
+		internal void 丐丗下上丅丌丟丌丙(string 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		internal IDictionary<String, String> 丝三与丒不丄丕东丂() { }
+		internal string 业业丕丛丄专丂丏丄() { }
 
 	}
 
-	private const string 世丂丕丗三丙丌业丁; //Field offset: 0x0
+	private const string 丁丟不下丞东东丁丁; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丐丈上东丅世下世丂; //Field offset: 0x0
-	internal const float 万上丂丛丟专专与丐; //Field offset: 0x0
-	private static float 七丈丂与丂与丅东不; //Field offset: 0x8
-	private static string 丗业世丛丑三丐且不; //Field offset: 0x10
+	private static Action 丐丄与业业丅丈丛七; //Field offset: 0x0
+	internal const float 下丛三七上丏七丁一; //Field offset: 0x0
+	private static float 丐且丑丂丌丐一丝且; //Field offset: 0x8
+	private static string 丆丑丞丕丆一上世丄; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 丂丞万丑丄丒三下丗; //Field offset: 0x18
+	private static Action 上丌丂世丞丆不丅一; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<String, String> 一且丛丁丅一丟丝世; //Field offset: 0x20
-	internal static StoreKitEventListener 丑一三丏不丞上丅万; //Field offset: 0x28
+	private static Action<String, String> 丙丁与丄业三七一上; //Field offset: 0x20
+	internal static StoreKitEventListener 下专专丆丞下东丂万; //Field offset: 0x28
 	[CompilerGenerated]
-	private static Action<Boolean> 丄七丛东丐丝丈丌丞; //Field offset: 0x30
-	internal static bool 丂丕且专万丅万丕一; //Field offset: 0x38
-	internal static bool 上丐丂丑丘上丂丘三; //Field offset: 0x39
-	private static readonly 丛丈丅丟丅丂丂上一 丒且丏丂东丁丆丏丞; //Field offset: 0x40
+	private static Action<Boolean> 上丏万丂专上丈七且; //Field offset: 0x30
+	internal static bool 丄七丒上下一丐七下; //Field offset: 0x38
+	internal static bool 上丅上一丌丐丂世丘; //Field offset: 0x39
+	private static readonly 业丏且专丕丗专丕丁 丑专丄丏丆丞三丄且; //Field offset: 0x40
 	public GameObject messagePrefab; //Field offset: 0x20
 
-	internal static event Action<String, String> 一且丛丁丅一丟丝世
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 261
-		[CompilerGenerated]
-		internal remove { } //Length: 261
-	}
-
-	internal static event Action 丂丞万丑丄丒三下丗
+	internal static event Action 上丌丂世丞丆不丅一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -91,7 +83,7 @@ public sealed class StoreKitEventListener : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal static event Action<Boolean> 丄七丛东丐丝丈丌丞
+	internal static event Action<Boolean> 上丏万丂专上丈七且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -99,7 +91,7 @@ public sealed class StoreKitEventListener : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	internal static event Action 丐丈上东丅世下世丂
+	internal static event Action 丐丄与业业丅丈丛七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -107,26 +99,34 @@ public sealed class StoreKitEventListener : MonoBehaviour
 		internal remove { } //Length: 238
 	}
 
-	internal static bool 一丏丏丝丁丑世丆与
+	internal static event Action<String, String> 丙丁与丄业三七一上
 	{
-		internal get { } //Length: 114
+		[CompilerGenerated]
+		internal add { } //Length: 261
+		[CompilerGenerated]
+		internal remove { } //Length: 261
 	}
 
-	internal static bool 万丁丘丙与七世下丆
+	internal static bool 上丒丆一七与三丞丛
 	{
 		internal get { } //Length: 79
 		internal set { } //Length: 253
 	}
 
-	internal static 丛丈丅丟丅丂丂上一 丏丏丁不下专且丆东
-	{
-		internal get { } //Length: 79
-	}
-
-	internal static string 业业丒丝丘丐丆丈丕
+	internal static string 且丏东丞丅与丆丅丑
 	{
 		internal get { } //Length: 79
 		private set { } //Length: 194
+	}
+
+	internal static bool 丛丑与不丈与丒与专
+	{
+		internal get { } //Length: 114
+	}
+
+	internal static 业丏且专丕丗专丕丁 丝世丁丌丘下丙丁丈
+	{
+		internal get { } //Length: 79
 	}
 
 	private static StoreKitEventListener() { }
@@ -139,89 +139,89 @@ public sealed class StoreKitEventListener : MonoBehaviour
 
 	public void ProvideContent() { }
 
-	internal static void 一下丙丅丙与丗丐下() { }
+	internal static bool 一丈业丙七下丟丟丄(string 丛七万丝七业丁东上) { }
+
+	internal static string 七丌丒上丗丘丈丆丅() { }
+
+	internal static 业丏且专丕丗专丕丁 丄且丏世丞丛丗一丒() { }
+
+	internal static void 丅丄不丝丈下丆业东() { }
 
 	[CompilerGenerated]
-	internal static void 丁丐丁不丏丁丗丁不(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static decimal 丈丆专丅丕与一七下(decimal 东丙万三东下丆不丂) { }
-
-	internal static string 三丌丟丄丝丙丈丏业() { }
-
-	private static bool 三丐一一丈下丆丟丒(string 丐专丛丘丝不丟丟丕, string 丘世丞三丁丙丑丕丈) { }
+	internal static void 丅丏丟丆上丗丂丞一(Action<String, String> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 三丒丏丈丒世上丛丟(Action<String, String> 丞丟丙丅下万丒丙七) { }
+	internal static void 丅且丁不丛与且丅丕() { }
+
+	internal static decimal 三丄丈万丄丁丁丁不(long 丆丆三丐三丏丄下丈) { }
+
+	private static void 三丅丑丆丗丌一丂丕(string 丆东万丐丘东三丗丙, string 丘一丆丛丄东上丙不) { }
+
+	internal static void 三三与丟丆丈上丐东(string 丆东万丐丘东三丗丙, int 丐丘丐丑丗且业三万, int 上东丘七且下丆丈不) { }
+
+	private static ValueTuple<Boolean, Int32> 三丞业丌丐东与丁丐(string 丆东万丐丘东三丗丙) { }
 
 	[CompilerGenerated]
-	internal static void 三丕世丛丞东丅丒丐(Action<String, String> 丞丟丙丅下万丒丙七) { }
-
-	internal static void 上丁丕丐不丑丟三丘() { }
-
-	internal static bool 上三七丅丈丑丂丛丟(string 丑丑丘丌万业一三丙) { }
-
-	internal static void 下业下丒万丂丅丘丝(string 丐专丛丘丝不丟丟丕, string 丘世丞三丁丙丑丕丈, string 丘丂丐丝丛上丟丕丒) { }
-
-	internal static int 与丅下世丟一与丌丆() { }
+	internal static void 下丐丗丁丈丟丝丂丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 与与丅丟业丗丏丕丅(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal static void 下丞不七丝七丆丂下(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 与专丘丆与万丄七东(string 丐专丛丘丝不丟丟丕, string 丘世丞三丁丙丑丕丈) { }
-
-	internal static void 与丘丑万丛三七世三(bool 丞丟丙丅下万丒丙七) { }
-
-	private static ValueTuple<Boolean, Int32> 丏世不丒丛三丐丟业(string 丐专丛丘丝不丟丟丕) { }
-
-	internal static void 丐丝不丕丒下世丂与() { }
-
-	internal static void 丑丅丁丛丌丅丕不丒(string 丐专丛丘丝不丟丟丕, int 丁丟丛丆丑丙丂丗丗, int 丟丐丁丄三下业丞三) { }
-
-	internal static void 丑丌丕丐丆下下下且(string 丑丑丘丌万业一三丙) { }
+	internal static void 不丌专东丟丕下丑三() { }
 
 	[CompilerGenerated]
-	internal static void 丑丑丅万业三丏丗丟(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 不丒丙丆丁丄丐业世(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static string 丒万下专丕丛丏丞丂(一丐下三上七丕丌东 三与丘东丝七不丛丏, InappRememberedBonus 丂丑下丌丌专东下三) { }
+	internal static void 不丘丅丈丗上专丈丗(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 丒上下丂丝世世一丌() { }
-
-	internal static 丛丈丅丟丅丂丂上一 专业一丄丅丌丑丄丏() { }
+	internal static string 与丌万丑下丞丞丑业(InappRememberedBonus 丆丕东丛万业丗业下) { }
 
 	[CompilerGenerated]
-	internal static void 丗业丁丆丂丑丄不丅(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 与丕丛丈丏丆丑专丛(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 且上一丘丂世丒丝丞() { }
+	internal static void 丐丕世上一丛丛丆丄() { }
 
-	internal static decimal 且下丘丛丝丝下丒不(long 丄丘丏丌丘丛东丅丝) { }
+	internal static void 丑不下专丗万一丐丑(string 丆东万丐丘东三丗丙) { }
 
-	[CompilerGenerated]
-	internal static void 且专东业丂与万丌世() { }
+	internal static void 丒丑三丟丄丙丏丒丕(string 丆东万丐丘东三丗丙, string 丘一丆丛丄东上丙不, string 丁丅且丘丞丈丟丟万) { }
 
-	internal static string 丕世丙业丗丒且丏丒(InappRememberedBonus 丂丑下丌丌专东下三) { }
-
-	private static void 丕丞七下丕上三专丑(string 丐专丛丘丝不丟丟丕, string 丘世丞三丁丙丑丕丈, 上丝丏丁丕世七丟丏 业丟与世东丄丑丂丈, string 丄丟丈业丗丟东丂专, int 下丌业丅丗与丝世丗, string 世丑丞丄一与丞业专 = "", string 丆丞丐丌丄丈专丏东 = "", InappRememberedBonus 丂丑下丌丌专东下三 = null, string 丘丂丐丝丛上丟丕丒 = "internal") { }
-
-	private static void 丘丐丘上上与丝丏东(string 丞丟丙丅下万丒丙七) { }
-
-	internal static void 业丌三丐专丕丏丗丙() { }
-
-	internal static void 丛丅丟七丛与丂三专(string 丐专丛丘丝不丟丟丕) { }
+	internal static bool 丗丕业丌上专三业且() { }
 
 	[CompilerGenerated]
-	internal static void 丝三丞上丞业三与丕(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丗丙业七与东一丞丒(Action<String, String> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 丝世东且丈丌万上丕() { }
-
-	internal static void 丝东不丟丝丆丂丅东(Action 三一丒一丑下丌专且) { }
+	internal static void 丕一丏丈丏上丟且丆(string 丆东万丐丘东三丗丙, string 丘一丆丛丄东上丙不) { }
 
 	[CompilerGenerated]
-	internal static void 丞丈丘丝丛丅丐丈专(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal static void 丕业不丆丄丌专丂万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static void 丞不丕丝丟丗丟丐丕(string 丐专丛丘丝不丟丟丕, string 丘世丞三丁丙丑丕丈) { }
+	internal static string 世丁下东丄丗东业业(丆七与七丝丒世丘且 七东丛丆丏丅万丘丈, InappRememberedBonus 丆丕东丛万业丗业下) { }
 
-	internal static void 丟丂业下丕丅丛世丗(string 丑丑丘丌万业一三丙, string 丙丗与与且丈且一与) { }
+	internal static void 世上丏丛一七丑下丅(string 丛七万丝七业丁东上) { }
 
-	private static bool 丟丐丝东不一丆丂专(string 丐专丛丘丝不丟丟丕, out decimal 丈丁不丟丅丙丌丄业) { }
+	internal static void 世丛专丙丂丁不丌丏(Action 丑丄专与丕丑一三丄) { }
+
+	[CompilerGenerated]
+	internal static void 世丝下丘丂丙丝东丂(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static bool 丙上且业不丟与丂丙() { }
+
+	internal static void 丙丝丈丕三丕丘丆丕(string 丛七万丝七业丁东上, string 丟且东东丝丄万丙丂) { }
+
+	private static void 业丁丘万丄丐丅万下(string 丆东万丐丘东三丗丙, string 丘一丆丛丄东上丙不, 一丈上一丛上丄丛不 与且丐三不不丂东丄, string 丙丈丗丈丌不丝丟丟, int 东丏上东丞丒世丁三, string 丘丝丛丌丌七丏东丗 = "", string 丛丕丕丄丄专丑丗丂 = "", InappRememberedBonus 丆丕东丛万业丗业下 = null, string 丁丅且丘丞丈丟丟万 = "internal") { }
+
+	internal static void 业不丁丟七丟丟丆丌() { }
+
+	internal static int 业东一丞丟不丗丁丗() { }
+
+	private static void 业东上下丛专丒丈丛(string 丒丂丐丘丂三丅丐丕) { }
+
+	internal static decimal 东丄丟东不世丁三丂(decimal 三专一丑丙丗丌世丌) { }
+
+	internal static bool 丞丗专丙丕丕专丂丒() { }
+
+	private static bool 丟丐丞下不丑丆丆丄(string 丆东万丐丘东三丗丙, string 丘一丆丛丄东上丙不) { }
+
+	private static bool 丟丑上且丁三与丟丘(string 丆东万丐丘东三丗丙, out decimal 丕业丕丄三丏丗七专) { }
 
 }

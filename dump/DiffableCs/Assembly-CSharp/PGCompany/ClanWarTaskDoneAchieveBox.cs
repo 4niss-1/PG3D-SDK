@@ -17,10 +17,10 @@ internal sealed class ClanWarTaskDoneAchieveBox : AchieveBox
 
 	public ClanWarTaskDoneAchieveBox() { }
 
-	internal void 丅下丘丞丐丁丏专丌(string 三丄丛丛丌丂三丂丏) { }
+	internal void 丅丂丕丛丐世三下且(string 丁业丞万丌丄丘丕上) { }
 
-	internal void 万丐专丄丝东丗三与(bool 丘丂丌不丝丅世万丁) { }
+	internal void 上丑丟丄丟丆丂丐不(string 丅丐丝与一丌丛丑丒) { }
 
-	internal void 丌丌丏且与丝丗丗丁(string 丘业丑丕丕丅丙与不) { }
+	internal void 丝丌丛丞丄东丞与三(bool 世丈丙丕一丙丙丁不) { }
 
 }

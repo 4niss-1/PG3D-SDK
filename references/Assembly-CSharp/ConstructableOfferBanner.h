@@ -8,12 +8,12 @@ namespace pg3d::sdk_reference::file_80d8b0f7862ba0b15ea9 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ConstructableOfferBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
-    {""sv, "class"sv, "ConstructableOfferBanner"sv, "internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ConstructableOfferBanner"sv, "internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
     {"ConstructableOfferBanner"sv, "field"sv, "constructableOfferView"sv, "private ConstructableOfferView constructableOfferView; //Field offset: 0x1B0"sv, "[SerializeField]"sv, 6, 432},
     {"ConstructableOfferBanner"sv, "field"sv, "lightHolder"sv, "private GameObject lightHolder; //Field offset: 0x1B8"sv, "[SerializeField]"sv, 8, 440},
     {"ConstructableOfferBanner"sv, "field"sv, "_isPresentationBanner"sv, "private bool _isPresentationBanner; //Field offset: 0x1C0"sv, "[SerializeField]"sv, 10, 448},
-    {"ConstructableOfferBanner"sv, "field"sv, "丕丁丈专一业丈与丏"sv, "private Color 丕丁丈专一业丈与丏; //Field offset: 0x1C4"sv, ""sv, 11, 452},
-    {"ConstructableOfferBanner"sv, "field"sv, "丗丞丑丈上丐丌三丞"sv, "private bool 丗丞丑丈上丐丌三丞; //Field offset: 0x1D4"sv, ""sv, 12, 468},
+    {"ConstructableOfferBanner"sv, "field"sv, "丘不丞且与丝一一三"sv, "private Color 丘不丞且与丝一一三; //Field offset: 0x1C4"sv, ""sv, 11, 452},
+    {"ConstructableOfferBanner"sv, "field"sv, "专丂七丏丄丌丝丄丅"sv, "private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1D4"sv, ""sv, 12, 468},
     {"ConstructableOfferBanner"sv, "method"sv, "ConstructableOfferBanner"sv, "public ConstructableOfferBanner() { }"sv, ""sv, 14, -1},
     {"ConstructableOfferBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 16, -1},
     {"ConstructableOfferBanner"sv, "method"sv, "GetDelayTurnOff"sv, "public override float GetDelayTurnOff() { }"sv, ""sv, 18, -1},

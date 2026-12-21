@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"LogsCollectorLog"sv, "field"sv, "logType"sv, "public LogType logType; //Field offset: 0x10"sv, ""sv, 5, 16},
     {"LogsCollectorLog"sv, "field"sv, "logString"sv, "public string logString; //Field offset: 0x18"sv, ""sv, 6, 24},
     {"LogsCollectorLog"sv, "field"sv, "stackTrace"sv, "public string stackTrace; //Field offset: 0x20"sv, ""sv, 7, 32},
-    {"LogsCollectorLog"sv, "method"sv, "LogsCollectorLog"sv, "public LogsCollectorLog(LogType 下丄丛丁丞丐丂三世, string 三丏丌丝业世且丒丛, string 丅专丛丘丗丈丛丆七) { }"sv, ""sv, 9, -1},
+    {"LogsCollectorLog"sv, "method"sv, "LogsCollectorLog"sv, "public LogsCollectorLog(LogType 丟丛丑东丗上丑丅一, string 丟丌丝丙丙一丅丞丆, string 丙东丛丏与丘丘丆丐) { }"sv, ""sv, 9, -1},
 }};
 }

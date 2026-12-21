@@ -3,7 +3,7 @@
 internal sealed class TestPreviewSkinController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丁业丁丞上丌专丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class TestPreviewSkinController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丁业丁丞上丌专丑(int <>1__state) { }
+		public 丄丁丑丒丘丞专专上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,11 +45,11 @@ internal sealed class TestPreviewSkinController : MonoBehaviour
 
 	public TestPreviewSkinController() { }
 
-	[IteratorStateMachine(typeof(丙丁业丁丞上丌专丑))]
+	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
 	private IEnumerator Start() { }
 
-	private void 丄三丙世且丞丛丈丂() { }
+	private Color[] 七丘丗丗丅丛丟且丛(Texture2D 三不世丛丟丄丘专丙, Rect 丒丗丛丁丕丈丆丁与) { }
 
-	private Color[] 丄丒丆专丕丕丒丝东(Texture2D 丈丐丑业丘东丆不丒, Rect 丌东丅丙丒丙丑丆与) { }
+	private void 不丙丞丌丙丅丝丁东() { }
 
 }

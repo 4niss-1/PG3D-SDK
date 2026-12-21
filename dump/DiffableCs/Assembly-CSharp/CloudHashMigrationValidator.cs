@@ -6,64 +6,53 @@ internal class CloudHashMigrationValidator : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丂丏丁三上丙丛万丒> <>9__17_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<String, 业丒不业丗丞不三丏>, Boolean> <>9__18_0; //Field offset: 0x10
+		public static Predicate<丘一七丐丈且不七东> <>9__17_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<String, 世丗丐业丈三丁丐丂>, Boolean> <>9__18_0; //Field offset: 0x10
 		public static Func<Boolean> <>9__19_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 三丏下上与丈丌丈丝(KeyValuePair<String, 业丒不业丗丞不三丏> p) { }
+		internal bool 丅专丈专丅丛一丄丐() { }
 
-		internal bool 丑三丙丕丂丘东丁丞() { }
+		internal bool 三丒七且丅与业下万(丘一七丐丈且不七东 h) { }
 
-		internal bool 丘丒不丘丆七三丕上(丂丏丁三上丙丛万丒 h) { }
+		internal bool 丘上丅丂七且丆万丗(KeyValuePair<String, 世丗丐业丈三丁丐丂> p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丟且丞丒丏丕丛东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丏丏丐东丝七丄丄
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		private 丘且万上丂丘万丐丛 <>8__1; //Field offset: 0x20
-		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
-		private int <counterTryGetHashes>5__3; //Field offset: 0x30
+		public List<丘一七丐丈且不七东> hashes; //Field offset: 0x10
+		public int i; //Field offset: 0x18
+		public Func<Dictionary`2<Object, Object>> <>9__1; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 丈丏丏丐东丝七丄丄() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丈丟且丞丒丏丕丛东(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal Dictionary<Object, Object> 丈丘丄三丌丂七丟下() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘七万丙丛丛丗东三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丅三与丘世丈丝丁
+	{
+		public 业一一一丈世不七不 onGetResponse; //Field offset: 0x10
+		public bool hashValidated; //Field offset: 0x18
+		public Func<Dictionary`2<Object, Object>> getData; //Field offset: 0x20
+		public 丈丏丏丐东丝七丄丄 CS$<>8__locals1; //Field offset: 0x28
+
+		public 与丅三与丘世丈丝丁() { }
+
+		internal bool 丅丈且丝七丞丐丅丂() { }
+
+		internal void 丘不丝与丆丝丈与丌(Dictionary<String, Object> responseData, Dictionary<Object, Object> request, List<Byte[]> attachments) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世不世东丈丟下与丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -82,7 +71,7 @@ internal class CloudHashMigrationValidator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘七万丙丛丛丗东三(int <>1__state) { }
+		public 世不世东丈丟下与丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -101,43 +90,54 @@ internal class CloudHashMigrationValidator : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘且万上丂丘万丐丛
+	private sealed class 东东下丂丟三专丁丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
-		public List<丂丏丁三上丙丛万丒> hashes; //Field offset: 0x10
-		public int i; //Field offset: 0x18
-		public Func<Dictionary`2<Object, Object>> <>9__1; //Field offset: 0x20
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		private 丈丏丏丐东丝七丄丄 <>8__1; //Field offset: 0x20
+		private WaitForSecondsRealtime <waitForSecondsRealtime>5__2; //Field offset: 0x28
+		private int <counterTryGetHashes>5__3; //Field offset: 0x30
 
-		public 丘且万上丂丘万丐丛() { }
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal Dictionary<Object, Object> 丆丟丐与丅丙丄丈丆() { }
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 东东下丂丟三专丁丌(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丙丗与丏丕世丆丒
-	{
-		public 丐丕世专丈东丏丛丕 onGetResponse; //Field offset: 0x10
-		public bool hashValidated; //Field offset: 0x18
-		public Func<Dictionary`2<Object, Object>> getData; //Field offset: 0x20
-		public 丘且万上丂丘万丐丛 CS$<>8__locals1; //Field offset: 0x28
-
-		public 丛丙丗与丏丕世丆丒() { }
-
-		internal void 丙丒丌东丞丟丏丑下(Dictionary<String, Object> responseData, Dictionary<Object, Object> request, List<Byte[]> attachments) { }
-
-		internal bool 东丂丐万丟与丕丅专() { }
-
-	}
-
+	private static 丘一七丐丈且不七东 <丞丛与下上丙丁专丗>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private static 丂丏丁三上丙丛万丒 <丝丏丁丟丞丙世万丐>k__BackingField; //Field offset: 0x0
+	private static bool <丛丄一不丒与丑丘三>k__BackingField; //Field offset: 0x8
 	[CompilerGenerated]
-	private static bool <一丞下下专且丈与丝>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
-	private static bool <上丁丛三丞丞上不丐>k__BackingField; //Field offset: 0x9
-	private static CloudHashMigrationValidator 丛丗丝丌丒专丘丏丂; //Field offset: 0x10
+	private static bool <丁丄专万丄七上三丛>k__BackingField; //Field offset: 0x9
+	private static CloudHashMigrationValidator 丏世丑丌且丂业丒世; //Field offset: 0x10
 
-	internal static bool 七丕上丌下丄丑丅上
+	internal static bool 丈专丘丟且丛丐下丂
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -145,20 +145,7 @@ internal class CloudHashMigrationValidator : MonoBehaviour
 		private set { } //Length: 60
 	}
 
-	internal static CloudHashMigrationValidator 丑一三丏不丞上丅万
-	{
-		internal get { } //Length: 299
-	}
-
-	internal static bool 业世世一丏丟与丕七
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 55
-		[CompilerGenerated]
-		private set { } //Length: 60
-	}
-
-	internal static 丂丏丁三上丙丛万丒 丝丒丐丕丕东不丆丁
+	internal static 丘一七丐丈且不七东 丈丞丁丙丑万世丙业
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -166,40 +153,53 @@ internal class CloudHashMigrationValidator : MonoBehaviour
 		private set { } //Length: 81
 	}
 
+	internal static CloudHashMigrationValidator 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 299
+	}
+
+	internal static bool 丝不一丙丅丕世丕丈
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 55
+		[CompilerGenerated]
+		private set { } //Length: 60
+	}
+
 	public CloudHashMigrationValidator() { }
 
 	private void Start() { }
 
-	[CompilerGenerated]
-	internal static bool 丆上丛丂下丗专不丂() { }
+	[IteratorStateMachine(typeof(世不世东丈丟下与丏))]
+	private static IEnumerator 丁丑丏丛东与丑丕万() { }
+
+	private static List<丘一七丐丈且不七东> 丈下丙丄世丅丂丑万() { }
 
 	[CompilerGenerated]
-	internal static bool 万丄丏丐丆丙丁上与() { }
-
-	internal static void 下与丝丗丏丛丆丐丞() { }
-
-	internal static CloudHashMigrationValidator 丌丗丆丌不丑丝世下() { }
-
-	[IteratorStateMachine(typeof(丈丟且丞丒丏丕丛东))]
-	private static IEnumerator 丌丛丛且丑丟丝七东() { }
-
-	[IteratorStateMachine(typeof(丘七万丙丛丛丗东三))]
-	private static IEnumerator 丏且丒丌三丐丁与丕() { }
+	private static void 丈丙丕丝丄万七丛丙(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丐丁不下丕丞丌丆七(丂丏丁三上丙丛万丒 丞丟丙丅下万丒丙七) { }
+	internal static 丘一七丐丈且不七东 丐丄丄丌丅丈丐业下() { }
 
-	internal static bool 丒丆业三丈七丒丛丅(bool 丟丆丅且丄丆丌万丄 = true) { }
-
-	[CompilerGenerated]
-	internal static 丂丏丁三上丙丛万丒 丗丄世上丐丘下丁不() { }
-
-	private static List<丂丏丁三上丙丛万丒> 丘一不丅丟世七丈丂() { }
+	[IteratorStateMachine(typeof(东东下丂丟三专丁丌))]
+	private static IEnumerator 丐与丞丁丐丗丅丒丝() { }
 
 	[CompilerGenerated]
-	private static void 丙丌丕七与丌业且三(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 丑丂丕一丙东丏丄丆() { }
+
+	internal static void 丑丒丁上丟三且世丛() { }
+
+	internal static CloudHashMigrationValidator 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	private static void 业丌丛丏业下丟丈丛(bool 丞丟丙丅下万丒丙七) { }
+	private static void 专丝丞下下丙丐七丁(丘一七丐丈且不七东 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private static void 且丕丆丁万丛下上丌(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal static bool 世丝丆一与丒丌丒专(bool 万丙七丆丆不与丞万 = true) { }
+
+	[CompilerGenerated]
+	internal static bool 丘丐丛世且七丏丈一() { }
 
 }

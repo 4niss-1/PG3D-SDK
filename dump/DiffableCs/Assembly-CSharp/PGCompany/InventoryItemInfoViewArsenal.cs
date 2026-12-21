@@ -1,13 +1,13 @@
 namespace PGCompany;
 
-internal class InventoryItemInfoViewArsenal : PGBehaviour, 丕世丆丐万丆三业丒<丟七世丄一世一丘上>
+internal class InventoryItemInfoViewArsenal : PGBehaviour, 丟丛一丙丁上丗丛丕<一丟丙与丝丛不丈且>
 {
-	internal bool 东丟丄丆不东丂丏丞; //Field offset: 0x50
+	internal bool 与丛丟丟丄丏一不丄; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <三丈与丟丒不丈丏专>k__BackingField; //Field offset: 0x51
+	private bool <丏丈丘专丕七丑丑丏>k__BackingField; //Field offset: 0x51
 	[CompilerGenerated]
-	private 丟七世丄一世一丘上 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x58
-	public List<丌丐丙丝与丈丛丕七> propertyToShow; //Field offset: 0x60
+	private 一丟丙与丝丛不丈且 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x58
+	public List<东丌七下丛万丅与丄> propertyToShow; //Field offset: 0x60
 	[SerializeField]
 	private PropertiesPopupController propertiesPopupController; //Field offset: 0x68
 	[SerializeField]
@@ -95,7 +95,7 @@ internal class InventoryItemInfoViewArsenal : PGBehaviour, 丕世丆丐万丆三
 	[SerializeField]
 	private UISprite _craftSetIcon; //Field offset: 0x190
 
-	internal bool 万七丝丄万丙七丗丗
+	internal bool 丙丆丞且丅且丝专丙
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -103,7 +103,7 @@ internal class InventoryItemInfoViewArsenal : PGBehaviour, 丕世丆丐万丆三
 		internal set { } //Length: 4
 	}
 
-	public private override 丟七世丄一世一丘上 东三丕东丟万世专丆
+	public private override 一丟丙与丝丛不丈且 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -114,39 +114,39 @@ internal class InventoryItemInfoViewArsenal : PGBehaviour, 丕世丆丐万丆三
 	public InventoryItemInfoViewArsenal() { }
 
 	[CompilerGenerated]
-	public override 丟七世丄一世一丘上 get_Context() { }
+	public override 一丟丙与丝丛不丈且 get_Context() { }
 
-	public override void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(一丟丙与丝丛不丈且 丅且下丛一丏世丗不) { }
 
 	public void ShowPropertiesPopup() { }
 
-	private void 一专丟丝上世专业万() { }
+	private void 一丛丘丒下专业丈下() { }
+
+	private void 丁丗丅丁世一丈丟丙() { }
+
+	private void 丂丌丏丅丝丒七三丅() { }
+
+	private void 丂丟东上丗丕丑丈上() { }
+
+	private void 七七且三且业丘丘丒() { }
+
+	private void 丆丈丐丅丝一丘世专() { }
+
+	private void 丆丏丒业丙与丌业三() { }
+
+	private void 上丄世丛丛丂丘丄丝() { }
 
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
+	internal bool 丌丅丘丄丐丌与丅与() { }
+
+	private void 丑丘世专丙下丌丌丌() { }
+
+	private void 且丐世丝丞丅与丗丐() { }
 
 	[CompilerGenerated]
-	internal bool 七专丂三与丗丝丄与() { }
-
-	private void 丅上上丅丞丑上下下() { }
-
-	private void 丈丐丛丁丑东丗丘丕() { }
-
-	private void 三丙丛丁万下丗且丘() { }
-
-	private void 三东七丈上丆丛万丆() { }
-
-	private void 上丞丕世东丑丙丛专() { }
+	internal void 丝丙丛丛七丐丑七万(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 下且三丝丗业万东丒(bool 丞丟丙丅下万丒丙七) { }
-
-	private void 丌丄丙丄三丈上东七() { }
-
-	private void 丌丙丛且丟不丅丞与() { }
-
-	private void 不丝丄丒丄丙丒丈丁() { }
-
-	private void 丐丝丏丕丁三丙专丈() { }
+	private void 丝丛万一一专丛丐一(一丟丙与丝丛不丈且 丒丂丐丘丂三丅丐丕) { }
 
 }

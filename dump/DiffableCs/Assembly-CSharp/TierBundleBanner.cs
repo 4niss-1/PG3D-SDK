@@ -3,7 +3,7 @@
 internal sealed class TierBundleBanner : BannerWindowLobbyPurchase
 {
 	[CompilerGenerated]
-	private sealed class 丅万丟丄丕七七不丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丑专丈丘上业不丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class TierBundleBanner : BannerWindowLobbyPurchase
 		}
 
 		[DebuggerHidden]
-		public 丅万丟丄丕七七不丑(int <>1__state) { }
+		public 丘丑专丈丘上业不丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,16 +41,16 @@ internal sealed class TierBundleBanner : BannerWindowLobbyPurchase
 
 	}
 
-	private static List<丁丕丂专丒一世丅七> 七丛丒专三世丛上丏; //Field offset: 0x0
-	private static 丁丕丂专丒一世丅七 丝下万丘丛上一业万; //Field offset: 0x8
+	private static List<与丄丂丆三丌上丐与> 丒丏丁且丂丒丄下丁; //Field offset: 0x0
+	private static 与丄丂丆三丌上丐与 丈丘东丌丞东七丗丛; //Field offset: 0x8
 	[SerializeField]
 	private StorePromotionSelectorView selectorView; //Field offset: 0x1B0
 	[SerializeField]
 	private GameObject lightHolder; //Field offset: 0x1B8
-	private Nullable<Color> 与丆丘丂丆三丒且一; //Field offset: 0x1C0
-	private Nullable<Boolean> 下丐一丑丆业丆下丅; //Field offset: 0x1D4
-	private List<丁万丟丒丒丕一丂丝> 下丟丒丘专丒丑丒一; //Field offset: 0x1D8
-	private Coroutine 七丙且丑丆丂丄丛七; //Field offset: 0x1E0
+	private Nullable<Color> 丒不且丆丕与丒丅丕; //Field offset: 0x1C0
+	private Nullable<Boolean> 丂丆一丂东丆三世三; //Field offset: 0x1D4
+	private List<丗丕一万三丘丏丄丕> 丁丌丐丛丘丟丌丐丐; //Field offset: 0x1D8
+	private Coroutine 业丑下丌丏丈丘专丌; //Field offset: 0x1E0
 
 	public TierBundleBanner() { }
 
@@ -70,23 +70,23 @@ internal sealed class TierBundleBanner : BannerWindowLobbyPurchase
 
 	public virtual void Show() { }
 
-	public static void ShowBanner(List<丁丕丂专丒一世丅七> 下与丐一七与丟世丛, 丁丕丂专丒一世丅七 不业业丏不丅下丌七) { }
+	public static void ShowBanner(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
 
 	public void U_BuyButtonPressed() { }
 
 	public void U_ShootButtonPressed() { }
 
-	[IteratorStateMachine(typeof(丅万丟丄丕七七不丑))]
-	private IEnumerator 丈丟专丂一世丁丏丆(int 东丁丂丄丗三且丅业) { }
+	[IteratorStateMachine(typeof(丘丑专丈丘上业不丄))]
+	private IEnumerator 下七丒丁丙世丄丐且(int 不丑丈与下丂下下丟) { }
 
-	internal static void 上丆丅丅丕一上丗丗(List<丁丕丂专丒一世丅七> 下与丐一七与丟世丛, 丁丕丂专丒一世丅七 不业业丏不丅下丌七) { }
+	internal static void 丕丐世丆丗一丈丘丁(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
 
-	private void 上丗丐丏丘三东东七() { }
+	private void 丘丅业丅不丑丟丗丟(List<与丄丂丆三丌上丐与> 专上丄与丈丗丁不丏, 与丄丂丆三丌上丐与 丝下丟专且业丆丌丕) { }
 
-	private void 丏上不专万三不丈丞() { }
+	private void 丘上上丕三丒专丛丁() { }
 
-	private void 丗丟丙世专丙上丗丟() { }
+	private void 丙丌与三丐不且丈丅() { }
 
-	private void 世丅专与且万丌丗七(List<丁丕丂专丒一世丅七> 下与丐一七与丟世丛, 丁丕丂专丒一世丅七 不业业丏不丅下丌七) { }
+	private void 丛丟业一丒世专丟丄() { }
 
 }

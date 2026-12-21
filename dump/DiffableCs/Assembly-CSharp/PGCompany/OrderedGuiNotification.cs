@@ -9,20 +9,20 @@ internal sealed class OrderedGuiNotification : PGBehaviour
 		[SerializeField]
 		internal UILabel Labels; //Field offset: 0x8
 		[SerializeField]
-		internal 丝丛且丈丕丛丈丂丘 Type; //Field offset: 0x10
+		internal 下丈丏与丁丁与丒丗 Type; //Field offset: 0x10
 		[SerializeField]
 		internal string StrParam1; //Field offset: 0x18
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Settings> 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private static Action<Settings> 上一丅丐丂且丛丑丑; //Field offset: 0x0
 	[SerializeField]
 	private List<Settings> _settings; //Field offset: 0x50
 	[NotNull]
-	private readonly Dictionary<丝丛且丈丕丛丈丂丘, 丑丛丏三丏丅丁丏丑> 三东丟三与丗丅丙七; //Field offset: 0x58
+	private readonly Dictionary<下丈丏与丁丁与丒丗, 丟三丂业与业东丁丟> 丒上丐丛丐丁丗丝不; //Field offset: 0x58
 
-	internal static event Action<Settings> 丞与丕丙上专不丗丗
+	internal static event Action<Settings> 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -38,22 +38,22 @@ internal sealed class OrderedGuiNotification : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 一丒世丞丞丘丝丑丄(丝丛且丈丕丛丈丂丘 世丈丐万丒三丗丕丈) { }
-
-	private void 七丝万丌丅丙一三丙() { }
-
-	private void 丆七万世不世丈三丈(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
+	private void 丂七丌万与与世专丂(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action<Settings> 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action<Settings> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丌丐丗且丞丅丄业丘(下丈丏与丁丁与丒丗 与一丙丟丒丑丁一丞) { }
+
+	private void 丑丆丏丟东东丄丅一() { }
+
+	private void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action<Settings> 丞丟丙丅下万丒丙七) { }
+	internal static void 世丘丐专丛一下东东(Action<Settings> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丐丟丞不丄丗三丁丆() { }
+	private void 丘丅业丅不丑丟丗丟(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
 
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 世丅专与且万丌丗七(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
+	private void 东丐一且丛丁丌上丅() { }
 
 }

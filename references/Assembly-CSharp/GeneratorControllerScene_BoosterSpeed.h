@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/GeneratorControllerS
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "GeneratorControllerScene_BoosterSpeed"sv, "internal sealed class GeneratorControllerScene_BoosterSpeed : GeneratorControllerScene"sv, ""sv, 3, -1},
     {"GeneratorControllerScene_BoosterSpeed"sv, "method"sv, "GeneratorControllerScene_BoosterSpeed"sv, "public GeneratorControllerScene_BoosterSpeed() { }"sv, ""sv, 6, -1},
-    {"GeneratorControllerScene_BoosterSpeed"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }"sv, ""sv, 8, -1},
+    {"GeneratorControllerScene_BoosterSpeed"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }"sv, ""sv, 8, -1},
 }};
 }

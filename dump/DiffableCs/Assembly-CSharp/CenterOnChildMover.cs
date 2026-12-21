@@ -3,7 +3,7 @@
 internal sealed class CenterOnChildMover : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七且上丗丝丂丛丗不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丙世丞一丘下与业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class CenterOnChildMover : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七且上丗丝丂丛丗不(int <>1__state) { }
+		public 丘丙世丞一丘下与业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,8 +54,8 @@ internal sealed class CenterOnChildMover : PGBehaviour
 	private List<UIRect> rectsToUpdate; //Field offset: 0x78
 	[SerializeField]
 	private float moveTimer; //Field offset: 0x80
-	private float 专且丒专三万不三丞; //Field offset: 0x84
-	private Coroutine 丈且丂专且不世丕一; //Field offset: 0x88
+	private float 丐丂专上丙丒上丄丏; //Field offset: 0x84
+	private Coroutine 丁丙丞三丐丙丕一上; //Field offset: 0x88
 
 	public CenterOnChildMover() { }
 
@@ -63,13 +63,13 @@ internal sealed class CenterOnChildMover : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(七且上丗丝丂丛丗不))]
-	private IEnumerator 上丘丐一丘丞丝丞丏() { }
+	[IteratorStateMachine(typeof(丘丙世丞一丘下与业))]
+	private IEnumerator 万丑与东丙丏一丞万() { }
 
-	private void 丑世丝丏丛丞丝与万(GameObject 丅丝不丑丌丌丙不业) { }
+	private void 丐与一丏丄万七上丁() { }
 
-	private void 丗丝丞与不七万丒且() { }
+	internal void 丘丅业丅不丑丟丗丟() { }
 
-	internal void 世丅专与且万丌丗七() { }
+	private void 业丒丕上丈丐与下丝(GameObject 不世丁且丝三一不丈) { }
 
 }

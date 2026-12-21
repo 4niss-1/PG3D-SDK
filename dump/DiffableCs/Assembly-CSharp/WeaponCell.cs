@@ -3,7 +3,7 @@
 internal sealed class WeaponCell : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业东丞丅丑丑丛丕七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁东丅万丏丒丑丗丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ internal sealed class WeaponCell : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业东丞丅丑丑丛丕七(int <>1__state) { }
+		public 丁东丅万丏丒丑丗丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,15 +43,15 @@ internal sealed class WeaponCell : PGBehaviour
 	private UIBasicSprite icon; //Field offset: 0x50
 	[SerializeField]
 	private UILabel nameLabel; //Field offset: 0x58
-	private int 世丂东上一三丈与不; //Field offset: 0x60
-	private ItemViewer 丘丁丌丟专丝业丙丒; //Field offset: 0x68
+	private int 丟与万万一且丆丒丒; //Field offset: 0x60
+	private ItemViewer 三下丈丟一丁丘丕丌; //Field offset: 0x68
 
-	public UIBasicSprite 丒且丏丑七丂丒丗丐
+	public UIBasicSprite 丂丒与丆丐丛丐丆丞
 	{
 		 get { } //Length: 107
 	}
 
-	internal bool 丗世下丑专且不丐丂
+	internal bool 丟三丌丘丅一丗丛与
 	{
 		internal get { } //Length: 140
 	}
@@ -64,19 +64,19 @@ internal sealed class WeaponCell : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丌一七丆三七丈丆丏(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 万丕三不一丟不丕丕() { }
 
-	[IteratorStateMachine(typeof(业东丞丅丑丑丛丕七))]
-	private IEnumerator 丌丈专丘丁专丆丌丞() { }
+	private void 丌丏丄丑下下丈丛丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丏丄与丗丄丏丒东丅() { }
+	internal void 不与不丛丕业丌丘业(三丙丘业一丂三上丌 上世七丁丅丁万与丝) { }
 
-	internal bool 丏丙上丐且丘丂三丅() { }
+	internal void 丐三丆丅上世丆丑丛(ItemRecord 丂丛且丒且丈上不东) { }
 
-	internal void 丐且世万丏世丘一丌(ItemRecord 万丙且丕丑丛丕下下) { }
+	internal void 丐三丆丅上世丆丑丛(string 丆丕丞且丝上丏三不) { }
 
-	internal void 丐且世万丏世丘一丌(string 丂丑丐丙不丒丂丑万) { }
+	[IteratorStateMachine(typeof(丁东丅万丏丒丑丗丏))]
+	private IEnumerator 丛丗七丏专丄丂且上() { }
 
-	internal void 丒丂世丂丅不丈与丒(丄丝丅丌且丝丑上丞 丅一东丝与丆丑一且) { }
+	internal bool 丟丙丕不丈业不丈业() { }
 
 }

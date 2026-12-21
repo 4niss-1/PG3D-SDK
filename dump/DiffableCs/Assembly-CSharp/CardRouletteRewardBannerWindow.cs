@@ -2,28 +2,28 @@
 
 public class CardRouletteRewardBannerWindow : BannerWindow
 {
-	private const int 丘丕不丁丄不丄丑丝; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 且一丘丛丕一一丏丆; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 与丏丙上下丝一三业; //Field offset: 0x8
+	private const int 丕下七上东丆丝三且; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 丄丗上七丞一不七丘; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 上丐且不丄丆丛丈东; //Field offset: 0x8
 	[SerializeField]
 	private UILabel _rewardLabel; //Field offset: 0x1A0
 	[SerializeField]
 	private InventoryItemView _currencyItemView; //Field offset: 0x1A8
-	private int 丙业丐一一世丙万丑; //Field offset: 0x1B0
+	private int 丑丗丗丄万丂丌业丂; //Field offset: 0x1B0
 
-	private static 丝世万专不且丑七丕 丄万专丝世丛丕七丟
+	private static 丛丝上丂世丁丒万丝 丂东丅丁业丐丁丒上
+	{
+		private get { } //Length: 180
+	}
+
+	private static 丛丝上丂世丁丒万丝 丐一业三丈丗丙丕下
 	{
 		private get { } //Length: 187
 	}
 
-	internal static bool 丄丑三丄丌丐丝丌且
+	internal static bool 业丗上丏丏丑丒丑丄
 	{
 		internal get { } //Length: 74
-	}
-
-	private static 丝世万专不且丑七丕 与丅不丐丙丌丒世丐
-	{
-		private get { } //Length: 180
 	}
 
 	public CardRouletteRewardBannerWindow() { }
@@ -32,20 +32,20 @@ public class CardRouletteRewardBannerWindow : BannerWindow
 
 	public void U_Hide() { }
 
-	private void 一丙丌丝丝丕丈丏不() { }
+	private void 丅万丆三下一三丆丞() { }
 
-	private void 七下丘专丐丕上丒上() { }
+	private void 丅东且丛万丛与专丆() { }
 
-	internal static bool 丈丙丘万丌东丑丛丝() { }
+	internal static int 三三丂丝丌丗与上丁(int 七丕丐丛不万丄丐丄) { }
 
-	internal static int 丐与一丞三丗丕下丆(int 丅不且丏丕且丛丒丂, int 丄丝七业丛丗且世丏) { }
+	internal static int 上丏世丄七丐东专丈(int 丅下且东三上七丆丅, int 丟丏丑丈丕专下丆世) { }
 
-	internal static void 丗丗上丒丅丈丙专与(int 业丅专七丅且丘且丗, int 世丒与专丁丙一丅丌) { }
+	private static 丛丝上丂世丁丒万丝 丏丅丘丕且东不丝业() { }
 
-	internal static int 东三丄丟业丁东不丒(int 世丒与专丁丙一丅丌) { }
+	internal static bool 丙丌丞丌上丐万下世() { }
 
-	private static 丝世万专不且丑七丕 丞丆上与东丙丙丅丝() { }
+	private static 丛丝上丂世丁丒万丝 业丌丏丁业万且万业() { }
 
-	private static 丝世万专不且丑七丕 丟专上丁丝万丑丘丒() { }
+	internal static void 丛丏丄万丂业丆专丄(int 丑丄丆丆丁不丂丛丁, int 七丕丐丛不万丄丐丄) { }
 
 }

@@ -2,8 +2,8 @@
 
 internal class MainStoreSectionView : PGBehaviour
 {
-	public Action<丁万丟丒丒丕一丂丝> showInfoRequired; //Field offset: 0x50
-	public Action<丁万丟丒丒丕一丂丝> showNotAvailableRequired; //Field offset: 0x58
+	public Action<丗丕一万三丘丏丄丕> showInfoRequired; //Field offset: 0x50
+	public Action<丗丕一万三丘丏丄丕> showNotAvailableRequired; //Field offset: 0x58
 	[SerializeField]
 	private int minCountForTitle_WithTimerOrTags; //Field offset: 0x60
 	[SerializeField]
@@ -26,22 +26,22 @@ internal class MainStoreSectionView : PGBehaviour
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0xA8
 	[SerializeField]
 	private int gridOffset; //Field offset: 0xB0
-	private MiniPoolGroup 世丆一丘丕丐丅丒丁; //Field offset: 0xB8
-	private List<MainStorePromotionView> 丈丞上丒丑丞丅丁丆; //Field offset: 0xC0
-	private 万丐东丗下世丅丗丄 丏丂一一且下丕丒下; //Field offset: 0xC8
-	protected string 丗丕丟丟丑业丒不丙; //Field offset: 0xD0
+	private MiniPoolGroup 丛下丄丄丌丄不业丁; //Field offset: 0xB8
+	private List<MainStorePromotionView> 下丗一东丝专七上下; //Field offset: 0xC0
+	private 下丐东丄丝上丄丅丌 且丛上丈丅万且万万; //Field offset: 0xC8
+	protected string 丘不丕丟专丄七七丑; //Field offset: 0xD0
 
-	internal List<MainStorePromotionView> 丅不丐丅丟丐丑上丅
+	internal List<MainStorePromotionView> 丈丞丑一丅丘七丙东
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 万丐东丗下世丅丗丄 上七丗丛业丆一丑丄
+	internal 下丐东丄丝上丄丅丌 丗三丂丌业七丘丑丂
 	{
 		internal get { } //Length: 8
 	}
 
-	public MiniPoolGroup 丛丞丅世专上丘丝丆
+	public MiniPoolGroup 丙丄世专专丝丈丙丟
 	{
 		 get { } //Length: 344
 	}
@@ -50,30 +50,30 @@ internal class MainStoreSectionView : PGBehaviour
 
 	public MiniPoolGroup get_MiniPoolGroup() { }
 
-	internal void 七专丕丝丅下一丟丆() { }
+	internal 下丐东丄丝上丄丅丌 一丕业七丕三世一一() { }
 
-	private void 丆万丘东丁丛丛丞丑(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
+	private void 万丞下上丞丟且丒下() { }
 
-	internal void 万丆丞丁丝丂丘上丄() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	private void 丈七丗丞丑上下丏丆() { }
+	internal void 与东世三与丞丒三东() { }
 
-	internal void 丈丞丗丐专丘专丕专(string 丕上丐丁下丘丛东丏) { }
+	private void 丏丝丗不丕丈丆三丏(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
 
-	private void 三与与七丂丅丒丘三(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
+	private void 丏丝丞丛丐上丌丕丒(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
 
-	private void 下丆不丛专丐丏不丟(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal 万丐东丗下世丅丗丄 丌丕专业一丆丂专东() { }
+	internal List<MainStorePromotionView> 丐业丅丐专丐七丈三() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丒丕丕上下丆丁世丑(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
 
-	private void 丑丞不与丄世丏丕世() { }
+	internal void 且丘丅万丑丁丌东丕(string 丏丞丞专三丗丑丈丌) { }
 
-	internal List<MainStorePromotionView> 丒与丆丟下不丙丘且() { }
+	internal void 丘丅业丅不丑丟丗丟(下丐东丄丝上丄丅丌 丆专丝丒丞丙丄下丌, MiniPoolGroup 世丆丅丛上丑丗丘丟 = null) { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	private void 东专一丞三丏丗丒丛() { }
 
-	internal void 世丅专与且万丌丗七(万丐东丗下世丅丗丄 丁丝丞万与七东下不, MiniPoolGroup 丑丂丐丛丞丁丏丅丑 = null) { }
+	internal void 丟下与丞丟丙丏丙丞() { }
 
 }

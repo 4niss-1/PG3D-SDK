@@ -2,25 +2,25 @@
 
 internal class TemplateEventCellViewComonentBase : PGBehaviour
 {
-	protected BaseProgressView 丏丘丐东上丞丏丗不; //Field offset: 0x50
-	protected 与丙丐丄丟万丏专东 业丙七丙丌丝丐七世; //Field offset: 0x58
+	protected BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x50
+	protected 万丒万丁丙七丅上丐 丐丅丆丅丒丗丕上丕; //Field offset: 0x58
 
-	internal BaseProgressView 丌专丝下与丟丆不丅
+	internal BaseProgressView 丏丁丒丅丑东丟业丕
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 与丙丐丄丟万丏专东 丘丞丞丐万丙东丅丙
+	internal 万丒万丁丙七丅上丐 且丒丆丂丅丄上丘丄
 	{
 		internal get { } //Length: 5
 	}
 
 	public TemplateEventCellViewComonentBase() { }
 
-	internal BaseProgressView 七丝东业三丒丒丘丛() { }
+	internal 万丒万丁丙七丅上丐 与下丛丐丁丆业万丏() { }
 
-	internal 与丙丐丄丟万丏专东 丑丐丙丙一丟丌丁专() { }
+	internal BaseProgressView 且万丕丄世丑与丘一() { }
 
-	internal override void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
+	internal override void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
 
 }

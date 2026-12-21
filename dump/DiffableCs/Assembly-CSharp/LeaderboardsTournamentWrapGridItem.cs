@@ -70,9 +70,9 @@ public class LeaderboardsTournamentWrapGridItem : DynamicWrapGridItem
 	[SerializeField]
 	private UILabel topRequirementShieldCountLabel; //Field offset: 0x120
 	[CompilerGenerated]
-	private 丟一不一下丂丑与与 <专且丆丒丈专丈丕专>k__BackingField; //Field offset: 0x128
+	private 丛丘丆七丗丄且七三 <丏丗丕丐丑丑一万丁>k__BackingField; //Field offset: 0x128
 
-	public private 丟一不一下丂丑与与 丘丙世丅万丄丕丛丒
+	public private 丛丘丆七丗丄且七三 丌丘且丙丒丐三丛丁
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -85,18 +85,18 @@ public class LeaderboardsTournamentWrapGridItem : DynamicWrapGridItem
 	protected virtual void Awake() { }
 
 	[CompilerGenerated]
-	public 丟一不一下丂丑与与 get_tournamentItem() { }
+	public 丛丘丆七丗丄且七三 get_tournamentItem() { }
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
 	[CompilerGenerated]
-	private void 丂下丟丗上下丞业丛(bool 一东丏不丗下丛专世) { }
-
-	private string 与丂不丆丙与丕丅丟(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 一丁三三与上七万七(丛丘丆七丗丄且七三 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丏丄丞丘丌丙东业七(丟一不一下丂丑与与 丞丟丙丅下万丒丙七) { }
+	private void 丆丐三丒丝与丆丑与(bool 丏一丒专丗专丘丒七) { }
+
+	private string 丐业东丄专七上且一(RatingLeague 业丒上丟丕丄丄一丂) { }
 
 }

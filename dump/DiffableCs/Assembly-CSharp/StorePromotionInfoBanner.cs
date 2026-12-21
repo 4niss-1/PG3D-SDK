@@ -2,8 +2,14 @@
 
 internal sealed class StorePromotionInfoBanner : BannerWindowWithBack
 {
+	private static int 且万丕丟七万不丐业; //Field offset: 0x0
 	[SerializeField]
 	private UniversalPromotionUI universalPromotionUI; //Field offset: 0x1A8
+
+	internal static bool 丁丏七世丑丝一丕七
+	{
+		internal get { } //Length: 57
+	}
 
 	public StorePromotionInfoBanner() { }
 
@@ -17,8 +23,10 @@ internal sealed class StorePromotionInfoBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	public static void ShowBanner(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
+	public static void ShowBanner(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, BankBannersHolder 丒下丏丂丅丈一丘下 = null, Action 七与一一业丒丄丕一 = null) { }
 
-	private void 丒世业东丂且与丕业() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
+
+	private void 东丞三业丗丕丂丈东() { }
 
 }

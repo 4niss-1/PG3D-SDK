@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"MiniBannerListContentUpdater.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Func<MiniBannerEntry, Single> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"MiniBannerListContentUpdater.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"MiniBannerListContentUpdater.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"MiniBannerListContentUpdater.<>c"sv, "method"sv, "丁丕下丆丐且丏万丂"sv, "internal float 丁丕下丆丐且丏万丂(MiniBannerEntry entry) { }"sv, ""sv, 15, -1},
+    {"MiniBannerListContentUpdater.<>c"sv, "method"sv, "下三丂丝与专丟丆世"sv, "internal float 下三丂丝与专丟丆世(MiniBannerEntry entry) { }"sv, ""sv, 15, -1},
     {"MiniBannerListContentUpdater"sv, "field"sv, "bannerListUI"sv, "internal UniversalMiniBannerListUI bannerListUI; //Field offset: 0x50"sv, "[SerializeField]"sv, 20, 80},
     {"MiniBannerListContentUpdater"sv, "method"sv, "MiniBannerListContentUpdater"sv, "public MiniBannerListContentUpdater() { }"sv, ""sv, 22, -1},
     {"MiniBannerListContentUpdater"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 24, -1},
     {"MiniBannerListContentUpdater"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 26, -1},
-    {"MiniBannerListContentUpdater"sv, "method"sv, "丁三丆丁丌东丌丁丙"sv, "private void 丁三丆丁丌东丌丁丙() { }"sv, ""sv, 28, -1},
+    {"MiniBannerListContentUpdater"sv, "method"sv, "丁丕七三万丑专上丈"sv, "private void 丁丕七三万丑专上丈() { }"sv, ""sv, 28, -1},
 }};
 }

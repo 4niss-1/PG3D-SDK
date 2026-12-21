@@ -3,37 +3,37 @@
 [AddComponentMenu("NGUI/Interaction/Center Scroll View on Child")]
 public class UICenterOnChild : MonoBehaviour
 {
-	internal sealed class 丑丏下丌上丐丏上东 : MulticastDelegate
+	internal sealed class 下丏业业业且丕丝丗 : MulticastDelegate
 	{
 
-		public 丑丏下丌上丐丏上东(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+		public 下丏业业业且丕丝丗(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 七丝下上丟丟丂万丐, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+		public override IAsyncResult BeginInvoke(GameObject 丕丆丌丝丄专丛丆丙, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
 
-		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
 
-		public override void Invoke(GameObject 七丝下上丟丟丂万丐) { }
+		public override void Invoke(GameObject 丕丆丌丝丄专丛丆丙) { }
 
 	}
 
 	public float springStrength; //Field offset: 0x20
 	public float nextPageThreshold; //Field offset: 0x24
-	public 三世丌丌丛不丄专丅 onFinished; //Field offset: 0x28
-	public 丑丏下丌上丐丏上东 onCenter; //Field offset: 0x30
-	private UIScrollView 丑丝丗业与丕丗七丄; //Field offset: 0x38
-	private GameObject 丏丙丝业万丑丘东丛; //Field offset: 0x40
+	public 丞丟三东丅丛下上丒 onFinished; //Field offset: 0x28
+	public 下丏业业业且丕丝丗 onCenter; //Field offset: 0x30
+	private UIScrollView 丞丞万丟万丘丝万不; //Field offset: 0x38
+	private GameObject 丅世丏丗业丐丁且一; //Field offset: 0x40
 	public bool wrap; //Field offset: 0x48
 
-	public GameObject 七丝下上丟丟丂万丐
+	public GameObject 丕丆丌丝丄专丛丆丙
 	{
 		 get { } //Length: 5
 	}
 
 	public UICenterOnChild() { }
 
-	public void CenterOn(Transform 上世业且丁丝且丆丘) { }
+	public void CenterOn(Transform 丗丛与丝丂丟业上丗) { }
 
-	public void CenterOnInstant(Transform 上世业且丁丝且丆丘) { }
+	public void CenterOnInstant(Transform 丗丛与丝丂丟业上丗) { }
 
 	public void CenterOnNext() { }
 
@@ -52,10 +52,10 @@ public class UICenterOnChild : MonoBehaviour
 
 	private void Start() { }
 
-	private void 且三丞丆东丈丄丑丟(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
+	private void 丄丆东业东业丑七丕() { }
 
-	private void 且丒不不丞丈世丞丄() { }
+	private void 丗丄丐丄丐上万丂专(Transform 丗丛与丝丂丟业上丗, Vector3 丈丒丌一上丘与丟不) { }
 
-	private void 丕丝丆丞丂丟丟三下(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
+	private void 丛业丝丗丄丁丂丄丐(Transform 丗丛与丝丂丟业上丗, Vector3 丈丒丌一上丘与丟不) { }
 
 }

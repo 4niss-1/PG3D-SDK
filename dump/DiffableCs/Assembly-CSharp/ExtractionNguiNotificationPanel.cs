@@ -11,10 +11,10 @@ internal sealed class ExtractionNguiNotificationPanel : PGBehaviour
 
 	public ExtractionNguiNotificationPanel() { }
 
-	public void ShowMessageLose(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }
+	public void ShowMessageLose(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }
 
-	public void ShowMessageWin(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }
+	public void ShowMessageWin(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }
 
-	private void 不丁丁专万丌丄丈丏(string 丐丛丙丏七东丆丟丂, string 且下丂专丆丙专丟丑) { }
+	private void 东丕丕丞丆丅丗上下(string 三且丟丐丏世丅东业, string 丗丁世丏丟与丐业丝) { }
 
 }

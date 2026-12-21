@@ -4,31 +4,31 @@ namespace Rilisoft;
 internal sealed class FreeChestController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private sealed class 不丁丟上专丄与丈丞
+	private sealed class 一丆丞丁业丗丈丆专
 	{
 		public FreeChestController <>4__this; //Field offset: 0x10
 		public Action callback; //Field offset: 0x18
 
-		public 不丁丟上专丄与丈丞() { }
+		public 一丆丞丁业丗丈丆专() { }
 
-		internal void 丟下与丏不丏七万丘(object sender, 丒业丌丏丒丌三七丘 e) { }
+		internal void 丁丅下丌丞丗丞不丈(object sender, 与丑丕丂丐丑万丝丌 e) { }
 
 	}
 
-	private static FreeChestController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
-	private int 万丄与丐丝业丂七丞; //Field offset: 0x48
+	private static FreeChestController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private int 丙丌业且万丘丙三万; //Field offset: 0x48
 
-	public double 丆与上上丘业万丙丄
-	{
-		 get { } //Length: 637
-	}
-
-	internal static FreeChestController 丑一三丏不丞上丅万
+	internal static FreeChestController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 78
 	}
 
-	protected virtual string 且丙丐丙丞丗丞七丕
+	public double 丗丅丆业丁丌东七丐
+	{
+		 get { } //Length: 637
+	}
+
+	protected virtual string 东丈丕丘丟丅丒三丙
 	{
 		 get { } //Length: 44
 	}
@@ -37,22 +37,22 @@ internal sealed class FreeChestController : AdsRewardWatchController
 
 	private FreeChestController() { }
 
-	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
+	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
 
 	private void Awake() { }
 
 	public double get_DelayTimeInMinutes() { }
 
-	public virtual void ResetReward(int 与丟丒下上世丒丗上) { }
+	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
 
-	internal bool 丁一丂业丁世丄且丝() { }
+	private bool 丁与丟丆丌丕丁一丒() { }
 
-	internal bool 丄上丐丟业丗丂丁丕(int 丟万丙丙丘且丛三下, Action 东七下丆且丗东丏丞) { }
+	internal bool 丏七三丞不丈丑丐下() { }
 
-	protected virtual string 丌丂上丘丟丌丗东丒() { }
+	protected virtual string 丒且万业丒不丌业丛() { }
 
-	internal static FreeChestController 丌丗丆丌不丑丝世下() { }
+	internal static FreeChestController 专丅丈丅丗七一丕丛() { }
 
-	private bool 丐东丑七丝与丆丑与() { }
+	internal bool 丕业丟一丝丌世丐丐(int 万上业丂丘下业丝专, Action 与丅丞专丆丈丄且丞) { }
 
 }

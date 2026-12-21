@@ -15,6 +15,6 @@ public class GadgetRecipeView : MonoBehaviour
 
 	public GadgetRecipeView() { }
 
-	internal void 世丅专与且万丌丗七(ModuleGadgetRecord 丌丒丟一丗丐丑丞丙, string 丕丐不丆三业丟丒丐, List<丞丙丄不东丘下丕丆> 丌丁丕七专丙丏丝丒) { }
+	internal void 丘丅业丅不丑丟丗丟(ModuleGadgetRecord 上三丗丈丝丟丆丏丂, string 万不一丐丘丟丝与上, List<丈丅三丂丙丂丗丕七> 丆丟丌丏丝丟丆丟业) { }
 
 }

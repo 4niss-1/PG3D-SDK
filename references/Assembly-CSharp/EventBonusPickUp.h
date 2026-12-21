@@ -10,7 +10,7 @@ inline constexpr std::string_view source = "Assembly-CSharp/EventBonusPickUp.cs"
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "EventBonusPickUp"sv, "internal sealed class EventBonusPickUp : PGBehaviour"sv, ""sv, 3, -1},
     {"EventBonusPickUp"sv, "method"sv, "EventBonusPickUp"sv, "public EventBonusPickUp() { }"sv, ""sv, 6, -1},
-    {"EventBonusPickUp"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 8, -1},
-    {"EventBonusPickUp"sv, "method"sv, "丁丏上丙东东丑丙东"sv, "private void 丁丏上丙东东丑丙东(Player_move_c 一丐丈世丐世丙丙一) { }"sv, ""sv, 10, -1},
+    {"EventBonusPickUp"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 8, -1},
+    {"EventBonusPickUp"sv, "method"sv, "丑上丒与世上丄丝东"sv, "private void 丑上丒与世上丄丝东(Player_move_c 且丈丂下万专丆丅丅) { }"sv, ""sv, 10, -1},
 }};
 }

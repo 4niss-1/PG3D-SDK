@@ -13,6 +13,6 @@ internal sealed class BrawlNotificationBanner : BannerWindowWithBack
 
 	public void ToGameModeBrawl() { }
 
-	private void 丕丄丆丆丁一上丕丁(IEnumerable<Object> 丟丌丌东世且三丟丄) { }
+	private void 丒丑专丌专下上业丈(IEnumerable<Object> 下丆下丑丁丞丘丒丈) { }
 
 }

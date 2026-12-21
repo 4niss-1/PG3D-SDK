@@ -17,28 +17,28 @@ public class LeaderboardMultyView : PGBehaviour
 
 	private void Awake() { }
 
-	public void EnableView(LeaderboardView 丘丁丌丟专丝业丙丒) { }
+	public void EnableView(LeaderboardView 三下丈丟一丁丘丕丌) { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	public void U_EnableView(LeaderboardView 丘丁丌丟专丝业丙丒) { }
-
-	private void 三丄丟丛丑丑丄万世(业丐丛下丛下丞丅与 丕世上丌丆丌丑丆且) { }
+	public void U_EnableView(LeaderboardView 三下丈丟一丁丘丕丌) { }
 
 	[CompilerGenerated]
-	private void 三丒丏与一丕丂丙丝(丗丗丒丕丕丑七丁丙 下丗丞专丂世世东丌) { }
+	internal static void 丁丌一与与三丁业万(UIButton 东业上丕丆丆上不丂) { }
 
-	private void 丐下丟东丑丂上丆丙(业丐丛下丛下丞丅与 且与上丘丈丛丌丅一, int 东东丒丟丄丗丁丁丑) { }
+	private void 万丕下丏业业且三七() { }
 
-	private void 丑一丌丙世世丅不丈() { }
+	private void 万丕下丏业业且三七(丄下丛丞丈丄丐丙一 七上丗丆业丟丛与下) { }
 
-	private void 丑一丌丙世世丅不丈(丐丗一丑丞丞下丑丏 东下丙不东七丄万丛) { }
+	private void 不丙丞三丟下丅丑丒() { }
+
+	private void 丒七丂丁东丘丂丘专(下七丙丝不一与丁上 丛世三丘且丝世丞丘, int 万丆下丛丕丄专不丘) { }
+
+	private void 丗丛丟丐丘丅丐且丄(下七丙丝不一与丁上 丅丆丏丄七丂丑世七) { }
 
 	[CompilerGenerated]
-	internal static void 世世丘且上七丄丒业(UIButton 不丂上三世丕丈丂丟) { }
-
-	private void 丟不业业业丘且丈业() { }
+	private void 且专丆东丒丑丕丄与(东与不上丑丕专一丛 丝丟丗丂丛三丒丙与) { }
 
 }

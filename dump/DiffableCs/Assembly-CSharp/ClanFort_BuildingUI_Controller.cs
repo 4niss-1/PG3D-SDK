@@ -2,9 +2,9 @@
 
 public class ClanFort_BuildingUI_Controller : Base_BuildingUI_Controller
 {
-	private ClanTestMatchBanner 丐丟不世丕上丐丛丝; //Field offset: 0x78
+	private ClanTestMatchBanner 且一三业东丐丛万七; //Field offset: 0x78
 
-	private ClanTestMatchBanner 丐丏业万业丄丕丐丗
+	private ClanTestMatchBanner 东丙丟业且丟且世丞
 	{
 		private get { } //Length: 367
 	}
@@ -17,41 +17,41 @@ public class ClanFort_BuildingUI_Controller : Base_BuildingUI_Controller
 
 	public virtual int GetCurrentEnergy() { }
 
-	public virtual float GetCurrentEnergyMagnifier(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual float GetCurrentEnergyMagnifier(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual int GetCurrentItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetCurrentItemEnergy(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	public virtual int GetInstalledItemsCount(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetInstalledItemsCount(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public virtual int GetMaxEnegrgy() { }
 
-	public virtual int GetPreviousItemEnergy(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual int GetPreviousItemEnergy(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public virtual void OnBackButton() { }
 
-	public virtual void OnClick(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual void OnClick(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	protected virtual void OnDestroy() { }
 
 	public virtual void OnItemUpgrade() { }
 
-	public virtual void PlaceButtonPressed(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual void PlaceButtonPressed(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	protected virtual void Start() { }
 
 	public virtual void TestConnect() { }
 
-	protected virtual void 七丌下一丞丟一丆丒() { }
+	private ClanTestMatchBanner 一业下丁业丌丈丕一() { }
+
+	internal virtual 三丑丏丑丕丅丕与不 不一丈业专丛丟丁丄() { }
+
+	protected virtual void 不丁丗丈丑丕万丝丏() { }
+
+	private void 不丅一三三世丞丒丘() { }
+
+	internal virtual void 不丘万丛下丆丘万丂() { }
 
 	[CompilerGenerated]
-	private void 三丁东上世丟丁丌东() { }
-
-	private ClanTestMatchBanner 下东丂世与丅丞一丆() { }
-
-	internal virtual 丁丗七丛丑万三丙三 丌丄丁不丕丄丏丙丙() { }
-
-	internal virtual void 且丒丈万丁七丂一丞() { }
-
-	private void 丛丙丘七业与且与丆() { }
+	private void 丗丈丑丝下丟丌丆丌() { }
 
 }

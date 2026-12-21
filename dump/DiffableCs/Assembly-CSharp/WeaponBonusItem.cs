@@ -1,14 +1,29 @@
 //Type is in global namespace
 
-public class WeaponBonusItem : MonoBehaviour, 专丂不丅丂丄与丄丙
+public class WeaponBonusItem : MonoBehaviour, 且丗万世丙且丛七丞
 {
 	[CompilerGenerated]
-	private sealed class 丅丏丅与丝丂丞且丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丁专丌丈上丐丛丟
+	{
+		public GameObject prefabModel; //Field offset: 0x10
+		public WeaponBonusItem <>4__this; //Field offset: 0x18
+		public WeaponSounds ws; //Field offset: 0x20
+
+		public 丂丁专丌丈上丐丛丟() { }
+
+		internal void 丐一丒丏一丆与丛丈(GameObject p) { }
+
+		internal void 丞不丁丈七一丞丞丝(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丂丌业丞丛下丘丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public WeaponBonusItem <>4__this; //Field offset: 0x20
-		private 丏丆世丑不丏丕丑不 <>8__1; //Field offset: 0x28
+		private 丂丁专丌丈上丐丛丟 <>8__1; //Field offset: 0x28
 		public int _ownerID; //Field offset: 0x30
 		public int _index; //Field offset: 0x34
 
@@ -25,7 +40,7 @@ public class WeaponBonusItem : MonoBehaviour, 专丂不丅丂丄与丄丙
 		}
 
 		[DebuggerHidden]
-		public 丅丏丅与丝丂丞且丐(int <>1__state) { }
+		public 丑丂丌业丞丛下丘丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,70 +59,55 @@ public class WeaponBonusItem : MonoBehaviour, 专丂不丅丂丄与丄丙
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丆世丑不丏丕丑不
+	private sealed class 丒业七丙丙一丙丟丁
 	{
-		public GameObject prefabModel; //Field offset: 0x10
-		public WeaponBonusItem <>4__this; //Field offset: 0x18
-		public WeaponSounds ws; //Field offset: 0x20
+		public ItemRecord rec; //Field offset: 0x10
 
-		public 丏丆世丑不丏丕丑不() { }
+		public 丒业七丙丙一丙丟丁() { }
 
-		internal void 丈丗世丅丞七下且丁(GameObject p) { }
-
-		internal void 下丐不专一万丛世丆(GameObject manipulateObject, Vector3 positionShop, Vector3 rotationShop, string readableName, float scaleCoefShop, int tier, int league) { }
+		internal bool 丌丈丝丂七丁专万世(丞丟东丕丞下一丛丘 w) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丞万上丏丐丈不丌
+	private sealed class 世丛丞丐丐丝丁业丅
 	{
 		public ItemRecord rec; //Field offset: 0x10
 
-		public 丐丞万上丏丐丈不丌() { }
+		public 世丛丞丐丐丝丁业丅() { }
 
-		internal bool 丏丈世世东丁丌丈丌(三东不丁丟丛专一丝 w) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丟丙七业上不丕三万
-	{
-		public ItemRecord rec; //Field offset: 0x10
-
-		public 丟丙七业上不丕三万() { }
-
-		internal bool 不丝丁丏东专丟丌丗(三东不丁丟丛专一丝 w) { }
+		internal bool 丆丆丞一丑丝丒丄丘(丞丟东丕丞下一丛丘 w) { }
 
 	}
 
-	internal static float 丁丁丘丈丆丛三一专; //Field offset: 0x0
-	private Transform 丐世上丕万丝上丐世; //Field offset: 0x20
+	internal static float 丑丙万丁丑丂丛七丈; //Field offset: 0x0
+	private Transform 不丘丘丏东丂东丅世; //Field offset: 0x20
 	public string weaponPrefabName; //Field offset: 0x28
 	public bool isUsedBonus; //Field offset: 0x30
-	private float 丛一专丛丆东丟丒丘; //Field offset: 0x34
+	private float 专且业丒丅东丙丄七; //Field offset: 0x34
 	public int previewIndex; //Field offset: 0x38
 	public int ownerId; //Field offset: 0x3C
-	private float 三丐丝丕七丏业世丌; //Field offset: 0x40
-	private float 丌一丅东丗丈丂丛世; //Field offset: 0x44
+	private float 丙与丙丝丌丁丆丅丑; //Field offset: 0x40
+	private float 丛丝丘丒丐东上七一; //Field offset: 0x44
 	public int ammoInClip; //Field offset: 0x48
 	public int initialAmmoInBackUp; //Field offset: 0x4C
 	public bool isMineBonus; //Field offset: 0x50
-	private bool 上上丛业与不丁丅丛; //Field offset: 0x51
-	private WeaponSounds 丂业丘丙专专上丛丞; //Field offset: 0x58
-	private bool 下丟与与丟下丄丌丄; //Field offset: 0x60
-	private float 专丟七丘上丁专东丙; //Field offset: 0x64
-	private float 丆丝且丞且丗丘万丑; //Field offset: 0x68
-	private float 一下丘丞丗且丅丈下; //Field offset: 0x6C
+	private bool 丁丞丞丒丝丆一丙丞; //Field offset: 0x51
+	private WeaponSounds 丞丄一专不下丏东下; //Field offset: 0x58
+	private bool 专丁不专丈东丝丒丐; //Field offset: 0x60
+	private float 丝丗万一不丆东三丘; //Field offset: 0x64
+	private float 丈丞丗丐万丆下专七; //Field offset: 0x68
+	private float 一上丝且上丛专丅丁; //Field offset: 0x6C
 	public float progressLockMineBonus; //Field offset: 0x70
-	private GameObject 丅丛丛专丘丗丘不万; //Field offset: 0x78
-	private bool 丑丁东七丂丌丕丌东; //Field offset: 0x80
+	private GameObject 丂丞下丟丂万丐业丕; //Field offset: 0x78
+	private bool 丐丂丒丙一业丗不丁; //Field offset: 0x80
 
-	public override 丘丟下专丞丁上一与 丆丐上丛丂丏丈东丅
+	public override 丂下丕七丌上丕丅不 丆万丞且丝万丛丞丑
 	{
 		 get { } //Length: 3
 	}
 
-	public override bool 万丆丐丗丆丐丄万下
+	public override bool 丗丄业丆丏丁专专丁
 	{
 		 get { } //Length: 3
 	}
@@ -124,11 +124,11 @@ public class WeaponBonusItem : MonoBehaviour, 专丂不丅丂丄与丄丙
 
 	public override bool get_IsPlayerInsideAutoPickUpArea() { }
 
-	public override 丘丟下专丞丁上一与 get_objectType() { }
+	public override 丂下丕七丌上丕丅不 get_objectType() { }
 
 	public void GetBonus() { }
 
-	public void GetBonusRPC(int 万丒丁丒东下一丁丑) { }
+	public void GetBonusRPC(int 世下专上丁丂丘三丌) { }
 
 	public override int GetCurrentAmmoInBackpack() { }
 
@@ -138,29 +138,29 @@ public class WeaponBonusItem : MonoBehaviour, 专丂不丅丂丄与丄丙
 
 	public override string GetWeaponName() { }
 
-	public void InitBonus(int 丛丒上与且且丌世不, int 上丏丄丙丏丏丈与丝, string 且丅且万且丏丟下上) { }
+	public void InitBonus(int 丑丗一东且七丗七丐, int 丗上丌世丗丛丅丈东, string 业丗丛与丏丞万丙丂) { }
 
 	public override bool IsGadget() { }
 
 	private void OnDestroy() { }
 
-	public void RemoveWeaponPreview(int 丛丒上与且且丌世不, int 上丏丄丙丏丏丈与丝) { }
+	public void RemoveWeaponPreview(int 丑丗一东且七丗七丐, int 丗上丌世丗丛丅丈东) { }
 
-	public void SetIndex(int 丛丒上与且且丌世不, int 上丏丄丙丏丏丈与丝) { }
+	public void SetIndex(int 丑丗一东且七丗七丐, int 丗上丌世丗丛丅丈东) { }
 
-	public void SetWeaponName(string 七丆下丁三业丈丌丌, int 丛丒上与且且丌世不, int 上丏丄丙丏丏丈与丝) { }
+	public void SetWeaponName(string 世丙丞下一与丅丐与, int 丑丗一东且七丗七丐, int 丗上丌世丗丛丅丈东) { }
 
 	private void Update() { }
 
-	private void 丌下丏且丐下且三不() { }
+	private override Transform 丄丅且专万丕一专丟() { }
 
-	private override Transform 与与七一丙丞下万丁() { }
+	private void 丅丈与三一丄世丞丞(bool 不丟专东万丘丁丌丄 = false) { }
 
-	[IteratorStateMachine(typeof(丅丏丅与丝丂丞且丐))]
-	private IEnumerator 业丗丞丏丒丙专不丛(int 丛丒上与且且丌世不, int 上丏丄丙丏丏丈与丝) { }
+	private void 与丁丌丟丝丟丞上东() { }
 
-	private void 丞丑丑丆七丂丟丆一() { }
+	[IteratorStateMachine(typeof(丑丂丌业丞丛下丘丞))]
+	private IEnumerator 丏丐丆万与下丘且与(int 丑丗一东且七丗七丐, int 丗上丌世丗丛丅丈东) { }
 
-	private void 丟三丘丄丒丁丒丁丞(bool 不下丟业七丕丛世业 = false) { }
+	private void 丑丙丂丒丈丘丈丆丑() { }
 
 }

@@ -12,18 +12,18 @@ internal class NotificationMessageController : Singleton<NotificationMessageCont
 
 		public <>c() { }
 
-		internal bool 丑专丅丞业万专丙丏(KeyValuePair<ClanNotificationType, NotificationResponseStruct> pair) { }
+		internal bool 丌丟丒七上专专丌三(KeyValuePair<ClanNotificationType, NotificationResponseStruct> pair) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<ClanNotificationType, NotificationResponseStruct> 丘世丆丘万上丝丒丅; //Field offset: 0x0
-	internal static NotificationResponseStruct 与上丅丅丟丞丆不下; //Field offset: 0x8
-	internal static NotificationResponseStruct 丘专一丑丈丄上与丒; //Field offset: 0x18
-	internal List<ClanNotificationType> 丙丑丄丕丝一丘万丈; //Field offset: 0x20
-	internal 丂世丄一且丅丝丝不 丕丕丒丟丗万下丟世; //Field offset: 0x28
+	private static Action<ClanNotificationType, NotificationResponseStruct> 丑丘上下不世丂万东; //Field offset: 0x0
+	internal static NotificationResponseStruct 丌且丙丈三万丆不且; //Field offset: 0x8
+	internal static NotificationResponseStruct 不丙下一东丈一东丏; //Field offset: 0x18
+	internal List<ClanNotificationType> 且专丞丈专专丅丈丌; //Field offset: 0x20
+	internal 丄世世丈丛丏业一丂 丏东专世丆与丌丂上; //Field offset: 0x28
 
-	internal static event Action<ClanNotificationType, NotificationResponseStruct> 丘世丆丘万上丝丒丅
+	internal static event Action<ClanNotificationType, NotificationResponseStruct> 丑丘上下不世丂万东
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 257
@@ -43,22 +43,22 @@ internal class NotificationMessageController : Singleton<NotificationMessageCont
 
 	private void Update() { }
 
-	internal int 丄下丒丕一丙业世丅() { }
+	private void 一业世丗丟与丈世东() { }
 
 	[CompilerGenerated]
-	internal static void 丆上业专丂丕丈下丛(Action<ClanNotificationType, NotificationResponseStruct> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄业世七与丄丝丈丈(Action<ClanNotificationType, NotificationResponseStruct> 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 上丗丐丏丘三东东七(ClanNotificationType 丐丄丈业丆七丆不丕) { }
+	internal void 万丅且丞专丘丂丁丄(ClanNotificationType 丟丆丆丐丝丙万丑且) { }
 
-	private void 上且上丈丝一一丕一() { }
+	internal int 丈专上丁丈且上丏丂() { }
 
-	internal void 丗且丂东下丒丏上业(ClanNotificationType 丐丄丈业丆七丆不丕) { }
+	internal void 丑丝丈丛丛七七与丌(ClanNotificationType 丟丆丆丐丝丙万丑且, NotificationResponseStruct 专丂业七三万东三且) { }
 
-	internal void 丙一丝丂万丗万丅东(ClanNotificationType 丐丄丈业丆七丆不丕, NotificationResponseStruct 丂丂业丏丆且万丛丞) { }
+	internal void 丙丌与三丐不且丈丅(ClanNotificationType 丟丆丆丐丝丙万丑且) { }
+
+	private void 丙丙与丙丝万丑与不() { }
 
 	[CompilerGenerated]
-	internal static void 东丞三丂丗丌业丂丏(Action<ClanNotificationType, NotificationResponseStruct> 丞丟丙丅下万丒丙七) { }
-
-	private void 丞业丅东丛丌专丁业() { }
+	internal static void 东丂丐丏丙丑东丆丄(Action<ClanNotificationType, NotificationResponseStruct> 丒丂丐丘丂三丅丐丕) { }
 
 }

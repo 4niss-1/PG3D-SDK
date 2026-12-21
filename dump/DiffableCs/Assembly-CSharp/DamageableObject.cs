@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, 丌三业丗丞与丕下丅
+internal class DamageableObject : MonoBehaviour, 专东与丐丛丈丌丏丙, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 东丏丁丒七与丐专上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙一丏丝与一东丂东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		}
 
 		[DebuggerHidden]
-		public 东丏丁丒七与丐专上(int <>1__state) { }
+		public 丙一丏丝与一东丂东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,15 +41,15 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 	}
 
 	[CompilerGenerated]
-	private Action<DamageableObject> 丐丝丑下不丌丌丟丆; //Field offset: 0x20
+	private Action<DamageableObject> 丘丐丛且世丁东丞下; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<DamageableObject> 丛万且下与三一世丁; //Field offset: 0x28
+	private Action<DamageableObject> 七丟下与丝三丕丒七; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action 东业丆丈丗万丈一东; //Field offset: 0x30
+	private Action 丗丞丅丐丈丞东丌丝; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action 丛丂丆专业丐下且专; //Field offset: 0x38
+	private Action 丙且丑且丅丒丟七丙; //Field offset: 0x38
 	[CompilerGenerated]
-	private Action 丂丟且上三丕一且世; //Field offset: 0x40
+	private Action 丘丛丒丐丈世丈丐丙; //Field offset: 0x40
 	[SerializeField]
 	private DamageableObjectResist _resist; //Field offset: 0x48
 	public bool isEnemyToMe; //Field offset: 0x50
@@ -58,9 +58,9 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 	public bool isImmortal; //Field offset: 0x58
 	public bool disableOnKill; //Field offset: 0x59
 	[CompilerGenerated]
-	private float <万下丂下丂丞万丟丝>k__BackingField; //Field offset: 0x5C
-	private float 下丌一丕三丐业丈丂; //Field offset: 0x60
-	private bool 不丘三丟丏丘丒丏万; //Field offset: 0x64
+	private float <丂不丌三丒丌丒丟三>k__BackingField; //Field offset: 0x5C
+	private float 丌丄丄丏丏丈下丏丕; //Field offset: 0x60
+	private bool 丕丗一丐万丙丞下丁; //Field offset: 0x64
 	[SerializeField]
 	private PhotonView _photonView; //Field offset: 0x68
 	[SerializeField]
@@ -70,17 +70,9 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 	[SerializeField]
 	private bool _useMultipler; //Field offset: 0x80
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x84
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x84
 
-	internal event Action 丂丟且上三丕一且世
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal event Action<DamageableObject> 丐丝丑下不丌丌丟丆
+	internal event Action<DamageableObject> 七丟下与丝三丕丒七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -88,7 +80,7 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		internal remove { } //Length: 172
 	}
 
-	internal event Action 丛丂丆专业丐下且专
+	internal event Action 丗丞丅丐丈丞东丌丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -96,7 +88,7 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		internal remove { } //Length: 158
 	}
 
-	internal event Action<DamageableObject> 丛万且下与三一世丁
+	internal event Action<DamageableObject> 丘丐丛且世丁东丞下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -104,7 +96,7 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		internal remove { } //Length: 172
 	}
 
-	internal event Action 东业丆丈丗万丈一东
+	internal event Action 丘丛丒丐丈世丈丐丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -112,30 +104,15 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		internal remove { } //Length: 158
 	}
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	internal float 下丛丐万三丏丑丏丝
-	{
-		internal get { } //Length: 6
-	}
-
-	public override int 丐丏专专三丂丄且万
+	internal event Action 丙且丑且丅丒丟七丙
 	{
 		[CompilerGenerated]
-		 get { } //Length: 7
+		internal add { } //Length: 158
 		[CompilerGenerated]
-		 set { } //Length: 7
+		internal remove { } //Length: 158
 	}
 
-	public override bool 业下不业丏丐专丂业
-	{
-		 get { } //Length: 3
-	}
-
-	public private float 丞丌三丞下丅万东七
+	public private float 丆三丁丟丁丕丕丕丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -143,14 +120,37 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 		private set { } //Length: 6
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override int 上丏丒三且丐丕丄三
+	{
+		[CompilerGenerated]
+		 get { } //Length: 7
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	public override Transform 丌丁丘丁与丞丅上三
+	{
+		 get { } //Length: 35
+	}
+
+	internal float 与世七丌一丆丅丂丛
+	{
+		internal get { } //Length: 6
+	}
+
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 6
 	}
 
 	public DamageableObject() { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	private void Awake() { }
 
@@ -166,75 +166,75 @@ internal class DamageableObject : MonoBehaviour, 世一世丝三丅丗东丏, �
 
 	public override Transform get_transform() { }
 
-	public void GetDamageRPC(float 七丆丞专东丙丁丁东, int 丁三丒丆不业丒丁业) { }
+	public void GetDamageRPC(float 不七业丕丆上丆丕下, int 与一业丞丂且丆丘丌) { }
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal void 丁且丙丘丅三丅丑七(Action<DamageableObject> 丞丟丙丅下万丒丙七) { }
-
-	private void 七与丑下一丘丘世与() { }
+	internal void 丄丁东丞丌丛丐丘丑(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丄丝丄丕专丛丁丟丈(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丄东丏丞且万三丅一(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 三丅丏专丗丌丟丙丝(float 丞丟丙丅下万丒丙七) { }
+	internal void 万丑不丑丄丈丛下丙(Action<DamageableObject> 丒丂丐丘丂三丅丐丕) { }
+
+	internal float 丈三上业下且丅上丗() { }
 
 	[CompilerGenerated]
-	internal void 三业丂丅一丕下丟三(Action<DamageableObject> 丞丟丙丅下万丒丙七) { }
+	internal void 丈上丘一下丒丙丗世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(东丏丁丒七与丐专上))]
-	private IEnumerator 上丝丈丌丑丝丁与丛() { }
-
-	internal void 下且丟丕丏丆万专丞() { }
+	private void 上万丑丈丏丌丙不丐(bool 丈丏一丒丑丈丄东丗) { }
 
 	[CompilerGenerated]
-	internal void 不丟专丙与七与丐下(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丕丝万丙丈丘丞丏丈(float 七丆丞专东丙丁丁东) { }
+	internal void 下丙丆业丞不丒丙丁(Action<DamageableObject> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丘七不丅东一丄七世(Action<DamageableObject> 丞丟丙丅下万丒丙七) { }
+	private void 丏丂丘七丆丄不七丝(float 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丘万业丝丐丝丄丆丝(bool 丐丆丗下丙世东业丅) { }
+	[IteratorStateMachine(typeof(丙一丏丝与一东丂东))]
+	private IEnumerator 丑与不三丛丙丁丈丆() { }
 
-	internal void 丘丞丅三丌东丂上且(float 万丏丌业东丈丏丅丗) { }
-
-	internal void 丙丂丟东丘与丙丙专(PhotonView 世丄与丛丌丑且世业) { }
-
-	[CompilerGenerated]
-	internal void 业业与丏丟丘丕丒丁(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丒丏丕下世丝丆专丌() { }
 
 	[CompilerGenerated]
-	internal void 丛七丒丏丄上下丞丐(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丒丒下与东丞七丙不(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 专丑丑丞丗丑七丈丐(float 不七业丕丆上丆丕下) { }
+
+	private void 丗丝丁丟丟丗丁丂丞() { }
 
 	[CompilerGenerated]
-	internal void 丛丈丑丞专丁七丟丗(Action 丞丟丙丅下万丒丙七) { }
+	internal void 且丅上丄业业丗不丛(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丛丈东下丛与丅丈丘(float 万丏丌业东丈丏丅丗) { }
+	internal void 且上丅丅与不丏下东(float 丁丝专东丗一丈七三) { }
 
-	internal void 丛丛一丈丛专与丁丟(BotChangeDamageMaterial 丅丐丅丌一七不与一, List<BotChangeDamageMaterial> 丌丐专且丛与业与不) { }
+	internal void 世丒丂丂丌不且七丝(BotChangeDamageMaterial 丞丟丟东一三丐专三, List<BotChangeDamageMaterial> 专七丂丄丂七丒丐丘) { }
+
+	internal void 世丙丁三丁一丕丝丛(float 丁丝专东丗一丈七三) { }
 
 	[CompilerGenerated]
-	internal void 东七丘七丒丞不丁东(Action<DamageableObject> 丞丟丙丅下万丒丙七) { }
+	internal void 丛丒丂丁丐丗专丕丟(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丝一世丈丈与东下丕(Action 丞丟丙丅下万丒丙七) { }
+	internal void 东丅丆与且丙下七七(Action<DamageableObject> 丒丂丐丘丂三丅丐丕) { }
 
-	internal float 丟丒丕世不丏业丘丗() { }
+	[CompilerGenerated]
+	internal void 丝丙丕丑丞世万丄与(Action<DamageableObject> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丟丂东丒万万下丛丘(PhotonView 丙一丝丑下丑丞丈与) { }
 
 }

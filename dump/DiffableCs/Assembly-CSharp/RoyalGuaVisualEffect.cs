@@ -2,7 +2,7 @@
 
 internal sealed class RoyalGuaVisualEffect : TimedVisualEffect
 {
-	private float 丒东下东丄上丑丄业; //Field offset: 0x30
+	private float 一一丐上丟丅丑丄一; //Field offset: 0x30
 	[SerializeField]
 	private ParticleSystem[] durationSystems; //Field offset: 0x38
 	[SerializeField]
@@ -10,6 +10,6 @@ internal sealed class RoyalGuaVisualEffect : TimedVisualEffect
 
 	public RoyalGuaVisualEffect() { }
 
-	internal virtual void 丙七且丆丄丙丝丗丝(float 世七七丄丆丌丈丂上) { }
+	internal virtual void 丅丆丈丄丆丝丙东与(float 业一丑上丘一丂丒丁) { }
 
 }

@@ -5,12 +5,12 @@ internal sealed class MyPlayerDeathCondition : BaseConditionEndRound
 
 	public MyPlayerDeathCondition() { }
 
-	internal virtual void 丈不万丟东专丟业丒(Object[] 丏丏丄世丂东专丘世) { }
+	internal virtual void 万下丈丈丈丕丒七与(Object[] 丑世丄万且丐丈丘丌) { }
 
-	private void 三上三丛丂丛丂专丟() { }
+	private void 丈丞丟丂专丂丒丆丝() { }
 
-	internal virtual void 三丛丑丈丘世专丈下() { }
+	internal virtual void 不丞丂丈与下丌丕丏() { }
 
-	internal virtual void 丝丝丙万一丏丛丁世() { }
+	internal virtual void 丟丙七万丟丂丐三丙() { }
 
 }

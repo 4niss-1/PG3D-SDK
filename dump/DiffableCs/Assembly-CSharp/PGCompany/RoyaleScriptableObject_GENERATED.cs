@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public class RoyaleScriptableObject_GENERATED : ScriptableObject
 {
-	public Dictionary<String, 且丄丄丁丝丏丄与丒> Info; //Field offset: 0x18
+	public Dictionary<String, 万丁且丟世与丑丅世> Info; //Field offset: 0x18
 	public Dictionary<String, Int32> IdToIndex; //Field offset: 0x20
 	public Dictionary<Int32, String> IndexToId; //Field offset: 0x28
 	[HideInInspector]
@@ -17,6 +17,6 @@ public class RoyaleScriptableObject_GENERATED : ScriptableObject
 
 	public RoyaleScriptableObject_GENERATED() { }
 
-	public void 且专丗丅丘丘业七丝() { }
+	public void 东丕业丗业世丑世丕() { }
 
 }

@@ -3,14 +3,14 @@
 internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万下世丞丈与丛丙丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丑丙丟丈丆下丕丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanWarV2TributeAnimation <>4__this; //Field offset: 0x20
-		public Dictionary<Int32, List`1<上丕丂业丈丐七丆上>> rewards; //Field offset: 0x28
+		public Dictionary<Int32, List`1<七丗丛丁丗与三不万>> rewards; //Field offset: 0x28
 		private List<Coroutine> <animationCoroutines>5__2; //Field offset: 0x30
-		private Enumerator<Int32, List<上丕丂业丈丐七丆上>> <>7__wrap2; //Field offset: 0x38
+		private Enumerator<Int32, List<七丗丛丁丗与三不万>> <>7__wrap2; //Field offset: 0x38
 		private Enumerator<Coroutine> <>7__wrap3; //Field offset: 0x60
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -26,7 +26,7 @@ internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万下世丞丈与丛丙丞(int <>1__state) { }
+		public 世丑丙丟丈丆下丕丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,9 +42,9 @@ internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丌丐专不且专丛丅下() { }
+		private void 业丅七丒丏且丅丑上() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -58,18 +58,18 @@ internal sealed class ClanWarV2TributeAnimation : PGBehaviour
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x68
 	[SerializeField]
 	private AudioSource animationAudioSource; //Field offset: 0x70
-	private List<ClanWarV2MapRewardParticles> 丂丐万丒万丙丛七且; //Field offset: 0x78
-	private Coroutine 丞下丅丕丞丌丈丟丆; //Field offset: 0x80
+	private List<ClanWarV2MapRewardParticles> 丅丙丈丑丕丅且业东; //Field offset: 0x78
+	private Coroutine 丆丛丆丞三上丑上丒; //Field offset: 0x80
 
 	public ClanWarV2TributeAnimation() { }
 
 	private void OnDisable() { }
 
-	internal Coroutine 丌丑丟丁丈丐上丗丟(Dictionary<Int32, List`1<上丕丂业丈丐七丆上>> 丗丂下丐东下一三丅) { }
+	internal Coroutine 丂专丝丅上丗丅丝万(Dictionary<Int32, List`1<七丗丛丁丗与三不万>> 丂丅丞一与丆丏丏七) { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	[IteratorStateMachine(typeof(万下世丞丈与丛丙丞))]
-	private IEnumerator 世上下万三丌丞丆万(Dictionary<Int32, List`1<上丕丂业丈丐七丆上>> 丗丂下丐东下一三丅) { }
+	[IteratorStateMachine(typeof(世丑丙丟丈丆下丕丁))]
+	private IEnumerator 丘丗丛一丙丈丟丝丏(Dictionary<Int32, List`1<七丗丛丁丗与三不万>> 丂丅丞一与丆丏丏七) { }
 
 }

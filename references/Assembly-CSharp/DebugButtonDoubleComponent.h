@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DebugButtonDoubleComponent.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
     {""sv, "class"sv, "DebugButtonDoubleComponent"sv, "internal sealed class DebugButtonDoubleComponent : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DebugButtonDoubleComponent"sv, "class"sv, "七一万不丁丐与丕三"sv, "private sealed class 七一万不丁丐与丕三"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"DebugButtonDoubleComponent.七一万不丁丐与丕三"sv, "field"sv, "<>4__this"sv, "public DebugButtonDoubleComponent <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"DebugButtonDoubleComponent.七一万不丁丐与丕三"sv, "field"sv, "returnString"sv, "public Action<UILabel> returnString; //Field offset: 0x18"sv, ""sv, 9, 24},
-    {"DebugButtonDoubleComponent.七一万不丁丐与丕三"sv, "method"sv, "七一万不丁丐与丕三"sv, "public 七一万不丁丐与丕三() { }"sv, ""sv, 11, -1},
-    {"DebugButtonDoubleComponent.七一万不丁丐与丕三"sv, "method"sv, "丁专七上丛不上丌万"sv, "internal void 丁专七上丛不上丌万(object sender, EventArgs e) { }"sv, ""sv, 13, -1},
-    {"DebugButtonDoubleComponent.七一万不丁丐与丕三"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }"sv, ""sv, 15, -1},
+    {"DebugButtonDoubleComponent"sv, "class"sv, "丝丗丒丏丛三业丛丒"sv, "private sealed class 丝丗丒丏丛三业丛丒"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"DebugButtonDoubleComponent.丝丗丒丏丛三业丛丒"sv, "field"sv, "<>4__this"sv, "public DebugButtonDoubleComponent <>4__this; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"DebugButtonDoubleComponent.丝丗丒丏丛三业丛丒"sv, "field"sv, "returnString"sv, "public Action<UILabel> returnString; //Field offset: 0x18"sv, ""sv, 9, 24},
+    {"DebugButtonDoubleComponent.丝丗丒丏丛三业丛丒"sv, "method"sv, "丝丗丒丏丛三业丛丒"sv, "public 丝丗丒丏丛三业丛丒() { }"sv, ""sv, 11, -1},
+    {"DebugButtonDoubleComponent.丝丗丒丏丛三业丛丒"sv, "method"sv, "丛丅东丟丙丕丅且丄"sv, "internal void 丛丅东丟丙丕丅且丄(object sender, EventArgs e) { }"sv, ""sv, 13, -1},
+    {"DebugButtonDoubleComponent.丝丗丒丏丛三业丛丒"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal void 丟专业业丏不三丙七(object sender, EventArgs e) { }"sv, ""sv, 15, -1},
     {"DebugButtonDoubleComponent"sv, "field"sv, "labelOneButton"sv, "internal UILabel labelOneButton; //Field offset: 0x20"sv, "[SerializeField]"sv, 20, 32},
     {"DebugButtonDoubleComponent"sv, "field"sv, "labelTwoButton"sv, "internal UILabel labelTwoButton; //Field offset: 0x28"sv, "[SerializeField]"sv, 22, 40},
     {"DebugButtonDoubleComponent"sv, "field"sv, "labelMiddle"sv, "internal UILabel labelMiddle; //Field offset: 0x30"sv, "[SerializeField]"sv, 24, 48},
@@ -25,9 +25,9 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"DebugButtonDoubleComponent"sv, "field"sv, "buttonForColorsOne"sv, "internal UIButton buttonForColorsOne; //Field offset: 0x58"sv, "[SerializeField]"sv, 34, 88},
     {"DebugButtonDoubleComponent"sv, "field"sv, "buttonForColorsTwo"sv, "internal UIButton buttonForColorsTwo; //Field offset: 0x60"sv, "[SerializeField]"sv, 36, 96},
     {"DebugButtonDoubleComponent"sv, "field"sv, "dragScollView"sv, "internal UIDragScrollView dragScollView; //Field offset: 0x68"sv, "[SerializeField]"sv, 38, 104},
-    {"DebugButtonDoubleComponent"sv, "field"sv, "丆丕丒丏丘丝丐丂丐"sv, "private Action 丆丕丒丏丘丝丐丂丐; //Field offset: 0x70"sv, ""sv, 39, 112},
-    {"DebugButtonDoubleComponent"sv, "field"sv, "丁丗业专丗丟且丌丗"sv, "private Action 丁丗业专丗丟且丌丗; //Field offset: 0x78"sv, ""sv, 40, 120},
+    {"DebugButtonDoubleComponent"sv, "field"sv, "丈一一丕一七丅丕丒"sv, "private Action 丈一一丕一七丅丕丒; //Field offset: 0x70"sv, ""sv, 39, 112},
+    {"DebugButtonDoubleComponent"sv, "field"sv, "业丐丙不世丂丛丗七"sv, "private Action 业丐丙不世丂丛丗七; //Field offset: 0x78"sv, ""sv, 40, 120},
     {"DebugButtonDoubleComponent"sv, "method"sv, "DebugButtonDoubleComponent"sv, "public DebugButtonDoubleComponent() { }"sv, ""sv, 42, -1},
-    {"DebugButtonDoubleComponent"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal DebugButtonDoubleComponent 世丅专与且万丌丗七(string 与丄七不丕丁一丒七, string 丑丝丟丘丝不丂丒上, Action 丁世上与丅丁且专丏, Action 业丏下丑丐七不且世, Action<UILabel> 下丁且丌丝丆丝丆丗, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null) { }"sv, ""sv, 44, -1},
+    {"DebugButtonDoubleComponent"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal DebugButtonDoubleComponent 丘丅业丅不丑丟丗丟(string 丐丑丝丅业不不丑万, string 丑丗万东丁七丈专丌, Action 万丒专丐丞世专丘丆, Action 世丘专丕万丗丌丘万, Action<UILabel> 丄三三丒业与万不丑, UIScrollView 三下丈丟一丁丘丕丌, Color 丌丆丗丙专丄东与丕 = null) { }"sv, ""sv, 44, -1},
 }};
 }

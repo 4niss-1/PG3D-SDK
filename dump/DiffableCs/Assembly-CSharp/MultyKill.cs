@@ -7,15 +7,15 @@ public class MultyKill : MonoBehaviour
 	[HideInInspector]
 	public string currentStreak; //Field offset: 0x30
 	public GameObject[] allStreaks; //Field offset: 0x38
-	internal bool 丙丁东丆丌丛不上丛; //Field offset: 0x40
-	internal bool 三丑丂丈丝丂丑丌丂; //Field offset: 0x41
-	internal bool 丄丁丛丐与丗丞丌业; //Field offset: 0x42
-	internal bool 丛与丝丂丆万丌丈一; //Field offset: 0x43
-	private UIPanel 与丁东三丈与丞丑一; //Field offset: 0x48
-	private Vector3 下丐丛一与业丈丄丐; //Field offset: 0x50
-	private Transform 丄丑下丐丁丐丑一三; //Field offset: 0x60
-	private SpringPosition 丛下丏丝丝专三丅一; //Field offset: 0x68
-	private float 东丅下丏万丅丏不专; //Field offset: 0x70
+	internal bool 丏三丑丑丌上与丒东; //Field offset: 0x40
+	internal bool 丒三与万丒丏业丌业; //Field offset: 0x41
+	internal bool 丛一上下业东七丟丆; //Field offset: 0x42
+	internal bool 丆世丒丌丙丘丝下不; //Field offset: 0x43
+	private UIPanel 丛丘丐丌丛丙一专专; //Field offset: 0x48
+	private Vector3 且丂丘七丁丅丈丏下; //Field offset: 0x50
+	private Transform 且专丑丏且丁丒下东; //Field offset: 0x60
+	private SpringPosition 一丕丈业世丂丒三丆; //Field offset: 0x68
+	private float 丑世世三专丟与丗丘; //Field offset: 0x70
 
 	public MultyKill() { }
 
@@ -25,7 +25,7 @@ public class MultyKill : MonoBehaviour
 
 	private void OnDisable() { }
 
-	public void PlayStreak(string 丞丟丈丘下丟丕丑丐, string 丕东丟专且丁丒丁丑 = "", string 丟东东丟丗丛丝世丐 = "") { }
+	public void PlayStreak(string 且丏丝专丂丂专丕丟, string 且七七丏丐丘丂与丕 = "", string 与丏丂万一丌不万丂 = "") { }
 
 	public void ResetParent() { }
 
@@ -33,10 +33,10 @@ public class MultyKill : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂一丂三丂丑丈丁丝() { }
+	private void 丒上丙丝丅丘一丒丞() { }
 
-	private void 三世丌丑且三丌下丆() { }
+	private void 丗丕丟丂丌丐不丈丐() { }
 
-	private void 丟丈世下东上丙丌与() { }
+	private void 丛丑丄丝丙丁丝丗丂() { }
 
 }

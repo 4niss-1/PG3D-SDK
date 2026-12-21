@@ -49,22 +49,22 @@ public class NJGAtlas : MonoBehaviour
 	public Sprite[] sprites; //Field offset: 0x30
 	public Texture2D texture; //Field offset: 0x38
 	public Material spriteMaterial; //Field offset: 0x40
-	private List<String> 丝万三与丟丂专丕与; //Field offset: 0x48
+	private List<String> 上三世丐业东丕下丄; //Field offset: 0x48
 
 	public NJGAtlas() { }
 
-	public void ChangeColor(Mesh 东万丄丐与下丈丅丁, Color 丘东专丑七丗丌业世) { }
+	public void ChangeColor(Mesh 上丄业丒丝丏丕丗上, Color 丌丆丗丙专丄东与丕) { }
 
-	public void ChangeSprite(Mesh 东万丄丐与下丈丅丁, Rect 丝丄丌丞与丄且丅丆) { }
+	public void ChangeSprite(Mesh 上丄业丒丝丏丕丗上, Rect 丟丏丌与丄丟丘丂世) { }
 
-	public void CreateSprite(GameObject 丂丄丝丂业一丝丆丟, Rect 丝丄丌丞与丄且丅丆, Color 丘东专丑七丗丌业世) { }
+	public void CreateSprite(GameObject 东丂东下丂与下丂与, Rect 丟丏丌与丄丟丘丂世, Color 丌丆丗丙专丄东与丕) { }
 
 	public List<String> GetListOfSprites() { }
 
-	public List<String> GetListOfSprites(string 丁丒一丟三丒下丛专) { }
+	public List<String> GetListOfSprites(string 不丒上七世丆专丁丒) { }
 
-	public Sprite GetSprite(int 三丄丛丛丌丂三丂丏) { }
+	public Sprite GetSprite(int 丅丐丝与一丌丛丑丒) { }
 
-	public Sprite GetSprite(string 丕东丟专且丁丒丁丑) { }
+	public Sprite GetSprite(string 且七七丏丐丘丂与丕) { }
 
 }

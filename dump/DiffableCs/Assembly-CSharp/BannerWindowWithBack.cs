@@ -2,7 +2,7 @@
 
 public class BannerWindowWithBack : BannerWindow
 {
-	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x1A0
+	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x1A0
 
 	public BannerWindowWithBack() { }
 
@@ -16,8 +16,8 @@ public class BannerWindowWithBack : BannerWindow
 
 	public virtual void Show() { }
 
-	protected override void 三丂一丑业专丒上丄() { }
+	protected override void 下且丟丕万丌下丟丏() { }
 
-	protected override void 专丁丟丒丑与专不丌() { }
+	protected override void 丝世七丙丆丅丐不丑() { }
 
 }

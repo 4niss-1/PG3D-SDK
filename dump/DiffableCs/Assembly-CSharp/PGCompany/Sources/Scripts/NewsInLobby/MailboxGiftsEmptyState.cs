@@ -3,13 +3,13 @@ namespace PGCompany.Sources.Scripts.NewsInLobby;
 internal sealed class MailboxGiftsEmptyState : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
+	private sealed class 上东下七上丛丏一东
 	{
-		public 下丏丘丌丑东丞丅东 giftsTag; //Field offset: 0x10
+		public 上丛丐不丗三世与丑 giftsTag; //Field offset: 0x10
 
-		public 丆世丂丒东丙丙上丄() { }
+		public 上东下七上丛丏一东() { }
 
-		internal int 丕业丁丂丄丌丙丗下(万丐东丗下世丅丗丄 x) { }
+		internal int 东丘上不且丄丒三丕(下丐东丄丝上丄丅丌 x) { }
 
 	}
 
@@ -28,16 +28,16 @@ internal sealed class MailboxGiftsEmptyState : MonoBehaviour
 
 	public void U_GoToPixelPassStore() { }
 
-	private void 丂万丑丛丝丕丁业丛() { }
+	private void 万丘丐丂上丆丙下丒() { }
 
-	private void 丏丄东丕三丈丕东丕() { }
+	private bool 三丈下丁丙且专丄与() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 下丒与丙上业万丂丒() { }
 
-	private void 丙专丌丆丌业上丕丟() { }
+	private bool 丑不丒丕丈一丄专丞() { }
 
-	private bool 业下丕且丛丏东丐丂() { }
+	private void 丑丙丌丅丟业丛一与() { }
 
-	private bool 丛万丏丑东七丝七丁() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

@@ -9,6 +9,6 @@ internal sealed class ClanRankAction : PGBehaviour
 
 	public ClanRankAction() { }
 
-	internal void 丝丞丄下丝且丞丙丒(string 丌丛世一丟与一丒丙, int 丁专丅不丞不丕且一) { }
+	internal void 丄丁一丒一丅业丝丒(string 丑丂丈丟丕七丌丗业, int 丗丝丙东丟丆一万丗) { }
 
 }

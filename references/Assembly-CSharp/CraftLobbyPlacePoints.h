@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CraftLobbyPlacePoints.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "CraftLobbyPlacePoints"sv, "public class CraftLobbyPlacePoints : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CraftLobbyPlacePoints"sv, "field"sv, "<丈专丌丁丏丒与丘丝>k__BackingField"sv, "private static CraftLobbyPlacePoints <丈专丌丁丏丒与丘丝>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"CraftLobbyPlacePoints"sv, "property"sv, "上业三三专丝世业世"sv, "public private static CraftLobbyPlacePoints 上业三三专丝世业世"sv, ""sv, 8, -1},
-    {"CraftLobbyPlacePoints.上业三三专丝世业世"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"CraftLobbyPlacePoints.上业三三专丝世业世"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"CraftLobbyPlacePoints"sv, "field"sv, "<专丝丁丕一丅且世与>k__BackingField"sv, "private static CraftLobbyPlacePoints <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"CraftLobbyPlacePoints"sv, "property"sv, "三丄丌丛丏丅与丗丏"sv, "public private static CraftLobbyPlacePoints 三丄丌丛丏丅与丗丏"sv, ""sv, 8, -1},
+    {"CraftLobbyPlacePoints.三丄丌丛丏丅与丗丏"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"CraftLobbyPlacePoints.三丄丌丛丏丅与丗丏"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 13, -1},
     {"CraftLobbyPlacePoints"sv, "method"sv, "CraftLobbyPlacePoints"sv, "public CraftLobbyPlacePoints() { }"sv, ""sv, 16, -1},
     {"CraftLobbyPlacePoints"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
     {"CraftLobbyPlacePoints"sv, "method"sv, "get_instance"sv, "public static CraftLobbyPlacePoints get_instance() { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"CraftLobbyPlacePoints"sv, "method"sv, "丅丂七与下世丐东万"sv, "private static void 丅丂七与下世丐东万(CraftLobbyPlacePoints 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"CraftLobbyPlacePoints"sv, "method"sv, "丌丄一下不东丛丈丆"sv, "private static void 丌丄一下不东丛丈丆(CraftLobbyPlacePoints 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

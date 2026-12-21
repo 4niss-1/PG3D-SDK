@@ -3,24 +3,24 @@ namespace PGCompany.InfoWindows.ReportSystem;
 internal sealed class ReportPlayerController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static ReportPlayerController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private static ReportPlayerController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
 	public static bool IsValidationActive; //Field offset: 0x8
-	private readonly 专且丈丞丒丛丂上三 丏丂丘丞世丑三丅丗; //Field offset: 0x20
+	private readonly 上业丁丅丟丅万东七 万丈丅丈丑丐丂丆东; //Field offset: 0x20
 	[SerializeField]
 	private ReportPlayerHeaderPanel view; //Field offset: 0x28
-	private int 丗丈丘业丛丌丅丂丘; //Field offset: 0x30
-	private string 丈丗丗丆丘东与丏丆; //Field offset: 0x38
-	private 下丄丁专世丟丂丁丆 丗丁下三丁丕丏丈东; //Field offset: 0x40
-	private 且丗丆丗丝上丞世丞 不丟东一丘不丏丛丑; //Field offset: 0x48
-	private IDisposable 丗三万东不不丕丅丝; //Field offset: 0x50
-	private bool 丌丅上丟丐丘丛丐丆; //Field offset: 0x58
+	private int 丟丈下且丘不万上丆; //Field offset: 0x30
+	private string 丏丛世且丙与丏业丟; //Field offset: 0x38
+	private 丝丝一丄丗丟丐且丝 丐丂丗丐丞丁七丝上; //Field offset: 0x40
+	private 一丞丈丁专丌一与丆 丆且上七不一丈丞丆; //Field offset: 0x48
+	private IDisposable 丘一不丆东与一丌丛; //Field offset: 0x50
+	private bool 丑丆丗丐丄丌丟丄世; //Field offset: 0x58
 
-	public bool 三丁丝丁丈丒丙一丁
+	private 下丆七一丄丒上业与 下丆七一丄丒上业与
 	{
-		 get { } //Length: 44
+		private get { } //Length: 71
 	}
 
-	internal static ReportPlayerController 丑一三丏不丞上丅万
+	internal static ReportPlayerController 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -28,9 +28,9 @@ internal sealed class ReportPlayerController : MonoBehaviour
 		private set { } //Length: 105
 	}
 
-	private 丘万东丘不丅丆丞三 丘万东丘不丅丆丞三
+	public bool 且世丈丌丟丆丄世丞
 	{
-		private get { } //Length: 71
+		 get { } //Length: 44
 	}
 
 	private static ReportPlayerController() { }
@@ -45,28 +45,28 @@ internal sealed class ReportPlayerController : MonoBehaviour
 
 	public bool get_IsOpen() { }
 
-	public void OnReport(List<String> 与丘不七一丟丆丘丑) { }
+	public void OnReport(List<String> 下丌丏丅丙业丛丄丆) { }
 
-	public void Open(string 丘业丘丌业丝丙上丆, string 上丗一丄三一丂三丐, bool 丄丅世专丏专丙丗丆) { }
+	public void Open(string 下下世且七丄一丄且, string 且丕万丗丞丌业与世, bool 丐丛丛丐专下三世丑) { }
 
-	public void SetReportBalance(int 丗丞下丗不不七丌丛) { }
+	public void SetReportBalance(int 丟丟上与丑专丕丘丆) { }
 
-	private 丘万东丘不丅丆丞三 一与七丌丕丄业丕与() { }
+	private void 一一丒且丐丂三丛丙() { }
 
-	private bool 三丆丁丕丙丛丕丛丑(且丗丆丗丝上丞世丞 七丅下丐丆丒丞丛丄) { }
-
-	private 丛丟丑且世丄丌丏业 下丌世下三丏丐丙三(string 丛三丟丝丘丆三丞丝) { }
+	private bool 不丌专七世丕丟一丂(一丞丈丁专丌一与丆 不丁丁丏丑丒丙东丗) { }
 
 	[CompilerGenerated]
-	internal static ReportPlayerController 丌丗丆丌不丑丝世下() { }
+	private static void 丏丂丟丑丈专七丟下(ReportPlayerController 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(ReportPlayerController 丞丟丙丅下万丒丙七) { }
+	internal static ReportPlayerController 专丅丈丅丗七一丕丛() { }
 
-	private IReadOnlyList<丈丄丐业一下丝一且> 丏丗东丈上万丌万丞(IEnumerable<上三丟丕丁与丌丑三> 且丟一世专丒东丐万) { }
+	private IReadOnlyList<丅世丗丈东丌丏丑丛> 且三丈丕丐上丝丌下(IEnumerable<丗专丏丁不丞丛专丏> 专丌世丅丄七下丆丂) { }
 
-	private void 丕丂丝丕丐丘丌丌丝() { }
+	private 下丆七一丄丒上业与 且丝丌业业万下丙三() { }
 
-	private void 丝三丗上丌丆丑丌丒() { }
+	private void 丘丆七丒上东丞丒丒() { }
+
+	private 丁丄丆丛丕丛与与丟 丟且世万业三与丏世(string 上丂丘下专世丟丗丂) { }
 
 }

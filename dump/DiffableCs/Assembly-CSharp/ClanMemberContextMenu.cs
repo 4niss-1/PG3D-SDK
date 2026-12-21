@@ -12,7 +12,7 @@ public class ClanMemberContextMenu : ContextMenuBase
 
 		public <>c() { }
 
-		internal bool 丈一丗丒丛万上丕丆(ContextMenuItemBase x) { }
+		internal bool 丁丒丏丗丐丗世专世(ContextMenuItemBase x) { }
 
 	}
 
@@ -26,8 +26,8 @@ public class ClanMemberContextMenu : ContextMenuBase
 	private UITable _table; //Field offset: 0x48
 	[SerializeField]
 	private UILabel _onlineInfoLabel; //Field offset: 0x50
-	private Transform 且三丐东丝丛丁专丆; //Field offset: 0x58
-	public 东上丁不不丐与万丑 Target; //Field offset: 0x60
+	private Transform 七七专世东七丕三下; //Field offset: 0x58
+	public 万且丆一丆专上且丆 Target; //Field offset: 0x60
 	public ClansLobbyMemberView TargetView; //Field offset: 0x68
 
 	public ClanMemberContextMenu() { }
@@ -36,16 +36,16 @@ public class ClanMemberContextMenu : ContextMenuBase
 
 	public void Refresh() { }
 
-	public virtual void Show(Transform 上世业且丁丝且丆丘, Vector3 丅丞丗丄不丙丞上一) { }
+	public virtual void Show(Transform 丗丛与丝丂丟业上丗, Vector3 一丄丗丕丒丟丐与且) { }
 
 	private void Update() { }
 
 	public void UpdateRoleChangingItems() { }
 
-	private void 丕丁丒丏七丘丄丈丏() { }
+	private void 丁与不一专不丌丞丛(GameObject 丗丛与丝丂丟业上丗) { }
 
-	private void 丛丐上丌丛丐丞上丛() { }
+	private void 三世且丗丗与丅一丑() { }
 
-	private void 东丕且东丐丈七且丂(GameObject 上世业且丁丝且丆丘) { }
+	private void 丟丛世丑丒丂丙丌丛() { }
 
 }

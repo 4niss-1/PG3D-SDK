@@ -30,8 +30,8 @@ internal sealed class <>f__AnonymousType3
 	[DebuggerHidden]
 	public virtual string ToString() { }
 
-	public <ItemID>j__TPar 丄不丕丆丅丆上丐丙() { }
+	public <ItemID>j__TPar 丅下丄丞万丅丝七丌() { }
 
-	public <Discount>j__TPar 丌丗上丂丞丞专丏与() { }
+	public <Discount>j__TPar 三丅丆专上丗专业且() { }
 
 }

@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "field"sv, "IsFromTasks"sv, "internal static bool IsFromTasks; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "field"sv, "_callCallbackAfter"sv, "private float _callCallbackAfter; //Field offset: 0x18"sv, "[SerializeField]"sv, 7, 24},
     {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "GiftAnimationOpenStateBehaviour"sv, "public GiftAnimationOpenStateBehaviour() { }"sv, ""sv, 9, -1},
-    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public virtual void OnStateEnter(Animator 丟一且世丆丕世丟丙, AnimatorStateInfo 丗不丅丑三七丏丅丂, int 丘丁不东丐世世上丁) { }"sv, ""sv, 11, -1},
-    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丟一且世丆丕世丟丙, AnimatorStateInfo 丗不丅丑三七丏丅丂, int 丘丁不东丐世世上丁) { }"sv, ""sv, 13, -1},
-    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "且丂与三七丕丗丟丘"sv, "private void 且丂与三七丕丗丟丘() { }"sv, ""sv, 15, -1},
-    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "丕万丂丟且不丑丆一"sv, "private void 丕万丂丟且不丑丆一() { }"sv, ""sv, 17, -1},
+    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "OnStateEnter"sv, "public virtual void OnStateEnter(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 11, -1},
+    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "OnStateExit"sv, "public virtual void OnStateExit(Animator 丝丒专东丒丟且上丅, AnimatorStateInfo 丄上丅丆一丁一丁丕, int 专与世与丝丈丕丅七) { }"sv, ""sv, 13, -1},
+    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "七丐且上下七丄七且"sv, "private void 七丐且上下七丄七且() { }"sv, ""sv, 15, -1},
+    {"Assets.Scripts.Gift.GiftAnimationOpenStateBehaviour"sv, "method"sv, "专不业丘万万下丅丕"sv, "private void 专不业丘万万下丅丕() { }"sv, ""sv, 17, -1},
 }};
 }

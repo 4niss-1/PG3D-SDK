@@ -3,7 +3,7 @@
 internal sealed class HFMConsole : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘不业世不丈丞丐丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丁丒丂专丐万下丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class HFMConsole : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丘不业世不丈丞丐丆(int <>1__state) { }
+		public 东丁丒丂专丐万下丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class HFMConsole : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丕丟东世丐世专万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞一丑丘业丆不丛丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ internal sealed class HFMConsole : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业丕丟东世丐世专万(int <>1__state) { }
+		public 丞一丑丘业丆不丛丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -84,18 +84,18 @@ internal sealed class HFMConsole : MonoBehaviour
 	private Animation openAnimation; //Field offset: 0x20
 	[SerializeField]
 	private GameObject capsuleSmoke; //Field offset: 0x28
-	private bool 丁丗丂丞万下丛丏丄; //Field offset: 0x30
+	private bool 业丌下丏一专业丝丁; //Field offset: 0x30
 
 	public HFMConsole() { }
 
 	private void Update() { }
 
-	internal void 上丙东丕与丞下丒丏(float 丆丒丂上丌万丟丗丗) { }
+	[IteratorStateMachine(typeof(东丁丒丂专丐万下丞))]
+	private IEnumerator 下丘上丞丏丏东丗丈(float 丄且丙丐上丞丅且丅) { }
 
-	[IteratorStateMachine(typeof(业丕丟东世丐世专万))]
-	private IEnumerator 下且丘丆丕与不丄与(float 丏一丒上丛丝丏三丌) { }
+	internal void 且与丞丒丄东丒丘业(float 上丆丈丗且丝丙丞七) { }
 
-	[IteratorStateMachine(typeof(丘不业世不丈丞丐丆))]
-	private IEnumerator 业丘上一丂七与丂丂(float 丏一丒上丛丝丏三丌) { }
+	[IteratorStateMachine(typeof(丞一丑丘业丆不丛丐))]
+	private IEnumerator 丝丈丗业丆丕丁与丙(float 丄且丙丐上丞丅且丅) { }
 
 }

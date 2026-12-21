@@ -12,51 +12,51 @@ public class ToggleGroupHalper : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 与丐丆丐三东七丁丐(UIToggle t) { }
+		internal bool 上上丛丞丆与七不丑(UIToggle t) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
-	{
-		public string goName; //Field offset: 0x10
-
-		public 丄上世丙一丝丟丗东() { }
-
-		internal bool 丙丙东万丈东丟丐与(UIToggle t) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
-	{
-		public string name; //Field offset: 0x10
-
-		public 丆世丂丒东丙丙上丄() { }
-
-		internal bool 丆丞丄且丕丛丘丗丑(UIToggle t) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丞丟且丑与丂丐丈丅
+	private sealed class 丅丗七丁丏三丂丏丕
 	{
 		public string name; //Field offset: 0x10
 		public ToggleGroupHalper <>4__this; //Field offset: 0x18
 
-		public 丞丟且丑与丂丐丈丅() { }
+		public 丅丗七丁丏三丂丏丕() { }
 
-		internal void 上丗丒丌丟丐丝丁丁() { }
+		internal void 上丆万丕丄不三丕三() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丅丗丙丗专丘三下丕
+	{
+		public string goName; //Field offset: 0x10
+
+		public 丅丗丙丗专丘三下丕() { }
+
+		internal bool 且丙丌丘与丞丐东丟(UIToggle t) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上东下七上丛丏一东
+	{
+		public string name; //Field offset: 0x10
+
+		public 上东下七上丛丏一东() { }
+
+		internal bool 下丁下丏且七丝丟七(UIToggle t) { }
 
 	}
 
 	[SerializeField]
 	private int _toggleGroup; //Field offset: 0x20
-	private Dictionary<UIToggle, EventDelegate> 上丝与一丂专丒丌丌; //Field offset: 0x28
+	private Dictionary<UIToggle, EventDelegate> 世东业三世丝世专丂; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<String, Boolean> 七丙丄下世丘上丕丁; //Field offset: 0x30
+	private Action<String, Boolean> 下专与丗丌丒三丞丙; //Field offset: 0x30
 
-	public event Action<String, Boolean> 七丙丄下世丘上丕丁
+	public event Action<String, Boolean> 下专与丗丌丒三丞丙
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -67,7 +67,7 @@ public class ToggleGroupHalper : MonoBehaviour
 	public ToggleGroupHalper() { }
 
 	[CompilerGenerated]
-	public void add_OnSelectedToggleChanged(Action<String, Boolean> 丞丟丙丅下万丒丙七) { }
+	public void add_OnSelectedToggleChanged(Action<String, Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	public UIToggle GetSelectedToggle() { }
 
@@ -76,13 +76,13 @@ public class ToggleGroupHalper : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnSelectedToggleChanged(Action<String, Boolean> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnSelectedToggleChanged(Action<String, Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	public void SelectToggle(string 业业丝下丄丌丂丆东) { }
+	public void SelectToggle(string 不丑丈下丐丈丈丟丒) { }
 
 	[CompilerGenerated]
-	private bool 丆丒七丗万万三万丙(UIToggle 丝丟丟下七丟三且丞) { }
+	private bool 丙丐丄丏丁七丐七三(UIToggle 东世丂丗丄丏丁不丝) { }
 
-	private void 丞丘世丆万丄三丂丅(string 丞七专万丞丐一三丒) { }
+	private void 东丐且丐丐丘丑下丏(string 丆万丘丑七专丆七且) { }
 
 }

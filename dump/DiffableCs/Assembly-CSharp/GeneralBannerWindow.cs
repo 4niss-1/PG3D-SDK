@@ -3,10 +3,10 @@
 public class GeneralBannerWindow : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action <丄三丙丄丛一丏丆丛>k__BackingField; //Field offset: 0x20
-	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x28
+	private Action <专丘丕且下三且东丑>k__BackingField; //Field offset: 0x20
+	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x28
 
-	public Action 丕世丒三丕东不丂下
+	public Action 业且下东万专丅且下
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -24,19 +24,19 @@ public class GeneralBannerWindow : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void set_OnCloseCustomAction(Action 丞丟丙丅下万丒丙七) { }
+	public void set_OnCloseCustomAction(Action 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
-	protected override void 万丞专上万丝业上业() { }
+	protected override void 丈丘丌丘丑一世丒丗() { }
 
-	private void 丏世丟不丏专丗丟丘() { }
+	protected override void 三上丅丘丄东与丈一() { }
+
+	protected override void 丏丘丈丐与丙丞世丌() { }
+
+	private void 丗丂与上与与丞不与() { }
 
 	[CompilerGenerated]
-	private void 丑丂丑丕丗上丌业丒() { }
-
-	protected override void 丗丄不丏丌丙与丗丆() { }
-
-	protected override void 东东丘万与丝丒丕丝() { }
+	private void 丕丐丛与七丝丘世不() { }
 
 }

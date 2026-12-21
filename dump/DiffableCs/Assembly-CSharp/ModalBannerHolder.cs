@@ -2,8 +2,8 @@
 
 internal sealed class ModalBannerHolder : PGBehaviour
 {
-	private static ModalBannerHolder 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	private static List<丌丞丒丑丞丘下丛丘> 万丌丛与万东专三丁; //Field offset: 0x8
+	private static ModalBannerHolder 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private static List<丂东丏丅丗丈丏一上> 万一丒丛万丆万业丅; //Field offset: 0x8
 	[SerializeField]
 	internal GameObject mainStoreDisablerHolder; //Field offset: 0x50
 	[SerializeField]
@@ -23,7 +23,7 @@ internal sealed class ModalBannerHolder : PGBehaviour
 	[SerializeField]
 	internal BankBannersHolder billingUsupportedTryWebShopHolder; //Field offset: 0x90
 
-	internal static ModalBannerHolder 丑一三丏不丞上丅万
+	internal static ModalBannerHolder 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 781
 	}
@@ -35,12 +35,12 @@ internal sealed class ModalBannerHolder : PGBehaviour
 	[ContextMenu("Show BillingUsupportedTryWebShop")]
 	public void ShowBillingUsupportedTryWebShop() { }
 
-	internal void 七且与丁丘专上丏丏(bool 丞丟丙丅下万丒丙七) { }
+	internal void 不丕丛丙丄丁丁丐七(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal static ModalBannerHolder 丌丗丆丌不丑丝世下() { }
+	internal static ModalBannerHolder 专丅丈丅丗七一丕丛() { }
 
-	internal bool 不万丑丐丁丕丅万且(丌丞丒丑丞丘下丛丘 丞一专与丒丙丘丑丒) { }
+	internal bool 世世丑丁丞七丙丆世(丂东丏丅丗丈丏一上 丈丛丅丛丞世丗专三) { }
 
-	internal 丌丞丒丑丞丘下丛丘 丙且丂丐丛且且世丄(string 丞七专万丞丐一三丒) { }
+	internal 丂东丏丅丗丈丏一上 丝东丑丘三丌与丑丅(string 丆万丘丑七专丆七且) { }
 
 }

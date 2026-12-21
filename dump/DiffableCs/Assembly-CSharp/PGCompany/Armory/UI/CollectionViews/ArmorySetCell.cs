@@ -16,14 +16,14 @@ internal sealed class ArmorySetCell : EndlessScrollCellDynamic
 	private List<GameObject> enableIfSelected; //Field offset: 0x70
 	[SerializeField]
 	private List<GameObject> disableIfSelected; //Field offset: 0x78
-	private 丌丗丝丏上下下与丕 丄丙丕丌一丐东不丁; //Field offset: 0x80
+	private 七丛专丕丙且丌业丂 丐丐丙丛丗丏丛七丐; //Field offset: 0x80
 
 	public ArmorySetCell() { }
 
 	public virtual void OnSelectStateUpdate() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	internal void 丘丅业丅不丑丟丗丟(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
 
 }

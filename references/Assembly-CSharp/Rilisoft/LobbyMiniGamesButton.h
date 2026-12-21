@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LobbyMiniGamesButton.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft"sv, "class"sv, "LobbyMiniGamesButton"sv, "internal class LobbyMiniGamesButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.LobbyMiniGamesButton"sv, "field"sv, "下丁丙丌丛丒万丟一"sv, "private static string 下丁丙丌丛丒万丟一; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Rilisoft.LobbyMiniGamesButton"sv, "field"sv, "丘七七一专东丛专丑"sv, "private static string 丘七七一专东丛专丑; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"Rilisoft.LobbyMiniGamesButton"sv, "field"sv, "button"sv, "private UIButton button; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"Rilisoft.LobbyMiniGamesButton"sv, "field"sv, "lockedState"sv, "private GameObject lockedState; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"Rilisoft.LobbyMiniGamesButton"sv, "field"sv, "UnlockedState"sv, "private GameObject UnlockedState; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"Rilisoft.LobbyMiniGamesButton"sv, "method"sv, "LobbyMiniGamesButton"sv, "public LobbyMiniGamesButton() { }"sv, ""sv, 17, -1},
     {"Rilisoft.LobbyMiniGamesButton"sv, "method"sv, "LateUpdate"sv, "private void LateUpdate() { }"sv, ""sv, 19, -1},
     {"Rilisoft.LobbyMiniGamesButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
-    {"Rilisoft.LobbyMiniGamesButton"sv, "method"sv, "丞丞丄下东上一万不"sv, "internal static void 丞丞丄下东上一万不() { }"sv, ""sv, 23, -1},
+    {"Rilisoft.LobbyMiniGamesButton"sv, "method"sv, "丅下丝下丄下与丄丈"sv, "internal static void 丅下丝下丄下与丄丈() { }"sv, ""sv, 23, -1},
 }};
 }

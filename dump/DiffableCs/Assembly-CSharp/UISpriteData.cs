@@ -32,14 +32,14 @@ public class UISpriteData
 
 	public bool get_hasPadding() { }
 
-	public void 一丗七世丌丕丝丑丄(UISpriteData 丆一下丟丕且丐丘丙) { }
+	public void 下丝丄下丕上一三丁(int 丙丘丄三丙丗丁丟丑, int 下丅三丑丅丙丛与世, int 丒丟丂与下丅丒丅丝, int 丂丗丄丝丆丑万丝丘) { }
 
-	public void 三万下丐丌丅丈丄丘(UISpriteData 丆一下丟丕且丐丘丙) { }
+	public void 丌丝七丒丑丗不丗丆(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅, int 业丙丕丒丈东万丙丘, int 丗丕丒丏业丐三丗丟) { }
 
-	public void 与丝丈不丒丄丁丌丏(int 丅丄丆且丑丕七丂丞, int 丂丒不下丂丞丗丂一, int 七丅与东与丌与丌丒, int 丘丈专东丕世三丛丅) { }
+	public void 且专丗世丁丆丌丌下(int 丙丘丄三丙丗丁丟丑, int 下丅三丑丅丙丛与世, int 丒丟丂与下丅丒丅丝, int 丂丗丄丝丆丑万丝丘) { }
 
-	public void 丕东七丄丏三丘丁丆(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂, int 丗丅不丝万丝丂丁上, int 丟且丗与丙丛七丗万) { }
+	public void 丛一专万专丈丘丞丄(UISpriteData 丑东丙业东业丈丟七) { }
 
-	public void 丙丒一下且丒且丞不(int 丅丄丆且丑丕七丂丞, int 丂丒不下丂丞丗丂一, int 七丅与东与丌与丌丒, int 丘丈专东丕世三丛丅) { }
+	public void 丝丙万万一丆丗丝丁(UISpriteData 丑东丙业东业丈丟七) { }
 
 }

@@ -7,6 +7,6 @@ public class EggsData : ScriptableObject
 
 	public EggsData() { }
 
-	public string 丕丏丄下业专与丂丏() { }
+	public string 丆丝丁丁东与东且丕() { }
 
 }

@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GameEventExtendedEventInfoView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏七七丗一丝丌丏丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丟丏不丛与丒丝丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏七七丗一丝丌丏丝(int <>1__state) { }
+		public 业丟丏不丛与丒丝丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -61,18 +61,18 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	[SerializeField]
 	private LootBoxDropInfoView lootBoxDropInfoView; //Field offset: 0x68
 	[CompilerGenerated]
-	private 七丌与丂丄丕与丝丟 <丗东丞丂丝丙与丑与>k__BackingField; //Field offset: 0x70
-	private 七丌与丂丄丕与丝丟 丁丄下丅丛三丐三丂; //Field offset: 0x78
-	private ArmoryInfoScreenController 丏丄丕丛丙一丐与丕; //Field offset: 0x80
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x88
-	private Vector4 丆丂丆丘丈与丅专且; //Field offset: 0x90
-	private 丙丁丁丗丌丗丁丘丝 世丛上丛丙丝丛上丙; //Field offset: 0xA0
-	private bool 丆业东丘丁下丄丛丏; //Field offset: 0xA8
-	private bool 丙丏一东专丞与上丞; //Field offset: 0xA9
+	private 世丒丐不不业不一专 <丘丄丆东一不丟三不>k__BackingField; //Field offset: 0x70
+	private 世丒丐不不业不一专 丘丁丑丘丌东丙丛丄; //Field offset: 0x78
+	private ArmoryInfoScreenController 丝丁专丞丑丕丕丟丂; //Field offset: 0x80
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x88
+	private Vector4 三丁丛丌东丛且丈丐; //Field offset: 0x90
+	private 丑一丞丏丁万丁一丟 不丒丄上丑丑且丑丏; //Field offset: 0xA0
+	private bool 丈上一丈丁丁丒上丏; //Field offset: 0xA8
+	private bool 业丘丆丁丏不丙不专; //Field offset: 0xA9
 	[CompilerGenerated]
-	private Action 下丟万丄丗丂丐东丙; //Field offset: 0xB0
+	private Action 三下丑下丈东万业丁; //Field offset: 0xB0
 
-	public event Action 下丟万丄丗丂丐东丙
+	public event Action 三下丑下丈东万业丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -80,7 +80,7 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		 remove { } //Length: 162
 	}
 
-	internal 七丌与丂丄丕与丝丟 七丈丞丈丝专丝世丒
+	internal 世丒丐不不业不一专 与业丏丙丛专三万业
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -88,12 +88,12 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public 丝丒七不丟丄丕下丄 不且丑下丛七世丆丛
+	public 业丕丆三丁丏丒且丒 丏丏丞丙丆专丟丂丞
 	{
 		 get { } //Length: 157
 	}
 
-	internal 丙丁丁丗丌丗丁丘丝 丏且丏丟丝丟万一丆
+	internal 丑一丞丏丁万丁一丟 丐专丐丟下丞丈世丘
 	{
 		internal get { } //Length: 8
 	}
@@ -101,9 +101,9 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	public GameEventExtendedEventInfoView() { }
 
 	[CompilerGenerated]
-	public void add_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public 丝丒七不丟丄丕下丄 get_ContextEvent() { }
+	public 业丕丆三丁丏丒且丒 get_ContextEvent() { }
 
 	public void Hide() { }
 
@@ -112,27 +112,27 @@ public class GameEventExtendedEventInfoView : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public void remove_OnCloseRequest(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnCloseRequest(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public void Show(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝, bool 丆丈业丙七丌万丐丆 = false) { }
+	public void Show(丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万, bool 丙上七下丒万与下丝 = false) { }
 
-	[IteratorStateMachine(typeof(丏七七丗一丝丌丏丝))]
-	private IEnumerator 丂丆丙不且丆万丅丌() { }
+	private void 丅上丂专世丏丗东丝(int 与且丄丁下丂丒丕万) { }
 
-	private void 丂东丐丑丘丁与丘丂(GameEventItemGui 丆世丁万丏丅专丕不) { }
-
-	[CompilerGenerated]
-	internal 七丌与丂丄丕与丝丟 三七丑丑业丟七丑万() { }
-
-	internal 丙丁丁丗丌丗丁丘丝 丐业不丙上丒丕丙丕() { }
-
-	private void 丑且丄丂丗丅丐丂与(int 三业专丐丈东丙专三) { }
-
-	private void 丒丁万丄与丕一专丆() { }
+	[IteratorStateMachine(typeof(业丟丏不丛与丒丝丂))]
+	private IEnumerator 万丘七丅丛七丕丝丗() { }
 
 	[CompilerGenerated]
-	private void 业丂上丟丕丒业丞三(七丌与丂丄丕与丝丟 丞丟丙丅下万丒丙七) { }
+	private void 丈丑丑丞专七上一丆(世丒丐不不业不一专 丒丂丐丘丂三丅丐丕) { }
 
-	private void 业下世丆下丌丂丄丑(GameEventItemData 丌丛丈丞丕世丛丌与) { }
+	private void 丏丙万丕东丐业丕丗(GameEventItemData 下丝与不丙丈东丑不) { }
+
+	[CompilerGenerated]
+	internal 世丒丐不不业不一专 丐下丄丕丏丗与丒上() { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
+	internal 丑一丞丏丁万丁一丟 世与丒丐丘丛不东丂() { }
+
+	private void 丛丟不世三业丗丘丛(GameEventItemGui 丕丆丁丑下丁丏丈上) { }
 
 }

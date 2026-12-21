@@ -4,10 +4,10 @@ internal sealed class MiniBannerViewOfferWall : UniversalMiniBannerView
 {
 	[SerializeField]
 	private OfferWallView offerWallView; //Field offset: 0x78
-	private 业丕丁不丗上丒丈丏 丏业丐下丙业丂丈丐; //Field offset: 0x80
+	private 且三丌丅世丈丕丟丗 东业丂一东三丗一丟; //Field offset: 0x80
 
 	public MiniBannerViewOfferWall() { }
 
-	internal void 世丅专与且万丌丗七(UniversalMiniBannerData 丝丗丅业专丆丑专丘, 业丕丁不丗上丒丈丏 专丝丅一丁三丕丘丂) { }
+	internal void 丘丅业丅不丑丟丗丟(UniversalMiniBannerData 丈丌与万丝丕丂丟专, 且三丌丅世丈丕丟丗 丞世与丞丘丒丑下丏) { }
 
 }

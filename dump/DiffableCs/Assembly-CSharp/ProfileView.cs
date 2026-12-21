@@ -3,7 +3,7 @@
 internal sealed class ProfileView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丙下下丁丆丛丑下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丌丐丈丐丕七上七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class ProfileView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丙下下丁丆丛丑下(int <>1__state) { }
+		public 丂丌丐丈丐丕七上七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,50 +40,12 @@ internal sealed class ProfileView : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丐丁上丙丁丒不下丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public ProfileView <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐丁上丙丁丒不下丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal class 业丞丟且三一丐丅丟 : EventArgs
+	internal class 三上丏丙丙丁丘丅丂 : EventArgs
 	{
 		[CompilerGenerated]
-		private string <丈丅丏世万丝丄丟丕>k__BackingField; //Field offset: 0x10
+		private string <丅丐丛丕世丈丅丁丞>k__BackingField; //Field offset: 0x10
 
-		public private string 丙与丁丆业万丛业丗
+		public private string 一丅丞丘世与东丆丒
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -91,19 +53,57 @@ internal sealed class ProfileView : MonoBehaviour
 			private set { } //Length: 13
 		}
 
-		public 业丞丟且三一丐丅丟(string 万丐丑丛丘业不上丑) { }
+		public 三上丏丙丙丁丘丅丂(string 丕丑专丄丑丈不一丗) { }
 
 		[CompilerGenerated]
-		private void 一丌不丙丈丐丈丕东(string 丞丟丙丅下万丒丙七) { }
+		public string 丂专丒丙丕丙万丒丅() { }
 
 		[CompilerGenerated]
-		public string 丂丏丕七丅不与丄万() { }
+		private void 且下丑丆专丏专丒丒(string 丒丂丐丘丂三丅丐丕) { }
 
 	}
 
-	internal static ProfileView 丘下一丐丕丑与东丝; //Field offset: 0x0
 	[CompilerGenerated]
-	private EventHandler<业丞丟且三一丐丅丟> 不丄丑东丝丁世丞丆; //Field offset: 0x20
+	private sealed class 丙世万丂专丕三丕丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ProfileView <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丙世万丂专丕三丕丘(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	internal static ProfileView 业丈丌丄丗丄丆丏专; //Field offset: 0x0
+	[CompilerGenerated]
+	private EventHandler<三上丏丙丙丁丘丅丂> 丅丁丗与丝与丗丛丈; //Field offset: 0x20
 	public GameObject hintNameNotValid; //Field offset: 0x28
 	public UILabel pixelgunFriendsID; //Field offset: 0x30
 	public GameObject interfaceHolder; //Field offset: 0x38
@@ -159,19 +159,19 @@ internal sealed class ProfileView : MonoBehaviour
 	private PrefabHandler _newsPrefab; //Field offset: 0x1A8
 	[SerializeField]
 	private UnreadNewsCounter[] _unreadNewsCounters; //Field offset: 0x1B0
-	private 丙万世丗丁专东东丗<NewsLobbyController> 丄丁世丟下丏丆丆丏; //Field offset: 0x1B8
+	private 丆丐丛专下丂丗且丗<NewsLobbyController> 七上东丑丒丝且丘七; //Field offset: 0x1B8
 	[SerializeField]
 	private GameObject _subwindowsHandler; //Field offset: 0x1C0
 	public GameObject newsIndicator; //Field offset: 0x1C8
 	public AudioClip newsLobbyButtonSound; //Field offset: 0x1D0
 	public bool _isCancellationRequested; //Field offset: 0x1D8
-	private ExpView 丄丈丝丒丑七专七丞; //Field offset: 0x1E0
+	private ExpView 不丆丟丒业丐业丅丕; //Field offset: 0x1E0
 	[SerializeField]
 	private GameObject devChangeServer; //Field offset: 0x1E8
 	[SerializeField]
 	private ClanRankSimpleView clanRank; //Field offset: 0x1F0
 
-	public event EventHandler<业丞丟且三一丐丅丟> 不丄丑东丝丁世丞丆
+	public event EventHandler<三上丏丙丙丁丘丅丂> 丅丁丗与丝与丗丛丈
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -179,202 +179,202 @@ internal sealed class ProfileView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public event EventHandler 丕丞东丅世丆丏上东
+	public event EventHandler 与下一丈专万下丆丆
 	{
 		 add { } //Length: 138
 		 remove { } //Length: 138
 	}
 
-	public string 一专与丅丈丕丏一丏
+	public string 一丁丗丙与世丛丏丕
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丁丒丅万丕下丛三丝
+	public string 一下丏丙丞丐下丝七
 	{
 		 get { } //Length: 124
-		 set { } //Length: 143
+		 set { } //Length: 461
 	}
 
-	private bool 丂丐丁丈丕万丕丐七
+	private bool 丁丄七丗不万东丕丂
 	{
 		private get { } //Length: 28
 	}
 
-	public string 丂丝下丘且丁专丄丛
+	public string 丂上下丌不丛万东且
 	{
-		 get { } //Length: 121
-		 set { } //Length: 140
+		 get { } //Length: 124
+		 set { } //Length: 461
 	}
 
-	public string 丄丐丘且万与上丞丈
+	public string 丂丏丄丟业丞一三丕
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丄丙丟与丝丏丙下丈
-	{
-		 get { } //Length: 121
-		 set { } //Length: 140
-	}
-
-	public string 丅丏三丒且丛丛七丘
+	public string 丂东丙丘丘与不专丄
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丆丂丘专且丗下业丛
+	public string 丅丟丅东丘丏丅专一
+	{
+		 get { } //Length: 121
+		 set { } //Length: 140
+	}
+
+	public string 丆丁丒丌丕丅丏丈丈
+	{
+		 get { } //Length: 124
+		 set { } //Length: 143
+	}
+
+	public string 丆且丄丙丗丁丈丘丐
+	{
+		 get { } //Length: 124
+		 set { } //Length: 461
+	}
+
+	public string 丆丘丙丗丄丁丝上东
 	{
 		 get { } //Length: 124
 		 set { } //Length: 460
 	}
 
-	public string 丆丑三丕不丘七丘丆
+	public string 三丆业丏丙丘丆业上
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 万丘丄丕业丘丁且丄
+	public string 不业丅丒东丁丌丏丐
+	{
+		 get { } //Length: 124
+		 set { } //Length: 460
+	}
+
+	public bool 与三丄丕丟与丙丝丂
+	{
+		 get { } //Length: 79
+	}
+
+	public string 丏丕东且业丝丙丌丗
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 上丆丕且东丏且丌专
+	public string 丐丗丝业丁与丅丘一
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 下上一一丞丒丏丞下
+	public string 丐丙丂丄不三与丆且
 	{
 		 get { } //Length: 171
 		 set { } //Length: 252
 	}
 
-	public string 丌丂丈丐丆丙三与丘
+	public string 丑丑丞丑丞世东丛丄
+	{
+		 get { } //Length: 124
+		 set { } //Length: 143
+	}
+
+	public string 丑丒丂丙丘丟与丙丒
+	{
+		 get { } //Length: 124
+		 set { } //Length: 143
+	}
+
+	public string 丑业一丘丄且一一丅
+	{
+		 get { } //Length: 124
+		 set { } //Length: 143
+	}
+
+	public string 丑丞丙丐万专丐丄丁
+	{
+		 get { } //Length: 124
+		 set { } //Length: 143
+	}
+
+	public string 丗东丝丕下一丅丆三
 	{
 		 get { } //Length: 121
 		 set { } //Length: 140
 	}
 
-	public string 丌丕万业丅丁东丅丏
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
-	}
-
-	public string 不丅丆丐丌专丒上丗
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
-	}
-
-	public string 与丐丘专丘且丛丛一
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
-	}
-
-	public string 与丕上丆不丕丛专丅
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
-	}
-
-	public string 丏丝丅且且且丘丝丄
+	public string 且三丕上下丏且上丄
 	{
 		 get { } //Length: 124
 		 set { } //Length: 461
 	}
 
-	public string 丏丞丗业万丈丞一三
+	public string 且丗不丌与丏世丝三
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丐丌万丛丙丐三丌丞
+	public string 世世三丁丝与丟且丄
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丐专下七丈世丒丏丌
+	public string 世业上丁丆丛专丝上
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丐且丂丙丁下三丌东
+	public string 丘丄且不业丕丁丘丘
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丒万下丁丏业三丁丈
+	public string 丙不丁一丒且丞丈丄
 	{
 		 get { } //Length: 124
 		 set { } //Length: 143
 	}
 
-	public string 丕业与不丙不丙丞一
+	public string 丛丂万丈丈丙丄丅一
 	{
 		 get { } //Length: 124
-		 set { } //Length: 461
+		 set { } //Length: 143
 	}
 
-	public bool 丙且丒丗不丛丞丈丁
+	public string 丟七七丏丙丄丁丕三
 	{
-		 get { } //Length: 79
+		 get { } //Length: 124
+		 set { } //Length: 143
 	}
 
-	public string 东不丂东丆上丁丝业
+	public string 丟丌丟与世丈丈且东
 	{
 		 get { } //Length: 121
 		 set { } //Length: 192
 	}
 
-	public string 丞三丅丂业丕丏丘一
+	public string 丟世下丒上丌丘丞丙
 	{
-		 get { } //Length: 124
-		 set { } //Length: 461
-	}
-
-	public string 丞丐丛丟丝丁一丘业
-	{
-		 get { } //Length: 124
-		 set { } //Length: 460
-	}
-
-	public string 丟丂丙且丛丁丆丕业
-	{
-		 get { } //Length: 124
-		 set { } //Length: 461
-	}
-
-	public string 丟三三丆丏一丐专且
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
-	}
-
-	public string 丟丛业丌下丌丒不丝
-	{
-		 get { } //Length: 124
-		 set { } //Length: 143
+		 get { } //Length: 121
+		 set { } //Length: 140
 	}
 
 	public ProfileView() { }
 
-	public void add_BackButtonPressed(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void add_BackButtonPressed(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void add_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
+	public void add_NicknameInput(EventHandler<三上丏丙丙丁丘丅丂> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Awake() { }
 
@@ -444,7 +444,7 @@ internal sealed class ProfileView : MonoBehaviour
 
 	public string get_WaveCountLabel() { }
 
-	public void HandleNewsButtonClicked(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleNewsButtonClicked(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 	public void HideNotifValidation() { }
 
@@ -454,10 +454,10 @@ internal sealed class ProfileView : MonoBehaviour
 
 	public void OnSubmit() { }
 
-	public void remove_BackButtonPressed(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void remove_BackButtonPressed(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void remove_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
+	public void remove_NicknameInput(EventHandler<三上丏丙丙丁丘丅丂> 丒丂丐丘丂三丅丐丕) { }
 
 	public void RemoveArmor() { }
 
@@ -469,69 +469,69 @@ internal sealed class ProfileView : MonoBehaviour
 
 	public void RemoveMask() { }
 
-	public void set_BattleRoyaleWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_BattleRoyaleWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Box1StarsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_Box1StarsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Box2StarsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_Box2StarsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Box3StarsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_Box3StarsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Box4StarsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_Box4StarsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_CapturePointWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_CapturePointWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_CoopTimeSurvivalPointCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_CoopTimeSurvivalPointCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DeadlyGamesWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_DeadlyGamesWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DeathmatchWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_DeathmatchWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DuelWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_DuelWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DungeonWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_DungeonWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_FlagCaptureWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_FlagCaptureWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_FreePlayWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_FreePlayWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_GameAccuracy(string 丞丟丙丅下万丒丙七) { }
+	public void set_GameAccuracy(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_GameKillrate(string 丞丟丙丅下万丒丙七) { }
+	public void set_GameKillrate(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_GameLikes(string 丞丟丙丅下万丒丙七) { }
+	public void set_GameLikes(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_GameTotalKills(string 丞丟丙丅下万丒丙七) { }
+	public void set_GameTotalKills(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_KilledCountLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_KilledCountLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Nickname(string 丞丟丙丅下万丒丙七) { }
+	public void set_Nickname(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_PixelgunFriendsID(string 丞丟丙丅下万丒丙七) { }
+	public void set_PixelgunFriendsID(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_SecretCoinsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_SecretCoinsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_SecretGemsLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_SecretGemsLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_SurvivalScoreLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_SurvivalScoreLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TeamBattleWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_TeamBattleWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TeamDuelWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_TeamDuelWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TotalLikeCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_TotalLikeCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TotalWeeklyWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_TotalWeeklyWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TotalWinCount(string 丞丟丙丅下万丒丙七) { }
+	public void set_TotalWinCount(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_WaveCountLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_WaveCountLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetClanLogo(string 丕丗七丏世丟丆不丛) { }
+	public void SetClanLogo(string 七丆不丄丗三丐且且) { }
 
-	public void SetUnreadNewsCount(int 丗丟世下不不丂丄丁) { }
+	public void SetUnreadNewsCount(int 世丟下丝万丆丂且与) { }
 
-	public void SetWeaponAndSkin(string 且丌丏丒世丏丞专丝) { }
+	public void SetWeaponAndSkin(string 丘丑丞且丅丈丑丄丄) { }
 
 	private void Start() { }
 
@@ -541,30 +541,30 @@ internal sealed class ProfileView : MonoBehaviour
 
 	private void Update() { }
 
-	public void UpdateArmor(string 丆丛下丈丆丈业一世) { }
+	public void UpdateArmor(string 上世丏一丙上丄丒丅) { }
 
-	public void UpdateBoots(string 东东万丆丂一下一下) { }
+	public void UpdateBoots(string 不丝丄丁丗世下东东) { }
 
-	public void UpdateCape(string 丄丅丄丂丂业专万不) { }
+	public void UpdateCape(string 丑丈东丌与世七丅丞) { }
 
-	public void UpdateHat(string 东丘丗丒丁丂东东且) { }
+	public void UpdateHat(string 且东丗且丏与丈丂丅) { }
 
-	public void UpdateMask(string 丄东丁丌不丝丈丗专) { }
+	public void UpdateMask(string 丗丘丐丆丛丟三丑丟) { }
 
-	private bool 丄丌丁丞且丒一与丒() { }
+	[IteratorStateMachine(typeof(丙世万丂专丕三丕丘))]
+	private IEnumerator 一三丙丆专丞丏丆一() { }
 
-	private static string 丌一丞丌上丐业且业(UILabel 丏丂与下一丏上丑丒) { }
+	[IteratorStateMachine(typeof(丂丌丐丈丐丕七上七))]
+	internal IEnumerator 下丌丆丑东万丂丐丁() { }
 
-	[IteratorStateMachine(typeof(丄丙下下丁丆丛丑下))]
-	private IEnumerator 与丂丟丅上下丆一丈() { }
+	internal void 不丈丄且丂丒东与丅() { }
 
-	private static void 与下上丐丁上七不三(UILabel 丏丂与下一丏上丑丒, string 丞丟丙丅下万丒丙七) { }
+	private static string 专三丅丐丑丁世丌世(UILabel 七万丆东丒丂丐丈丂) { }
 
-	[IteratorStateMachine(typeof(丐丁上丙丁丒不下丕))]
-	internal IEnumerator 专与丒丗世下世丂丑() { }
+	internal void 丕三丛东丂下下丕丗() { }
 
-	internal void 丗丌丛丌丁丈丆丗丌() { }
+	private static void 业业丈一丐丞丁下丒(UILabel 七万丆东丒丂丐丈丂, string 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丕业丁丌三丏丛丘下() { }
+	private bool 东且丑丛七一专丕三() { }
 
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NetworkChunksController.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "NetworkChunksController"sv, "public class NetworkChunksController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"NetworkChunksController"sv, "field"sv, "上业三三专丝世业世"sv, "internal static NetworkChunksController 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"NetworkChunksController"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static NetworkChunksController 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"NetworkChunksController"sv, "field"sv, "chunksWidth"sv, "public int chunksWidth; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"NetworkChunksController"sv, "field"sv, "chunksHeight"sv, "public int chunksHeight; //Field offset: 0x24"sv, ""sv, 7, 36},
     {"NetworkChunksController"sv, "field"sv, "chunkSizeX"sv, "public float chunkSizeX; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"NetworkChunksController"sv, "field"sv, "chunkSizeY"sv, "public float chunkSizeY; //Field offset: 0x2C"sv, ""sv, 9, 44},
-    {"NetworkChunksController"sv, "field"sv, "丐且丄丈丄与一世丆"sv, "private List<Int32> 丐且丄丈丄与一世丆; //Field offset: 0x30"sv, ""sv, 10, 48},
+    {"NetworkChunksController"sv, "field"sv, "万丗丗世丌丑与丗丙"sv, "private List<Int32> 万丗丗世丌丑与丗丙; //Field offset: 0x30"sv, ""sv, 10, 48},
     {"NetworkChunksController"sv, "method"sv, "NetworkChunksController"sv, "public NetworkChunksController() { }"sv, ""sv, 12, -1},
     {"NetworkChunksController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"NetworkChunksController"sv, "method"sv, "CheckChunkVisibility"sv, "public bool CheckChunkVisibility(int 万三下世丗下东丕丕, int 专专丑丟丈东上且且, int 专不丌丛丁且丟丒丛) { }"sv, ""sv, 16, -1},
-    {"NetworkChunksController"sv, "method"sv, "GetChunkByPosition"sv, "public int GetChunkByPosition(Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 18, -1},
-    {"NetworkChunksController"sv, "method"sv, "GetNeighbourChunks"sv, "public List<Int32> GetNeighbourChunks(int 丄东上丄丏东丟下丑, int 专不丌丛丁且丟丒丛) { }"sv, ""sv, 20, -1},
+    {"NetworkChunksController"sv, "method"sv, "CheckChunkVisibility"sv, "public bool CheckChunkVisibility(int 丗丘丕丗丝丅且不丑, int 上丈东一丞丘三一丁, int 丞东世且七万专丆一) { }"sv, ""sv, 16, -1},
+    {"NetworkChunksController"sv, "method"sv, "GetChunkByPosition"sv, "public int GetChunkByPosition(Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 18, -1},
+    {"NetworkChunksController"sv, "method"sv, "GetNeighbourChunks"sv, "public List<Int32> GetNeighbourChunks(int 丒不丐丗丞丕丝丞三, int 丞东世且七万专丆一) { }"sv, ""sv, 20, -1},
 }};
 }

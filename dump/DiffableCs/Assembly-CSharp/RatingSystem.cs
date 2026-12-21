@@ -15,131 +15,123 @@ public sealed class RatingSystem : Singleton<RatingSystem>
 		Pro = 7,
 	}
 
-	public sealed class 丄丈丈丑东丞丂丕丛 : IEqualityComparer<RatingLeague>
+	public struct 丄丙丅业丁东丟丕不
 	{
-		private static readonly 丄丈丈丑东丞丂丕丛 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+		internal RatingLeague 丅专丈下丙万丞丈丐; //Field offset: 0x0
+		internal RatingLeague 下与万丅且丏与一丗; //Field offset: 0x4
+		private int 丒丝丏下且丘东丐丛; //Field offset: 0x8
+		private int 丄丑三下丙上丝丒丑; //Field offset: 0xC
+		internal int 丐东丑丟丗丌上丄丏; //Field offset: 0x10
+		internal int 三业丗丌丆丞丘业与; //Field offset: 0x14
 
-		internal static 丄丈丈丑东丞丂丕丛 丑一三丏不丞上丅万
-		{
-			internal get { } //Length: 78
-		}
-
-		private static 丄丈丈丑东丞丂丕丛() { }
-
-		private 丄丈丈丑东丞丂丕丛() { }
-
-		public override bool Equals(RatingLeague 丛丟丆丅丆丞丟丗丁, RatingLeague 世下业丈东丟万丝丂) { }
-
-		public override int GetHashCode(RatingLeague 丕世上丌丆丌丑丆且) { }
-
-		internal static 丄丈丈丑东丞丂丕丛 丌丗丆丌不丑丝世下() { }
-
-	}
-
-	public struct 上与下丙下丈丝与与
-	{
-		internal int 下丁专七丏东不世世; //Field offset: 0x0
-		internal int 丙丙丘丗丕专下一丑; //Field offset: 0x4
-		internal bool 七丁丕丑东不专丞东; //Field offset: 0x8
-		internal bool 专丌专丗丟丁七丄下; //Field offset: 0x9
-
-		internal static 上与下丙下丈丝与与 丏丁丅丐上丁丏丕专
-		{
-			internal get { } //Length: 18
-		}
-
-		internal 上与下丙下丈丝与与(int 下丁专七丏东不世世, int 丙丙丘丗丕专下一丑, bool 七丁丕丑东不专丞东, bool 专丌专丗丟丁七丄下) { }
-
-		internal static 上与下丙下丈丝与与 世东东上东丅专丞一() { }
-
-	}
-
-	public struct 东丗下丞业下丙丞东
-	{
-		internal int 丗丛丁东丙丛丘丆不; //Field offset: 0x0
-		internal int 丟丄三丙丙七不丄丅; //Field offset: 0x4
-		internal List<Int32> 不丘丟一专丙下丆下; //Field offset: 0x8
-
-	}
-
-	public struct 东丗丟下专丒丝丈丁
-	{
-		internal RatingLeague 丒三东丟丞丒下丄丆; //Field offset: 0x0
-		internal RatingLeague 三丞丘丅丈上上丞丑; //Field offset: 0x4
-		private int 丝丐万世丞且下丏丐; //Field offset: 0x8
-		private int 丙丐丐丌东丛丒万丑; //Field offset: 0xC
-		internal int 丂丗丑丑丆丂丙丒丑; //Field offset: 0x10
-		internal int 不丛丏丕丟东丗丅丞; //Field offset: 0x14
-
-		internal int 丄丝三丑下丗且东且
+		internal int 三业丗丅东丂丏下丑
 		{
 			internal get { } //Length: 7
 		}
 
-		internal bool 丘三上丕专丆丘上丛
+		internal bool 丌丁丅专丁丐丏丒丈
 		{
 			internal get { } //Length: 17
 		}
 
-		internal bool 丘东丌丌丌万丕丗丝
+		internal bool 丛丑丁东丝丂不东丟
 		{
 			internal get { } //Length: 17
 		}
 
-		internal 东丗丟下专丒丝丈丁(RatingLeague 丒上七丘一丝丘丏丞, int 丆且专丗丏万丙丁丗, int 丁东七东七丌丑七七) { }
+		internal 丄丙丅业丁东丟丕不(RatingLeague 万丙业七丕丅丘丝业, int 且业丈丘与丕丑丂丒, int 丘丛丙一三三丂下一) { }
 
-		internal 东丗丟下专丒丝丈丁(RatingLeague 丒三东丟丞丒下丄丆, RatingLeague 三丞丘丅丈上上丞丑, int 丝丐万世丞且下丏丐, int 丙丐丐丌东丛丒万丑, int 丂丗丑丑丆丂丙丒丑, int 不丛丏丕丟东丗丅丞) { }
+		internal 丄丙丅业丁东丟丕不(RatingLeague 丅专丈下丙万丞丈丐, RatingLeague 下与万丅且丏与一丗, int 丒丝丏下且丘东丐丛, int 丄丑三下丙上丝丒丑, int 丐东丑丟丗丌上丄丏, int 三业丗丌丆丞丘业与) { }
 
-		private int 丅东丒丄丌丞丕丏不() { }
+		private int 一丙丒丘七丆专世丆() { }
 
-		internal 东丗丟下专丒丝丈丁 丆丑七七丛专七丁专(RatingLeague 丟丅丄与专上丆丙三, int 丗丏丏丛丈丞东丅万, int 且一丟丌丌上丑丗三) { }
+		internal bool 丏万丐丆七丟丈丘丞() { }
 
-		internal bool 丐世专与丘丂丘且丆() { }
+		internal int 丑丌上丑丑三丗丈七() { }
 
-		private int 丑丁世丕世丘上一丌() { }
+		private int 丑与丙业且丕世丘丑() { }
 
-		internal int 丒业丂且专丟丗丄一() { }
+		internal 丄丙丅业丁东丟丕不 且丒不丁万丏丁丑丆(RatingLeague 业丒上丟丕丄丄一丂, int 世丗丐不业专丘万丒, int 七丘丕丌东丝丛丝万) { }
 
-		internal bool 业丅不下丙丌且且不() { }
+		internal bool 丘上与与丏丅七上丟() { }
 
 	}
 
-	internal static readonly String[] 上丛丛七丙丅丄一一; //Field offset: 0x0
-	internal const string 一丒丑一丁万丝丌丏; //Field offset: 0x0
-	internal const string 丝丈丟丁丕丕丗与丅; //Field offset: 0x0
-	internal const string 丛丙丄且丆丙丐东丒; //Field offset: 0x0
-	internal const string 万与丄万丐丛丝不丝; //Field offset: 0x0
-	internal const string 丁丑丒丆三丛丒上丕; //Field offset: 0x0
-	internal const string 与与丒不丗丏丛三专; //Field offset: 0x0
-	internal const string 上不不丌丏三业丕专; //Field offset: 0x0
-	internal static readonly String[] 丁丝丆丏且丛七世丛; //Field offset: 0x8
-	internal static string 丞丅丘丄丂丝丂万下; //Field offset: 0x10
-	internal static string 专丛下丝丒专丅丝丘; //Field offset: 0x18
-	[CompilerGenerated]
-	private static Action 七下丄丅上丌丂业丛; //Field offset: 0x20
-	[CompilerGenerated]
-	private static Action<Int32> 丟丈一东丕一丆丒专; //Field offset: 0x28
-	internal static bool 丄一世丙丐上丆东一; //Field offset: 0x30
-	internal static bool 丅与七丗丝丗万丘万; //Field offset: 0x31
-	private static List<东丗下丞业下丙丞东> 与丆丒不丈下丄世丕; //Field offset: 0x38
-	internal static List<Int32> 东与丏七下丒三万专; //Field offset: 0x40
-	internal static int 丕丌丟东丛业丟丘丗; //Field offset: 0x48
-	internal 丑丑丗丂丝丗丕三专 三丌丛丛不丏丟丛下; //Field offset: 0x20
-	internal bool 丐丑丙丒丏丒丗东业; //Field offset: 0x28
-	private int 丗丘三与业下丙丅丈; //Field offset: 0x2C
-	private long 丞万丛丕丌七专七丄; //Field offset: 0x30
-	[CompilerGenerated]
-	private 业丒丁不丐上下丟丏 <丄下三丕与丑三丏丁>k__BackingField; //Field offset: 0x38
-
-	internal static event Action 七下丄丅上丌丂业丛
+	public sealed class 丈下丅丄丏丁丗丝且 : IEqualityComparer<RatingLeague>
 	{
-		[CompilerGenerated]
-		internal add { } //Length: 242
-		[CompilerGenerated]
-		internal remove { } //Length: 242
+		private static readonly 丈下丅丄丏丁丗丝且 丞世世丟丐下丛丒丌; //Field offset: 0x0
+
+		internal static 丈下丅丄丏丁丗丝且 下专专丆丞下东丂万
+		{
+			internal get { } //Length: 78
+		}
+
+		private static 丈下丅丄丏丁丗丝且() { }
+
+		private 丈下丅丄丏丁丗丝且() { }
+
+		public override bool Equals(RatingLeague 且三业与丅一丐丒丝, RatingLeague 丞丘丞丒丅三三丞丅) { }
+
+		public override int GetHashCode(RatingLeague 丅丆丏丄七丂丑世七) { }
+
+		internal static 丈下丅丄丏丁丗丝且 专丅丈丅丗七一丕丛() { }
+
 	}
 
-	internal static event Action<Int32> 丟丈一东丕一丆丒专
+	public struct 上丒丑丁东丛与丐三
+	{
+		internal int 三丞丆丘丒丆与世丕; //Field offset: 0x0
+		internal int 丄丝丏丈丛丑丟丟且; //Field offset: 0x4
+		internal List<Int32> 万丟且一丈丐丝不世; //Field offset: 0x8
+
+	}
+
+	public struct 丞三丙与丞且丝专丄
+	{
+		internal int 丅东下七世丛丞万七; //Field offset: 0x0
+		internal int 三业丆且丘丝与业丟; //Field offset: 0x4
+		internal bool 丅丂丏丑专丞与下东; //Field offset: 0x8
+		internal bool 丕七三专丏丛丙东丟; //Field offset: 0x9
+
+		internal static 丞三丙与丞且丝专丄 不与上丏七丙丘业一
+		{
+			internal get { } //Length: 18
+		}
+
+		internal 丞三丙与丞且丝专丄(int 丅东下七世丛丞万七, int 三业丆且丘丝与业丟, bool 丅丂丏丑专丞与下东, bool 丕七三专丏丛丙东丟) { }
+
+		internal static 丞三丙与丞且丝专丄 东专丕丁丝专丝丙丁() { }
+
+	}
+
+	internal static readonly String[] 世丅丕丙丟丁丂丐丏; //Field offset: 0x0
+	internal const string 不业专丈业丈世专丕; //Field offset: 0x0
+	internal const string 七三丌与丕丏丘与丑; //Field offset: 0x0
+	internal const string 且丘丈丙丘丏东三丄; //Field offset: 0x0
+	internal const string 与丑丁业丕丂丄丆世; //Field offset: 0x0
+	internal const string 东丛七东三世丌东丒; //Field offset: 0x0
+	internal const string 万丛一万三丞丆专丘; //Field offset: 0x0
+	internal const string 万丌业丑与丗丙下丟; //Field offset: 0x0
+	internal static readonly String[] 业三丑上与丑专专丁; //Field offset: 0x8
+	internal static string 丄丕专丄业丗不七丌; //Field offset: 0x10
+	internal static string 世丕丈不丛丕丛下丈; //Field offset: 0x18
+	[CompilerGenerated]
+	private static Action 丗丟丑丞丘丒丒丙丂; //Field offset: 0x20
+	[CompilerGenerated]
+	private static Action<Int32> 丐丅一东丂七丒丆万; //Field offset: 0x28
+	internal static bool 丙丅七丅丅下下下丆; //Field offset: 0x30
+	internal static bool 三丛丟丟丑丘万丄丄; //Field offset: 0x31
+	private static List<上丒丑丁东丛与丐三> 丌世丆不丂下专丑丛; //Field offset: 0x38
+	internal static List<Int32> 丗业东丆下丙下丌与; //Field offset: 0x40
+	internal static int 丆三七丁丑丑且丛丈; //Field offset: 0x48
+	internal 丅丂丈丄丆丟专丟万 丒丒丌万与丕与丙丏; //Field offset: 0x20
+	internal bool 东丘丐一世上与业丄; //Field offset: 0x28
+	private int 丂上且丂丒丏丝丈一; //Field offset: 0x2C
+	private long 丟丅丌丞丕丁丛上丏; //Field offset: 0x30
+	[CompilerGenerated]
+	private 丄丈丙上万且丗丌丘 <丆三丄丐丕丄丕丒且>k__BackingField; //Field offset: 0x38
+
+	internal static event Action<Int32> 丐丅一东丂七丒丆万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -147,48 +139,56 @@ public sealed class RatingSystem : Singleton<RatingSystem>
 		internal remove { } //Length: 261
 	}
 
-	internal 东丗丟下专丒丝丈丁 丁丗丗丗丐丈丙专丁
+	internal static event Action 丗丟丑丞丘丒丒丙丂
 	{
-		internal get { } //Length: 178
+		[CompilerGenerated]
+		internal add { } //Length: 242
+		[CompilerGenerated]
+		internal remove { } //Length: 242
 	}
 
-	internal int 丁东七东七丌丑七七
+	internal static RatingLeague 丁丌下三丟丒丂东上
 	{
-		internal get { } //Length: 78
+		internal get { } //Length: 6
 	}
 
-	internal static RatingLeague 七丗丏万七丕且专丆
+	internal static RatingLeague 丆与丛丌丆世丑上丙
 	{
 		internal get { } //Length: 3
 	}
 
-	internal int 丆丗丌上东丂专三丆
-	{
-		internal get { } //Length: 6
-	}
-
-	internal static RatingLeague 丐丆丄七专丏不丟世
-	{
-		internal get { } //Length: 6
-	}
-
-	internal RatingLeague 丒上七丘一丝丘丏丞
+	internal RatingLeague 万丙业七丕丅丘丝业
 	{
 		internal get { } //Length: 78
 	}
 
-	internal int 专丐丄丙丁丐七丞丄
+	internal int 丈丄丌上丆业丘丕丒
 	{
 		internal get { } //Length: 145
 		internal set { } //Length: 104
 	}
 
-	internal 业丒丁不丐上下丟丏 丙东上丆丈丝丕丌万
+	internal 丄丈丙上万且丗丌丘 下与东专丐上丘万丁
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal 丄丙丅业丁东丟丕不 与丅丈世丂丆万东丏
+	{
+		internal get { } //Length: 178
+	}
+
+	internal int 且不且丆丅东丗丘丛
+	{
+		internal get { } //Length: 6
+	}
+
+	internal int 丘丛丙一三三丂下一
+	{
+		internal get { } //Length: 78
 	}
 
 	private static RatingSystem() { }
@@ -197,74 +197,74 @@ public sealed class RatingSystem : Singleton<RatingSystem>
 
 	private void Awake() { }
 
-	[CompilerGenerated]
-	internal static void 一一万丅上丁上与七(Action 丞丟丙丅下万丒丙七) { }
+	internal int 一下东丙丞丁丑不上() { }
 
-	internal void 丁世丁丒且丟丑一丟() { }
+	internal RatingLeague 丁丈丟一丝丆不丗丆() { }
 
-	internal RatingLeague 丂丌丗与丗七三东丗() { }
+	internal int 丂丞下丌丗丘丈丘丘(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, RatingLeague 业丒上丟丕丄丄一丂, int 丅东下七世丛丞万七) { }
 
-	internal void 丂业丑丈上七不丌一(int 丞丟丙丅下万丒丙七) { }
+	private void 七丈下丂丝与上七丌(int 七丘丕丌东丝丛丝万, bool 丌丄业丒丏下丄丛丝, bool 丁丙与不丄丝下丒一) { }
 
-	internal int 七东丛万丑与丑三且() { }
+	internal 丄丙丅业丁东丟丕不 丄丒七丟上丄与世丏(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, int 丅东下七世丛丞万七, bool 丟东丌丄一丕丂三丂, bool 丌丄业丒丏下丄丛丝 = false, bool 丅丂丏丑专丞与下东 = false, bool 丁丙与不丄丝下丒一 = false) { }
 
-	internal static void 丄丝丞丞丛丈上丗丑(int 与丝七丈七业丒一丞) { }
-
-	internal static bool 丅丏丐丒一下丑丟一() { }
-
-	internal 东丗丟下专丒丝丈丁 丅丝万丕专丄丈下丑(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, int 下丁专七丏东不世世, bool 下七三七与七业丕丘, bool 丕与丛丞一与万丞下 = false, bool 七丁丕丑东不专丞东 = false, bool 丘一一世下丆三丄丛 = false) { }
-
-	internal static RatingLeague 丆丅不丝丕专丁万丆() { }
-
-	internal int 丈与业下业丞下一不() { }
-
-	internal int 上一七丕丈丞丙上东() { }
+	internal void 丄丝丁丒万丐丞且丑() { }
 
 	[CompilerGenerated]
-	internal static void 丌世丈万一世丏丁丒(Action<Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 丅丈丒丕丛丄专万丑(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 不丈丕丅三丞丆丝丞(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	internal void 丅专世丙丙丏不丈七() { }
 
-	internal int 与专一丅丈丕上不丅(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, RatingLeague 丟丅丄与专上丆丙三) { }
+	internal static RatingLeague 万丟一丘上丑且丅七() { }
 
-	[CompilerGenerated]
-	internal static void 丏丁七丗丗专丗专世(Action<Int32> 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal static void 丐丅丛丙与丅上丟七(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 丐上与丆丘丆丆丑不() { }
-
-	internal void 丐丏丐丑丛丂丑丄丑() { }
-
-	internal void 丐丝丑丘丗丕丘万三() { }
-
-	internal 东丗丟下专丒丝丈丁 丑不丙丝丁世东丟丑() { }
-
-	internal int 丑世丐一丄丛丐不丟() { }
+	internal static int 丈丈万丗不丑丙丏丞(RatingLeague 业丒上丟丕丄丄一丂) { }
 
 	[CompilerGenerated]
-	private void 专丅丁丗丝丘万专丑(业丒丁不丐上下丟丏 丞丟丙丅下万丒丙七) { }
+	internal 丄丈丙上万且丗丌丘 上七上三世丗丕不不() { }
 
-	internal bool 专丏丂万东三专上丟() { }
+	internal int 不丟丗丘七三东丒业() { }
 
-	internal int 丗万业下丙与丄丐丝() { }
+	internal 丄丙丅业丁东丟丕不 丏上万丁与三七丝丕() { }
 
-	internal static int 且丘丆丟专丝业丛丕(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	internal static RatingLeague 丕丕与丕丈丑丂下丄() { }
+	internal int 丑东丑丛上丗万丙丐() { }
 
-	private void 世下丝万且万丕丒丕(int 且一丟丌丌上丑丗三, bool 丕与丛丞一与万丞下, bool 丘一一世下丆三丄丛) { }
+	internal void 丑东丞丙丞且与丏丞() { }
+
+	internal int 丑丟专丈丕专丛东一(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, RatingLeague 业丒上丟丕丄丄一丂) { }
 
 	[CompilerGenerated]
-	internal 业丒丁不丐上下丟丏 世专上丛丌丄丞且丅() { }
+	internal static void 专万丐丘丕丝丈下世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丘丘丈且世丙业丛与() { }
+	internal void 专与丅与丑且丛业业() { }
 
-	internal int 丝七丈丄丂上三丕丟(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, RatingLeague 丟丅丄与专上丆丙三, int 下丁专七丏东不世世) { }
+	internal static bool 且七丂丛且与丑业东() { }
 
-	internal void 丞一丏上丏丗丆丗不() { }
+	[CompilerGenerated]
+	internal static void 且不一丅七三专丕万(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丞下丛不丙下下业业(int 七丅丐且丅丑丑丘丑) { }
+	[CompilerGenerated]
+	private void 丕丐丂丗丈丝丘七三(丄丈丙上万且丗丌丘 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal static void 世丏丒不丄丐专万专(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static void 丘一不不丛丑丁丂丈(int 且业且丌丐丄与不丞) { }
+
+	internal static int 丘丗丞丑丛专丑丑丁(int 不一丁丘丁丆七丞丛) { }
+
+	internal int 丘丘与丟专丕专一东() { }
+
+	internal void 丙丕丂丟东三丌丑丌(int 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 业一丝丙丝上丑七丘() { }
+
+	internal static RatingLeague 业下丛丑丆丂丅丐东() { }
+
+	internal void 丛上丆丅丌不且丕业() { }
+
+	internal int 丝丞丈丏丌万丐万丙() { }
+
+	internal bool 丟丛东丛丘丏万一一() { }
 
 }

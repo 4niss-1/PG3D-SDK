@@ -12,11 +12,11 @@ public class ClanFortnessItemMaterialsSetter : MonoBehaviour
 
 		public <>c() { }
 
-		internal Material 丞丕上丅不丕且丈丗(string m) { }
+		internal Material 七三与丐世丐丝七丗(string m) { }
 
 	}
 
-	private Material[] 不与丝与且下丝丄丕; //Field offset: 0x20
+	private Material[] 丁三丁丗七丁下丏丈; //Field offset: 0x20
 
 	public ClanFortnessItemMaterialsSetter() { }
 

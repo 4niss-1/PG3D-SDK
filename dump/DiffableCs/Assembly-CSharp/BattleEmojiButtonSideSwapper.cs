@@ -2,8 +2,8 @@
 
 internal class BattleEmojiButtonSideSwapper : MonoBehaviour
 {
-	private Transform 丐世上丕万丝上丐世; //Field offset: 0x20
-	private Vector3 丑一丏丗丝下下万丅; //Field offset: 0x28
+	private Transform 不丘丘丏东丂东丅世; //Field offset: 0x20
+	private Vector3 三丑丈丞业业丝丘丐; //Field offset: 0x28
 
 	public BattleEmojiButtonSideSwapper() { }
 
@@ -13,8 +13,8 @@ internal class BattleEmojiButtonSideSwapper : MonoBehaviour
 
 	private void Start() { }
 
-	private void 万与丏专上且丐丗丁() { }
+	private void 一丑丄世丆下七丞业() { }
 
-	private void 下丌丞丙上丅丐丒与() { }
+	private void 丆丐丒丙丌不丅丄不() { }
 
 }

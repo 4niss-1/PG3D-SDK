@@ -4,11 +4,11 @@ public class RoyaleAvatar : MonoBehaviour
 {
 	public static readonly string ARM_LEFT_BONE_NAME; //Field offset: 0x0
 	public static readonly string ARM_RIGHT_BONE_NAME; //Field offset: 0x8
-	private static readonly string 丙丌丁丏世丑东上且; //Field offset: 0x10
-	private static readonly string 上一丈七丆一丌三业; //Field offset: 0x18
-	private static readonly string 丕且且丈一丙不上丅; //Field offset: 0x20
-	private static readonly string 丅下上丝七三丁一丆; //Field offset: 0x28
-	private static Dictionary<String, Transform> 下丆丒丞世与丗且万; //Field offset: 0x30
+	private static readonly string 万丏不东万丗且专丒; //Field offset: 0x10
+	private static readonly string 丐丅丙世上世且万丂; //Field offset: 0x18
+	private static readonly string 丄丟且丆丆丑万丛丝; //Field offset: 0x20
+	private static readonly string 一业丞下丙下世业丘; //Field offset: 0x28
+	private static Dictionary<String, Transform> 丛丁专东丘万万且丗; //Field offset: 0x30
 	public SkinnedMeshRenderer armsMeshRenderer; //Field offset: 0x20
 	public SkinnedMeshRenderer bodyMeshRenderer; //Field offset: 0x28
 	public SkinnedMeshRenderer headMeshRenderer; //Field offset: 0x30
@@ -32,14 +32,14 @@ public class RoyaleAvatar : MonoBehaviour
 
 	public RoyaleAvatar() { }
 
-	internal static void 丂业万丄丄丆三专万(GameObject 上下丕三丁丒丗丛丑, SkinnedMeshRenderer 七丆丌丞万丙丅万丏) { }
+	internal static bool 三上丄丈丆东东丗丒(string 专东丒一七下万一且, bool 东下丘三七丝丘丛业) { }
 
-	internal static void 丆丙丐上丏七且丛丘(SkinnedMeshRenderer 丈下上与三丕下世下, SkinnedMeshRenderer 上丈丅一丘丙且与丙, Transform[] 万丘世丌丒万世下与 = null) { }
+	internal static string 上三丟丂丅丑丈下丆(string 丒丘丈丙丅三不丒丟, bool 东下丘三七丝丘丛业 = false) { }
 
-	internal static bool 三丟丘丛丌七三三三(string 丐丆丏丏丐东万丂丐, bool 专丆丘且万丕七三丁) { }
+	internal static void 专不与丁丂丈世七丂(GameObject 丞丕世万下且丌丘丙, SkinnedMeshRenderer 不丅上万下上丕丆七) { }
 
-	internal static string 下世丁丄丐七且不丟(string 丌丞下丐一丂不世丗, bool 专丆丘且万丕七三丁 = false) { }
+	internal static void 丗上世丝丐丐上专丂(SkinnedMeshRenderer 丘丘丝丏上东丛丕一, SkinnedMeshRenderer 七上业丙且丌丛丝业, Transform[] 丏业下上丗丌丐丗三 = null) { }
 
-	internal static bool 东丁丏丅丘世丕世万(string 丐丆丏丏丐东万丂丐, bool 专丆丘且万丕七三丁) { }
+	internal static bool 丝与业世七万丏丄丙(string 专东丒一七下万一且, bool 东下丘三七丝丘丛业) { }
 
 }

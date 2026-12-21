@@ -1,90 +1,90 @@
 namespace PGCompany;
 
-internal sealed class RunEventResultsWindow : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class RunEventResultsWindow : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<七与专且一丄三丘丄> <>9__55_0; //Field offset: 0x8
+		public static Predicate<丕丆上专业丑丄丑下> <>9__55_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丟丆一丑丄且丂丈三(七与专且一丄三丘丄 progress) { }
+		internal bool 丆三丐丗上专三下丄(丕丆上专业丑丄丑下 progress) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万一专丆且丘不万丒
-	{
-		public int eventId; //Field offset: 0x10
-
-		public 万一专丆且丘不万丒() { }
-
-		internal bool 世丛丐与丑三丟东丞(三下丒丞丗丛丒下丘 templateEvent) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万丏与丑下东丑丁丈
+	private sealed class 丗不业万丏专三丟丞
 	{
 		public int eventId; //Field offset: 0x10
 		public Action onFinished; //Field offset: 0x18
-		public List<上丕丂业丈丐七丆上> rewards; //Field offset: 0x20
+		public List<七丗丛丁丗与三不万> rewards; //Field offset: 0x20
 		public Action<String> onRefused; //Field offset: 0x28
 
-		public 万丏与丑下东丑丁丈() { }
+		public 丗不业万丏专三丟丞() { }
 
-		internal void 丘东东丂世东业丄不(string refuseReason) { }
+		internal void 丆丆丂丘丌丐丌丕丘() { }
 
-		internal void 丟丅丗丟且丄七丏下() { }
+		internal void 下丑丑且丈丐丝丐专(string refuseReason) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丐丟上东丈东且丒
+	private sealed class 且专丏世丁万丂丝丏
 	{
 		public int eventId; //Field offset: 0x10
-		public List<上丕丂业丈丐七丆上> rewards; //Field offset: 0x18
 
-		public 丌丐丟上东丈东且丒() { }
+		public 且专丏世丁万丂丝丏() { }
 
-		internal void 丄丐与一丘下下丝丅(string refuseReason) { }
-
-		internal void 丘丙丛世丈丅东世万() { }
+		internal bool 丗丒丟万不三丒丈丗(一丄与丒丐丌丆万丅 templateEvent) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 与东丆丙一丒丝与丟
+	private sealed class 丘不丘丙丕东丑且东
 	{
-		public 上丕丂业丈丐七丆上 reward; //Field offset: 0x10
+		public 七丗丛丁丗与三不万 reward; //Field offset: 0x10
 
-		public 与东丆丙一丒丝与丟() { }
+		public 丘不丘丙丕东丑且东() { }
 
-		internal bool 丕且丒丄丄丗丈丌丑(上丕丂业丈丐七丆上 item) { }
+		internal bool 万丗丛丈丟丘且专丌(七丗丛丁丗与三不万 item) { }
 
 	}
 
-	private const string 一丙不三丕丘丞丌三; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32> 丝世丑丝不丝且一丏; //Field offset: 0x0
-	private const float 丙丑丁丑专丅丝上不; //Field offset: 0x0
-	private const string 专一一三三丝世丌丌; //Field offset: 0x0
-	private const string 丕万万下丅不三丏丟; //Field offset: 0x0
-	private const string 万丄丙且丕丂丑与丅; //Field offset: 0x0
-	private const string 丐丄丄丅丟一丐且专; //Field offset: 0x0
-	private const string 万不业丄丛丅丞丆丁; //Field offset: 0x0
-	private const string 业丂丘丘丁丞与一丒; //Field offset: 0x0
-	private const string 且三丝丘三丛丐东丄; //Field offset: 0x0
-	private const string 专丄下丈万万且丒丈; //Field offset: 0x0
-	private const string 丒不丐七丑专丝丑世; //Field offset: 0x0
-	private const float 丏专丈丁且不丐丆东; //Field offset: 0x0
+	private sealed class 丘东上丄丘丄丆丞丐
+	{
+		public int eventId; //Field offset: 0x10
+		public List<七丗丛丁丗与三不万> rewards; //Field offset: 0x18
+
+		public 丘东上丄丘丄丆丞丐() { }
+
+		internal void 丑世丁丕丆丝丐丌丟() { }
+
+		internal void 丙东丌丁丁丈丁丏丟(string refuseReason) { }
+
+	}
+
+	private const string 七丘丂业丑丆丘丏世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32, Int32> 丝与丈丞丏下丑丘七; //Field offset: 0x8
-	private static readonly Dictionary<Int32, Single> 万丂东不业丅与世丝; //Field offset: 0x10
+	private static Action<Int32> 东下七丑不一七一丞; //Field offset: 0x0
+	private const float 一丑丈一丗一丗丐丞; //Field offset: 0x0
+	private const string 丗丒世丛丟丗丞丐业; //Field offset: 0x0
+	private const string 丄七三丛丌丌丞一丑; //Field offset: 0x0
+	private const string 专丒丈丝东专丐丄丅; //Field offset: 0x0
+	private const string 丄东丑丗丈万世丅丟; //Field offset: 0x0
+	private const string 丛丘丟万丛专丐丏丒; //Field offset: 0x0
+	private const string 专丞下丈万丞且丟丞; //Field offset: 0x0
+	private const string 一丁专七世丆丁丒万; //Field offset: 0x0
+	private const string 丈丆专三丅七丅丁丘; //Field offset: 0x0
+	private const string 丒丌丒丙丂丄三不一; //Field offset: 0x0
+	private const float 丛业丈丛业万三丒世; //Field offset: 0x0
+	[CompilerGenerated]
+	private static Action<Int32, Int32> 东不丟丆丒丁丑丒丈; //Field offset: 0x8
+	private static readonly Dictionary<Int32, Single> 丝三专一与丙丌上丟; //Field offset: 0x10
 	[SerializeField]
 	private UILabel titleLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -111,27 +111,27 @@ internal sealed class RunEventResultsWindow : BannerWindowWithBack, 丞且世东
 	private UILabel bestWeaponKillsLabel; //Field offset: 0x200
 	[SerializeField]
 	private UITexture bestWeaponTexture; //Field offset: 0x208
-	private readonly List<GameObject> 丄东丙丁丄丒丞丂丑; //Field offset: 0x210
-	private List<上丕丂业丈丐七丆上> 上丝丙且七丙丘丅丑; //Field offset: 0x218
-	private int 丝丂万丏丛业丛与丙; //Field offset: 0x220
-	private Vector3 丒丘丑丑丏与世七三; //Field offset: 0x224
-	private bool 且业丄一七丝三丗丑; //Field offset: 0x230
-	private bool 丈丈世业丅不丕丕丐; //Field offset: 0x231
+	private readonly List<GameObject> 丛丌世丞丐下世丞丗; //Field offset: 0x210
+	private List<七丗丛丁丗与三不万> 丌与上东东丒丂世丁; //Field offset: 0x218
+	private int 与下丘丑丘一一丐丑; //Field offset: 0x220
+	private Vector3 丒东七世丑且丙丐三; //Field offset: 0x224
+	private bool 丁丒丅丂且万丄丁丈; //Field offset: 0x230
+	private bool 丐丁丞丑丘三丙丏丕; //Field offset: 0x231
 
-	internal static event Action<Int32, Int32> 丝与丈丞丏下丑丘七
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 261
-		[CompilerGenerated]
-		internal remove { } //Length: 261
-	}
-
-	internal static event Action<Int32> 丝世丑丝不丝且一丏
+	internal static event Action<Int32> 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 257
 		[CompilerGenerated]
 		internal remove { } //Length: 257
+	}
+
+	internal static event Action<Int32, Int32> 东不丟丆丒丁丑丒丈
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 261
+		[CompilerGenerated]
+		internal remove { } //Length: 261
 	}
 
 	private static RunEventResultsWindow() { }
@@ -154,54 +154,54 @@ internal sealed class RunEventResultsWindow : BannerWindowWithBack, 丞且世东
 
 	public void U_Continue() { }
 
-	internal static List<上丕丂业丈丐七丆上> 一丄丆万万万丄三丑(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
-
-	private void 丁丈且三东丑丟不丟(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 七丒丒不与不丄丐丘 丗丟丗下丛下专丈丐) { }
-
-	internal static void 丂三丁丗丘丛与下丁(int 丙丝不一且一七下丈, List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅 = null) { }
-
-	internal static void 丄丌丙丝丈不丛丌上(int 丙丝不一且一七下丈) { }
-
-	private void 丅丏专东东丅丙东丑() { }
-
-	internal static void 丆丅下丑丝丕丟丗丕(int 丙丝不一且一七下丈, 丙业一丏丏丞丆万业 丁丗丄丂一丗万三一, 上上不上不丈不丒一 丟一且丗丂丙丝东丂 = 616, Action 上丕丞与且东丘丂专 = null, Action<String> 丞上丐不东丂丑不丐 = null) { }
+	internal static void 丁丏丛丏上丛丒丗丅(int 丑上丝丗丘业丂丐丞) { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action<Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 丂三一与不丟丙世丆(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 三丐丗丘东一丕丝且(int 丙丝不一且一七下丈) { }
-
-	private static bool 上七丞七且丄丌且丈(int 丙丝不一且一七下丈) { }
-
-	private void 丏丛与丑丟丛七三丆() { }
-
-	private void 丐丂业丄丌丘丒东丌() { }
-
-	private static 三下丒丞丗丛丒下丘 专一七丈丛上世丗世(int 丙丝不一且一七下丈) { }
-
-	internal static List<上丕丂业丈丐七丆上> 丗丝丏与丂丂丐丂丂(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, int 且丕不丂上世下不万) { }
-
-	private static bool 且丕丈丝丛三专丄丈(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, int 不丈且丟丐万丆丒丁) { }
-
-	private static List<上丕丂业丈丐七丆上> 丕丈丅丅不丟丟上丄(int 丙丝不一且一七下丈) { }
-
-	internal static List<上丕丂业丈丐七丆上> 丕丈丅丅不丟丟上丄(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, int 不丈且丟丐万丆丒丁) { }
-
-	private void 丘七专丙不丕且上丁() { }
+	private void 丂不上丕东三专丅东() { }
 
 	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action<Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 七丕下丂世丈专世丛(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 丙丑丛世丝不丟一上(int 丙丝不一且一七下丈) { }
-
-	[CompilerGenerated]
-	internal static void 业业上丑丟东丕丄丆(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	private void 丄一不丑丝东一丟业() { }
 
 	[CompilerGenerated]
-	internal static void 东业丒丈丏下且丕丂(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action<Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static void 丝且丄丆且丕上与丞(int 丙丝不一且一七下丈) { }
+	internal static void 万且丞丂万丁不下丈(int 丑上丝丗丘业丂丐丞, 丛丌下上丘丗丛丘丟 丅丞下下下专下丏丕, 丏丁丗丕七丟专丌丛 世三专丘万下丕丝世 = 616, Action 丞丂不丗丛下丅万丐 = null, Action<String> 与三丝丝丘丕丏一丐 = null) { }
 
-	private static 上丕丂业丈丐七丆上 丟丝业丆下丅下丛丄(丑丌万丗丘专丌丄丒 丗丞丏与万业丘专业) { }
+	internal static void 下丘丕万丕丒丁丏三(int 丑上丝丗丘业丂丐丞, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七 = null) { }
+
+	private void 不下丕丏七丆丘丏下(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丝丈丈丞丏丛丂专丌 业丑丂万丗不不下丑) { }
+
+	private static bool 不丛丟丆丆且丌东丑(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, int 丞不下丅丆七不丂丂) { }
+
+	internal static List<七丗丛丁丗与三不万> 与三丗与丁万丞上上(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, int 不丗丕丌不丟专丕丞) { }
+
+	private void 丏丘且丈丄上且丑丄() { }
+
+	[CompilerGenerated]
+	internal static void 丐业万丂七一专丑丏(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+
+	internal static List<七丗丛丁丗与三不万> 专丌丈东世三丞业业(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
+
+	internal static void 专丑业丐业丐丑丐丌(int 丑上丝丗丘业丂丐丞) { }
+
+	private static void 且三丗丘丂世丒丁丆(int 丑上丝丗丘业丂丐丞) { }
+
+	private static bool 且下万与丒东上丏丑(int 丑上丝丗丘业丂丐丞) { }
+
+	internal static bool 且下世丘世丑丙丏丈(int 丑上丝丗丘业丂丐丞) { }
+
+	private static 一丄与丒丐丌丆万丅 丕丂不丘专专丛下七(int 丑上丝丗丘业丂丐丞) { }
+
+	private static List<七丗丛丁丗与三不万> 丘丄丐丝东丈丈丂上(int 丑上丝丗丘业丂丐丞) { }
+
+	internal static List<七丗丛丁丗与三不万> 丘丄丐丝东丈丈丂上(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, int 丞不下丅丆七不丂丂) { }
+
+	private void 丘丕丆丙三丁丈丑上() { }
+
+	private static 七丗丛丁丗与三不万 业丛下丛丝上上东丟(丂七丁丝丞丁下专丙 世上丑丅丛七丏七丂) { }
 
 }

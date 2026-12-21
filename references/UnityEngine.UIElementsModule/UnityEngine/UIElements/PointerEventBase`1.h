@@ -120,7 +120,7 @@ inline constexpr std::array<Declaration, 195> declarations{{
     {"UnityEngine.UIElements.PointerEventBase.tilt"sv, "accessor"sv, "set"sv, "set { } //Length: 9"sv, ""sv, 281, -1},
     {"UnityEngine.UIElements.PointerEventBase"sv, "property"sv, "twist"sv, "public override float twist"sv, ""sv, 284, -1},
     {"UnityEngine.UIElements.PointerEventBase.twist"sv, "accessor"sv, "get"sv, "get { } //Length: 9"sv, "[CompilerGenerated]"sv, 287, -1},
-    {"UnityEngine.UIElements.PointerEventBase.twist"sv, "accessor"sv, "set"sv, "set { } //Length: 9"sv, "[CompilerGenerated]"sv, 289, -1},
+    {"UnityEngine.UIElements.PointerEventBase.twist"sv, "accessor"sv, "set"sv, "set { } //Length: 155"sv, "[CompilerGenerated]"sv, 289, -1},
     {"UnityEngine.UIElements.PointerEventBase"sv, "property"sv, "UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent"sv, "private override IMouseEvent UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent"sv, ""sv, 292, -1},
     {"UnityEngine.UIElements.PointerEventBase.UnityEngine.UIElements.IPointerEventInternal.compatibilityMouseEvent"sv, "accessor"sv, "get"sv, "private get { } //Length: 8"sv, ""sv, 294, -1},
     {"UnityEngine.UIElements.PointerEventBase"sv, "property"sv, "UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition"sv, "private override Vector3 UnityEngine.UIElements.IPointerOrMouseEvent.deltaPosition"sv, ""sv, 297, -1},

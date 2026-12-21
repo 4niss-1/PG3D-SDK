@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"Progress.LobbyProgress"sv, "field"sv, "SeasonId"sv, "internal int SeasonId; //Field offset: 0x10"sv, "[JsonProperty(\"s\")]"sv, 6, 16},
     {"Progress.LobbyProgress"sv, "method"sv, "LobbyProgress"sv, "public LobbyProgress() { }"sv, ""sv, 8, -1},
     {"Progress.LobbyProgress"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 10, -1},
-    {"Progress.LobbyProgress"sv, "method"sv, "丕丕下丛万丏丛丆丕"sv, "internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(LobbyProgress 且上丈不丕丁丟丗一, LobbyProgress 丕下丅丞业丝丐七丁) { }"sv, ""sv, 12, -1},
-    {"Progress.LobbyProgress"sv, "method"sv, "丘丆丙丐丈七业不丏"sv, "internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(LobbyProgress 丘一丅丑丏丗丐万丞) { }"sv, ""sv, 14, -1},
+    {"Progress.LobbyProgress"sv, "method"sv, "丁丞一丒业三东丅丕"sv, "internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(LobbyProgress 丅丒丁且三丑丂东丈, LobbyProgress 丐且丏丟三丕丛东丐) { }"sv, ""sv, 12, -1},
+    {"Progress.LobbyProgress"sv, "method"sv, "三丆丅丘丒丝丗丗丘"sv, "internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(LobbyProgress 丝丐丛东丌丈业丂与) { }"sv, ""sv, 14, -1},
 }};
 }

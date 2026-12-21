@@ -10,6 +10,6 @@ public class RadioToggle : RadioButton
 
 	public RadioToggle() { }
 
-	protected virtual void 丝万三丕一丛丌丒丂() { }
+	protected virtual void 下丝丈丒业丁丐丗丄() { }
 
 }

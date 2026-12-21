@@ -15,10 +15,10 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"WeaponTargetDetectorCompass"sv, "field"sv, "compassNeedle"sv, "public Transform compassNeedle; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"WeaponTargetDetectorCompass"sv, "field"sv, "compassNeedles"sv, "public Transform[] compassNeedles; //Field offset: 0x48"sv, ""sv, 9, 72},
     {"WeaponTargetDetectorCompass"sv, "field"sv, "rotationSpeed"sv, "public float rotationSpeed; //Field offset: 0x50"sv, ""sv, 10, 80},
-    {"WeaponTargetDetectorCompass"sv, "field"sv, "丏东丞丗丈七丁丐万"sv, "private float 丏东丞丗丈七丁丐万; //Field offset: 0x54"sv, ""sv, 11, 84},
-    {"WeaponTargetDetectorCompass"sv, "field"sv, "丕丅东丗万专丆丌且"sv, "private bool 丕丅东丗万专丆丌且; //Field offset: 0x58"sv, ""sv, 12, 88},
+    {"WeaponTargetDetectorCompass"sv, "field"sv, "七丁七丆一丗丛丅丛"sv, "private float 七丁七丆一丗丛丅丛; //Field offset: 0x54"sv, ""sv, 11, 84},
+    {"WeaponTargetDetectorCompass"sv, "field"sv, "丂下丘一下丗丁丅丞"sv, "private bool 丂下丘一下丗丁丅丞; //Field offset: 0x58"sv, ""sv, 12, 88},
     {"WeaponTargetDetectorCompass"sv, "method"sv, "WeaponTargetDetectorCompass"sv, "public WeaponTargetDetectorCompass() { }"sv, ""sv, 14, -1},
-    {"WeaponTargetDetectorCompass"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(List<Transform> 七丙专上丈与丟万丝) { }"sv, ""sv, 16, -1},
-    {"WeaponTargetDetectorCompass"sv, "method"sv, "丏丙万丈万丈上下丗"sv, "internal virtual void 丏丙万丈万丈上下丗(Transform 上世业且丁丝且丆丘, float 且七丄东业丌丑且丄) { }"sv, ""sv, 18, -1},
+    {"WeaponTargetDetectorCompass"sv, "method"sv, "一丏丂专丅丘丟丛三"sv, "internal virtual void 一丏丂专丅丘丟丛三(List<Transform> 丑东丟与丘世丅丘丁) { }"sv, ""sv, 16, -1},
+    {"WeaponTargetDetectorCompass"sv, "method"sv, "一丏丂专丅丘丟丛三"sv, "internal virtual void 一丏丂专丅丘丟丛三(Transform 丗丛与丝丂丟业上丗, float 下七丅丈一丕丗不一) { }"sv, ""sv, 18, -1},
 }};
 }

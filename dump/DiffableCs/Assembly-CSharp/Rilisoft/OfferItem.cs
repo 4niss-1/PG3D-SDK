@@ -1,12 +1,12 @@
 namespace Rilisoft;
 
-[JsonConverter(typeof(丄上丘丐丙与丟丐丆))]
-public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallbackReceiver, 丁东七丁七丘丌三丛
+[JsonConverter(typeof(丕世丆丄丙丐丏丕丈))]
+public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallbackReceiver, 丝丂万丆丘东下丘丅
 {
 	internal static List<OfferItem> _itemsPool; //Field offset: 0x0
 	[SerializeField]
 	private string _uniqueId; //Field offset: 0x10
-	private Nullable<丑丑丗丂丝丗丕三专> _priceInGems; //Field offset: 0x18
+	private Nullable<丅丂丈丄丆丟专丟万> _priceInGems; //Field offset: 0x18
 	private ItemRecord _record; //Field offset: 0x28
 	private Nullable<ItemRarity> _rarity; //Field offset: 0x30
 	private Nullable<Boolean> _stackable; //Field offset: 0x38
@@ -18,9 +18,9 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 	private int <TemporaryWeaponId>k__BackingField; //Field offset: 0x48
 	private Nullable<Boolean> _isKnownItem; //Field offset: 0x4C
 	private Nullable<CategoryNames> _category; //Field offset: 0x50
-	private 丑丑丗丂丝丗丕三专 _countContainer; //Field offset: 0x58
-	private 丘丒七万丁丅下且丆 _price; //Field offset: 0x60
-	private 上丕丂业丈丐七丆上 _itemParams; //Field offset: 0x68
+	private 丅丂丈丄丆丟专丟万 _countContainer; //Field offset: 0x58
+	private 丘东丏不丟七丌一一 _price; //Field offset: 0x60
+	private 七丗丛丁丗与三不万 _itemParams; //Field offset: 0x68
 
 	internal Nullable<CategoryNames> Category
 	{
@@ -76,7 +76,7 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 		internal get { } //Length: 108
 	}
 
-	internal 上丕丂业丈丐七丆上 ItemParams
+	internal 七丗丛丁丗与三不万 ItemParams
 	{
 		internal get { } //Length: 211
 	}
@@ -111,7 +111,7 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 		internal get { } //Length: 454
 	}
 
-	internal 丘丒七万丁丅下且丆 PriceOfThisItem
+	internal 丘东丏不丟七丌一一 PriceOfThisItem
 	{
 		internal get { } //Length: 284
 	}
@@ -171,21 +171,21 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 
 	internal OfferItem() { }
 
-	public OfferItem(string 丁丅七专东上丗丁与) { }
+	public OfferItem(string 丂丙丞丄丗丌丗丆业) { }
 
-	private OfferItem(丝丁上丝丕万与一丅 丏丌丒七丌不世专丛) { }
+	private OfferItem(丙东丕世业丝世三万 与丅万七丟与三丐丄) { }
 
-	internal OfferItem(int 东三丑丗丟丟丑丘与) { }
+	internal OfferItem(int 丄三东丂丘丅丅丄一) { }
 
-	internal OfferItem(OfferItemType 丞三万丂三世丐丞上, string 丂不七丄世万丁丆世, int 丙世丟且世七丕丟与 = 1) { }
+	internal OfferItem(OfferItemType 一万丌丟一丐下丈万, string 丅丅丈东三丈且东世, int 丁丕丁丂丈丒不三丄 = 1) { }
 
-	internal OfferItem(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	internal OfferItem(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
 	public override object Clone() { }
 
-	public override bool Equals(OfferItem 丙丁不下下丅东丄三) { }
+	public override bool Equals(OfferItem 丑丙与与万不世丈三) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	internal Nullable<CategoryNames> get_Category() { }
 
@@ -208,7 +208,7 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 
 	internal bool get_IsUniqueTypeItem() { }
 
-	internal 上丕丂业丈丐七丆上 get_ItemParams() { }
+	internal 七丗丛丁丗与三不万 get_ItemParams() { }
 
 	internal Texture get_MiddleTexture() { }
 
@@ -222,7 +222,7 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 
 	internal int get_PriceInGems() { }
 
-	internal 丘丒七万丁丅下且丆 get_PriceOfThisItem() { }
+	internal 丘东丏不丟七丌一一 get_PriceOfThisItem() { }
 
 	internal Nullable<ItemRarity> get_Rarity() { }
 
@@ -250,43 +250,43 @@ public class OfferItem : ICloneable, IEquatable<OfferItem>, ISerializationCallba
 
 	public override void OnBeforeSerialize() { }
 
-	internal void set_Count(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Count(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_Id(string 丞丟丙丅下万丒丙七) { }
+	private void set_Id(string 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_TemporaryWeaponId(int 丞丟丙丅下万丒丙七) { }
+	private void set_TemporaryWeaponId(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void set_Type(OfferItemType 丞丟丙丅下万丒丙七) { }
+	private void set_Type(OfferItemType 丒丂丐丘丂三丅丐丕) { }
 
 	public virtual string ToString() { }
 
-	internal OfferItem 丈不万丟东专丟业丒(OfferItemType 丐丄丈业丆七丆不丕, string 三丄丛丛丌丂三丂丏, int 丙世丟且世七丕丟与 = 1) { }
+	internal T 丁丄丆丐丛丁且丄丏() { }
 
-	private OfferItem 丈不万丟东专丟业丒(丝丁上丝丕万与一丅 丏丌丒七丌不世专丛) { }
+	internal OfferItem 万下丈丈丈丕丒七与(OfferItemType 丟丆丆丐丝丙万丑且, string 丅丐丝与一丌丛丑丒, int 丁丕丁丂丈丒不三丄 = 1) { }
 
-	internal T 丐一丛与丞丈七万上() { }
+	private OfferItem 万下丈丈丈丕丒七与(丙东丕世业丝世三万 与丅万七丟与三丐丄) { }
 
-	internal decimal 丑丞丞丟丙东丘丗业() { }
+	internal 七丗丛丁丗与三不万 三丗世下上万丆丝三() { }
 
-	internal 上丕丂业丈丐七丆上 专丝丗丞丅一丐丞丙() { }
+	internal static void 不一丌丑丑丅上七一(OfferItem 丂丛且丒且丈上不东) { }
 
-	internal static void 丗丞丄丝丝丞丌丅不(OfferItem 万丙且丕丑丛丕下下) { }
+	internal void 与不丛丗丐且丆万与() { }
 
-	internal static List<OfferItem> 且丐一三一东不丘三(string 丁丅七专东上丗丁与, char 丂丁丕丌一且丁丂东 = ,) { }
+	internal decimal 丕丕丅丐丞丏一丘丁() { }
 
-	internal void 世与丘丑七且三丈丏() { }
+	internal static OfferItem 丘业七丄丆丈丌丒七(string 丂丙丞丄丗丌丗丆业) { }
 
-	internal static OfferItem 丙万东七丌丅下丞丞(OfferItemType 丐丄丈业丆七丆不丕, string 三丄丛丛丌丂三丂丏, int 丗丟世下不不丂丄丁) { }
+	internal static OfferItem 丙一且丏业世丁丈丁(OfferItemType 丟丆丆丐丝丙万丑且, string 丅丐丝与一丌丛丑丒, int 世丟下丝万丆丂且与) { }
 
-	internal static OfferItem 丙万东七丌丅下丞丞(int 东三丑丗丟丟丑丘与, int 丗丟世下不不丂丄丁) { }
+	internal static OfferItem 丙一且丏业世丁丈丁(int 丄三东丂丘丅丅丄一, int 世丟下丝万丆丂且与) { }
 
-	internal static OfferItem 丙万东七丌丅下丞丞(string 丁丅七专东上丗丁与) { }
+	internal static OfferItem 丙一且丏业世丁丈丁(string 丂丙丞丄丗丌丗丆业) { }
 
-	private static string 丞丏丂丄丌专丕丘丏(OfferItem 万丙且丕丑丛丕下下) { }
+	internal static List<OfferItem> 东且丘东下业专丄丅(string 丂丙丞丄丗丌丗丆业, char 丆业不丞丘丒丆下且 = ,) { }
 
-	internal static OfferItem 丟万丞丙丄丄丑丌丙(string 丁丅七专东上丗丁与) { }
+	private static string 丞下下丐下丕下丙丏(OfferItem 丂丛且丒且丈上不东) { }
 
 }

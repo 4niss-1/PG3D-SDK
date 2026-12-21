@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"TimePotionUpdate"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"TimePotionUpdate"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
     {"TimePotionUpdate"sv, "method"sv, "UpdateTime"sv, "public void UpdateTime() { }"sv, ""sv, 16, -1},
-    {"TimePotionUpdate"sv, "method"sv, "丌丙丅不下且丙东丛"sv, "private void 丌丙丅不下且丙东丛() { }"sv, ""sv, 18, -1},
+    {"TimePotionUpdate"sv, "method"sv, "丆下丗丑三丐且丐丒"sv, "private void 丆下丗丑三丐且丐丒() { }"sv, ""sv, 18, -1},
 }};
 }

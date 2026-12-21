@@ -10,7 +10,7 @@ public class GlobalShaderVarSetter : MonoBehaviour
 
 		public FloatShaderVariable() { }
 
-		public void 丈不万丟东专丟业丒() { }
+		public void 万下丈丈丈丕丒七与() { }
 
 	}
 
@@ -21,7 +21,7 @@ public class GlobalShaderVarSetter : MonoBehaviour
 
 		public TextureShaderVariable() { }
 
-		public void 丈不万丟东专丟业丒() { }
+		public void 万下丈丈丈丕丒七与() { }
 
 	}
 
@@ -32,11 +32,11 @@ public class GlobalShaderVarSetter : MonoBehaviour
 
 		public VectorShaderVariable() { }
 
-		public void 丈不万丟东专丟业丒() { }
+		public void 万下丈丈丈丕丒七与() { }
 
 	}
 
-	private static GlobalKeyword 丒丌丁丌丞丌丙丅丛; //Field offset: 0x0
+	private static GlobalKeyword 丗丟万丛丘世丈业且; //Field offset: 0x0
 	public bool StartOnly; //Field offset: 0x20
 	public VectorShaderVariable[] VectorVariables; //Field offset: 0x28
 	public TextureShaderVariable[] TextureVariables; //Field offset: 0x30
@@ -48,6 +48,6 @@ public class GlobalShaderVarSetter : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄万七丄三丟丗丞东() { }
+	private void 丗七业丕丛丗丑丂东() { }
 
 }

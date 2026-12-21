@@ -24,23 +24,23 @@ public class TryGunScreenController : MonoBehaviour
 	public GameObject headExpired; //Field offset: 0x90
 	public List<UILabel> numberOfMatchesLabels; //Field offset: 0x98
 	public List<UILabel> discountLabels; //Field offset: 0xA0
-	internal Action 丞不不丄且三丅上丙; //Field offset: 0xA8
-	internal Action 丁丏丌丂上丐丐丅专; //Field offset: 0xB0
-	private string 丑与丘东世三丂不丐; //Field offset: 0xB8
-	private CategoryNames 丗一专丁不丘下丞东; //Field offset: 0xC0
-	private 丘丒七万丁丅下且丆 丈丁不丟丅丙丌丄业; //Field offset: 0xC8
-	private 丘丒七万丁丅下且丆 丗丞丏上丘丞三丝丏; //Field offset: 0xD0
-	private bool 且丑丏上丏丐丒丒三; //Field offset: 0xD8
-	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0xE0
+	internal Action 业丟丕丄丗丗三丝业; //Field offset: 0xA8
+	internal Action 丏丂万七上丘丟专丐; //Field offset: 0xB0
+	private string 丘丈丄万丌丕丌丙专; //Field offset: 0xB8
+	private CategoryNames 丌丌下一丒不丒丌业; //Field offset: 0xC0
+	private 丘东丏不丟七丌一一 丕业丕丄三丏丗七专; //Field offset: 0xC8
+	private 丘东丏不丟七丌一一 万上丗丒丄七不丘丛; //Field offset: 0xD0
+	private bool 一丝不丐丏上丂三不; //Field offset: 0xD8
+	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0xE0
 
-	internal UIBasicSprite 专丐不万丞专丐上专
-	{
-		internal get { } //Length: 107
-	}
-
-	internal string 业丘与丌丒上万丗丐
+	internal string 专丐不上七丂丕专丒
 	{
 		internal get { } //Length: 8
+	}
+
+	internal UIBasicSprite 丘三丞万三一丛丆丝
+	{
+		internal get { } //Length: 107
 	}
 
 	public TryGunScreenController() { }
@@ -65,26 +65,26 @@ public class TryGunScreenController : MonoBehaviour
 
 	private void Update() { }
 
-	internal string 丂丘丙丛万与丝丕丕() { }
-
-	private void 万丞丐丗丛丄丑上丛() { }
+	internal void 一丈丂丅丑丕世丈丆(string 丘丑丞且丅丈丑丄丄, bool 丌丂丐丝丗丕丞丟丌) { }
 
 	[CompilerGenerated]
-	private void 三丟上丟丙丌且三丒() { }
+	private void 丂丒世丈丂东下业专() { }
+
+	private void 丆丘丄业丅丂丟丐上() { }
+
+	internal UIBasicSprite 上世丏丑丛下丆丄丑() { }
 
 	[CompilerGenerated]
-	private void 下专丐丅丟丗丑三丑(string 万丙且丕丑丛丕下下) { }
-
-	internal void 丌上与丕丕丅丈丞上(string 且丌丏丒世丏丞专丝, bool 丐下业不丒丁万丛七) { }
-
-	private void 丏世丟不丏专丗丟丘() { }
+	private void 丌且丁且不丙一丆东() { }
 
 	[CompilerGenerated]
-	private void 且不丂丑一丐丌丛一() { }
-
-	internal UIBasicSprite 丘丅丒丌丟三丟上一() { }
+	private void 丏七丕丟丂七专上丂() { }
 
 	[CompilerGenerated]
-	private void 丛丈丗不丆丒上丑不() { }
+	private void 丏丅丞下丒丅丅专万(string 丂丛且丒且丈上不东) { }
+
+	private void 丗丂与上与与丞不与() { }
+
+	internal string 丙世专七丙业与且丙() { }
 
 }

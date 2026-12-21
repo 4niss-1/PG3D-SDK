@@ -3,7 +3,7 @@
 internal sealed class AmongUsButtonLobby : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丞丂丝不万丘丈丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏业专丟东三丛一专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class AmongUsButtonLobby : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丞丂丝不万丘丈丅(int <>1__state) { }
+		public 丏业专丟东三丛一专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,11 +40,11 @@ internal sealed class AmongUsButtonLobby : PGBehaviour
 
 	}
 
-	private static AmongUsButtonLobby 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static AmongUsButtonLobby 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _holder; //Field offset: 0x50
 
-	public static AmongUsButtonLobby 丑一三丏不丞上丅万
+	public static AmongUsButtonLobby 下专专丆丞下东丂万
 	{
 		 get { } //Length: 54
 	}
@@ -61,13 +61,13 @@ internal sealed class AmongUsButtonLobby : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal static bool 丅丛一七丐丑丕不东() { }
+	[IteratorStateMachine(typeof(丏业专丟东三丛一专))]
+	private IEnumerator 丄丑丌且丙丙丞丈丕() { }
 
-	internal void 丆丁丙下万丛且丟一() { }
+	internal void 万丈丘丛丕丞与专丘() { }
 
-	private bool 不七丕上丐丒丂丂丅() { }
+	private bool 丏专三丁三丟丅丂丝() { }
 
-	[IteratorStateMachine(typeof(万丞丂丝不万丘丈丅))]
-	private IEnumerator 不不丆丂不世七丞上() { }
+	internal static bool 东丞丞且专不丄丘丆() { }
 
 }

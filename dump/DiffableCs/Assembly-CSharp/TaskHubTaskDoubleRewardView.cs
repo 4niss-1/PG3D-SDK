@@ -12,10 +12,10 @@ internal sealed class TaskHubTaskDoubleRewardView : PGBehaviour
 	private Transform rewardedVideoParent; //Field offset: 0x68
 	[SerializeField]
 	private SimpleBunner simpleBanner; //Field offset: 0x70
-	private Action 丆丐丘万丘且丅丞丐; //Field offset: 0x78
-	protected 万下丏与与不万世丞 丁丌丂丘一丄丆丏下; //Field offset: 0x80
+	private Action 丕丞丁三业丟丁丏丄; //Field offset: 0x78
+	protected 丛丄丌不丝丒上不丈 一丒丄丄丗丅万一丛; //Field offset: 0x80
 
-	internal 万下丏与与不万世丞 丁丈丈且东不丞丂丞
+	internal 丛丄丌不丝丒上不丈 丝下丌丅丑丞丟东一
 	{
 		internal get { } //Length: 8
 	}
@@ -24,14 +24,14 @@ internal sealed class TaskHubTaskDoubleRewardView : PGBehaviour
 
 	public void U_GetReward() { }
 
-	internal void 丂三丁丗丘丛与下丁(万下丏与与不万世丞 世上丞且丈丄业丐专, Action 丝丄丏丌一业丞丌丛) { }
+	private void 一业七丆下不上丝丌() { }
 
-	internal void 丅三丏丂且丘丒丁丘() { }
+	internal 丛丄丌不丝丒上不丈 万丙丁丝且丁丅丟业() { }
 
-	internal 万下丏与与不万世丞 丌万万上上丈丐业丐() { }
+	internal void 下丘丕万丕丒丁丏三(丛丄丌不丝丒上不丈 丏丏丞万丐万下丕丗, Action 三丙丈丝丗且丌不丗) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	private void 丝且不丄下专丅业上() { }
+	internal void 业与丙万丝上东世丌() { }
 
 }

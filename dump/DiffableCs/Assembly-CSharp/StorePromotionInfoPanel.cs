@@ -2,7 +2,7 @@
 
 internal sealed class StorePromotionInfoPanel : PGBehaviour
 {
-	internal static Action<丁万丟丒丒丕一丂丝> 丈丌丐万丞丂丌丟专; //Field offset: 0x0
+	internal static Action<丗丕一万三丘丏丄丕> 丗丁丈丌丞且丕丈世; //Field offset: 0x0
 	[SerializeField]
 	private UILabel titleLabel; //Field offset: 0x50
 	[SerializeField]
@@ -27,8 +27,8 @@ internal sealed class StorePromotionInfoPanel : PGBehaviour
 	private TimerUI timerUI; //Field offset: 0xA0
 	[SerializeField]
 	private GameObject _shootContainer; //Field offset: 0xA8
-	private List<InventoryItemView> 丏且与与丘丌丐三上; //Field offset: 0xB0
-	private 丁万丟丒丒丕一丂丝 丛丈世丗丆三丑东专; //Field offset: 0xB8
+	private List<InventoryItemView> 世不丏丝丟且丗下下; //Field offset: 0xB0
+	private 丗丕一万三丘丏丄丕 下丐丞三丞专丙不丝; //Field offset: 0xB8
 	[SerializeField]
 	private List<GameObject> disableOnShowInfo; //Field offset: 0xC0
 
@@ -40,26 +40,26 @@ internal sealed class StorePromotionInfoPanel : PGBehaviour
 
 	public void U_Purchase() { }
 
-	[CompilerGenerated]
-	private void 丆丞丗丂一丘七且丐(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
+	private void 一世不丁业三丅三丗() { }
 
-	private void 丏且丘下与丆东且丞() { }
-
-	private void 丐且世万丏世丘一丌() { }
-
-	internal void 丒丁万丄与丕一专丆() { }
-
-	private void 专丝丕丂一世不丄丈() { }
-
-	private void 专丞丁东与专不丄丏() { }
-
-	internal void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 且业丈下丌且丟上丆) { }
-
-	private void 丘丈丟丒世业下丏丙() { }
-
-	private void 丘东丕下丑丈万不且() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
 	[CompilerGenerated]
-	private void 丛丂丒丝丅丘丗万专(BuyButtonUI 丛丟丆丅丆丞丟丗丁) { }
+	private void 与世丅丑业丝不丈丝(InventoryItemView 且三业与丅一丐丒丝) { }
+
+	private void 丐三丆丅上世丆丑丛() { }
+
+	[CompilerGenerated]
+	private void 丐不不上东与不不专(BuyButtonUI 且三业与丅一丐丒丝) { }
+
+	private void 丒万丘丌万业丝丛丆() { }
+
+	internal void 丒丝专下专丐丛丛专() { }
+
+	private void 专丐上丙下世丄丆丒() { }
+
+	internal void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丘丅丏丗业丄丏一丟) { }
+
+	private void 丛下丌丆不下丈丑且() { }
 
 }

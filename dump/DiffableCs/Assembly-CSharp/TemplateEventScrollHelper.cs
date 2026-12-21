@@ -19,21 +19,21 @@ internal sealed class TemplateEventScrollHelper : PGBehaviour
 	[SerializeField]
 	internal List<Int32> firstIds; //Field offset: 0x80
 
-	internal ScrollViewHelper 丂下三丏且丂丑不且
+	internal ScrollViewHelper 三万下下世丆丕下丁
 	{
 		internal get { } //Length: 5
 	}
 
 	public TemplateEventScrollHelper() { }
 
-	internal void 七丙丁丈丑丆丂丌下(BaseProgressCellView 丝丅上且丂七丝丅上, bool 七且丞丂丁丑丙丝丘, float 三丗一丂丌世丒下丌 = 0) { }
+	internal ScrollViewHelper 丁下丟万丝丟不业丘() { }
 
-	internal void 七丙丁丈丑丆丂丌下(BaseProgressCellView 丝丅上且丂七丝丅上, Transform 上世业且丁丝且丆丘, bool 七且丞丂丁丑丙丝丘) { }
+	internal void 上丈下丙丘业丛业丐() { }
 
-	internal void 丄丝不七一丒业且丗() { }
+	internal void 丒七丆一与不不业世() { }
 
-	internal void 不不下丂且丞不与丞() { }
+	internal void 丝上丅与丂丞丒丅丏(BaseProgressCellView 丁专丂下丁丆七与上, bool 与丟不丅丟丕丈与专, float 丕丞丘丝丑一丅且不 = 0) { }
 
-	internal ScrollViewHelper 丟丅丝三丘丆一丈业() { }
+	internal void 丝上丅与丂丞丒丅丏(BaseProgressCellView 丁专丂下丁丆七与上, Transform 丗丛与丝丂丟业上丗, bool 与丟不丅丟丕丈与专) { }
 
 }

@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/UI/ArmoryBanner.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany.Armory.UI"sv, "class"sv, "ArmoryBanner"sv, "internal class ArmoryBanner : BannerWindowWithBack"sv, ""sv, 3, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner"sv, "field"sv, "丛业三丐丟丄丌丒丌"sv, "private static Action 丛业三丐丟丄丌丒丌; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"PGCompany.Armory.UI.ArmoryBanner"sv, "field"sv, "三丆丒与不丐丌上且"sv, "private static Action 三丆丒与不丐丌上且; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "field"sv, "_mainView"sv, "private ArmoryView _mainView; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 8, 424},
-    {"PGCompany.Armory.UI.ArmoryBanner"sv, "event"sv, "丛业三丐丟丄丌丒丌"sv, "internal static event Action 丛业三丐丟丄丌丒丌"sv, ""sv, 10, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner.丛业三丐丟丄丌丒丌"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner.丛业三丐丟丄丌丒丌"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner"sv, "event"sv, "三丆丒与不丐丌上且"sv, "internal static event Action 三丆丒与不丐丌上且"sv, ""sv, 10, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner.三丆丒与不丐丌上且"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner.三丆丒与不丐丌上且"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 15, -1},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "ArmoryBanner"sv, "public ArmoryBanner() { }"sv, ""sv, 18, -1},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 20, -1},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 22, -1},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 24, -1},
     {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 26, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "三业丂丛丗丄三丑且"sv, "internal static void 三业丂丛丗丄三丑且(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 29, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "丐业不丐与丈三三世"sv, "private void 丐业不丐与丈三三世() { }"sv, ""sv, 31, -1},
-    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "丕丆丆丙丞东七丁专"sv, "internal static void 丕丆丆丙丞东七丁专(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "丄丟丂丐丒专丗与丗"sv, "internal static void 丄丟丂丐丒专丗与丗(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 29, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "丐上丒业万丈与上且"sv, "private void 丐上丒业万丈与上且() { }"sv, ""sv, 31, -1},
+    {"PGCompany.Armory.UI.ArmoryBanner"sv, "method"sv, "且一丐丐丙万丑丌三"sv, "internal static void 且一丐丐丙万丑丌三(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 34, -1},
 }};
 }

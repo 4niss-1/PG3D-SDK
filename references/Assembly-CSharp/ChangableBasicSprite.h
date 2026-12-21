@@ -19,6 +19,6 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"ChangableBasicSprite.isSprite"sv, "accessor"sv, "get"sv, "private get { } //Length: 268"sv, ""sv, 17, -1},
     {"ChangableBasicSprite"sv, "method"sv, "ChangableBasicSprite"sv, "public ChangableBasicSprite() { }"sv, ""sv, 20, -1},
     {"ChangableBasicSprite"sv, "method"sv, "get_isSprite"sv, "private bool get_isSprite() { }"sv, ""sv, 22, -1},
-    {"ChangableBasicSprite"sv, "method"sv, "丒上丂丑不三丗东丁"sv, "public void 丒上丂丑不三丗东丁() { }"sv, ""sv, 24, -1},
+    {"ChangableBasicSprite"sv, "method"sv, "丟丗万丛丙下东七丁"sv, "public void 丟丗万丛丙下东七丁() { }"sv, ""sv, 24, -1},
 }};
 }

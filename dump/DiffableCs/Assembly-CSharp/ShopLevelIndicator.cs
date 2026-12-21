@@ -2,7 +2,7 @@
 
 internal sealed class ShopLevelIndicator : MonoBehaviour
 {
-	private const float 万丕丌丙专丏丅丅丘; //Field offset: 0x0
+	private const float 下且丝东不丒下一丁; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _levelLabel; //Field offset: 0x20
 	[SerializeField]
@@ -14,8 +14,8 @@ internal sealed class ShopLevelIndicator : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丌与丑丅一丂丆丏丆() { }
+	private void 上上丙丅丘丗上丆丂() { }
 
-	private void 丘丘一丞丞丁丅业丂() { }
+	private void 丙专与丒上丘丌丗丄() { }
 
 }

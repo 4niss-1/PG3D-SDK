@@ -3,16 +3,16 @@ namespace Rilisoft;
 public class GameEventScrollContainerView : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private GameEventItemContainer _container; //Field offset: 0x20
 	[SerializeField]
 	private UIBasicSprite _itemTexture; //Field offset: 0x28
 	[SerializeField]
 	private GameEventItemScrollRewardGui itemUI; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action<GameEventScrollContainerView> 且万丑丑丂丆丐丛且; //Field offset: 0x38
+	private Action<GameEventScrollContainerView> 丐万丙上丛世不丁丁; //Field offset: 0x38
 
-	public event Action<GameEventScrollContainerView> 且万丑丑丂丆丐丛且
+	public event Action<GameEventScrollContainerView> 丐万丙上丛世不丁丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -20,32 +20,32 @@ public class GameEventScrollContainerView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	private UIBasicSprite 丄丄丑丄丟丌丗丛丙
-	{
-		private get { } //Length: 107
-	}
-
-	public GameEventItemContainer 下上丐专丈丒七七业
+	public GameEventItemContainer 丐丙丄与下丒丄丆丄
 	{
 		 get { } //Length: 5
+	}
+
+	private UIBasicSprite 丗三丟丗丞丕丝丛上
+	{
+		private get { } //Length: 107
 	}
 
 	public GameEventScrollContainerView() { }
 
 	[CompilerGenerated]
-	public void add_OnClickAction(Action<GameEventScrollContainerView> 丞丟丙丅下万丒丙七) { }
+	public void add_OnClickAction(Action<GameEventScrollContainerView> 丒丂丐丘丂三丅丐丕) { }
 
 	public GameEventItemContainer get_Container() { }
 
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClickAction(Action<GameEventScrollContainerView> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnClickAction(Action<GameEventScrollContainerView> 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetContainer(GameEventItemContainer 丌丝丗三与丕丈丐丄) { }
+	public void SetContainer(GameEventItemContainer 丈专丂七专丑业与丈) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private UIBasicSprite 下上丑且丗丟上上丆() { }
 
-	private UIBasicSprite 丘下丛丕下丒丐丗丏() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

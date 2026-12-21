@@ -8,12 +8,12 @@ public class LockerSquadButton : MonoBehaviour
 	public UILabel duelLockerLabel; //Field offset: 0x38
 	public Collider squadButton; //Field offset: 0x40
 	public bool CanDisableCkicks; //Field offset: 0x48
-	internal int 丛丄丁三丟与业丘丞; //Field offset: 0x4C
-	internal bool 七三丕丘世丘上一一; //Field offset: 0x50
+	internal int 丂丆丅丘丆不七丝丛; //Field offset: 0x4C
+	internal bool 丕三丏丒丏专丌不丝; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <三丑丂丏丁东三上业>k__BackingField; //Field offset: 0x51
+	private bool <丄三上丛上丆丗三世>k__BackingField; //Field offset: 0x51
 
-	public private bool 丒专丄丈丐丝东下且
+	public private bool 丟专且丏三丙专丒丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -32,17 +32,17 @@ public class LockerSquadButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetUnlockProgress(int 丛丄丁三丟与业丘丞, bool 七三丕丘世丘上一一 = false) { }
+	public void SetUnlockProgress(int 丂丆丅丘丆不七丝丛, bool 丕三丏丒丏专丌不丝 = false) { }
 
 	private void Update() { }
 
 	public void UpdateState() { }
 
-	private void 丅专且丁丅丟丅丌上() { }
-
 	[CompilerGenerated]
-	private void 丐丞三丙丕丟丄世丟(bool 丞丟丙丅下万丒丙七) { }
+	private void 丂丈丘丗一上丌与万(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丒丏三丂丄丆丄丈丙() { }
+	private void 三世万丒且丆东上下() { }
+
+	private void 上丞丈丛丈丙与丈丛() { }
 
 }

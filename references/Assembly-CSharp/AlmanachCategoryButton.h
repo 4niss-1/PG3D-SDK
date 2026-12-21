@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachCategoryButton.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "AlmanachCategoryButton"sv, "public class AlmanachCategoryButton : SelectableButton"sv, ""sv, 3, -1},
-    {"AlmanachCategoryButton"sv, "field"sv, "category"sv, "public 丞三东丟丌专一下七 category; //Field offset: 0x80"sv, ""sv, 5, 128},
-    {"AlmanachCategoryButton"sv, "field"sv, "sort"sv, "public 丐丄丈丌七丝东下丑 sort; //Field offset: 0x84"sv, ""sv, 6, 132},
+    {"AlmanachCategoryButton"sv, "field"sv, "category"sv, "public 丙丅丆丄丙丛丌东丕 category; //Field offset: 0x80"sv, ""sv, 5, 128},
+    {"AlmanachCategoryButton"sv, "field"sv, "sort"sv, "public 丄专丁东七不丆三与 sort; //Field offset: 0x84"sv, ""sv, 6, 132},
     {"AlmanachCategoryButton"sv, "method"sv, "AlmanachCategoryButton"sv, "public AlmanachCategoryButton() { }"sv, ""sv, 8, -1},
 }};
 }

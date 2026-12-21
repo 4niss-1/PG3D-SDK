@@ -6,26 +6,26 @@ internal sealed class ClanWarV2MapRewardParticles : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__9_0; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__9_1; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__9_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__9_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 上三丂万丆东丛丑丟(上丕丂业丈丐七丆上 x) { }
+		internal bool 丒丘上丛且不不上丐(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丟专且丕丆万不丈三(上丕丂业丈丐七丆上 x) { }
+		internal bool 丙世丄下丝丒丒丕上(七丗丛丁丗与三不万 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丆且丂丆下万丒丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专不丆上上丂丙丏丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanWarV2MapRewardParticles <>4__this; //Field offset: 0x20
-		public List<上丕丂业丈丐七丆上> rewards; //Field offset: 0x28
+		public List<七丗丛丁丗与三不万> rewards; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -40,7 +40,7 @@ internal sealed class ClanWarV2MapRewardParticles : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丆且丂丆下万丒丁(int <>1__state) { }
+		public 专不丆上上丂丙丏丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,19 +68,19 @@ internal sealed class ClanWarV2MapRewardParticles : PGBehaviour
 	private RewardParticlesSource valorSource; //Field offset: 0x68
 	[SerializeField]
 	private RewardParticlesSource silerSource; //Field offset: 0x70
-	private Settings 下不丒三与丑丙万丒; //Field offset: 0x78
-	private Transform 丆且丏七丘东万下丝; //Field offset: 0x80
-	private Coroutine 丏丐丌丁丈且丟丐丅; //Field offset: 0x88
+	private Settings 丞丝丌世世丂丐丂丈; //Field offset: 0x78
+	private Transform 丆且丘丑丘丒七三且; //Field offset: 0x80
+	private Coroutine 丁业丘丄上世三丒丄; //Field offset: 0x88
 
 	public ClanWarV2MapRewardParticles() { }
 
-	internal void 丁与下上东丛丑东丐() { }
+	[IteratorStateMachine(typeof(专不丆上上丂丙丏丄))]
+	private IEnumerator 下丏七丙丟下丘丏世(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
 
-	private Vector3 不丛丁丟专三东丟丑(Transform 与丅丄且一丝丙丟专, Vector3 丄丞上专丑与七丘且) { }
+	internal void 丏东丕丆丏丌丟丈不() { }
 
-	internal Coroutine 东万三丄丐丘丈丂丗(Transform 丗业丑丁丕丝丝丄丐, List<上丕丂业丈丐七丆上> 与万丒东东丗丕下丑, Settings 丘上世丟万且丙丝万) { }
+	private Vector3 丒一不丆丟丅丕与丝(Transform 丟丙丕东专丕丆丟一, Vector3 业东丕丛丟不丐万丈) { }
 
-	[IteratorStateMachine(typeof(丙丆且丂丆下万丒丁))]
-	private IEnumerator 丟七万丄丏丈丘丗丛(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
+	internal Coroutine 业丌上与丆东丒丅丌(Transform 丐世丑丏七世七丄丟, List<七丗丛丁丗与三不万> 世丟丞丝三丝丗丁丆, Settings 三东丄三一且丈专丄) { }
 
 }

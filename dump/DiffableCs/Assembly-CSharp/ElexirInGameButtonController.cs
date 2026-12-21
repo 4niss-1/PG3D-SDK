@@ -11,7 +11,7 @@ public class ElexirInGameButtonController : MonoBehaviour
 	public GameObject myPotion; //Field offset: 0x50
 	public GameObject priceLabel; //Field offset: 0x58
 	public GameObject lockSprite; //Field offset: 0x60
-	private bool 上三不三不万上丛丑; //Field offset: 0x68
+	private bool 丁一丏七世七丟丞丛; //Field offset: 0x68
 	public string idForPriceInDaterRegim; //Field offset: 0x70
 
 	public ElexirInGameButtonController() { }
@@ -26,12 +26,12 @@ public class ElexirInGameButtonController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 不丐丛丕下丝丒世三(string 丕世上丌丆丌丑丆且) { }
+	private void 一丂东丛丏丄丗丐一() { }
 
-	private void 丐东世丐丏丕不一丑() { }
+	private void 一下丂上丆丄一丏丁() { }
 
-	private void 丛丛丏东丐七丄丌丙() { }
+	private void 丁上万东上业丟丌丐() { }
 
-	private void 丞不与万丘丙丞万世() { }
+	private void 丘丄不丆业丆丌专与(string 丅丆丏丄七丂丑世七) { }
 
 }

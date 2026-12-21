@@ -3,7 +3,7 @@
 internal sealed class WidgetLayoutDelayed : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丏丒丌七且丑丙丆万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丄丌丂丐丌不丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class WidgetLayoutDelayed : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏丒丌七且丑丙丆万(int <>1__state) { }
+		public 专丄丌丂丐丌不丏丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -39,7 +39,7 @@ internal sealed class WidgetLayoutDelayed : PGBehaviour
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -47,7 +47,7 @@ internal sealed class WidgetLayoutDelayed : PGBehaviour
 	private WidgetLayout widgetLayout; //Field offset: 0x50
 	[SerializeField]
 	private float stepDelay; //Field offset: 0x58
-	private Coroutine 丏丐丌丁丈且丟丐丅; //Field offset: 0x60
+	private Coroutine 丁业丘丄上世三丒丄; //Field offset: 0x60
 
 	public WidgetLayoutDelayed() { }
 
@@ -55,7 +55,7 @@ internal sealed class WidgetLayoutDelayed : PGBehaviour
 
 	private void OnDisable() { }
 
-	[IteratorStateMachine(typeof(丏丒丌七且丑丙丆万))]
-	private IEnumerator 丟七万丄丏丈丘丗丛() { }
+	[IteratorStateMachine(typeof(专丄丌丂丐丌不丏丏))]
+	private IEnumerator 下丏七丙丟下丘丏世() { }
 
 }

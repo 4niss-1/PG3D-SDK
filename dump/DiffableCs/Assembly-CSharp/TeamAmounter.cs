@@ -6,6 +6,6 @@ internal sealed class TeamAmounter : PGBehaviour
 
 	public TeamAmounter() { }
 
-	public void SetAmount(int 丗丟世下不不丂丄丁) { }
+	public void SetAmount(int 世丟下丝万丆丂且与) { }
 
 }

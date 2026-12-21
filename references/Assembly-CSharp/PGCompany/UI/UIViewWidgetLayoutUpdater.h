@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/UI/UIViewW
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany.UI"sv, "class"sv, "UIViewWidgetLayoutUpdater"sv, "internal class UIViewWidgetLayoutUpdater : ViewComponent<Object>"sv, "[RequireComponent(typeof(WidgetLayout))]"sv, 4, -1},
     {"PGCompany.UI.UIViewWidgetLayoutUpdater"sv, "method"sv, "UIViewWidgetLayoutUpdater"sv, "public UIViewWidgetLayoutUpdater() { }"sv, ""sv, 7, -1},
-    {"PGCompany.UI.UIViewWidgetLayoutUpdater"sv, "method"sv, "丒世丕丞丛丂三丒丆"sv, "protected virtual void 丒世丕丞丛丂三丒丆() { }"sv, ""sv, 9, -1},
+    {"PGCompany.UI.UIViewWidgetLayoutUpdater"sv, "method"sv, "不万丐业丄丘丁不丝"sv, "protected virtual void 不万丐业丄丘丁不丝() { }"sv, ""sv, 9, -1},
 }};
 }

@@ -1,15 +1,15 @@
 namespace Rilisoft;
 
-public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丝丆专丄丂七一丆丟, 丛丘不丐丑丆丒专下
+public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丘丟万丑下专丂与东, 丐一丟丅丞三下与丌
 {
 	[CompilerGenerated]
-	private static Action<Boolean> 与丝丘三上丈丂三丙; //Field offset: 0x0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private static Action<Boolean> 专三丛丄丆丗丕与丈; //Field offset: 0x0
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private AudioClip _openSound; //Field offset: 0x28
-	private GameObject 丈上世丐业丘丝丟上; //Field offset: 0x30
+	private GameObject 一丞丐丘丑丄丘丞世; //Field offset: 0x30
 
-	public static event Action<Boolean> 与丝丘三上丈丂三丙
+	public static event Action<Boolean> 专三丛丄丆丗丕与丈
 	{
 		[CompilerGenerated]
 		 add { } //Length: 215
@@ -17,20 +17,20 @@ public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丝丆专丄丂七�
 		 remove { } //Length: 215
 	}
 
-	private GameObject 与丂且丙且丐丗丈丟
-	{
-		private get { } //Length: 580
-	}
-
-	public override bool 丝丈丌丞一丆下丄丑
+	public override bool 丁丘东丑丅丙丒丂丘
 	{
 		 get { } //Length: 35
+	}
+
+	private GameObject 东万世与丈丟丞丙丘
+	{
+		private get { } //Length: 580
 	}
 
 	public BuySpecialCurrenciesWindowBase() { }
 
 	[CompilerGenerated]
-	public static void add_OnVisibleStateChanged(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public static void add_OnVisibleStateChanged(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	public override bool get___InterfaceEnabled() { }
 
@@ -41,7 +41,7 @@ public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丝丆专丄丂七�
 	protected override void OnEnable() { }
 
 	[CompilerGenerated]
-	public static void remove_OnVisibleStateChanged(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public static void remove_OnVisibleStateChanged(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	public override void ShowWindow() { }
 
@@ -49,8 +49,8 @@ public class BuySpecialCurrenciesWindowBase : MonoBehaviour, 丝丆专丄丂七�
 
 	private void Update() { }
 
-	private GameObject 丘丘丗丈不且丝一与() { }
+	private void 丘丆七丒上东丞丒丒() { }
 
-	private void 丝三丗上丌丆丑丌丒() { }
+	private GameObject 丞且丗七万丝丙万下() { }
 
 }

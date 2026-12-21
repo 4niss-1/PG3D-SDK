@@ -1,23 +1,23 @@
 //Type is in global namespace
 
-internal sealed class AccumulativeProgressView : BaseProgressView
+internal sealed class AccumulativeProgressView : BaseProgressView, 丈下丏丂不三丆丟丗
 {
 	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<UILabel, String> <>9__59_0; //Field offset: 0x8
+		public static Func<UILabel, String> <>9__60_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丘丗丄不丅世七丛丞(UILabel label) { }
+		internal string 东丐丝丕东与一丗丑(UILabel label) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Boolean> 七丂丂丛丂业东专丟; //Field offset: 0x0
+	private static Action<Boolean> 三丘下丂世与一丘丝; //Field offset: 0x0
 	[SerializeField]
 	private ScrollViewHelper simpleScrollHelper; //Field offset: 0x130
 	[SerializeField]
@@ -64,19 +64,21 @@ internal sealed class AccumulativeProgressView : BaseProgressView
 	private int toValueDEBUG; //Field offset: 0x1CC
 	[SerializeField]
 	private TemplateEventBoostView experienceBoostView; //Field offset: 0x1D0
-	private float 丗业下七丄丂丅丗且; //Field offset: 0x1D8
-	private int 世丅一丁丘专世万七; //Field offset: 0x1DC
-	private int 专丁世丏丞丆丆丘与; //Field offset: 0x1E0
-	private int 丂东丌丁丈丐丌丝业; //Field offset: 0x1E4
-	private bool 业丝丝业万世专专丆; //Field offset: 0x1E8
-	private bool 上丁与丁丟三丛丐丆; //Field offset: 0x1E9
-	private String[] 世且丌业三丞三丈且; //Field offset: 0x1F0
-	protected AccumulativeProgressCellView 东一丞丏下万丌丙丑; //Field offset: 0x1F8
-	private 丄专丟丆丕且丛三业 丌且丆丈丕丒丅下丆; //Field offset: 0x200
-	private int 丆业丗专专丄业丐一; //Field offset: 0x208
-	private bool 下丄专丅上丂丑丄不; //Field offset: 0x20C
+	[SerializeField]
+	private DialogBannerView eventOverDialogView; //Field offset: 0x1D8
+	private float 丙丅业不丞丗且丝不; //Field offset: 0x1E0
+	private int 不丌丙丝丝丈一丞丏; //Field offset: 0x1E4
+	private int 丅丗丄不与七专丕世; //Field offset: 0x1E8
+	private int 丈丆丌七一业下不丌; //Field offset: 0x1EC
+	private bool 丆丆丕七丅丞丙与下; //Field offset: 0x1F0
+	private bool 业丁丝丌丑丘丕丝上; //Field offset: 0x1F1
+	private String[] 丄世不不丙丞专丄丂; //Field offset: 0x1F8
+	protected AccumulativeProgressCellView 丄不与丂万上丌上万; //Field offset: 0x200
+	private 丈丂专业一业丞丅丁 丁丌丞一丗丞丁东不; //Field offset: 0x208
+	private int 丈丆三上七一丝与三; //Field offset: 0x210
+	private bool 与世丛丝丕丅丄七丑; //Field offset: 0x214
 
-	internal static event Action<Boolean> 七丂丂丛丂业东专丟
+	internal static event Action<Boolean> 三丘下丂世与一丘丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -84,24 +86,24 @@ internal sealed class AccumulativeProgressView : BaseProgressView
 		internal remove { } //Length: 215
 	}
 
-	internal bool 一与业一丘丕丝丝丙
-	{
-		internal get { } //Length: 283
-	}
-
-	internal bool 丘丘丈丏下丈丟东不
+	internal 丈丂专业一业丞丅丁 下丞三专万上丟世丝
 	{
 		internal get { } //Length: 8
 	}
 
-	internal int 东三丏与丆丝丟丗丕
+	internal int 丌世丒丌丐东万七且
 	{
 		internal get { } //Length: 7
 	}
 
-	internal 丄专丟丆丕且丛三业 丝不丕万业不世万万
+	internal bool 丑专丒丝东丈下丞业
 	{
 		internal get { } //Length: 8
+	}
+
+	internal bool 丞且丘丒丐丙丗丄下
+	{
+		internal get { } //Length: 283
 	}
 
 	public AccumulativeProgressView() { }
@@ -112,56 +114,62 @@ internal sealed class AccumulativeProgressView : BaseProgressView
 
 	protected virtual void OnEnable() { }
 
+	public override void ShowEventOverDialog(一丄与丒丐丌丆万丅 丛丞七不上丘丒丆上, 七丗丛丁丗与三不万 丘万丗丙丆丟丒丂万) { }
+
+	public override void ShowEventOverDialog() { }
+
 	public void U_Boost() { }
 
 	public void U_HideBoost() { }
 
 	public void U_ToBattle() { }
 
-	private void 丁业且丛东丄七丂丙() { }
+	internal 丈丂专业一业丞丅丁 一丒东丁七丒丑丕丞() { }
 
-	internal int 丁丞丂丞丗丑且丟一() { }
+	private void 一业七丆下不上丝丌() { }
 
-	internal bool 丂丛丁东七丌东上丘() { }
-
-	protected virtual void 丆丁丙下万丛且丟一() { }
-
-	private void 丆丛丝专丐东且丘三(int 丙丝不一且一七下丈) { }
-
-	private void 万丆丗三丈下丟丗万(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }
-
-	private void 三一丘专上上丑丆丏(AccumulativeProgressCellView 丝丅上且丂七丝丅上) { }
-
-	protected virtual List<与丙丐丄丟万丏专东> 上万丌丘丛丟丏万丙() { }
-
-	internal 丄专丟丆丕且丛三业 丌下丂丑丏丛丅世丁() { }
-
-	internal bool 丏丏万丒丟上世丙丙() { }
-
-	private void 丑下丑丅丌专且丏丐() { }
-
-	private void 丗丟丌丂一丐专丏与(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
-
-	protected virtual void 且与丂世丟丝丅专丝() { }
-
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
-
-	private void 丘丈丟丒世业下丏丙() { }
-
-	private void 丘丏且丈丌丟业丑一(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
-
-	private void 业丞东丁丞丁三一不() { }
+	internal int 七丂丞丈丝业丅丙且() { }
 
 	[CompilerGenerated]
-	internal static void 丛丕业丅七丌丁丁丏(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄丌上七丐上丞七东(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 东不丈丐丅丛世丁万(AccumulativeProgressCellView 丝丅上且丂七丝丅上) { }
+	protected virtual void 万丈丘丛丕丞与专丘() { }
 
-	private void 东丛一丅丘丘丆丌丝() { }
+	private void 万丕七丙七丘丑七且(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
+
+	private void 三丛丄丁丛丟丕丂专() { }
+
+	private void 丏丄丙丁丛与业专丑(int 丑上丝丗丘业丂丐丞) { }
+
+	internal bool 丐丝与与东丅丄丑丘() { }
 
 	[CompilerGenerated]
-	internal static void 丝与且专与丒世丗三(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal static void 专三与下与一不丁丟(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丝且不丄下专丅业上() { }
+	private void 专丐上丙下世丄丆丒() { }
+
+	private void 专丘东丏丑下丁丂丙() { }
+
+	internal bool 且丌且丏东上一上丗() { }
+
+	private void 世丘下丁三专丈丕丗(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }
+
+	private void 丘丅丏不且万万丗下() { }
+
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
+
+	internal bool 丘与一丙上三丏丑丏() { }
+
+	private void 丙上丈丞下东业丒下(AccumulativeProgressCellView 丁专丂下丁丆七与上) { }
+
+	private void 丛下三专丘丌上上丂(AccumulativeProgressCellView 丁专丂下丁丆七与上) { }
+
+	protected virtual List<万丒万丁丙七丅上丐> 东丕丕丕丄丞丞一丈() { }
+
+	private void 丝丙上不不三上一上() { }
+
+	protected virtual void 丟一丈丙丑万上丗丙() { }
+
+	private void 丟上丙丑世丒丐丗丁(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

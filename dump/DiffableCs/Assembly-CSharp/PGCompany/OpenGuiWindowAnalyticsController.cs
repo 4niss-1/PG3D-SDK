@@ -3,21 +3,21 @@ namespace PGCompany;
 internal class OpenGuiWindowAnalyticsController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static bool <丘丄万丂与丌丒丁丞>k__BackingField; //Field offset: 0x0
-	private const float 丞丏世万东不三东不; //Field offset: 0x0
-	private const int 丒丂丅三不丅丟三且; //Field offset: 0x0
-	private const int 业不丘丙丄世丒且且; //Field offset: 0x0
-	private static OpenGuiWindowAnalyticsController 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
-	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x20
-	private List<String> 丈丆万丄万丄丄七丏; //Field offset: 0x28
-	private float 丗丘不丘三丒丂与下; //Field offset: 0x30
+	private static bool <丈与丞丂丞丞丄一丅>k__BackingField; //Field offset: 0x0
+	private const float 七东业丑丁专且万丌; //Field offset: 0x0
+	private const int 一一丗丑丕丕丂且万; //Field offset: 0x0
+	private const int 丅丏丄七丑丝丛业丁; //Field offset: 0x0
+	private static OpenGuiWindowAnalyticsController 丏世丑丌且丂业丒世; //Field offset: 0x8
+	private int 丗上丌世丗丛丅丈东; //Field offset: 0x20
+	private List<String> 不丞上丁丌丅丄东丁; //Field offset: 0x28
+	private float 丁丅丄丐丈丌丝丏丂; //Field offset: 0x30
 
-	internal static OpenGuiWindowAnalyticsController 丑一三丏不丞上丅万
+	internal static OpenGuiWindowAnalyticsController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 375
 	}
 
-	internal static bool 丞丝三丌丅丞丆丅一
+	internal static bool 丒七丏丗丟东不丗丆
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 78
@@ -31,20 +31,20 @@ internal class OpenGuiWindowAnalyticsController : MonoBehaviour
 
 	private void LateUpdate() { }
 
-	private void OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
-
-	private void 丄专丗丑丘丄丙一丈() { }
+	private void OnApplicationPause(bool 丆丕一丕丗不且丟三) { }
 
 	[CompilerGenerated]
-	internal static bool 丆东丌三丘丅丛丛丞() { }
+	internal static bool 万万不上与七丌丛专() { }
 
-	internal void 上丗丐丏丘三东东七() { }
-
-	private void 丌丒三丈东业下上丄(string 丆且丟丝丟丛丕丐丒) { }
-
-	internal static OpenGuiWindowAnalyticsController 丌丗丆丌不丑丝世下() { }
+	private void 丑丕丑业与下丁丁一() { }
 
 	[CompilerGenerated]
-	internal static void 丏丞丘丙三丕万丅东(bool 丞丟丙丅下万丒丙七) { }
+	internal static void 丒七且丈丌丙业三上(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal static OpenGuiWindowAnalyticsController 专丅丈丅丗七一丕丛() { }
+
+	internal void 丙丌与三丐不且丈丅() { }
+
+	private void 丞丌世三不三一七业(string 丛一丕七丒丁丁一丂) { }
 
 }

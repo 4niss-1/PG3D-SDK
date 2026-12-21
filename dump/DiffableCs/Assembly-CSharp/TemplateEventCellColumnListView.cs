@@ -3,13 +3,13 @@
 internal sealed class TemplateEventCellColumnListView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘且万上丂丘万丐丛
+	private sealed class 丈丏丏丐东丝七丄丄
 	{
-		public 与丙丐丄丟万丏专东 cell; //Field offset: 0x10
+		public 万丒万丁丙七丅上丐 cell; //Field offset: 0x10
 
-		public 丘且万上丂丘万丐丛() { }
+		public 丈丏丏丐东丝七丄丄() { }
 
-		internal bool 丞丟丗业业丏丁丘丏(TemplateEventCellColumnView x) { }
+		internal bool 丏与与专丟丕丁且丙(TemplateEventCellColumnView x) { }
 
 	}
 
@@ -33,36 +33,36 @@ internal sealed class TemplateEventCellColumnListView : PGBehaviour
 	internal float defaultCellOffset; //Field offset: 0x84
 	[SerializeField]
 	internal float scrollSpeed; //Field offset: 0x88
-	private List<上不业东东丗丒丂丕> 东丝万丆三丞下丛东; //Field offset: 0x90
-	private BaseProgressView 丏丘丐东上丞丏丗不; //Field offset: 0x98
-	protected List<TemplateEventCellColumnView> 丆丌丁丝七丗丈世丆; //Field offset: 0xA0
+	private List<世世万上丐丛丛一丛> 世专下三丟丁丄丂丁; //Field offset: 0x90
+	private BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x98
+	protected List<TemplateEventCellColumnView> 东七一丞丒丁丌丆丐; //Field offset: 0xA0
 
-	internal BaseProgressView 丌专丝下与丟丆不丅
+	internal BaseProgressView 丏丁丒丅丑东丟业丕
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<上不业东东丗丒丂丕> 丛一上丟丌三丏丈三
+	internal List<世世万上丐丛丛一丛> 且下丒丄万与丂丝丑
 	{
 		internal get { } //Length: 8
 	}
 
 	public TemplateEventCellColumnListView() { }
 
-	internal void 七丙丁丈丑丆丂丌下(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, bool 七且丞丂丁丑丙丝丘) { }
+	internal void 上丈下丙丘业丛业丐() { }
 
-	internal BaseProgressView 七丝东业三丒丒丘丛() { }
+	internal List<世世万上丐丛丛一丛> 丐丄丌东专三丞丅丑() { }
 
-	internal void 丄丝不七一丒业且丗() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丅上丅不不丕丝且丙() { }
+	internal void 丒七丆一与不不业世() { }
 
-	internal void 不不下丂且丞不与丞() { }
+	internal BaseProgressView 且万丕丄世丑与丘一() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	internal void 丘丅业丅不丑丟丗丟(List<世世万上丐丛丛一丛> 丙丛不丞丐七丑万东, BaseProgressView 七丒丗丆丞一丑丆丆) { }
 
-	internal void 世丅专与且万丌丗七(List<上不业东东丗丒丂丕> 丐一业丘丟丈与专不, BaseProgressView 丟丏业三专丆七业丌) { }
+	private void 丘三上丈一且万业丝() { }
 
-	internal List<上不业东东丗丒丂丕> 业丛专丆七业东丁丁() { }
+	internal void 丝上丅与丂丞丒丅丏(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, bool 与丟不丅丟丕丈与专) { }
 
 }

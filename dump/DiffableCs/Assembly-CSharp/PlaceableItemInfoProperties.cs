@@ -5,9 +5,9 @@ internal sealed class PlaceableItemInfoProperties : ScriptableObject
 {
 	private static PlaceableItemInfoProperties _instance; //Field offset: 0x0
 	public List<InfoPropertyData> infoPropertiesList; //Field offset: 0x18
-	public Dictionary<世一且专丒丑丌丒与, InfoPropertyData> _infoPropertiesDict; //Field offset: 0x20
+	public Dictionary<世丆丕丞不丘丑丗业, InfoPropertyData> _infoPropertiesDict; //Field offset: 0x20
 
-	public Dictionary<世一且专丒丑丌丒与, InfoPropertyData> InfoPropertiesDict
+	public Dictionary<世丆丕丞不丘丑丗业, InfoPropertyData> InfoPropertiesDict
 	{
 		 get { } //Length: 484
 	}
@@ -19,14 +19,14 @@ internal sealed class PlaceableItemInfoProperties : ScriptableObject
 
 	public PlaceableItemInfoProperties() { }
 
-	public Dictionary<世一且专丒丑丌丒与, InfoPropertyData> get_InfoPropertiesDict() { }
+	public Dictionary<世丆丕丞不丘丑丗业, InfoPropertyData> get_InfoPropertiesDict() { }
 
 	public static PlaceableItemInfoProperties get_Instance() { }
 
-	public static InfoPropertyData 丒丁丕丙丝丗上万丈(PlaceableItemSettings 丏丂丈丂三丑丁丛丆, 世一且专丒丑丌丒与 丂三丞丑丐七下上丐) { }
+	public static InfoPropertyData 丘丌丒丛丅一丞丈下(PlaceableItemSettings 业丏丆丐三七丗丑丌, 世丆丕丞不丘丑丗业 丏专丙丑丈丆世上七) { }
 
-	public static InfoPropertyData 丞万且丛丈丑万丈不(PlaceableItemSettings 丏丂丈丂三丑丁丛丆, 世一且专丒丑丌丒与 丂三丞丑丐七下上丐) { }
+	public static InfoPropertyData 丘丌丒丛丅一丞丈下(世丆丕丞不丘丑丗业 丟东丂丆丕丙丟丝丆, float 丒丂丐丘丂三丅丐丕) { }
 
-	public static InfoPropertyData 丞万且丛丈丑万丈不(世一且专丒丑丌丒与 与丗且上丟丈下不丈, float 丞丟丙丅下万丒丙七) { }
+	public static InfoPropertyData 丝丂七万与丐万丙三(PlaceableItemSettings 业丏丆丐三七丗丑丌, 世丆丕丞不丘丑丗业 丏专丙丑丈丆世上七) { }
 
 }

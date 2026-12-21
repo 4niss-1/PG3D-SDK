@@ -7,19 +7,19 @@ public class TweenAlpha : UITweener
 	public float from; //Field offset: 0x80
 	[Range(0, 1)]
 	public float to; //Field offset: 0x84
-	private bool 丘丞丆与且丑上丄丙; //Field offset: 0x88
-	private UIRect 丐不不丞且丆丛东丑; //Field offset: 0x90
-	private Material 且丗丕下丑丕丁下丘; //Field offset: 0x98
-	private SpriteRenderer 丑上丑丝一东丛丒丁; //Field offset: 0xA0
+	private bool 丆不上丁丅丞丛一一; //Field offset: 0x88
+	private UIRect 不世丐与且丏丄世丘; //Field offset: 0x90
+	private Material 丘丌丆丒丛丘一专专; //Field offset: 0x98
+	private SpriteRenderer 丙下世丘丁丏丗世世; //Field offset: 0xA0
 
 	[Obsolete("Use 'value' instead")]
-	public float 丗丑丝丛不丄业丁万
+	public float 丌丌丏丁一下丕丑业
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
 	}
 
-	public float 丞丟丙丅下万丒丙七
+	public float 丒丂丐丘丂三丅丐丕
 	{
 		 get { } //Length: 351
 		 set { } //Length: 508
@@ -27,22 +27,22 @@ public class TweenAlpha : UITweener
 
 	public TweenAlpha() { }
 
-	public static TweenAlpha Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, float 丗丑丝丛不丄业丁万) { }
+	public static TweenAlpha Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, float 丌丌丏丁一下丕丑业) { }
 
 	public float get_alpha() { }
 
 	public float get_value() { }
 
-	public void set_alpha(float 丞丟丙丅下万丒丙七) { }
+	public void set_alpha(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_value(float 丞丟丙丅下万丒丙七) { }
+	public void set_value(float 丒丂丐丘丂三丅丐丕) { }
 
 	public virtual void SetEndToCurrentValue() { }
 
 	public virtual void SetStartToCurrentValue() { }
 
-	private void 七丝下丏丂丆丛东丄() { }
+	private void 丂丞丕不七丌丒且专() { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
 }

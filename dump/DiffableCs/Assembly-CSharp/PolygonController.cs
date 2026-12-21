@@ -10,7 +10,7 @@ public class PolygonController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丙不业丛万丆上丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丂丏下七且三世丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +30,7 @@ public class PolygonController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丙不业丛万丆上丟(int <>1__state) { }
+		public 丏丂丏下七且三世丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,23 +49,12 @@ public class PolygonController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈万丒丅与一不专业
-	{
-		public bool ready; //Field offset: 0x10
-
-		public 丈万丒丅与一不专业() { }
-
-		internal void 与丛且万东下丆与丆() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丑上丅专丛丄丐丈丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丆丅上与世丒丆丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public 且七丗丑丒万业丒业 weapon; //Field offset: 0x20
-		private 丈万丒丅与一不专业 <>8__1; //Field offset: 0x28
+		public 且丈丆丕丒丒且丁与 weapon; //Field offset: 0x20
+		private 丟丞丏丟丘一丙三丐 <>8__1; //Field offset: 0x28
 		public PolygonController <>4__this; //Field offset: 0x30
 		public bool toggleCamera; //Field offset: 0x38
 		public bool enableGadgets; //Field offset: 0x39
@@ -84,7 +73,7 @@ public class PolygonController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑上丅专丛丄丐丈丁(int <>1__state) { }
+		public 丞丆丅上与世丒丆丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -103,36 +92,47 @@ public class PolygonController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 丆丅三丈丝丕世三丟; //Field offset: 0x0
-	private const string 丘与丑万丈丗丆东下; //Field offset: 0x0
-	private const string 且丗丞丕七丘丅且丆; //Field offset: 0x0
-	private const float 上七丝上万与业不万; //Field offset: 0x0
-	internal static PolygonController 上业三三专丝世业世; //Field offset: 0x8
+	private sealed class 丟丞丏丟丘一丙三丐
+	{
+		public bool ready; //Field offset: 0x10
+
+		public 丟丞丏丟丘一丙三丐() { }
+
+		internal void 丗丗丘一一丄上下丞() { }
+
+	}
+
+	[CompilerGenerated]
+	private static Action 上万一丙丘丂东丆丙; //Field offset: 0x0
+	private const string 丘一七丌下丙丙丑丒; //Field offset: 0x0
+	private const string 世世丂且丕丌丙丕丑; //Field offset: 0x0
+	private const float 丏一不万七丌丝丐一; //Field offset: 0x0
+	internal static PolygonController 三丄丌丛丏丅与丗丏; //Field offset: 0x8
 	public static List<String> MobList; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action<Boolean> 丒业丆下业三丆丛专; //Field offset: 0x18
+	private static Action<Boolean> 丞丏与万丛丗丝东七; //Field offset: 0x18
 	public bool inPolygon; //Field offset: 0x20
-	private PolygonPrefab 丘丂万丂丝七丝丈丛; //Field offset: 0x28
-	private List<BaseBot> 丆丘三业一丆七丈丑; //Field offset: 0x30
+	private PolygonPrefab 丕丈丕丑且丈丗丂丘; //Field offset: 0x28
+	private List<BaseBot> 丏万七三东上丛丐丁; //Field offset: 0x30
 	[SerializeField]
 	private int _maxCountBot; //Field offset: 0x38
-	private string 丁丑与专丘七丌一专; //Field offset: 0x40
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x48
-	private bool 且丗丒下七丞丌丘丘; //Field offset: 0x50
-	internal bool 丘丒丄专专丆一不一; //Field offset: 0x51
+	private string 七东与丏丒丏丌丈丙; //Field offset: 0x40
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x48
+	private bool 丐丕丈三丈丞下丕丆; //Field offset: 0x50
+	internal bool 丙不丏下丈丝且丞丛; //Field offset: 0x51
 	[SerializeField]
 	private List<HealthModify> _healthMultipler; //Field offset: 0x58
-	private bool 专丟丆东与丄七丂丅; //Field offset: 0x60
-	private 丗丅丘丕丌丏下上三 一七专下一丛且一七; //Field offset: 0x68
-	private 丗丅丘丕丌丏下上三 丛丟丂丑丁丑丁丈丛; //Field offset: 0x70
-	internal GameObject 丗丗丞丕业丐丞丏丗; //Field offset: 0x78
-	private GameObject 丈丟丞丘丐丒一丘丙; //Field offset: 0x80
-	private Coroutine 丅不丐三一丅万丐三; //Field offset: 0x88
-	private Coroutine 与丄丈丅丄一业丑丟; //Field offset: 0x90
-	private List<三东不丁丟丛专一丝> 丘丈丄丄丏万丄丌丄; //Field offset: 0x98
-	private int 业丆丌丑丞丄丄丙丗; //Field offset: 0xA0
+	private bool 上下一丞丒丄丅专东; //Field offset: 0x60
+	private 万丈三丝丞丄丅丝丗 三丞丑上一万丙丘一; //Field offset: 0x68
+	private 万丈三丝丞丄丅丝丗 一丁丆丐且与七且万; //Field offset: 0x70
+	internal GameObject 丂万专东万丈丌业丘; //Field offset: 0x78
+	private GameObject 三下丒三且七丙丌丕; //Field offset: 0x80
+	private Coroutine 下且丞丟上丝丄丞丘; //Field offset: 0x88
+	private Coroutine 丐丒丈丙且七世业东; //Field offset: 0x90
+	private List<丞丟东丕丞下一丛丘> 下专三丅世一丐丁世; //Field offset: 0x98
+	private int 且下丌一上丒业丐业; //Field offset: 0xA0
 
-	internal static event Action 丆丅三丈丝丕世三丟
+	internal static event Action 上万一丙丘丂东丆丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -140,7 +140,7 @@ public class PolygonController : MonoBehaviour
 		internal remove { } //Length: 238
 	}
 
-	public static event Action<Boolean> 丒业丆下业三丆丛专
+	public static event Action<Boolean> 丞丏与万丛丗丝东七
 	{
 		[CompilerGenerated]
 		 add { } //Length: 261
@@ -148,14 +148,14 @@ public class PolygonController : MonoBehaviour
 		 remove { } //Length: 261
 	}
 
-	internal bool 丂丂且业丏且丄业下
-	{
-		internal get { } //Length: 80
-	}
-
-	internal 丗丅丘丕丌丏下上三 丞丛丘丒丘万丛业且
+	internal 万丈三丝丞丄丅丝丗 丈丂下丞一丌丄下业
 	{
 		internal get { } //Length: 166
+	}
+
+	internal bool 丗丒丝万专丅丅业丑
+	{
+		internal get { } //Length: 80
 	}
 
 	private static PolygonController() { }
@@ -163,59 +163,59 @@ public class PolygonController : MonoBehaviour
 	public PolygonController() { }
 
 	[CompilerGenerated]
-	public static void add_ActivatePolygon(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public static void add_ActivatePolygon(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Awake() { }
 
 	public void ExitFromPolygon() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public static void remove_ActivatePolygon(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	public static void remove_ActivatePolygon(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丄丂与丅一丁万丈丞() { }
+	internal bool 丂丕丆丆丏丗丛丗丂() { }
 
-	private void 丅七丝下丌丟万丈丟(bool 丅丐丛丛丞丟万丆丕) { }
+	internal 万丈三丝丞丄丅丝丗 丄一东丁丙丂丑丕专() { }
 
-	[CompilerGenerated]
-	internal static void 丆丛丄丕业三丏专且(Action 丞丟丙丅下万丒丙七) { }
-
-	internal bool 万丂丌丙上七丆丅丟() { }
-
-	[IteratorStateMachine(typeof(丄丙不业丛万丆上丟))]
-	private IEnumerator 丈下一丑三丆丟上一() { }
+	internal void 上一丆丛三专万丕与(且丈丆丕丒丒且丁与 三丞丂丆三业专丂丈, bool 万丅丌丏丏世丞下且 = true, bool 丘丑丂丙与专业丒丂 = false) { }
 
 	[CompilerGenerated]
-	internal static void 三七丞丒丘丁且丘丕(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下专丙且业万且丐业(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 三三丞丝丗丁丌七丒() { }
+	private BaseBot 丌与丝丅七丛不丒丝() { }
 
-	internal Transform 下三七世丄三丒丛业() { }
+	private void 丌丏丄丁丗丄一丏丝() { }
 
-	internal void 丌与与丞丕丆丕七三() { }
+	internal Transform 丏丌丞丕东上一丛万() { }
 
-	private void 不上丙一七专丆丐万(BaseBot 丗上丟丙丏且七丒万) { }
+	internal float 丏丘万丆丛万三丌丁() { }
 
-	internal void 不专丆一丁丙七上一() { }
+	[IteratorStateMachine(typeof(丏丂丏下七且三世丞))]
+	private IEnumerator 丑丞丛业一丒丁丐丑() { }
 
-	internal float 不丗不丘世不丁丁丕() { }
+	private void 专丙一丁丝丑七丆一(且丈丆丕丒丒且丁与 三丞丂丆三业专丂丈, bool 万丅丌丏丏世丞下且, bool 丘丑丂丙与专业丒丂) { }
 
-	private void 丏且丈万七丒丏丝丌() { }
+	private void 专丛丟丅三不丘万丛() { }
 
-	internal void 丐丕丂丌世丂世且丘(且七丗丑丒万业丒业 丙一下丒丗万一三丐, bool 一世专丗与丄丟丂丂 = true, bool 不丙一不与且丛丑下 = false) { }
+	[IteratorStateMachine(typeof(丞丆丅上与世丒丆丘))]
+	private IEnumerator 丗且丟丏丛丄专丏不(且丈丆丕丒丒且丁与 三丞丂丆三业专丂丈, bool 万丅丌丏丏世丞下且, bool 丘丑丂丙与专业丒丂) { }
 
-	[IteratorStateMachine(typeof(丑上丅专丛丄丐丈丁))]
-	private IEnumerator 丙与丌丕丟丙丆丟丛(且七丗丑丒万业丒业 丙一下丒丗万一三丐, bool 一世专丗与丄丟丂丂, bool 不丙一不与且丛丑下) { }
+	[CompilerGenerated]
+	internal static void 丕七七下丄丁三东丘(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private BaseBot 业东与且丂下丞东丑() { }
+	internal void 业丘且世丕万丐丑丝() { }
 
-	private void 丛丆万与专丆丄丐业(且七丗丑丒万业丒业 丙一下丒丗万一三丐, bool 一世专丗与丄丟丂丂, bool 不丙一不与且丛丑下) { }
+	private void 丛丄丑万丆丘丄丁上(BaseBot 三专三与丝丏不丏丟) { }
 
-	internal 丗丅丘丕丌丏下上三 丞万丈丐丌丁三丘丂() { }
+	private void 丛丙世丘丟丅下上丙() { }
 
-	private void 丟下丛专丘丘七丐丅() { }
+	private void 东丄丂丄丞丕不丙且(bool 世丙丑丆丅丌万丟下) { }
+
+	private void 东下不与丌丛世丗下() { }
+
+	internal void 丟丑丑与丐丈丅丑丕() { }
 
 }

@@ -11,10 +11,10 @@ public class JumpTouchButton : TouchButton
 	public GameObject blockedJump; //Field offset: 0xB8
 	public GameObject circle; //Field offset: 0xC0
 	public GameObject backGround; //Field offset: 0xC8
-	private bool 三万万丝丙丌丟丟丂; //Field offset: 0xD0
-	private float 下三万丈丄丄丙丄丑; //Field offset: 0xD4
-	private float 专且业丙丐丝丙丘丒; //Field offset: 0xD8
-	private bool 丛丛丅上丏丏业丘丟; //Field offset: 0xDC
+	private bool 一专世丄丟下丆丟下; //Field offset: 0xD0
+	private float 三七丝一万丏丌下下; //Field offset: 0xD4
+	private float 一业丄丁世上丏丏不; //Field offset: 0xD8
+	private bool 与丑七七丌业丌丄不; //Field offset: 0xDC
 
 	public JumpTouchButton() { }
 
@@ -24,6 +24,6 @@ public class JumpTouchButton : TouchButton
 
 	public virtual bool IsActive() { }
 
-	public virtual void SetPressed(bool 且不丘丞七丞丐七丛) { }
+	public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }
 
 }

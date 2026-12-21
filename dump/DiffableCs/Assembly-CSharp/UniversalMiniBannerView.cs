@@ -8,17 +8,17 @@ internal class UniversalMiniBannerView : PGBehaviour
 	private GameObject _timerUIHolder; //Field offset: 0x58
 	[SerializeField]
 	private TagSpecificObject _tagSpecificObject; //Field offset: 0x60
-	private UniversalMiniBannerListUI 专与与丕丆专与上三; //Field offset: 0x68
-	private UniversalMiniBannerData 且丟下丝上丈一且丛; //Field offset: 0x70
+	private UniversalMiniBannerListUI 丏丌丄且万丁丞专一; //Field offset: 0x68
+	private UniversalMiniBannerData 东丄世专东丕下且丅; //Field offset: 0x70
 
-	internal UniversalMiniBannerData 丝丄三不下丅丕丈丟
-	{
-		internal get { } //Length: 5
-	}
-
-	protected override Func<Int32, String> 丞丌丈丗一丏一丂且
+	protected override Func<Int32, String> 丄丈东丅七丕丞专丅
 	{
 		 get { } //Length: 3
+	}
+
+	internal UniversalMiniBannerData 万丄丟丞丙丙丂丗丅
+	{
+		internal get { } //Length: 5
 	}
 
 	public UniversalMiniBannerView() { }
@@ -27,14 +27,14 @@ internal class UniversalMiniBannerView : PGBehaviour
 
 	protected override void OnEnable() { }
 
-	protected override Func<Int32, String> 上丗业丌丛丂下丕丘() { }
+	protected override Func<Int32, String> 丈丒丝一丅万专与三() { }
 
-	internal override void 与丄丆丞与丙丙丄丅() { }
+	internal override void 丒丝专下专丐丛丛专() { }
 
-	internal override void 丒丁万丄与丕一专丆() { }
+	internal override void 丘丅业丅不丑丟丗丟(UniversalMiniBannerData 丈丌与万丝丕丂丟专) { }
 
-	internal override void 世丅专与且万丌丗七(UniversalMiniBannerData 丝丗丅业专丆丑专丘) { }
+	internal UniversalMiniBannerData 东丑丕万丆丅丅与业() { }
 
-	internal UniversalMiniBannerData 丝丐丄丝一丈下东下() { }
+	internal override void 丞下上世丗丏业世专() { }
 
 }

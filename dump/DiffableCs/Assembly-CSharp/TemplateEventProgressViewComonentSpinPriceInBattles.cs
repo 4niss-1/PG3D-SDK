@@ -10,9 +10,9 @@ internal sealed class TemplateEventProgressViewComonentSpinPriceInBattles : Temp
 	private UILabel currentSpinsLabel; //Field offset: 0x68
 	[SerializeField]
 	private UILabel battlesToNextSpinLabel; //Field offset: 0x70
-	private 丈丌三丏丂上丟东丒 丞丕一丞丕丝丐丕上; //Field offset: 0x78
+	private 丛丝丌丟丆丕且丐一 下丅丁丗丌三丄丕丑; //Field offset: 0x78
 
-	internal 丈丌三丏丂上丟东丒 世业丘丞专丞专丘丄
+	internal 丛丝丌丟丆丕且丐一 丁丙与丘丛三丈丄丌
 	{
 		internal get { } //Length: 5
 	}
@@ -23,14 +23,14 @@ internal sealed class TemplateEventProgressViewComonentSpinPriceInBattles : Temp
 
 	private void OnEnable() { }
 
-	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 丕世上丌丆丌丑丆且) { }
+	internal 丛丝丌丟丆丕且丐一 丁丛丘世上丛丞丂丅() { }
 
-	internal 丈丌三丏丂上丟东丒 丅丅丏丘与丅万万丑() { }
+	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丅丆丏丄七丂丑世七) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丏丛丈世丏丞不丛丞(七丗丛丁丗与三不万 丅丆丏丄七丂丑世七) { }
 
-	private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 丕世上丌丆丌丑丆且) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }
 
 }

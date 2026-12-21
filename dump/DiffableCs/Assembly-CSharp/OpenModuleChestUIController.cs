@@ -2,9 +2,9 @@
 
 public class OpenModuleChestUIController : MonoBehaviour
 {
-	private OnOpenModuleChestUI 与丐丘丄丒丒丈丌丁; //Field offset: 0x20
+	private OnOpenModuleChestUI 一丈下丁丘丌三不丟; //Field offset: 0x20
 
-	private OnOpenModuleChestUI 下与丄丟丛丈七丗上
+	private OnOpenModuleChestUI 不丆且丌丒三丈丄丟
 	{
 		private get { } //Length: 288
 	}
@@ -15,8 +15,8 @@ public class OpenModuleChestUIController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private OnOpenModuleChestUI 丑丗且上丁丟下不万() { }
+	private OnOpenModuleChestUI 上丆丌丙下丙丞丘七() { }
 
-	private void 丘丏业丏丛不一丘丌(丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝, List<OfferItem> 丗丂下丐东下一三丅) { }
+	private void 东丌丏丛丆丁业上丏(丙万丌丆专下世丕专 丕七丏丞丕丏业丗万, List<OfferItem> 丂丅丞一与丆丏丏七) { }
 
 }

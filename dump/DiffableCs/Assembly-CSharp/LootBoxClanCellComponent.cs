@@ -5,7 +5,7 @@ internal sealed class LootBoxClanCellComponent : SPViewComponentBase
 	public sealed class DevisionViewData
 	{
 		[SerializeField]
-		internal 与丟专丟丑丘丂上丆 division; //Field offset: 0x10
+		internal 与丒丟三丆不不丙丗 division; //Field offset: 0x10
 		[SerializeField]
 		internal List<GameObject> gameObjects; //Field offset: 0x18
 
@@ -42,8 +42,8 @@ internal sealed class LootBoxClanCellComponent : SPViewComponentBase
 
 	public LootBoxClanCellComponent() { }
 
-	public void SetDivisionView(与丟专丟丑丘丂上丆 丗丏丏丛丈丞东丅万) { }
+	public void SetDivisionView(与丒丟三丆不不丙丗 世丗丐不业专丘万丒) { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 }

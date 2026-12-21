@@ -2,22 +2,22 @@
 
 internal sealed class PortaliumPickUpObject : PickUpObject
 {
-	private Vector3 三丞与丘丐丌下世上; //Field offset: 0x80
-	private Vector3 专丄丝丕丑专丐下丟; //Field offset: 0x8C
-	private Vector3 丂三万丞上世世丒丞; //Field offset: 0x98
-	private float 且丂丙三丙丒丈不世; //Field offset: 0xA4
-	private bool 不且不丛丘丈世上丘; //Field offset: 0xA8
+	private Vector3 丝丑丝丕丆丑世丗丄; //Field offset: 0x80
+	private Vector3 丝丏丙三万不世丞丄; //Field offset: 0x8C
+	private Vector3 与七丄且丒丌丐万与; //Field offset: 0x98
+	private float 丑七丆丘丛东丙丆丂; //Field offset: 0xA4
+	private bool 丁上专世三丄丂业丂; //Field offset: 0xA8
 
 	public PortaliumPickUpObject() { }
 
 	public virtual void AddToPlayer() { }
 
-	private float 丄丟丌世丄丌下丕丕(Vector3 丝丈丒丑丕丕世三上, Vector3 丆丅专丕与万丐丅丝) { }
+	private float 丅一业丙丗三丆下丒(Vector3 丆丕且与丂丈丂丌上, Vector3 三丙丟丝且万丌下世) { }
 
-	private void 丅丝专丏上丟丂丞丗() { }
+	internal void 不丞丏丆东不不三丈(Vector3 七万丁丞丒丒丘丛万) { }
 
-	private void 丈丟世丘丈丑丏丈下() { }
+	private void 丏丟丅丛丙三丟七下() { }
 
-	internal void 丏丅世三丄丘上下丗(Vector3 上丁丄东专丅丂丏下) { }
+	private void 丞东东丛丞丗丛丆丆() { }
 
 }

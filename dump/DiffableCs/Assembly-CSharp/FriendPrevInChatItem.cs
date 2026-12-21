@@ -12,18 +12,18 @@ public class FriendPrevInChatItem : MonoBehaviour
 	public string playerID; //Field offset: 0x48
 	public GameObject newMessageObj; //Field offset: 0x50
 	public UILabel countNewMessageLabel; //Field offset: 0x58
-	private int 丞丅七不丕丕丁丟世; //Field offset: 0x60
+	private int 丕丐丂一一丑且丕且; //Field offset: 0x60
 	public int myWrapIndex; //Field offset: 0x64
-	internal bool 下丙业丑丅丒丂丒专; //Field offset: 0x68
+	internal bool 丟丞一与不一丝丐万; //Field offset: 0x68
 	[SerializeField]
 	private GameObject _crownGo; //Field offset: 0x70
 
-	internal Transform 丁七上丈三一丒丗丌
+	internal Transform 专下丒丄与一丞丛丅
 	{
 		internal get { } //Length: 5
 	}
 
-	internal Transform 业七丛与丕上万且丈
+	internal Transform 专且下丈丞丁丁丙丐
 	{
 		internal get { } //Length: 5
 	}
@@ -36,12 +36,12 @@ public class FriendPrevInChatItem : MonoBehaviour
 
 	public void UpdateCountNewMessage() { }
 
-	internal Transform 丅七丗丕上三一丈下() { }
+	private int 七丘丌丆丁丑三丁专() { }
 
-	internal void 万丑丘丙三且丄丌东(bool 丅丐丛丛丞丟万丆丕) { }
+	internal Transform 上三丑七丙丐一一丘() { }
 
-	internal Transform 世丌三丕不丐世丂三() { }
+	internal Transform 不丌丂不不专东丝丒() { }
 
-	private int 丞丂三丗丁一万丛与() { }
+	internal void 与丕丂丂万世丑与丞(bool 世丙丑丆丅丌万丟下) { }
 
 }

@@ -10,19 +10,19 @@ internal class PixelPassTaskCellViewBase : PGBehaviour
 	private int holderSize; //Field offset: 0x60
 	[SerializeField]
 	protected Transform rewardParticlesParent; //Field offset: 0x68
-	private 上丗丑丛世丕万丗丏 东丗丆丒丟丛七丆东; //Field offset: 0x70
+	private 丆丕不丆丝世一下丕 且丘丘丄丁东世三万; //Field offset: 0x70
 
-	internal 上丗丑丛世丕万丗丏 且丘专业丕丝专不业
+	internal 丆丕不丆丝世一下丕 三丑世丈丙丘丂万丞
 	{
 		internal get { } //Length: 5
 	}
 
 	public PixelPassTaskCellViewBase() { }
 
-	internal 上丗丑丛世丕万丗丏 万丆丌丙且丘业丄丅() { }
+	internal 丆丕不丆丝世一下丕 丅丐丟丂丐专与上丛() { }
 
-	internal override void 丒丁万丄与丕一专丆() { }
+	internal override void 丒丝专下专丐丛丛专() { }
 
-	internal override void 世丅专与且万丌丗七(上丗丑丛世丕万丗丏 丅三东丈三丌业万丞) { }
+	internal override void 丘丅业丅不丑丟丗丟(丆丕不丆丝世一下丕 不丑东七东丝下丂丟) { }
 
 }

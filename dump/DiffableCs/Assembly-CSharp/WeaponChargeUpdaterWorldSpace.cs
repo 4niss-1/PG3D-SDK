@@ -35,7 +35,7 @@ internal sealed class WeaponChargeUpdaterWorldSpace : PGBehaviour
 	[SerializeField]
 	[Tooltip("скорость, с которой уменьшается шкала бара")]
 	private float fillDownSpeed; //Field offset: 0x80
-	private WeaponSounds 丒一丅一丂不丆丞上; //Field offset: 0x88
+	private WeaponSounds 东丗东丘丝丙丟丆丆; //Field offset: 0x88
 
 	public WeaponChargeUpdaterWorldSpace() { }
 
@@ -43,8 +43,8 @@ internal sealed class WeaponChargeUpdaterWorldSpace : PGBehaviour
 
 	private void Update() { }
 
-	private void 下与丞下丗丂丙丏丌(float 丏上丑不丘且下一丟) { }
+	private void 世与丙上业丙丁丅丟(float 东三丙东不七丏丆丘) { }
 
-	private void 丗丈丘丁丌丟丝丘丑(float 丏上丑不丘且下一丟) { }
+	private void 丝丂万上丄万丑下丈(float 东三丙东不七丏丆丘) { }
 
 }

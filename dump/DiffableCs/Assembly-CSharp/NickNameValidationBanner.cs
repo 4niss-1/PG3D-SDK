@@ -2,7 +2,7 @@
 
 internal sealed class NickNameValidationBanner : BannerWindow
 {
-	private static NickNameValidationBanner 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static NickNameValidationBanner 丏世丑丌且丂业丒世; //Field offset: 0x0
 	public static bool needShow; //Field offset: 0x8
 	public static bool showSecondStepOnStart; //Field offset: 0x9
 	public GameObject messagePanel; //Field offset: 0x1A0
@@ -14,24 +14,24 @@ internal sealed class NickNameValidationBanner : BannerWindow
 	public UIInput inputField; //Field offset: 0x1D0
 	public UILabel proposedNameLabel; //Field offset: 0x1D8
 
-	internal static bool 丁不七且丞世一三与
-	{
-		internal get { } //Length: 190
-	}
-
-	internal static bool 丆不丕丄七丕专下丗
+	internal static bool 一丈丂专丏与丒且丟
 	{
 		internal get { } //Length: 55
 	}
 
-	internal static bool 上丏丝世丁丙三丝专
+	internal static bool 丁丏七世丑丝一丕七
 	{
-		internal get { } //Length: 503
+		internal get { } //Length: 190
 	}
 
-	internal static NickNameValidationBanner 丑一三丏不丞上丅万
+	internal static NickNameValidationBanner 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 54
+	}
+
+	internal static bool 且丅世东下丅东丙业
+	{
+		internal get { } //Length: 503
 	}
 
 	public NickNameValidationBanner() { }
@@ -52,16 +52,16 @@ internal sealed class NickNameValidationBanner : BannerWindow
 
 	public virtual void Show() { }
 
-	public static void ShowNickNameValidation(bool 丂丑丂丒丏丘丌与不 = false) { }
+	public static void ShowNickNameValidation(bool 丟上世丌丄丛且丝丕 = false) { }
 
-	internal static void 丈且丛丗丆万丆丆丙() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	internal static NickNameValidationBanner 丌丗丆丌不丑丝世下() { }
+	internal static bool 丏丝丂万专七丌丂三() { }
 
-	internal static bool 丏丂丆丅业丅丐专丆() { }
+	internal static bool 丒丄与丂与下丌丘丈() { }
 
-	internal static bool 且丕丕丈一下业下丅() { }
+	internal static NickNameValidationBanner 专丅丈丅丗七一丕丛() { }
 
-	internal static bool 丘不丂与三丕丅业与() { }
+	internal static void 且东丛丕专丙七三丒() { }
 
 }

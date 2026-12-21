@@ -2,7 +2,7 @@
 
 public class WindowWithOkButton : MonoBehaviour
 {
-	private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x20
+	private IDisposable 专丏丁丛丗业东丘且; //Field offset: 0x20
 
 	public WindowWithOkButton() { }
 

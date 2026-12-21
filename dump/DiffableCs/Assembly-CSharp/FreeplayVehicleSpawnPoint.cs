@@ -13,7 +13,7 @@ internal sealed class FreeplayVehicleSpawnPoint : PGBehaviour
 	internal int vehicleLevelUp; //Field offset: 0x60
 	[HideInInspector]
 	[SerializeField]
-	internal 下丞丂丒丂业上丒万 transportType; //Field offset: 0x64
+	internal 丂不丌丐丙丙一丂专 transportType; //Field offset: 0x64
 
 	public FreeplayVehicleSpawnPoint() { }
 

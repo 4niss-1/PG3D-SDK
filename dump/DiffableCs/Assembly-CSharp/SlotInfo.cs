@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-public class SlotInfo : 丈世丒与丂上丂丞丛
+public class SlotInfo : 三丆丑三丞下丘不丁
 {
-	private 丑丑丗丂丝丗丕三专 _countGift; //Field offset: 0x10
+	private 丅丂丈丄丆丟专丟万 _countGift; //Field offset: 0x10
 	[HideInInspector]
 	public List<GiftCategory> gifts; //Field offset: 0x18
 	public GiftInfo gift; //Field offset: 0x20
@@ -47,7 +47,7 @@ public class SlotInfo : 丈世丒与丂上丂丞丛
 
 	public SlotInfo() { }
 
-	public SlotInfo(SlotInfo 丒丞三丘且丗丕丂七) { }
+	public SlotInfo(SlotInfo 丟丈业一东世上七丐) { }
 
 	public GiftCategory get_category() { }
 
@@ -60,17 +60,17 @@ public class SlotInfo : 丈世丒与丂上丂丞丛
 	[CompilerGenerated]
 	public override int get_PositionInScroll() { }
 
-	public void set_CountGift(int 丞丟丙丅下万丒丙七) { }
+	public void set_CountGift(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_PositionInScroll(int 丞丟丙丅下万丒丙七) { }
+	public void set_PositionInScroll(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void 丕丂七丐业丌三丅东() { }
+	internal void 丅丝丐丕丗丂丗丈丒(GiftCategoryType 丟丆丆丐丝丙万丑且) { }
 
-	internal void 丕丂七丐业丌三丅东(SlotInfo 专丈一丑下丆不丟丛) { }
+	public bool 丐丘丏丌丞丗丝丟下() { }
 
-	public bool 丘丘丝丈丟丈丄丌丐() { }
+	public void 丒下丈丈丄三丘丞丑() { }
 
-	internal void 丞东三丁丕丒丈丗丝(GiftCategoryType 丐丄丈业丆七丆不丕) { }
+	internal void 丒下丈丈丄三丘丞丑(SlotInfo 丑丗东世丗丑东丌丌) { }
 
 }

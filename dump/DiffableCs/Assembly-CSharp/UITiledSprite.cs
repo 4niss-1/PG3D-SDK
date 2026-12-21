@@ -4,13 +4,13 @@
 public class UITiledSprite : UISlicedSprite
 {
 
-	public virtual 丏丝丙不丄与下丞专 丐丄丈业丆七丆不丕
+	public virtual 与丆三丗丑三七下丙 丟丆丆丐丝丙万丑且
 	{
 		 get { } //Length: 6
 	}
 
 	public UITiledSprite() { }
 
-	public virtual 丏丝丙不丄与下丞专 get_type() { }
+	public virtual 与丆三丗丑三七下丙 get_type() { }
 
 }

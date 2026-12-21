@@ -4,37 +4,37 @@ namespace Rilisoft;
 internal sealed class BonuseForFirstWinVideoController : AdsRewardWatchController
 {
 	[CompilerGenerated]
-	private sealed class 七丌不丑与东丕与丄
+	private sealed class 丑世丒丂丈丝丝东丐
 	{
 		public Action callback; //Field offset: 0x10
 		public BonuseForFirstWinVideoController <>4__this; //Field offset: 0x18
 
-		public 七丌不丑与东丕与丄() { }
+		public 丑世丒丂丈丝丝东丐() { }
 
-		internal void 丟下与丏不丏七万丘(object sender, 丒业丌丏丒丌三七丘 e) { }
+		internal void 丁丅下丌丞丗丞不丈(object sender, 与丑丕丂丐丑万丝丌 e) { }
 
 	}
 
-	private static BonuseForFirstWinVideoController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
-	private const string 不丁丏丕丑七丛一丟; //Field offset: 0x0
-	private const string 丝丟三业丒丞七丟丞; //Field offset: 0x0
+	private static BonuseForFirstWinVideoController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	private const string 丟丝丝一丈万丙下一; //Field offset: 0x0
+	private const string 丌丙丂丈丙丄且一三; //Field offset: 0x0
 
-	internal int 丂丘丗丞丅丈丂丆丝
-	{
-		internal get { } //Length: 7
-	}
-
-	private static CultureInfo 上丕且丑丗丄丈丒丘
+	private static CultureInfo 丂丗丙丐三丟丂丑与
 	{
 		private get { } //Length: 64
 	}
 
-	internal static BonuseForFirstWinVideoController 丑一三丏不丞上丅万
+	internal static BonuseForFirstWinVideoController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 78
 	}
 
-	protected virtual string 且丙丐丙丞丗丞七丕
+	internal int 丕东不丗丄一上丙三
+	{
+		internal get { } //Length: 7
+	}
+
+	protected virtual string 东丈丕丘丟丅丒三丙
 	{
 		 get { } //Length: 44
 	}
@@ -43,36 +43,36 @@ internal sealed class BonuseForFirstWinVideoController : AdsRewardWatchControlle
 
 	private BonuseForFirstWinVideoController() { }
 
-	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
+	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
 
 	private void Awake() { }
 
-	public virtual void OnEnterWatching(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public virtual void OnEnterWatching(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public virtual void ResetReward(int 与丟丒下上世丒丗上) { }
+	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
 
-	internal bool 丁一丂业丁世丄且丝() { }
+	private static CultureInfo 一上丆丄七业万一七() { }
 
-	internal bool 丄上丐丟业丗丂丁丕(Action 东七下丆且丗东丏丞) { }
+	internal int 丅丑丘不丆丘世丕专() { }
 
-	private static bool 丅丗丁丐丑丛丑丛东(out DateTime 丛丁丐丈不下丑丈丈) { }
+	private static int 下世且一三一专丙丁() { }
 
-	protected virtual string 丌丂上丘丟丌丗东丒() { }
+	internal bool 丏七三丞不丈丑丐下() { }
 
-	internal static BonuseForFirstWinVideoController 丌丗丆丌不丑丝世下() { }
+	protected virtual string 丒且万业丒不丌业丛() { }
 
-	internal int 不丗世东丕与丝丅下() { }
+	internal static BonuseForFirstWinVideoController 专丅丈丅丗七一丕丛() { }
 
-	internal bool 丏丁不丈丄上丈丝业(与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, int 专丟丗且七丙丕与上) { }
+	internal int 且丏丆上丏丅丏丒丁() { }
 
-	private static int 丗与丗丛与不丑不丑() { }
+	internal bool 丕业丟一丝丌世丐丐(Action 与丅丞专丆丈丄且丞) { }
 
-	internal int 且一丆业世专丙不不() { }
+	internal bool 业丕丐万丘不且世丅(丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, int 丌丟万世丛丅丈丒丄) { }
 
-	private int 且丌丂世丐丒丆丄丒() { }
+	internal int 丛下一三世七下丈丌() { }
 
-	private static CultureInfo 业丛三业丅三下丞业() { }
+	private int 东丝丅上丈丛东丘丑() { }
 
-	internal int 东与一丄丒丛丕业丞() { }
+	private static bool 丟丁丌丂丌丅丒上丘(out DateTime 丁丆丑丝丟丑丄丞丒) { }
 
 }

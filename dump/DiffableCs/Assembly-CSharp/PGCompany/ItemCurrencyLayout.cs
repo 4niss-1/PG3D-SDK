@@ -5,9 +5,9 @@ internal sealed class ItemCurrencyLayout : PGBehaviour
 	[SerializeField]
 	private WidgetLayout _widgetLayout; //Field offset: 0x50
 	[SerializeField]
-	private List<东业丞丝一丝丑丈丞> _currencyIds; //Field offset: 0x58
-	private List<丑丑丗丂丝丗丕三专> 丝丗一专丘丁三业丈; //Field offset: 0x60
-	private List<ItemCurrencyUI> 丏东丐丑业不上丌丐; //Field offset: 0x68
+	private List<上一不与三东丌丈丟> _currencyIds; //Field offset: 0x58
+	private List<丅丂丈丄丆丟专丟万> 丘世七丕丐丟三丄丟; //Field offset: 0x60
+	private List<ItemCurrencyUI> 丈丞丂丙丅专专丕且; //Field offset: 0x68
 
 	public ItemCurrencyLayout() { }
 
@@ -19,22 +19,22 @@ internal sealed class ItemCurrencyLayout : PGBehaviour
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
-	private void 丁不丒丏丁万世且专(ItemCurrencyUI 丛丟丆丅丆丞丟丗丁) { }
+	private void 七丒丝七万与丌丞万(专丛丞丅丅且上丒丐 丗丐一丕丏丌丕且丐) { }
+
+	internal void 丒丝专下专丐丛丛专(bool 丗且丒三丑丒丂丆三 = false) { }
 
 	[CompilerGenerated]
-	private void 丈丏丅万丄三三丑丌(东业丞丝一丝丑丈丞 丒丕东丕丏丒丆丁且) { }
+	private void 丗丛丒与丑丟丞丒丞(ItemCurrencyUI 且三业与丅一丐丒丝) { }
 
-	internal void 上丗丐丏丘三东东七() { }
+	internal ItemCurrencyUI 丘七丕上一丌丟丆丈(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	internal void 丒丁万丄与丕一专丆(bool 丒丗丂丝丝丆丁丅丅 = false) { }
+	internal void 丘上上丕三丒专丛丁() { }
 
-	internal void 丗丟丙世专丙上丗丟() { }
+	internal void 丙丌与三丐不且丈丅() { }
 
-	private void 且专丕东丗丅丌且万() { }
+	[CompilerGenerated]
+	private void 业一丒专一上丕丝且(上一不与三东丌丈丟 丟丂丄万丘七一丙丘) { }
 
-	private void 丕丐丕七东丟丆七不(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }
-
-	internal ItemCurrencyUI 丟不丅丙且丈且世丐(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 丞丘业丑三丙专丕上() { }
 
 }

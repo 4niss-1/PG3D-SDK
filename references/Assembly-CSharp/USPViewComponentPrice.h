@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"USPViewComponentPrice"sv, "field"sv, "hideIfCantPurchase"sv, "private bool hideIfCantPurchase; //Field offset: 0x80"sv, "[SerializeField]"sv, 16, 128},
     {"USPViewComponentPrice"sv, "field"sv, "hideIfFree"sv, "private bool hideIfFree; //Field offset: 0x81"sv, "[SerializeField]"sv, 18, 129},
     {"USPViewComponentPrice"sv, "method"sv, "USPViewComponentPrice"sv, "public USPViewComponentPrice() { }"sv, ""sv, 20, -1},
-    {"USPViewComponentPrice"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 22, -1},
+    {"USPViewComponentPrice"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 22, -1},
 }};
 }

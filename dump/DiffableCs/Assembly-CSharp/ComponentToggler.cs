@@ -3,7 +3,7 @@
 internal sealed class ComponentToggler : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丅丂东丁丟丑丌丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丘一一丑业丞业丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class ComponentToggler : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丅丂东丁丟丑丌丞(int <>1__state) { }
+		public 万丘一一丑业丞业丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class ComponentToggler : PGBehaviour
 
 	}
 
-	internal enum 丒七丕丛不丄三下丌 : int
+	internal enum 不丛与丛丐七丌丂丙 : int
 	{
 		None = 0,
 		OnAwake = 1,
@@ -50,9 +50,9 @@ internal sealed class ComponentToggler : PGBehaviour
 	}
 
 	public int delyInFrames; //Field offset: 0x50
-	public 丒七丕丛不丄三下丌 trigger; //Field offset: 0x54
+	public 不丛与丛丐七丌丂丙 trigger; //Field offset: 0x54
 	public List<MonoBehaviour> components; //Field offset: 0x58
-	private Coroutine 丙且万丘不上丑七丝; //Field offset: 0x60
+	private Coroutine 丑丘丏丘丌丄业上丐; //Field offset: 0x60
 
 	public ComponentToggler() { }
 
@@ -64,11 +64,11 @@ internal sealed class ComponentToggler : PGBehaviour
 
 	public void Toggle() { }
 
-	private void 丂丑上专丞丘且七一() { }
+	private void 丌丛丆业与丏丐一丞() { }
 
-	private void 丒丘丞且丏丏丞丆专() { }
+	private void 丏丑世丟丒丄下丈三() { }
 
-	[IteratorStateMachine(typeof(与丅丂东丁丟丑丌丞))]
-	private IEnumerator 丗七丗东七丞且丂上() { }
+	[IteratorStateMachine(typeof(万丘一一丑业丞业丙))]
+	private IEnumerator 业三丅世丒丂丙下世() { }
 
 }

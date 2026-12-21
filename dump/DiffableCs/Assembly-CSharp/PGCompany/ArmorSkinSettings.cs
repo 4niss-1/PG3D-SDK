@@ -51,7 +51,7 @@ public class ArmorSkinSettings : ScriptableObject
 		internal get { } //Length: 19
 	}
 
-	internal 丘丒七万丁丅下且丆 Price
+	internal 丘东丏不丟七丌一一 Price
 	{
 		internal get { } //Length: 84
 	}
@@ -87,7 +87,7 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal Vector3 get_PositionShop() { }
 
-	internal 丘丒七万丁丅下且丆 get_Price() { }
+	internal 丘东丏不丟七丌一一 get_Price() { }
 
 	internal Vector3 get_RotationShop() { }
 
@@ -95,8 +95,8 @@ public class ArmorSkinSettings : ScriptableObject
 
 	internal int get_SkinIndex() { }
 
-	public int 与下下下业业丈三丆() { }
+	public int 上丙丆一一上丙丐丝() { }
 
-	public List<Int32> 丝一丂业丏丂丞且丙() { }
+	public List<Int32> 专丅东丈下丘丏丆丄() { }
 
 }

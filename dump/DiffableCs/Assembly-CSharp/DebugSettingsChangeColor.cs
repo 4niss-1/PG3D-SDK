@@ -11,8 +11,8 @@ internal sealed class DebugSettingsChangeColor : PGBehaviour
 
 	public DebugSettingsChangeColor() { }
 
-	internal void 万丞丁且丐丈七一七() { }
+	internal void 丈丒丂世世丞世丁三() { }
 
-	internal void 三丅丄丈丘一丗丞丅() { }
+	internal void 且丆三且丞万不丑三() { }
 
 }

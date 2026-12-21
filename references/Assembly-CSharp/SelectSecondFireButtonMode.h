@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SelectSecondFireButtonMode"sv, "field"sv, "offSniperModeButton"sv, "public UIToggle offSniperModeButton; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"SelectSecondFireButtonMode"sv, "method"sv, "SelectSecondFireButtonMode"sv, "public SelectSecondFireButtonMode() { }"sv, ""sv, 9, -1},
     {"SelectSecondFireButtonMode"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},
-    {"SelectSecondFireButtonMode"sv, "method"sv, "万丆丙丗七世丅世丟"sv, "private void 万丆丙丗七世丅世丟() { }"sv, ""sv, 13, -1},
-    {"SelectSecondFireButtonMode"sv, "method"sv, "与丂丂丏不世丙丑丁"sv, "private void 与丂丂丏不世丙丑丁(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 15, -1},
-    {"SelectSecondFireButtonMode"sv, "method"sv, "丝丏丌丕专丂世且丑"sv, "private void 丝丏丌丕专丂世且丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 17, -1},
-    {"SelectSecondFireButtonMode"sv, "method"sv, "丝丘丏三丙丐不丛上"sv, "private void 丝丘丏三丙丐不丛上(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 19, -1},
+    {"SelectSecondFireButtonMode"sv, "method"sv, "七丁丐东丅丝世丝丁"sv, "private void 七丁丐东丅丝世丝丁() { }"sv, ""sv, 13, -1},
+    {"SelectSecondFireButtonMode"sv, "method"sv, "丅丑世丗丂丅三下不"sv, "private void 丅丑世丗丂丅三下不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 15, -1},
+    {"SelectSecondFireButtonMode"sv, "method"sv, "丅丙丈丗丏世丟丌不"sv, "private void 丅丙丈丗丏世丟丌不(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 17, -1},
+    {"SelectSecondFireButtonMode"sv, "method"sv, "丌丙下丁丕与上丏丆"sv, "private void 丌丙下丁丕与上丏丆(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 19, -1},
 }};
 }

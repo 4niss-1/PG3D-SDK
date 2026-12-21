@@ -6,28 +6,28 @@ internal class ModuleContextCluesNotEnoughtEnergy : ModuleContextCluesBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, Boolean> <>9__3_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, IEnumerable`1<String>> <>9__3_1; //Field offset: 0x10
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, Boolean> <>9__3_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, IEnumerable`1<String>> <>9__3_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal IEnumerable<String> 下三下丌下丈业上丈(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal bool 万七世与丅丏丑丙三(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
-		internal bool 丞丂上丏丂丗丟且丘(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal IEnumerable<String> 丟丒上万业丄丞丈万(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
 	}
 
 
 	public ModuleContextCluesNotEnoughtEnergy() { }
 
-	private void 丈丑丐七与与上世上(丐丞丗丕丛丘丐万不 东世七丁一万三丗丄, 丞丙丄不东丘下丕丆 下三丄丐丁与业丝丐, string 丂不七丄世万丁丆世) { }
+	private void 与专丂丑丁万七东业(丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅, 丈丅三丂丙丂丗丕七 丆东丟丁丅丏丞下丄, string 丅丅丈东三丈且东世) { }
 
-	internal virtual void 上丗丐丏丘三东东七() { }
+	internal virtual string 丗七丏万丟下一丅丅() { }
 
-	internal virtual void 丗丟丙世专丙上丗丟() { }
+	internal virtual void 丘上上丕三丒专丛丁() { }
 
-	internal virtual string 丛丂丏不丄丗丐丗三() { }
+	internal virtual void 丙丌与三丐不且丈丅() { }
 
 }

@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGTweenerScale"sv, "field"sv, "fromScale"sv, "private Vector3 fromScale; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGTweenerScale"sv, "field"sv, "toScale"sv, "private Vector3 toScale; //Field offset: 0x5C"sv, "[SerializeField]"sv, 8, 92},
     {"PGTweenerScale"sv, "method"sv, "PGTweenerScale"sv, "public PGTweenerScale() { }"sv, ""sv, 10, -1},
-    {"PGTweenerScale"sv, "method"sv, "丂且丑与东七丒东不"sv, "protected virtual void 丂且丑与东七丒东不() { }"sv, ""sv, 12, -1},
-    {"PGTweenerScale"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 14, -1},
-    {"PGTweenerScale"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 16, -1},
-    {"PGTweenerScale"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, AnimationCurve 丈三丗万不丙丙一丝 = null) { }"sv, ""sv, 18, -1},
+    {"PGTweenerScale"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 12, -1},
+    {"PGTweenerScale"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 14, -1},
+    {"PGTweenerScale"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 16, -1},
+    {"PGTweenerScale"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 18, -1},
 }};
 }

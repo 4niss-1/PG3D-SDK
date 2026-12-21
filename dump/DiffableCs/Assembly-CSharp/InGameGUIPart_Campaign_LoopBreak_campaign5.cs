@@ -3,7 +3,7 @@
 public class InGameGUIPart_Campaign_LoopBreak_campaign5 : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丙丆丐丄业丕上丝丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丗七丏丛上丟上丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class InGameGUIPart_Campaign_LoopBreak_campaign5 : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丙丆丐丄业丕上丝丏(int <>1__state) { }
+		public 丏丗七丏丛上丟上丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public class InGameGUIPart_Campaign_LoopBreak_campaign5 : InGameGUIPartContainer
 
 	}
 
-	private const string 丂业世丛丏丘丁丞丏; //Field offset: 0x0
+	private const string 业专且丐丞丄丏丟不; //Field offset: 0x0
 	[SerializeField]
 	private UILabel killMobsLabel; //Field offset: 0x28
 	[SerializeField]
@@ -70,19 +70,19 @@ public class InGameGUIPart_Campaign_LoopBreak_campaign5 : InGameGUIPartContainer
 	[SerializeField]
 	[Tooltip("In seconds")]
 	private Int32[] timerScaleThresholds; //Field offset: 0x88
-	private readonly StringBuilder 七世丄七丄业丞丟丘; //Field offset: 0x90
-	private KeyValuePair<Int32, String> 丘丘与七丒且丛丂与; //Field offset: 0x98
-	private int 上丁上丕丑万丝丒下; //Field offset: 0xA8
-	private float 丆丗世丗丕丟七专丙; //Field offset: 0xAC
-	private bool 丄专丛丗与与丒丌丁; //Field offset: 0xB0
-	private float 不丈丑万丛丅与丑不; //Field offset: 0xB4
+	private readonly StringBuilder 丑丛丁丗丑丄丑丙丗; //Field offset: 0x90
+	private KeyValuePair<Int32, String> 丘东与世丏丌丂丞丄; //Field offset: 0x98
+	private int 万丁丝且丝且下丅业; //Field offset: 0xA8
+	private float 丄丕丌丅丌丄丙丙丟; //Field offset: 0xAC
+	private bool 丐上丅丏丑丐丐业丙; //Field offset: 0xB0
+	private float 丒业丗丕一三且丝上; //Field offset: 0xB4
 
-	internal float 丁丅丗丝丝东丒与丛
+	internal float 不下丛七丛丅不丁丐
 	{
 		internal set { } //Length: 9
 	}
 
-	public int 专专丄丅万丐不丞专
+	public int 专世丅丞不丕丘丈不
 	{
 		 get { } //Length: 187
 	}
@@ -97,19 +97,19 @@ public class InGameGUIPart_Campaign_LoopBreak_campaign5 : InGameGUIPartContainer
 
 	public int get_LapTimeMili() { }
 
-	public void SetTargets(int 丈丌丒万三丐一丂丅) { }
+	public void SetTargets(int 专三丒东不丌丏丞丟) { }
 
 	public void ShowRun() { }
 
-	public void StartTimer(int 丄丕丕七且万丐丄东) { }
+	public void StartTimer(int 与丝丞丙且上丁丞丌) { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丙丆丐丄业丕上丝丏))]
-	private IEnumerator 下丂不专丒丞三丁不(SimpleTweenePlayer 丒丗万丟丑世丂丒丛) { }
+	[IteratorStateMachine(typeof(丏丗七丏丛上丟上丏))]
+	private IEnumerator 下上丈世不万一丁丑(SimpleTweenePlayer 与丑业上七丈丐丛丑) { }
 
-	private string 丝丙丛丂丐万丐丐丑(int 丐与丕一丄丙上丈丒) { }
+	internal void 丐丒不丆丑专丅一下(float 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丞丘七业东丌且一丄(float 丞丟丙丅下万丒丙七) { }
+	private string 丟丆上且东丞丙不下(int 且世丁丐丞丄东世丗) { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class RewardedLikeButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁万丞丁丝世上东世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕三丑丗丞三上丆一 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class RewardedLikeButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁万丞丁丝世上东世(int <>1__state) { }
+		public 丕三丑丗丞三上丆一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,8 +40,8 @@ internal sealed class RewardedLikeButton : MonoBehaviour
 
 	}
 
-	private const int 丄丙世丂业万业七丞; //Field offset: 0x0
-	internal const string 丄丘丟且丟东丗下专; //Field offset: 0x0
+	private const int 丁丂丂下丕业业丏专; //Field offset: 0x0
+	internal const string 丙丙丐不丐丈一一下; //Field offset: 0x0
 	public UIButton rewardedLikeButton; //Field offset: 0x20
 	public UILabel rewardedLikeCaption; //Field offset: 0x28
 
@@ -53,11 +53,11 @@ internal sealed class RewardedLikeButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丁万丞丁丝世上东世))]
+	[IteratorStateMachine(typeof(丕三丑丗丞三上丆一))]
 	private IEnumerator Start() { }
 
-	internal void 七专丕丝丅下一丟丆() { }
+	internal void 与东世三与丞丒三东() { }
 
-	private void 丛与丅丛一丁丞丌不() { }
+	private void 世丁丌与丈丂与世不() { }
 
 }

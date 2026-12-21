@@ -4,7 +4,7 @@ internal sealed class HFMAttentionArrow : PGBehaviour
 {
 	[SerializeField]
 	private ParticleSystem particle; //Field offset: 0x50
-	private bool 丟丗丁丗丏世与丗丞; //Field offset: 0x58
+	private bool 一丟与丑丟不丑丛且; //Field offset: 0x58
 
 	public HFMAttentionArrow() { }
 

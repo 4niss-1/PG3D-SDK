@@ -10,12 +10,12 @@ public class PlayDragonAudio : MonoBehaviour
 
 	public PlayDragonAudio() { }
 
-	private void 丁不丒丌丈丟且三丞() { }
+	private void 丄与丂丄丅东丐与一() { }
 
-	private void 上丑丄丛丞不世丘上() { }
+	private void 丌丒丒且丗丝丟丈丞() { }
 
-	private void 下东丌一与下丙丝丅() { }
+	private void 不三丞业东丂丛且一() { }
 
-	private void 丗丆丅丟丟业丑且丟() { }
+	private void 世丌不丅丕丏丐丙万() { }
 
 }

@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal class FortCraftSpeedUpButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁三一丂丒且丆一专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙三丄下丂下丟丕世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class FortCraftSpeedUpButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁三一丂丒且丆一专(int <>1__state) { }
+		public 丙三丄下丂下丟丕世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal class FortCraftSpeedUpButton : MonoBehaviour
 
 	}
 
-	internal static FortCraftSpeedUpButton 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static FortCraftSpeedUpButton 下专专丆丞下东丂万; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _container; //Field offset: 0x20
 	[SerializeField]
@@ -65,7 +65,7 @@ internal class FortCraftSpeedUpButton : MonoBehaviour
 	[SerializeField]
 	private GameObject _loadingCircle; //Field offset: 0x70
 
-	private UIBasicSprite 丌丕丅丄且丙下且一
+	private UIBasicSprite 世丕丁七丞丑丗丐丒
 	{
 		private get { } //Length: 107
 	}
@@ -78,21 +78,21 @@ internal class FortCraftSpeedUpButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丁三一丂丒且丆一专))]
+	[IteratorStateMachine(typeof(丙三丄下丂下丟丕世))]
 	public IEnumerator UpdateUpgradeTimer() { }
 
-	private void 丁丐丕下丄丌丞世上() { }
+	private void 丁世七丒世丁丘丕东() { }
 
-	private void 丏丏下业三丗且不丅() { }
+	private void 三丙丞三且专三丗丘() { }
 
-	private UIBasicSprite 丑丁丒专且丐丐三专() { }
+	private void 上丞丈丛丈丙与丈丛() { }
 
-	private void 丒丏三丂丄丆丄丈丙() { }
+	private UIBasicSprite 下专丆丙丟丑丈丁且() { }
 
-	private void 丛万世丘丝丕丛丕丆() { }
+	private void 丑丕丗业丈丐丆丌与() { }
 
-	private void 东丞丈丒业丝丑世丆(丐与丘世一一不丁丕 丕世上丌丆丌丑丆且, 丏一七丁丞丈丈丞业 丒丞三丘且丗丕丂七) { }
+	private void 丘丐丄丏不丈七丁丝() { }
 
-	private void 丝不丙丑丄丄丒丏业() { }
+	private void 丝不丕与丕丒丑一丝(上丙丄丙丌丂世丌三 丅丆丏丄七丂丑世七, 丒丛丒丈丈丕丟丑业 丟丈业一东世上七丐) { }
 
 }

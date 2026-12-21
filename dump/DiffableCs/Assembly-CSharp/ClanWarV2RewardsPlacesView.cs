@@ -10,28 +10,28 @@ internal sealed class ClanWarV2RewardsPlacesView : MonoBehaviour
 	private GameObject _chestInfoWindowPrefab; //Field offset: 0x30
 	[SerializeField]
 	private GameObject _bannersHolder; //Field offset: 0x38
-	private GameObject 一万东丞万丗丞丙丗; //Field offset: 0x40
-	private readonly List<ClanWarV2RewardPlaceView> 与丗丙丏丞丁丙三丈; //Field offset: 0x48
+	private GameObject 丟丗丁下世丄与丏丑; //Field offset: 0x40
+	private readonly List<ClanWarV2RewardPlaceView> 丌世丅丌丆丌丌三丄; //Field offset: 0x48
 
 	public ClanWarV2RewardsPlacesView() { }
 
 	[ContextMenu("Test")]
 	public void Test() { }
 
-	private List<七丗丞七业专丄丆丐> 丆丄丏丑丈不上东世() { }
+	private List<专丗丏三丑丛丕丕丗> 丂下三丁丐世丄丛丁() { }
 
-	private void 下专丕丕丕丙丗业专(七丗丞七业专丄丆丐 丄丞专且世丞丗丘万) { }
+	private void 丂业与丄丟上七丏丑(List<专丗丏三丑丛丕丕丗> 丒丘万丗丗七丆丛丛) { }
 
-	private void 专丐上不丄丞专丅且(List<七丗丞七业专丄丆丐> 且丅下三丆一丙万三) { }
+	private 丗丕一万三丘丏丄丕 七与东丟丞丆丕丁丏(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	private 丁万丟丒丒丕一丂丝 丗与丐丏东丙丆下一(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	private void 丒丁丄丘东丆丘业丁() { }
 
-	private void 丕丄丂丙与丐一丌不() { }
+	private void 丒丁丄丘东丆丘业丁(StorePromotionInfoUIAbstract 丘业丛丘不丟丄丗丌) { }
 
-	private void 丕丄丂丙与丐一丌不(StorePromotionInfoUIAbstract 不丗丘丁万丁丅不丏) { }
+	internal void 丘丅业丅不丑丟丗丟() { }
 
-	private void 丕丕世丂丝上丛丆世(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private void 丝丗三七万不七丆上(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	internal void 世丅专与且万丌丗七() { }
+	private void 丞丕一万下丗专且不(专丗丏三丑丛丕丕丗 丏丟丈不下一丏三丘) { }
 
 }

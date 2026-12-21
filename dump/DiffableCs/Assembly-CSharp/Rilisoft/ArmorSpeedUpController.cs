@@ -3,15 +3,15 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class ArmorSpeedUpController : AdsRewardWatchController
 {
-	private const string 丑丅丝丌丙丒上丟世; //Field offset: 0x0
-	private static ArmorSpeedUpController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private const string 万上七专丝丗丕丛丏; //Field offset: 0x0
+	private static ArmorSpeedUpController 丞世世丟丐下丛丒丌; //Field offset: 0x0
 
-	internal static ArmorSpeedUpController 丑一三丏不丞上丅万
+	internal static ArmorSpeedUpController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 78
 	}
 
-	protected virtual string 且丙丐丙丞丗丞七丕
+	protected virtual string 东丈丕丘丟丅丒三丙
 	{
 		 get { } //Length: 44
 	}
@@ -20,21 +20,21 @@ internal sealed class ArmorSpeedUpController : AdsRewardWatchController
 
 	private ArmorSpeedUpController() { }
 
-	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
+	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
 
 	public bool AreAdcAvailable() { }
 
 	private void Awake() { }
 
-	public virtual void ResetReward(int 与丟丒下上世丒丗上) { }
+	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
 
-	protected virtual string 丌丂上丘丟丌丗东丒() { }
-
-	internal static ArmorSpeedUpController 丌丗丆丌不丑丝世下() { }
-
-	internal bool 丙世不七丘七丛丅与() { }
+	internal bool 丑世东东丅七丁一丄() { }
 
 	[CompilerGenerated]
-	private void 丝七且不丌丐丛东三(object 丑丝东不且丂七且丞, 丒业丌丏丒丌三七丘 丝一丒丙丕丄一丙丙) { }
+	private void 丒与下与专下且丑丒(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
+
+	protected virtual string 丒且万业丒不丌业丛() { }
+
+	internal static ArmorSpeedUpController 专丅丈丅丗七一丕丛() { }
 
 }

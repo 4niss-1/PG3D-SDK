@@ -2,9 +2,9 @@ namespace PGCompany.Gui;
 
 internal sealed class PlayerLastDamagesIndication : PlayerDamagesIndication
 {
-	public class 丌丌万不不丆丏下丑
+	public class 不东万七丐丏丐丒丏
 	{
-		internal enum 丐丞丄丒上丄专丐丏 : int
+		internal enum 三丏丗专东专丆且丘 : int
 		{
 			Casual = 0,
 			Headshot = 1,
@@ -12,17 +12,17 @@ internal sealed class PlayerLastDamagesIndication : PlayerDamagesIndication
 			Sum = 3,
 		}
 
-		public 丈丞丑丕丄丟专丐丁 丄丞专且世丞丗丘万; //Field offset: 0x10
-		private float 一丟丗丝丄丞丌丏世; //Field offset: 0x18
+		public 丂万丐丐上丒一丌丈 丏丟丈不下一丏三丘; //Field offset: 0x10
+		private float 丝丌下下丘下三丕丑; //Field offset: 0x18
 		[CompilerGenerated]
-		private string <业丂丘且丂丌丅丝丌>k__BackingField; //Field offset: 0x20
-		public float 丑下不丙与丛丙丌丙; //Field offset: 0x28
-		public float 丈丞上万丈丁东专丐; //Field offset: 0x2C
-		public float 丌丏丛丐丆与丄丄与; //Field offset: 0x30
-		public Vector3 上丁丄东专丅丂丏下; //Field offset: 0x34
-		public Quaternion 丆丗世世丟与一丁下; //Field offset: 0x40
+		private string <世丗丕东三东丕丝丒>k__BackingField; //Field offset: 0x20
+		public float 丅丛上丁一丅三丏丕; //Field offset: 0x28
+		public float 丟丁丆丗丆丂丆与丐; //Field offset: 0x2C
+		public float 丐丂丝与万七丞丁丂; //Field offset: 0x30
+		public Vector3 七万丁丞丒丒丘丛万; //Field offset: 0x34
+		public Quaternion 专丐丆七丘丗丘丅丛; //Field offset: 0x40
 
-		public private string 丛东丁业丅一东七丐
+		public private string 丟丄丒万专丙且丄丙
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -30,17 +30,17 @@ internal sealed class PlayerLastDamagesIndication : PlayerDamagesIndication
 			private set { } //Length: 13
 		}
 
-		public 丌丌万不不丆丏下丑() { }
-
-		internal bool 万丛丁丕一丙丗丏丕() { }
+		public 不东万七丐丏丐丒丏() { }
 
 		[CompilerGenerated]
-		public string 专丌丆丟世三三不丈() { }
-
-		internal 丐丞丄丒上丄专丐丏 且丕丕丑万丄丑丐丂() { }
+		public string 丄丙万业丐丏世丕丁() { }
 
 		[CompilerGenerated]
-		private void 丝东丂七丟东上与专(string 丞丟丙丅下万丒丙七) { }
+		private void 下丒万不丕丗丐丄业(string 丒丂丐丘丂三丅丐丕) { }
+
+		internal 三丏丗专东专丆且丘 下世与丟世七丄丙丁() { }
+
+		internal bool 与东三且丗东丛丞东() { }
 
 	}
 
@@ -64,11 +64,11 @@ internal sealed class PlayerLastDamagesIndication : PlayerDamagesIndication
 	private float maxDistance; //Field offset: 0x50
 	[SerializeField]
 	private PlayerLastDamagesIndicationElement _element; //Field offset: 0x58
-	private PlayerLastDamagesIndicationElement[] 丈与丟丕上丞丌丂丆; //Field offset: 0x60
-	private 丌丌万不不丆丏下丑[] 丆丙丟丄丌东丐丐丙; //Field offset: 0x68
-	private bool 丁专丐丑丘丞丘丂丅; //Field offset: 0x70
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x71
-	private int 丆一丁丌世专上丙丙; //Field offset: 0x74
+	private PlayerLastDamagesIndicationElement[] 不且丏世丛且丞不丙; //Field offset: 0x60
+	private 不东万七丐丏丐丒丏[] 一丟丌不丝丌丐万丏; //Field offset: 0x68
+	private bool 丏东丙丘丄专丛且业; //Field offset: 0x70
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x71
+	private int 且丐丝丏丟丑丌且丄; //Field offset: 0x74
 
 	public PlayerLastDamagesIndication() { }
 
@@ -76,18 +76,18 @@ internal sealed class PlayerLastDamagesIndication : PlayerDamagesIndication
 
 	private void Update() { }
 
-	internal virtual void 上上与丛专丏丒丆业(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
+	private void 万丙一丈下丆丅专丗() { }
 
-	private void 丏丛丞业丏丗丂七丞() { }
+	private void 三丁不丑丗且丞丒下() { }
 
-	private void 丐丑丌丒万丟丁丁丘(float 丏一丒上丛丝丏三丌) { }
+	internal virtual void 丐下丌丝三丅上世且(丂万丐丐上丒一丌丈 丏丟丈不下一丏三丘) { }
 
-	private Vector3 丒世丁丁专丌业丄世(Vector3 世丕丆丐丌不与丕丞, float 东丝丛业不三万丝七, bool 下七丘一不丌东丌且) { }
+	internal virtual void 丒丙丝上世丟丙丏丑(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
 
-	private Vector2 丙万丝与东丟丑丐丂(float 丗丅不丝万丝丂丁上, float 丟且丗与丙丛七丗万, float 丅不七丛丁丒丗丄丅, bool 下七丘一不丌东丌且) { }
+	private void 丕世业世与丞丒丆丞(float 丄且丙丐上丞丅且丅) { }
 
-	internal virtual void 东丆丙丄七丘上专丂(丈丞丑丕丄丟专丐丁 丄丞专且世丞丗丘万) { }
+	private Vector3 丙丈七三丝丈七世上(Vector3 丕丕丙丂丂丆丁丐丘, float 丏丄丌东三丕世上三, bool 东上专丗丑东丝世三) { }
 
-	private void 丟丂丂丆丐丈丏丅丁() { }
+	private Vector2 丞一丗丙上丞丐业丛(float 业丙丕丒丈东万丙丘, float 丗丕丒丏业丐三丗丟, float 一丘丄一丆三丛丝丏, bool 东上专丗丑东丝世三) { }
 
 }

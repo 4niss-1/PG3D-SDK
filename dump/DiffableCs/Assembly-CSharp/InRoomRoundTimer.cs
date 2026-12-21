@@ -2,11 +2,11 @@
 
 public class InRoomRoundTimer : MonoBehaviour
 {
-	private const string 丟东丄业与丈丝丅七; //Field offset: 0x0
+	private const string 上丁丅丟专东东丗丅; //Field offset: 0x0
 	public int SecondsPerTurn; //Field offset: 0x20
 	public double StartTime; //Field offset: 0x28
 	public Rect TextPos; //Field offset: 0x30
-	private bool 丘且丞上丕丗丁万与; //Field offset: 0x40
+	private bool 七东丏七丈丑丞丒且; //Field offset: 0x40
 
 	public InRoomRoundTimer() { }
 
@@ -14,12 +14,12 @@ public class InRoomRoundTimer : MonoBehaviour
 
 	public void OnJoinedRoom() { }
 
-	public void OnMasterClientSwitched(丐下丏丘三丙上三三 丂丗万丆七三丗东丟) { }
+	public void OnMasterClientSwitched(万不丝丐丝丘丈且丌 丄万不丅世东下丅世) { }
 
-	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 专丌世世一丝丙丁丂) { }
+	public void OnPhotonCustomRoomPropertiesChanged(Hashtable 丄丛丅万三三丌丐不) { }
 
 	private void Update() { }
 
-	private void 丑专丅丛世且丂不丗() { }
+	private void 丐上东七丑万七丏丏() { }
 
 }

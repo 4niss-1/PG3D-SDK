@@ -1,6 +1,6 @@
 namespace Rilisoft;
 
-public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄丝丗丘
+public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丐丕万丘专世业丈丐
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,12 +12,12 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 
 		public <>c() { }
 
-		internal bool 丑丕下丕丛业丄丕下(Renderer r) { }
+		internal bool 三一且丄专专专与东(Renderer r) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万一业与丞下丈丙且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丘丆世丛上不下丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 		}
 
 		[DebuggerHidden]
-		public 万一业与丞下丈丙且(int <>1__state) { }
+		public 不丘丆世丛上不下丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,27 +55,22 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 
 	}
 
-	private static Material 丝丞三丗丆丅上丐丏; //Field offset: 0x0
+	private static Material 一丑三丂不丟不万丐; //Field offset: 0x0
 	[SerializeField]
 	[Tooltip("Объекты которые нужно скрывать при крафте")]
 	private List<GameObject> _disableIfCrafting; //Field offset: 0x20
-	private bool 一业专丅业丛丑丌丐; //Field offset: 0x28
-	private 丁下丝丕丞丈不丘与 且专丆与丞丐业且丑; //Field offset: 0x30
-	protected Dictionary<Renderer, Material[]> 丏丄丛且东丐丙丘丆; //Field offset: 0x38
+	private bool 且丗七上丂丙丈丈上; //Field offset: 0x28
+	private 丈丌丗丟万丄丐丛丗 丙丏丟丞丕丏丟不丙; //Field offset: 0x30
+	protected Dictionary<Renderer, Material[]> 丂丁丟丁业丐丆世丙; //Field offset: 0x38
 	[CompilerGenerated]
-	private Nullable<Boolean> <丄一东东丑一丐丕丙>k__BackingField; //Field offset: 0x40
+	private Nullable<Boolean> <世丑丁丂丅丈丁丐下>k__BackingField; //Field offset: 0x40
 	[CompilerGenerated]
-	private List<Renderer> <专丅与丟上丗与丄世>k__BackingField; //Field offset: 0x48
+	private List<Renderer> <丛一丙七丁丆丟丒一>k__BackingField; //Field offset: 0x48
 	public bool notUnload; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <丌丗丒丝专丗丟丂丄>k__BackingField; //Field offset: 0x51
+	private bool <世七丗丂丟三业一丂>k__BackingField; //Field offset: 0x51
 
-	public override 丁下丝丕丞丈不丘与 丁下丝丕丞丈不丘与
-	{
-		 get { } //Length: 5
-	}
-
-	protected private List<Renderer> 丂丄丘专丞丑丐业丕
+	protected private List<Renderer> 丄丑东下丅且丞上丕
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -83,26 +78,17 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 		private set { } //Length: 13
 	}
 
-	private static Material 丅东丐业丄上上且丝
+	protected abstract GameObject 丅丏丙世不丐丑丝东
 	{
-		private get { } //Length: 239
+		 get { } //Length: 0
 	}
 
-	public override bool 丆与且与丌丕专丐丆
+	public override 丈丌丗丟万丄丐丛丗 丈丌丗丟万丄丐丛丗
 	{
 		 get { } //Length: 5
-		 set { } //Length: 23
 	}
 
-	public override bool 丈丈上丟丁与一与丙
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		 set { } //Length: 4
-	}
-
-	protected private Nullable<Boolean> 丈下丟业丑不丒丆丒
+	protected private Nullable<Boolean> 上丕丄丂丅丟且专丄
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -110,9 +96,23 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 		private set { } //Length: 5
 	}
 
-	protected abstract GameObject 三东丄丛丝丕东丄与
+	public override bool 下丄下万丂丁丈丕丅
 	{
-		 get { } //Length: 0
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 4
+	}
+
+	public override bool 与三丈丅丈丄丟丝丏
+	{
+		 get { } //Length: 5
+		 set { } //Length: 23
+	}
+
+	private static Material 丙东上下上丅专丆丟
+	{
+		private get { } //Length: 239
 	}
 
 	protected LobbyItemSceneViewBase() { }
@@ -122,7 +122,7 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 
 	public override bool get_IsSelected() { }
 
-	public override 丁下丝丕丞丈不丘与 get_LobbyItem() { }
+	public override 丈丌丗丟万丄丐丛丗 get_LobbyItem() { }
 
 	public override void Hide() { }
 
@@ -133,39 +133,39 @@ public abstract class LobbyItemSceneViewBase : MonoBehaviour, 丄下下丒丗丄
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void set_IsCrafting(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsCrafting(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_IsSelected(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_IsSelected(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(Transform 下丑丆丘专丙丌与丆, 丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }
+	public override void Setup(Transform 丘与与丌丕一丙丂且, 丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
 
 	public override void UpdateView() { }
 
-	protected override void 丁丒上丙专丐丘七丌() { }
+	protected override void 丁丙丞丞丛与丂一丗() { }
 
 	[CompilerGenerated]
-	private void 下三下丏丛上丗东上(Nullable<Boolean> 丞丟丙丅下万丒丙七) { }
+	private void 丂丗丄业丘一丁丐丁(Nullable<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(万一业与丞下丈丙且))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	protected override void 七丒不丙七丂专丆七() { }
 
-	[CompilerGenerated]
-	protected Nullable<Boolean> 不上丈上东丌丈一一() { }
+	protected void 丆不不丅万一丆丄不() { }
 
-	protected void 丑丆丏世丟丆丏丝丝() { }
+	private static Material 万丛丛且不不不丈专() { }
 
-	private static Material 且丘丁丘专丌且万丈() { }
-
-	protected abstract GameObject 世丁丝丈七丟三丅丁() { }
-
-	protected override void 世业丗丅丙丒与专丕() { }
+	protected abstract GameObject 上丆丐业业丙丙丁丘() { }
 
 	[CompilerGenerated]
-	protected List<Renderer> 丙且专丐丌七丅丈丏() { }
+	private void 丐丄丗丂东七东丙丟(List<Renderer> 丒丂丐丘丂三丅丐丕) { }
 
-	protected override void 丟不丙东下丟丏丒专() { }
+	protected override void 丘一不不丘丏世丗丕() { }
+
+	[IteratorStateMachine(typeof(不丘丆世丛上不下丞))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
 	[CompilerGenerated]
-	private void 丟东丒丏丞丞一丂丞(List<Renderer> 丞丟丙丅下万丒丙七) { }
+	protected Nullable<Boolean> 业世丙世丛丒丒丂一() { }
+
+	[CompilerGenerated]
+	protected List<Renderer> 东丂世丛上东与丙专() { }
 
 }

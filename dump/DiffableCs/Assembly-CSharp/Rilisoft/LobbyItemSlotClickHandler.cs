@@ -13,14 +13,14 @@ internal class LobbyItemSlotClickHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丅上丗丗万且丞丕丅(Collider c) { }
+		internal bool 丌上丁丕专丒丁上万(Collider c) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<丁下丝丕丞丈不丘与> 丂且丏丅业三丂一一; //Field offset: 0x0
+	private static Action<丈丌丗丟万丄丐丛丗> 且世丝丈丘下丑丒丑; //Field offset: 0x0
 
-	internal static event Action<丁下丝丕丞丈不丘与> 丂且丏丅业三丂一一
+	internal static event Action<丈丌丗丟万丄丐丛丗> 且世丝丈丘下丑丒丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -35,11 +35,11 @@ internal class LobbyItemSlotClickHandler : MonoBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal static void 丆丟丅上丑丅丑七上(Action<丁下丝丕丞丈不丘与> 丞丟丙丅下万丒丙七) { }
+	internal static void 丙下一万丌丆丗七丝(Action<丈丌丗丟万丄丐丛丗> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东丏且与丞七丐丅丕() { }
 
 	[CompilerGenerated]
-	internal static void 丐丗丄东丂丅万专丄(Action<丁下丝丕丞丈不丘与> 丞丟丙丅下万丒丙七) { }
-
-	private void 丙丈世丞不丝一东丛() { }
+	internal static void 丞丙丕丑与丗不一丛(Action<丈丌丗丟万丄丐丛丗> 丒丂丐丘丂三丅丐丕) { }
 
 }

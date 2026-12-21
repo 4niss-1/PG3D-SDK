@@ -3,18 +3,18 @@ namespace PGCompany;
 internal class StorePromotionConfig
 {
 	[CompilerGenerated]
-	private 业下东丄一七丈丞丑 <Type>k__BackingField; //Field offset: 0x10
+	private 东丞一业丞与丌丘丞 <Type>k__BackingField; //Field offset: 0x10
 	[JsonIgnore]
 	private StorePromotionSettings _settings; //Field offset: 0x18
 	[JsonIgnore]
-	private Func<世丛东丝丝丘丛丆丈, StorePromotionSettings> _conditionalSettings; //Field offset: 0x20
+	private Func<丕丈不万丄三且丆丝, StorePromotionSettings> _conditionalSettings; //Field offset: 0x20
 	[JsonIgnore]
-	private 世丛东丝丝丘丛丆丈 _currentPlace; //Field offset: 0x28
+	private 丕丈不万丄三且丆丝 _currentPlace; //Field offset: 0x28
 	[JsonProperty("i", NullValueHandling = NullValueHandling::Ignore (1))]
-	private 丘不丙丑丆且丁丅丙 _identificatorContainer; //Field offset: 0x30
+	private 七丙丂丂不不丆丄丘 _identificatorContainer; //Field offset: 0x30
 
 	[JsonIgnore]
-	internal 丛世与丌专丌三且丘 Identificator
+	internal 丕上丂丑丗丈且丝丘 Identificator
 	{
 		internal get { } //Length: 27
 	}
@@ -27,7 +27,7 @@ internal class StorePromotionConfig
 	}
 
 	[JsonProperty("t")]
-	internal 业下东丄一七丈丞丑 Type
+	internal 东丞一业丞与丌丘丞 Type
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
@@ -38,22 +38,22 @@ internal class StorePromotionConfig
 	[Obsolete("this constructor only for serializator !!!", True)]
 	internal StorePromotionConfig() { }
 
-	internal StorePromotionConfig(业下东丄一七丈丞丑 丐丄丈业丆七丆不丕, StorePromotionSettings 丘上世丟万且丙丝万, 丛世与丌专丌三且丘 丆且丌丑丐丄丂丝下, Func<世丛东丝丝丘丛丆丈, StorePromotionSettings> 丟丕东丂丙丘丒丝万 = null) { }
+	internal StorePromotionConfig(东丞一业丞与丌丘丞 丟丆丆丐丝丙万丑且, StorePromotionSettings 三东丄三一且丈专丄, 丕上丂丑丗丈且丝丘 业丌丝丈丛业与丒业, Func<丕丈不万丄三且丆丝, StorePromotionSettings> 丛且丈丂丅一万丛丒 = null) { }
 
-	internal 丛世与丌专丌三且丘 get_Identificator() { }
+	internal 丕上丂丑丗丈且丝丘 get_Identificator() { }
 
 	internal StorePromotionSettings get_Settings() { }
 
 	[CompilerGenerated]
-	internal 业下东丄一七丈丞丑 get_Type() { }
+	internal 东丞一业丞与丌丘丞 get_Type() { }
 
 	internal void set_Settings(StorePromotionSettings value) { }
 
 	[CompilerGenerated]
-	private void set_Type(业下东丄一七丈丞丑 value) { }
+	private void set_Type(东丞一业丞与丌丘丞 value) { }
 
 	public virtual string ToString() { }
 
-	internal void 丄上丆上下丗丗三业(世丛东丝丝丘丛丆丈 下丁专七丏东不世世) { }
+	internal void 丝丟专丕专丐东丙丅(丕丈不万丄三且丆丝 丅东下七世丛丞万七) { }
 
 }

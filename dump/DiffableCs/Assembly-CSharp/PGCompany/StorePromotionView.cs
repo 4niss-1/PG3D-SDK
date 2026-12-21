@@ -6,41 +6,41 @@ internal class StorePromotionView : PromotionViewAbstract
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丟丕丆丑丞丏世丂万> <>9__29_0; //Field offset: 0x8
+		public static Predicate<丅七丑业与一丟一三> <>9__29_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 下丅丛上丒丒丙丑丏(丟丕丆丑丞丏世丂万 p) { }
+		internal bool 一东丁上东丘丈丂丝(丅七丑业与一丟一三 p) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丐丟上东丈东且丒
+	private sealed class 下七万下丟丅丞丘丂
 	{
-		public 丅丛丘丂丅丂丙丕丄 obtainSpec; //Field offset: 0x10
+		public 七丗丛丁丗与三不万 spendItem; //Field offset: 0x10
 
-		public 丌丐丟上东丈东且丒() { }
+		public 下七万下丟丅丞丘丂() { }
 
-		internal bool 东丘丄丝丟与丈下业(上丕丂业丈丐七丆上 it) { }
+		internal bool 丞万丗专丏丁丕丞丒(七丗丛丁丗与三不万 it) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丁丒丆丆下丑丌丅
+	private sealed class 丘东上丄丘丄丆丞丐
 	{
-		public 上丕丂业丈丐七丆上 spendItem; //Field offset: 0x10
+		public 且丒丘丈上下一上丙 obtainSpec; //Field offset: 0x10
 
-		public 丗丁丒丆丆下丑丌丅() { }
+		public 丘东上丄丘丄丆丞丐() { }
 
-		internal bool 东业丛丌与丌丘丙丅(上丕丂业丈丐七丆上 it) { }
+		internal bool 丑丞七三下丐丄专丅(七丗丛丁丗与三不万 it) { }
 
 	}
 
-	private static Dictionary<OfferItemType, String> 专不世丞七丞丐丟东; //Field offset: 0x0
+	private static Dictionary<OfferItemType, String> 不丝丕不与丂与丈不; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<丁万丟丒丒丕一丂丝, Object> 下丟且丑丕丈丘且专; //Field offset: 0x60
+	private Action<丗丕一万三丘丏丄丕, Object> 丛丘丝丞七丆丅东丒; //Field offset: 0x60
 	[SerializeField]
 	protected UILabel _titleLabel; //Field offset: 0x68
 	[SerializeField]
@@ -85,7 +85,7 @@ internal class StorePromotionView : PromotionViewAbstract
 	[SerializeField]
 	private List<SPViewComponentBase> viewComponents; //Field offset: 0x108
 
-	internal event Action<丁万丟丒丒丕一丂丝, Object> 下丟且丑丕丈丘且专
+	internal event Action<丗丕一万三丘丏丄丕, Object> 丛丘丝丞七丆丅东丒
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -101,7 +101,7 @@ internal class StorePromotionView : PromotionViewAbstract
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 	public virtual void TryPurchase() { }
 
@@ -111,30 +111,30 @@ internal class StorePromotionView : PromotionViewAbstract
 
 	public override void U_Purchase() { }
 
-	private void 一东丛不业丅丐丗丄() { }
+	[CompilerGenerated]
+	internal void 一下丑丘下丕丐丗丟(Action<丗丕一万三丘丏丄丕, Object> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+	internal virtual void 丁丛丙丐丙丗丂丌丟() { }
 
-	internal virtual void 丄专三上世丗丐丞丟() { }
+	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
 
-	private void 丄丞丗丟下专丘七丗(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	private void 丌上丁丄丑丂三东丘(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+
+	private void 丌东上丙东丟丟不一() { }
+
+	private void 丏丛丈世丏丞不丛丞(七丗丛丁丗与三不万 与丏丟丑七丞丗一不) { }
+
+	internal virtual bool 丒丝专下专丐丛丛专() { }
+
+	private void 丕丝丄丞丂丒不东世() { }
+
+	internal virtual void 丘三丙丑且世丒丙丛() { }
 
 	[CompilerGenerated]
-	internal void 丆万丅世丒专丄万丂(Action<丁万丟丒丒丕一丂丝, Object> 丞丟丙丅下万丒丙七) { }
+	internal void 丙三丞丅七专丙业万(Action<丗丕一万三丘丏丄丕, Object> 丒丂丐丘丂三丅丐丕) { }
 
-	internal virtual void 下丘丑三且丐丅丒丙() { }
+	private void 丙丛丈丅下丝丆丌丆() { }
 
-	private void 与且世丝三业丘三丕() { }
-
-	[CompilerGenerated]
-	internal void 丑上世丞三丌与丆不(Action<丁万丟丒丒丕一丂丝, Object> 丞丟丙丅下万丒丙七) { }
-
-	internal virtual bool 丒丁万丄与丕一专丆() { }
-
-	internal virtual void 丕丈丛世世东丏丑七() { }
-
-	private void 丕业丌且丛且丆与丟(上丕丂业丈丐七丆上 下丞一丒丒丗上下与) { }
-
-	private void 丛不业丑丒丛丈丛丟() { }
+	internal virtual void 东丆上上与丕专上丁() { }
 
 }

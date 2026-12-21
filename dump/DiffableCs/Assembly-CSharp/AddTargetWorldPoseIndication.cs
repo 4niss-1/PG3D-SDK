@@ -3,7 +3,7 @@
 internal class AddTargetWorldPoseIndication : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丁业丁丞上丌专丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丁丑丒丘丞专专上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class AddTargetWorldPoseIndication : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丁业丁丞上丌专丑(int <>1__state) { }
+		public 丄丁丑丒丘丞专专上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,13 +42,13 @@ internal class AddTargetWorldPoseIndication : MonoBehaviour
 
 	[SerializeField]
 	private float _offset; //Field offset: 0x20
-	private WorldPosIndicationItem_Distanced 丈丟丏丆与上丈东不; //Field offset: 0x28
+	private WorldPosIndicationItem_Distanced 一下丗业不丗不丅七; //Field offset: 0x28
 
 	public AddTargetWorldPoseIndication() { }
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(丙丁业丁丞上丌专丑))]
+	[IteratorStateMachine(typeof(丄丁丑丒丘丞专专上))]
 	private IEnumerator Start() { }
 
 }

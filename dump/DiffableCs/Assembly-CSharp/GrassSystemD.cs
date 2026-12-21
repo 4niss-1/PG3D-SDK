@@ -32,7 +32,7 @@ public class GrassSystemD : MonoBehaviour
 	public bool RandomRotation; //Field offset: 0x39
 	[SerializeField]
 	private List<CustomLod> grassPull; //Field offset: 0x40
-	private List<Boolean> 丒丙与丞丄与丂世上; //Field offset: 0x48
+	private List<Boolean> 丗丐世丌丅丈丒万丁; //Field offset: 0x48
 	[SerializeField]
 	private int pullSize; //Field offset: 0x50
 	[SerializeField]
@@ -46,7 +46,7 @@ public class GrassSystemD : MonoBehaviour
 	private Node[] nodes; //Field offset: 0x68
 	[SerializeField]
 	private Node[] adjacentNodes; //Field offset: 0x70
-	private Node[] 丑丐东一一丂丕丑一; //Field offset: 0x78
+	private Node[] 丄且七丗丆三与万业; //Field offset: 0x78
 	[Header("width of node in meters")]
 	[SerializeField]
 	private float width; //Field offset: 0x80
@@ -63,20 +63,20 @@ public class GrassSystemD : MonoBehaviour
 	private Vector2 minPos; //Field offset: 0x94
 	[SerializeField]
 	private Vector2 maxPos; //Field offset: 0x9C
-	private Vector3 与业丟丌丗丗上丒业; //Field offset: 0xA4
-	private bool 一丝丘业上丌丌丗业; //Field offset: 0xB0
+	private Vector3 丟丛丂丁丄专东丞丐; //Field offset: 0xA4
+	private bool 万丏丆下丕下丄丏丘; //Field offset: 0xB0
 	[SerializeField]
 	private float cullingDistance; //Field offset: 0xB4
-	private int 七不业丂不专丞丐丁; //Field offset: 0xB8
-	private int 丝丏丂且七丝丗七丑; //Field offset: 0xBC
-	private float 世专丌万丗东丒丛丐; //Field offset: 0xC0
-	private Vector3 丌与东一丁不万丟东; //Field offset: 0xC4
+	private int 丈丌七丗世且丟专世; //Field offset: 0xB8
+	private int 丕丗丏丞且丕东丈丈; //Field offset: 0xBC
+	private float 丅丈万世丗丛丑下丘; //Field offset: 0xC0
+	private Vector3 与丞丙下丌丘丗下丌; //Field offset: 0xC4
 	[SerializeField]
 	private float trashHold; //Field offset: 0xD0
 	[SerializeField]
 	private bool debug; //Field offset: 0xD4
 
-	private bool 专业丌三丒丅三不丛
+	private bool 丗丕丒丕上丕三上上
 	{
 		private get { } //Length: 494
 	}
@@ -89,24 +89,24 @@ public class GrassSystemD : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁丐丛丆丒上丕丝丏() { }
+	private void 丁专东丙丐丂专且丅() { }
 
-	private void 七丕丟丞丟下丁丕下(Node 丂丁三万丗万东七丞) { }
+	private void 七丕业丕丘丟下业下() { }
 
-	private int 七丟七丌且且丌东世(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂) { }
+	private bool 万丟丌丂丂一丅丈丒(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
 
-	private bool 丅丂与一丅上丕丒一(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂) { }
+	private void 三丅丆业与丕丛万丙() { }
 
-	private void 丅丐丝丕丕丒丗一万() { }
+	private int 下不丅丌丈丑一下与(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
 
-	private bool 丆丒丗一丈丟丝丒专() { }
+	private void 丐丛丐丗万三业七丁() { }
 
-	private void 下七丕丕万丅丅丟丑() { }
+	private bool 丒下且丅专一丗丄与() { }
 
-	private void 世且丛专上丈东丐丂() { }
+	private void 业丞七丆专丒七丘丙() { }
 
-	private void 丛上丄丙丗丘丑丆丐() { }
+	private void 东丆丞三业不三丟下(Node 丟丘丙丙丗丌丗与丞) { }
 
-	private void 丞世丄丝丈万下七下(Node 丂丁三万丗万东七丞) { }
+	private void 丝丂与丘丕丝丝一丞(Node 丟丘丙丙丗丌丗与丞) { }
 
 }

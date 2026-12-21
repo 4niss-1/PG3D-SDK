@@ -6,39 +6,39 @@ public class PunTurnManager : PunBehaviour
 	public const byte EvMove; //Field offset: 0x0
 	public const byte EvFinalMove; //Field offset: 0x0
 	public float TurnDuration; //Field offset: 0x28
-	public 丑丅与丕世七下一丑 TurnManagerListener; //Field offset: 0x30
-	private readonly HashSet<丐下丏丘三丙上三三> 丞丘丝丒万上世丒丝; //Field offset: 0x38
-	private bool 丁丘丑三三业丄业丂; //Field offset: 0x40
+	public 丏不丕上与七不丒三 TurnManagerListener; //Field offset: 0x30
+	private readonly HashSet<万不丝丐丝丘丈且丌> 丄丌一三丘丗丄一丁; //Field offset: 0x38
+	private bool 一业专丝丟丒一上丁; //Field offset: 0x40
 
-	public float 七丕丐丛丅世丞丅丅
+	public float 丈下丆且丝业丆丒七
 	{
-		 get { } //Length: 412
+		 get { } //Length: 438
 	}
 
-	public private int 丏一不下丄丒丑下东
+	public private int 丌丑万一丝丗丛七东
 	{
 		 get { } //Length: 353
 		private set { } //Length: 448
 	}
 
-	public bool 丐丟丘丞下丁丟上七
-	{
-		 get { } //Length: 114
-	}
-
-	public bool 专丅丘丙丛丌丝三丒
+	public bool 丐丆丄丕丘万丈一丝
 	{
 		 get { } //Length: 447
 	}
 
-	public bool 业丄专下丟丏丂丒不
+	public bool 丐东且丄丗东丄丐不
 	{
 		 get { } //Length: 175
 	}
 
-	public float 业业专丝丑丞世丌一
+	public bool 且业专丑与上丘七丕
 	{
-		 get { } //Length: 438
+		 get { } //Length: 114
+	}
+
+	public float 丛丝丗专与世七上万
+	{
+		 get { } //Length: 412
 	}
 
 	public PunTurnManager() { }
@@ -57,18 +57,18 @@ public class PunTurnManager : PunBehaviour
 
 	public int get_Turn() { }
 
-	public bool GetPlayerFinishedTurn(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	public bool GetPlayerFinishedTurn(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	public void OnEvent(byte 丆丄丟丛丏丂丆丗万, object 丙万七丅与丄一丝丞, int 丅丕不且丙业丏丄丛) { }
+	public void OnEvent(byte 丄一一丁万三且万丆, object 且三专不丗不丄下丙, int 丝丟世丕丟丝一一七) { }
 
-	public virtual void OnPhotonCustomRoomPropertiesChanged(Hashtable 专丌世世一丝丙丁丂) { }
+	public virtual void OnPhotonCustomRoomPropertiesChanged(Hashtable 丄丛丅万三三丌丐不) { }
 
-	public void SendMove(object 丘业七丙丏丙东下三, bool 丂丛丄业丆三丒上上) { }
+	public void SendMove(object 万丆丑丐丐丆丌丐丛, bool 丁七丐专丙且东不丕) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 一世丞丘不不与与丟(int 丞丟丙丅下万丒丙七) { }
+	private void 丐专丏丑下丙丂丈丏(int 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,33 +3,33 @@ namespace Rilisoft;
 public abstract class GuiElementBase : MonoBehaviour, IDisposable
 {
 	[CompilerGenerated]
-	private sealed class 丆世丂丒东丙丙上丄
+	private sealed class 上东下七上丛丏一东
 	{
 		public string elementName; //Field offset: 0x10
 
-		public 丆世丂丒东丙丙上丄() { }
+		public 上东下七上丛丏一东() { }
 
-		internal bool 丌专一下丟丈且丑三(GuiElementBase e) { }
+		internal bool 丝与丐下丌丂一丒业(GuiElementBase e) { }
 
 	}
 
-	private static readonly Dictionary<String, List`1<GuiElementBase>> 且丈丞七三丗丒丏丛; //Field offset: 0x0
+	private static readonly Dictionary<String, List`1<GuiElementBase>> 一丐丒与丆万丐丄一; //Field offset: 0x0
 	public string StackName; //Field offset: 0x20
 	public bool NameAsId; //Field offset: 0x28
 
-	internal string 万万下七一丞丞专丙
+	internal string 丒上万丞丟且丂七丛
 	{
 		internal get { } //Length: 86
 	}
 
-	internal bool 上丅东专丌七七丐上
-	{
-		internal get { } //Length: 336
-	}
-
-	public abstract bool 丞丑不丂丝丟丒东七
+	public abstract bool 丗世丑丛下丁丑丐丌
 	{
 		 get { } //Length: 0
+	}
+
+	internal bool 丛丈上丈丄丗专丛丒
+	{
+		internal get { } //Length: 336
 	}
 
 	private static GuiElementBase() { }
@@ -48,34 +48,34 @@ public abstract class GuiElementBase : MonoBehaviour, IDisposable
 
 	protected override void OnEnable() { }
 
-	private static bool Remove(GuiElementBase 与丘丒丑丅且丟丄丑) { }
+	private static bool Remove(GuiElementBase 丑丝上丘丄丗一东万) { }
 
 	protected override void Start() { }
 
 	protected override void Update() { }
 
-	internal string 一丆且一丂丐万业下() { }
+	internal static bool 一丂专丙业不丐上万(GuiElementBase 丑丝上丘丄丗一东万) { }
 
-	protected override void 丁丌丌且万丅丁丏丆() { }
+	internal static bool 一丂专丙业不丐上万(string 丌丘一一丆丑上丅丑, string 丛丏丌丌丘三丞一三) { }
 
-	protected override void 丂丟丐业七丏丟丆不() { }
+	private static bool 丄丝丕东丌丄一丗不(GuiElementBase 丑丝上丘丄丗一东万) { }
 
-	private static bool 丄丐上且丝世世丝丕(GuiElementBase 与丘丒丑丅且丟丄丑) { }
+	internal void 与丌丈丑丘东与业丝() { }
 
-	internal void 上丘专丞万丝三丛丏() { }
+	internal void 丑上七丁丘丙三上丝() { }
 
-	internal void 丌下丈不七万丁与丑() { }
+	internal bool 丗且世丝七丞东下丏() { }
 
-	internal void 丙七丌丒一下不丏丆() { }
+	internal void 且一上不丝上三不丒() { }
 
-	internal static void 丛丅丘与丞三丙丂丕(string 丗三丌丄业下丄丑不, Object[] 丐丂丑丁且上一三丟) { }
+	protected override void 且与丏丞丏与丗丈丕() { }
 
-	private static bool 丛三丞丂七丒丛丂三(GuiElementBase 与丘丒丑丅且丟丄丑) { }
+	internal static void 且东三丏丞丞丕下与(string 三世上丌且丂丑世一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	internal bool 丛丘丙七丏丙丙丗且() { }
+	internal string 丘东与丒丈丝下东专() { }
 
-	internal static bool 丞丛业丈丛丞丗丗业(string 丆丁世丒丟且一丘丘, string 丕丘一万万上丌丙世) { }
+	private static bool 丝丘丙丒万丞丕丟与(GuiElementBase 丑丝上丘丄丗一东万) { }
 
-	internal static bool 丞丛业丈丛丞丗丗业(GuiElementBase 与丘丒丑丅且丟丄丑) { }
+	protected override void 丝业丒与丗业世世丄() { }
 
 }

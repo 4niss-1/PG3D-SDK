@@ -8,12 +8,12 @@ public class UIPlayAnimation : MonoBehaviour
 	public Animation target; //Field offset: 0x20
 	public Animator animator; //Field offset: 0x28
 	public string clipName; //Field offset: 0x30
-	public 丒七丕丛不丄三下丌 trigger; //Field offset: 0x38
-	public 上七七丑丂丌下丛丌 playDirection; //Field offset: 0x3C
+	public 不丛与丛丐七丌丂丙 trigger; //Field offset: 0x38
+	public 东丂丁丏专且上丙与 playDirection; //Field offset: 0x3C
 	public bool resetOnPlay; //Field offset: 0x40
 	public bool clearSelection; //Field offset: 0x41
-	public 丕丅丅丝丌丌丘丌东 ifDisabledOnPlay; //Field offset: 0x44
-	public 东七上世丙下与丌丁 disableWhenFinished; //Field offset: 0x48
+	public 七丑上一丞业丅丏丆 ifDisabledOnPlay; //Field offset: 0x44
+	public 三与丗丗丅且万一丞 disableWhenFinished; //Field offset: 0x48
 	public List<EventDelegate> onFinished; //Field offset: 0x50
 	[HideInInspector]
 	[SerializeField]
@@ -21,11 +21,11 @@ public class UIPlayAnimation : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private string callWhenFinished; //Field offset: 0x60
-	private bool 丈丅丑万世丘丏与丁; //Field offset: 0x68
-	private bool 丞丑丕丂业丐且丐丈; //Field offset: 0x69
-	private bool 丌丞三丅丑丕三丞一; //Field offset: 0x6A
+	private bool 丒专丝不世丞业丐万; //Field offset: 0x68
+	private bool 丂丑世与三丁丒丆一; //Field offset: 0x69
+	private bool 丞上丅丒丌丗丆业东; //Field offset: 0x6A
 
-	private bool 业世丞丌世一一丛万
+	private bool 丞且丈三七万丏丄丄
 	{
 		private get { } //Length: 17
 	}
@@ -40,19 +40,19 @@ public class UIPlayAnimation : MonoBehaviour
 
 	private void OnDoubleClick() { }
 
-	private void OnDrop(GameObject 丂丄丝丂业一丝丆丟) { }
+	private void OnDrop(GameObject 东丂东下丂与下丂与) { }
 
 	private void OnEnable() { }
 
-	private void OnHover(bool 业世丐东丐丗丞万丌) { }
+	private void OnHover(bool 丙上下丏且上万丗上) { }
 
-	private void OnPress(bool 丁丟丗丏丑丙七丑不) { }
+	private void OnPress(bool 丘丟七丘一一丏丝业) { }
 
-	private void OnSelect(bool 丅丌丌丈万业丆且七) { }
+	private void OnSelect(bool 万不三万丈东丙丏丗) { }
 
-	public void Play(bool 丌丆业丟七丅丐丁专) { }
+	public void Play(bool 上丗丌万一且丘丝丈) { }
 
-	public void Play(bool 丌丆业丟七丅丐丁专, bool 丅且丂丞不丘丌丕丝) { }
+	public void Play(bool 上丗丌万一且丘丝丈, bool 东业世专与丁七三且) { }
 
 	public void PlayForward() { }
 
@@ -60,14 +60,14 @@ public class UIPlayAnimation : MonoBehaviour
 
 	private void Start() { }
 
-	private void 三世丌丌丛不丄专丅() { }
+	private bool 丄万丛丛丆丆丛丗丕() { }
 
-	private void 丌丌丝上丙专丌丑下() { }
+	private void 三与专不不一丆丒上() { }
 
-	private void 且世丌丐下三丈与丟() { }
+	private void 丌世一丞丅丞丗专世() { }
 
-	private void 丛丏丄丅丟丞丏丕丆() { }
+	private void 且且丈七丑业丗不丝() { }
 
-	private bool 丛且万与上丟丄丟一() { }
+	private void 丞丟三东丅丛下上丒() { }
 
 }

@@ -3,7 +3,7 @@ namespace Rilisoft;
 internal sealed class RankIndicatorGuiElement : GuiElementBase
 {
 	[CompilerGenerated]
-	private sealed class 一丑丘丅丙与丛丌下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝专世丟丆与不丁丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ internal sealed class RankIndicatorGuiElement : GuiElementBase
 		}
 
 		[DebuggerHidden]
-		public 一丑丘丅丙与丛丌下(int <>1__state) { }
+		public 丝专世丟丆与不丁丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,25 +56,25 @@ internal sealed class RankIndicatorGuiElement : GuiElementBase
 	[SerializeField]
 	private GameObject _ratingPanel; //Field offset: 0x50
 
-	private string 七专七不丂丄丗丌七
+	private float 万丐丈专丈万七丕万
+	{
+		private get { } //Length: 154
+		private set { } //Length: 286
+	}
+
+	private float 万丛丟丘三丏丒一一
+	{
+		private get { } //Length: 154
+		private set { } //Length: 286
+	}
+
+	private string 丈专丈丒业丂丄丕东
 	{
 		private get { } //Length: 143
 		private set { } //Length: 154
 	}
 
-	private float 下丈丕丄丝丑丕丁丕
-	{
-		private get { } //Length: 154
-		private set { } //Length: 286
-	}
-
-	private float 与丈专世丛东丙不一
-	{
-		private get { } //Length: 154
-		private set { } //Length: 286
-	}
-
-	public virtual bool 丞丑不丂丝丟丒东七
+	public virtual bool 丗世丑丛下丁丑丐丌
 	{
 		 get { } //Length: 35
 	}
@@ -91,29 +91,29 @@ internal sealed class RankIndicatorGuiElement : GuiElementBase
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 丁丌丌且万丅丁丏丆() { }
+	private void 七丈丐丂下专丕丘丛(float 丒丂丐丘丂三丅丐丕) { }
 
-	private float 丂丒丆七丟三丁丐丌() { }
+	[IteratorStateMachine(typeof(丝专世丟丆与不丁丗))]
+	private IEnumerator 七丒丘一丄不丈世丑(bool 不丆丏丝专丝上丙丙, AudioClip 丗丕丘丆上世丙丙与) { }
 
-	[IteratorStateMachine(typeof(一丑丘丅丙与丛丌下))]
-	private IEnumerator 丂丕七丝专专丙丐东(bool 万丁上丂丝不丒万不, AudioClip 上与业丁丘丗丌丑上) { }
+	private void 丈丑不丙丅专丐三一(业丂丐三丆丐万上丗 丟丁丆丗丆丂丆与丐) { }
 
-	protected virtual void 丂丟丐业七丏丟丆不() { }
+	private void 下丄且丟丕下丛专专(float 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丆七丆万丕且且万丒(float 丞丟丙丅下万丒丙七) { }
+	private string 下下丘丒三且丏万丛() { }
 
-	private float 万万上且不一丏不与() { }
+	protected virtual void 且与丏丞丏与丗丈丕() { }
 
-	private string 丒丐一丌三业丐丄丑() { }
+	private float 丕七一一丌丏与七丏() { }
 
-	private void 丒丙世丙专丟丑丅丞(bool 一丟丝丈不丞下世丈) { }
+	private float 丛且东丞丕丗七丞世() { }
 
-	private void 丗丐丆且丑丛丕丙丘() { }
+	private void 丛丞不丟丟与上丛且(bool 不一丑丘丞丄丏一丞) { }
 
-	private void 丕丒上专丆丆世丏丒(float 丞丟丙丅下万丒丙七) { }
+	private void 东丐丄东下丁丁东丐() { }
 
-	private void 丘丗丌丝丄丑丙丒一(一东丌丆丆一上万丄 丈丞上万丈丁东专丐) { }
+	private void 丝丗丈东丆丙下万丘(string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丙丂不丐丂丂丟万世(string 丞丟丙丅下万丒丙七) { }
+	protected virtual void 丝业丒与丗业世世丄() { }
 
 }

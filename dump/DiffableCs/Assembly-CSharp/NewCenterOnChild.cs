@@ -3,16 +3,16 @@
 public class NewCenterOnChild : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action 丌丅一丅丘业上丅三; //Field offset: 0x20
+	private Action 东东丁丟与丅与丄且; //Field offset: 0x20
 	public bool excludeInactive; //Field offset: 0x28
 	[SerializeField]
 	private GameObject mCenteredObject; //Field offset: 0x30
-	private UIScrollView 丑丝丗业与丕丗七丄; //Field offset: 0x38
+	private UIScrollView 丞丞万丟万丘丝万不; //Field offset: 0x38
 	public float nextPageThreshold; //Field offset: 0x40
-	public 三世丌丌丛不丄专丅 onFinished; //Field offset: 0x48
+	public 丞丟三东丅丛下上丒 onFinished; //Field offset: 0x48
 	public float springStrength; //Field offset: 0x50
 
-	internal event Action 丌丅一丅丘业上丅三
+	internal event Action 东东丁丟与丅与丄且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -20,19 +20,19 @@ public class NewCenterOnChild : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	public GameObject 七丝下上丟丟丂万丐
-	{
-		 get { } //Length: 5
-	}
-
-	internal GameObject 丘丈丑东丅业丐丈专
+	internal GameObject 丐丁丙与丁丟万三丞
 	{
 		internal get { } //Length: 5
 	}
 
+	public GameObject 丕丆丌丝丄专丛丆丙
+	{
+		 get { } //Length: 5
+	}
+
 	public NewCenterOnChild() { }
 
-	public void CenterOn(Transform 上世业且丁丝且丆丘) { }
+	public void CenterOn(Transform 丗丛与丝丂丟业上丗) { }
 
 	[ContextMenu("Current")]
 	public void Curr() { }
@@ -46,7 +46,7 @@ public class NewCenterOnChild : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
 	private void OnValidate() { }
 
@@ -59,15 +59,15 @@ public class NewCenterOnChild : MonoBehaviour
 	public void Slide() { }
 
 	[CompilerGenerated]
-	internal void 一万上丘与专七万丟(Action 丞丟丙丅下万丒丙七) { }
-
-	private List<Transform> 丅丐且上丈丘丑且丕(Transform 不丘丗世丛丗丈不丏) { }
+	internal void 七世丁丝万丗丏丕不(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丌一丁一丙丑世丞丝(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丌且丛丛丛丌世三东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal GameObject 专东万丙丄世上东丗() { }
+	private List<Transform> 丒丁丈丒上丛东七下(Transform 上丈丛丕丙三丆下丙) { }
 
-	private void 且三丞丆东丈丄丑丟(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
+	internal GameObject 丒丝与三丂丐专丈丝() { }
+
+	private void 丗丄丐丄丐上万丂专(Transform 丗丛与丝丂丟业上丗, Vector3 丈丒丌一上丘与丟不) { }
 
 }

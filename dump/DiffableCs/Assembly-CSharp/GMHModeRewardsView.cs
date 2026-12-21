@@ -4,10 +4,10 @@ internal sealed class GMHModeRewardsView : PGBehaviour
 {
 	[SerializeField]
 	private GameObject X2Reward; //Field offset: 0x50
-	private 三丅丈业丁专丟丟丄 丏丁丑丄丞与丕一丂; //Field offset: 0x58
+	private 下丝丙丒丕与丈三丘 丒丌丐丞七丛丌丈七; //Field offset: 0x58
 
 	public GMHModeRewardsView() { }
 
-	internal void 世丅专与且万丌丗七(三丅丈业丁专丟丟丄 丞东三丈丏不与丟丛) { }
+	internal void 丘丅业丅不丑丟丗丟(下丝丙丒丕与丈三丘 东世丌东丈丟丝万东) { }
 
 }

@@ -8,16 +8,16 @@ internal class StatusIconHolder : MonoBehaviour
 	private MeshRenderer aggressorRenderer; //Field offset: 0x28
 	[SerializeField]
 	private MeshRenderer defenderRenderer; //Field offset: 0x30
-	private MeshRenderer 丘不丑丞丒与丙丝丅; //Field offset: 0x38
+	private MeshRenderer 世世丕丙丐丙丑且丛; //Field offset: 0x38
 
 	public StatusIconHolder() { }
 
 	private void Awake() { }
 
-	private void 万与丏专上且丐丗丁(MeshRenderer 东丞丅上三且丏丟上) { }
+	private void 丆丐丒丙丌不丅丄不(MeshRenderer 丟丘丂三一丏一与丅) { }
 
-	internal void 不丛丘丝丗丌丈丅不(bool 丝业不丝上七业丞七) { }
+	internal void 丏业万不一上丝丄万() { }
 
-	internal void 丏与世东三丟丏丟丞() { }
+	internal void 丑丁且丛上丄上丝且(bool 丗一世下丙丞上下丛) { }
 
 }

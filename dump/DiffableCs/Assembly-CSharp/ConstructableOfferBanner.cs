@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 丞且世东丟世万丒东
+internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private ConstructableOfferView constructableOfferView; //Field offset: 0x1B0
@@ -8,8 +8,8 @@ internal sealed class ConstructableOfferBanner : BannerWindowLobbyPurchase, 丞�
 	private GameObject lightHolder; //Field offset: 0x1B8
 	[SerializeField]
 	private bool _isPresentationBanner; //Field offset: 0x1C0
-	private Color 丕丁丈专一业丈与丏; //Field offset: 0x1C4
-	private bool 丗丞丑丈上丐丌三丞; //Field offset: 0x1D4
+	private Color 丘不丞且与丝一一三; //Field offset: 0x1C4
+	private bool 专丂七丏丄丌丝丄丅; //Field offset: 0x1D4
 
 	public ConstructableOfferBanner() { }
 

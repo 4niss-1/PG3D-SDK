@@ -4,7 +4,7 @@
 [ExecuteInEditMode]
 public class UISlider : UIProgressBar
 {
-	private enum 上七七丑丂丌下丛丌 : int
+	private enum 东丂丁丏专且上丙与 : int
 	{
 		Horizontal = 0,
 		Vertical = 1,
@@ -19,26 +19,26 @@ public class UISlider : UIProgressBar
 	private float rawValue; //Field offset: 0x78
 	[HideInInspector]
 	[SerializeField]
-	private 上七七丑丂丌下丛丌 direction; //Field offset: 0x7C
+	private 东丂丁丏专且上丙与 direction; //Field offset: 0x7C
 	[HideInInspector]
 	[SerializeField]
 	protected bool mInverted; //Field offset: 0x80
 
 	[Obsolete("Use 'value' instead")]
-	public float 丐丐丈丄下丘万丕丈
+	public float 七七一丕丛丙东七丟
 	{
 		 get { } //Length: 7
 		 set { } //Length: 8
 	}
 
 	[Obsolete("Use 'fillDirection' instead")]
-	public bool 丒丒东与东丑且丌丄
+	public bool 与丏丅丗七丑丆丅丐
 	{
 		 get { } //Length: 7
 		 set { } //Length: 3
 	}
 
-	public bool 丝丙专三丛业丐东世
+	public bool 丗丙丒不丄丐丁丙下
 	{
 		 get { } //Length: 243
 	}
@@ -53,28 +53,28 @@ public class UISlider : UIProgressBar
 
 	private void OnDisable() { }
 
-	public virtual void OnPan(Vector2 一丏上丌丈丈丘万丁) { }
+	public virtual void OnPan(Vector2 世丙丅丙业丛七丆上) { }
 
-	public void set_inverted(bool 丞丟丙丅下万丒丙七) { }
+	public void set_inverted(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_sliderValue(float 丞丟丙丅下万丒丙七) { }
-
-	protected void 丄丕丈丈与丅丅世丄(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁) { }
-
-	protected void 万丌世丒丛丗丌丁世(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁) { }
-
-	protected void 上世丞丅丛且丅丄万(GameObject 丂丄丝丂业一丝丆丟, bool 丁丟丗丏丑丙七丑不) { }
-
-	protected virtual void 丌丑丒丑丗丗万丘丏() { }
-
-	protected void 丒丙丆下丛不丌丝专(GameObject 丂丄丝丂业一丝丆丟, bool 丁丟丗丏丑丙七丑不) { }
-
-	protected virtual void 丙东丗丂上上且丅丆() { }
+	public void set_sliderValue(float 丒丂丐丘丂三丅丐丕) { }
 
 	[Obsolete]
-	protected void 丝丌丟丕丟丆一万下(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁) { }
+	protected void 丏一下世一丏丏丑不(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
+
+	protected void 丏丘万丞丌三丒丟丟(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
+
+	protected void 丏丙不丁业丞下东万(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
+
+	protected void 丒丂丘业上丌丟业丐(GameObject 东丂东下丂与下丂与, bool 丘丟七丘一一丏丝业) { }
+
+	protected virtual void 东专丏且万丛丄丘丌() { }
+
+	protected virtual void 东丗一丑丒丘丟丞丌() { }
+
+	protected void 丝丂万世丈一丞丈东(GameObject 东丂东下丂与下丂与, bool 丘丟七丘一一丏丝业) { }
 
 	[Obsolete]
-	protected void 丟下三不上丂专业下(GameObject 丂丄丝丂业一丝丆丟, Vector2 一丏上丌丈丈丘万丁) { }
+	protected void 丟丈丗丌丁万丁丗丄(GameObject 东丂东下丂与下丂与, Vector2 世丙丅丙业丛七丆上) { }
 
 }

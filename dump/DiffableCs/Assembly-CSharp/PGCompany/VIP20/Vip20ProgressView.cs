@@ -17,12 +17,12 @@ internal sealed class Vip20ProgressView : MonoBehaviour
 
 	public void ShowInfoBanner() { }
 
-	private void 与专丒丌丛下一上丁(int 丗丟世下不不丂丄丁) { }
+	private void 不丐丂丕业丏且七业(int 世丟下丝万丆丂且与) { }
 
-	private void 世丅专与且万丌丗七(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+	private void 丘丅业丅不丑丟丗丟(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
 
-	private void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	private void 世丅专与且万丌丗七() { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
 }

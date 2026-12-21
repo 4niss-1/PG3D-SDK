@@ -24,9 +24,9 @@ internal sealed class CampaignStartWindowModernView : PGBehaviour
 	private GameObject _star2RewardClaimedMark; //Field offset: 0x98
 	[SerializeField]
 	private GameObject _star3RewardClaimedMark; //Field offset: 0xA0
-	internal ChooseLevel 丅丑丝丞丑专一丛丐; //Field offset: 0xA8
-	private 业丕万上东丛丑一丒 三丆七丞丕丞丗丟丅; //Field offset: 0xB0
-	private 丕七丄不世丛丁丁丁<且上丌丄世业专东丈> 丅丐丅丕丒丈丟下业; //Field offset: 0xB8
+	internal ChooseLevel 业专丘万丂丐丁丏丛; //Field offset: 0xA8
+	private 一世专业丐与丌丄丝 丙丂丄丅七丛丅丂丝; //Field offset: 0xB0
+	private 上东丄丝丄下丐东且<东丄丕上丅丁丘丘丛> 三下丏丕且丅丏丅丟; //Field offset: 0xB8
 
 	public CampaignStartWindowModernView() { }
 
@@ -34,10 +34,10 @@ internal sealed class CampaignStartWindowModernView : PGBehaviour
 
 	public void U_Play() { }
 
-	private static 上丕丂业丈丐七丆上 三丛万丌业丁丁丟丂(丒丛丘丛丛丐东丑且 专不丏与丞专且丌丑, int 丑万专丟专东不业丈) { }
+	private void 丐丐万丕东东丈丁丈(Campaign5Objective 丅丈丒丗三上丗丝万) { }
 
-	private void 丏丞丛丐丈丁丝且业(Campaign5Objective 且下丗丟丅丐丘丐万) { }
+	internal bool 丘丌万专丛丌东世丗(一世专业丐与丌丄丝 丐丞七专丟丒世世丆) { }
 
-	internal bool 丒丏丕丟与专业丕丘(业丕万上东丛丑一丒 丅且丁不丞丗七丛一) { }
+	private static 七丗丛丁丗与三不万 丛不东一丗丛下丑专(下丒上丘丛丝丞丗丕 世丑丁七丞三上丙丌, int 丑且丑丛丗丐丛丘丂) { }
 
 }

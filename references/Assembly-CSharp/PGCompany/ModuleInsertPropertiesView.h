@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "_moduleGadgetView"sv, "private ModuleGadgetView _moduleGadgetView; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "_noGadget"sv, "private GameObject _noGadget; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "_gadgetPreview"sv, "private GadgetPreviewUI _gadgetPreview; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
-    {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "不一下丑东丕丑丁丅"sv, "private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0x48"sv, ""sv, 15, 72},
-    {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "丗且丗丂丆与不不三"sv, "private 丞丙丄不东丘下丕丆 丗且丗丂丆与不不三; //Field offset: 0x50"sv, ""sv, 16, 80},
+    {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "一七丙三丟三丅下丛"sv, "private 丒丒丏世丒东万丌专 一七丙三丟三丅下丛; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"PGCompany.ModuleInsertPropertiesView"sv, "field"sv, "丗专丝丕丈丛丘丆与"sv, "private 丈丅三丂丙丂丗丕七 丗专丝丕丈丛丘丆与; //Field offset: 0x50"sv, ""sv, 16, 80},
     {"PGCompany.ModuleInsertPropertiesView"sv, "method"sv, "ModuleInsertPropertiesView"sv, "public ModuleInsertPropertiesView() { }"sv, ""sv, 18, -1},
-    {"PGCompany.ModuleInsertPropertiesView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal void 丒丁万丄与丕一专丆() { }"sv, ""sv, 20, -1},
-    {"PGCompany.ModuleInsertPropertiesView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丐丞丗丕丛丘丐万不 万丌丂东不丈与世专, 丞丙丄不东丘下丕丆 丝丘世下且丕丗丄一) { }"sv, ""sv, 22, -1},
+    {"PGCompany.ModuleInsertPropertiesView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
+    {"PGCompany.ModuleInsertPropertiesView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丒丒丏世丒东万丌专 上丆丁下丏丏与三丏, 丈丅三丂丙丂丗丕七 万与丘丙与业丂一丌) { }"sv, ""sv, 22, -1},
 }};
 }

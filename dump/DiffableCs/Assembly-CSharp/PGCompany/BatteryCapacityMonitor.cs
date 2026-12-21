@@ -7,9 +7,9 @@ internal sealed class BatteryCapacityMonitor : MonoBehaviour
 
 	public string ToString(string deviceModel) { }
 
-	private Byte[] 丛丙上丑业丏丑东丟(string 专专不丌与丐丏丅一) { }
+	private Byte[] 与丑丕丗业丐丂丐丒(string 丌丗丒丒丗业专业丛) { }
 
 	[CompilerGenerated]
-	internal static string 丞丐丕不丐万专下上(string 下丑丙东丘且丙七丘) { }
+	internal static string 丏专与一丘丌七丒丏(string 丟业世且丒与且专东) { }
 
 }

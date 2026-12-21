@@ -3,7 +3,7 @@
 public class LoadingTipsView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上上三丙丆丏丛世丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丛世丒丞与万丈丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class LoadingTipsView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上上三丙丆丏丛世丄(int <>1__state) { }
+		public 专丛世丒丞与万丈丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,15 +60,15 @@ public class LoadingTipsView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetTip(七世世丏业丄与丌万 不丛东丅与丞丟丞丟) { }
+	public void SetTip(七丕丗下三丘不丁七 不丑东丆三世七丑丄) { }
 
-	internal void 三一丗世万东丛丙丐(丆丙丑上丌丛丕丅下 丒丘丙丘丏丒丕丒丐) { }
+	[IteratorStateMachine(typeof(专丛世丒丞与万丈丐))]
+	private IEnumerator 上东世丕丁上不七丟(string 一且丂业丕万且丆与) { }
 
-	internal void 下且丏丗丏上丛丐丂(丞丁丙专东丌丟丕业 丒丘丙丘丏丒丕丒丐) { }
+	internal void 世丗丙与七下丒丈丆(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
 
-	internal void 丘三丕丙万丛专丝丝(世不上丒丈丅三丄丛 丝下丕丕上丌上七七) { }
+	internal void 丘且专丛丄东丐丌上(丘丒三丁丑丞丗丁丂 丗三丞丑丐业与丄丐) { }
 
-	[IteratorStateMachine(typeof(上上三丙丆丏丛世丄))]
-	private IEnumerator 丘不东专丕丒且丐业(string 丁丑上丌下专丈一丆) { }
+	internal void 丟业且丄丒丟丘丘丞(不专三下与丟专丗丌 丗三丞丑丐业与丄丐) { }
 
 }

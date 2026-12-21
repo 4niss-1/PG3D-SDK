@@ -2,13 +2,13 @@
 
 public class VehicleTurnTouchButton : VehiclePedalTouchButton
 {
-	private bool 丅上丒业丄一丕一上; //Field offset: 0x88
-	private int 丞丌世专丏上丄丑丛; //Field offset: 0x8C
+	private bool 且丆丅世一丁七东丄; //Field offset: 0x88
+	private int 丛丞业丄丆三三专丄; //Field offset: 0x8C
 
 	public VehicleTurnTouchButton() { }
 
 	public virtual void ButtonUpdate() { }
 
-	public virtual bool OnPress(bool 丘东丌丌丌万丕丗丝, Vector3 上丁丄东专丅丂丏下) { }
+	public virtual bool OnPress(bool 丌丁丅专丁丐丏丒丈, Vector3 七万丁丞丒丒丘丛万) { }
 
 }

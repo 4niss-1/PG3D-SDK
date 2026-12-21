@@ -3,13 +3,13 @@
 public class PlacebleItemsListUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
+	private sealed class 丅丗丙丗专丘三下丕
 	{
 		public string item; //Field offset: 0x10
 
-		public 丄上世丙一丝丟丗东() { }
+		public 丅丗丙丗专丘三下丕() { }
 
-		internal bool 丟丕丅丒专丅万万丗(PlaceableItemButton x) { }
+		internal bool 三丛专业丂丗世三七(PlaceableItemButton x) { }
 
 	}
 
@@ -20,14 +20,14 @@ public class PlacebleItemsListUI : PGBehaviour
 	private UIScrollView scrollView; //Field offset: 0x60
 	[SerializeField]
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x68
-	private List<PlaceableItemButton> 丂丌三丄三丝一丟丗; //Field offset: 0x70
+	private List<PlaceableItemButton> 丞东丕丕丞丙不丈丟; //Field offset: 0x70
 
 	public PlacebleItemsListUI() { }
 
-	internal void 丂三丁丗丘丛与下丁(string 且专丌丄丛丅丛丑丏, string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂, string 万丙且丕丑丛丕下下) { }
+	private void 丄丁一丒一丅业丝丒(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁) { }
 
-	internal void 上不丈世丞三下且下() { }
+	internal void 下丘丕万丕丒丁丏三(string 丆丙丝丅丞且七世万, string 丌丌下一丒不丒丌业, string 三一丗与丒丘丞东丁, string 丂丛且丒且丈上不东) { }
 
-	private void 丝丞丄下丝且丞丙丒(string 且专丌丄丛丅丛丑丏, string 丗一专丁不丘下丞东, string 丝丞丌上丟丏丁一丂) { }
+	internal void 专丐丑丆七丑丅一东() { }
 
 }

@@ -3,8 +3,8 @@
 public class GiftSeasonMaterialController : MonoBehaviour
 {
 	public SkinnedMeshRenderer GiftMaterial; //Field offset: 0x20
-	private readonly string 丌丌万丝三丙与丁专; //Field offset: 0x28
-	private readonly string 上丄专三丟七丕专丝; //Field offset: 0x30
+	private readonly string 丈上丈丗东与丞不世; //Field offset: 0x28
+	private readonly string 丅丙丏丅不且丂业专; //Field offset: 0x30
 
 	public GiftSeasonMaterialController() { }
 
@@ -12,8 +12,8 @@ public class GiftSeasonMaterialController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丗万上上丆丅丁丟丘(GiftSettingType 丑世丌丛丐丝丈且七, GiftSettingType 丝丄丙七上丁丗业三) { }
+	private void 丝专丈丈丏丈不丘丕(GiftSettingType 丙丂与丘丂丁丂丛丈, GiftSettingType 业丑上丁丙丟丝丅丛) { }
 
-	private void 世丗丕与丒丕丏丕万() { }
+	private void 丟丂丁丒丙丈且丅与() { }
 
 }

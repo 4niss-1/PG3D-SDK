@@ -11,10 +11,10 @@ public class IAPWrapper : MonoBehaviour
 
 	public static void PurchaseSubscription() { }
 
-	private static void 三下世丒丐与丞不上() { }
+	private static void 丂丞东丞丘丛丅丐丙() { }
 
-	private static void 丙丆不七丅丘丞上丐() { }
+	private static void 丈丂不丟丄丒下丙丈() { }
 
-	private static void 丞丐丙东丁丐丐丟丑() { }
+	private static void 上丏丞丞业丘且丞丞() { }
 
 }

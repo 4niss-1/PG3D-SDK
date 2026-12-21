@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/LeaderboardNewYear2023/RewardCellView.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "RewardCellView"sv, "public class RewardCellView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "丑丁一三上丝上丄不"sv, "private const string 丑丁一三上丝上丄不; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "业一丕万丕且丗丏一"sv, "private const string 业一丕万丕且丗丏一; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "_placeRangeLabel"sv, "private UILabel _placeRangeLabel; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "_itemListUI"sv, "private ItemListUI _itemListUI; //Field offset: 0x28"sv, "[CanBeNull] [SerializeField]"sv, 10, 40},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "且丝丂丗丌与丙三业"sv, "private bool 且丝丂丗丌与丙三业; //Field offset: 0x30"sv, ""sv, 11, 48},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "与丆且丘七业东丟丛"sv, "private bool 与丆且丘七业东丟丛; //Field offset: 0x31"sv, ""sv, 12, 49},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "业丐与三丛丁且上丟"sv, "private bool 业丐与三丛丁且上丟; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "field"sv, "丒丄七七丝专一丟东"sv, "private bool 丒丄七七丝专一丟东; //Field offset: 0x31"sv, ""sv, 12, 49},
     {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "RewardCellView"sv, "public RewardCellView() { }"sv, ""sv, 14, -1},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "丁丁丕丕丅业丞丁丘"sv, "internal void 丁丁丕丕丅业丞丁丘(bool 丕一世丟业丝三专一) { }"sv, ""sv, 16, -1},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "三丌丗丏与丒七丅世"sv, "internal void 三丌丗丏与丒七丅世(丆丞与丕丐下世下与 丏丌丙丈丁丁丕丂丆, 丆丞与丕丐下世下与 下丑专丑世业丏丄专) { }"sv, ""sv, 18, -1},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "三且丌丆专丟丐丆丘"sv, "internal void 三且丌丆专丟丐丆丘(bool 上丘丙丅丆与丝三专) { }"sv, ""sv, 20, -1},
-    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "丗丑丄上丟丈丂丗万"sv, "private void 丗丑丄上丟丈丂丗万() { }"sv, ""sv, 22, -1},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "丆万丑丒七业丛丙下"sv, "internal void 丆万丑丒七业丛丙下(bool 丄丒一一三业丙丑万) { }"sv, ""sv, 16, -1},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "三丐万丑丝一丅七丞"sv, "internal void 三丐万丑丝一丅七丞(bool 丑不丆丘丐东丘丙与) { }"sv, ""sv, 18, -1},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "与丛丏丌丛世丝丕专"sv, "private void 与丛丏丌丛世丝丕专() { }"sv, ""sv, 20, -1},
+    {"PGCompany.LeaderboardNewYear2023.RewardCellView"sv, "method"sv, "丝丄丕且丛丑专丁丄"sv, "internal void 丝丄丕且丛丑专丁丄(丛丁与丟世丁世丂丕 且丝万世与丈下专丅, 丛丁与丟世丁世丂丕 上丈丌丏丆世丛与丄) { }"sv, ""sv, 22, -1},
 }};
 }

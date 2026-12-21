@@ -3,7 +3,7 @@
 internal sealed class RefundSldesUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丆丈丟丅丏上丌万不; //Field offset: 0x0
+	private static Action 丐下且丂世丛丘且专; //Field offset: 0x0
 	[SerializeField]
 	private MiniPoolMonoBehaviour pool; //Field offset: 0x50
 	[SerializeField]
@@ -16,10 +16,10 @@ internal sealed class RefundSldesUI : PGBehaviour
 	private GameObject button_Next; //Field offset: 0x70
 	[SerializeField]
 	private RefundCloseButtonUI button_Close; //Field offset: 0x78
-	private List<RefundSlideView> 丝丈丆丈丟丙且万丌; //Field offset: 0x80
-	private List<下丄与丛七上丝万一> 丁丘专丐丛不丁丄丒; //Field offset: 0x88
+	private List<RefundSlideView> 一三丛不与七丐丅丘; //Field offset: 0x80
+	private List<丐业丑上丗业丛丑一> 丒万与三丑不丘一丛; //Field offset: 0x88
 
-	internal static event Action 丆丈丟丅丏上丌万不
+	internal static event Action 丐下且丂世丛丘且专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -27,7 +27,7 @@ internal sealed class RefundSldesUI : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal List<下丄与丛七上丝万一> 与丕七且丕下丁丈与
+	internal List<丐业丑上丗业丛丑一> 丂万丄丛不丄丆丐丟
 	{
 		internal get { } //Length: 8
 	}
@@ -41,21 +41,21 @@ internal sealed class RefundSldesUI : PGBehaviour
 	public void U_Next() { }
 
 	[CompilerGenerated]
-	internal static void 丂丁丕丂丌下下丁丝(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丐万丛丆丐丁丗丄丐() { }
+	internal static void 丁与上丒下一丑丗丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丐不丈丈丞丟丈丄与(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丂丄丄且丈丏万万丞(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丆丘丕专丙与专丂下() { }
 
-	private void 丑世丝丏丛丞丝与万(GameObject 丐不一丂丒丐万丈七) { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal void 世丅专与且万丌丗七(List<下丄与丛七上丝万一> 丕丌丐与不一一丁丌) { }
+	internal List<丐业丑上丗业丛丑一> 丕东丑丆丁丛下专上() { }
 
-	internal List<下丄与丛七上丝万一> 丞上丂下丂丌丐丙七() { }
+	internal void 丘丅业丅不丑丟丗丟(List<丐业丑上丗业丛丑一> 万下丄丘丏丆业丆丘) { }
+
+	private void 业丒丕上丈丐与下丝(GameObject 丄丕专上丁三丈七丁) { }
 
 }

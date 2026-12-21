@@ -3,15 +3,15 @@
 public class BannerWindowLobbyPurchase : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static BannerWindowLobbyPurchase <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
-	private 七丑七万下丟丁丈三 丞丂丕上专丞丅丄丁; //Field offset: 0x1A8
+	private static BannerWindowLobbyPurchase <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	private 丑丅丁丏丕下七下丝 丐不与世七丒丑七与; //Field offset: 0x1A8
 
-	protected bool 上丗丕丂丛万东上丘
+	protected bool 丄丒与丕丆丟业丏丌
 	{
 		 get { } //Length: 22
 	}
 
-	internal static BannerWindowLobbyPurchase 丑一三丏不丞上丅万
+	internal static BannerWindowLobbyPurchase 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -29,16 +29,16 @@ public class BannerWindowLobbyPurchase : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	protected bool 丂丕丏七万专上丛东() { }
-
-	private void 七三丞丁丒丙丒丗丕(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, List<上丕丂业丈丐七丆上> 东东丒丟丄丗丁丁丑, 丆上一丕万丙业丒且 丙且丆丌丂丘七丐丞) { }
+	private void 一丁七丏丌丘丘专一(InappRememberedBonus 丅丆丏丄七丂丑世七) { }
 
 	[CompilerGenerated]
-	internal static BannerWindowLobbyPurchase 丌丗丆丌不丑丝世下() { }
+	private static void 丏丂丟丑丈专七丟下(BannerWindowLobbyPurchase 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(BannerWindowLobbyPurchase 丞丟丙丅下万丒丙七) { }
+	internal static BannerWindowLobbyPurchase 专丅丈丅丗七一丕丛() { }
 
-	private void 丛丁丛与丁丘丈业与(InappRememberedBonus 丕世上丌丆丌丑丆且) { }
+	protected bool 且丛丛丕丛丛业丗一() { }
+
+	private void 丘万且丈丑丏东丁丛(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, List<七丗丛丁丗与三不万> 万丆下丛丕丄专不丘, 丑七万丄下丒丈丆一 东丄丝七丙丘不丕丏) { }
 
 }

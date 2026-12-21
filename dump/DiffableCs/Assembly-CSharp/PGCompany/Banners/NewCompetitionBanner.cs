@@ -12,12 +12,12 @@ public sealed class NewCompetitionBanner : BannerWindow
 
 		public <>c() { }
 
-		internal void 且下专专丏一丛业丞(FrameResizer x) { }
+		internal void 与下下丄专不丐七丒(FrameResizer x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static bool <且且不丝且三丂丑丙>k__BackingField; //Field offset: 0x0
+	private static bool <丅丐与丘丁丟世丑专>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _migrationSlide; //Field offset: 0x1A0
 	[SerializeField]
@@ -30,14 +30,14 @@ public sealed class NewCompetitionBanner : BannerWindow
 	private List<InventoryItemView> _itemViews; //Field offset: 0x1C0
 	[SerializeField]
 	private FrameResizer[] _frameResizers; //Field offset: 0x1C8
-	private Nullable<Boolean> 不丛一七丛上七丅丄; //Field offset: 0x1D0
+	private Nullable<Boolean> 丄上万丏丁丏丅万丏; //Field offset: 0x1D0
 
-	internal static bool 丆不丕丄七丕专下丗
+	internal static bool 一丈丂专丏与丒且丟
 	{
 		internal get { } //Length: 446
 	}
 
-	internal static bool 上丂业丂且世丘上七
+	internal static bool 丟丞且丆丐丕丝丄丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -54,27 +54,27 @@ public sealed class NewCompetitionBanner : BannerWindow
 	public void U_Claim() { }
 
 	[CompilerGenerated]
-	internal static bool 丁一上七世丑丒下丌() { }
+	internal static bool 一一专七与丒丙丕丅() { }
 
-	private void 七丌丒丕一世丐丁一(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
+	private void 不丛丌丕三丗万东上() { }
 
-	private void 下世丏丈上丈丏上丒() { }
+	private void 丏一丄丆丕且丛一丈(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
 
 	[CompilerGenerated]
-	private static void 不丒丕丑业丂丝七一(bool 丞丟丙丅下万丒丙七) { }
+	private static void 丑丑三丗丝丟丘丅下(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 世丈业上丕万万与丂() { }
+	private void 丑世丁丙丒丗业且丅() { }
 
-	private void 世丏且专一下东与丙() { }
+	internal static bool 丒丄与丂与下丌丘丈() { }
 
-	private void 丘丆不丑丄不专下七(丒丘丙丈丏一丌丟且 与丟丒下上世丒丗上) { }
+	private void 丒丒丘东丌丆一一丘() { }
 
-	internal static bool 丘不丂与三丕丅业与() { }
+	private void 专丑业丐业丐丑丐丌() { }
 
-	private void 丛上且丑七东丅丕丅() { }
+	private void 且丑丘下丄与世丕且() { }
 
-	private void 丝且丄丆且丕上与丞() { }
+	private void 丞七上丌与丗世丙丘() { }
 
-	private void 丝世丒东丑一丄丘丄() { }
+	private void 丟七丅丙一丁丂世一(丂东东丈三三丏七七 不丌丝东业丐不丞丅) { }
 
 }

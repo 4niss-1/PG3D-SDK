@@ -21,7 +21,7 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"CarTouchButton"sv, "method"sv, "CanPress"sv, "public virtual bool CanPress() { }"sv, ""sv, 18, -1},
     {"CarTouchButton"sv, "method"sv, "IsActive"sv, "public virtual bool IsActive() { }"sv, ""sv, 20, -1},
     {"CarTouchButton"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
-    {"CarTouchButton"sv, "method"sv, "SetPressed"sv, "public virtual void SetPressed(bool 且不丘丞七丞丐七丛) { }"sv, ""sv, 24, -1},
-    {"CarTouchButton"sv, "method"sv, "丆丕业世丈丕世丞丗"sv, "private bool 丆丕业世丈丕世丞丗() { }"sv, ""sv, 26, -1},
+    {"CarTouchButton"sv, "method"sv, "SetPressed"sv, "public virtual void SetPressed(bool 丌业且丟丕业丏丕丏) { }"sv, ""sv, 24, -1},
+    {"CarTouchButton"sv, "method"sv, "丏丁不专七丒丙丆丌"sv, "private bool 丏丁不专七丒丙丆丌() { }"sv, ""sv, 26, -1},
 }};
 }

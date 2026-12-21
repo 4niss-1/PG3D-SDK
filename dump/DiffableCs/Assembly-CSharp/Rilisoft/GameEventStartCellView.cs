@@ -7,6 +7,6 @@ internal class GameEventStartCellView : GameEventFakeCellView
 
 	public GameEventStartCellView() { }
 
-	protected virtual void 丆丁丙下万丛且丟一() { }
+	protected virtual void 万丈丘丛丕丞与专丘() { }
 
 }

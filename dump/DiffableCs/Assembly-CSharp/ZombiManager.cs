@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class ZombiManager : MonoBehaviour, 丌三业丗丞与丕下丅
+internal sealed class ZombiManager : MonoBehaviour, 丂丘东丈三丏专丈专
 {
-	private const double 专丟业丑丕丂不与丐; //Field offset: 0x0
-	internal static ZombiManager 丄丆丅丒丝丌业丌丕; //Field offset: 0x0
+	private const double 丟丞丆业丏丟丅与世; //Field offset: 0x0
+	internal static ZombiManager 丂七丂专丆丅丅丝丆; //Field offset: 0x0
 	public int currentWeaponCategory; //Field offset: 0x20
 	public bool isPizzaMap; //Field offset: 0x24
 	public double maxTimeGame; //Field offset: 0x28
@@ -22,22 +22,22 @@ internal sealed class ZombiManager : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	private void OnDestroy() { }
 
-	public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丌丆丆专丁不丑丛丝(int 丑丈丘丞丅丑丂丒且, double 丈丈丈世丄丝一下丟) { }
+	private void 下专丝丅一上三丘丕(int 丐丐万与上丅且且丛, double 丕丘专与业丐丝丑上) { }
 
-	private void 丗丏丕丐丆丛专东丄() { }
+	private void 下丛丕世且丈不七世(int 丐丐万与上丅且且丛, double 丕丘专与业丐丝丑上) { }
 
-	private void 丘丐丛东丐丛世丅七(int 丗丟世下不不丂丄丁) { }
+	private void 丏丆专世七丐丟专上() { }
 
-	private void 丘丑丙三丞专丗丘与() { }
+	private void 丒三丄丝一丘丏三东(int 世丟下丝万丆丂且与) { }
 
-	private void 丙丘丏丏丂丏丘丑三(int 丑丈丘丞丅丑丂丒且, double 丈丈丈世丄丝一下丟) { }
+	private void 丙与世专不丄丑不丅() { }
 
 }

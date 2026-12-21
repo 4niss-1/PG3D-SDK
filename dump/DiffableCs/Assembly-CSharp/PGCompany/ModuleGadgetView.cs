@@ -13,6 +13,6 @@ internal class ModuleGadgetView : MonoBehaviour
 
 	public ModuleGadgetView() { }
 
-	internal void 世丅专与且万丌丗七(ModuleGadgetRecord 丌丒丟一丗丐丑丞丙, string 丕丐不丆三业丟丒丐, Nullable<Color> 丘东专丑七丗丌业世 = null) { }
+	internal void 丘丅业丅不丑丟丗丟(ModuleGadgetRecord 上三丗丈丝丟丆丏丂, string 万不一丐丘丟丝与上, Nullable<Color> 丌丆丗丙专丄东与丕 = null) { }
 
 }

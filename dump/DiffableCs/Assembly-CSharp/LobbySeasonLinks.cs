@@ -3,8 +3,8 @@
 internal sealed class LobbySeasonLinks : PGBehaviour
 {
 	[CompilerGenerated]
-	private static Action<LobbySeasonLinks> 三七专丑丒与丅丒世; //Field offset: 0x0
-	private static LobbySeasonLinks 丞丞丂丏七丛丝世丘; //Field offset: 0x8
+	private static Action<LobbySeasonLinks> 丄丌业丛丌下世丏丟; //Field offset: 0x0
+	private static LobbySeasonLinks 丞世世丟丐下丛丒丌; //Field offset: 0x8
 	public GameObject skyBox; //Field offset: 0x50
 	[SerializeField]
 	internal GameObject firstBackground; //Field offset: 0x58
@@ -13,7 +13,7 @@ internal sealed class LobbySeasonLinks : PGBehaviour
 	[SerializeField]
 	private Transform _traderVanOverridePoint; //Field offset: 0x68
 
-	internal static event Action<LobbySeasonLinks> 三七专丑丒与丅丒世
+	internal static event Action<LobbySeasonLinks> 丄丌业丛丌下世丏丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -21,7 +21,7 @@ internal sealed class LobbySeasonLinks : PGBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal static LobbySeasonLinks 丑一三丏不丞上丅万
+	internal static LobbySeasonLinks 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 55
 	}
@@ -32,22 +32,22 @@ internal sealed class LobbySeasonLinks : PGBehaviour
 
 	private void Start() { }
 
-	internal void 丁三丕丘丗业丈不丝(MeshRenderer 东万丄丐与下丈丅丁) { }
+	internal bool 丄丞一七丝丗丑丂丐(out Transform 丟上下不一业东万上) { }
+
+	internal void 丈且万七丙丏不专丛(MeshRenderer 上丄业丒丝丏丕丗上) { }
+
+	internal static LobbySeasonLinks 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	internal static void 丂且东丒丕丂且丂丒(Action<LobbySeasonLinks> 丞丟丙丅下万丒丙七) { }
+	internal static void 且一三东丆丆七丘丄(Action<LobbySeasonLinks> 丒丂丐丘丂三丅丐丕) { }
 
-	internal static LobbySeasonLinks 丌丗丆丌不丑丝世下() { }
+	internal void 世与丙上业丙丁丅丟() { }
 
-	internal void 专丈丕丏不丂丘丕丟(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 丗丈丘丁丌丟丝丘丑() { }
-
-	internal void 丗丈丘丁丌丟丝丘丑(MeshRenderer 丌业丕丐三丒丙丕丕) { }
-
-	internal bool 丙业三丕丝丘丞专世(out Transform 上丅丟丂丌东丛下丝) { }
+	internal void 世与丙上业丙丁丅丟(MeshRenderer 丕一不万丞三丗丛业) { }
 
 	[CompilerGenerated]
-	internal static void 丛与丞不丈丈丐专丗(Action<LobbySeasonLinks> 丞丟丙丅下万丒丙七) { }
+	internal static void 丝丐一三丏丐与丁丈(Action<LobbySeasonLinks> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丞与丟丙丘丕三且业(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

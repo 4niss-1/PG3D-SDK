@@ -6,40 +6,40 @@ internal sealed class SPViewComponentItemSelector : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_0; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_1; //Field offset: 0x10
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_2; //Field offset: 0x18
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_3; //Field offset: 0x20
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_4; //Field offset: 0x28
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_5; //Field offset: 0x30
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_6; //Field offset: 0x38
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_7; //Field offset: 0x40
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__10_8; //Field offset: 0x48
-		public static Func<三东不丁丟丛专一丝, Boolean> <>9__12_0; //Field offset: 0x50
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_1; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_2; //Field offset: 0x18
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_3; //Field offset: 0x20
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_4; //Field offset: 0x28
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_5; //Field offset: 0x30
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_6; //Field offset: 0x38
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_7; //Field offset: 0x40
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__10_8; //Field offset: 0x48
+		public static Func<丞丟东丕丞下一丛丘, Boolean> <>9__12_0; //Field offset: 0x50
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 一丏七丏万丐世一丆(上丕丂业丈丐七丆上 x) { }
+		internal bool 丁丂一丁与丕丐下不(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丆万丏丁七下专三且(上丕丂业丈丐七丆上 x) { }
+		internal bool 丁东且丒上东丈丝丕(七丗丛丁丗与三不万 x) { }
 
-		internal bool 上丞七丕业丑丝一丗(上丕丂业丈丐七丆上 x) { }
+		internal bool 丅丅丆丅丂世万丕丏(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丒世丌丒丝丂丙丆丂(上丕丂业丈丐七丆上 x) { }
+		internal bool 丈丝丏丅丙丝东丛一(七丗丛丁丗与三不万 x) { }
 
-		internal bool 专丑丆丟丝丁世丛丄(三东不丁丟丛专一丝 x) { }
+		internal bool 上丄丕丌且一丈三丆(丞丟东丕丞下一丛丘 x) { }
 
-		internal bool 丗丆东业丒世东丒丏(上丕丂业丈丐七丆上 x) { }
+		internal bool 丌丞三不下与丅专丆(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丗丝丏业丞丞丂世上(上丕丂业丈丐七丆上 x) { }
+		internal bool 丐丑与丂丘世七丙与(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丛丘下丑丌丛丏丒上(上丕丂业丈丐七丆上 x) { }
+		internal bool 丑且七丏丐下上丗丘(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丝丐丈且丑丂一丑下(上丕丂业丈丐七丆上 x) { }
+		internal bool 丑丞业且丟丑业且丅(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丝丝东下丂上丄世丘(上丕丂业丈丐七丆上 x) { }
+		internal bool 丘丛世丕丗丌丆丅丒(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -58,18 +58,18 @@ internal sealed class SPViewComponentItemSelector : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private 上丕丂业丈丐七丆上 丈丒世丏丐丝上一不() { }
+	private void 七丘且丂丅丆丂下上() { }
 
-	private void 丌上一丕七丂丈丟丒() { }
+	private 七丗丛丁丗与三不万 三一丌下业七丈丙丞() { }
 
-	private void 丐丆丒专丛丙丏东丕() { }
+	internal void 丌东上丙东丟丟不一() { }
 
-	private void 业丐丙下丌业业与丈() { }
+	private void 丌丟上不丘丕丙丈丗() { }
 
-	private void 业世业一下丞一三丆() { }
+	private void 与万丅丞下专万丏丙() { }
 
-	internal void 丛不业丑丒丛丈丛丟() { }
+	private void 丘丑丟万万万丆丑专() { }
 
 }

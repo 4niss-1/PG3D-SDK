@@ -3,18 +3,18 @@
 public class ChooseMiniGameController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丗丅一万一上七丐专
+	private sealed class 丙丗丌东丟丒且专且
 	{
 		public ChooseMiniGameController <>4__this; //Field offset: 0x10
 		public string roomName; //Field offset: 0x18
 
-		public 丗丅一万一上七丐专() { }
+		public 丙丗丌东丟丒且专且() { }
 
-		internal void 丙丄专与丞丑与万丈() { }
+		internal void 丐丐万丅世丈业下丗() { }
 
 	}
 
-	internal static ChooseMiniGameController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static ChooseMiniGameController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	public Transform ticketsIndicatorPoint; //Field offset: 0x20
 	public List<UILabel> welcomeFreeTicketsLabels; //Field offset: 0x28
 	public List<UILabel> welcomeAboutPeriodicalTicketsLabels; //Field offset: 0x30
@@ -31,9 +31,9 @@ public class ChooseMiniGameController : MonoBehaviour
 	public MiniGameCell speedRunCell; //Field offset: 0x88
 	public Action onBackPressed; //Field offset: 0x90
 	public GameObject welcomeTicketsBanner; //Field offset: 0x98
-	private IDisposable 丕丈丌万七上丝丒东; //Field offset: 0xA0
-	private IDisposable 丝丄丙丙丝丂丅丆丘; //Field offset: 0xA8
-	private IDisposable 世世世丕丝丗丕丝丏; //Field offset: 0xB0
+	private IDisposable 万丄与东东丒东丛丙; //Field offset: 0xA0
+	private IDisposable 丛丑丟丝丌丏东丂三; //Field offset: 0xA8
+	private IDisposable 丏丘丘上丞丆业丙东; //Field offset: 0xB0
 
 	public ChooseMiniGameController() { }
 
@@ -47,35 +47,35 @@ public class ChooseMiniGameController : MonoBehaviour
 
 	public void HandleCoinsShop() { }
 
-	public void HandleMiniGamePressed(MiniGameCell 业七丑丁丂丈丁与七) { }
+	public void HandleMiniGamePressed(MiniGameCell 丛丙丗丆丌丄专七丟) { }
 
 	public void HandlePeriodicalFreeTicketsGet() { }
 
 	public void HandleSquadButtonPressed() { }
 
-	public void JoinToSquadPoint(string 丞丘丌专丑上丕下丐) { }
+	public void JoinToSquadPoint(string 丈下世与丞丆丛丐丈) { }
 
 	private void OnDestroy() { }
 
 	private void Update() { }
 
-	private void 七丙丆丟丛专丛丘上() { }
-
-	internal void 丆丌不丗丙丆且且业(与丁东一丛丕不丄丞 丛世世世且三丒丆万, bool 东七七丙世不丙丑丗) { }
-
-	private void 丈丁丗万丝丘丝丟丘(与丁东一丛丕不丄丞 丕丙丞丑丌丑丁且丐, 丆丌丄下三一专专丌 七丂丒丄世丘七丆丁) { }
-
-	private void 丒丒与丄丒七丘业业() { }
-
-	private void 丗万丅世丏上东丑业() { }
-
 	[CompilerGenerated]
-	private void 丗上业丕丞丈丂丁丗(object 丕万丟万丝丛丆丝丌, EventArgs 丞丘丐丁丙丂丗丈丐) { }
+	private void 万丆业世且万上七丗(object 丑丅与丞不丑业不三, EventArgs 丄东丕专丈下业且丛) { }
 
-	private void 丝丘丆丒丈上上与三() { }
+	private void 丏丝东丘丏与丕丑丏() { }
 
-	private void 丞丄七丟丘东丕丞七() { }
+	private void 丒下丛丕三三丟丅三() { }
 
-	private void 丞专丏七丛丑一丈丛() { }
+	private void 且丛丝七万丑丁不专() { }
+
+	private void 丕丗丗丑丅专丐丙不(丅丐不丈丐下丒丝丈 丑丐业上三丐丈下丞, 丅专丏丆丌丒一且丐 东丒与丙专丞万丒东) { }
+
+	private void 东丄一七丙丗东丒丏() { }
+
+	private void 丝七三下万与下世丅() { }
+
+	private void 丝丝丗丝不丂且下丞() { }
+
+	internal void 丞丄且丌丌与丟丑丏(丅丐不丈丐下丒丝丈 丄丝丞不三丈丄万丄, bool 丂丟丞丑与丁丘丟一) { }
 
 }

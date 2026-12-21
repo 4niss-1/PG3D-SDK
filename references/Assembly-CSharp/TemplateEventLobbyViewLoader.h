@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventLobbyViewLoader.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyViewLoader"sv, "internal sealed class TemplateEventLobbyViewLoader : PGBehaviour"sv, ""sv, 3, -1},
-    {"TemplateEventLobbyViewLoader"sv, "field"sv, "上业三三专丝世业世"sv, "internal static TemplateEventLobbyViewLoader 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TemplateEventLobbyViewLoader"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static TemplateEventLobbyViewLoader 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"TemplateEventLobbyViewLoader"sv, "field"sv, "lobbyButtonLoader"sv, "internal TemplateEventViewLoader lobbyButtonLoader; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
     {"TemplateEventLobbyViewLoader"sv, "field"sv, "resourcesMonitorView"sv, "private AssetBundlesStateMonitorView resourcesMonitorView; //Field offset: 0x58"sv, "[SerializeField]"sv, 9, 88},
-    {"TemplateEventLobbyViewLoader"sv, "field"sv, "专七丂丅一丏丗七东"sv, "private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x60"sv, ""sv, 10, 96},
-    {"TemplateEventLobbyViewLoader"sv, "field"sv, "业三上一世丐丙丈丒"sv, "private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"TemplateEventLobbyViewLoader"sv, "property"sv, "丛丄七丝下一专上丞"sv, "internal 丝丁丐世上丟下丁丙 丛丄七丝下一专上丞"sv, ""sv, 13, -1},
-    {"TemplateEventLobbyViewLoader.丛丄七丝下一专上丞"sv, "accessor"sv, "get"sv, "internal get { } //Length: 269"sv, ""sv, 15, -1},
+    {"TemplateEventLobbyViewLoader"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"TemplateEventLobbyViewLoader"sv, "field"sv, "三专丝丟丂与业丑丂"sv, "private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"TemplateEventLobbyViewLoader"sv, "property"sv, "不上丈七三丕丆丂丈"sv, "internal 丗丑丆东丑世不丆丛 不上丈七三丕丆丂丈"sv, ""sv, 13, -1},
+    {"TemplateEventLobbyViewLoader.不上丈七三丕丆丂丈"sv, "accessor"sv, "get"sv, "internal get { } //Length: 269"sv, ""sv, 15, -1},
     {"TemplateEventLobbyViewLoader"sv, "method"sv, "TemplateEventLobbyViewLoader"sv, "public TemplateEventLobbyViewLoader() { }"sv, ""sv, 18, -1},
     {"TemplateEventLobbyViewLoader"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 20, -1},
     {"TemplateEventLobbyViewLoader"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 22, -1},
-    {"TemplateEventLobbyViewLoader"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
-    {"TemplateEventLobbyViewLoader"sv, "method"sv, "专专丕丕丕丏丛不丈"sv, "private void 专专丕丕丕丏丛不丈() { }"sv, ""sv, 26, -1},
-    {"TemplateEventLobbyViewLoader"sv, "method"sv, "丞丌业万一东且丄丘"sv, "internal 丝丁丐世上丟下丁丙 丞丌业万一东且丄丘() { }"sv, ""sv, 28, -1},
+    {"TemplateEventLobbyViewLoader"sv, "method"sv, "下丗丞丝丆丂丞专丝"sv, "private void 下丗丞丝丆丂丞专丝() { }"sv, ""sv, 24, -1},
+    {"TemplateEventLobbyViewLoader"sv, "method"sv, "丒丐丈不丗丕业丁丏"sv, "internal 丗丑丆东丑世不丆丛 丒丐丈不丗丕业丁丏() { }"sv, ""sv, 26, -1},
+    {"TemplateEventLobbyViewLoader"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 28, -1},
 }};
 }

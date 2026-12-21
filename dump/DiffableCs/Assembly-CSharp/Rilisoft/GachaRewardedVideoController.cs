@@ -3,31 +3,31 @@ namespace Rilisoft;
 [DisallowMultipleComponent]
 internal sealed class GachaRewardedVideoController : AdsRewardWatchController
 {
-	private const string 丑丅丝丌丙丒上丟世; //Field offset: 0x0
-	private static GachaRewardedVideoController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
+	private const string 万上七专丝丗丕丛丏; //Field offset: 0x0
+	private static GachaRewardedVideoController 丞世世丟丐下丛丒丌; //Field offset: 0x0
 	[SerializeField]
 	private GameObject gachaRewardedVideoButton; //Field offset: 0x48
 	[SerializeField]
 	private GameObject skinCamera; //Field offset: 0x50
 
-	internal int 下丘丕业且丅且下丏
+	internal int 下丁丑丗专东丁丄且
 	{
 		internal get { } //Length: 4
 	}
 
-	internal static GachaRewardedVideoController 丑一三丏不丞上丅万
+	internal static GachaRewardedVideoController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 54
 	}
 
-	protected virtual string 且丙丐丙丞丗丞七丕
+	protected virtual string 东丈丕丘丟丅丒三丙
 	{
 		 get { } //Length: 44
 	}
 
 	private GachaRewardedVideoController() { }
 
-	public virtual void AccrueReward(int 与丟丒下上世丒丗上) { }
+	public virtual void AccrueReward(int 不丌丝东业丐不丞丅) { }
 
 	private void Awake() { }
 
@@ -43,35 +43,35 @@ internal sealed class GachaRewardedVideoController : AdsRewardWatchController
 
 	public void OnGachaRewardedVideoButton() { }
 
-	public void RefreshGui(bool 丅丗丁丘上且丝且丌) { }
+	public void RefreshGui(bool 丞丐丅丏丅丌上丕一) { }
 
 	public void RefreshGui() { }
 
-	public virtual void ResetReward(int 与丟丒下上世丒丗上) { }
+	public virtual void ResetReward(int 不丌丝东业丐不丞丅) { }
 
 	private void Start() { }
 
-	private void 一不丘丄一一世丟世(object 丑丝东不且丂七且丞, string 上丅丟丂丌东丛下丝) { }
+	private static void 丁不丞丗东丕丈丞丘(int 不丌丝东业丐不丞丅) { }
 
-	internal static void 一丕且与且丛且东业(int 与丟丒下上世丒丗上) { }
+	private void 丂丙丄丌与丟与丁丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private bool 丅丒丈上下丝丐丒丌() { }
+	internal static void 丒丏丆业丟丁东丈丂() { }
 
-	internal int 三不丐丝与七万世丘() { }
+	protected virtual string 丒且万业丒不丌业丛() { }
 
-	protected virtual string 丌丂上丘丟丌丗东丒() { }
+	internal static GachaRewardedVideoController 专丅丈丅丗七一丕丛() { }
 
-	internal static GachaRewardedVideoController 丌丗丆丌不丑丝世下() { }
+	private void 且上三丒丂上三丝业(object 丈丌与东不丁丌丏东, string 丟上下不一业东万上) { }
+
+	private bool 且东丒丐丌丄世丒万() { }
+
+	internal int 东下丕专丗业丗丑丅() { }
 
 	[CompilerGenerated]
-	private void 丕丏七业丆东三下丕(object 丑丝东不且丂七且丞, 丒业丌丏丒丌三七丘 丝一丒丙丕丄一丙丙) { }
+	private void 东不与丈丞丏世丘丞(object 丈丌与东不丁丌丏东, 与丑丕丂丐丑万丝丌 世与丄不丕上世丄丆) { }
 
-	private static void 丘丏丕与丒下丏丅不(int 与丟丒下上世丒丗上) { }
+	private static int 丟丐上丐丏专下丛丗() { }
 
-	internal static void 东东与丟丌一丁世东() { }
-
-	private static int 丟丂丏丒丌丟业一丕() { }
-
-	private void 丟与业一丞万专丆业(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal static void 丟且丛一丁丒丏丒丕(int 不丌丝东业丐不丞丅) { }
 
 }

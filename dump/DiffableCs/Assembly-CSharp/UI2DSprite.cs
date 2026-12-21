@@ -23,47 +23,47 @@ public class UI2DSprite : UIBasicSprite
 	[SerializeField]
 	private float mPixelSize; //Field offset: 0x1F4
 	public Sprite nextSprite; //Field offset: 0x1F8
-	private int 丗丙不世东世万丈一; //Field offset: 0x200
+	private int 万丘丕不且东丕丅丈; //Field offset: 0x200
 
-	public virtual bool 一丏丞下丛丒丐一丅
-	{
-		 get { } //Length: 209
-	}
-
-	public virtual Vector4 丄业丕万上丙专丗丘
+	public virtual Vector4 丂丛上上丘丂专万丆
 	{
 		 get { } //Length: 1505
 	}
 
-	public virtual float 丅万丛丟专丕丘丐丐
+	public virtual float 丆丟丏丑丅丈丏丏丑
 	{
 		 get { } //Length: 9
 	}
 
-	public Sprite 丅且丙一丑丏丟丕丂
-	{
-		 get { } //Length: 8
-		 set { } //Length: 178
-	}
-
-	public virtual Texture 丆东专丁丅丈丛丐专
+	public virtual Texture 万三丘上丘丙七丙丟
 	{
 		 get { } //Length: 207
 	}
 
-	public virtual Shader 万专丝丌丙东丅专丌
+	public virtual Shader 下丛东丂上丑丟丝丅
 	{
 		 get { } //Length: 231
 		 set { } //Length: 220
 	}
 
-	public virtual Material 丑业三丛丞丝丑丈三
+	public virtual Material 丏与丆丁世一丅丂丌
 	{
 		 get { } //Length: 8
 		 set { } //Length: 175
 	}
 
-	public virtual Vector4 业万丗三三万丒不一
+	public virtual bool 丗三丙上丟万丝万丝
+	{
+		 get { } //Length: 209
+	}
+
+	public Sprite 丝丁专万丑丝丞丐业
+	{
+		 get { } //Length: 8
+		 set { } //Length: 178
+	}
+
+	public virtual Vector4 丝且丞七丆丐一丄丅
 	{
 		 get { } //Length: 14
 		 set { } //Length: 144
@@ -89,16 +89,16 @@ public class UI2DSprite : UIBasicSprite
 
 	public virtual void MakePixelPerfect() { }
 
-	public virtual void OnFill(专丒三丂丘丞三三丂<Vector3> 丌丝不丞丌一丛且世, 专丒三丂丘丞三三丂<Vector2> 丒丕丐丗丞丗东丙丛, 专丒三丂丘丞三三丂<Color32> 丂东丕七七且丅业丐) { }
+	public virtual void OnFill(丆不丆丐丈世丕东丏<Vector3> 丈丝丒丑丈丙丒丅丝, 丆不丆丐丈世丕东丏<Vector2> 丅丝丌丐东业与丛专, 丆不丆丐丈世丕东丏<Color32> 丅丘三丑一七丑丌一) { }
 
-	public virtual void set_border(Vector4 丞丟丙丅下万丒丙七) { }
+	public virtual void set_border(Vector4 丒丂丐丘丂三丅丐丕) { }
 
-	public virtual void set_material(Material 丞丟丙丅下万丒丙七) { }
+	public virtual void set_material(Material 丒丂丐丘丂三丅丐丕) { }
 
-	public virtual void set_shader(Shader 丞丟丙丅下万丒丙七) { }
+	public virtual void set_shader(Shader 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_sprite2D(Sprite 丞丟丙丅下万丒丙七) { }
+	public void set_sprite2D(Sprite 丒丂丐丘丂三丅丐丕) { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三() { }
+	protected virtual void 上下丞东丆丒丒丄三() { }
 
 }

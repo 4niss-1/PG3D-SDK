@@ -3,7 +3,7 @@
 internal sealed class BarFillPoint : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七世一丛世与丏丌七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞三不三丞丂上与丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class BarFillPoint : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 七世一丛世与丏丌七(int <>1__state) { }
+		public 丞三不三丞丂上与丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,14 +43,14 @@ internal sealed class BarFillPoint : PGBehaviour
 	public UISprite filledSprite; //Field offset: 0x50
 	public UIProgressBar uiProgressBar; //Field offset: 0x58
 	public UILabel progressLabel; //Field offset: 0x60
-	private Coroutine 丙丞丂丑丁丅世丏一; //Field offset: 0x68
+	private Coroutine 与丏且业丙与丘专丒; //Field offset: 0x68
 
-	private Vector3 丌丛万丈丒丘丅一下
+	private Vector3 丈丛丞丈世丒且丟万
 	{
 		private get { } //Length: 83
 	}
 
-	private Vector3 丑丈七与业世丟不丌
+	private Vector3 上丑上丂下丐丁万丐
 	{
 		private get { } //Length: 83
 	}
@@ -61,17 +61,17 @@ internal sealed class BarFillPoint : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal void 万与丏专上且丐丗丁() { }
+	internal void 丁丟丛不丄丗且丅丏(int 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(七世一丛世与丏丌七))]
-	private IEnumerator 丑丙万万丞丌丏丕丏() { }
+	internal void 丆丐丒丙丌不丅丄不() { }
 
-	internal void 丑业丅上丒丗业一丂(int 丞丟丙丅下万丒丙七) { }
+	internal void 丑丌与上丗丗丐丞一(float 丒丂丐丘丂三丅丐丕) { }
 
-	private Vector3 丛万上业且丅丕不丕() { }
+	[IteratorStateMachine(typeof(丞三不三丞丂上与丄))]
+	private IEnumerator 业丛丅世下专丅丂三() { }
 
-	private Vector3 丛丐东七上专丏丏上() { }
+	private Vector3 丝与世丒丟丆丅丕三() { }
 
-	internal void 丟丕丟丆丄丂丂丒丅(float 丞丟丙丅下万丒丙七) { }
+	private Vector3 丞世专万上不丈丒世() { }
 
 }

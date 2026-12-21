@@ -10,15 +10,15 @@ inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GuiElement.
 inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft"sv, "class"sv, "GuiElement"sv, "public class GuiElement : GuiElementBase"sv, ""sv, 3, -1},
     {"Rilisoft.GuiElement"sv, "field"sv, "_showOnScene"sv, "private string _showOnScene; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
-    {"Rilisoft.GuiElement"sv, "property"sv, "丞丑不丂丝丟丒东七"sv, "public virtual bool 丞丑不丂丝丟丒东七"sv, ""sv, 8, -1},
-    {"Rilisoft.GuiElement.丞丑不丂丝丟丒东七"sv, "accessor"sv, "get"sv, "get { } //Length: 35"sv, ""sv, 10, -1},
+    {"Rilisoft.GuiElement"sv, "property"sv, "丗世丑丛下丁丑丐丌"sv, "public virtual bool 丗世丑丛下丁丑丐丌"sv, ""sv, 8, -1},
+    {"Rilisoft.GuiElement.丗世丑丛下丁丑丐丌"sv, "accessor"sv, "get"sv, "get { } //Length: 35"sv, ""sv, 10, -1},
     {"Rilisoft.GuiElement"sv, "method"sv, "GuiElement"sv, "public GuiElement() { }"sv, ""sv, 13, -1},
     {"Rilisoft.GuiElement"sv, "method"sv, "get_IsVisible"sv, "public virtual bool get_IsVisible() { }"sv, ""sv, 15, -1},
     {"Rilisoft.GuiElement"sv, "method"sv, "OnDestroy"sv, "protected virtual void OnDestroy() { }"sv, ""sv, 17, -1},
     {"Rilisoft.GuiElement"sv, "method"sv, "Start"sv, "protected virtual void Start() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.GuiElement"sv, "method"sv, "一丏丈丟东三丌丌丐"sv, "private void 一丏丈丟东三丌丌丐(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }"sv, ""sv, 21, -1},
-    {"Rilisoft.GuiElement"sv, "method"sv, "丁丌丌且万丅丁丏丆"sv, "protected virtual void 丁丌丌且万丅丁丏丆() { }"sv, ""sv, 23, -1},
-    {"Rilisoft.GuiElement"sv, "method"sv, "丂丟丐业七丏丟丆不"sv, "protected virtual void 丂丟丐业七丏丟丆不() { }"sv, ""sv, 25, -1},
-    {"Rilisoft.GuiElement"sv, "method"sv, "丛丗丄丂丗丒丌丈与"sv, "private void 丛丗丄丂丗丒丌丈与(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }"sv, ""sv, 27, -1},
+    {"Rilisoft.GuiElement"sv, "method"sv, "丏丄丛丄丕丕万世丂"sv, "private void 丏丄丛丄丕丕万世丂(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }"sv, ""sv, 21, -1},
+    {"Rilisoft.GuiElement"sv, "method"sv, "丏上丝世专丂丆下丟"sv, "private void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.GuiElement"sv, "method"sv, "且与丏丞丏与丗丈丕"sv, "protected virtual void 且与丏丞丏与丗丈丕() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.GuiElement"sv, "method"sv, "丝业丒与丗业世世丄"sv, "protected virtual void 丝业丒与丗业世世丄() { }"sv, ""sv, 27, -1},
 }};
 }

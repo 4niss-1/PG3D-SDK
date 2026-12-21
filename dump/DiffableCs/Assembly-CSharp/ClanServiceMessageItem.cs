@@ -2,7 +2,7 @@
 
 public class ClanServiceMessageItem : AbstractMessageItem
 {
-	private bool 丏上三丌上东丅丅丐; //Field offset: 0x48
+	private bool 专丏三丈不丄丄一丌; //Field offset: 0x48
 	[Header("Service Message obj")]
 	public GameObject parentObject; //Field offset: 0x50
 	public UISprite background; //Field offset: 0x58
@@ -28,9 +28,9 @@ public class ClanServiceMessageItem : AbstractMessageItem
 
 	private void Awake() { }
 
-	public virtual void SetBackground(丁东与上丈七世上一 七丏与七丆丐丞丞下) { }
+	public virtual void SetBackground(上万丅丂丘丈丅丂东 丌且丁丘丈丗丅丒丅) { }
 
-	public virtual void SetFon(bool 丘丌三丝丆丙一专丈) { }
+	public virtual void SetFon(bool 专丗丆丈丏三丆丝丏) { }
 
 	public void SetMyMessage() { }
 
@@ -38,16 +38,16 @@ public class ClanServiceMessageItem : AbstractMessageItem
 
 	public void SetServiceMessage() { }
 
-	public virtual void SetWidth(int 丗丅不丝万丝丂丁上) { }
+	public virtual void SetWidth(int 业丙丕丒丈东万丙丘) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丈丕且丈丅业世专丕(bool 一丕丝且丌业丕不业) { }
+	private void 一丒万丏丌专丟上丂(bool 丟丁丈世丒丌上世丄) { }
 
-	private void 三丞丟丏丆下丘丙东(bool 一丕丝且丌业丕不业) { }
+	private void 七丑丗丝丑丂丏七丘(bool 丟丁丈世丒丌上世丄) { }
 
-	private void 丙丟丕丗不丌丒丆业(bool 一丕丝且丌业丕不业) { }
+	private void 丄丘丞丐丁丝丛三且(bool 丟丁丈世丒丌上世丄) { }
 
 }

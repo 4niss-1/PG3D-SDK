@@ -2,10 +2,10 @@ namespace Rilisoft;
 
 internal class GameEventItemsView : MonoBehaviour
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x28
-	private List<GameEventItemData> 与丝万业丕丘丄七一; //Field offset: 0x30
+	private List<GameEventItemData> 丒丐七下丑丁丕丘丅; //Field offset: 0x30
 	[SerializeField]
 	private UILabel _rewardCountLabel; //Field offset: 0x38
 	[SerializeField]
@@ -13,9 +13,9 @@ internal class GameEventItemsView : MonoBehaviour
 	[SerializeField]
 	private GameEventItemGui _viewPrototype; //Field offset: 0x48
 	[CompilerGenerated]
-	private Action 丟万七东七丂丗且丕; //Field offset: 0x50
+	private Action 丁丈三丑丑三丘丄下; //Field offset: 0x50
 
-	private event Action 丟万七东七丂丗且丕
+	private event Action 丁丈三丑丑三丘丄下
 	{
 		[CompilerGenerated]
 		private add { } //Length: 158
@@ -33,16 +33,16 @@ internal class GameEventItemsView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetItems(List<GameEventItemData> 与万丒东东丗丕下丑, bool 丂丌与七丁下丏丌丗 = true) { }
+	public void SetItems(List<GameEventItemData> 世丟丞丝三丝丗丁丆, bool 丒丟与丏不丞专丙丝 = true) { }
 
-	public void ShowAsReward(Action 丂丕丘丌丞丂七业丄) { }
-
-	[CompilerGenerated]
-	private void 三丛丁专丌丙丞丆丑(Action 丞丟丙丅下万丒丙七) { }
+	public void ShowAsReward(Action 丄丗丐丝三三丏丒丐) { }
 
 	[CompilerGenerated]
-	private void 下不丐不丙一丁丕丕(Action 丞丟丙丅下万丒丙七) { }
+	private void 万丛不丄上一丝丅丂(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丏丝且专丑下七丗丞() { }
+	[CompilerGenerated]
+	private void 丐丕丈与丗万万丕上(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗丌丌世万丟三丞七() { }
 
 }

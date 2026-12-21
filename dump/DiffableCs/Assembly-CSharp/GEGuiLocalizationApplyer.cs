@@ -7,10 +7,10 @@ public class GEGuiLocalizationApplyer : GEGuiApplyer
 
 	public GEGuiLocalizationApplyer() { }
 
-	internal virtual bool 丗丆丅且不下东丛丞() { }
+	internal virtual void 丄丁一丒一丅业丝丒() { }
 
-	internal virtual bool 世且不丕丟万世丐三() { }
+	internal virtual bool 丆丗丛上丝丆丞下丅() { }
 
-	internal virtual void 丝丞丄下丝且丞丙丒() { }
+	internal virtual bool 丞丐业丒万且丐上丄() { }
 
 }

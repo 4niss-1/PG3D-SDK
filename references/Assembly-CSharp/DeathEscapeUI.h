@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DeathEscapeUI.cs"sv;
 inline constexpr std::array<Declaration, 23> declarations{{
     {""sv, "class"sv, "DeathEscapeUI"sv, "public class DeathEscapeUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DeathEscapeUI"sv, "field"sv, "七世丄七丄业丞丟丘"sv, "private static readonly StringBuilder 七世丄七丄业丞丟丘; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"DeathEscapeUI"sv, "field"sv, "丘丘与七丒且丛丂与"sv, "private static KeyValuePair<Int32, String> 丘丘与七丒且丛丂与; //Field offset: 0x8"sv, ""sv, 6, 8},
+    {"DeathEscapeUI"sv, "field"sv, "丑丛丁丗丑丄丑丙丗"sv, "private static readonly StringBuilder 丑丛丁丗丑丄丑丙丗; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"DeathEscapeUI"sv, "field"sv, "丘东与世丏丌丂丞丄"sv, "private static KeyValuePair<Int32, String> 丘东与世丏丌丂丞丄; //Field offset: 0x8"sv, ""sv, 6, 8},
     {"DeathEscapeUI"sv, "field"sv, "container"sv, "public GameObject container; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"DeathEscapeUI"sv, "field"sv, "timeLabel"sv, "public UILabel timeLabel; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"DeathEscapeUI"sv, "field"sv, "bestTimeLabel"sv, "public UILabel bestTimeLabel; //Field offset: 0x30"sv, ""sv, 9, 48},
@@ -20,16 +20,16 @@ inline constexpr std::array<Declaration, 23> declarations{{
     {"DeathEscapeUI"sv, "field"sv, "saveCheckpointButton"sv, "public UIButton saveCheckpointButton; //Field offset: 0x50"sv, ""sv, 13, 80},
     {"DeathEscapeUI"sv, "field"sv, "labelFreeSave"sv, "public UILabel labelFreeSave; //Field offset: 0x58"sv, ""sv, 14, 88},
     {"DeathEscapeUI"sv, "field"sv, "labelSavePrice"sv, "public UILabel labelSavePrice; //Field offset: 0x60"sv, ""sv, 15, 96},
-    {"DeathEscapeUI"sv, "field"sv, "上丅丟丝东专丛与业"sv, "private bool 上丅丟丝东专丛与业; //Field offset: 0x68"sv, ""sv, 16, 104},
+    {"DeathEscapeUI"sv, "field"sv, "万丈与下下且丆上下"sv, "private bool 万丈与下下且丆上下; //Field offset: 0x68"sv, ""sv, 16, 104},
     {"DeathEscapeUI"sv, "method"sv, "DeathEscapeUI"sv, "private static DeathEscapeUI() { }"sv, ""sv, 18, -1},
     {"DeathEscapeUI"sv, "method"sv, "DeathEscapeUI"sv, "public DeathEscapeUI() { }"sv, ""sv, 20, -1},
     {"DeathEscapeUI"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
     {"DeathEscapeUI"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 24, -1},
     {"DeathEscapeUI"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
     {"DeathEscapeUI"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
-    {"DeathEscapeUI"sv, "method"sv, "丛万丌且万丛丕丟与"sv, "private void 丛万丌且万丛丕丟与() { }"sv, ""sv, 30, -1},
-    {"DeathEscapeUI"sv, "method"sv, "丝丑上丝业下七丗且"sv, "private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }"sv, ""sv, 32, -1},
-    {"DeathEscapeUI"sv, "method"sv, "丝丙丛丂丐万丐丐丑"sv, "internal static string 丝丙丛丂丐万丐丐丑(float 丌万世上不丏与丄丟) { }"sv, ""sv, 34, -1},
-    {"DeathEscapeUI"sv, "method"sv, "丝丙丛丂丐万丐丐丑"sv, "internal static string 丝丙丛丂丐万丐丐丑(int 丐与丕一丄丙上丈丒) { }"sv, ""sv, 36, -1},
+    {"DeathEscapeUI"sv, "method"sv, "一丑丟世丙业七上不"sv, "private void 一丑丟世丙业七上不() { }"sv, ""sv, 30, -1},
+    {"DeathEscapeUI"sv, "method"sv, "丗专专丙专丘丕一丛"sv, "private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }"sv, ""sv, 32, -1},
+    {"DeathEscapeUI"sv, "method"sv, "丟丆上且东丞丙不下"sv, "internal static string 丟丆上且东丞丙不下(float 丐专丑丒丟丅丏业三) { }"sv, ""sv, 34, -1},
+    {"DeathEscapeUI"sv, "method"sv, "丟丆上且东丞丙不下"sv, "internal static string 丟丆上且东丞丙不下(int 且世丁丐丞丄东世丗) { }"sv, ""sv, 36, -1},
 }};
 }

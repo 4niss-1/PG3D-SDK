@@ -17,7 +17,7 @@ internal sealed class OfferwallWatchPanel : MonoBehaviour
 	[SerializeField]
 	private UILabel _rewardCoinsLabel; //Field offset: 0x50
 
-	internal event EventHandler 丆丒丛世东丌丒丞丐
+	internal event EventHandler 专丄丒丂丆专丞丑丐
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -25,7 +25,7 @@ internal sealed class OfferwallWatchPanel : MonoBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event EventHandler 丙丅丗业东丆七上七
+	internal event EventHandler 丗丏丝丅七丙上丕一
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -75,15 +75,15 @@ internal sealed class OfferwallWatchPanel : MonoBehaviour
 	public void OnWatch() { }
 
 	[CompilerGenerated]
-	internal void 丆万与丝丄丒丕七七(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 三不丈丆丈丁丆丑丑(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 万一业丈丑不丈丗与(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 丒丁三丈万世丛丏不(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 万丌丕与丂世丒东丞(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 且丅下东丞丂不一三(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丟丞丆专丂丌丗三丂(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 丞三丄丙丐丛丝丒且(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 }

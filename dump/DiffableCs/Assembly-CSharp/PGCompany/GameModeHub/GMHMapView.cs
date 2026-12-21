@@ -6,7 +6,7 @@ internal sealed class GMHMapView : GMHEntityView
 	private TimerUI timerUi; //Field offset: 0xB8
 	[SerializeField]
 	private AssetBundlesStateMonitorView bundleMonitorView; //Field offset: 0xC0
-	private 丝丁丐世上丟下丁丙 丆一丟不丛丗丟丙丁; //Field offset: 0xC8
+	private 丗丑丆东丑世不丆丛 丗且丄丛上丂丌一下; //Field offset: 0xC8
 	[SerializeField]
 	private UILabel[] gameModeNameLabels; //Field offset: 0xD0
 	[SerializeField]
@@ -16,7 +16,7 @@ internal sealed class GMHMapView : GMHEntityView
 	[SerializeField]
 	private GameObject _tournamentBadge; //Field offset: 0xE8
 
-	internal 丒下一世丗丕与丅万 七一丑业下丞世东丄
+	internal 三丙丐万丁丅且丌丄 丘一丅丈七丆丆上丒
 	{
 		internal get { } //Length: 117
 	}
@@ -31,14 +31,14 @@ internal sealed class GMHMapView : GMHEntityView
 
 	private void OnEnable() { }
 
-	private void 丆丕丈万丏丂东东丆() { }
+	internal 三丙丐万丁丅且丌丄 一丂丟上世丏下东丗() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丁丁一丏下丈丌丗丄() { }
 
-	private void 丒七丕一丕业三与丝() { }
+	private void 丅丁东世丈丐丌丌丒() { }
 
-	internal 丒下一世丗丕与丅万 丙万且丆丞丟丑丗丝() { }
+	private void 丏丙与不丛业世丛丒() { }
 
-	private void 丝丕七丆且丌上下丙() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
 }

@@ -2,14 +2,14 @@
 
 public class StickersController : MonoBehaviour
 {
-	internal static string 丙丛下丗丕且且三丁; //Field offset: 0x0
-	internal static string 丝三且上丘丑世与丅; //Field offset: 0x8
-	internal static string 丝丛丐三专上业丑丘; //Field offset: 0x10
+	internal static string 丌丘丝丘丗丅丑丙丝; //Field offset: 0x0
+	internal static string 专一业七世丄丞万丆; //Field offset: 0x8
+	internal static string 丒三业丄丕丑下丄业; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 上丝丈丑丑丞世业七; //Field offset: 0x18
-	private static Dictionary<丞不东丏东一业丅万, String> 丌与三丁丄丑丗丈丗; //Field offset: 0x20
+	private static Action 万丛丅丁世与万万丅; //Field offset: 0x18
+	private static Dictionary<与丆丂丕丛与丄东三, String> 丟下东丟丒万丙丛丞; //Field offset: 0x20
 
-	internal static event Action 上丝丈丑丑丞世业七
+	internal static event Action 万丛丅丁世与万万丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -21,28 +21,28 @@ public class StickersController : MonoBehaviour
 
 	public StickersController() { }
 
-	internal static 丘丒七万丁丅下且丆 一上丞丞下丄与丐丒(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
+	internal static 与丆丂丕丛与丄东三 丁与业丄与一丁丘丕(丌丕上与丁与丛丑不 且丕世丂丌专丈七丕) { }
+
+	internal static List<丌丕上与丁与丛丑不> 丅上七丂丘业丕七丗() { }
+
+	internal static void 上不与丈业丞丕丟丞(丌丕上与丁与丛丑不 东丟世丗丙丄丁丌世) { }
+
+	internal static bool 上与丑丞丆与丁丝一() { }
 
 	[CompilerGenerated]
-	internal static void 一丘东丒世丅丅丆万(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static 丞不东丏东一业丅万 三丞世丌丑上不丙丄(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
-
-	internal static string 上万七丑七丄丅一丕(丞不东丏东一业丅万 丘万丄丘丐业丝不下) { }
-
-	internal static bool 与丛万丈丐丅丘上丌(丙丄丏与万下丗丛万 七三丈丂且下丑上丆) { }
-
-	internal static void 专丏万下丈世丁一七(丙丄丏与万下丗丛万 三丒丟七世一丄且丆) { }
-
-	internal static void 丕丛上丛丅业丘不丕() { }
+	internal static void 专丕三业丟下丅不丂(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 世丘与丆丙丑丂丙不(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 且专丘丙专且丌丟丆(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 业专下丏丑七丟丆一() { }
+	internal static bool 世丞业东丞丟七且万() { }
 
-	internal static bool 丝上丑丆东丈丁丅东() { }
+	internal static void 丙世丂上丘一丙且丝() { }
 
-	internal static List<丙丄丏与万下丗丛万> 丝丑丏与万丐世丞丆() { }
+	internal static bool 丙丙上丗丐丞业丝丁(丌丕上与丁与丛丑不 且丕世丂丌专丈七丕) { }
+
+	internal static 丘东丏不丟七丌一一 丞专丝丈万丈丗丅丝(丌丕上与丁与丛丑不 且丕世丂丌专丈七丕) { }
+
+	internal static string 丟丒三丄下丝与且丌(与丆丂丕丛与丄东三 丅专丆专丈一丂与且) { }
 
 }

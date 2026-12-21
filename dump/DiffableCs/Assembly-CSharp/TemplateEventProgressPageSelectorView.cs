@@ -13,9 +13,9 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 三三丞丄丆丕上丙丑(TemplateEventProgressPageSelectorButton x) { }
+		internal bool 七万丂业丏丏丛业丗(TemplateEventProgressPageSelectorButton x) { }
 
-		internal bool 专丌丙丌且丅下三丙(TemplateEventProgressPageSelectorButton x) { }
+		internal bool 业丒上三丅业专且万(TemplateEventProgressPageSelectorButton x) { }
 
 	}
 
@@ -37,14 +37,14 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 	private UIScrollView scrollView; //Field offset: 0x80
 	[SerializeField]
 	private UIPanel panel; //Field offset: 0x88
-	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x90
-	private 丄专丟丆丕且丛三业 丌且丆丈丕丒丅下丆; //Field offset: 0x98
-	private 丄专丟丆丕且丛三业 业下丈丒业世丝业下; //Field offset: 0xA0
-	private List<专上世丑丄专三上丄> 丘七世丑专与丑丗丁; //Field offset: 0xA8
-	private readonly List<丗且且丗与丂七丂专> 丒上专丘丕丕丄丝丆; //Field offset: 0xB0
-	private TemplateEventProgressPageSelectorButton 丈万丛世丕丝丈七丐; //Field offset: 0xB8
-	private List<TemplateEventProgressPageSelectorButton> 世丐丁专下丗丈丗丝; //Field offset: 0xC0
-	private Vector3 东上业丈世专丝一丅; //Field offset: 0xC8
+	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x90
+	private 丈丂专业一业丞丅丁 丁丌丞一丗丞丁东不; //Field offset: 0x98
+	private 丈丂专业一业丞丅丁 三丈丝一专丙丁丞不; //Field offset: 0xA0
+	private List<丄业丆上东世丕业丐> 上丗丆丌一丝丐丞不; //Field offset: 0xA8
+	private readonly List<且丆且七丄丌东丝与> 一不丆丐万丒丏丈万; //Field offset: 0xB0
+	private TemplateEventProgressPageSelectorButton 三丆丄专世业七丘下; //Field offset: 0xB8
+	private List<TemplateEventProgressPageSelectorButton> 丂丝丒丝丙下丏丌上; //Field offset: 0xC0
+	private Vector3 上丞专丞万丞下丞丝; //Field offset: 0xC8
 
 	public TemplateEventProgressPageSelectorView() { }
 
@@ -60,30 +60,30 @@ internal sealed class TemplateEventProgressPageSelectorView : PGBehaviour
 
 	public void U_Previous() { }
 
-	private void 一且丅丂丄与丈万丕() { }
+	private bool 丁丆业丐丅不丆一丁(int 丙与世丁丅七丝丛三) { }
 
-	private void 丁一丞丄丈不上一丝() { }
+	private void 丂世上丟丁丒丏丁丐(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂) { }
 
-	private TemplateEventProgressPageSelectorButton 下丗丆丂一万且三丆() { }
+	private void 丄丙丒三万丂丅丞业() { }
 
-	private void 丌与丛丈下丕丕丑丙(与丙丐丄丟万丏专东 丗丞丏与万业丘专业) { }
+	private void 丆丟丄一一丅丅上丟() { }
 
-	private void 丌丒一专丒东丅丂专() { }
+	private void 三万丝丄丁且丘丅业() { }
 
-	private void 丐且世万丏世丘一丌(丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 丒世丘下且丂丘丝丕() { }
+	private void 与丒与丝丅丅丕丂丂() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丏丈上丁丄丛万丐专() { }
 
-	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }
+	private TemplateEventProgressPageSelectorButton 丐丂丅与丒丟丈丅东() { }
 
-	private int 东万万东丗丏丈下丛() { }
+	private void 丐三丆丅上世丆丑丛(丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
 
-	private void 丝丑上与丑丏下丟丕() { }
+	private void 且七上东丁上丂丞下() { }
 
-	private void 丞丁丆业丄丞丘专丂() { }
+	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }
 
-	private bool 丞三丌丄丛一丑上世(int 丆丑一丏东丌丛专丝) { }
+	private int 丝丕东丙且丙丑三不() { }
 
 }

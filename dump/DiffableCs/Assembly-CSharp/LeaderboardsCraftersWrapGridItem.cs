@@ -2,8 +2,8 @@
 
 public class LeaderboardsCraftersWrapGridItem : DynamicWrapGridItem
 {
-	private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30
-	private 万一东丈一世丌三丂 丞一丐七丘丟丄世丄; //Field offset: 0x38
+	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30
+	private 丁且丕丒一丒一且丗 丅七万业世一丑专丟; //Field offset: 0x38
 	[SerializeField]
 	private GameObject firstPlaceObj; //Field offset: 0x40
 	[SerializeField]
@@ -27,9 +27,9 @@ public class LeaderboardsCraftersWrapGridItem : DynamicWrapGridItem
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
 	[CompilerGenerated]
-	private void 业丛丒七丂且丈不丛(bool 一东丏不丗下丛专世) { }
+	private void 不丄三万丝丐丘丆丆(bool 丏一丒专丗专丘丒七) { }
 
 }

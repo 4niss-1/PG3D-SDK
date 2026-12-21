@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SuperLootBoxClanProgress"sv, "field"sv, "updateViewOnEnable"sv, "private bool updateViewOnEnable; //Field offset: 0x78"sv, "[SerializeField]"sv, 14, 120},
     {"SuperLootBoxClanProgress"sv, "method"sv, "SuperLootBoxClanProgress"sv, "public SuperLootBoxClanProgress() { }"sv, ""sv, 16, -1},
     {"SuperLootBoxClanProgress"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"SuperLootBoxClanProgress"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 20, -1},
-    {"SuperLootBoxClanProgress"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
+    {"SuperLootBoxClanProgress"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 20, -1},
+    {"SuperLootBoxClanProgress"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
 }};
 }

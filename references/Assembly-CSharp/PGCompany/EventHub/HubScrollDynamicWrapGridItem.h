@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/EventHub/H
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany.EventHub"sv, "class"sv, "HubScrollDynamicWrapGridItem"sv, "public class HubScrollDynamicWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
     {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "field"sv, "<丅且丘丅上丘丏万且>k__BackingField"sv, "private 丟七世丄一世一丘上 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 8, 56},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "property"sv, "世丄丞万上丞丞丄丆"sv, "internal 丟七世丄一世一丘上 世丄丞万上丞丞丄丆"sv, ""sv, 10, -1},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem.世丄丞万上丞丞丄丆"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem.世丄丞万上丞丞丄丆"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "field"sv, "<且万且七丟一丛丂丝>k__BackingField"sv, "private 一丟丙与丝丛不丈且 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0x38"sv, "[CompilerGenerated]"sv, 8, 56},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "property"sv, "与上万丞丒专丟七丘"sv, "internal 一丟丙与丝丛不丈且 与上万丞丒专丟七丘"sv, ""sv, 10, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem.与上万丞丒专丟七丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem.与上万丞丒专丟七丘"sv, "accessor"sv, "set"sv, "internal set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "HubScrollDynamicWrapGridItem"sv, "public HubScrollDynamicWrapGridItem() { }"sv, ""sv, 18, -1},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 20, -1},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "丌丁丌丒丈三丐三丒"sv, "internal 丟七世丄一世一丘上 丌丁丌丒丈三丐三丒() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "丑丌丝万丝上且且丁"sv, "internal void 丑丌丝万丝上且且丁(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且三专不丗不丄下丙) { }"sv, ""sv, 20, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "一丅丄丙三专丂丑丞"sv, "internal void 一丅丄丙三专丂丑丞(一丟丙与丝丛不丈且 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"PGCompany.EventHub.HubScrollDynamicWrapGridItem"sv, "method"sv, "三东丕世上丆上且丙"sv, "internal 一丟丙与丝丛不丈且 三东丕世上丆上且丙() { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

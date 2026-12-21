@@ -2,7 +2,7 @@
 
 public class PrivateGamesPanelMiniGame : MonoBehaviour
 {
-	private static PrivateGamesPanelMiniGame 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static PrivateGamesPanelMiniGame 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[Header("Custom panel")]
 	public GameObject customPanel; //Field offset: 0x20
 	public SetHeadLabelText headCustomPanel; //Field offset: 0x28
@@ -36,7 +36,7 @@ public class PrivateGamesPanelMiniGame : MonoBehaviour
 	public UIInput enterPasswordInput; //Field offset: 0xF0
 	public GameObject joinRoomFromEnterPasswordBtn; //Field offset: 0xF8
 
-	internal static PrivateGamesPanelMiniGame 丑一三丏不丞上丅万
+	internal static PrivateGamesPanelMiniGame 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 813
 	}
@@ -53,10 +53,10 @@ public class PrivateGamesPanelMiniGame : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丁上丙七不丈丁七丗() { }
+	private void 丆丏世七下丐不不万() { }
 
-	internal static PrivateGamesPanelMiniGame 丌丗丆丌不丑丝世下() { }
+	internal static PrivateGamesPanelMiniGame 专丅丈丅丗七一丕丛() { }
 
-	private bool 丏丆丞不且丄不丝丏() { }
+	private bool 丘东丞丞专丄业丘丏() { }
 
 }

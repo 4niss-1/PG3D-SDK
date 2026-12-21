@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "GMHRecommendationPriceView"sv, "internal sealed class GMHRecommendationPriceView : PGBehaviour"sv, ""sv, 3, -1},
     {"GMHRecommendationPriceView"sv, "field"sv, "itemView"sv, "private InventoryItemView itemView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"GMHRecommendationPriceView"sv, "method"sv, "GMHRecommendationPriceView"sv, "public GMHRecommendationPriceView() { }"sv, ""sv, 8, -1},
-    {"GMHRecommendationPriceView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丈丁不丟丅丙丌丄业) { }"sv, ""sv, 10, -1},
+    {"GMHRecommendationPriceView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丕业丕丄三丏丗七专) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -3,14 +3,14 @@
 internal sealed class ProfileButton : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟世丙丌万不专丞东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丙丄专丄下丛丏业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string path; //Field offset: 0x20
 		public ProfileButton <>4__this; //Field offset: 0x28
 		public string avatarName; //Field offset: 0x30
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x38
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -25,7 +25,7 @@ internal sealed class ProfileButton : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟世丙丌万不专丞东(int <>1__state) { }
+		public 一丙丄专丄下丛丏业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -57,7 +57,7 @@ internal sealed class ProfileButton : PGBehaviour
 	private Transform _portraitPrefabParent; //Field offset: 0x78
 	[SerializeField]
 	private Transform _frameParent; //Field offset: 0x80
-	private string 丅下三丈业丐丘七丅; //Field offset: 0x88
+	private string 上丁丝下丗丈丌丐业; //Field offset: 0x88
 
 	public ProfileButton() { }
 
@@ -67,21 +67,21 @@ internal sealed class ProfileButton : PGBehaviour
 
 	public void U_Click() { }
 
-	private bool 丁与丕丏丄东专丅丅(string 丑丅三丟且一专丈丁) { }
+	[IteratorStateMachine(typeof(一丙丄专丄下丛丏业))]
+	private IEnumerator 一丁万一丕丑专丐丙(string 丝丘丌丟丞专丆下丞, string 与丐丒丒与专上丕东) { }
 
-	private void 丈上丟丗业丒专上丐() { }
+	private void 丂丐丆下专丏丄万丞() { }
 
-	[IteratorStateMachine(typeof(丟世丙丌万不专丞东))]
-	private IEnumerator 下丁丁丄丛丐丂与万(string 丑丅三丟且一专丈丁, string 丟丆丙丁丗上丄东丆) { }
+	private void 丆丒世不丐丆丒丌一(业丂丐三丆丐万上丗 丅丆丏丄七丂丑世七) { }
 
-	private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }
+	internal static bool 丑丁业东业丗丗丄丌(bool 丑丈丌东丄丟丁万丞, bool 丞丏丙与一丂上且丏) { }
 
-	private void 世丅专与且万丌丗七() { }
+	internal static string 且丁与七与上业丗丏(string 丝丘丌丟丞专丆下丞, bool 丞丈丗丛丄不万丁七) { }
 
-	private void 丛丁丅丟一丙丆与一() { }
+	private bool 世丕丁丏丟下丛丟丘(string 丝丘丌丟丞专丆下丞) { }
 
-	internal static bool 丛三万丄一丛世丟丏(bool 丕丟丈七丑丝丆丆七, bool 东丑丁世丞丘丅丑不) { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	internal static string 丞业丙世与丏业不世(string 丑丅三丟且一专丈丁, bool 三丄丈下业丂丅丅丄) { }
+	private void 业丛上丑丞丑上业丌() { }
 
 }

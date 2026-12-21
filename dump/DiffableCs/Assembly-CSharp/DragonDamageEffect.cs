@@ -3,7 +3,7 @@
 public class DragonDamageEffect : MonoBehaviour
 {
 	public float lifeTime; //Field offset: 0x20
-	private float 专专丁万丕与东不丅; //Field offset: 0x24
+	private float 且与丂业丂丞丙丌丏; //Field offset: 0x24
 
 	public DragonDamageEffect() { }
 

@@ -12,10 +12,10 @@ internal sealed class SPVCSubscriptionMain : SPViewComponentBase
 	private List<GameObject> disableInLobby; //Field offset: 0x70
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x78
-	private 丞不丈万丞丗丏丐专 丒丒七丘丁丅下专下; //Field offset: 0x80
+	private 丕且与三丘丄且丌专 丑上丂三丟丄且丞丌; //Field offset: 0x80
 
 	public SPVCSubscriptionMain() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 }

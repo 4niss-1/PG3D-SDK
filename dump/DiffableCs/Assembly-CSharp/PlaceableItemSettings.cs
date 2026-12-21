@@ -2,7 +2,13 @@
 
 public class PlaceableItemSettings
 {
-	internal enum 不丂丕七丁一丐丘丘 : int
+	internal enum 万丂三与业世业丐专 : int
+	{
+		GameObject = 0,
+		Material = 1,
+	}
+
+	internal enum 丟丁丅丈且丐万丗丅 : int
 	{
 		None = 0,
 		ClanFort_Defence = 1,
@@ -13,12 +19,6 @@ public class PlaceableItemSettings
 		ClanTank_Turret = 6,
 		ClanTank_Gadget = 7,
 		ClanTank_Decoration = 8,
-	}
-
-	internal enum 与东丗丘丟业万不三 : int
-	{
-		GameObject = 0,
-		Material = 1,
 	}
 
 	private const string CATEGORY_NAME_DECORATION; //Field offset: 0x0
@@ -36,13 +36,13 @@ public class PlaceableItemSettings
 	[JsonProperty("dk")]
 	public string descriptionLocalizationKey; //Field offset: 0x38
 	[JsonProperty("tp")]
-	public 不丂丕七丁一丐丘丘 itemType; //Field offset: 0x40
+	public 丟丁丅丈且丐万丗丅 itemType; //Field offset: 0x40
 	[JsonProperty("cs")]
 	public SquareFieldCellSize cellSize; //Field offset: 0x44
 	[JsonProperty("ip")]
-	public List<世一且专丒丑丌丒与> infoProreties; //Field offset: 0x48
+	public List<世丆丕丞不丘丑丗业> infoProreties; //Field offset: 0x48
 	[JsonProperty("se")]
-	public List<丑不七丐万三业七丟> inShopEffects; //Field offset: 0x50
+	public List<丟丐丐东三丙丏丛丗> inShopEffects; //Field offset: 0x50
 	[JsonProperty("n")]
 	public string name; //Field offset: 0x58
 	public PlaceableItemSettingsSO so; //Field offset: 0x60
@@ -51,14 +51,14 @@ public class PlaceableItemSettings
 	[JsonProperty("mf")]
 	public bool moveableInFortField; //Field offset: 0x69
 	[JsonProperty("ut")]
-	public 与东丗丘丟业万不三 uploadItemType; //Field offset: 0x6C
+	public 万丂三与业世业丐专 uploadItemType; //Field offset: 0x6C
 	[JsonProperty("un")]
 	public List<String> uploadItemNames; //Field offset: 0x70
 	[JsonIgnore]
 	private Nullable<Boolean> _isUnknown; //Field offset: 0x78
 
 	[JsonIgnore]
-	private 一七丝业丈一丟丆丁 _buildingSettings
+	private 丅丐丏世一一丛业东 _buildingSettings
 	{
 		private get { } //Length: 46
 	}
@@ -72,7 +72,7 @@ public class PlaceableItemSettings
 	[JsonIgnore]
 	private Upgrade _upgradeProperties
 	{
-		private get { } //Length: 504
+		private get { } //Length: 436
 	}
 
 	[JsonIgnore]
@@ -88,7 +88,7 @@ public class PlaceableItemSettings
 	}
 
 	[JsonIgnore]
-	internal 与丟专丟丑丘丂上丆 ClanDivision
+	internal 与丒丟三丆不不丙丗 ClanDivision
 	{
 		internal get { } //Length: 104
 	}
@@ -100,17 +100,17 @@ public class PlaceableItemSettings
 
 	internal float Damage
 	{
-		internal get { } //Length: 297
+		internal get { } //Length: 244
 	}
 
 	internal float DamagePerSecond
 	{
-		internal get { } //Length: 297
+		internal get { } //Length: 244
 	}
 
 	internal float Durability
 	{
-		internal get { } //Length: 297
+		internal get { } //Length: 244
 	}
 
 	[JsonIgnore]
@@ -192,36 +192,36 @@ public class PlaceableItemSettings
 	[JsonIgnore]
 	internal int NextNextUpRewardPoints
 	{
-		internal get { } //Length: 340
+		internal get { } //Length: 325
 	}
 
 	[JsonIgnore]
 	internal float NextUpDamage
 	{
-		internal get { } //Length: 317
+		internal get { } //Length: 247
 	}
 
 	internal float NextUpDamagePerSecond
 	{
-		internal get { } //Length: 317
+		internal get { } //Length: 247
 	}
 
 	[JsonIgnore]
 	internal float NextUpDurability
 	{
-		internal get { } //Length: 317
+		internal get { } //Length: 247
 	}
 
 	[JsonIgnore]
 	public int NextUpPower
 	{
-		 get { } //Length: 340
+		 get { } //Length: 325
 	}
 
 	[JsonIgnore]
 	internal int NextUpRewardPoints
 	{
-		internal get { } //Length: 340
+		internal get { } //Length: 325
 	}
 
 	[JsonIgnore]
@@ -236,7 +236,7 @@ public class PlaceableItemSettings
 		 get { } //Length: 36
 	}
 
-	internal 丘丒七万丁丅下且丆 PurchasePrice
+	internal 丘东丏不丟七丌一一 PurchasePrice
 	{
 		internal get { } //Length: 513
 	}
@@ -254,7 +254,7 @@ public class PlaceableItemSettings
 	}
 
 	[JsonIgnore]
-	internal 丑丑丗丂丝丗丕三专 RewardPoints
+	internal 丅丂丈丄丆丟专丟万 RewardPoints
 	{
 		internal get { } //Length: 30
 	}
@@ -298,11 +298,11 @@ public class PlaceableItemSettings
 	[JsonIgnore]
 	internal int Upgrade
 	{
-		internal get { } //Length: 35
+		internal get { } //Length: 240
 	}
 
 	[JsonIgnore]
-	internal 丑丑丗丂丝丗丕三专 UpgradeCards
+	internal 丅丂丈丄丆丟专丟万 UpgradeCards
 	{
 		internal get { } //Length: 30
 	}
@@ -310,12 +310,12 @@ public class PlaceableItemSettings
 	[JsonIgnore]
 	internal int UpgradeTime
 	{
-		internal get { } //Length: 449
+		internal get { } //Length: 382
 	}
 
 	public PlaceableItemSettings() { }
 
-	private 一七丝业丈一丟丆丁 get__buildingSettings() { }
+	private 丅丐丏世一一丛业东 get__buildingSettings() { }
 
 	private PlaceableItemProperties get__properties() { }
 
@@ -325,7 +325,7 @@ public class PlaceableItemSettings
 
 	public string get_CategoryName() { }
 
-	internal 与丟专丟丑丘丂上丆 get_ClanDivision() { }
+	internal 与丒丟三丆不不丙丗 get_ClanDivision() { }
 
 	internal float get_Cooldown() { }
 
@@ -377,13 +377,13 @@ public class PlaceableItemSettings
 
 	public int get_Power() { }
 
-	internal 丘丒七万丁丅下且丆 get_PurchasePrice() { }
+	internal 丘东丏不丟七丌一一 get_PurchasePrice() { }
 
 	internal float get_Radius() { }
 
 	public bool get_Removable() { }
 
-	internal 丑丑丗丂丝丗丕三专 get_RewardPoints() { }
+	internal 丅丂丈丄丆丟专丟万 get_RewardPoints() { }
 
 	internal float get_SortingWeight() { }
 
@@ -399,30 +399,30 @@ public class PlaceableItemSettings
 
 	internal int get_Upgrade() { }
 
-	internal 丑丑丗丂丝丗丕三专 get_UpgradeCards() { }
+	internal 丅丂丈丄丆丟专丟万 get_UpgradeCards() { }
 
 	internal int get_UpgradeTime() { }
 
-	public void set_Id(string 丞丟丙丅下万丒丙七) { }
+	public void set_Id(string 丒丂丐丘丂三丅丐丕) { }
 
-	internal 丕丅丒丄世七丂丅丕 七丘下七丗七丝丘丑() { }
+	internal 丘不业丄且上东业丅 丁丙丝丌丝丟业东上() { }
 
-	public string 下上丞万丕七丘业丆() { }
+	public string 万丙丏且丝不一丘丟() { }
 
-	public Texture 丌丆丐丟丐世专专丅() { }
+	internal 丘不业丄且上东业丅 丈丝七世丆丘三丐且() { }
 
-	public string 丐丁业丕丄丏三丈丆() { }
+	public Texture 下丄丙丗丈业丗丅丝() { }
 
-	internal 三不丌丅且丅丁且七 丑丁丅丌丗丏上三业() { }
+	public int 下上且且丌丏上下世(int 丂丝丒一丂丝丕丐丑) { }
 
-	public int 世丄与七且丗丌万业(int 业丑世丆丐丗丄丒丑) { }
+	internal 丘不业丄且上东业丅 不丒丌丒专且丛东业() { }
 
-	internal int 业三上丅万三丑七下(int 丑丛丂丁丂丕丙且丌) { }
+	public string 与丁丗万丌丕下与七() { }
 
-	internal 三不丌丅且丅丁且七 业丘丌不丈专业业丕() { }
+	public int 丕丅丞下万与丄不丈() { }
 
-	public int 业丟丂丘上丆丏丐丂() { }
+	internal int 业丘丅丛丏丕不业丘(int 丗丘丈丌丗丛丗丒丌) { }
 
-	internal 三不丌丅且丅丁且七 丞丏丙丐丐丌且世东() { }
+	internal 七与丟下万丘丘丌丙 业丞丆丒丁下丆丐丏() { }
 
 }

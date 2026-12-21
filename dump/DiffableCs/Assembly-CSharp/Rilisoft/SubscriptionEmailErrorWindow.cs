@@ -12,21 +12,21 @@ public class SubscriptionEmailErrorWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丗专丑万丄丒万丞丞() { }
+		internal void 丛不丆丝丈且丐丗三() { }
 
 	}
 
-	internal static string 东丅丘不丆丝丞七丂; //Field offset: 0x0
-	private static bool 业业丑丑丛三上专且; //Field offset: 0x8
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
+	internal static string 丈专专丆丅七丄丌丏; //Field offset: 0x0
+	private static bool 丈丌丂世丞与一丘七; //Field offset: 0x8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
 
-	internal static bool 丄丑三丄丌丐丝丌且
+	internal static bool 业丗上丏丏丑丒丑丄
 	{
 		internal get { } //Length: 79
 		internal set { } //Length: 84
 	}
 
-	internal static bool 下丕七东七丞丒丑丌
+	internal static bool 丝万且东三丆丕下丙
 	{
 		internal get { } //Length: 217
 	}
@@ -41,10 +41,10 @@ public class SubscriptionEmailErrorWindow : BannerWindow
 
 	public void U_Accept() { }
 
-	internal static bool 丈丙丘万丌东丑丛丝() { }
+	internal static void 一且丙丐世与且丗丐(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 专丁且丆丑下业丏专() { }
+	internal static bool 丄万丘上丑丟东丗三() { }
 
-	internal static void 丕丛与且万丌丘一世(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 丙丌丞丌上丐万下世() { }
 
 }

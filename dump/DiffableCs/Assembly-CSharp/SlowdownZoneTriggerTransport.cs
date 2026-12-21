@@ -8,10 +8,10 @@ internal class SlowdownZoneTriggerTransport : AreaBase
 
 	public SlowdownZoneTriggerTransport() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
-	private bool 且丘东一丟丄丁丈世(Collider 丙丁不下下丅东丄三, out TransportControllerBase 丌万上丗丝丞东丄丟) { }
+	private bool 丏上丂丌下丘丈丐专(Collider 丑丙与与万不世丈三, out TransportControllerBase 丒丗丑丑丁丘丙丙上) { }
 
 }

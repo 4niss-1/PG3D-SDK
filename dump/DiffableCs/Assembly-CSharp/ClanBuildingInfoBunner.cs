@@ -11,6 +11,6 @@ public class ClanBuildingInfoBunner : SimpleBunner
 
 	public ClanBuildingInfoBunner() { }
 
-	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
+	internal void 丘丅业丅不丑丟丗丟(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }
 
 }

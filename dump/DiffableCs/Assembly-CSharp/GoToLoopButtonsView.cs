@@ -16,9 +16,9 @@ internal sealed class GoToLoopButtonsView : PGBehaviour
 	private GameObject goToFreeBattlePassButton; //Field offset: 0x78
 	[SerializeField]
 	private GameObject goToPaidBattlePassButton; //Field offset: 0x80
-	private 丟七世丄一世一丘上 且专丆与丞丐业且丑; //Field offset: 0x88
+	private 一丟丙与丝丛不丈且 丙丏丟丞丕丏丟不丙; //Field offset: 0x88
 
-	internal 丟七世丄一世一丘上 世丄丞万上丞丞丄丆
+	internal 一丟丙与丝丛不丈且 与上万丞丒专丟七丘
 	{
 		internal get { } //Length: 8
 	}
@@ -39,22 +39,22 @@ internal sealed class GoToLoopButtonsView : PGBehaviour
 
 	public void U_GoToTrader() { }
 
-	private bool 七与万丝东丟丏世下(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+	[CompilerGenerated]
+	private void 丈上专丐丕万丄丂丒(GameLoopSpriteOnButton 且三业与丅一丐丒丝) { }
 
-	internal 丟七世丄一世一丘上 丌丁丌丒丈三丐三丒() { }
+	internal 一丟丙与丝丛不丈且 三东丕世上丆上且丙() { }
 
-	private void 丐上东丐万世丑丘丅() { }
+	private void 上不上丝丝丐丂七丑() { }
+
+	private bool 与丗丛丅丌丟专丞万(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
+
+	internal void 丒一丂丙不与且与丛() { }
 
 	[CompilerGenerated]
-	private void 专丞丛三万七且丆丙(GameLoopSpriteOnButton 丛丟丆丅丆丞丟丗丁) { }
+	private void 专丌丛丄丌丁丈万世(GameLoopSpriteOnButton 且三业与丅一丐丒丝) { }
 
-	[CompilerGenerated]
-	private void 丕业专东三丑且丐丈(GameLoopSpriteOnButton 丛丟丆丅丆丞丟丗丁) { }
+	internal bool 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	internal bool 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
-
-	private void 世上丞东一世丞丅万(丟七世丄一世一丘上 一丒不万丕丟丞丆丆, GameplayLoopType 世丛丙丆丙三且业丙) { }
-
-	internal void 东万丂丗丐丂丘丞丛() { }
+	private void 东丅东丄丅丒下丆业(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业, GameplayLoopType 丟丅三丅一丈七丐丞) { }
 
 }

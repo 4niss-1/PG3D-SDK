@@ -12,17 +12,17 @@ internal sealed class BoosterView : PGBehaviour
 
 		public <>c() { }
 
-		internal string 下丁丄不三丄七丈丝(int seconds) { }
+		internal string 一与万丌东下丁丝丅(int seconds) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丈丏丛丂万上丑丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗不上丗丘万丈丂上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public BoosterView <>4__this; //Field offset: 0x20
-		public 丅丝丏丄丐业丛丅丈 itemBuff; //Field offset: 0x28
+		public 丒万业万丟丞且且丈 itemBuff; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -37,7 +37,7 @@ internal sealed class BoosterView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丈丏丛丂万上丑丛(int <>1__state) { }
+		public 丗不上丗丘万丈丂上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -56,7 +56,7 @@ internal sealed class BoosterView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 丟丕下万东上与丏丑; //Field offset: 0x50
+	private Action 上且且丗丈不且丒丌; //Field offset: 0x50
 	[SerializeField]
 	private InventoryItemView _boosterInventoryItemView; //Field offset: 0x58
 	[SerializeField]
@@ -72,13 +72,13 @@ internal sealed class BoosterView : PGBehaviour
 	[SerializeField]
 	private UILabel _timerLabel; //Field offset: 0x88
 	[CompilerGenerated]
-	private 上丕丂业丈丐七丆上 <七与万丛业丑专丛丞>k__BackingField; //Field offset: 0x90
+	private 七丗丛丁丗与三不万 <丛专丄丆丈上世七丟>k__BackingField; //Field offset: 0x90
 	[CompilerGenerated]
-	private int <丕丞丄丌丞丒丑丒世>k__BackingField; //Field offset: 0xD0
-	private Func<Int32, String> 一丐丈丄丅丈丞丏丅; //Field offset: 0xD8
-	private Coroutine 业丛万丌丕三丁上丆; //Field offset: 0xE0
+	private int <丏丗丈丏丌丂丈下东>k__BackingField; //Field offset: 0xD0
+	private Func<Int32, String> 专丌万业丂丂丐专丕; //Field offset: 0xD8
+	private Coroutine 丌一丗丌三东丛丝上; //Field offset: 0xE0
 
-	internal event Action 丟丕下万东上与丏丑
+	internal event Action 上且且丗丈不且丒丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -86,7 +86,7 @@ internal sealed class BoosterView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal 上丕丂业丈丐七丆上 上丕丂业丈丐七丆上
+	internal 七丗丛丁丗与三不万 七丗丛丁丗与三不万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 47
@@ -94,7 +94,7 @@ internal sealed class BoosterView : PGBehaviour
 		private set { } //Length: 57
 	}
 
-	internal int 丞丄专丙东下业丛丗
+	internal int 专丝一丂三丕丁丐丟
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -110,33 +110,33 @@ internal sealed class BoosterView : PGBehaviour
 
 	public void U_ViewInfo() { }
 
-	[CompilerGenerated]
-	private void 万三一与三丁丒丂丈(int 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(丗不上丗丘万丈丂上))]
+	private IEnumerator 丁丝丗一丑丝与丒丅(丒万业万丟丞且且丈 万丙丆下下七且东丏) { }
 
 	[CompilerGenerated]
-	internal void 万丒丑丘丘丟丟丛世(Action 丞丟丙丅下万丒丙七) { }
+	private void 丅七专七丁丄丛下丄(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丏丝业一七丟丁丈丗(List<且与丄丕业七丝业丌> 与万丒东东丗丕下丑) { }
-
-	[CompilerGenerated]
-	internal void 丐丗丝丒与丐丅丘丌(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丐东万丂丈丂且丄不(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 丆专一丘丙世丌丏上(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
 	[CompilerGenerated]
-	private void 且上专三丛丌丗丙丄(上丕丂业丈丐七丆上 丞丟丙丅下万丒丙七) { }
+	private void 丆丟丏业丛专丆丟三(七丗丛丁丗与三不万 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal 上丕丂业丈丐七丆上 丕下且丄三万丂丅丒() { }
+	internal int 丈与上七丛丕七一丗() { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 上丙一丟不专丈与丑(List<且丄丂下丝丙丘业丒> 世丟丞丝三丝丗丁丆) { }
 
 	[CompilerGenerated]
-	internal int 业丁万万丑下丝上东() { }
+	internal 七丗丛丁丗与三不万 与丝丟东万且一丛不() { }
 
-	[IteratorStateMachine(typeof(丌丈丏丛丂万上丑丛))]
-	private IEnumerator 丞且丂丘丐丒业与丐(丅丝丏丄丐业丛丅丈 丞丆业丒三七不不下) { }
+	[CompilerGenerated]
+	internal void 丗与丂与丗且上与万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丟丛丆丘丂丞万丞世(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	[CompilerGenerated]
+	internal void 世七世丝丈下丏丂丘(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+
+	private void 东丏且丂上丄丌丕丄(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
 }

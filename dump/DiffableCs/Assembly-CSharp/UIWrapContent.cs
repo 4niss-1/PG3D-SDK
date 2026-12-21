@@ -3,29 +3,29 @@
 [AddComponentMenu("NGUI/Interaction/Wrap Content")]
 public class UIWrapContent : MonoBehaviour
 {
-	internal sealed class 丏丆业东东丝三且丏 : MulticastDelegate
+	internal sealed class 丑东丗丟丕丛丑丝丂 : MulticastDelegate
 	{
 
-		public 丏丆业东东丝三且丏(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+		public 丑东丗丟丕丛丑丝丂(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
 
-		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
 
 		public override void Invoke() { }
 
 	}
 
-	internal sealed class 东丂不丒万不三丝丈 : MulticastDelegate
+	internal sealed class 丝上下与丅丙丗上三 : MulticastDelegate
 	{
 
-		public 东丂不丒万不三丝丈(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+		public 丝上下与丅丙丗上三(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
 
-		public override IAsyncResult BeginInvoke(GameObject 丂丄丝丂业一丝丆丟, int 丌丂丟丁不丕万丆丙, int 与丞丙丟丁丄且丄丕, AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+		public override IAsyncResult BeginInvoke(GameObject 东丂东下丂与下丂与, int 丏丌上三万丑丄丕上, int 丘业丐丞七万一三丅, AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
 
-		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
 
-		public override void Invoke(GameObject 丂丄丝丂业一丝丆丟, int 丌丂丟丁不丕万丆丙, int 与丞丙丟丁丄且丄丕) { }
+		public override void Invoke(GameObject 东丂东下丂与下丂与, int 丏丌上三万丑丄丕上, int 丘业丐丞七万一三丅) { }
 
 	}
 
@@ -34,14 +34,14 @@ public class UIWrapContent : MonoBehaviour
 	public bool CanOverrideRestrictWithingPanel; //Field offset: 0x25
 	public int minIndex; //Field offset: 0x28
 	public int maxIndex; //Field offset: 0x2C
-	public 东丂不丒万不三丝丈 onInitializeItem; //Field offset: 0x30
-	public 丏丆业东东丝三且丏 onStarted; //Field offset: 0x38
-	protected Transform 七三业专丙丄丝上丈; //Field offset: 0x40
-	protected UIPanel 专丟不丆一七专丛东; //Field offset: 0x48
-	protected UIScrollView 业丅丏丆丝一丝丛丛; //Field offset: 0x50
-	protected bool 业丗丝丐丕丁一丏丗; //Field offset: 0x58
-	protected bool 且专丕丗丏丅丄丘丟; //Field offset: 0x59
-	protected List<Transform> 上一东丌丛丝三丆丁; //Field offset: 0x60
+	public 丝上下与丅丙丗上三 onInitializeItem; //Field offset: 0x30
+	public 丑东丗丟丕丛丑丝丂 onStarted; //Field offset: 0x38
+	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x40
+	protected UIPanel 三丌七一且与丝万丛; //Field offset: 0x48
+	protected UIScrollView 丅丌丄不丑丆专七丘; //Field offset: 0x50
+	protected bool 丗丆三下业丟丈丏丈; //Field offset: 0x58
+	protected bool 丘丆世世业不丈业丟; //Field offset: 0x59
+	protected List<Transform> 世一丂万世丘丕丄丑; //Field offset: 0x60
 
 	public UIWrapContent() { }
 
@@ -60,12 +60,12 @@ public class UIWrapContent : MonoBehaviour
 
 	public override void WrapContent() { }
 
-	protected override void 丅丅丐东上丄一丙丑(UIPanel 与丛丆丌与丞丂丗丐) { }
+	protected override void 丌丈丕且丝世丂丗丙() { }
 
-	protected bool 丅下不丕且专丒业丏() { }
+	protected bool 丐丒丞万丑且七丘不() { }
 
-	protected override void 与丛一上丐丈丐与丌(Transform 万丙且丕丑丛丕下下, int 东三丑丗丟丟丑丘与) { }
+	protected override void 丐丙丈丈丅丝丕丐下(UIPanel 丂丟上下丏不丝丒一) { }
 
-	protected override void 丟丆丛上下丈不下丘() { }
+	protected override void 丟丒上丄三丁丞丕不(Transform 丂丛且丒且丈上不东, int 丄三东丂丘丅丅丄一) { }
 
 }

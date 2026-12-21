@@ -6,15 +6,15 @@ public sealed class SpeedupEggButton : PGBehaviour
 	private UILabel price; //Field offset: 0x50
 	[SerializeField]
 	private UILabel time; //Field offset: 0x58
-	private float 世上丕丏且上丂丟丅; //Field offset: 0x60
-	private 世丘下丅不丗丂丗丌 丁东丂东丘丄世一丞; //Field offset: 0x68
+	private float 上丞与下东丘丅丝丛; //Field offset: 0x60
+	private 不三不丑丐丕与万世 上丝丕下丛丄丑万万; //Field offset: 0x68
 
 	public SpeedupEggButton() { }
 
 	private void Update() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(世丘下丅不丗丂丗丌 上下丘且丗丝丝上丗) { }
+	internal void 丘丅业丅不丑丟丗丟(不三不丑丐丕与万世 丛专丝丝且丕七东丞) { }
 
 }

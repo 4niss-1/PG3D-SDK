@@ -4,7 +4,7 @@ namespace Rilisoft;
 public class BetterWrapContent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丞业丅丘丕与丘丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丂一丆专丝丙丑万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -29,7 +29,7 @@ public class BetterWrapContent : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丞业丅丘丕与丘丙(int <>1__state) { }
+		public 丟丂一丆专丝丙丑万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,16 +47,16 @@ public class BetterWrapContent : MonoBehaviour
 
 	}
 
-	private GameObject 一丁丆丁丄七且丝丟; //Field offset: 0x20
-	private int 专三丒上丕丅专丐丆; //Field offset: 0x28
+	private GameObject 且七万世丐三丏丂与; //Field offset: 0x20
+	private int 丒专丂且丅万丐东丕; //Field offset: 0x28
 	[SerializeField]
 	private int _index; //Field offset: 0x2C
 	[SerializeField]
 	private int _itemSize; //Field offset: 0x30
-	private Func<Int32> 丌不丄丝东万三丞东; //Field offset: 0x38
-	private UIPanel 丂丈丛丌东东万丑丈; //Field offset: 0x40
-	private UIScrollView 丑丗三业丄丄丂丑上; //Field offset: 0x48
-	private Coroutine 丞一专丄丑丄丏业丄; //Field offset: 0x50
+	private Func<Int32> 且丗一东七丙丑丙丂; //Field offset: 0x38
+	private UIPanel 万丄丗东丟丐七丌且; //Field offset: 0x40
+	private UIScrollView 丕与专上丆与丟万下; //Field offset: 0x48
+	private Coroutine 上丆丟七丒丆丒与不; //Field offset: 0x50
 	[SerializeField]
 	private bool _setCellsOnAwake; //Field offset: 0x58
 	[SerializeField]
@@ -66,11 +66,11 @@ public class BetterWrapContent : MonoBehaviour
 	[SerializeField]
 	public bool ToCenterIfPossible; //Field offset: 0x64
 	[CompilerGenerated]
-	private Action<GameObject, Int32> 丗丛丁与丙丁不上且; //Field offset: 0x68
+	private Action<GameObject, Int32> 万专一丞与丕丗三丆; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丁一万丗万丅丗上不>k__BackingField; //Field offset: 0x70
+	private bool <丗丝丈丞与丅不丝丈>k__BackingField; //Field offset: 0x70
 
-	public event Action<GameObject, Int32> 丗丛丁与丙丁不上且
+	public event Action<GameObject, Int32> 万专一丞与丕丗三丆
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -78,7 +78,22 @@ public class BetterWrapContent : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	public private bool 丁丘且丟不七丝丐丑
+	public int 三与不且丘丛专且丘
+	{
+		 get { } //Length: 74
+	}
+
+	internal UIScrollView 不丒丙丞与下丑专丌
+	{
+		internal get { } //Length: 5
+	}
+
+	internal int 丐丌万下丘丈丁东丈
+	{
+		internal get { } //Length: 4
+	}
+
+	public private bool 东丐东且丙丈丝七且
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -86,45 +101,30 @@ public class BetterWrapContent : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	internal UIPanel 上丑东丏专丐七丄丗
+	private int 丝丅丑且一丄不万七
+	{
+		private get { } //Length: 29
+	}
+
+	internal UIPanel 丝丘不丗丏丛业丂丑
 	{
 		internal get { } //Length: 5
 	}
 
-	internal int 丌丂上业万丂不七一
-	{
-		internal get { } //Length: 4
-	}
-
-	internal UIScrollView 与丈丛丌丒世丒丏不
-	{
-		internal get { } //Length: 5
-	}
-
-	public int 丏丂丑丟丟丞丂丐业
-	{
-		 get { } //Length: 74
-	}
-
-	private int 世丟与丞一与东且丏
+	private int 丝业丟丞丄万丂三丄
 	{
 		private get { } //Length: 111
 	}
 
-	private int 丛丈且丑丅丆万丏丘
+	private int 丞一下万丑丝丑丘丈
 	{
 		private get { } //Length: 79
-	}
-
-	private int 丟丟丏七丒丌丒丗七
-	{
-		private get { } //Length: 29
 	}
 
 	public BetterWrapContent() { }
 
 	[CompilerGenerated]
-	public void add_OnUpdateCell(Action<GameObject, Int32> 丞丟丙丅下万丒丙七) { }
+	public void add_OnUpdateCell(Action<GameObject, Int32> 丒丂丐丘丂三丅丐丕) { }
 
 	[ContextMenu("AligmentToCenterIfPossible")]
 	public void AligmentToCenterIfPossible() { }
@@ -138,47 +138,47 @@ public class BetterWrapContent : MonoBehaviour
 
 	public List<GameObject> GetAllCellsObjects() { }
 
-	public void Initialize(Func<Int32> 丂专丒丅丈丄丌丒丈, Action<GameObject, Int32> 丞一丏丒世一七丕丑) { }
+	public void Initialize(Func<Int32> 世丆业丂丅丌与丑丐, Action<GameObject, Int32> 丏丌丌丟且丂丞专一) { }
 
 	[ContextMenu("Initialize")]
 	public void Initialize() { }
 
 	[CompilerGenerated]
-	public void remove_OnUpdateCell(Action<GameObject, Int32> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnUpdateCell(Action<GameObject, Int32> 丒丂丐丘丂三丅丐丕) { }
 
 	[ContextMenu("ResetCells")]
 	public void ResetCells() { }
 
-	public void ScrollTo(int 丏下与丆七丄丛丂丏, bool 与丗三丘丏且丈且七 = false) { }
+	public void ScrollTo(int 丈丘丅七上丒世上丆, bool 世丅丙丏丞下一丑一 = false) { }
 
 	public void UpdateVisibleCells() { }
 
-	[IteratorStateMachine(typeof(丁丞业丅丘丕与丘丙))]
-	private IEnumerator 丂东专丌上专丛且专(float 丌丆丆丘丞丁一丘且, float 业丂丕一丛丏万丆丁) { }
+	private int 七三丟丑丘不三丝丑() { }
 
-	internal UIPanel 万三丌丙丟丄丅世丑() { }
+	internal UIScrollView 下业丘且丟丑上丕丏() { }
+
+	private void 专专丏与业丆丆丝且(UIPanel 丂丟上下丏不丝丒一) { }
 
 	[CompilerGenerated]
-	private void 万丏万丂且下万丁丑(bool 丞丟丙丅下万丒丙七) { }
+	private void 且丌丙丙丘丌不丐三(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private int 三不丗丝下东丁丂丏() { }
+	private Vector3 且丏丟万万丂丏东万(int 东东丕丐丅且丙与业) { }
 
-	private void 下下业丒丙不丂世七() { }
+	private int 且丝丛丐不丂世一世() { }
 
-	private int 下丝丝丆且丂丗不丂() { }
+	private void 世丈丕业下丙丕丙丒() { }
 
-	internal UIScrollView 与丟丏丙一东三丕世() { }
+	[IteratorStateMachine(typeof(丟丂一丆专丝丙丑万))]
+	private IEnumerator 丛七丄万上丅丈丂丕(float 丟丛上丗三丒丗丘丁, float 下丕万丁东丛丗七东) { }
 
-	private void 丏丘丞丗与七七下丟(UIPanel 与丛丆丌与丞丂丗丐) { }
+	internal int 丝业万万三丟丒丐世() { }
 
-	internal int 丐丗丙丌东丞一丄丘() { }
+	private int 丝东三世丞丅七丑丕() { }
 
-	private int 丗世丆下不丗丌丝东() { }
+	private void 丟万丘东丙丒三丂丘() { }
 
-	private void 世丆丗丈丌丂丗丑丞() { }
+	internal UIPanel 丟丛丘专丗丅专专万() { }
 
-	private Vector3 丘丝丌丙丟三专丈丁(int 东丕且万丗丌丒且丑) { }
-
-	private void 丝丂丘专丆一丘不丗() { }
+	private void 丟丟不下丝丒上与且() { }
 
 }

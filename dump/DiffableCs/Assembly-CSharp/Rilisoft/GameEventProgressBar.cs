@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GameEventProgressBar : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈且七丙丅下丂上丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世专丏七一丟与丞丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class GameEventProgressBar : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈且七丙丅下丂上丙(int <>1__state) { }
+		public 世专丏七一丟与丞丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,9 +44,9 @@ public class GameEventProgressBar : MonoBehaviour
 
 	}
 
-	private Action 下丛上丆丁世且丙丅; //Field offset: 0x20
+	private Action 丏丐七世与丛丈丅丕; //Field offset: 0x20
 	[CompilerGenerated]
-	private 丝丒七不丟丄丕下丄 <丈丞丐东丏丟丟丗七>k__BackingField; //Field offset: 0x28
+	private 业丕丆三丁丏丒且丒 <丌丝东丂丆丗业丌丈>k__BackingField; //Field offset: 0x28
 	[SerializeField]
 	private UIWidget _backgroundWidget; //Field offset: 0x30
 	[SerializeField]
@@ -66,12 +66,17 @@ public class GameEventProgressBar : MonoBehaviour
 	[SerializeField]
 	private float _fillSpeed; //Field offset: 0x6C
 
-	private int 丁丕专专丁一丒一丅
+	private int 世万丅丒不丄丁丘七
+	{
+		private get { } //Length: 78
+	}
+
+	private int 丙东业三丅七丈与东
 	{
 		private get { } //Length: 29
 	}
 
-	public private 丝丒七不丟丄丕下丄 丝丒七不丟丄丕下丄
+	public private 业丕丆三丁丏丒且丒 业丕丆三丁丏丒且丒
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -79,40 +84,35 @@ public class GameEventProgressBar : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	private int 丝东丘丟丁丂丝丄上
-	{
-		private get { } //Length: 78
-	}
-
 	public GameEventProgressBar() { }
 
 	[CompilerGenerated]
-	public 丝丒七不丟丄丕下丄 get_GameEvent() { }
+	public 业丕丆三丁丏丒且丒 get_GameEvent() { }
 
-	public void SetPossibleProgress(丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝, bool 专上丗丐丝丙丑三丘 = true) { }
+	public void SetPossibleProgress(丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万, bool 丑丝三丑不一丗丗丈 = true) { }
 
-	public void UpdateFill(Action 一业世丟与丝丌丅东) { }
+	public void UpdateFill(Action 丙丐丂丗丆丈丁丐丞) { }
 
-	public void UpdateView(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, bool 丛丝丄丄丅万一不与 = false) { }
+	public void UpdateView(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, bool 东三丅东丂下丐与世 = false) { }
+
+	private int 丆丁丅上万一丗不丐() { }
+
+	private void 丈与丏七与丙七丏世() { }
+
+	[IteratorStateMachine(typeof(世专丏七一丟与丞丝))]
+	private IEnumerator 上上丅丆丌丏丌丙一() { }
 
 	[CompilerGenerated]
-	private void 三专与丌丘丒七丒丐(丝丒七不丟丄丕下丄 丞丟丙丅下万丒丙七) { }
+	private void 不丌丈与专一东丁丑(业丕丆三丁丏丒且丒 丒丂丐丘丂三丅丐丕) { }
 
-	private void 下丒专下七专丕世丆(Vector3 丏上丗七丙丈下丑上) { }
+	internal static bool 丗世丑丛下丁丑丐丌(丛万不丏专丏丁丈与 丌丐上丄丑丛与东上, bool 世世三丑专丏丟一丕, int 丕丞专丗丁丘与不丅) { }
 
-	private int 下丝丁万一丑丞丗丂() { }
+	internal static bool 丗世丑丛下丁丑丐丌(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
-	[IteratorStateMachine(typeof(丈且七丙丅下丂上丙))]
-	private IEnumerator 与丙东丘下丅丟一七() { }
+	private Vector3 且丄丄世丒丂丈丛丒(int 丄丕万丈丂丞与丟丘 = 0, bool 丄专丞与丙丘丞且丗 = false) { }
 
-	private int 专丑万丟与丞丝七丌() { }
+	private int 世丙上上丂万丌丛一() { }
 
-	private Vector3 丕丂一丁专丂三丘丏(int 世专丐上丆上东一丙 = 0, bool 丞丅业丅丌丈且丒不 = false) { }
-
-	private void 丘不丕丞一丈世七东() { }
-
-	internal static bool 丞丑不丂丝丟丒东七(丈丄丁丟不不丐万丝 丗丙世丗万东丌丈丆, bool 丝丂丛万且业上丐丅, int 丞七丌上上三东丕与) { }
-
-	internal static bool 丞丑不丂丝丟丒东七(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	private void 丙丆丙一且丙丄丁不(Vector3 丆丆丄世不丆丘三丂) { }
 
 }

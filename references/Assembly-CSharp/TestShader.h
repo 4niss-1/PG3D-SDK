@@ -18,11 +18,11 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"TestShader"sv, "field"sv, "Colors"sv, "public Color[] Colors; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"TestShader"sv, "field"sv, "colorNow"sv, "public Color colorNow; //Field offset: 0x48"sv, ""sv, 12, 72},
     {"TestShader"sv, "field"sv, "add"sv, "public bool add; //Field offset: 0x58"sv, ""sv, 13, 88},
-    {"TestShader"sv, "field"sv, "丏丌丙丈丝业丗专丁"sv, "private int 丏丌丙丈丝业丗专丁; //Field offset: 0x5C"sv, ""sv, 14, 92},
-    {"TestShader"sv, "field"sv, "丝下与丑丛不丛丞七"sv, "private int 丝下与丑丛不丛丞七; //Field offset: 0x60"sv, ""sv, 15, 96},
+    {"TestShader"sv, "field"sv, "丄东业丂丙丄丈丅七"sv, "private int 丄东业丂丙丄丈丅七; //Field offset: 0x5C"sv, ""sv, 14, 92},
+    {"TestShader"sv, "field"sv, "万丄丝丂丙万且丆世"sv, "private int 万丄丝丂丙万且丆世; //Field offset: 0x60"sv, ""sv, 15, 96},
     {"TestShader"sv, "method"sv, "TestShader"sv, "public TestShader() { }"sv, ""sv, 17, -1},
     {"TestShader"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"TestShader"sv, "method"sv, "丁专丐三万丁丞丐丛"sv, "private void 丁专丐三万丁丞丐丛() { }"sv, ""sv, 21, -1},
-    {"TestShader"sv, "method"sv, "下丗丞丌丘丏丌不与"sv, "private void 下丗丞丌丘丏丌不与() { }"sv, ""sv, 23, -1},
+    {"TestShader"sv, "method"sv, "七丂丗丗丄丌上专一"sv, "private void 七丂丗丗丄丌上专一() { }"sv, ""sv, 21, -1},
+    {"TestShader"sv, "method"sv, "丗万业丏丒丄丙一万"sv, "private void 丗万业丏丒丄丙一万() { }"sv, ""sv, 23, -1},
 }};
 }

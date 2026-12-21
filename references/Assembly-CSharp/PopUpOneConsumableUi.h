@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PopUpOneConsumableUi"sv, "field"sv, "_descriptionLabel"sv, "private UILabel _descriptionLabel; //Field offset: 0xB8"sv, "[SerializeField]"sv, 6, 184},
     {"PopUpOneConsumableUi"sv, "method"sv, "PopUpOneConsumableUi"sv, "public PopUpOneConsumableUi() { }"sv, ""sv, 8, -1},
     {"PopUpOneConsumableUi"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 10, -1},
-    {"PopUpOneConsumableUi"sv, "method"sv, "专丂业丙下下世丛丈"sv, "internal virtual void 专丂业丙下下世丛丈(int 丕丄丏上丝丛丈且丑, int 且丘丛丕丒与丕丑丗, bool 丒不三与三上下不丒) { }"sv, ""sv, 12, -1},
-    {"PopUpOneConsumableUi"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "protected virtual void 丝丞丄下丝且丞丙丒(string 丕丕万七丅业丆丐丝) { }"sv, ""sv, 14, -1},
+    {"PopUpOneConsumableUi"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "protected virtual void 丄丁一丒一丅业丝丒(string 一丌丒东丙丁丗丒丐) { }"sv, ""sv, 12, -1},
+    {"PopUpOneConsumableUi"sv, "method"sv, "丈丘专业丌丏丅专专"sv, "internal virtual void 丈丘专业丌丏丅专专(int 丙丒丈丂三丗丙丄丑, int 三丛一东与丒三丘丟, bool 丟丝丁丟且专丁丑上) { }"sv, ""sv, 14, -1},
 }};
 }

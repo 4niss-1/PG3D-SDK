@@ -12,11 +12,11 @@ internal class GMERewardConditionProgress : ISerializationCallbackReceiver
 	private int _completeUtcTime; //Field offset: 0x1C
 	[SerializeField]
 	private int _maxResetCount; //Field offset: 0x20
-	private 丑丑丗丂丝丗丕三专 _pointsContainer; //Field offset: 0x24
-	private 丑丑丗丂丝丗丕三专 _points1Container; //Field offset: 0x2C
-	private 丑丑丗丂丝丗丕三专 _completeResultContainer; //Field offset: 0x34
-	private 丑丑丗丂丝丗丕三专 _completeUtcTimeContainer; //Field offset: 0x3C
-	private 丑丑丗丂丝丗丕三专 _maxResetCountContainer; //Field offset: 0x44
+	private 丅丂丈丄丆丟专丟万 _pointsContainer; //Field offset: 0x24
+	private 丅丂丈丄丆丟专丟万 _points1Container; //Field offset: 0x2C
+	private 丅丂丈丄丆丟专丟万 _completeResultContainer; //Field offset: 0x34
+	private 丅丂丈丄丆丟专丟万 _completeUtcTimeContainer; //Field offset: 0x3C
+	private 丅丂丈丄丆丟专丟万 _maxResetCountContainer; //Field offset: 0x44
 
 	internal int CompleteResult
 	{
@@ -64,18 +64,18 @@ internal class GMERewardConditionProgress : ISerializationCallbackReceiver
 
 	public override void OnBeforeSerialize() { }
 
-	internal void set_CompleteResult(int 丞丟丙丅下万丒丙七) { }
+	internal void set_CompleteResult(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_CompleteUtcTime(int 丞丟丙丅下万丒丙七) { }
+	public void set_CompleteUtcTime(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_MaxResetCount(int 丞丟丙丅下万丒丙七) { }
+	public void set_MaxResetCount(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Points(int 丞丟丙丅下万丒丙七) { }
+	public void set_Points(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Points1(int 丞丟丙丅下万丒丙七) { }
+	public void set_Points1(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丅丅丏丅丆丁下丁一(GMERewardConditionProgress 丈丞上万丈丁东专丐) { }
+	internal bool 丕丕丌丄丕专丄不丞(GMERewardConditionProgress 丟丁丆丗丆丂丆与丐) { }
 
-	internal bool 丟丏丁丅丅东三下丞(GMERewardConditionProgress 丈丞上万丈丁东专丐) { }
+	internal void 东丅丅万丅世丞丛丗(GMERewardConditionProgress 丟丁丆丗丆丂丆与丐) { }
 
 }

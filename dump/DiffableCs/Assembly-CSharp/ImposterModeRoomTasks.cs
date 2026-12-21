@@ -12,18 +12,18 @@ internal sealed class ImposterModeRoomTasks : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丐世七丁丆丅丕丈且(PlayerTaskImposterMode task) { }
+		internal void 丙丝世世丅专丕丅丝(PlayerTaskImposterMode task) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丟且丑与丂丐丈丅
+	private sealed class 丅丗七丁丏三丂丏丕
 	{
 		public Random random; //Field offset: 0x10
 
-		public 丞丟且丑与丂丐丈丅() { }
+		public 丅丗七丁丏三丂丏丕() { }
 
-		internal void 世且一东丕丒东丐万(PlayerTaskImposterMode task) { }
+		internal void 丂七专丏丗丞丗丁丕(PlayerTaskImposterMode task) { }
 
 	}
 
@@ -32,10 +32,10 @@ internal sealed class ImposterModeRoomTasks : PGBehaviour
 
 	public ImposterModeRoomTasks() { }
 
-	internal PlayerTaskImposterMode 丂且与丄上丁丐专丕(List<丌三且丗三万丁上丌> 丁丁丘丈丒丘且与丝) { }
+	internal void 且丛丂丝专丞不丐与() { }
 
-	internal void 下下丟一不世丏丏下(Random 专丆丛一一丏丕丝丌) { }
+	internal void 业丟不丁丙世丗丗不(Random 东丐丌丏丂世丕下丌) { }
 
-	internal void 丝丒丒下丞丒丑丕丒() { }
+	internal PlayerTaskImposterMode 丞丗丏丄丈丏丌世与(List<丆丝业丁丑丒丝丂丈> 丌且丆丄丅世丂万业) { }
 
 }

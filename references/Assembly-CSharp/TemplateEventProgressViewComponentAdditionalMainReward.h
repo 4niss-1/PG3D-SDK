@@ -13,11 +13,11 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_Default"sv, "private List<GameObject> state_Default; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_CanCollect"sv, "private List<GameObject> state_CanCollect; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "state_Collected"sv, "private List<GameObject> state_Collected; //Field offset: 0x70"sv, "[SerializeField]"sv, 12, 112},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "七专丆丕专七丑丌下"sv, "private 三七与丘丆丐丞丒丄 七专丆丕专七丑丌下; //Field offset: 0x78"sv, ""sv, 13, 120},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "field"sv, "不东丗丆丄三丈丌世"sv, "private 丅丆业专专丟丄下丁 不东丗丆丄三丈丌世; //Field offset: 0x78"sv, ""sv, 13, 120},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "TemplateEventProgressViewComponentAdditionalMainReward"sv, "public TemplateEventProgressViewComponentAdditionalMainReward() { }"sv, ""sv, 15, -1},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "OnDisable"sv, "public void OnDisable() { }"sv, ""sv, 17, -1},
     {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "U_TryGiveMainRewards"sv, "public void U_TryGiveMainRewards() { }"sv, ""sv, 19, -1},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 21, -1},
-    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 23, -1},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 21, -1},
+    {"TemplateEventProgressViewComponentAdditionalMainReward"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 23, -1},
 }};
 }

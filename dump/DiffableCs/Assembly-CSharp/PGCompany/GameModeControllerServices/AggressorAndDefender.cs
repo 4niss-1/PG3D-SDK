@@ -1,37 +1,37 @@
 namespace PGCompany.GameModeControllerServices;
 
-public class AggressorAndDefender : PhotonEventBehaviour, 丌三业丗丞与丕下丅
+public class AggressorAndDefender : PhotonEventBehaviour, 丂丘东丈三丏专丈专
 {
-	public enum 丌丗业丝丗丘丙丞七 : byte
+	private enum 与丞七不丑丌丕丘丂 : int
+	{
+		UpdateStatus = 0,
+	}
+
+	public struct 丏丒丛七专丒丗丅上
+	{
+		internal 丕丆三丒丘业丅丘七 丕丆三丒丘业丅丘七; //Field offset: 0x0
+		internal double 万丏丈世丗下与上丙; //Field offset: 0x8
+
+		internal 丏丒丛七专丒丗丅上(丕丆三丒丘业丅丘七 世丐丏丛东丈丒与万, double 且专丅丆七丅业丈丅) { }
+
+	}
+
+	public enum 丕丆三丒丘业丅丘七 : byte
 	{
 		Neutral = 0,
 		Aggressor = 1,
 		Defender = 2,
 	}
 
-	public struct 丐丂不丁丁专丛丟业
-	{
-		internal 丌丗业丝丗丘丙丞七 丌丗业丝丗丘丙丞七; //Field offset: 0x0
-		internal double 丌丑丈且三丄业丐万; //Field offset: 0x8
-
-		internal 丐丂不丁丁专丛丟业(丌丗业丝丗丘丙丞七 上丈丂丒丒丆丑丝东, double 丟专丛丞丘一丙丏且) { }
-
-	}
-
-	private enum 丗专业上丛专且且下 : int
-	{
-		UpdateStatus = 0,
-	}
-
-	internal static Action<String, 丐丂不丁丁专丛丟业> 且丗丂且丟丅丂丏专; //Field offset: 0x0
-	private readonly Dictionary<String, 丐丂不丁丁专丛丟业> 丟七丅东丄丂七丝与; //Field offset: 0x30
+	internal static Action<String, 丏丒丛七专丒丗丅上> 丗与丈东丘丅东丐丗; //Field offset: 0x0
+	private readonly Dictionary<String, 丏丒丛七专丒丗丅上> 丝丆丒七上丟一丟丟; //Field offset: 0x30
 
 	public AggressorAndDefender() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void 丂业丐丆万万丂专丝(string 丘丁丟一一专丏下三, 丌丗业丝丗丘丙丞七 丛东丘丂三东丕一丐, double 丟专丛丞丘一丙丏且) { }
+	private void 三不不丙丕丄丝丏丐(string 丐丏上丑上下丆丘万, 丕丆三丒丘业丅丘七 世七丏丘丗丏丕丛丑, double 且专丅丆七丅业丈丅) { }
 
-	internal 丐丂不丁丁专丛丟业 业丂丈七万丕丈与丗(string 丘丁丟一一专丏下三) { }
+	internal 丏丒丛七专丒丗丅上 与业丌丝丞丌丂丅丞(string 丐丏上丑上下丆丘万) { }
 
 }

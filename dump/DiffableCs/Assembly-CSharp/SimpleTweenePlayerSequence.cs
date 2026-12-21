@@ -3,7 +3,7 @@
 internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 且丆且丂且丗一丆世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丝一丄且丅下丆丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 且丆且丂且丗一丆世(int <>1__state) { }
+		public 世丝一丄且丅下丆丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,39 +41,23 @@ internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action<SimpleTweenePlayerSequence> 丂三业丐丄丈丑丟丂; //Field offset: 0x0
+	private static Action<SimpleTweenePlayerSequence> 丄丈下丄丗下三丄丟; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<SimpleTweenePlayerSequence> 与世三丅丟丂丄业一; //Field offset: 0x8
+	private static Action<SimpleTweenePlayerSequence> 丁丂与丅一丂丑丂不; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 丈丆丛下下丞丅下且; //Field offset: 0x50
+	private Action 下三丐丄七万丞丘丆; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丗丗丐丈丗丅业上一; //Field offset: 0x58
+	private Action 丆丄业世丐三七丅丅; //Field offset: 0x58
 	public bool playOnEnable; //Field offset: 0x60
 	public bool initialOnDisable; //Field offset: 0x61
 	[SerializeField]
 	internal List<SimpleTweenePlayer> tweenePlayerList; //Field offset: 0x68
-	private bool 丆丗业丘世一丐业丐; //Field offset: 0x70
-	private float 业丛丙与丆业丌丕上; //Field offset: 0x74
-	private int 东下丛专丒业三丕一; //Field offset: 0x78
-	private Coroutine 东丙三上一上丙一且; //Field offset: 0x80
+	private bool 丒丛丈丅三丌丆丑丏; //Field offset: 0x70
+	private float 丝专丆丑丕业丐下丐; //Field offset: 0x74
+	private int 世世业一丘丒丈丈下; //Field offset: 0x78
+	private Coroutine 丏丕丐与丂且丐丟不; //Field offset: 0x80
 
-	internal static event Action<SimpleTweenePlayerSequence> 丂三业丐丄丈丑丟丂
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	internal event Action 丈丆丛下下丞丅下且
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal static event Action<SimpleTweenePlayerSequence> 与世三丅丟丂丄业一
+	internal static event Action<SimpleTweenePlayerSequence> 丁丂与丅一丂丑丂不
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -81,7 +65,15 @@ internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal event Action 丗丗丐丈丗丅业上一
+	internal static event Action<SimpleTweenePlayerSequence> 丄丈下丄丗下三丄丟
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
+	}
+
+	internal event Action 丆丄业世丐三七丅丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -89,7 +81,15 @@ internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal SimpleTweenePlayer 丒丆下丌三丐丆不专
+	internal event Action 下三丐丄七万丞丘丆
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal SimpleTweenePlayer 且丕东丙七丆丁万丁
 	{
 		internal get { } //Length: 109
 	}
@@ -102,45 +102,45 @@ internal sealed class SimpleTweenePlayerSequence : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(且丆且丂且丗一丆世))]
-	private IEnumerator 一丕一丏丁丄业丞丗() { }
-
-	internal void 丁与下上东丛丑东丐() { }
+	internal void 一丐丛不丑丈上丟且() { }
 
 	[CompilerGenerated]
-	internal void 丂上不丕丛不上丅丐(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丄与丂丏丄万与丐丈(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal SimpleTweenePlayer 七丁丕世丘上丛东七() { }
-
-	internal void 七丕且丙丁丒三丟三() { }
-
-	private bool 丄上丗三丗下丄与与(int 东三丑丗丟丟丑丘与) { }
+	private bool 丈丄丄丑与七丏丙不(int 丄三东丂丘丅丅丄一) { }
 
 	[CompilerGenerated]
-	internal void 与丁不丛丙丆一万丁(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丈丏丞万东三丆丁丑(Action<SimpleTweenePlayerSequence> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 与丌丑东东七丁丄丑(Action<SimpleTweenePlayerSequence> 丞丟丙丅下万丒丙七) { }
+	internal void 丌丄专下丏且丘与丆(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丌丅丄一丏丝业丗且() { }
 
 	[CompilerGenerated]
-	internal static void 与丞丄丌丒业专丈丆(Action<SimpleTweenePlayerSequence> 丞丟丙丅下万丒丙七) { }
+	internal void 不不下丑丞七不丞万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丙丐七丏丒丄丛丑丅() { }
+	[IteratorStateMachine(typeof(世丝一丄且丅下丆丝))]
+	private IEnumerator 与丛丏丙丈丒丏丗丝() { }
 
-	[CompilerGenerated]
-	internal static void 丙丟丙丈丐丒丗下丟(Action<SimpleTweenePlayerSequence> 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal static void 丛丈下丗丆七丝专且(Action<SimpleTweenePlayerSequence> 丞丟丙丅下万丒丙七) { }
-
-	internal void 丛丝上丒丁丐丒丁丄() { }
-
-	internal void 东万三丄丐丘丈丂丗() { }
+	internal void 丏东丕丆丏丌丟丈不() { }
 
 	[CompilerGenerated]
-	internal void 丞丂业不丒丆丗与丛(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丗丄专丛丘丄三丒下(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丗上丏业且丏下丙且() { }
+
+	internal SimpleTweenePlayer 且丅丅下专丕丛万下() { }
+
+	internal void 业丌上与丆东丒丅丌() { }
 
 	[CompilerGenerated]
-	internal void 丟丐丒丘丄丝丆丟丟(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 东丁丐丈上丏东丟与(Action<SimpleTweenePlayerSequence> 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal static void 丟一丘丁不下丂七万(Action<SimpleTweenePlayerSequence> 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal static void 丟丛丅与业下丝东丌(Action<SimpleTweenePlayerSequence> 丒丂丐丘丂三丅丐丕) { }
 
 }

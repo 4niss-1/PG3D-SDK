@@ -1,9 +1,9 @@
 //Type is in global namespace
 
 [ExecuteInEditMode]
-internal sealed class SpleefBlockItemsController : VTableHolder, 丌三业丗丞与丕下丅
+internal sealed class SpleefBlockItemsController : VTableHolder, 丂丘东丈三丏专丈专
 {
-	internal static SpleefBlockItemsController 上业三三专丝世业世; //Field offset: 0x0
+	internal static SpleefBlockItemsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	public SpleefBlockItem[] items; //Field offset: 0x30
 	public Material[] stageMaterials; //Field offset: 0x38
 	public AudioClip hitSound; //Field offset: 0x40
@@ -11,22 +11,22 @@ internal sealed class SpleefBlockItemsController : VTableHolder, 丌三业丗丞
 
 	internal SpleefBlockItemsController() { }
 
-	public void GetDamage(short 东三丑丗丟丟丑丘与, float 丛东丁业丅一东七丐) { }
+	public void GetDamage(short 丄三东丂丘丅丅丄一, float 丟丄丒万专丙且丄丙) { }
 
 	private void OnDestroy() { }
 
 	private void OnEnable() { }
 
-	public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丌与丒丑丌丐不丟丁(short 东三丑丗丟丟丑丘与, float 丞丘丒丕专业丅丒丅) { }
+	private void 丌丗丐丂丁业专丘丗(Int16[] 丗上丌世丗丛丅丈东, Byte[] 与丈丙七下丅丞专丗) { }
 
-	private void 丐丟丗丄丂丘丏丗丌(Int16[] 上丏丄丙丏丏丈与丝, Byte[] 与丏丆一丆丆丁万世) { }
+	private void 丞丞丈专东丈丝丕上(short 丄三东丂丘丅丅丄一, float 丈万丝丕丄下丟丞上) { }
 
 }

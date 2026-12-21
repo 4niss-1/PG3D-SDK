@@ -5,6 +5,6 @@ internal sealed class HungerGameController : MiniGamesController
 
 	public HungerGameController() { }
 
-	protected virtual void 丕专丝丏三东且丈三() { }
+	protected virtual void 丂上丄丄丈丘丞丙丗() { }
 
 }

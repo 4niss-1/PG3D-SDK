@@ -9,10 +9,10 @@ internal sealed class GMEModificatorWidgetNumber : GMEModificatorWidget
 
 	private void Update() { }
 
-	private void 万三丛丛万业丄丂丆(int 且七一且丟丁一丄上) { }
+	protected virtual void 下丕丌丆丌且丛东七() { }
 
-	protected virtual void 下丞丗业丙丘丌上丗() { }
+	private void 不下丟丅业丘丐业丑(int 下丐丝丈丄丌丏丘丏) { }
 
-	protected virtual void 丐丄丌不且丁丛丛世() { }
+	protected virtual void 丏丟丕丕丂不七丌丒() { }
 
 }

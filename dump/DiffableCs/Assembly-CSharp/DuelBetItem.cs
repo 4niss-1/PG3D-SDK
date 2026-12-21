@@ -14,16 +14,16 @@ public class DuelBetItem : MonoBehaviour
 	public GameObject coinCurrency; //Field offset: 0x68
 	public GameObject eventCurrency; //Field offset: 0x70
 	public UITexture eventIconTexture; //Field offset: 0x78
-	private int 丒丏不丅七且业丑不; //Field offset: 0x80
+	private int 下丏丈专丂且与万丏; //Field offset: 0x80
 
 	public DuelBetItem() { }
 
-	public void InitializeBet(int 东三丑丗丟丟丑丘与, 丙丁丁丗丌丗丁丘丝 丅东丑丂丏三丙丈下, string 丙丂丝上丅且丈丒丙) { }
+	public void InitializeBet(int 丄三东丂丘丅丅丄一, 丑一丞丏丁万丁一丟 丈世业丑丛且与丝丘, string 东上丛丆丏丐丈且与) { }
 
 	private void OnClick() { }
 
-	public void ShowAcceptBetBtn(bool 专丙丏丒不三三三与) { }
+	public void ShowAcceptBetBtn(bool 丟丕丝丏丏丞一世七) { }
 
-	public void UpdateBet(bool 三丙丁丝东上丏丑与, bool 专专丆丅专上丞不丑, bool 与丒丑丙丝丏丂且丘, bool 丐不东万不丅丄业丏, bool 丛丐世丑且东东万丙) { }
+	public void UpdateBet(bool 世丌与丘丒三丒丛万, bool 丕丞丞东上不七不丅, bool 一三一不三与丈丌世, bool 七专丌三丄丗丈丌不, bool 丏丄七上上世丅丌丙) { }
 
 }

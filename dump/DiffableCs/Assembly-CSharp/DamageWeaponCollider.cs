@@ -3,7 +3,7 @@
 public class DamageWeaponCollider : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝一丗一不丞丁丛与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌东与丙丄丙丞丅不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class DamageWeaponCollider : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝一丗一不丞丁丛与(int <>1__state) { }
+		public 丌东与丙丄丙丞丅不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,17 +42,17 @@ public class DamageWeaponCollider : MonoBehaviour
 
 	}
 
-	private static string 丅与丁且丏下丗丂业; //Field offset: 0x0
+	private static string 丌下万与专七丗丒七; //Field offset: 0x0
 	public bool isExplosion; //Field offset: 0x20
 	[HideInInspector]
 	public bool isOwner; //Field offset: 0x21
 	public Animation currentAnim; //Field offset: 0x28
-	private Collider 且与下丙东丈丐专且; //Field offset: 0x30
-	private float 丙丂丐业丆丗丂丄丝; //Field offset: 0x38
+	private Collider 丅丛丅与丞万丈丘不; //Field offset: 0x30
+	private float 不业丝东丛与丆七丕; //Field offset: 0x38
 	public bool isChargeOrbital; //Field offset: 0x3C
 	[SerializeField]
 	private List<GameObject> tempDamagingOwners; //Field offset: 0x40
-	private List<Coroutine> 东三万丄下不东丑丁; //Field offset: 0x48
+	private List<Coroutine> 丗丆一上与世与丄三; //Field offset: 0x48
 
 	private static DamageWeaponCollider() { }
 
@@ -64,11 +64,11 @@ public class DamageWeaponCollider : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丝一丗一不丞丁丛与))]
-	private IEnumerator 七三丟丗丞丑丘丝专(Collider 丈丛丅丙万世七丙丛) { }
+	[IteratorStateMachine(typeof(丌东与丙丄丙丞丅不))]
+	private IEnumerator 丛丞丗专丄丕丐丙丆(Collider 丕丁丙丌且丞丈七世) { }
 
 }

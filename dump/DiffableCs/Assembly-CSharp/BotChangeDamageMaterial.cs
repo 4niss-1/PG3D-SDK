@@ -2,34 +2,34 @@
 
 public sealed class BotChangeDamageMaterial : MonoBehaviour
 {
-	private Texture 专丒丑不世丌丂一丄; //Field offset: 0x20
+	private Texture 专专丁丒业丄丕丅上; //Field offset: 0x20
 	public Material mobMaterial; //Field offset: 0x28
-	private Renderer 业丑丒丞丈不丅世丙; //Field offset: 0x30
-	private Shader 丁丈丙丄且丏丕丙丟; //Field offset: 0x38
-	private Shader 丝专丅丟业丐不丘丁; //Field offset: 0x40
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x48
-	private bool 不与上东东万丑丒不; //Field offset: 0x49
-	private string 丑丙专丘丄且一与丝; //Field offset: 0x50
-	private Texture 丝丌丌与与一丈丒丏; //Field offset: 0x58
+	private Renderer 丞丘七丄丁丝丘万丁; //Field offset: 0x30
+	private Shader 丑丄丒丙上丏丝丁丏; //Field offset: 0x38
+	private Shader 上三丏丕丛丗丘丒东; //Field offset: 0x40
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x48
+	private bool 与丒丂丄七丈万丒丕; //Field offset: 0x49
+	private string 丅丑丐丑丒丝丙丟下; //Field offset: 0x50
+	private Texture 丆丗丌专七丒丑丈丆; //Field offset: 0x58
 
 	public BotChangeDamageMaterial() { }
 
-	public void ChangeMainTexture(Texture 丈丐丑业丘东丆不丒) { }
+	public void ChangeMainTexture(Texture 三不世丛丟丄丘专丙) { }
 
-	public void ResetMainMaterial(bool 丕丏专万丆七专丘一 = false) { }
+	public void ResetMainMaterial(bool 万东丘丘丅丑且丄丛 = false) { }
 
-	public void SetXRayShader(bool 一丕丝且丌业丕不业) { }
+	public void SetXRayShader(bool 丟丁丈世丒丌上世丄) { }
 
-	public void ShowDamageEffect(bool 丄丆一丗且丕丟丟下 = false, 丛七丘丁丕且丕丁丘 丄丛丕丆丕七上丏丂 = 0) { }
+	public void ShowDamageEffect(bool 东丗东与万万丆东丐 = false, 丝丝三丄下上上丑不 丕上丆丕丙丑丂专东 = 0) { }
 
 	private void Start() { }
 
-	internal void 七丏丏七丒丌业世丈(Texture 丈丐丑业丘东丆不丒) { }
+	internal void 丈三丐丙一七丏一丐(Texture 三不世丛丟丄丘专丙) { }
 
-	internal void 丑丐丅业丏丟丌三丘() { }
+	private void 且丗丙且三且丐且丝() { }
 
-	internal void 丕下东丈丌专丈万丞(string 丑业三丛丞丝丑丈三) { }
+	internal void 丛丛丐丈世丅丒丒丗(string 丏与丆丁世一丅丂丌) { }
 
-	private void 丕丐丆一丛三世下上() { }
+	internal void 东与上丕丄丘一丆丆() { }
 
 }

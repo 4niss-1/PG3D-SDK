@@ -4,16 +4,16 @@
 public class MyCenterOnChild : MonoBehaviour
 {
 	[CompilerGenerated]
-	private Action<GameObject> 丕丞丞丈下东丐丂丁; //Field offset: 0x20
+	private Action<GameObject> 丑丆丟丛下业丟丁丂; //Field offset: 0x20
 	public bool endlessScroll; //Field offset: 0x28
-	private GameObject 丏丙丝业万丑丘东丛; //Field offset: 0x30
-	private UIScrollView 丑丝丗业与丕丗七丄; //Field offset: 0x38
+	private GameObject 丅世丏丗业丐丁且一; //Field offset: 0x30
+	private UIScrollView 丞丞万丟万丘丝万不; //Field offset: 0x38
 	public float nextPageThreshold; //Field offset: 0x40
-	public 三世丌丌丛不丄专丅 onFinished; //Field offset: 0x48
-	public 丑丏下丌上丐丏上东 onCenter; //Field offset: 0x50
+	public 丞丟三东丅丛下上丒 onFinished; //Field offset: 0x48
+	public 下丏业业业且丕丝丗 onCenter; //Field offset: 0x50
 	public float springStrength; //Field offset: 0x58
 
-	internal event Action<GameObject> 丕丞丞丈下东丐丂丁
+	internal event Action<GameObject> 丑丆丟丛下业丟丁丂
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -21,7 +21,7 @@ public class MyCenterOnChild : MonoBehaviour
 		internal remove { } //Length: 172
 	}
 
-	public GameObject 七丝下上丟丟丂万丐
+	public GameObject 丕丆丌丝丄专丛丆丙
 	{
 		 get { } //Length: 5
 	}
@@ -32,9 +32,9 @@ public class MyCenterOnChild : MonoBehaviour
 
 	public bool CanCenterOnPrev() { }
 
-	public void CenterOn(Transform 上世业且丁丝且丆丘) { }
+	public void CenterOn(Transform 丗丛与丝丂丟业上丗) { }
 
-	public void CenterOnInstant(Transform 上世业且丁丝且丆丘) { }
+	public void CenterOnInstant(Transform 丗丛与丝丂丟业上丗) { }
 
 	public void CenterOnNext() { }
 
@@ -46,18 +46,18 @@ public class MyCenterOnChild : MonoBehaviour
 
 	private void OnValidate() { }
 
-	public void Recenter(bool 丐丆丗下丙世东业丅 = false) { }
+	public void Recenter(bool 丈丏一丒丑丈丄东丗 = false) { }
 
-	private void 且三丞丆东丈丄丑丟(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
-
-	private void 且丒不不丞丈世丞丄() { }
-
-	private void 丕丝丆丞丂丟丟三下(Transform 上世业且丁丝且丆丘, Vector3 不与丂丘丄丐丟丄丈) { }
+	private void 丄丆东业东业丑七丕() { }
 
 	[CompilerGenerated]
-	internal void 世三丆丟东专世一丞(Action<GameObject> 丞丟丙丅下万丒丙七) { }
+	internal void 不一丟丐世下丄三丑(Action<GameObject> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗丄丐丄丐上万丂专(Transform 丗丛与丝丂丟业上丗, Vector3 丈丒丌一上丘与丟不) { }
 
 	[CompilerGenerated]
-	internal void 世世丝一丑丌丌丙丂(Action<GameObject> 丞丟丙丅下万丒丙七) { }
+	internal void 丘东丘丅丄丅丌七丄(Action<GameObject> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丛业丝丗丄丁丂丄丐(Transform 丗丛与丝丂丟业上丗, Vector3 丈丒丌一上丘与丟不) { }
 
 }

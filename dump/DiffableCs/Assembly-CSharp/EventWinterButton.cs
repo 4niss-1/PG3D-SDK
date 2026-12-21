@@ -3,29 +3,7 @@
 public class EventWinterButton : RadioButton
 {
 	[CompilerGenerated]
-	private sealed class 七丛丛不丈一丏丈丘
-	{
-		public Color color; //Field offset: 0x10
-
-		public 七丛丛不丈一丏丈丘() { }
-
-		internal void 下专且业丝丏丁丕丛(UISprite s) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万丁丞上丁世丗丛上
-	{
-		public string text; //Field offset: 0x10
-
-		public 万丁丞上丁世丗丛上() { }
-
-		internal void 丄上丕丁且丛丞不不(UILabel l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下丗七下上世专与东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂业丏且丝丈丕丛丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -45,7 +23,7 @@ public class EventWinterButton : RadioButton
 		}
 
 		[DebuggerHidden]
-		public 下丗七下上世专与东(int <>1__state) { }
+		public 丂业丏且丝丈丕丛丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -64,38 +42,60 @@ public class EventWinterButton : RadioButton
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丝丈丞丏三丟下不
+	private sealed class 丈东下丙丈丁丄世不
 	{
-		public bool canShowNew; //Field offset: 0x10
+		public Color color; //Field offset: 0x10
 
-		public 不丝丈丞丏三丟下不() { }
+		public 丈东下丙丈丁丄世不() { }
 
-		internal void 上下丂专东万丆上丝(GameObject o) { }
+		internal void 丅丒丆丟丝丗丐丅丈(UISprite s) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丅一万一上七丐专
+	private sealed class 与万上且丆丒丕丌丄
+	{
+		public bool canShow; //Field offset: 0x10
+
+		public 与万上且丆丒丕丌丄() { }
+
+		internal void 丞丒且丄丕丁丑与丛(GameObject b) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丗丌东丟丒且专且
 	{
 		public EventWinterButton <>4__this; //Field offset: 0x10
 		public bool isCraftable; //Field offset: 0x18
 
-		public 丗丅一万一上七丐专() { }
+		public 丙丗丌东丟丒且专且() { }
 
-		internal void 丁专七上丛不上丌万(UILabel dl) { }
+		internal void 丛丅东丟丙丕丅且丄(UILabel dl) { }
 
-		internal void 与丗且丆东丈丏下三(UIBasicSprite t) { }
+		internal void 丟专业业丏不三丙七(UIBasicSprite t) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丆丝三世与丛与丁
+	private sealed class 东丈专丐下且七丈丝
 	{
-		public bool canShow; //Field offset: 0x10
+		public bool canShowNew; //Field offset: 0x10
 
-		public 业丆丝三世与丛与丁() { }
+		public 东丈专丐下且七丈丝() { }
 
-		internal void 丕丝丞丙丙丌丞七业(GameObject b) { }
+		internal void 丈丐业丕丁丄丌丑七(GameObject o) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 东丕丌丐丐丏且丗丒
+	{
+		public string text; //Field offset: 0x10
+
+		public 东丕丌丐丐丏且丗丒() { }
+
+		internal void 且丌且丈且丗丒丅东(UILabel l) { }
 
 	}
 
@@ -129,10 +129,10 @@ public class EventWinterButton : RadioButton
 	[SerializeField]
 	private GameObject[] _newIndicators; //Field offset: 0x98
 	[CompilerGenerated]
-	private 业东业且丅丆三世丛 <丗下三不丏丈万丏丕>k__BackingField; //Field offset: 0xA0
-	private bool 丂丌下丝世丌三丗丗; //Field offset: 0xA8
+	private 不下东丂三丅专丑下 <丕丟丈丄丈三丐万丄>k__BackingField; //Field offset: 0xA0
+	private bool 丅丐丈一七丈丘与丁; //Field offset: 0xA8
 
-	public private 业东业且丅丆三世丛 一且丗丑上上业丏与
+	public private 不下东丂三丅专丑下 一丞丞万丙专丗三丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 8
@@ -140,7 +140,7 @@ public class EventWinterButton : RadioButton
 		private set { } //Length: 19
 	}
 
-	private UIBasicSprite[] 上且世丒丟且丘丗丈
+	private UIBasicSprite[] 丕七丅三东七专丗丛
 	{
 		private get { } //Length: 421
 	}
@@ -148,26 +148,26 @@ public class EventWinterButton : RadioButton
 	public EventWinterButton() { }
 
 	[CompilerGenerated]
-	public 业东业且丅丆三世丛 get_SettedChest() { }
+	public 不下东丂三丅专丑下 get_SettedChest() { }
 
 	protected virtual void OnClick() { }
 
 	protected virtual void OnEnable() { }
 
-	public void Setup(业东业且丅丆三世丛 丑且丁世丙下七丏丝) { }
+	public void Setup(不下东丂三丅专丑下 丕七丏丞丕丏业丗万) { }
 
 	public void SimulateClick() { }
 
-	private UIBasicSprite[] 丅且丗一万丕且世三() { }
+	private void 万一丒丑下丕丏丁丛() { }
+
+	protected virtual void 下丝丈丒业丁丐丗丄() { }
+
+	private UIBasicSprite[] 世丙丆业不与丑专不() { }
+
+	[IteratorStateMachine(typeof(丂业丏且丝丈丕丛丞))]
+	private IEnumerator 丙丅丞丒东上丗丙七() { }
 
 	[CompilerGenerated]
-	private void 丈丌上东丈世丆丕丙(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(下丗七下上世专与东))]
-	private IEnumerator 丘丘丙与丗万三丅业() { }
-
-	private void 业万丙三丐丞丒下七() { }
-
-	protected virtual void 丝万三丕一丛丌丒丂() { }
+	private void 东丌丝丒三下丝丒丟(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
 
 }

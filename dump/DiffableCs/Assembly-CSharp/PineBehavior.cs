@@ -10,6 +10,6 @@ internal sealed class PineBehavior : MonoBehaviour
 
 	public PineBehavior() { }
 
-	public void SetHighlight(bool 丒丕三丗七且丑丄且) { }
+	public void SetHighlight(bool 且专丆丑与丂丟不与) { }
 
 }

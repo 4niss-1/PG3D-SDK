@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanInteractiveSlideTutorial.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ClanInteractiveSlideTutorial"sv, "internal sealed class ClanInteractiveSlideTutorial : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClanInteractiveSlideTutorial"sv, "field"sv, "东丌丑丈丛丄丂丏丘"sv, "private String[] 东丌丑丈丛丄丂丏丘; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"ClanInteractiveSlideTutorial"sv, "field"sv, "业世一丒丌七丘不业"sv, "private String[] 业世一丒丌七丘不业; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"ClanInteractiveSlideTutorial"sv, "field"sv, "丘丛丝世业丛丄上专"sv, "private String[] 丘丛丝世业丛丄上专; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ClanInteractiveSlideTutorial"sv, "field"sv, "不丝丄且丗业七丞三"sv, "private String[] 不丝丄且丗业七丞三; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"ClanInteractiveSlideTutorial"sv, "field"sv, "CharactersCorousel"sv, "private CharactersCorousel CharactersCorousel; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"ClanInteractiveSlideTutorial"sv, "method"sv, "ClanInteractiveSlideTutorial"sv, "public ClanInteractiveSlideTutorial() { }"sv, ""sv, 10, -1},
     {"ClanInteractiveSlideTutorial"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"ClanInteractiveSlideTutorial"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 14, -1},
     {"ClanInteractiveSlideTutorial"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 16, -1},
     {"ClanInteractiveSlideTutorial"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"ClanInteractiveSlideTutorial"sv, "method"sv, "丂与不专万世专丑丟"sv, "private void 丂与不专万世专丑丟(int 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 20, -1},
+    {"ClanInteractiveSlideTutorial"sv, "method"sv, "丗万丏丅丒上丙下东"sv, "private void 丗万丏丅丒上丙下东(int 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 20, -1},
 }};
 }

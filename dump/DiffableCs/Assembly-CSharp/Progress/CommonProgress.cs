@@ -13,9 +13,9 @@ internal class CommonProgress : ICloneable
 
 		public <>c() { }
 
-		internal int 丘专丕下一丐世丑丐(CategoryNames i) { }
+		internal int 上下丁丞丆丛丙三世(CategoryNames i) { }
 
-		internal int 丙业东丙业三与丄三(CategoryNames i) { }
+		internal int 丑丌丁丗三丒丙下丅(CategoryNames i) { }
 
 	}
 
@@ -26,8 +26,8 @@ internal class CommonProgress : ICloneable
 
 	public override object Clone() { }
 
-	internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(CommonProgress 且上丈不丕丁丟丗一, CommonProgress 丕下丅丞业丝丐七丁) { }
+	internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(CommonProgress 丅丒丁且三丑丂东丈, CommonProgress 丐且丏丟三丕丛东丐) { }
 
-	internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(CommonProgress 丘一丅丑丏丗丐万丞) { }
+	internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(CommonProgress 丝丐丛东丌丈业丂与) { }
 
 }

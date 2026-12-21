@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.FortItemPlayerInfo"sv, "field"sv, "IsNew"sv, "public bool IsNew; //Field offset: 0x2B"sv, "[SerializeField]"sv, 18, 43},
     {"Rilisoft.FortItemPlayerInfo"sv, "field"sv, "Lockers"sv, "public List<FortItemPlayerLockerInfo> Lockers; //Field offset: 0x30"sv, "[SerializeField]"sv, 20, 48},
     {"Rilisoft.FortItemPlayerInfo"sv, "method"sv, "FortItemPlayerInfo"sv, "public FortItemPlayerInfo() { }"sv, ""sv, 22, -1},
-    {"Rilisoft.FortItemPlayerInfo"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }"sv, ""sv, 24, -1},
-    {"Rilisoft.FortItemPlayerInfo"sv, "method"sv, "丅丅丏丅丆丁下丁一"sv, "public void 丅丅丏丅丆丁下丁一(FortItemPlayerInfo 丕万世丒专丄业不丝) { }"sv, ""sv, 26, -1},
+    {"Rilisoft.FortItemPlayerInfo"sv, "method"sv, "Equals"sv, "public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }"sv, ""sv, 24, -1},
+    {"Rilisoft.FortItemPlayerInfo"sv, "method"sv, "东丅丅万丅世丞丛丗"sv, "public void 东丅丅万丅世丞丛丗(FortItemPlayerInfo 丛丞七不上丘丒丆上) { }"sv, ""sv, 26, -1},
 }};
 }

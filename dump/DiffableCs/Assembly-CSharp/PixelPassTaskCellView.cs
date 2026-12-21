@@ -12,7 +12,7 @@ internal sealed class PixelPassTaskCellView : EndlessScrollCellDynamic
 
 		public <>c() { }
 
-		internal bool 丐丐世专且一丙丘东(PixelPassTaskView taskView) { }
+		internal bool 丁丛与丄下丁丑丌上(PixelPassTaskView taskView) { }
 
 	}
 
@@ -42,17 +42,17 @@ internal sealed class PixelPassTaskCellView : EndlessScrollCellDynamic
 	private PixelPassTaskCellViewCalendar type_Calendar; //Field offset: 0xA0
 	[SerializeField]
 	private PixelPassTaskCellViewElite type_Elite; //Field offset: 0xA8
-	private 上丗丑丛世丕万丗丏 东丗丆丒丟丛七丆东; //Field offset: 0xB0
-	private List<PixelPassTaskView> 丛专丞丙丑丄丞业丑; //Field offset: 0xB8
+	private 丆丕不丆丝世一下丕 且丘丘丄丁东世三万; //Field offset: 0xB0
+	private List<PixelPassTaskView> 丆万丏不一丄与丄三; //Field offset: 0xB8
 
-	internal List<PixelPassTaskView> 丌丛东与丁丏丄且与
-	{
-		internal get { } //Length: 151
-	}
-
-	internal 上丗丑丛世丕万丗丏 且丘专业丕丝专不业
+	internal 丆丕不丆丝世一下丕 三丑世丈丙丘丂万丞
 	{
 		internal get { } //Length: 8
+	}
+
+	internal List<PixelPassTaskView> 丐上且七专专世丏丛
+	{
+		internal get { } //Length: 151
 	}
 
 	public PixelPassTaskCellView() { }
@@ -63,16 +63,16 @@ internal sealed class PixelPassTaskCellView : EndlessScrollCellDynamic
 
 	public void ShowEliteTasks() { }
 
-	internal 上丗丑丛世丕万丗丏 万丆丌丙且丘业丄丅() { }
+	internal 丆丕不丆丝世一下丕 丅丐丟丂丐专与上丛() { }
 
-	internal void 丈丑一一东丛与丒丄() { }
+	internal List<PixelPassTaskView> 上与专丏丟丞丒丏下() { }
 
-	private void 下丌丞丙丄丒丞丞丆() { }
+	private void 与世一东丗丕丟丘丂() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丅世丛丑与丈丈丆() { }
 
-	internal void 世丅专与且万丌丗七(上丗丑丛世丕万丗丏 丅三东丈三丌业万丞) { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal List<PixelPassTaskView> 业且三上万下业丙一() { }
+	internal void 丘丅业丅不丑丟丗丟(丆丕不丆丝世一下丕 不丑东七东丝下丂丟) { }
 
 }

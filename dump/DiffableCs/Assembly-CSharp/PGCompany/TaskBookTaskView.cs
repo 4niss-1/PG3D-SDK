@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class TaskBookTaskView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丗不丑丛丙丕三三 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丑丐万丛丏丏丙且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class TaskBookTaskView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丗不丑丛丙丕三三(int <>1__state) { }
+		public 丞丑丐万丛丏丏丙且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,8 +42,8 @@ internal class TaskBookTaskView : MonoBehaviour
 
 	[SerializeField]
 	private CompoundTagBehaviour _compoundTagBehaviour; //Field offset: 0x20
-	private 丄丌丈丄丘与业丕丄 丒丙丁世丈一不世专; //Field offset: 0x28
-	private Coroutine 丐不丗七丛且东业丌; //Field offset: 0x30
+	private 万丏不世丌三三丐且 三且万丝万丐上丘丞; //Field offset: 0x28
+	private Coroutine 丌丑丑丒万专丘下三; //Field offset: 0x30
 	[SerializeField]
 	private NewTaskInTaskbookGuiNotification _notification; //Field offset: 0x38
 	[SerializeField]
@@ -61,7 +61,7 @@ internal class TaskBookTaskView : MonoBehaviour
 	[SerializeField]
 	private TweenAlpha _tweenAlpha; //Field offset: 0x70
 
-	internal GameTaskView 且丆上丄丝丏与丝丑
+	internal GameTaskView 丑丑业七万丞丌丐不
 	{
 		internal get { } //Length: 5
 	}
@@ -72,15 +72,15 @@ internal class TaskBookTaskView : MonoBehaviour
 
 	public void U_Move() { }
 
-	[IteratorStateMachine(typeof(丂丗不丑丛丙丕三三))]
-	private IEnumerator 七下一丗丐下丏丑上() { }
+	internal void 万东丈丕丕丒万上专(万丏不世丌三三丐且 丗三丞丑丐业与丄丐, int 丗东丏万丘丏丈丈丕 = 0) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal GameTaskView 三丑东丂丆丌丁一丅() { }
 
-	private void 丘丛丟丈不专不丌丆() { }
+	[IteratorStateMachine(typeof(丞丑丐万丛丏丏丙且))]
+	private IEnumerator 丑丗三丐上丕世业丄() { }
 
-	internal GameTaskView 丙上与万丒且丅丆专() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 丞且丕不三不丝与业(丄丌丈丄丘与业丕丄 丒丘丙丘丏丒丕丒丐, int 丟东丘世丈丈业丐丙 = 0) { }
+	private void 丗丞丝与一东丂七丂() { }
 
 }

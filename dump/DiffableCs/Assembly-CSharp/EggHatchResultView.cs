@@ -6,17 +6,17 @@ internal sealed class EggHatchResultView : PGBehaviour
 	private ItemListUI itemListUI; //Field offset: 0x50
 	[SerializeField]
 	private ScrollViewHelper scrollHelper; //Field offset: 0x58
-	private 业丝丘丗东丞丐万丅 专丞东丐丙丈丏三东; //Field offset: 0x60
+	private 与丞丗一丛丘上丂丞 不丗且与丝丛下丅三; //Field offset: 0x60
 
-	public 业丝丘丗东丞丐万丅 丛丝丒丘丂丙丈下丝
+	public 与丞丗一丛丘上丂丞 丐丛丒一丞三不丏下
 	{
 		 get { } //Length: 5
 	}
 
 	public EggHatchResultView() { }
 
-	public 业丝丘丗东丞丐万丅 get_ItemEg() { }
+	public 与丞丗一丛丘上丂丞 get_ItemEg() { }
 
-	internal void 世丅专与且万丌丗七(业丝丘丗东丞丐万丅 丗专丕且丈丟丂丈上) { }
+	internal void 丘丅业丅不丑丟丗丟(与丞丗一丛丘上丂丞 东丕业世丛上东丑一) { }
 
 }

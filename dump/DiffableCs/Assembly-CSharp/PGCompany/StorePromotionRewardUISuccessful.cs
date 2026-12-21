@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class StorePromotionRewardUISuccessful : StorePromotionRewardUIAbstract
 {
 	[CompilerGenerated]
-	private sealed class 丏丗丙丗丝专丂专丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丆东丟丒丒专世丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class StorePromotionRewardUISuccessful : StorePromotionRewardUIA
 		}
 
 		[DebuggerHidden]
-		public 丏丗丙丗丝专丂专丏(int <>1__state) { }
+		public 专丆东丟丒丒专世丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class StorePromotionRewardUISuccessful : StorePromotionRewardUIA
 
 	[SerializeField]
 	private float _timePurchaseSuccessfulShown; //Field offset: 0x68
-	private Coroutine 三东且丂丑丝丑丟东; //Field offset: 0x70
+	private Coroutine 丙丐丕一不不丕丘丝; //Field offset: 0x70
 
 	public StorePromotionRewardUISuccessful() { }
 
@@ -52,11 +52,11 @@ internal sealed class StorePromotionRewardUISuccessful : StorePromotionRewardUIA
 
 	public void U_Hide() { }
 
-	[IteratorStateMachine(typeof(丏丗丙丗丝专丂专丏))]
-	private IEnumerator 丂三下世丅丏世丑丘() { }
+	[IteratorStateMachine(typeof(专丆东丟丒丒专世丏))]
+	private IEnumerator 丈丁丆丈下业且丂丐() { }
 
-	private void 丄且丕丅下万一丄丒() { }
+	protected virtual void 丒丝专下专丐丛丛专() { }
 
-	protected virtual void 丒丁万丄与丕一专丆() { }
+	private void 业丑丟上丅丒一丈东() { }
 
 }

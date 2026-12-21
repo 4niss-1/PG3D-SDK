@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany.GameObjectSelector"sv, "field"sv, "primary"sv, "private GameObject primary; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"PGCompany.GameObjectSelector"sv, "field"sv, "secondary"sv, "private GameObject secondary; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"PGCompany.GameObjectSelector"sv, "method"sv, "GameObjectSelector"sv, "public GameObjectSelector() { }"sv, ""sv, 10, -1},
-    {"PGCompany.GameObjectSelector"sv, "method"sv, "丂丝丆丙丂三丄万丑"sv, "internal void 丂丝丆丙丂三丄万丑(int 丅丛万丂丙下丛不丘) { }"sv, ""sv, 12, -1},
+    {"PGCompany.GameObjectSelector"sv, "method"sv, "不丒一不丛丁丂万丄"sv, "internal void 不丒一不丛丁丂万丄(int 下丒丏七丕与一与专) { }"sv, ""sv, 12, -1},
 }};
 }

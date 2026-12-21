@@ -3,9 +3,9 @@
 public class CraftFortPlacePoints : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static CraftFortPlacePoints <丈专丌丁丏丒与丘丝>k__BackingField; //Field offset: 0x0
+	private static CraftFortPlacePoints <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0
 
-	public private static CraftFortPlacePoints 上业三三专丝世业世
+	public private static CraftFortPlacePoints 三丄丌丛丏丅与丗丏
 	{
 		[CompilerGenerated]
 		 get { } //Length: 54
@@ -23,6 +23,6 @@ public class CraftFortPlacePoints : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	private static void 丅丂七与下世丐东万(CraftFortPlacePoints 丞丟丙丅下万丒丙七) { }
+	private static void 丌丄一下不东丛丈丆(CraftFortPlacePoints 丒丂丐丘丂三丅丐丕) { }
 
 }

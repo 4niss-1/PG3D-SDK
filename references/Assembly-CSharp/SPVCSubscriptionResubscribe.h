@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"SPVCSubscriptionResubscribe"sv, "field"sv, "enableIfEnding"sv, "private GameObject enableIfEnding; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPVCSubscriptionResubscribe"sv, "field"sv, "enableIfEnded"sv, "private GameObject enableIfEnded; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPVCSubscriptionResubscribe"sv, "method"sv, "SPVCSubscriptionResubscribe"sv, "public SPVCSubscriptionResubscribe() { }"sv, ""sv, 12, -1},
-    {"SPVCSubscriptionResubscribe"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 14, -1},
+    {"SPVCSubscriptionResubscribe"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -10,8 +10,8 @@ internal sealed class StorePromotionLootboxGiftView : StorePromotionView
 
 	public StorePromotionLootboxGiftView() { }
 
-	internal virtual bool 丒丁万丄与丕一专丆() { }
+	private void 丈丒世丁丝不丝东一() { }
 
-	private void 丕上丘且丐丛下专丑() { }
+	internal virtual bool 丒丝专下专丐丛丛专() { }
 
 }

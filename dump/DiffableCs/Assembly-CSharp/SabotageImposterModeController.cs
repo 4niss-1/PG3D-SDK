@@ -12,13 +12,13 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丛万不下丞丛东丄丂(PlayerTaskImposterMode x) { }
+		internal bool 业万七与丐丐丞与丏(PlayerTaskImposterMode x) { }
 
 	}
 
 	public class SabotageTask
 	{
-		public 丗丛一丝丗丒专丒丙 sabotageType; //Field offset: 0x10
+		public 且丄丈丐且丝专一丐 sabotageType; //Field offset: 0x10
 		public int secondsForComplete; //Field offset: 0x14
 		public string localizationKey; //Field offset: 0x18
 		public string localizationText; //Field offset: 0x20
@@ -33,7 +33,18 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁丁世丗下丌且丏丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丝东且不上丌不丏
+	{
+		public PlayerTaskImposterMode taskObject; //Field offset: 0x10
+
+		public 七丝东且不上丌不丏() { }
+
+		internal bool 丈丂上丄丒丛丏与丝(PlayerTaskImposterMode x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌丛三丈丐丟丕七丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -53,7 +64,7 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丁世丗下丌且丏丄(int <>1__state) { }
+		public 丌丛三丈丐丟丕七丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -72,7 +83,54 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丁丒丄丑专丄丑丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 与丈下丛丐丈下丆专
+	{
+		public int roomIndex; //Field offset: 0x10
+		public SabotageImposterModeController <>4__this; //Field offset: 0x18
+
+		public 与丈下丛丐丈下丆专() { }
+
+		internal void 万上丆丕业丁丄专且() { }
+
+		internal bool 不与与业业与与业下(SabotageTask x) { }
+
+		internal bool 东七不丅且三一丗丌(SabotageTask x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丏丘世一东丄且丌丟
+	{
+		public int roomInitIndex; //Field offset: 0x10
+		public SabotageImposterModeController <>4__this; //Field offset: 0x18
+
+		public 丏丘世一东丄且丌丟() { }
+
+		internal void 丏上一丒与七丂丁丟() { }
+
+	}
+
+	public enum 且丄丈丐且丝专一丐 : int
+	{
+		None = 0,
+		Reactor = 1,
+		Oxygen = 2,
+		DoorClose = 3,
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘丂丑七丗丘丞丁丄
+	{
+		public int roomIndex; //Field offset: 0x10
+
+		public 丘丂丑七丗丘丞丁丄() { }
+
+		internal bool 七丝丙丅丅丏丐丒东(SabotageTask x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞世丛业七丑丁丁且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -91,7 +149,7 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丅丁丒丄丑专丄丑丂(int <>1__state) { }
+		public 丞世丛业七丑丁丁且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -109,68 +167,10 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 与丆丑丅世丞七一丒
-	{
-		public int roomInitIndex; //Field offset: 0x10
-		public SabotageImposterModeController <>4__this; //Field offset: 0x18
-
-		public 与丆丑丅世丞七一丒() { }
-
-		internal void 下丐业丄丙丏丌上丄() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒万丁丐三万七丒丌
-	{
-		public int roomIndex; //Field offset: 0x10
-
-		public 丒万丁丐三万七丒丌() { }
-
-		internal bool 上丗与丛专丒丟专万(SabotageTask x) { }
-
-	}
-
-	public enum 丗丛一丝丗丒专丒丙 : int
-	{
-		None = 0,
-		Reactor = 1,
-		Oxygen = 2,
-		DoorClose = 3,
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛世下丆丑万且丝东
-	{
-		public PlayerTaskImposterMode taskObject; //Field offset: 0x10
-
-		public 丛世下丆丑万且丝东() { }
-
-		internal bool 丅丈丕丗与丙万丘丆(PlayerTaskImposterMode x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丛丟且丁万丟上丒丞
-	{
-		public int roomIndex; //Field offset: 0x10
-		public SabotageImposterModeController <>4__this; //Field offset: 0x18
-
-		public 丛丟且丁万丟上丒丞() { }
-
-		internal bool 丑丄丞丆业且且丞丒(SabotageTask x) { }
-
-		internal bool 丗与丌丈丙丆且一七(SabotageTask x) { }
-
-		internal void 世丈丟丞与下丐丌一() { }
-
-	}
-
-	private const string 丛丐丆世东丘世丌丈; //Field offset: 0x0
-	private const string 丒七专丟丘丟且丛与; //Field offset: 0x0
-	internal static SabotageImposterModeController 丑一三丏不丞上丅万; //Field offset: 0x0
-	private List<Coroutine> 丏丁丏丅万三且上丌; //Field offset: 0x20
+	private const string 万丗七万丗丐丘丕丌; //Field offset: 0x0
+	private const string 万丙丏丕丆丐丁七万; //Field offset: 0x0
+	internal static SabotageImposterModeController 下专专丆丞下东丂万; //Field offset: 0x0
+	private List<Coroutine> 业丘丕丑丁丈丄丟世; //Field offset: 0x20
 	[SerializeField]
 	private float _startSabotageLockTime; //Field offset: 0x28
 	[SerializeField]
@@ -181,27 +181,27 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 	private float _sabotageLockTimeAfterDoorSabotage; //Field offset: 0x34
 	[SerializeField]
 	private float _timeLockAfterDeactivateSabotage; //Field offset: 0x38
-	private int 丝三下丘丏下丝丘丏; //Field offset: 0x3C
-	private double 一丕下七下丐一丛专; //Field offset: 0x40
+	private int 丟丁专下丑世丛丒丑; //Field offset: 0x3C
+	private double 丗专丛丛丒丙东业丌; //Field offset: 0x40
 	[SerializeField]
 	private List<SabotageTask> sabotageTasks; //Field offset: 0x48
-	private int 不丙万专东丐七丁丟; //Field offset: 0x50
-	private int 丛七三丒万下丈下且; //Field offset: 0x54
-	internal Action 丒丑丌丛丒且丐丌七; //Field offset: 0x58
-	private ImposterModeController 三业丞下丝专与丟丏; //Field offset: 0x60
+	private int 丛丘丁与丕世下万丕; //Field offset: 0x50
+	private int 丁上业东业上上丑丅; //Field offset: 0x54
+	internal Action 且丂丑下三业业专三; //Field offset: 0x58
+	private ImposterModeController 下丏丁丂丒且丆丝三; //Field offset: 0x60
 
-	private int 不专丛丅丟丙丆丗丒
+	internal bool 丆丘丈万专丕丁丝且
+	{
+		internal get { } //Length: 9
+	}
+
+	private int 三且下丄丘丞丗上丙
 	{
 		private get { } //Length: 4
 		private set { } //Length: 4
 	}
 
-	internal bool 丒丕丞世三上丁七丒
-	{
-		internal get { } //Length: 9
-	}
-
-	internal bool 专三三丌丄丟丘与丝
+	internal bool 丝丝世一七上一上丗
 	{
 		internal get { } //Length: 8
 	}
@@ -210,82 +210,82 @@ internal sealed class SabotageImposterModeController : MonoBehaviour
 
 	private void Awake() { }
 
-	[IteratorStateMachine(typeof(丁丁世丗下丌且丏丄))]
-	public IEnumerator SabotageTimeCoroutine(float 丏一丒上丛丝丏三丌, EventDelegate 上丏丈三世万丄与丟) { }
+	[IteratorStateMachine(typeof(丌丛三丈丐丟丕七丄))]
+	public IEnumerator SabotageTimeCoroutine(float 丄且丙丐上丞丅且丅, EventDelegate 且七丏丅世万丒丄且) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private int 一丗不丒东丐丏下东() { }
+	private void 一且丈一七丞丘丄丏() { }
 
-	internal void 丁丐丒丗丘丂丆丗丅(丗丛一丝丗丒专丒丙 三万丟东丗七丘丁上) { }
+	private int 丁丛丐七丄一丄与东() { }
 
-	private void 七与丒下东上丏不丂() { }
-
-	private void 丅专不三不丘世丁丂(float 丈丕丒三丆三丌丁丟) { }
-
-	private void 万丕万业万丘世丄丐() { }
-
-	private void 丈且丒丞且丙丁丂丙() { }
-
-	internal void 丈丛且七丝丆丕丟丂(int 丅下丌丘丂丌七七丒, double 丕丆下丝专丂万与丘) { }
-
-	private void 三丂丅丒丌丛丝且东(int 下且丝丅专上丞丂七) { }
-
-	private void 三丑丐专丕丆丙丅专(int 东三丑丗丟丟丑丘与) { }
-
-	private void 上丑丌丙下三下万东() { }
-
-	internal void 下丐万丏丐丞丟下专() { }
-
-	[IteratorStateMachine(typeof(丅丁丒丄丑专丄丑丂))]
-	private IEnumerator 下丙丅上丐丟丛丛丛() { }
-
-	private void 不丈丌业三丁丆丌丄(int 丅下丌丘丂丌七七丒) { }
-
-	private void 不丐丅丅上丒丑丅丐(丗丛一丝丗丒专丒丙 三万丟东丗七丘丁上, int 下且丝丅专上丞丂七, bool 丕七丆一万上专丘丁) { }
-
-	private void 与下世丞丆东丕丌丈(int 东三丑丗丟丟丑丘与) { }
-
-	internal bool 与世丘丒万专万与丗() { }
-
-	private int 丏丒下丝丏世丈一丆(丗丛一丝丗丒专丒丙 三万丟东丗七丘丁上) { }
+	internal void 丄丁一丒一丅业丝丒() { }
 
 	[CompilerGenerated]
-	private void 丐且丘丌丅丐业丂丙() { }
+	private void 丅丈丝丙丈丏丑专丂() { }
+
+	internal void 丈下专丅万丕丅上丛() { }
+
+	internal bool 丈丒万丄上世东丕下() { }
+
+	private void 三丁丗丗丛东上与丏(int 丄三东丂丘丅丅丄一) { }
+
+	internal void 下一上世丗丒一丁上() { }
+
+	private void 下万专丁丏丌丌三丏(int 丄三东丂丘丅丅丄一) { }
+
+	private void 丌一与丆三丄丗丐世() { }
+
+	[IteratorStateMachine(typeof(丞世丛业七丑丁丁且))]
+	private IEnumerator 丏七不世丕东东丒丕() { }
+
+	internal void 丏下上业且丁丁丑丝(PlayerTaskImposterMode 专且专一三丁丆业专) { }
+
+	private void 丏世丘丝万丞丈丅东(int 丄三东丂丘丅丅丄一, int 专丅东专一丅不丈上 = 0) { }
 
 	[CompilerGenerated]
-	private void 丑丗丆丟专且丒丆丘() { }
+	private void 丑万上丏丛丞丏一丛() { }
 
-	private void 专不丂丗上丌三东丑() { }
+	internal void 丑丒丛丑丟万不丝专(bool 丏一丝丙丄丒丟下不) { }
 
-	internal void 专与丏丕东专丗丕丘(PlayerTaskImposterMode 丂专丆丝上丟东丏丗) { }
+	private void 丒一丐丟丕丟丄丈且(int 与丘丑丟丒丐丘丏三) { }
 
-	private void 且丈丄丈丗东丐不丅() { }
+	private void 丒上丑下丄业丐丙业(int 专丅东专一丅不丈上) { }
 
-	private void 且丝世万丛万万丂丅(int 丞丟丙丅下万丒丙七) { }
+	private void 丗七下业丌丅且丒一() { }
 
-	internal List<PlayerTaskImposterMode> 丕不丞丛丄丒丑丘丘() { }
+	private void 且丁丛丟丅不丅世且(float 东丅丑丝丞世丅丛且) { }
 
-	private void 丕东丌丙丘专且万三(int 丅下丌丘丂丌七七丒) { }
+	internal List<PlayerTaskImposterMode> 丕丏丟丄丞万丞下丄() { }
 
-	internal bool 丘万丒上丞丗一丆三() { }
+	private void 丘一丟东丟丅世东且() { }
 
-	private void 丘下丄丁世七上丂下() { }
+	private void 丘丌世丒丟丘丌专丘() { }
 
-	internal bool 丘丌丗不丂丄丒丅业() { }
+	internal void 丙一丑东丙丘丄万丝() { }
 
-	private void 丙丐不不下丕丑东丑(int 东三丑丗丟丟丑丘与, int 下且丝丅专上丞丂七 = 0) { }
+	internal void 丙下不丐丁下业三专(int 与丘丑丟丒丐丘丏三, double 下丗丗丆万上万丑丕) { }
 
-	internal void 丛不丌东与丘世丑丕(bool 不不且丗丐与不万业) { }
+	private void 丙与丒与丈三万与丒() { }
 
-	internal void 丛丕丈丂丕不丒专丌() { }
+	private void 丙丕业东丑丈丐丌东() { }
 
-	internal void 丝丞丄下丝且丞丙丒() { }
+	internal bool 丙丝且丄下不三专与() { }
 
-	private bool 丞丑丗丑丑丏且与业() { }
+	internal bool 丛丁丄丁丟业丅丒丒() { }
 
-	internal void 丟丈丕上丑丄一丂丞() { }
+	private int 东且万丟丟七丕丈万(且丄丈丐且丝专一丐 丗丗七丟东丁丘上丆) { }
+
+	private void 丝一三丝专上丐丌万(int 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丝丌丙不丏七丛丏与(且丄丈丐且丝专一丐 丗丗七丟东丁丘上丆) { }
+
+	private void 丞一丝丌丟丝万专世(且丄丈丐且丝专一丐 丗丗七丟东丁丘上丆, int 专丅东专一丅不丈上, bool 丙丆与丄丒丆丒一丕) { }
+
+	private void 丞丄丙丂丌丝丂东丑(int 与丘丑丟丒丐丘丏三) { }
+
+	private bool 丟丟一丒业丏丘三七() { }
 
 }

@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MoveLimitTrigger.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "MoveLimitTrigger"sv, "public class MoveLimitTrigger : PGBehaviour"sv, ""sv, 3, -1},
-    {"MoveLimitTrigger"sv, "field"sv, "且丗三三丅东丑丞且"sv, "private const string 且丗三三丅东丑丞且; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"MoveLimitTrigger"sv, "field"sv, "丞丐不专丙丕丕丞专"sv, "private BoxCollider 丞丐不专丙丕丕丞专; //Field offset: 0x50"sv, ""sv, 6, 80},
+    {"MoveLimitTrigger"sv, "field"sv, "丆丞七丅丒丄三丕丂"sv, "private const string 丆丞七丅丒丄三丕丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MoveLimitTrigger"sv, "field"sv, "丞丄丝世丞业万丂不"sv, "private BoxCollider 丞丄丝世丞业万丂不; //Field offset: 0x50"sv, ""sv, 6, 80},
     {"MoveLimitTrigger"sv, "method"sv, "MoveLimitTrigger"sv, "public MoveLimitTrigger() { }"sv, ""sv, 8, -1},
     {"MoveLimitTrigger"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
-    {"MoveLimitTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 12, -1},
-    {"MoveLimitTrigger"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }"sv, ""sv, 14, -1},
-    {"MoveLimitTrigger"sv, "method"sv, "SlowCoef"sv, "public float SlowCoef(FirstPersonControlSharp 一丐丈世丐世丙丙一) { }"sv, ""sv, 16, -1},
+    {"MoveLimitTrigger"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }"sv, ""sv, 12, -1},
+    {"MoveLimitTrigger"sv, "method"sv, "OnTriggerExit"sv, "private void OnTriggerExit(Collider 专世丅世且三东丟丏) { }"sv, ""sv, 14, -1},
+    {"MoveLimitTrigger"sv, "method"sv, "SlowCoef"sv, "public float SlowCoef(FirstPersonControlSharp 且丈丂下万专丆丅丅) { }"sv, ""sv, 16, -1},
 }};
 }

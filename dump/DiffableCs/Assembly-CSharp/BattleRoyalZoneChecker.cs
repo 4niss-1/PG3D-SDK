@@ -2,22 +2,22 @@
 
 public class BattleRoyalZoneChecker : MonoBehaviour
 {
-	private bool 丞丐丞世丌丐丁东下; //Field offset: 0x20
-	private bool 丌下上丙丈三上下丐; //Field offset: 0x21
+	private bool 下不丅专丐世不丁七; //Field offset: 0x20
+	private bool 丁上七丑一与万业且; //Field offset: 0x21
 	[SerializeField]
 	private float _cloudsYOffset; //Field offset: 0x24
 	[SerializeField]
 	private AudioSource _outOfZoneAudio; //Field offset: 0x28
-	private Quaternion 丐下丄专与丅七七丒; //Field offset: 0x30
-	private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x40
-	private SkinName 丘丝丝丞上丛丁上丙; //Field offset: 0x48
+	private Quaternion 且下丝丏丐不世三丙; //Field offset: 0x30
+	private PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x40
+	private SkinName 万不丅东丅丈丝七东; //Field offset: 0x48
 
-	private bool 万丂业七一丑与丛丞
+	private bool 丄丅且丐丞丄业业且
 	{
 		private get { } //Length: 65
 	}
 
-	public bool 专丐丏丐丞且不丝丑
+	public bool 上专丝丕丅下专丂一
 	{
 		 get { } //Length: 5
 		 set { } //Length: 41
@@ -29,20 +29,20 @@ public class BattleRoyalZoneChecker : MonoBehaviour
 
 	private void LateUpdate() { }
 
-	public void set_isShowInSpectatorMode(bool 丞丟丙丅下万丒丙七) { }
+	public void set_isShowInSpectatorMode(bool 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
-	private void 三丒丕丒丁上丟丈丑(bool 丄三与丕丄且丑丐专) { }
+	internal void 丄丁一丒一丅业丝丒(SkinName 丗丙与丟丑丙丈丏下, PhotonView 七下与丅丝丝丆上丗) { }
 
-	private void 丏丆丒丘三丑丙不丑(bool 专东专丞上丅七业与) { }
+	private bool 丆丂三丝丑丟丌万丌() { }
 
-	private void 世丐丘丟丂丂丁丐丑(bool 丄三与丕丄且丑丐专) { }
+	private void 不丅丛丝丄丝丟丘东(bool 丈万丛丅丆东万不丘) { }
 
-	private void 东丐东丏丏上丙专丛(bool 丄三与丕丄且丑丐专) { }
+	private void 世上丒丛与上丒丗丛(bool 丈万丛丅丆东万不丘) { }
 
-	internal void 丝丞丄下丝且丞丙丒(SkinName 世业丞丌丝丈丆丂丕, PhotonView 下丅丌丟丁丌且丒丞) { }
+	private void 丘且丗丐丑一丏东下(bool 丈万丛丅丆东万不丘) { }
 
-	private bool 丝丟丌丗三一下且且() { }
+	private void 丘丘丑丐丗丏丆丁丗(bool 丗不万丒丂不专上丌) { }
 
 }

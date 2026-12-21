@@ -2,12 +2,12 @@
 
 internal sealed class ExchangeWindow : MonoBehaviour
 {
-	private static ExchangeWindow 丈丕专不丙业东万丈; //Field offset: 0x0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private static ExchangeWindow 丌丐业业一丌丒丞一; //Field offset: 0x0
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _countLabel; //Field offset: 0x28
-	private Action<丅丑丄专与东丅丟不> 不丒丕万丌丟丘丞与; //Field offset: 0x30
-	private bool 万丕东丏丈万七丄丛; //Field offset: 0x38
+	private Action<丁七丘一丑丝丙丒一> 三丂丏三丅丈丂丌世; //Field offset: 0x30
+	private bool 丌东丌丌一与丕丑丈; //Field offset: 0x38
 	[SerializeField]
 	private TextGroup _priceLabel; //Field offset: 0x40
 	[SerializeField]
@@ -17,14 +17,14 @@ internal sealed class ExchangeWindow : MonoBehaviour
 	[SerializeField]
 	private AudioClip _soundOpen; //Field offset: 0x58
 
-	internal static bool 三上丘丐业且万丕丝
-	{
-		internal get { } //Length: 135
-	}
-
-	private static ExchangeWindow 丑一三丏不丞上丅万
+	private static ExchangeWindow 下专专丆丞下东丂万
 	{
 		private get { } //Length: 217
+	}
+
+	internal static bool 丟专丗丈丘且与七丘
+	{
+		internal get { } //Length: 135
 	}
 
 	public ExchangeWindow() { }
@@ -33,7 +33,7 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	public void Dismiss() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDisable() { }
 
@@ -41,14 +41,14 @@ internal sealed class ExchangeWindow : MonoBehaviour
 
 	private void Update() { }
 
-	internal static void 丂三丁丗丘丛与下丁(int 丞一专业丟东丕七东, int 丈不万与丑万七万丕, Action<丅丑丄专与东丅丟不> 丗且东丘上丙丘丕丟) { }
+	internal static void 下丘丕万丕丒丁丏三(int 丄与丝丙且丏专且丁, int 丄七丗七丝业与丏丄, Action<丁七丘一丑丝丙丒一> 丈丂与丞业丅七万丘) { }
 
-	internal static void 丅三丏丂且丘丒丁丘() { }
+	private static ExchangeWindow 专丅丈丅丗七一丕丛() { }
 
-	private void 丅三丏丂且丘丒丁丘(丅丑丄专与东丅丟不 丛丁丐丈不下丑丈丈) { }
+	internal static bool 丙丏丒三万丌上丗丈() { }
 
-	private static ExchangeWindow 丌丗丆丌不丑丝世下() { }
+	internal static void 业与丙万丝上东世丌() { }
 
-	internal static bool 丝丟丘丈丈业东丟业() { }
+	private void 业与丙万丝上东世丌(丁七丘一丑丝丙丒一 丁丆丑丝丟丑丄丞丒) { }
 
 }

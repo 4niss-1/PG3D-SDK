@@ -7,10 +7,10 @@ internal sealed class GameModeNotification : GuiNotification
 
 	public GameModeNotification() { }
 
-	internal void 上丗丕与丕万丐与上(string 下丁专七丏东不世世) { }
+	protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }
 
-	protected virtual void 丑丝且丟且丄丙丙丏() { }
+	protected virtual void 万丈丙丄丆丐丘丙不() { }
 
-	protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }
+	internal void 世丏一七丑万丙丝丛(string 丅东下七世丛丞万七) { }
 
 }

@@ -11,7 +11,7 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"Rilisoft"sv, "class"sv, "EnableIfPetIsState"sv, "public class EnableIfPetIsState : PetStateMonitor"sv, ""sv, 3, -1},
     {"Rilisoft.EnableIfPetIsState"sv, "field"sv, "_objectToHide"sv, "private GameObject _objectToHide; //Field offset: 0x30"sv, "[SerializeField]"sv, 6, 48},
     {"Rilisoft.EnableIfPetIsState"sv, "method"sv, "EnableIfPetIsState"sv, "public EnableIfPetIsState() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.EnableIfPetIsState"sv, "method"sv, "上丐与丁丌下三丐不"sv, "protected virtual void 上丐与丁丌下三丐不() { }"sv, ""sv, 10, -1},
-    {"Rilisoft.EnableIfPetIsState"sv, "method"sv, "丏不丝专丝丑专七丅"sv, "protected virtual void 丏不丝专丝丑专七丅() { }"sv, ""sv, 12, -1},
+    {"Rilisoft.EnableIfPetIsState"sv, "method"sv, "丙丁与丅业丘丕丁丆"sv, "protected virtual void 丙丁与丅业丘丕丁丆() { }"sv, ""sv, 10, -1},
+    {"Rilisoft.EnableIfPetIsState"sv, "method"sv, "丛丕与三丘专东丕丏"sv, "protected virtual void 丛丕与三丘专东丕丏() { }"sv, ""sv, 12, -1},
 }};
 }

@@ -79,7 +79,7 @@ public class ConcurrentBag : IEnumerable<T>, IEnumerable, ICollection, IReadOnly
 
 	private int DangerousCount
 	{
-		private get { } //Length: 138
+		private get { } //Length: 222
 	}
 
 	private object GlobalQueuesLock

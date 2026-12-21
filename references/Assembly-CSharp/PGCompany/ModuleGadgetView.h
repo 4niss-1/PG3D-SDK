@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany.ModuleGadgetView"sv, "field"sv, "description"sv, "private UILabel description; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"PGCompany.ModuleGadgetView"sv, "field"sv, "_propertiesLayout"sv, "private PropertiesLayout _propertiesLayout; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"PGCompany.ModuleGadgetView"sv, "method"sv, "ModuleGadgetView"sv, "public ModuleGadgetView() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ModuleGadgetView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(ModuleGadgetRecord 丌丒丟一丗丐丑丞丙, string 丕丐不丆三业丟丒丐, Nullable<Color> 丘东专丑七丗丌业世 = null) { }"sv, ""sv, 16, -1},
+    {"PGCompany.ModuleGadgetView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(ModuleGadgetRecord 上三丗丈丝丟丆丏丂, string 万不一丐丘丟丝与上, Nullable<Color> 丌丆丗丙专丄东与丕 = null) { }"sv, ""sv, 16, -1},
 }};
 }

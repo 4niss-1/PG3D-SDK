@@ -2,8 +2,8 @@
 
 internal class ChestAnimationTime : MonoBehaviour
 {
-	private Animation 且丟业不丌万丕丈一; //Field offset: 0x20
-	private double 万丘一丛七不丑丟丑; //Field offset: 0x28
+	private Animation 丒与丐丟丕丗丆丗丙; //Field offset: 0x20
+	private double 丞丁丅下丘丗丆三丒; //Field offset: 0x28
 
 	public ChestAnimationTime() { }
 

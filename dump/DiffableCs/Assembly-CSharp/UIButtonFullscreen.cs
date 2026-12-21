@@ -10,10 +10,10 @@ public class UIButtonFullscreen : MonoBehaviour
 	public UIDragObject drag; //Field offset: 0x40
 	public UIDragResize resize; //Field offset: 0x48
 	public float speed; //Field offset: 0x50
-	public 上丕丁丈一丟一丑一 ease; //Field offset: 0x54
+	public 专下万丐丂上丆丗不 ease; //Field offset: 0x54
 	public int defaultWidth; //Field offset: 0x58
 	public int defaultHeight; //Field offset: 0x5C
-	private bool 丟丛与三七三东丈一; //Field offset: 0x60
+	private bool 三东专丑丗丝一丌丗; //Field offset: 0x60
 
 	public UIButtonFullscreen() { }
 
@@ -21,6 +21,6 @@ public class UIButtonFullscreen : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void 丑一丝专上且丞丅丁() { }
+	private void 丞东丁三与丟丛丂与() { }
 
 }

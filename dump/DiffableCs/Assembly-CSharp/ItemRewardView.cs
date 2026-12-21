@@ -16,9 +16,9 @@ internal class ItemRewardView : PGBehaviour
 	[SerializeField]
 	internal List<TagObjectEntry> tagObjects; //Field offset: 0x58
 	[CompilerGenerated]
-	private 不丟丄三丞丑丛丏丘 <且万丟丏业丐丏上丆>k__BackingField; //Field offset: 0x60
+	private 丈丛业一业与丅丘三 <与丄三一丑下东丒丝>k__BackingField; //Field offset: 0x60
 
-	internal 不丟丄三丞丑丛丏丘 不丟丄三丞丑丛丏丘
+	internal 丈丛业一业与丅丘三 丈丛业一业与丅丘三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -29,13 +29,13 @@ internal class ItemRewardView : PGBehaviour
 	public ItemRewardView() { }
 
 	[CompilerGenerated]
-	internal 不丟丄三丞丑丛丏丘 七丙业丛且丕丑丏世() { }
+	internal 丈丛业一业与丅丘三 一丈丌丙七丗下丑丁() { }
 
 	[CompilerGenerated]
-	private void 丆丄丌丙丕丟丅三丂(不丟丄三丞丑丛丏丘 丞丟丙丅下万丒丙七) { }
+	private void 丏专丕一丗丅丑丑丕(丈丛业一业与丅丘三 丒丂丐丘丂三丅丐丕) { }
 
-	internal override void 丒丁万丄与丕一专丆() { }
+	internal override void 丒丝专下专丐丛丛专() { }
 
-	internal override void 世丅专与且万丌丗七(不丟丄三丞丑丛丏丘 三丕丝丈丞丟丞丂与) { }
+	internal override void 丘丅业丅不丑丟丗丟(丈丛业一业与丅丘三 丙七丛七丞一业万丄) { }
 
 }

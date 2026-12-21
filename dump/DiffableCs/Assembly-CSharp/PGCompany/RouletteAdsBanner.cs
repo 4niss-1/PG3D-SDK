@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal sealed class RouletteAdsBanner : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class RouletteAdsBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private RouletteAdsInstanceUI _instanceUI; //Field offset: 0x1A8

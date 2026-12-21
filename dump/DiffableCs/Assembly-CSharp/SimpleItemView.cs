@@ -10,14 +10,14 @@ internal sealed class SimpleItemView : ItemViewComponent
 	private UILabel _nameLabel; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel _descriptionLabel; //Field offset: 0xB0
-	private List<ItemViewComponent> 丐丅丗丌丂丏东上专; //Field offset: 0xB8
+	private List<ItemViewComponent> 丐丘丛丄业丑上下丞; //Field offset: 0xB8
 
 	public SimpleItemView() { }
 
-	private void 丌丛一丅丁一丛丅丐() { }
+	private void 丈丐丏且业丁丈丙丒() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	internal virtual void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
 }

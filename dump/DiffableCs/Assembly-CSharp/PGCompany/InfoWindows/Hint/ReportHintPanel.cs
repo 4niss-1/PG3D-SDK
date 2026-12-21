@@ -12,19 +12,19 @@ internal class ReportHintPanel : MonoBehaviour
 	[SerializeField]
 	private Color okColor; //Field offset: 0x40
 
-	public Color 不丑丝下丗丒上不丙
+	public Color 丌上丛东一丁三丙下
 	{
 		 get { } //Length: 11
 	}
 
-	public Color 丛丈丞丙丅丝上丙丄
+	public Color 丑丘与上丑不丌且丟
 	{
 		 get { } //Length: 11
 	}
 
 	public ReportHintPanel() { }
 
-	public void ApplySettings(string 丁东三丟三且丌七且, Color 丘东专丑七丗丌业世, bool 丅丐丛丛丞丟万丆丕) { }
+	public void ApplySettings(string 万丕业丏丐七丅一丅, Color 丌丆丗丙专丄东与丕, bool 世丙丑丆丅丌万丟下) { }
 
 	public Color get_OkColor() { }
 

@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewCom
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "TemplateEventViewComonentNotificationMonitorView"sv, "internal sealed class TemplateEventViewComonentNotificationMonitorView : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "notificationMonitorView"sv, "private NotificationMonitorView notificationMonitorView; //Field offset: 0x70"sv, "[SerializeField]"sv, 6, 112},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "业专丙丄丘且丒丗不"sv, "private 丑丛丏三丏丅丁丏丑 业专丙丄丘且丒丗不; //Field offset: 0x78"sv, ""sv, 7, 120},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "field"sv, "丟专下丐丅专一丆丑"sv, "private 丟三丂业与业东丁丟 丟专下丐丅专一丆丑; //Field offset: 0x78"sv, ""sv, 7, 120},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "TemplateEventViewComonentNotificationMonitorView"sv, "public TemplateEventViewComonentNotificationMonitorView() { }"sv, ""sv, 9, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 11, -1},
     {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 13, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丂下一丆丗且丁业丛"sv, "private void 丂下一丆丗且丁业丛() { }"sv, ""sv, 15, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 17, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "且丄丑丝丙丒一不丙"sv, "private void 且丄丑丝丙丒一不丙() { }"sv, ""sv, 19, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 21, -1},
-    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "东不且万丄丟东世丛"sv, "private void 东不且万丄丟东世丛() { }"sv, ""sv, 23, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丐丅东世丑七且丁丈"sv, "private void 丐丅东世丑七且丁丈() { }"sv, ""sv, 15, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丒三丅丂一上丌万丄"sv, "private void 丒三丅丂一上丌万丄() { }"sv, ""sv, 17, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 19, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }"sv, ""sv, 21, -1},
+    {"TemplateEventViewComonentNotificationMonitorView"sv, "method"sv, "业丅万专丌专下且丛"sv, "private void 业丅万专丌专下且丛() { }"sv, ""sv, 23, -1},
 }};
 }

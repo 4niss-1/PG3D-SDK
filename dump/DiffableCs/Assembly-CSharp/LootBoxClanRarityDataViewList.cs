@@ -6,17 +6,17 @@ internal sealed class LootBoxClanRarityDataViewList : SPViewComponentBase
 	private WidgetLayout _layout; //Field offset: 0x58
 	[SerializeField]
 	private MiniPoolMonoBehaviour _pool; //Field offset: 0x60
-	private List<丙丛丙丒丗世丝且丗> 万世一丐丒东丞业丏; //Field offset: 0x68
-	private List<LootBoxClanRarityDataView> 丙丕不丅丆丏上丌丏; //Field offset: 0x70
+	private List<丛一丛丄丞丗东丞与> 专丂东丞业丒七丂且; //Field offset: 0x68
+	private List<LootBoxClanRarityDataView> 下丗丌与与上东丞丑; //Field offset: 0x70
 
 	public LootBoxClanRarityDataViewList() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

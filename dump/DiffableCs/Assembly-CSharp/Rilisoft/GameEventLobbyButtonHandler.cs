@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class GameEventLobbyButtonHandler : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丄丑不下且一丌业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘七业丕丆丌丏丟丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class GameEventLobbyButtonHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丄丑不下且一丌业(int <>1__state) { }
+		public 丘七业丕丆丌丏丟丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,7 +55,7 @@ public class GameEventLobbyButtonHandler : MonoBehaviour
 
 	public void U_Click() { }
 
-	[IteratorStateMachine(typeof(世丄丑不下且一丌业))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	[IteratorStateMachine(typeof(丘七业丕丆丌丏丟丕))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
 }

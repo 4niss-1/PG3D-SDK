@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CampaignCheckpointMob.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "CampaignCheckpointMob"sv, "internal sealed class CampaignCheckpointMob : PGBehaviour"sv, ""sv, 3, -1},
-    {"CampaignCheckpointMob"sv, "field"sv, "不与专丁丒与丈丕下"sv, "private BaseBot 不与专丁丒与丈丕下; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"CampaignCheckpointMob"sv, "field"sv, "不丙丈丅业专一世丏"sv, "private bool 不丙丈丅业专一世丏; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"CampaignCheckpointMob"sv, "field"sv, "丅丟丒且不丂丟丑丟"sv, "private BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"CampaignCheckpointMob"sv, "field"sv, "丞丂不丗丕丐丏丟丐"sv, "private bool 丞丂不丗丕丐丏丟丐; //Field offset: 0x58"sv, ""sv, 6, 88},
     {"CampaignCheckpointMob"sv, "method"sv, "CampaignCheckpointMob"sv, "public CampaignCheckpointMob() { }"sv, ""sv, 8, -1},
     {"CampaignCheckpointMob"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"CampaignCheckpointMob"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},

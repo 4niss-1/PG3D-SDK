@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/PixelPassElitTasksDe
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "PixelPassElitTasksDescription"sv, "internal sealed class PixelPassElitTasksDescription : PGBehaviour"sv, ""sv, 3, -1},
     {"PixelPassElitTasksDescription"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"PixelPassElitTasksDescription"sv, "property"sv, "丕丌丗丑丅万丗丗且"sv, "internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且"sv, ""sv, 8, -1},
-    {"PixelPassElitTasksDescription.丕丌丗丑丅万丗丗且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 79"sv, ""sv, 10, -1},
+    {"PixelPassElitTasksDescription"sv, "property"sv, "丛丐专丝丕东一且万"sv, "internal 三丝七专业七七丛丆 丛丐专丝丕东一且万"sv, ""sv, 8, -1},
+    {"PixelPassElitTasksDescription.丛丐专丝丕东一且万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 79"sv, ""sv, 10, -1},
     {"PixelPassElitTasksDescription"sv, "method"sv, "PixelPassElitTasksDescription"sv, "public PixelPassElitTasksDescription() { }"sv, ""sv, 13, -1},
     {"PixelPassElitTasksDescription"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 15, -1},
     {"PixelPassElitTasksDescription"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 17, -1},
     {"PixelPassElitTasksDescription"sv, "method"sv, "UpdateDescription"sv, "private void UpdateDescription() { }"sv, ""sv, 19, -1},
-    {"PixelPassElitTasksDescription"sv, "method"sv, "下丝丈丂专丗丈丈世"sv, "internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }"sv, ""sv, 21, -1},
-    {"PixelPassElitTasksDescription"sv, "method"sv, "丙万不万与七丄丌丙"sv, "private void 丙万不万与七丄丌丙(丄丌丈丄丘与业丕丄 且与上丘丈丛丌丅一, bool 东东丒丟丄丗丁丁丑) { }"sv, ""sv, 23, -1},
+    {"PixelPassElitTasksDescription"sv, "method"sv, "万一丕丁丛专丘丕丒"sv, "internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }"sv, ""sv, 21, -1},
+    {"PixelPassElitTasksDescription"sv, "method"sv, "丗丘东万世丆丄一丛"sv, "private void 丗丘东万世丆丄一丛(万丏不世丌三三丐且 丛世三丘且丝世丞丘, bool 万丆下丛丕丄专不丘) { }"sv, ""sv, 23, -1},
 }};
 }

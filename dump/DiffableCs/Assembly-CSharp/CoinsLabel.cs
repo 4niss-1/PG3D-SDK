@@ -10,6 +10,6 @@ public class CoinsLabel : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丙世不丄丌三丟丅丌() { }
+	private void 丟丙上丞丆丝丝丙丑() { }
 
 }

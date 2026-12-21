@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_a25481cc273f524ab3df {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/PresentationBanner.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"PGCompany"sv, "class"sv, "PresentationBanner"sv, "public class PresentationBanner : BannerWindowWithBack, 丞且世东丟世万丒东"sv, ""sv, 3, -1},
+    {"PGCompany"sv, "class"sv, "PresentationBanner"sv, "public class PresentationBanner : BannerWindowWithBack, 一丙丘七东丂世专丒"sv, ""sv, 3, -1},
     {"PGCompany.PresentationBanner"sv, "field"sv, "presentationContainer"sv, "private PresentationContainer presentationContainer; //Field offset: 0x1A8"sv, "[SerializeField]"sv, 6, 424},
     {"PGCompany.PresentationBanner"sv, "method"sv, "PresentationBanner"sv, "public PresentationBanner() { }"sv, ""sv, 8, -1},
     {"PGCompany.PresentationBanner"sv, "method"sv, "Back"sv, "public virtual void Back() { }"sv, ""sv, 10, -1},
@@ -18,6 +18,6 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.PresentationBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 18, -1},
     {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOff"sv, "public override void TurnOff() { }"sv, ""sv, 20, -1},
     {"PGCompany.PresentationBanner"sv, "method"sv, "TurnOn"sv, "public override void TurnOn() { }"sv, ""sv, 22, -1},
-    {"PGCompany.PresentationBanner"sv, "method"sv, "丑丛丒七七专且三丞"sv, "internal static void 丑丛丒七七专且三丞(string 世一三丛丁三丏专万, string 丞丂丘丘丌丗丘丛丂) { }"sv, ""sv, 24, -1},
+    {"PGCompany.PresentationBanner"sv, "method"sv, "丈丗丕与业七世丙丕"sv, "internal static void 丈丗丕与业七世丙丕(string 丞丞丙丘丟一且上丐, string 丒丕丟丞丘丑丑且与) { }"sv, ""sv, 24, -1},
 }};
 }

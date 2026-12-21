@@ -13,12 +13,12 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"Rilisoft.LotteryPityInfoTabsView"sv, "field"sv, "_tabs"sv, "private List<UIToggle> _tabs; //Field offset: 0x40"sv, "[SerializeField]"sv, 8, 64},
     {"Rilisoft.LotteryPityInfoTabsView"sv, "field"sv, "_guaranteeNote"sv, "private GameObject _guaranteeNote; //Field offset: 0x48"sv, "[SerializeField]"sv, 10, 72},
     {"Rilisoft.LotteryPityInfoTabsView"sv, "field"sv, "_guaranteeNoteLabel"sv, "private UILabel _guaranteeNoteLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 12, 80},
-    {"Rilisoft.LotteryPityInfoTabsView"sv, "field"sv, "丟丒一丈丗东且丗业"sv, "private EventDelegate 丟丒一丈丗东且丗业; //Field offset: 0x58"sv, ""sv, 13, 88},
+    {"Rilisoft.LotteryPityInfoTabsView"sv, "field"sv, "丛丅丒丒丘丛丕丗不"sv, "private EventDelegate 丛丅丒丒丘丛丕丗不; //Field offset: 0x58"sv, ""sv, 13, 88},
     {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "LotteryPityInfoTabsView"sv, "public LotteryPityInfoTabsView() { }"sv, ""sv, 15, -1},
     {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 17, -1},
     {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 19, -1},
-    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }"sv, ""sv, 21, -1},
-    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "丅丕丙丙万三丐一丗"sv, "private static string 丅丕丙丙万三丐一丗(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且, 丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝) { }"sv, ""sv, 23, -1},
-    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "丑七丒丟丙且东世上"sv, "private void 丑七丒丟丙且东世上() { }"sv, ""sv, 25, -1},
+    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "不丈万丂且下与丂上"sv, "private static string 不丈万丂且下与丂上(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与, 丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万) { }"sv, ""sv, 21, -1},
+    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "与东世三与丞丒三东"sv, "protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }"sv, ""sv, 23, -1},
+    {"Rilisoft.LotteryPityInfoTabsView"sv, "method"sv, "丙丅业丆下东不丑丛"sv, "private void 丙丅业丆下东不丑丛() { }"sv, ""sv, 25, -1},
 }};
 }

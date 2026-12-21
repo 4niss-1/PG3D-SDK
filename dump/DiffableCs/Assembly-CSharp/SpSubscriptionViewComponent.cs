@@ -3,7 +3,7 @@
 internal class SpSubscriptionViewComponent : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private static Action 世丝丈下东丑丟与且; //Field offset: 0x0
+	private static Action 上丌丞上不业七丒丗; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _smallInfoButton; //Field offset: 0x58
 	[SerializeField]
@@ -44,10 +44,10 @@ internal class SpSubscriptionViewComponent : SPViewComponentBase
 	private GameObject _giveObject; //Field offset: 0xE8
 	[SerializeField]
 	private UIWidget _dragWidget; //Field offset: 0xF0
-	private bool 丁丝世丝上丏世丏且; //Field offset: 0xF8
-	private UIPanel 东一丕与东丂七下丄; //Field offset: 0x100
+	private bool 丛且丞丅丝丒丒万业; //Field offset: 0xF8
+	private UIPanel 万万丄上丁丛丏丒三; //Field offset: 0x100
 
-	internal static event Action 世丝丈下东丑丟与且
+	internal static event Action 上丌丞上不业七丒丗
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -55,27 +55,27 @@ internal class SpSubscriptionViewComponent : SPViewComponentBase
 		internal remove { } //Length: 180
 	}
 
-	private UIPanel 丕丞丕丟三业七不丈
+	private UIPanel 万万丈三与丛丟丄七
 	{
 		private get { } //Length: 236
 	}
 
 	public SpSubscriptionViewComponent() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private string 丆丑且三东世丙七丆(上丕丂业丈丐七丆上 与丟丒下上世丒丗上) { }
-
-	private void 丏丆丒丘三丑丙不丑(下丏丘丌丑东丞丅东 丌业丁万丐丘丁世丂) { }
+	private void 一丗丞丂万丗丑丗丗() { }
 
 	[CompilerGenerated]
-	internal static void 丐丛三丒世七丟丕与(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丂丞丘丒三下丂丝丐(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private UIPanel 丕丌三丑丆丏丘业东() { }
+	private UIPanel 上东丟业丂丐丝丏丛() { }
 
-	private void 丘且丝丆专丅丟丂不() { }
+	private string 丏丘丏丌业丝不丏丐(七丗丛丁丗与三不万 不丌丝东业丐不丞丅) { }
 
 	[CompilerGenerated]
-	internal static void 东丕丈丌丞丛丁七丑(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丘丐七与丐丄万丐丐(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丘丘丑丐丗丏丆丁丗(上丛丐不丗三世与丑 丝丄七三丅丏东丏丐) { }
 
 }

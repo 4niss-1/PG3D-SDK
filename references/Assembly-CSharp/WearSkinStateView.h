@@ -12,6 +12,6 @@ inline constexpr std::array<Declaration, 5> declarations{{
     {"WearSkinStateView"sv, "field"sv, "state_purchased"sv, "private GameObject state_purchased; //Field offset: 0x98"sv, "[SerializeField]"sv, 6, 152},
     {"WearSkinStateView"sv, "field"sv, "state_equipped"sv, "private GameObject state_equipped; //Field offset: 0xA0"sv, "[SerializeField]"sv, 8, 160},
     {"WearSkinStateView"sv, "method"sv, "WearSkinStateView"sv, "public WearSkinStateView() { }"sv, ""sv, 10, -1},
-    {"WearSkinStateView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 12, -1},
+    {"WearSkinStateView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 12, -1},
 }};
 }

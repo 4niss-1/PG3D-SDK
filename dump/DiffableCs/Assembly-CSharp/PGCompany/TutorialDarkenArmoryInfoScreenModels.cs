@@ -2,8 +2,8 @@ namespace PGCompany;
 
 internal sealed class TutorialDarkenArmoryInfoScreenModels : MonoBehaviour
 {
-	private float 丌三且丌丞且丗万七; //Field offset: 0x20
-	private ArmoryInfoScreenController 且丅业丌不丞世丝丕; //Field offset: 0x28
+	private float 世下丅专七且丌丞不; //Field offset: 0x20
+	private ArmoryInfoScreenController 丟与丘下丞丒丌丐丐; //Field offset: 0x28
 
 	public TutorialDarkenArmoryInfoScreenModels() { }
 
@@ -13,8 +13,8 @@ internal sealed class TutorialDarkenArmoryInfoScreenModels : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丂丐丄丒丌丆丒与东() { }
+	private void 上业世下专丅丄丞丏() { }
 
-	internal void 丘丝七不且丛丟丄丄(float 丆丟丌不丐丁丌业丗) { }
+	internal void 专丝丗专专东三丁丏(float 丕丒世丟东七丙丝丄) { }
 
 }

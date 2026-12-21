@@ -3,7 +3,7 @@
 internal class Graffiti : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑丆丌三丗不不丈七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三业万且七丑东丅专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class Graffiti : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑丆丌三丗不不丈七(int <>1__state) { }
+		public 三业万且七丑东丅专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,11 +42,11 @@ internal class Graffiti : PGBehaviour
 
 	[SerializeField]
 	private ParticleSystemRenderer _mainParticleSystemRenderer; //Field offset: 0x50
-	private int 三业丘专丟不万三丝; //Field offset: 0x58
-	private Coroutine 不丝东丄丝一丟丑丞; //Field offset: 0x60
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x68
-	private bool 丘丌三丝丆丙一专丈; //Field offset: 0x6C
-	internal Vector3 丒且丆丙丁丄东丙丕; //Field offset: 0x70
+	private int 丒丁丛丏丏丙丌万丙; //Field offset: 0x58
+	private Coroutine 世丒丂一世丐丙与丁; //Field offset: 0x60
+	private float 且丞丅业下下世丛丆; //Field offset: 0x68
+	private bool 专丗丆丈丏三丆丝丏; //Field offset: 0x6C
+	internal Vector3 丟丏万上丕丝丅丄丏; //Field offset: 0x70
 
 	public Graffiti() { }
 
@@ -58,11 +58,11 @@ internal class Graffiti : PGBehaviour
 
 	private void Update() { }
 
-	private void 丆丄三丙丞丅丐丗不() { }
+	private void 七丐丄且丙丐与丆东() { }
 
-	[IteratorStateMachine(typeof(丑丆丌三丗不不丈七))]
-	private IEnumerator 上下丁丁业与丘丕丑() { }
+	internal void 丌不且丆丆且丒丝丟(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丝丏与丗不万丄世丛(int 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(三业万且七丑东丅专))]
+	private IEnumerator 世专下丄丄丛丛丅下() { }
 
 }

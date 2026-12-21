@@ -2,17 +2,17 @@
 
 public class AchieveBox : MonoBehaviour
 {
-	private bool 丁三业且丁上丁丟与; //Field offset: 0x20
+	private bool 丛三丐丄万丂丝三丟; //Field offset: 0x20
 	public float deltaY; //Field offset: 0x24
-	private Vector3 七丕丏不丙丈丏丏丏; //Field offset: 0x28
+	private Vector3 丗丈丝专不丒丆丝丅; //Field offset: 0x28
 	[HideInInspector]
 	public bool isOpened; //Field offset: 0x34
-	private UISprite 丙东丗丒三丄万上世; //Field offset: 0x38
-	private Vector3 丕专丆丝丈且丐丄世; //Field offset: 0x40
-	private Vector3 丄丏业丑丂丝丛丈丘; //Field offset: 0x4C
+	private UISprite 万丅丄丆且丝上丑丒; //Field offset: 0x38
+	private Vector3 丆丑丒下丛丘丁与东; //Field offset: 0x40
+	private Vector3 业丞丛东丑丞丝下丘; //Field offset: 0x4C
 	public float speed; //Field offset: 0x58
 	public bool startFromShowPosition; //Field offset: 0x5C
-	private bool 与专世丘且上世与丂; //Field offset: 0x5D
+	private bool 丂东丈万丁一丛上不; //Field offset: 0x5D
 	public bool useSpriteHeight; //Field offset: 0x5E
 
 	public AchieveBox() { }
@@ -29,6 +29,6 @@ public class AchieveBox : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 与七下上丛丄丕丄丙() { }
+	internal void 丝丗世且东丈丛不丏() { }
 
 }

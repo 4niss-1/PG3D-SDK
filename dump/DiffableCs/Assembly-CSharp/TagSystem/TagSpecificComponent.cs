@@ -1,6 +1,6 @@
 namespace TagSystem;
 
-public class TagSpecificComponent : MonoBehaviour, 业丞丘丆丆丑东丟丐
+public class TagSpecificComponent : MonoBehaviour, 业丐丘东一丑下世上
 {
 	internal enum ActionType : int
 	{
@@ -15,11 +15,11 @@ public class TagSpecificComponent : MonoBehaviour, 业丞丘丆丆丑东丟丐
 		[SerializeField]
 		public List<String> Tags; //Field offset: 0x0
 		[SerializeField]
-		public 三丈不七丂丗东上业 CompareMethod; //Field offset: 0x8
+		public 丄万丒丄丝丒丂丁业 CompareMethod; //Field offset: 0x8
 		[SerializeField]
 		public ActionType Action; //Field offset: 0xC
 
-		public 下丏丘丌丑东丞丅东 且与且丛东丘丂丞丝() { }
+		public 上丛丐不丗三世与丑 东丕一世丄丒丒七丅() { }
 
 	}
 
@@ -27,20 +27,20 @@ public class TagSpecificComponent : MonoBehaviour, 业丞丘丆丆丑东丟丐
 	private List<TagAndAction> _actions; //Field offset: 0x20
 	[SerializeField]
 	public bool _stopAtAnyActionPassed; //Field offset: 0x28
-	private 下丏丘丌丑东丞丅东 上东丑丁与一丂丐丝; //Field offset: 0x30
+	private 上丛丐不丗三世与丑 丑万三万东丂丆丅丅; //Field offset: 0x30
 
 	public TagSpecificComponent() { }
 
-	public override void SetupTag(下丏丘丌丑东丞丅东 七东下下丞丁丆上业) { }
+	public override void SetupTag(上丛丐不丗三世与丑 丄上丆丐东丛与丈丅) { }
 
-	public override void SetupTag(丌丈丞丝上东丟丁专 世丑丞丄一与丞业专) { }
+	public override void SetupTag(丌且丅业不且丗丆丄 丘丝丛丌丌七丏东丗) { }
 
-	private void 丆丁丙下万丛且丟一() { }
+	private void 丂一三不丟专下与丗(丁世丛七丒丈丝丒丌 丏丝丆丗丈丈专专丈) { }
 
-	private void 上丗丐丏丘三东东七() { }
+	private void 万丈丘丛丕丞与专丘() { }
 
-	private void 丘东东不丅丂与丐丌(丆一一业丆丙世丞七 丐丙东丞丛丛丘丁丈) { }
+	private void 丙丌与三丐不且丈丅() { }
 
-	private void 丞不丌丗三与丌世丛() { }
+	private void 丞丅丑三业东丁丂丘() { }
 
 }

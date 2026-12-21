@@ -3,7 +3,7 @@
 internal sealed class DefendTheTowerMainMenuTransit : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丌与下上丗丑丌丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕丅且丕丒东不一丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class DefendTheTowerMainMenuTransit : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丌与下上丗丑丌丆(int <>1__state) { }
+		public 丕丅且丕丒东不一丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,18 +40,18 @@ internal sealed class DefendTheTowerMainMenuTransit : MonoBehaviour
 
 	}
 
-	private const string 与丑业一丝丘专丈丞; //Field offset: 0x0
-	private const string 丗丞丌与丏丒业丁上; //Field offset: 0x0
-	private static bool 丈与三与丈丛丕丂上; //Field offset: 0x0
-	private static DateTime 万丑丌不丒丑万丏丄; //Field offset: 0x8
-	private static DateTime 丘丒丟上丘丅三万丄; //Field offset: 0x10
-	private static bool 下业丒丈丅一上不丂; //Field offset: 0x18
+	private const string 丈下丏丑丆与丙下丈; //Field offset: 0x0
+	private const string 不丒万丝万专丟丁丛; //Field offset: 0x0
+	private static bool 丄丁丑丌丐丂上丛丒; //Field offset: 0x0
+	private static DateTime 丌丒丅丁七丅不不东; //Field offset: 0x8
+	private static DateTime 业丒丕丗丅丏丛世丏; //Field offset: 0x10
+	private static bool 东丆万下丝世丕丄七; //Field offset: 0x18
 	[SerializeField]
 	private TextMeshBounds _timeLeft; //Field offset: 0x20
 	[SerializeField]
 	private TextMeshBounds _title; //Field offset: 0x28
-	private Animation 三丄下不丟丁丌丗丕; //Field offset: 0x30
-	private WaitForSeconds 东东不专丈丟丄丙世; //Field offset: 0x38
+	private Animation 下丟一业一丒丅丂丞; //Field offset: 0x30
+	private WaitForSeconds 丙东丒丘世丐丈丕丐; //Field offset: 0x38
 
 	public DefendTheTowerMainMenuTransit() { }
 
@@ -63,17 +63,17 @@ internal sealed class DefendTheTowerMainMenuTransit : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private static void 丄丝丞东丆三丅丂且() { }
+	private static void 丆万专丏东丅丁丗世() { }
 
-	private void 丈丝丝丏丛丕丈丟丕() { }
+	private void 丆丌丑三丈下丑专丟(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	[IteratorStateMachine(typeof(丌丌与下上丗丑丌丆))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	private void 与丏上丏三丗丑丁丙() { }
 
-	private void 丛业三七丞丑丙专丙(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	private void 专丆丝万丛丁丅丂丐() { }
 
-	internal static bool 东丑丁丝丗丐且丐丙() { }
+	internal static bool 丙一丅丒丁专不丟丛() { }
 
-	private void 丟且丑世专丈丒不丁() { }
+	[IteratorStateMachine(typeof(丕丅且丕丒东不一丁))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
 }

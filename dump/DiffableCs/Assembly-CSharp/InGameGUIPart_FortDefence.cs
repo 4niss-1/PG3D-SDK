@@ -20,42 +20,42 @@ internal sealed class InGameGUIPart_FortDefence : InGameGUIPartContainer
 	private ButtonHandler _respawnNowButton; //Field offset: 0x60
 	public FortKilledByUI killedByUI; //Field offset: 0x68
 
-	internal GameStageEvent 丁丌丞丕丟世丗丙丕
+	internal GameStageEvent 一丝丕七丆丛丝不万
 	{
 		internal get { } //Length: 5
 	}
 
-	internal ButtonHandler 七丏丛丞下丐七且与
+	internal TopRoundInfo 丄上丗丆与丆三业一
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameStageEvent 不丈丟七七丟丕专丟
+	internal GameObject 万一丑世且且丂丙丞
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameObject 丏丌丈一与丅丕丌丐
+	internal ProgressBarUI 下丐与不一业不丅丑
 	{
 		internal get { } //Length: 5
 	}
 
-	internal GameStageEvent 丗丅丐下业丙丂丙下
+	internal GameStageEvent 不丄丞上丞丑且三上
 	{
 		internal get { } //Length: 5
 	}
 
-	internal FortDefenceGeneratorOneLineUI 世丐不丒丒世丐丟丐
+	internal ButtonHandler 世丏丅东丌丄下丝丝
 	{
 		internal get { } //Length: 5
 	}
 
-	internal TopRoundInfo 东丙丑与且丒专丄世
+	internal FortDefenceGeneratorOneLineUI 丟丒不丘下丝丕七上
 	{
 		internal get { } //Length: 5
 	}
 
-	internal ProgressBarUI 丝丕丟丕七丄三丛与
+	internal GameStageEvent 丟世丗丕丅丛丝丐丂
 	{
 		internal get { } //Length: 5
 	}
@@ -64,22 +64,22 @@ internal sealed class InGameGUIPart_FortDefence : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	private void 一丛三东下下丘上世(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal FortDefenceGeneratorOneLineUI 丅且不一业丑丑专丄() { }
 
-	internal GameStageEvent 丄丈万一丏丆与丛丐() { }
+	internal TopRoundInfo 丅东丁三丑丕丙丁丆() { }
 
-	internal TopRoundInfo 丈与丟七丘丙丕丏丌() { }
+	internal GameObject 上三专丌丑业三不丁() { }
 
-	internal GameStageEvent 丕丅七七丌丑世专丗() { }
+	private void 下丅丁丛丈下丁世上(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal GameStageEvent 丕东丅业丝丆东丅上() { }
+	internal GameStageEvent 丐丆丞丏丐且一专业() { }
 
-	internal ProgressBarUI 丙丌丆与一丆丄不丑() { }
+	internal GameStageEvent 世业万不万丝且丄丒() { }
 
-	internal ButtonHandler 业丙丕丄一上丑丝专() { }
+	internal ProgressBarUI 丛且七丞下与丈丗丑() { }
 
-	internal FortDefenceGeneratorOneLineUI 东丐三且丛丒丄丆世() { }
+	internal ButtonHandler 丝丐丘丈丑业一丁丅() { }
 
-	internal GameObject 丟丑七业丘与丄不且() { }
+	internal GameStageEvent 丟丑不丁丁业下丟上() { }
 
 }

@@ -15,12 +15,12 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"ClanBuildingGraphicView"sv, "field"sv, "mainColor"sv, "private List<UIWidget> mainColor; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ClanBuildingGraphicView"sv, "field"sv, "secondaryColor"sv, "private List<UIWidget> secondaryColor; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"ClanBuildingGraphicView"sv, "field"sv, "extraColor"sv, "private List<UIWidget> extraColor; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
-    {"ClanBuildingGraphicView"sv, "field"sv, "丄丐且丏丂丙丒丐丙"sv, "internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"ClanBuildingGraphicView"sv, "field"sv, "丒丆丗万不丙丛丒丘"sv, "internal 东七丗专丌丟丛丅丐 丒丆丗万不丙丛丒丘; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"ClanBuildingGraphicView"sv, "method"sv, "ClanBuildingGraphicView"sv, "public ClanBuildingGraphicView() { }"sv, ""sv, 19, -1},
     {"ClanBuildingGraphicView"sv, "method"sv, "UpdateView"sv, "public void UpdateView() { }"sv, ""sv, 21, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "丄上专丂丟丕丟七世"sv, "private void 丄上专丂丟丕丟七世(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "丅丐不丛丌丘下世丐"sv, "private void 丅丐不丛丌丘下世丐(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 27, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "上三丄丕专丟丆丏丝"sv, "private void 上三丄丕专丟丆丏丝(UIBasicSprite 丛丟丆丅丆丞丟丗丁) { }"sv, "[CompilerGenerated]"sv, 30, -1},
-    {"ClanBuildingGraphicView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }"sv, ""sv, 32, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "与丆丐丘下业丁丘不"sv, "private void 与丆丐丘下业丁丘不(UIBasicSprite 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "丒不丂业丒与不丛丘"sv, "private void 丒不丂业丒与不丛丘(UIBasicSprite 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 27, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }"sv, ""sv, 29, -1},
+    {"ClanBuildingGraphicView"sv, "method"sv, "丟丘丞世七丒丗不丞"sv, "private void 丟丘丞世七丒丗不丞(UIBasicSprite 且三业与丅一丐丒丝) { }"sv, "[CompilerGenerated]"sv, 32, -1},
 }};
 }

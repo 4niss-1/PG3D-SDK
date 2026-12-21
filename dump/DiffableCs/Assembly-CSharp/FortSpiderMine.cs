@@ -2,20 +2,20 @@
 
 internal class FortSpiderMine : FortTrap
 {
-	private enum 专专世丘不万专丘丟 : int
+	private enum 世丕丝七丝丈专丄专 : int
 	{
 		None = 0,
 		Walk = 1,
 	}
 
-	private Transform 丝七一丒丕专丆万七; //Field offset: 0xF8
-	private NavMeshAgent 丟下万丛且丌一万丝; //Field offset: 0x100
-	private float 丈丒不丝丒丁下丘丑; //Field offset: 0x108
-	private float 丁丄不丑万丑丞丏三; //Field offset: 0x10C
-	private Animation 下七丒三丗丏丟丈丏; //Field offset: 0x110
-	private 专专世丘不万专丘丟 丆且丙且丘下世丙丌; //Field offset: 0x118
+	private Transform 丈丂世丙丕丆七业业; //Field offset: 0xF8
+	private NavMeshAgent 一丅三且丏丝丞丈丌; //Field offset: 0x100
+	private float 丙丂丑丙丏丄三丄丅; //Field offset: 0x108
+	private float 七丅万不三丆与丆丁; //Field offset: 0x10C
+	private Animation 丝上上丑丝丏业丆与; //Field offset: 0x110
+	private 世丕丝七丝丈专丄专 丛且丙丂丈不丐丄业; //Field offset: 0x118
 
-	public float 世丛丘三万上七一专
+	public float 丌丁丗丁与丂下万丒
 	{
 		 get { } //Length: 132
 	}
@@ -38,14 +38,14 @@ internal class FortSpiderMine : FortTrap
 
 	public virtual void StartDeactivate() { }
 
-	private void 一丕丕三且丁与丛丆() { }
+	private void 丂丆且丅丙丕丆下丙() { }
 
-	private void 上万丕万丝丟东业不() { }
+	private void 丂丛东业上万上丌三() { }
 
-	private void 上下丕东不不丂丁丁() { }
+	private void 三东丌丗不下上上丞(Vector3 丕丛一不丈三业业业) { }
 
-	private void 丑丆丕丅世丂丅下且(Vector3 丂万丑丑不丛丄丗丟) { }
+	private void 丙丂世丕丄丗东丅丝() { }
 
-	private void 丒丏不丁一不上东一() { }
+	private void 丝丅丆丆丁丅丈丞丙() { }
 
 }

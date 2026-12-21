@@ -12,23 +12,23 @@ internal sealed class ProgressRoadPointNewItemsView : PGBehaviour
 	private UIWidget widget; //Field offset: 0x68
 	[SerializeField]
 	private WidgetLayoutDelayed widgetLayoutDelayed; //Field offset: 0x70
-	private List<丕七世丏万丙丅与丐> 丑且东万东丛上专丂; //Field offset: 0x78
+	private List<丅丑丞与丁下丑丝丞> 丟丂丆丒业三丘丘不; //Field offset: 0x78
 
-	internal int 丟丅丈下丈丈丁丆丝
+	internal int 丐丁丑丅丑丑丘丕丑
 	{
 		internal get { } //Length: 173
 	}
 
 	public ProgressRoadPointNewItemsView() { }
 
-	private void 丗上专万与与七下丛() { }
+	internal int 丄丝三丕万丗丐世丗() { }
 
-	internal float 世丁且丄丂丅丟丏丌() { }
+	private void 丐丏丒业丐丁丐且丄() { }
 
-	internal void 世丅专与且万丌丗七(丕七世丏万丙丅与丐 丞丈且一与丌且丝业) { }
+	internal void 丘丅业丅不丑丟丗丟(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }
 
-	internal void 世丅专与且万丌丗七(List<丕七世丏万丙丅与丐> 七丂丆东与丙业上下) { }
+	internal void 丘丅业丅不丑丟丗丟(List<丅丑丞与丁下丑丝丞> 丏丑业丆世丑丘丁丆) { }
 
-	internal int 丘丒下下丛专丛丈丗() { }
+	internal float 业不万丑丟且丐世不() { }
 
 }

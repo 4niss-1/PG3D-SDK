@@ -8,6 +8,6 @@ public class DungeonsPlayerPoints : MonoBehaviour
 
 	public void Clear() { }
 
-	internal void 不一丂丛丘丝丙七丆(List<NetworkStartTable> 专丞丒万一丟丆且七, List<丐下丏丘三丙上三三> 一丒丙七丟丁丙丌万) { }
+	internal void 丝丁丁专丒三丄专上(List<NetworkStartTable> 丗丛丞丄丏丌丙丐世, List<万不丝丐丝丘丈且丌> 丂丛丒三上专丕与专) { }
 
 }

@@ -29,449 +29,449 @@ public class WeaponContainer : PGBehaviour
 	private bool loseFlagWhenShoot; //Field offset: 0x72
 	[SerializeField]
 	private bool loopShootSound; //Field offset: 0x73
-	private List<WeaponComponent> 丑上丈专七丝丑丆丗; //Field offset: 0x78
+	private List<WeaponComponent> 丆丄业丗三丐上丈丏; //Field offset: 0x78
 	[SerializeField]
 	private WeaponSounds legacyWeaponSounds; //Field offset: 0x80
-	private InstantReloadComponent 丙不丌业丟一丗丏丙; //Field offset: 0x88
+	private InstantReloadComponent 丝业丂与丒丌东丈上; //Field offset: 0x88
 	public bool isZooming; //Field offset: 0x90
-	public 下业丏丗丅丁丞丁丂 TypeDead; //Field offset: 0x94
+	public 世丆业三下丟一丙丈 TypeDead; //Field offset: 0x94
 
-	public bool 一丑万万不业丕一丑
+	public bool 一不七丏丝丛与丟丞
 	{
-		 get { } //Length: 106
+		 get { } //Length: 5
 	}
 
-	internal StunResistWeaponComponent 一丑丑丞与且不丗丗
+	public AudioClip 一丛丆三丘一丌世七
+	{
+		 get { } //Length: 35
+	}
+
+	internal StunResistWeaponComponent 丁三与万丑丝丄丄丑
 	{
 		internal get { } //Length: 57
 	}
 
-	public bool 一东与丘丐一丛丆丏
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丁丁且丁不七丆丕丗
-	{
-		 get { } //Length: 33
-	}
-
-	private ItemRecord 丁丑丙丘丐丁丆丟不
-	{
-		private get { } //Length: 145
-	}
-
-	public float 丁且丑不七三丟三与
+	public AudioClip 丁下且与丐世丘丏下
 	{
 		 get { } //Length: 35
 	}
 
-	public bool 丁且业七丏三业丗丒
+	public bool 丁下丟丕世丈丏丏丘
 	{
 		 get { } //Length: 33
 	}
 
-	public int 丁丘丏且丑丗丄丗丒
+	public CharmingWeaponComponent 丂下东丐世一与丕三
+	{
+		 get { } //Length: 57
+	}
+
+	public float 丂不丟丞丄七丝不丛
+	{
+		 get { } //Length: 35
+	}
+
+	public bool 丂与丝丝丌东丏丟世
+	{
+		 get { } //Length: 33
+	}
+
+	public float 丂丐丁与万丈丆一丑
+	{
+		 get { } //Length: 44
+	}
+
+	public bool 丂且丑下丈一丅七与
+	{
+		 get { } //Length: 33
+	}
+
+	public Vector2 丂丕丈上上与不丟且
+	{
+		 get { } //Length: 35
+	}
+
+	public int 丂东三丛丈丕万上专
 	{
 		 get { } //Length: 32
 	}
 
-	public bool 丁丙不丘丐丒上丛七
+	public string 七丁丙丒丐不万丗三
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 七丘丛丙丟与东丑东
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 七丛与东且丞一丑丞
 	{
 		 get { } //Length: 35
 	}
 
-	public bool 丁丛上丙专丒丄丐专
+	public bool 丄不东丅丟且下丈丑
 	{
 		 get { } //Length: 33
 	}
 
-	public WeaponReloadEffect[] 丂丐丁七丐与丒专丙
-	{
-		 get { } //Length: 33
-	}
-
-	public float 七丕一七丒丕丛与东
+	public float 丄专丞丁丌丞专与丆
 	{
 		 get { } //Length: 6
 	}
 
-	public string 丄七七丒丌下丅东丞
+	public float 丄世三丑丁丟专丟丕
 	{
 		 get { } //Length: 35
 	}
 
-	public bool 丄丄丈丕丞丗专专万
+	public ItemRecord 丄丝与丞丐丟三丏丟
+	{
+		 get { } //Length: 35
+	}
+
+	public float 丆一业丌丒丏专丁丁
+	{
+		 get { } //Length: 35
+	}
+
+	public bool 丆丄丄丏丂不丏丒七
 	{
 		 get { } //Length: 33
 	}
 
-	public float 丄丌业世丅专丐与丆
-	{
-		 get { } //Length: 34
-	}
-
-	public Vector2 丄不丒丈丌丐丁丄三
-	{
-		 get { } //Length: 35
-	}
-
-	public 丄且丛下专丅丈业丆 丄且丛下专丅丈业丆
+	public int 丆丒丑丆三丟丛丁丅
 	{
 		 get { } //Length: 32
 	}
 
-	public ItemRecord 丅丄丄业丞丌丛万丝
-	{
-		 get { } //Length: 35
-	}
-
-	public bool 丆下世三七丑丅丒与
-	{
-		 get { } //Length: 33
-	}
-
-	public SlowdownWeaponComponent 丆且专与丅丑丄丑丁
-	{
-		 get { } //Length: 57
-	}
-
-	public CharmingWeaponComponent 丆丕丌专丕一业专丙
-	{
-		 get { } //Length: 57
-	}
-
-	public float 万丗丄且七丐丌丑丛
-	{
-		 get { } //Length: 34
-	}
-
-	public bool 万丘世丈丏七丒丆丕
-	{
-		 get { } //Length: 33
-	}
-
-	public float 万东且丕丑下丗丌丑
-	{
-		 get { } //Length: 35
-	}
-
-	public bool 万丟丅不丁一丕丘万
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丈丂丐世一丌业丆丛
-	{
-		 get { } //Length: 33
-	}
-
-	public AudioClip 丈丅丌丑丏与世丈东
-	{
-		 get { } //Length: 35
-	}
-
-	public bool 丈丏东丈丛业东丈上
-	{
-		 get { } //Length: 44
-	}
-
-	public int 丈丏丝丙下丛丘世丂
-	{
-		 get { } //Length: 32
-	}
-
-	public bool 丈丗丗下业丞三业不
-	{
-		 get { } //Length: 33
-	}
-
-	public MinigunController 丈且丐丒不丞丐丕丏
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 三一丅世丝丗三丆丑
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 三上丗丐丄一且丞丗
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 上丆一丕丟丆上丅丗
-	{
-		 get { } //Length: 33
-	}
-
-	public WeaponUltimateAbility 上丌一丗丞上丅七一
-	{
-		 get { } //Length: 33
-	}
-
-	internal PoisonShotEffectWeaponComponent 上不三世丅丛丞丕丟
-	{
-		internal get { } //Length: 57
-	}
-
-	public bool 下三丅下丏丑丁丕丟
-	{
-		 get { } //Length: 33
-	}
-
-	public float 下上专丕丆丝丏丗与
-	{
-		 get { } //Length: 34
-	}
-
-	public StunWeaponComponent 不一专下东且丗丌丛
-	{
-		 get { } //Length: 57
-	}
-
-	public AudioClip 不与丝业丏丙丂丄丕
-	{
-		 get { } //Length: 35
-	}
-
-	public bool 不丒丕不业丒三丁丁
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 不丒丘丗丘丆丌丘东
-	{
-		 get { } //Length: 5
-	}
-
-	public bool 不丒丛业丝且丅下丆
-	{
-		 get { } //Length: 33
-	}
-
-	private WeaponSounds 与丅上三丒万丛丘三
-	{
-		private get { } //Length: 153
-	}
-
-	public BlindWeaponComponent 与丝三丈丕丛上七丑
-	{
-		 get { } //Length: 57
-	}
-
-	public bool 丏且与丛专丌一丐万
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丏丕丅专丞丏不七丂
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丐三丞丟丅与一一下
-	{
-		 get { } //Length: 33
-	}
-
-	public int 丑万三丑丞丏一丅世
+	public int 丆专丟丆东丏不七上
 	{
 		 get { } //Length: 4
 	}
 
-	public bool 丒与丑一丕丁世丗七
-	{
-		 get { } //Length: 84
-	}
-
-	public AbsorptionWeaponComponent 专下世世丞丐丞丛丄
-	{
-		 get { } //Length: 57
-	}
-
-	public bool 专丗丒丑专丌丗一且
-	{
-		 get { } //Length: 35
-	}
-
-	public bool 专世丄丘丛下丞丅丁
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 专丝业丈丒丙上万上
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丗丆丞丌丌丏且丈丗
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丗丌不丙且丕世丟且
-	{
-		 get { } //Length: 33
-	}
-
-	public string 丗丐一丛三一不丒下
-	{
-		 get { } //Length: 5
-	}
-
-	public float 丗丘丛三丄上世丑与
-	{
-		 get { } //Length: 44
-	}
-
-	public float 丗丝上丗专丌上丟丏
-	{
-		 get { } //Length: 34
-	}
-
-	public bool 且丂丙丈万七世丕上
-	{
-		 get { } //Length: 35
-	}
-
-	public GameObject 且七丁丐丅丒不丕且
-	{
-		 get { } //Length: 35
-	}
-
-	public BreakoutWeaponComponent 且丅世专丈一世丁丆
-	{
-		 get { } //Length: 57
-	}
-
-	internal int 且万丑丕丁与丏丟丒
+	internal int 丆业丄丛上丝丙一丌
 	{
 		internal get { } //Length: 4
 	}
 
-	public int 且且一业丈七万七一
-	{
-		 get { } //Length: 4
-	}
-
-	public bool 且东不业丆丛丙丅万
-	{
-		 get { } //Length: 5
-	}
-
-	public bool 且丟专七丘三丙丙一
-	{
-		 get { } //Length: 33
-	}
-
-	public int 丕丘丞丗七丅三与丙
-	{
-		 get { } //Length: 32
-	}
-
-	public bool 世一世丞丞丌下世专
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 世丂东与丟七丂七丑
-	{
-		 get { } //Length: 33
-	}
-
-	public int 世专与东业业丗七丄
-	{
-		 get { } //Length: 32
-	}
-
-	public List<BulletSpawnPoint> 世丗丐上上丏丄不丑
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丘与丂世丌丘丗三丑
-	{
-		 get { } //Length: 5
-	}
-
-	public float 丘丞一丏三七丈下一
-	{
-		 get { } //Length: 6
-	}
-
-	public bool 丙一不丄丂丅丌丝丛
-	{
-		 get { } //Length: 33
-	}
-
-	public float 丙丌丆七丙丝且上丛
-	{
-		 get { } //Length: 34
-	}
-
-	public AudioClip 丛业三丒丁丞万与专
+	public GameObject 丆丞丝不丒丌丘三丟
 	{
 		 get { } //Length: 35
 	}
 
-	public bool 东一专丄七世丑丝丈
+	public int 万丙东与七丏丟丈丄
+	{
+		 get { } //Length: 32
+	}
+
+	public bool 丈丅丕丗不丕三丞与
+	{
+		 get { } //Length: 44
+	}
+
+	internal PoisonShotEffectWeaponComponent 丈丑丁专万七丌丟东
+	{
+		internal get { } //Length: 57
+	}
+
+	public bool 丈丑万三东业东三丒
 	{
 		 get { } //Length: 25
 	}
 
-	public int 东丐上丐丗与丑七丛
+	private WeaponSounds 丈丗丄三丗不丌丆丁
 	{
-		 get { } //Length: 29
+		private get { } //Length: 153
 	}
 
-	public CurseWeaponComponent 东丗东下下丂丙与丈
-	{
-		 get { } //Length: 57
-	}
-
-	public bool 东丟三丁七丄丂一七
+	public bool 三三东七业丑丘七不
 	{
 		 get { } //Length: 33
 	}
 
-	public bool 丝丛东丙丟世七丕七
+	public bool 上七丞丄丈且丗丌丒
 	{
 		 get { } //Length: 5
 	}
 
-	public bool 丞丄上与丙丞东丂与
+	public bool 上东丒一丌丗丑丛东
 	{
-		 get { } //Length: 33
+		 get { } //Length: 84
 	}
 
-	public float 丞丆丑丆丝专丙丏一
+	public bool 丌七丗丅丂丙丞丂丈
 	{
 		 get { } //Length: 35
 	}
 
-	public bool 丞丈丕下丙丁不专业
-	{
-		 get { } //Length: 33
-	}
-
-	public bool 丟与不丐一丗东专业
-	{
-		 get { } //Length: 33
-	}
-
-	public float 丟丐一丗丏世且丒丁
+	public float 丌万丟丄丈专万专一
 	{
 		 get { } //Length: 34
 	}
 
-	public float 丟专丁业丛下丒丝丝
+	public int 不丂东不七丄三业且
 	{
-		 get { } //Length: 2976
+		 get { } //Length: 4
 	}
 
-	public bool 丟业世万三上一丝丏
+	public bool 不与一丌丄丛三丈三
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 不丞下丐一业专丕三
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 与三丌一七七一丅丕
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 与业丅丂丁丛丒丑丆
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丏丗业业与不丄万上
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丏丙丏上丏丁世与业
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丏丞丑下丛丒东七三
+	{
+		 get { } //Length: 33
+	}
+
+	public float 丐七丒世丄万丐与丑
+	{
+		 get { } //Length: 34
+	}
+
+	public SlowdownWeaponComponent 丐丆世上专丅丅丐丁
+	{
+		 get { } //Length: 57
+	}
+
+	public bool 丐三不丛丐丂上七丏
+	{
+		 get { } //Length: 33
+	}
+
+	public WeaponReloadEffect[] 丐且一三东丗丂东丕
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丐丛丘丕丕丁丞下丘
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丑丁丏丆丝东且丅上
+	{
+		 get { } //Length: 35
+	}
+
+	public float 丑与与丑世丏世丘业
+	{
+		 get { } //Length: 34
+	}
+
+	public BreakoutWeaponComponent 丑丐专东上丝丙丛丘
+	{
+		 get { } //Length: 57
+	}
+
+	public bool 丑丗且丘丞下东丝丒
+	{
+		 get { } //Length: 33
+	}
+
+	public string 丒七丒丁上丁丏世专
+	{
+		 get { } //Length: 35
+	}
+
+	public bool 丒专三万丞七丛业丗
+	{
+		 get { } //Length: 33
+	}
+
+	public MinigunController 专丘丁万专丒丞丆上
+	{
+		 get { } //Length: 33
+	}
+
+	public int 专业丆丅丛丄丈一一
+	{
+		 get { } //Length: 29
+	}
+
+	private ItemRecord 丗一丙丈丞一丂丅丗
+	{
+		private get { } //Length: 145
+	}
+
+	public bool 丗专丂丛丏丕专专丘
+	{
+		 get { } //Length: 33
+	}
+
+	public float 丗且丘丛丘一业业丂
+	{
+		 get { } //Length: 6
+	}
+
+	public float 且专下万丌丕丕下丁
+	{
+		 get { } //Length: 2963
+	}
+
+	public CurseWeaponComponent 丕丂丂丑世与丕一丐
+	{
+		 get { } //Length: 57
+	}
+
+	public AbsorptionWeaponComponent 丕与专一与丐丏世丅
+	{
+		 get { } //Length: 57
+	}
+
+	public bool 丕丐丒丞丌丌丑丝丅
+	{
+		 get { } //Length: 33
+	}
+
+	public int 丕且业丄丂上丅丑丌
+	{
+		 get { } //Length: 32
+	}
+
+	public bool 世丁丑世下丕丗丟丗
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 世丄万上丟业丕丏丆
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 世丆丝丛丐上东丒不
+	{
+		 get { } //Length: 33
+	}
+
+	public float 世下丏丈丙丕万不丛
+	{
+		 get { } //Length: 34
+	}
+
+	public float 世世专丟丕上丘与丅
+	{
+		 get { } //Length: 34
+	}
+
+	public bool 世东丘丐下且丑一丗
+	{
+		 get { } //Length: 33
+	}
+
+	public WeaponUltimateAbility 世丞丘业东丐丌丘丈
+	{
+		 get { } //Length: 33
+	}
+
+	public 丘下丞丞一一丈丒丟 丘下丞丞一一丈丒丟
+	{
+		 get { } //Length: 32
+	}
+
+	public bool 丙万东万不业丝丂丟
+	{
+		 get { } //Length: 33
+	}
+
+	public AudioClip 丙不上且丞丏丆丞丄
+	{
+		 get { } //Length: 35
+	}
+
+	public StunWeaponComponent 丙丞丟丒业与丕一丈
+	{
+		 get { } //Length: 57
+	}
+
+	public bool 业丕三三丒丝丒世且
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丛丘世丌丑丘丈东东
+	{
+		 get { } //Length: 33
+	}
+
+	public BlindWeaponComponent 丛丝丅丑万专世丙不
+	{
+		 get { } //Length: 57
+	}
+
+	public bool 东丒东丄世世上丌丙
+	{
+		 get { } //Length: 33
+	}
+
+	public float 东丕丆丑且丟不丂丐
+	{
+		 get { } //Length: 34
+	}
+
+	public bool 丝丂丂丟丂丅丂丐下
+	{
+		 get { } //Length: 5
+	}
+
+	public bool 丝业丈丈业世丕丄丗
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丞三万上丏丞丄丝一
+	{
+		 get { } //Length: 33
+	}
+
+	public List<BulletSpawnPoint> 丞丑业丄且七丒丛三
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丞世丂丞丘专丅丐丗
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丟丂丕丆丁一万丐丆
+	{
+		 get { } //Length: 106
+	}
+
+	public bool 丟丄丟丏丕丕丁上丄
+	{
+		 get { } //Length: 33
+	}
+
+	public bool 丟专丗丟丌丟丁丁丆
 	{
 		 get { } //Length: 33
 	}
@@ -482,7 +482,7 @@ public class WeaponContainer : PGBehaviour
 
 	private void Awake() { }
 
-	public bool CheckRailgunAvailable(bool 且东丌丟丈东业一丘) { }
+	public bool CheckRailgunAvailable(bool 丞世丙丏丛丝丘丅下) { }
 
 	public void Fire() { }
 
@@ -638,7 +638,7 @@ public class WeaponContainer : PGBehaviour
 
 	public StunWeaponComponent get_StunModule() { }
 
-	public 丄且丛下专丅丈业丆 get_TypeHole() { }
+	public 丘下丞丞一一丈丒丟 get_TypeHole() { }
 
 	public bool get_UnlockSuperPunchIfChargeShot() { }
 
@@ -652,13 +652,13 @@ public class WeaponContainer : PGBehaviour
 
 	public float get_ZoomDamageMultiplier() { }
 
-	public float GetDamage(float 上丕丂上万三世一万 = 1, float 丛丝丙丈丄一丘上丈 = 0, bool 专丌丌万丂世丕丕上 = false) { }
+	public float GetDamage(float 且丟丈丞七三专丁一 = 1, float 丌丛万且丅一不专丕 = 0, bool 且丆丄一丕丙世丛三 = false) { }
 
 	public T GetModule() { }
 
-	public bool HasFullCharge(丞丒上上不丕丗丕丘 丙专丕丙丘丙丙世丝) { }
+	public bool HasFullCharge(丏一丈丑专丕丂丛丛 丒七丛下丆丒东世万) { }
 
-	public bool HasIncompleteCharge(丞丒上上不丕丗丕丘 丙专丕丙丘丙丙世丝) { }
+	public bool HasIncompleteCharge(丏一丈丑专丕丂丛丛 丒七丛下丆丒东世万) { }
 
 	public bool HasModule() { }
 
@@ -666,24 +666,24 @@ public class WeaponContainer : PGBehaviour
 
 	public string NameNoClone() { }
 
-	public bool TryGetModule(out T 下三丄丐丁与业丝丐) { }
+	public bool TryGetModule(out T 丆东丟丁丅丏丞下丄) { }
 
-	private static bool 丂丝业丁丝丞丌上丗(丞丒上上不丕丗丕丘[] 丅丌与丞丅丏丝丄不, 丞丒上上不丕丗丕丘 丙专丕丙丘丙丙世丝) { }
+	internal WeaponSounds 一丟丕丂丕丂三三丟() { }
 
-	internal void 丈丕丅上丘世丗丏丄(三东不丁丟丛专一丝 丗丒丄一万丐与丁丗, 丛专世七且丕丄丐丂 丙万丏丛丟一丈丗丟) { }
+	private static bool 丂丐下丁下一丞东丘(丏一丈丑专丕丂丛丛[] 丙丆丟丁不丂七丂东, 丏一丈丑专丕丂丛丛 丒七丛下丆丒东世万) { }
 
-	internal PoisonShotEffectWeaponComponent 丒丅不丌丈丛丘世东() { }
+	internal 丒丘丝丞丟丑丟专丂 丄上丏丐丒丏丈不不(Player_move_c 业不丈丒丏上丌丏业, Vector3 丕丅丂东上丏上丏三, Vector3 下丅下丘业丞上丆七, float 七上上丗丆专丟丕不) { }
 
-	internal StunResistWeaponComponent 丕不万丂丒东丆丌与() { }
+	internal void 丆丏东丈与丅不丟丟(丞丟东丕丞下一丛丘 丂丆丏下丞与世丙万, 丆丌丏上不一丌东丏 丗丛世与专且万丕丁) { }
 
-	private WeaponSounds 世丄业丙丘丑丟世丌() { }
+	internal int 丆丗一万丘与丌丞丈() { }
 
-	private ItemRecord 业丏且丘丕万丒七丁() { }
+	private WeaponSounds 丈上丕与丘一世业万() { }
 
-	internal int 东丗七丐丟丟不不丆() { }
+	internal StunResistWeaponComponent 丏丞丙丁丕万丈东丝() { }
 
-	internal WeaponSounds 东丗丘丗丝三东三丒() { }
+	private ItemRecord 专且一丒上丝世一丑() { }
 
-	internal 与丁万专丄丐丞丛万 丝下下七丘丗且三专(Player_move_c 万丙丕下丏三丐七丘, Vector3 七东世专丗三世丏三, Vector3 东丐丙丌七丄丝世丄, float 丛丗丏业且丈丌业丅) { }
+	internal PoisonShotEffectWeaponComponent 丞业东丗上上东丁世() { }
 
 }

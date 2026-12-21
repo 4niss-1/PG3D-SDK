@@ -28,19 +28,19 @@ internal sealed class GameTaskWrapperView : PGBehaviour
 	private GameObject button_Transition; //Field offset: 0xA8
 	[SerializeField]
 	private List<GameObject> devUI; //Field offset: 0xB0
-	private 三七上上丛丘下丝三 不丅专与丁七且丄丝; //Field offset: 0xB8
+	private 丗业丕与与且丝丛三 丏下三东丙万上丒丂; //Field offset: 0xB8
 
-	internal GameObject 万丁丞丑不丏丑丐丗
+	internal GameObject 丆丁丆丗与丐不丑丂
 	{
 		internal get { } //Length: 8
 	}
 
-	internal GameObject 丌丆丛下丂上丌专丁
+	internal 丗业丕与与且丝丛三 三专一丑上丟丆专丏
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 三七上上丛丘下丝三 丙丞丑丏下万下丞丗
+	internal GameObject 与上丂丘丐不丌丟且
 	{
 		internal get { } //Length: 8
 	}
@@ -57,16 +57,16 @@ internal sealed class GameTaskWrapperView : PGBehaviour
 
 	public void U_Transition() { }
 
-	internal 三七上上丛丘下丝三 七丅七且丁丄世丌丐() { }
+	internal 丗业丕与与且丝丛三 七丄专丈丅一一丝专() { }
 
-	internal GameObject 丄万丅丈七丘丕一丑() { }
+	internal static bool 丆丝下东与与丕世上(bool 下丗丟丙丑七世丒不, bool 东万丝丟东丅三丟丘, bool 世丟上丙丐丅丙七万) { }
 
-	internal GameObject 丈东丛丈专下丁三东() { }
+	internal GameObject 丆丝世丕丁业丅丛不() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal GameObject 不丈丟万丂一丑丙且() { }
 
-	internal void 世丅专与且万丌丗七(三七上上丛丘下丝三 丛且万丆业丞丘丌上) { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal static bool 东丟丁世上丞丈丑丛(bool 丛丞丒一下上丁丛上, bool 丅丌丁丆丗丈丁丅丕, bool 丝丂上丅专世丈丒丒) { }
+	internal void 丘丅业丅不丑丟丗丟(丗业丕与与且丝丛三 万世丒丁丐世丈丄三) { }
 
 }

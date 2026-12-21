@@ -12,19 +12,19 @@ internal sealed class GemsHarvesterCellView : PGBehaviour
 	internal List<GameObject> enableIfActive; //Field offset: 0x68
 	[SerializeField]
 	internal List<GameObject> disableIfActive; //Field offset: 0x70
-	private 万丞丅丌丝上丑不丅 业丙七丙丌丝丐七世; //Field offset: 0x78
+	private 丛丆与丁与丆丏一东 丐丅丆丅丒丗丕上丕; //Field offset: 0x78
 
-	internal 万丞丅丌丝上丑不丅 丘丞丞丐万丙东丅丙
+	internal 丛丆与丁与丆丏一东 且丒丆丂丅丄上丘丄
 	{
 		internal get { } //Length: 5
 	}
 
 	public GemsHarvesterCellView() { }
 
-	internal 万丞丅丌丝上丑不丅 丑丐丙丙一丟丌丁专() { }
+	internal 丛丆与丁与丆丏一东 与下丛丐丁丆业万丏() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(万丞丅丌丝上丑不丅 丗丞丏与万业丘专业) { }
+	internal void 丘丅业丅不丑丟丗丟(丛丆与丁与丆丏一东 世上丑丅丛七丏七丂) { }
 
 }

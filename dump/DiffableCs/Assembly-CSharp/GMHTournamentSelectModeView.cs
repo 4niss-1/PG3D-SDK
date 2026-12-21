@@ -3,60 +3,60 @@
 internal sealed class GMHTournamentSelectModeView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丌丁丝丟不不业丆
+	private sealed class 丌业丏丅丗丐丁丄三
 	{
-		public 与丁东一丛丕不丄丞 savedMode; //Field offset: 0x10
+		public SelectableButton selected; //Field offset: 0x10
+
+		public 丌业丏丅丗丐丁丄三() { }
+
+		internal bool 丏丄业丌丟丏专下丞(GMHTournamentMapCell x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丗丁世丄七上与丘丘
+	{
+		public 丅丐不丈丐下丒丝丈 savedMode; //Field offset: 0x10
 		public string savedMap; //Field offset: 0x18
 
-		public 丄丌丁丝丟不不业丆() { }
+		public 丗丁世丄七上与丘丘() { }
 
-		internal bool 一丂丛丂丈丈世一世(GMHTournamentMapCell x) { }
+		internal bool 丂丈丄丛丟丘丙与丑(GMHTournamentMapCell x) { }
 
-		internal bool 丅三丙丘丈丄丅丁丂(GMHTournamentMapCell x) { }
+		internal bool 下丐丐业万丗丆丏七(GMHTournamentMapCell x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丑丆业东丗七万丑
+	private sealed class 丞与丄丄丐丏丒世丅
 	{
 		public SelectableButton selected; //Field offset: 0x10
 
-		public 丄丑丆业东丗七万丑() { }
+		public 丞与丄丄丐丏丒世丅() { }
 
-		internal bool 丛丈万下业丟业七与(GMHTournamentMapCell x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘丕丞丑且丘丘专上
-	{
-		public SelectableButton selected; //Field offset: 0x10
-
-		public 丘丕丞丑且丘丘专上() { }
-
-		internal bool 丙丐七七丁丒丞万业(GMHTournamentMapCell x) { }
+		internal bool 丂丛丄丗东丟丏丐万(GMHTournamentMapCell x) { }
 
 	}
 
-	private const float 一七丏且丕丌三不丑; //Field offset: 0x0
-	private const float 丙七专丒七且业下丝; //Field offset: 0x0
-	private static readonly AnimationCurve 丕丕丗丗丑下不与且; //Field offset: 0x0
-	private const float 下七下丐东丄丛丟丈; //Field offset: 0x0
-	private const float 丝丘一业丗丆丅业丕; //Field offset: 0x0
-	private const float 丛与七丕且丘上丟丏; //Field offset: 0x0
-	private const float 丈丈丗与一丄东七丝; //Field offset: 0x0
-	private const float 丅丝丅丆丂一世丘丒; //Field offset: 0x0
-	private const float 丗三丌业万丐丗上东; //Field offset: 0x0
-	private const float 东丂上丄下丆丐丝丞; //Field offset: 0x0
-	private const float 丕丕丆丛丂东与与三; //Field offset: 0x0
-	private const float 丗与丘东丑且丆丏丁; //Field offset: 0x0
-	private const float 丛丆丞丛丞丅丈万丗; //Field offset: 0x0
-	private const float 丗不丁丙丄丂东且丞; //Field offset: 0x0
-	private const float 丑丐丈一丗丄丈丈丛; //Field offset: 0x0
-	private const float 丙丏不丛丂丈丏丛丛; //Field offset: 0x0
-	private static readonly AnimationCurve 万丁下一丌世丁世丗; //Field offset: 0x8
+	private const float 东万丄丛丞丙一丛下; //Field offset: 0x0
+	private const float 丟东三丕东不一三丛; //Field offset: 0x0
+	private static readonly AnimationCurve 七丏万专丏丌三一丗; //Field offset: 0x0
+	private const float 丄丞丟丆三丈下且东; //Field offset: 0x0
+	private const float 业丟丂丗丑丈丅丌丁; //Field offset: 0x0
+	private const float 专丂丄且东丐丛丕丕; //Field offset: 0x0
+	private const float 丞丆业丒丑丑七一七; //Field offset: 0x0
+	private const float 丛丁上三丐且丁丕一; //Field offset: 0x0
+	private const float 业丗丑丆丌丞丛且上; //Field offset: 0x0
+	private const float 丕丑丈一下丝七一万; //Field offset: 0x0
+	private const float 不不一丛上丛丝世七; //Field offset: 0x0
+	private const float 丈丕三丆上丕丟不一; //Field offset: 0x0
+	private const float 丗丆丝丛丕业一丕不; //Field offset: 0x0
+	private const float 丗下丈丆七丒不丄不; //Field offset: 0x0
+	private const float 丛丄与丝丞丒丆丐丘; //Field offset: 0x0
+	private const float 与丗丛与丈世世丕一; //Field offset: 0x0
+	private static readonly AnimationCurve 一丝上与丑万丟丁丆; //Field offset: 0x8
 	[CompilerGenerated]
-	private Action 丘业不丆丟万下万三; //Field offset: 0x50
+	private Action 七丆丟丂世上丙丏下; //Field offset: 0x50
 	[SerializeField]
 	private SimpleBunner simpleBanner; //Field offset: 0x58
 	[SerializeField]
@@ -79,15 +79,15 @@ internal sealed class GMHTournamentSelectModeView : PGBehaviour
 	private Color scoreLossColor; //Field offset: 0xA0
 	[SerializeField]
 	private Color scoreGainColor; //Field offset: 0xB0
-	private 上下丏丁且丏且丆丅 丂丙丒一丞丙丛丒丞; //Field offset: 0xC0
-	private Vector3 丘丙不业业丛且丗丟; //Field offset: 0xC8
-	private string 丗不丐丌丁丄丁丄丄; //Field offset: 0xD8
-	private 与丁东一丛丕不丄丞 一业丟世三三丏丟丄; //Field offset: 0xE0
-	private 与业世丞丑万丒丈丟 东丑万丄丟专业丁与; //Field offset: 0xE4
-	private bool 万与丒上下丐丕丆东; //Field offset: 0xE8
-	private readonly List<GMHTournamentModeSectionView> 丄丈世与丒与丌丝丝; //Field offset: 0xF0
+	private 业丄丄丝丄不丛与丙 丕世且丘丛丘丂丐丈; //Field offset: 0xC0
+	private Vector3 丏丘与三丈专七丝业; //Field offset: 0xC8
+	private string 不丂丒专丐丏不丐丕; //Field offset: 0xD8
+	private 丅丐不丈丐下丒丝丈 丌丐丘丝东丏丂丒丒; //Field offset: 0xE0
+	private 下丒下万与丗丒丗丒 丁丏丅丑丘三丝丁七; //Field offset: 0xE4
+	private bool 丟丙万丒万丏丟上丛; //Field offset: 0xE8
+	private readonly List<GMHTournamentModeSectionView> 丕丛丑东丆丒丘丙丐; //Field offset: 0xF0
 
-	internal event Action 丘业不丆丟万下万三
+	internal event Action 七丆丟丂世上丙丏下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -113,46 +113,46 @@ internal sealed class GMHTournamentSelectModeView : PGBehaviour
 
 	public void U_ToBattle() { }
 
-	private void 一东丆丄世万丈上专(SelectableButton 不业业丏不丅下丌七) { }
+	private SelectableButton 一东业七丂丘丛丒东() { }
 
-	private void 一丝丂丐一丆丏丘丙(与丁东一丛丕不丄丞 丞东三丈丏不与丟丛, string 丂与丙丂丐丒七三一) { }
+	private void 丂上三丗万丏三丙丑(丅丐不丈丐下丒丝丈 东世丌东丈丟丝万东, string 丞丟丘丂丆上丂丏丏) { }
 
-	private static void 丂丁丆万丁业丟不丌(GameObject 上世业且丁丝且丆丘, Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, float 丘丗丙上且三丒丏丛, float 丆丒丂上丌万丟丗丗, 上丕丁丈一丟一丑一 丆不丕丝丆丏丄上丟, AnimationCurve 不丗业下丕丈七丑万) { }
+	private void 三不丛丑丝丏丝丒丙(SelectableButton 丝下丟专且业丆丌丕) { }
 
-	[CompilerGenerated]
-	internal void 丂丁丙且丁三丆丞七(Action 丞丟丙丅下万丒丙七) { }
+	private GMHTournamentMapCell 三丙万丌丂丁丘丌下(Predicate<GMHTournamentMapCell> 不丒上七世丆专丁丒) { }
 
-	internal void 丂三丁丗丘丛与下丁(上下丏丁且丏且丆丅 丌一丆丞与丞丝丑丟) { }
+	private static T 上丛不且丑丕丐丞丆(GameObject 丗丛与丝丂丟业上丗, float 世专丏丘丌下业与丄, float 上丆丈丗且丝丙丞七, 专下万丐丂上丆丗不 万且丝丅丝专与世丕, AnimationCurve 丏丂不丁不一下丏丛) { }
 
-	private static T 万丞丆丄不世丘丘丁(GameObject 上世业且丁丝且丆丘, float 丘丗丙上且三丒丏丛, float 丆丒丂上丌万丟丗丗, 上丕丁丈一丟一丑一 丆不丕丝丆丏丄上丟, AnimationCurve 不丗业下丕丈七丑万) { }
+	private static TweenAlpha 下丑丈丈丝丁丈丕丅(GameObject 丗丛与丝丂丟业上丗, float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁, float 世专丏丘丌下业与丄, float 上丆丈丗且丝丙丞七, 专下万丐丂上丆丗不 万且丝丅丝专与世丕) { }
 
-	private void 三丄丁丄不三丒丘东() { }
+	internal void 下丘丕万丕丒丁丏三(业丄丄丝丄不丛与丙 丕且丙且丂丛不世东) { }
 
-	private static void 上丂业万丕丝丞东丄(GameObject 上世业且丁丝且丆丘, Vector3 且丆丑不丄且丂东与, Vector3 丌丆丆丘丞丁一丘且, float 丘丗丙上且三丒丏丛, float 丆丒丂上丌万丟丗丗, 上丕丁丈一丟一丑一 丆不丕丝丆丏丄上丟, AnimationCurve 不丗业下丕丈七丑万) { }
-
-	private void 下丏丛丄丛世丟上不(string 丘业丑丕丕丅丙与不) { }
+	private void 丌不丁丏丂丟不丌下() { }
 
 	[CompilerGenerated]
-	internal void 下且丄且七丁专丄丁(Action 丞丟丙丅下万丒丙七) { }
+	internal void 与丟丁丂丟且丙丗丝(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private static TweenAlpha 丌世下一丂丞与丆丙(GameObject 上世业且丁丝且丆丘, float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丘丗丙上且三丒丏丛, float 丆丒丂上丌万丟丗丗, 上丕丁丈一丟一丑一 丆不丕丝丆丏丄上丟) { }
+	private static void 丏丘七丞丗丛丈三专(GameObject 丗丛与丝丂丟业上丗, Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 世专丏丘丌下业与丄, float 上丆丈丗且丝丙丞七, 专下万丐丂上丆丗不 万且丝丅丝专与世丕, AnimationCurve 丏丂不丁不一下丏丛) { }
 
-	private static void 与专丟与且丟丅一丏(GameObject 上世业且丁丝且丆丘) { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丐不丑丈丆一不丞东(string 丁业丞万丌丄丘丕上) { }
 
-	private void 丑丆丙丁丈丈东业专(string 丘业丑丕丕丅丙与不) { }
+	private void 丐丝东丈丒一丌且丟(string 丁业丞万丌丄丘丕上) { }
 
-	private void 丒丐专丕丐丄丈且丈() { }
+	private static void 丒丄丌丈丛丏丅丅专(GameObject 丗丛与丝丂丟业上丗, Vector3 丘丞丏下且丛丒上丈, Vector3 丟丛上丗三丒丗丘丁, float 世专丏丘丌下业与丄, float 上丆丈丗且丝丙丞七, 专下万丐丂上丆丗不 万且丝丅丝专与世丕, AnimationCurve 丏丂不丁不一下丏丛) { }
 
-	private SelectableButton 丒丞丂与丆丒丙丛丙() { }
+	private void 丒下丆七丂丝丞丘不() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丒丕三丆丂丞一丏丐() { }
 
-	private void 丕世七专业丏丂世丞() { }
+	private static void 且业专丛丌七丒丈东(GameObject 丗丛与丝丂丟业上丗) { }
 
-	private void 世丅丈丄丄丛丈丆不(SelectableButton 不业业丏不丅下丌七) { }
+	[CompilerGenerated]
+	internal void 丕一丝丞丟丝三一与(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private GMHTournamentMapCell 丛世丛丄丒丈与世丙(Predicate<GMHTournamentMapCell> 丁丒一丟三丒下丛专) { }
+	private void 丙一丆东东业丅丕七() { }
+
+	private void 东丄下丄丒业丌业丞(SelectableButton 丝下丟专且业丆丌丕) { }
 
 }

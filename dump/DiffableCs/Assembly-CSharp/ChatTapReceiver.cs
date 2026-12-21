@@ -3,11 +3,11 @@
 public class ChatTapReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<ChatTapReceiver> 业丛丁业丛三上且丞; //Field offset: 0x0
+	private static Action<ChatTapReceiver> 丐丐三丝丐七业一丙; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 业业一业丈专世丕丑; //Field offset: 0x8
+	private static Action 与丅丁不丈丗丄丌丏; //Field offset: 0x8
 
-	internal static event Action 业业一业丈专世丕丑
+	internal static event Action 与丅丁不丈丗丄丌丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -15,7 +15,7 @@ public class ChatTapReceiver : MonoBehaviour
 		internal remove { } //Length: 184
 	}
 
-	internal static event Action<ChatTapReceiver> 业丛丁业丛三上且丞
+	internal static event Action<ChatTapReceiver> 丐丐三丝丐七业一丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -23,7 +23,7 @@ public class ChatTapReceiver : MonoBehaviour
 		internal remove { } //Length: 215
 	}
 
-	private static bool 丅丁丕丙下丒丘不东
+	private static bool 丒丕东丙丏丁业丕丈
 	{
 		private get { } //Length: 263
 	}
@@ -39,21 +39,21 @@ public class ChatTapReceiver : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 丂三与丙丈业丏丄丅(Action<ChatTapReceiver> 丞丟丙丅下万丒丙七) { }
+	internal static void 一万丌丙丌丑丟七丕(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丌丂丙丑东三丈与丞(Action<ChatTapReceiver> 丞丟丙丅下万丒丙七) { }
+	internal static void 丆丛且丛七丞丈丌丗(Action<ChatTapReceiver> 丒丂丐丘丂三丅丐丕) { }
 
-	private static bool 与且丒三丞三丄丏万() { }
-
-	[CompilerGenerated]
-	internal static void 丛丛丏丝丛与下与专(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
-
-	private void 丝丑丒一丄丝丗且丈() { }
+	private static bool 下且世丞七与丙丒业() { }
 
 	[CompilerGenerated]
-	internal static void 丞丌丐丟世丒丐丕万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 不丅丕丑丏丑且且东(Action<ChatTapReceiver> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗丂世丛丟丌丕七丐() { }
+
+	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+
+	[CompilerGenerated]
+	internal static void 业世三丄不丝丅丈专(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

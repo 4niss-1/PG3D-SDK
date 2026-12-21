@@ -23,6 +23,6 @@ internal class AlmanachCollectWeaponsStep
 
 	internal bool get_IsCompleted() { }
 
-	public void set_collectedCount(int 丞丟丙丅下万丒丙七) { }
+	public void set_collectedCount(int 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -7,27 +7,28 @@
 namespace pg3d::sdk_reference::file_fd9e0a1d09db1b19279f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventViewComponentProgressesUnavailable.cs"sv;
-inline constexpr std::array<Declaration, 21> declarations{{
+inline constexpr std::array<Declaration, 22> declarations{{
     {""sv, "class"sv, "TemplateEventViewComponentProgressesUnavailable"sv, "internal sealed class TemplateEventViewComponentProgressesUnavailable : TemplateEventViewComonentBase"sv, ""sv, 3, -1},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__7_1"sv, "public static Func<与万丒丆丟丏丂丘万, IEnumerable`1<与丙丐丄丟万丏专东>> <>9__7_1; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__7_2"sv, "public static Func<与丙丐丄丟万丏专东, Boolean> <>9__7_2; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__7_0"sv, "public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__7_0; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__8_1"sv, "public static Func<丌丞丂丕丘丌万不丆, IEnumerable`1<万丒万丁丙七丅上丐>> <>9__8_1; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__8_2"sv, "public static Func<万丒万丁丙七丅上丐, Boolean> <>9__8_2; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "field"sv, "<>9__8_0"sv, "public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__8_0; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 13, -1},
     {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 15, -1},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "丗世丈下丄丈七丗丅"sv, "internal bool 丗世丈下丄丈七丗丅(与万丒丆丟丏丂丘万 x) { }"sv, ""sv, 17, -1},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "丕丌丐丙丂丛世且丂"sv, "internal IEnumerable<与丙丐丄丟万丏专东> 丕丌丐丙丂丛世且丂(与万丒丆丟丏丂丘万 progress) { }"sv, ""sv, 19, -1},
-    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "丘一丟不上丕丄丑世"sv, "internal bool 丘一丟不上丕丄丑世(与丙丐丄丟万丏专东 cell) { }"sv, ""sv, 21, -1},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "下丆丝丅下丈不专世"sv, "internal IEnumerable<万丒万丁丙七丅上丐> 下丆丝丅下丈不专世(丌丞丂丕丘丌万不丆 progress) { }"sv, ""sv, 17, -1},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "丛东一丏丌丝世丙丑"sv, "internal bool 丛东一丏丌丝世丙丑(丌丞丂丕丘丌万不丆 x) { }"sv, ""sv, 19, -1},
+    {"TemplateEventViewComponentProgressesUnavailable.<>c"sv, "method"sv, "丟丐万丘世丘上丞世"sv, "internal bool 丟丐万丘世丘上丞世(万丒万丁丙七丅上丐 cell) { }"sv, ""sv, 21, -1},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "field"sv, "enableIfAllProgressesUnavailable"sv, "private List<GameObject> enableIfAllProgressesUnavailable; //Field offset: 0x70"sv, "[SerializeField]"sv, 26, 112},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "field"sv, "disableIfAllProgressesUnavailable"sv, "private List<GameObject> disableIfAllProgressesUnavailable; //Field offset: 0x78"sv, "[SerializeField]"sv, 28, 120},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "field"sv, "disableAllIfEventCompleted"sv, "private bool disableAllIfEventCompleted; //Field offset: 0x80"sv, "[SerializeField]"sv, 30, 128},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "TemplateEventViewComponentProgressesUnavailable"sv, "public TemplateEventViewComponentProgressesUnavailable() { }"sv, ""sv, 32, -1},
     {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 34, -1},
-    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丁万丁丁丈不丘七专"sv, "private void 丁万丁丁丈不丘七专(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 36, -1},
-    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "上丗丐丏丘三东东七"sv, "private void 上丗丐丏丘三东东七() { }"sv, ""sv, 38, -1},
-    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 40, -1},
-    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丗丟丙世专丙上丗丟"sv, "private void 丗丟丙世专丙上丗丟() { }"sv, ""sv, 42, -1},
-    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆, 丄丝七丙丏丐丗下丗 不世世丈丐丂丞丘世) { }"sv, ""sv, 44, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丄七丂丝万上万丈业"sv, "private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 36, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丒丗丛丄下丟业七丈"sv, "private void 丒丗丛丄下丟业七丈() { }"sv, ""sv, 38, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 40, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专, 丗不世一丟七丙丂丘 一七上丒东丕丗丆丅) { }"sv, ""sv, 42, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丘上上丕三丒专丛丁"sv, "private void 丘上上丕三丒专丛丁() { }"sv, ""sv, 44, -1},
+    {"TemplateEventViewComponentProgressesUnavailable"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "private void 丙丌与三丐不且丈丅() { }"sv, ""sv, 46, -1},
 }};
 }

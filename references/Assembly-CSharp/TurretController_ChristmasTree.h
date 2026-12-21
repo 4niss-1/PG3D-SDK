@@ -18,10 +18,10 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"TurretController_ChristmasTree"sv, "field"sv, "gunFlashes"sv, "public GameObject gunFlashes; //Field offset: 0x1E8"sv, ""sv, 12, 488},
     {"TurretController_ChristmasTree"sv, "field"sv, "workSound"sv, "public GameObject workSound; //Field offset: 0x1F0"sv, ""sv, 13, 496},
     {"TurretController_ChristmasTree"sv, "field"sv, "shotClip"sv, "public AudioClip shotClip; //Field offset: 0x1F8"sv, ""sv, 14, 504},
-    {"TurretController_ChristmasTree"sv, "field"sv, "丑一七丕且与七且丂"sv, "private float 丑一七丕且与七且丂; //Field offset: 0x200"sv, ""sv, 15, 512},
+    {"TurretController_ChristmasTree"sv, "field"sv, "丛丐万丂丕丗丅世一"sv, "private float 丛丐万丂丕丗丅世一; //Field offset: 0x200"sv, ""sv, 15, 512},
     {"TurretController_ChristmasTree"sv, "method"sv, "TurretController_ChristmasTree"sv, "public TurretController_ChristmasTree() { }"sv, ""sv, 17, -1},
-    {"TurretController_ChristmasTree"sv, "method"sv, "万丌丆丘丈丘丆丑丈"sv, "private void 万丌丆丘丈丘丆丑丈() { }"sv, ""sv, 19, -1},
-    {"TurretController_ChristmasTree"sv, "method"sv, "与丗丕三与丏丞七丒"sv, "protected virtual void 与丗丕三与丏丞七丒() { }"sv, ""sv, 21, -1},
-    {"TurretController_ChristmasTree"sv, "method"sv, "丝丁世丘世上七丙丑"sv, "protected virtual void 丝丁世丘世上七丙丑() { }"sv, ""sv, 23, -1},
+    {"TurretController_ChristmasTree"sv, "method"sv, "丆丁一不专专世丅万"sv, "protected virtual void 丆丁一不专专世丅万() { }"sv, ""sv, 19, -1},
+    {"TurretController_ChristmasTree"sv, "method"sv, "丒三丘丆丛一东专丐"sv, "protected virtual void 丒三丘丆丛一东专丐() { }"sv, ""sv, 21, -1},
+    {"TurretController_ChristmasTree"sv, "method"sv, "且丂与万万东丐东丈"sv, "private void 且丂与万万东丐东丈() { }"sv, ""sv, 23, -1},
 }};
 }

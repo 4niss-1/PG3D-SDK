@@ -2,8 +2,8 @@
 
 internal sealed class BuffExtendPromotionBannerWindow : BannerWindow
 {
-	internal int 丅上丟丅丝业丄丐丌; //Field offset: 0x1A0
-	private Dictionary<Int32, StorePromotionExtendUIAbstract> 不丏丒万东丁丐丄丏; //Field offset: 0x1A8
+	internal int 丌丝丄丈丐丛东下三; //Field offset: 0x1A0
+	private Dictionary<Int32, StorePromotionExtendUIAbstract> 万丞且业丈丟万丑丐; //Field offset: 0x1A8
 
 	public BuffExtendPromotionBannerWindow() { }
 
@@ -11,6 +11,6 @@ internal sealed class BuffExtendPromotionBannerWindow : BannerWindow
 
 	public virtual void Show() { }
 
-	private StorePromotionExtendUIAbstract 丁丒丝丁丈丞东且丌(string 丈专丘丄丈丛东丛丞) { }
+	private StorePromotionExtendUIAbstract 七三且三东七专下业(string 丐业三三丛丙丗丁丟) { }
 
 }

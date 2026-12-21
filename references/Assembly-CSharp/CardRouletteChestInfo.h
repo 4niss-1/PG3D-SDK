@@ -12,12 +12,12 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"CardRouletteChestInfo"sv, "field"sv, "rewardListView"sv, "private CardRouletteRewardViewList rewardListView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"CardRouletteChestInfo"sv, "field"sv, "itesLeftLabel"sv, "private UILabel itesLeftLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"CardRouletteChestInfo"sv, "field"sv, "scrollViewHelper"sv, "private ScrollViewHelper scrollViewHelper; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"CardRouletteChestInfo"sv, "field"sv, "世丛上丛丙丝丛上丙"sv, "private 业丗丙丝丛丐七丕丌 世丛上丛丙丝丛上丙; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"CardRouletteChestInfo"sv, "property"sv, "丏且丏丟丝丟万一丆"sv, "internal 业丗丙丝丛丐七丕丌 丏且丏丟丝丟万一丆"sv, ""sv, 13, -1},
-    {"CardRouletteChestInfo.丏且丏丟丝丟万一丆"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
+    {"CardRouletteChestInfo"sv, "field"sv, "不丒丄上丑丑且丑丏"sv, "private 丟不丂业一丕与三东 不丒丄上丑丑且丑丏; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"CardRouletteChestInfo"sv, "property"sv, "丐专丐丟下丞丈世丘"sv, "internal 丟不丂业一丕与三东 丐专丐丟下丞丈世丘"sv, ""sv, 13, -1},
+    {"CardRouletteChestInfo.丐专丐丟下丞丈世丘"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 15, -1},
     {"CardRouletteChestInfo"sv, "method"sv, "CardRouletteChestInfo"sv, "public CardRouletteChestInfo() { }"sv, ""sv, 18, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "丐业不丙上丒丕丙丕"sv, "internal 业丗丙丝丛丐七丕丌 丐业不丙上丒丕丙丕() { }"sv, ""sv, 20, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
-    {"CardRouletteChestInfo"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(业丗丙丝丛丐七丕丌 丑且丁世丙下七丏丝) { }"sv, ""sv, 24, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "世与丒丐丘丛不东丂"sv, "internal 丟不丂业一丕与三东 世与丒丐丘丛不东丂() { }"sv, ""sv, 22, -1},
+    {"CardRouletteChestInfo"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丟不丂业一丕与三东 丕七丏丞丕丏业丗万) { }"sv, ""sv, 24, -1},
 }};
 }

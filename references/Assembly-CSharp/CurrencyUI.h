@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"CurrencyUI"sv, "field"sv, "iconSprite"sv, "private UISprite iconSprite; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"CurrencyUI"sv, "field"sv, "priceLabel"sv, "private UILabel priceLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 8, 40},
     {"CurrencyUI"sv, "method"sv, "CurrencyUI"sv, "public CurrencyUI() { }"sv, ""sv, 10, -1},
-    {"CurrencyUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丈丁不丟丅丙丌丄业, string 丐一一且上万不专不) { }"sv, ""sv, 12, -1},
-    {"CurrencyUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丘丒七万丁丅下且丆 丆业丞与丑丘一丌专) { }"sv, ""sv, 14, -1},
+    {"CurrencyUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丕业丕丄三丏丗七专, string 丟丗丑与七丁上专丂) { }"sv, ""sv, 12, -1},
+    {"CurrencyUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丘东丏不丟七丌一一 下丘丕丄丄一业丅丛) { }"sv, ""sv, 14, -1},
 }};
 }

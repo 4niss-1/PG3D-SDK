@@ -3,9 +3,9 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 {
 	[CompilerGenerated]
-	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0
+	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0
 	[SerializeField]
-	private 一且丈丐丗三丏丂丏 gameMode; //Field offset: 0x98
+	private 东东一丅丒丕世一不 gameMode; //Field offset: 0x98
 	[SerializeField]
 	private GameObject _finishedState; //Field offset: 0xA0
 	[SerializeField]
@@ -17,7 +17,7 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 	[SerializeField]
 	private ArmRaceModeInfoView _armRaceInfo; //Field offset: 0xC0
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -25,7 +25,7 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 		private set { } //Length: 59
 	}
 
-	private 丐丗一丑丞丞下丑丏 下丁世丏丆丆丅丛且
+	private 丄下丛丞丈丄丐丙一 丞不七专丆丌丏丐丅
 	{
 		private get { } //Length: 36
 	}
@@ -44,25 +44,25 @@ internal sealed class GMHModeInfoUITemporaryModeCategory : GMHModeInfoUI
 
 	public void U_ToTeam() { }
 
+	private bool 七丙丑丕丄丕丙业丘(out int 丗三丑丝东丞三业丙) { }
+
+	private 丄下丛丞丈丄丐丙一 上丁丗不丁丞丛上与() { }
+
+	private bool 上专丌丐世丁丙七丂() { }
+
 	[CompilerGenerated]
-	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	private bool 上三东丘丘丏上丛丙(out int 丒一东一丙不三丈东) { }
+	internal static bool 丑丞三丌且丟丞丕丛(丄下丛丞丈丄丐丙一 丑万世丁丒丏丈丒丏) { }
 
-	private bool 不下专丐丆丟丄专丒() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
+
+	private void 业丌上与丆东丒丅丌(世丙上丈丞丁上丂丅 丂丞丌丑上丟丞丂丑) { }
 
 	[Conditional("RILISOFT_DEBUG")]
-	private void 丐业丏与丁丐丂下丞(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }
-
-	internal virtual void 丒丁万丄与丕一专丆() { }
-
-	internal static bool 丗万万丟丟丟丂丑万(丐丗一丑丞丞下丑丏 丐世专业业丂且专丂) { }
+	private void 丟上七下与东上丏丌(丄下丛丞丈丄丐丙一 丑万世丁丒丏丈丒丏) { }
 
 	[CompilerGenerated]
-	internal static bool 且丕丕丈一下业下丅() { }
-
-	private 丐丗一丑丞丞下丑丏 丛三丝丟丁丟丄且丈() { }
-
-	private void 东万三丄丐丘丈丂丗(不丒丌专七丄丄下丗 七丐丛丞丑丞东丌七) { }
+	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

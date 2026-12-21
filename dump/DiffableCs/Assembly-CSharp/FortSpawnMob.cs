@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东丏
+internal sealed class FortSpawnMob : FortEquipObject, 专东与丐丛丈丌丏丙
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,12 +12,12 @@ internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东�
 
 		public <>c() { }
 
-		internal bool 下专丙七上丝丂且且(BaseBot x) { }
+		internal bool 业丒且丛丗丏丅七一(BaseBot x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丈丁与七丞下丘一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丗丒丈丟丞丞丙丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东�
 		}
 
 		[DebuggerHidden]
-		public 丝丈丁与七丞下丘一(int <>1__state) { }
+		public 业丗丒丈丟丞丞丙丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,32 +55,27 @@ internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东�
 
 	}
 
-	private const string 丄三丆东丐丙上东丁; //Field offset: 0x0
+	private const string 丗丅丂丝丞与丛丕丙; //Field offset: 0x0
 	[SerializeField]
 	internal List<String> _spawnBot; //Field offset: 0xD8
 	public int maxCountSpawnMob; //Field offset: 0xE0
 	public float timeForSpawnMob; //Field offset: 0xE4
 	[SerializeField]
 	private float _patrolRadius; //Field offset: 0xE8
-	private List<BaseBot> 丁下丈丁丛丁丕七丑; //Field offset: 0xF0
+	private List<BaseBot> 万三丈丁丞丐丙世上; //Field offset: 0xF0
 	public bool isEnemy; //Field offset: 0xF8
 	public GameObject isEnemySprite; //Field offset: 0x100
 	public Transform healthBar; //Field offset: 0x108
 	public TextMesh nickLabel; //Field offset: 0x110
-	private int 且丘丑丗丘东万丘且; //Field offset: 0x118
-	private Coroutine 七业丆三不与丌不丙; //Field offset: 0x120
+	private int 与一且丂丈且丂丅业; //Field offset: 0x118
+	private Coroutine 丗丞东丕丑丙丛丂丐; //Field offset: 0x120
 	[SerializeField]
 	private Transform _pointSpawn; //Field offset: 0x128
-	private string 丄世丌丅下丗丒丌下; //Field offset: 0x130
+	private string 七一丏与丈丗且丐丟; //Field offset: 0x130
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x138
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x138
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	public override int 丐丏专专三丂丄且万
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -88,19 +83,24 @@ internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东�
 		 set { } //Length: 7
 	}
 
-	public override bool 业下不业丏丐专丂业
+	public override Transform 丌丁丘丁与丞丅上三
+	{
+		 get { } //Length: 35
+	}
+
+	public override bool 丙七丛丁丕丙丙世不
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 7
 	}
 
 	public FortSpawnMob() { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	private void Awake() { }
 
@@ -113,44 +113,44 @@ internal sealed class FortSpawnMob : FortEquipObject, 世一世丝三丅丗东�
 
 	public override Transform get_transform() { }
 
-	public float GetGamePlayForBaseGamePlay(int 丅世丝下丐世丘上东, int 丑万专丟专东不业丈) { }
+	public float GetGamePlayForBaseGamePlay(int 丕世世丄下一丂且丝, int 丑且丑丛丗丐丛丘丂) { }
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 丈下一丑三丆丟上一(string 世丅上东东下丒万丟) { }
+	internal void 万万下三丟丛丅东丂() { }
 
-	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
+	private void 丌丅丛丒上丏丐三丆() { }
 
-	internal virtual void 丌与丒丑丌丐不丟丁(float 丒三丏下丕丆七丙万, int 且丝下丈丕丁丌丆丙 = 0, 丆七丂不万万丆与下 丁下丗丏丛丄万不下 = 0) { }
+	private void 丏世与万丟与丁业丏(BotAiController 上丗丞丂万一丞丑丗) { }
 
-	private void 丐丙东丟且丛丘不丒(BotAiController 与丐一丏丌丄业丄一) { }
+	private void 丑丞丛业一丒丁丐丑(string 丐专丕丟丟一丞丌万) { }
 
-	private void 丑丝丝丑丂下丈三丟(BotAiController 与丐一丏丌丄业丄一) { }
+	[IteratorStateMachine(typeof(业丗丒丈丟丞丞丙丐))]
+	private IEnumerator 丒丄不丐丂丈丗丑丂() { }
 
-	internal void 专七丁丄万丒丛三一() { }
+	internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
 
-	internal bool 专丟丟丛专专丗丛且(string 世丅上东东下丒万丟) { }
+	private void 丒丙丟世丘丛丟丛万(BotAiController 上丗丞丂万一丞丑丗) { }
 
-	private void 丗东三业丈丘下且丙() { }
+	internal bool 世丈丞丘一专丞丆丁(string 丐专丕丟丟一丞丌万) { }
 
-	private void 丕丈下丘丆且与丄丏(BotAiController 与丐一丏丌丄业丄一) { }
+	private void 丙丑与丌不上丁丛丒(BotAiController 上丗丞丂万一丞丑丗) { }
 
-	private void 世丁丈三一丒丄丂业() { }
+	private void 业七丑丘与丆丝七与() { }
 
-	[IteratorStateMachine(typeof(丝丈丁与七丞下丘一))]
-	private IEnumerator 丙三丄丑不丅丌丝丞() { }
+	private void 丞世丁且上丐丘丌万() { }
 
-	private void 丞丛丟与丟丄丘丌与() { }
+	internal virtual void 丞丞丈专东丈丝丕上(float 丝丑丑业不丞丑丌三, int 丞丛世世丏丗丙上不 = 0, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅 = 0) { }
 
 }

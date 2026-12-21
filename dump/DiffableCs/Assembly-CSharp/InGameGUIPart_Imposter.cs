@@ -3,21 +3,7 @@
 public class InGameGUIPart_Imposter : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 丒与丏丛丆下万丐丟
-	{
-		public NetworkStartTable myPlayer; //Field offset: 0x10
-		public NetworkStartTable killer; //Field offset: 0x18
-
-		public 丒与丏丛丆下万丐丟() { }
-
-		internal bool 丏丁丏东丏丙丑丛不(ValueTuple<String, Color32> x) { }
-
-		internal bool 业丕丌万东丝一丌东(ValueTuple<String, Color32> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丙丑丙丘丁七丑上丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅专丟业丁丈丁下与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +22,7 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丙丑丙丘丁七丑上丛(int <>1__state) { }
+		public 丅专丟业丁丈丁下与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,21 +40,35 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 
 	}
 
-	internal struct 东丕丞丆三丙丞丌丂
+	internal struct 与丌专下与丐丒世上
 	{
-		public float 丙丝丟一七世丕三丙; //Field offset: 0x0
-		public float 一丙丘丄丐丈上丒丏; //Field offset: 0x4
-		public int 万下丗不专丒东丛丛; //Field offset: 0x8
-		public bool 丂丟丅专三丂业下上; //Field offset: 0xC
-		public bool 东万七专丐丑丌丑不; //Field offset: 0xD
+		public float 丒丕东不不丂丒丄丁; //Field offset: 0x0
+		public float 丆丁业七丄丕丘世且; //Field offset: 0x4
+		public int 业丛丕下一业丒丞丂; //Field offset: 0x8
+		public bool 与丒七专丘与丌丛丐; //Field offset: 0xC
+		public bool 丛一且丞丄丑且万东; //Field offset: 0xD
 
-		public 东丕丞丆三丙丞丌丂(int 丄丗丑丈业丈一且丆 = 0, bool 丆世丁七丒业丄三上 = false, float 丆丅丁丁丁丆三丑丈 = 0, float 丂丈丈专丂万丗丁丙 = 0, bool 丈三丐丗下丛丞上丈 = false) { }
+		public 与丌专下与丐丒世上(int 业丟丐专下丈丟丌丑 = 0, bool 七丘世丞三丙丟丕与 = false, float 丂丅丘丕丆不丛丘万 = 0, float 丅与丄丑丌不丑不丟 = 0, bool 丁丑不下丗与与世丆 = false) { }
 
 	}
 
-	private const float 丟一丌丐丘东丙且丟; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 与世丘丑下丙丒丒丈
+	{
+		public NetworkStartTable myPlayer; //Field offset: 0x10
+		public NetworkStartTable killer; //Field offset: 0x18
+
+		public 与世丘丑下丙丒丒丈() { }
+
+		internal bool 一世丙丝业万丗东丟(ValueTuple<String, Color32> x) { }
+
+		internal bool 丏上丗丞丑七丕专与(ValueTuple<String, Color32> x) { }
+
+	}
+
+	private const float 世丕与下丂丕不七与; //Field offset: 0x0
 	public static InGameGUIPart_Imposter instance; //Field offset: 0x0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
 	public AudioSource myAudio; //Field offset: 0x30
 	public AudioClip notificationKillSfx; //Field offset: 0x38
 	public MiniMapController miniMap; //Field offset: 0x40
@@ -151,17 +151,17 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 	public GameObject imposterMiniMapTip; //Field offset: 0x1D8
 	[SerializeField]
 	internal HFMRemaningCrewIndicator remaningCrewIndicator; //Field offset: 0x1E0
-	private Dictionary<丌三且丗三万丁上丌, TaskUIImposterModeAbstract> 丄专世丒丆上业三丌; //Field offset: 0x1E8
-	private TaskUIImposterModeAbstract 与丛丈一丞丛业且丁; //Field offset: 0x1F0
-	private int 丙一丞丛不七一丒丛; //Field offset: 0x1F8
-	private Coroutine 一七丞专不三且业专; //Field offset: 0x200
-	public Dictionary<GameObject, 东丕丞丆三丙丞丌丂> messagesBase; //Field offset: 0x208
+	private Dictionary<丆丝业丁丑丒丝丂丈, TaskUIImposterModeAbstract> 丏丝丅丄东丟丛丕丂; //Field offset: 0x1E8
+	private TaskUIImposterModeAbstract 丅丙丗世丒且丙丕丝; //Field offset: 0x1F0
+	private int 丟丟与丕丈丅不丒丟; //Field offset: 0x1F8
+	private Coroutine 丐且三丒专丂丄东丕; //Field offset: 0x200
+	public Dictionary<GameObject, 与丌专下与丐丒世上> messagesBase; //Field offset: 0x208
 	public Texture superHearingIcon; //Field offset: 0x210
 	public Texture superVisionIcon; //Field offset: 0x218
 	public Texture superSpeedIcon; //Field offset: 0x220
-	private bool 丄世世丏且丅丌丑丌; //Field offset: 0x228
+	private bool 丅丆下七丞丙丑丝下; //Field offset: 0x228
 
-	internal static bool 丙上丅专丒丄丅丘下
+	internal static bool 上丑不丐丏世丐上东
 	{
 		internal get { } //Length: 301
 	}
@@ -170,7 +170,7 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	public bool CheckTapOnSabotageButton(Vector3 丁丂丆丗且丂丘东丁) { }
+	public bool CheckTapOnSabotageButton(Vector3 丌丄丐丆丑丟丟丆不) { }
 
 	public void CloseTaskUI() { }
 
@@ -182,15 +182,15 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 
 	private void OnEnable() { }
 
-	public void SetMutationTypeIcon(丒丒丐丆且丈丈丆七 世且万不丌东下丄不, UITexture 丅丝世万三丆下丗下) { }
+	public void SetMutationTypeIcon(丌业丛丟与丅丝万丌 丈与业三丂丄丏丟一, UITexture 下丗下世丏世丐丙丅) { }
 
 	public void ShowMessageBriefingCrew() { }
 
 	public void ShowMessageBriefingMonster() { }
 
-	public void ShowMessageCrewInstruction(bool 上丈丂丒丒丆丑丝东) { }
+	public void ShowMessageCrewInstruction(bool 世丐丏丛东丈丒与万) { }
 
-	public void ShowMessageCrewRunTimer(bool 上丈丂丒丒丆丑丝东) { }
+	public void ShowMessageCrewRunTimer(bool 世丐丏丛东丈丒与万) { }
 
 	public void ShowMessageKeepTasking() { }
 
@@ -198,9 +198,9 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 
 	public void ShowMessageMonsterInstruction() { }
 
-	public void ShowMessageMonsterMutationForCrew(string 丈不业与东丟丟且一, 丒丒丐丆且丈丈丆七 世且万不丌东下丄不) { }
+	public void ShowMessageMonsterMutationForCrew(string 丐东三丟丆下丈丝丕, 丌业丛丟与丅丝万丌 丈与业三丂丄丏丟一) { }
 
-	public void ShowMessageMonsterMutationForMonster(string 丈不业与东丟丟且一, 丒丒丐丆且丈丈丆七 世且万不丌东下丄不) { }
+	public void ShowMessageMonsterMutationForMonster(string 丐东三丟丆下丈丝丕, 丌业丛丟与丅丝万丌 丈与业三丂丄丏丟一) { }
 
 	public void ShowMessageMonsterOnLoose() { }
 
@@ -210,29 +210,29 @@ public class InGameGUIPart_Imposter : InGameGUIPartContainer
 
 	public void ShowMessageYouAreMonster() { }
 
-	public void ShowWorldMap(bool 专丙丏丒不三三三与) { }
+	public void ShowWorldMap(bool 丟丕丝丏丏丞一世七) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal void 丁东丕上专专丕丌万() { }
+	internal void 一丅丞且丈上丏丙丏() { }
 
-	internal void 七世丌丛世三丙下七(Player_move_c 丗丂业丅东与丒丈丟) { }
+	[IteratorStateMachine(typeof(丅专丟业丁丈丁下与))]
+	private IEnumerator 丁下东与丅上丝丆丌() { }
 
-	[IteratorStateMachine(typeof(丙丑丙丘丁七丑上丛))]
-	private IEnumerator 丄专上丟东丁丟专丐() { }
+	internal void 丆丏丑世丌丌上一世(PlayerTaskImposterMode 丗三丞丑丐业与丄丐) { }
 
-	internal static bool 三丙上下丆丘丑丝东() { }
+	private void 丈上世万下丆丘丕丆() { }
 
-	internal void 上业世丂丟丂丘丝上(PlayerTaskImposterMode 丒丘丙丘丏丒丕丒丐) { }
+	internal static bool 不丁一东丗丘丄丅丐() { }
 
-	private void 不上七世七丝丝丗丈() { }
+	private void 丏丈七下丟丂丟万丘() { }
 
-	private void 丒丄世丏丐专丙丞丏() { }
+	private void 业丑万业不丟丛三丂(GameObject 丕丘丞丁丈业世丏丑, bool 丟丕丝丏丏丞一世七, float 丛不丙丗丅丟丅且不 = 3, float 丕丛丅丏丟且丛丏丗 = 0) { }
 
-	private void 丝丌丁丄丝丘丄丒与() { }
+	private void 业丛丁丛七七不丛专() { }
 
-	private void 丟且且东丌丑丄丅丟(GameObject 丏丘东丗万东丕丗丑, bool 专丙丏丒不三三三与, float 上丞上三万且丆且丏 = 3, float 丗丘丅七丕丘丂丟丐 = 0) { }
+	internal void 丞上丈丒丞丒下三丞(Player_move_c 三业丈世丝丞丁丅下) { }
 
 }

@@ -5,6 +5,6 @@ public sealed class StandaloneViewActivator : StandaloneBehaviourActivatorBase
 
 	public StandaloneViewActivator() { }
 
-	protected virtual IEnumerable<Type> 与丝丂丒东丝丐丞丆() { }
+	protected virtual IEnumerable<Type> 业上万丈丐且丞丌东() { }
 
 }

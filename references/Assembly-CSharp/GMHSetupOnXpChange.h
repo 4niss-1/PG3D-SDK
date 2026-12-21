@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GMHSetupOnXpChange.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GMHSetupOnXpChange"sv, "internal sealed class GMHSetupOnXpChange : PGBehaviour"sv, ""sv, 3, -1},
-    {"GMHSetupOnXpChange"sv, "field"sv, "三东丌丞丆万丝丈丄"sv, "private bool 三东丌丞丆万丝丈丄; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"GMHSetupOnXpChange"sv, "field"sv, "丞丘下一东丏七不且"sv, "private int 丞丘下一东丏七不且; //Field offset: 0x54"sv, ""sv, 6, 84},
-    {"GMHSetupOnXpChange"sv, "field"sv, "丅丛丛丝万丝丁丛三"sv, "private 丐下丐丒专丘丄丁丒 丅丛丛丝万丝丁丛三; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"GMHSetupOnXpChange"sv, "field"sv, "丄万一不丌下业丛丆"sv, "private bool 丄万一不丌下业丛丆; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"GMHSetupOnXpChange"sv, "field"sv, "丛丁丆丗丄丘丅丌世"sv, "private int 丛丁丆丗丄丘丅丌世; //Field offset: 0x54"sv, ""sv, 6, 84},
+    {"GMHSetupOnXpChange"sv, "field"sv, "丁与不丏三丝丈丂专"sv, "private 丐且丛丏万丄丘下万 丁与不丏三丝丈丂专; //Field offset: 0x58"sv, ""sv, 7, 88},
     {"GMHSetupOnXpChange"sv, "method"sv, "GMHSetupOnXpChange"sv, "public GMHSetupOnXpChange() { }"sv, ""sv, 9, -1},
     {"GMHSetupOnXpChange"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丄丛三丗下丁世丛丈"sv, "internal void 丄丛三丗下丁世丛丈() { }"sv, ""sv, 13, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丆丌不丗丙丆且且业"sv, "internal void 丆丌不丗丙丆且且业(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 15, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "世世三丁丘丕丛一且"sv, "internal bool 世世三丁丘丕丛一且() { }"sv, ""sv, 17, -1},
-    {"GMHSetupOnXpChange"sv, "method"sv, "丘不丈七不丙万世丕"sv, "private void 丘不丈七不丙万世丕() { }"sv, ""sv, 19, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "一丕与万专不与丝丘"sv, "internal void 一丕与万专不与丝丘() { }"sv, ""sv, 13, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丆七丈丒丟丟丆丈一"sv, "private void 丆七丈丒丟丟丆丈一() { }"sv, ""sv, 15, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丈三且业不丂与丄丗"sv, "internal bool 丈三且业不丂与丄丗() { }"sv, ""sv, 17, -1},
+    {"GMHSetupOnXpChange"sv, "method"sv, "丞丄且丌丌与丟丑丏"sv, "internal void 丞丄且丌丌与丟丑丏(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 19, -1},
 }};
 }

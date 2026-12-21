@@ -12,23 +12,23 @@ public class SubscriptionEmailWindow : BannerWindow
 
 		public <>c() { }
 
-		internal void 丁七丞丌丘丞丌一世() { }
+		internal void 与不丏三下下上丗丞() { }
 
 	}
 
-	internal static string 东丅丘不丆丝丞七丂; //Field offset: 0x0
-	private static bool 三丛丛丈上丅丆丕不; //Field offset: 0x8
-	private static bool 业业丑丑丛三上专且; //Field offset: 0x9
+	internal static string 丈专专丆丅七丄丌丏; //Field offset: 0x0
+	private static bool 七一丒不丟丂丏丅丘; //Field offset: 0x8
+	private static bool 丈丌丂世丞与一丘七; //Field offset: 0x9
 	public UILabel rewardEmailLabel; //Field offset: 0x1A0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A8
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A8
 
-	internal static bool 上丅业世丕丅与丑丟
+	internal static bool 万丏七专丒三与七上
 	{
 		internal get { } //Length: 277
 		internal set { } //Length: 324
 	}
 
-	internal static bool 下丕七东七丞丒丑丌
+	internal static bool 丝万且东三丆丕下丙
 	{
 		internal get { } //Length: 409
 	}
@@ -43,10 +43,10 @@ public class SubscriptionEmailWindow : BannerWindow
 
 	public void U_Accept() { }
 
-	internal static bool 丂丞世万丌丂业专丌() { }
+	internal static bool 丂七专丟丁丈丛不丂() { }
 
-	internal static bool 专丁且丆丑下业丏专() { }
+	internal static bool 丄万丘上丑丟东丗三() { }
 
-	internal static void 专丂丑业丛且东东东(bool 丞丟丙丅下万丒丙七) { }
+	internal static void 丐丒世丅万丑东丙七(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

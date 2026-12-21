@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventLobbyVi
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyViewGUIBase"sv, "internal class TemplateEventLobbyViewGUIBase : PGBehaviour"sv, ""sv, 3, -1},
     {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "holder"sv, "protected GameObject holder; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
-    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "一丕三丂丑东上丂丕"sv, "protected TemplateEventView 一丕三丂丑东上丂丕; //Field offset: 0x58"sv, ""sv, 7, 88},
-    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "专七丂丅一丏丗七东"sv, "protected 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x60"sv, ""sv, 8, 96},
+    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "丑且与且东丒万丂业"sv, "protected TemplateEventView 丑且与且东丒万丂业; //Field offset: 0x58"sv, ""sv, 7, 88},
+    {"TemplateEventLobbyViewGUIBase"sv, "field"sv, "业丁丈丅丑七业丙且"sv, "protected 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x60"sv, ""sv, 8, 96},
     {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "TemplateEventLobbyViewGUIBase"sv, "public TemplateEventLobbyViewGUIBase() { }"sv, ""sv, 10, -1},
     {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "OnDisable"sv, "protected void OnDisable() { }"sv, ""sv, 12, -1},
     {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "OnEnable"sv, "protected override void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丏丙丙丅丆丐丕丘丝"sv, "private void 丏丙丙丅丆丐丕丘丝(三下丒丞丗丛丒下丘 上业三三专丝世业世, 三丕丟丒丁丝丘丘丗 丈丘与丆专丘业丝一) { }"sv, ""sv, 16, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
-    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "世丅专与且万丌丗七"sv, "protected override void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 20, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 16, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "世丐丙丘不一丅业丏"sv, "private void 世丐丙丘不一丅业丏(一丄与丒丐丌丆万丅 三丄丌丛丏丅与丗丏, 丐丛丕丏丞丗丛丒丒 丅丝与上丏丌丝丝丝) { }"sv, ""sv, 18, -1},
+    {"TemplateEventLobbyViewGUIBase"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "protected override void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 20, -1},
 }};
 }

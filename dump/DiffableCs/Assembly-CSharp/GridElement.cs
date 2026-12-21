@@ -4,7 +4,7 @@ public class GridElement : MonoBehaviour
 {
 	public UIGrid grid; //Field offset: 0x20
 
-	private UIGrid 丝丕丗一丈万丞丛丂
+	private UIGrid 东丅七丞三丐丁丆专
 	{
 		private get { } //Length: 161
 	}
@@ -15,6 +15,6 @@ public class GridElement : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private UIGrid 丑万丕丘丒丅业东丝() { }
+	private UIGrid 丝东上丙一丑丞下丟() { }
 
 }

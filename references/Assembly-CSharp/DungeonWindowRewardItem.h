@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "DungeonWindowRewardItem"sv, "public class DungeonWindowRewardItem : MonoBehaviour"sv, ""sv, 3, -1},
     {"DungeonWindowRewardItem"sv, "field"sv, "rewardIcon"sv, "public UITexture rewardIcon; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"DungeonWindowRewardItem"sv, "field"sv, "rewardLabel"sv, "public UILabel rewardLabel; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"DungeonWindowRewardItem"sv, "field"sv, "丑且丁世丙下七丏丝"sv, "private 丈丑丏世一丆丒丝丁 丑且丁世丙下七丏丝; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"DungeonWindowRewardItem"sv, "field"sv, "丕七丏丞丕丏业丗万"sv, "private 丙万丌丆专下世丕专 丕七丏丞丕丏业丗万; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"DungeonWindowRewardItem"sv, "method"sv, "DungeonWindowRewardItem"sv, "public DungeonWindowRewardItem() { }"sv, ""sv, 9, -1},
-    {"DungeonWindowRewardItem"sv, "method"sv, "丟不丏丐世丟专丏丛"sv, "internal void 丟不丏丐世丟专丏丛(丈丑丏世一丆丒丝丁 丒丟且丈丒丆业不丆) { }"sv, ""sv, 11, -1},
+    {"DungeonWindowRewardItem"sv, "method"sv, "七丝七丝万丂万丄丈"sv, "internal void 七丝七丝万丂万丄丈(丙万丌丆专下世丕专 丛丏业丂丞上丁下丒) { }"sv, ""sv, 11, -1},
 }};
 }

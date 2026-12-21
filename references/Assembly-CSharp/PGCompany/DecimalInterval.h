@@ -8,17 +8,17 @@ namespace pg3d::sdk_reference::file_2a1d205c1c0fb8764c85 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/DecimalInterval.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
-    {"PGCompany"sv, "class"sv, "DecimalInterval"sv, "internal class DecimalInterval : ICloneable"sv, "[JsonConverter(typeof(丟丈丝与丘丁丏业丌))]"sv, 4, -1},
+    {"PGCompany"sv, "class"sv, "DecimalInterval"sv, "internal class DecimalInterval : ICloneable"sv, "[JsonConverter(typeof(丞丛丟不上丁丘丄丈))]"sv, 4, -1},
     {"PGCompany.DecimalInterval"sv, "field"sv, "DELIMER"sv, "public const string DELIMER; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PGCompany.DecimalInterval"sv, "field"sv, "From"sv, "internal decimal From; //Field offset: 0x10"sv, ""sv, 7, 16},
     {"PGCompany.DecimalInterval"sv, "field"sv, "To"sv, "internal decimal To; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"PGCompany.DecimalInterval"sv, "method"sv, "DecimalInterval"sv, "internal DecimalInterval() { }"sv, ""sv, 10, -1},
-    {"PGCompany.DecimalInterval"sv, "method"sv, "DecimalInterval"sv, "internal DecimalInterval(decimal 且丆丑不丄且丂东与, decimal 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 12, -1},
+    {"PGCompany.DecimalInterval"sv, "method"sv, "DecimalInterval"sv, "internal DecimalInterval(decimal 丘丞丏下且丛丒上丈, decimal 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 12, -1},
     {"PGCompany.DecimalInterval"sv, "method"sv, "Clone"sv, "public override object Clone() { }"sv, ""sv, 14, -1},
     {"PGCompany.DecimalInterval"sv, "method"sv, "ToString"sv, "public virtual string ToString() { }"sv, ""sv, 16, -1},
-    {"PGCompany.DecimalInterval"sv, "method"sv, "丌不七丈丞丐丈丞三"sv, "internal static DecimalInterval 丌不七丈丞丐丈丞三(string 丁丅七专东上丗丁与) { }"sv, ""sv, 18, -1},
-    {"PGCompany.DecimalInterval"sv, "method"sv, "不不一丛丝专东与丐"sv, "internal bool 不不一丛丝专东与丐(int 丟不丏丐三丈丏不业) { }"sv, ""sv, 20, -1},
-    {"PGCompany.DecimalInterval"sv, "method"sv, "不不一丛丝专东与丐"sv, "internal bool 不不一丛丝专东与丐(decimal 丟不丏丐三丈丏不业) { }"sv, ""sv, 22, -1},
-    {"PGCompany.DecimalInterval"sv, "method"sv, "不不一丛丝专东与丐"sv, "internal bool 不不一丛丝专东与丐(float 丟不丏丐三丈丏不业) { }"sv, ""sv, 24, -1},
+    {"PGCompany.DecimalInterval"sv, "method"sv, "丘业丟下世丈与丈丄"sv, "internal bool 丘业丟下世丈与丈丄(int 东万丝丗东丏七丅丆) { }"sv, ""sv, 18, -1},
+    {"PGCompany.DecimalInterval"sv, "method"sv, "丘业丟下世丈与丈丄"sv, "internal bool 丘业丟下世丈与丈丄(decimal 东万丝丗东丏七丅丆) { }"sv, ""sv, 20, -1},
+    {"PGCompany.DecimalInterval"sv, "method"sv, "丘业丟下世丈与丈丄"sv, "internal bool 丘业丟下世丈与丈丄(float 东万丝丗东丏七丅丆) { }"sv, ""sv, 22, -1},
+    {"PGCompany.DecimalInterval"sv, "method"sv, "丟丄丗丑不三丏丄万"sv, "internal static DecimalInterval 丟丄丗丑不三丏丄万(string 丂丙丞丄丗丌丗丆业) { }"sv, ""sv, 24, -1},
 }};
 }

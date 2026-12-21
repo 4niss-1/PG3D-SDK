@@ -9,10 +9,10 @@ internal sealed class DropInfoCellView : PGBehaviour
 	[SerializeField]
 	private GameObject bg; //Field offset: 0x60
 	[CompilerGenerated]
-	private bool <一丐丐丏七丙且丑上>k__BackingField; //Field offset: 0x68
-	private bool 丐东下上丏丛丒丒丌; //Field offset: 0x69
+	private bool <丟丆世三世丗丕丂丗>k__BackingField; //Field offset: 0x68
+	private bool 一丙丅三丁丙且丕东; //Field offset: 0x69
 
-	internal bool 丄世丏七丛丁专丑一
+	internal bool 丙一丌丞与丒丕丈丛
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -23,15 +23,15 @@ internal sealed class DropInfoCellView : PGBehaviour
 	public DropInfoCellView() { }
 
 	[CompilerGenerated]
-	private void 七三丑且丙世不不丄(bool 丞丟丙丅下万丒丙七) { }
+	private void 丆且世丘丆一丞万丅(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丆丝丝丒东世丅丆一(bool 丟丁丈世丒丌上世丄) { }
 
 	[CompilerGenerated]
-	internal bool 丑丙丅业丐不丘丒丆() { }
+	internal bool 三业丗丝万丌不且丒() { }
 
-	internal void 丗业万万且丐丐丗丌(bool 一丕丝且丌业丕不业) { }
+	internal void 丘丅业丅不丑丟丗丟(丘东丆三且三丌不丒 世上丑丅丛七丏七丂) { }
 
-	internal void 世丅专与且万丌丗七(东丛一丑丈东丞丑下 丗丞丏与万业丘专业) { }
-
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东, decimal 且七一且丟丁一丄上) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, decimal 下丐丝丈丄丌丏丘丏) { }
 
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/DragInfoWindow.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "DragInfoWindow"sv, "internal sealed class DragInfoWindow : MonoBehaviour"sv, ""sv, 3, -1},
-    {"DragInfoWindow"sv, "field"sv, "丑丄丁丘丝丞下万丑"sv, "private Vector3 丑丄丁丘丝丞下万丑; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"DragInfoWindow"sv, "field"sv, "丂丅丕丙丒丅丞丈万"sv, "private Rect 丂丅丕丙丒丅丞丈万; //Field offset: 0x2C"sv, ""sv, 6, 44},
-    {"DragInfoWindow"sv, "field"sv, "丐七七下不东且丅丐"sv, "private Vector3 丐七七下不东且丅丐; //Field offset: 0x3C"sv, ""sv, 7, 60},
-    {"DragInfoWindow"sv, "field"sv, "三七丄丞丂三丆与丞"sv, "private Vector3 三七丄丞丂三丆与丞; //Field offset: 0x48"sv, ""sv, 8, 72},
-    {"DragInfoWindow"sv, "field"sv, "与丛丘且与一与丒丏"sv, "private Vector3 与丛丘且与一与丒丏; //Field offset: 0x54"sv, ""sv, 9, 84},
-    {"DragInfoWindow"sv, "field"sv, "万上丗丌丛丌丈丝丞"sv, "private Vector3 万上丗丌丛丌丈丝丞; //Field offset: 0x60"sv, ""sv, 10, 96},
+    {"DragInfoWindow"sv, "field"sv, "丙丏七丑丙万东与不"sv, "private Vector3 丙丏七丑丙万东与不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"DragInfoWindow"sv, "field"sv, "丂丟丞丝丁与世丙丐"sv, "private Rect 丂丟丞丝丁与世丙丐; //Field offset: 0x2C"sv, ""sv, 6, 44},
+    {"DragInfoWindow"sv, "field"sv, "丟丒丈丙丟丌不丅东"sv, "private Vector3 丟丒丈丙丟丌不丅东; //Field offset: 0x3C"sv, ""sv, 7, 60},
+    {"DragInfoWindow"sv, "field"sv, "丛丁上丂丈上丒丙丂"sv, "private Vector3 丛丁上丂丈上丒丙丂; //Field offset: 0x48"sv, ""sv, 8, 72},
+    {"DragInfoWindow"sv, "field"sv, "丁丑丁业一丗下丆丞"sv, "private Vector3 丁丑丁业一丗下丆丞; //Field offset: 0x54"sv, ""sv, 9, 84},
+    {"DragInfoWindow"sv, "field"sv, "丒丘丂丗丑丏丕丟丒"sv, "private Vector3 丒丘丂丗丑丏丕丟丒; //Field offset: 0x60"sv, ""sv, 10, 96},
     {"DragInfoWindow"sv, "method"sv, "DragInfoWindow"sv, "public DragInfoWindow() { }"sv, ""sv, 12, -1},
     {"DragInfoWindow"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"DragInfoWindow"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 16, -1},
+    {"DragInfoWindow"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }"sv, ""sv, 16, -1},
     {"DragInfoWindow"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"DragInfoWindow"sv, "method"sv, "丕上下丂且丈丂丝三"sv, "private Vector2 丕上下丂且丈丂丝三(Vector2 丌丅与丙丈三丟不三) { }"sv, ""sv, 20, -1},
+    {"DragInfoWindow"sv, "method"sv, "上丌丒丙丟丑丈丑一"sv, "private Vector2 上丌丒丙丟丑丈丑一(Vector2 丈万一丗丕专丌丌丑) { }"sv, ""sv, 20, -1},
 }};
 }

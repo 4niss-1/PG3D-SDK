@@ -16,6 +16,6 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SquadDungeonPopup"sv, "field"sv, "bossLevels"sv, "public UILabel[] bossLevels; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"SquadDungeonPopup"sv, "field"sv, "hideBtn"sv, "public ButtonHandler hideBtn; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"SquadDungeonPopup"sv, "method"sv, "SquadDungeonPopup"sv, "public SquadDungeonPopup() { }"sv, ""sv, 12, -1},
-    {"SquadDungeonPopup"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(东丆上丏丗万一上丅 丄丞专且世丞丗丘万, 丙东三丙丁七丂专丏 丙丏丟丝丟丝上丂丄) { }"sv, ""sv, 14, -1},
+    {"SquadDungeonPopup"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(丗丙丈丒业三一丆丒 丏丟丈不下一丏三丘, 与丅丌丒东丆丂丏丂 世丝丛丒与上业丂丑) { }"sv, ""sv, 14, -1},
 }};
 }

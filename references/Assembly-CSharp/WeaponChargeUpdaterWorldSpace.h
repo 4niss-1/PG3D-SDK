@@ -20,11 +20,11 @@ inline constexpr std::array<Declaration, 18> declarations{{
     {"WeaponChargeUpdaterWorldSpace"sv, "field"sv, "smoothBarChange"sv, "private bool smoothBarChange; //Field offset: 0x78"sv, "[SerializeField] [Tooltip(\"плавно ли меняется значение бара\")]"sv, 31, 120},
     {"WeaponChargeUpdaterWorldSpace"sv, "field"sv, "fillUpSpeed"sv, "private float fillUpSpeed; //Field offset: 0x7C"sv, "[SerializeField] [Tooltip(\"скорость, с которой увеличивается шкала бара\")]"sv, 34, 124},
     {"WeaponChargeUpdaterWorldSpace"sv, "field"sv, "fillDownSpeed"sv, "private float fillDownSpeed; //Field offset: 0x80"sv, "[SerializeField] [Tooltip(\"скорость, с которой уменьшается шкала бара\")]"sv, 37, 128},
-    {"WeaponChargeUpdaterWorldSpace"sv, "field"sv, "丒一丅一丂不丆丞上"sv, "private WeaponSounds 丒一丅一丂不丆丞上; //Field offset: 0x88"sv, ""sv, 38, 136},
+    {"WeaponChargeUpdaterWorldSpace"sv, "field"sv, "东丗东丘丝丙丟丆丆"sv, "private WeaponSounds 东丗东丘丝丙丟丆丆; //Field offset: 0x88"sv, ""sv, 38, 136},
     {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "WeaponChargeUpdaterWorldSpace"sv, "public WeaponChargeUpdaterWorldSpace() { }"sv, ""sv, 40, -1},
     {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 42, -1},
     {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 44, -1},
-    {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "下与丞下丗丂丙丏丌"sv, "private void 下与丞下丗丂丙丏丌(float 丏上丑不丘且下一丟) { }"sv, ""sv, 46, -1},
-    {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "丗丈丘丁丌丟丝丘丑"sv, "private void 丗丈丘丁丌丟丝丘丑(float 丏上丑不丘且下一丟) { }"sv, ""sv, 48, -1},
+    {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "世与丙上业丙丁丅丟"sv, "private void 世与丙上业丙丁丅丟(float 东三丙东不七丏丆丘) { }"sv, ""sv, 46, -1},
+    {"WeaponChargeUpdaterWorldSpace"sv, "method"sv, "丝丂万上丄万丑下丈"sv, "private void 丝丂万上丄万丑下丈(float 东三丙东不七丏丆丘) { }"sv, ""sv, 48, -1},
 }};
 }

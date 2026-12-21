@@ -8,22 +8,22 @@ namespace pg3d::sdk_reference::file_f1016e3de4477c1ac6a0 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/FortItemSceneMaterialView.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {"Rilisoft"sv, "class"sv, "FortItemSceneMaterialView"sv, "public class FortItemSceneMaterialView : FortItemSceneViewBase, 丁东丄丁丛丆三与丐"sv, ""sv, 3, -1},
+    {"Rilisoft"sv, "class"sv, "FortItemSceneMaterialView"sv, "public class FortItemSceneMaterialView : FortItemSceneViewBase, 丛丝东丈七丁丄上世"sv, ""sv, 3, -1},
     {"Rilisoft.FortItemSceneMaterialView"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "field"sv, "<>9__3_0"sv, "public static Func<String, Material> <>9__3_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "method"sv, "丆业丝东东丐世东丆"sv, "internal Material 丆业丝东东丐世东丆(string m) { }"sv, ""sv, 15, -1},
-    {"Rilisoft.FortItemSceneMaterialView"sv, "field"sv, "万丏丑上丑丄东丈万"sv, "private Material[] 万丏丑上丑丄东丈万; //Field offset: 0x68"sv, ""sv, 19, 104},
-    {"Rilisoft.FortItemSceneMaterialView"sv, "property"sv, "三东丄丛丝丕东丄与"sv, "protected virtual GameObject 三东丄丛丝丕东丄与"sv, ""sv, 21, -1},
-    {"Rilisoft.FortItemSceneMaterialView.三东丄丛丝丕东丄与"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 23, -1},
+    {"Rilisoft.FortItemSceneMaterialView.<>c"sv, "method"sv, "丛丛丏丅丙丙丑丛丈"sv, "internal Material 丛丛丏丅丙丙丑丛丈(string m) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.FortItemSceneMaterialView"sv, "field"sv, "与丁丕业一丁丛业三"sv, "private Material[] 与丁丕业一丁丛业三; //Field offset: 0x68"sv, ""sv, 19, 104},
+    {"Rilisoft.FortItemSceneMaterialView"sv, "property"sv, "丅丏丙世不丐丑丝东"sv, "protected virtual GameObject 丅丏丙世不丐丑丝东"sv, ""sv, 21, -1},
+    {"Rilisoft.FortItemSceneMaterialView.丅丏丙世不丐丑丝东"sv, "accessor"sv, "get"sv, "get { } //Length: 83"sv, ""sv, 23, -1},
     {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "FortItemSceneMaterialView"sv, "public FortItemSceneMaterialView() { }"sv, ""sv, 26, -1},
     {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 28, -1},
-    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Kill"sv, "public virtual void Kill(bool 丛且丁丆丟丞上与丟) { }"sv, ""sv, 30, -1},
+    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Kill"sv, "public virtual void Kill(bool 世专丟丌丏下七丙丙) { }"sv, ""sv, 30, -1},
     {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Kill"sv, "public virtual void Kill() { }"sv, ""sv, 32, -1},
-    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Setup"sv, "public virtual void Setup(Transform 下丑丆丘专丙丌与丆, FortCraftController 丘丘丂世丄万丛丏世, 丐与丘世一一不丁丕 万丙且丕丑丛丕下下, 丏一七丁丞丈丈丞业 一世丗丑业丌丟丕丆 = 0) { }"sv, ""sv, 34, -1},
+    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "Setup"sv, "public virtual void Setup(Transform 丘与与丌丕一丙丂且, FortCraftController 丕丌七丞下丙丞丅丐, 上丙丄丙丌丂世丌三 丂丛且丒且丈上不东, 丒丛丒丈丈丕丟丑业 丂世丟丅丝一丆业丐 = 0) { }"sv, ""sv, 34, -1},
     {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "UpdateView"sv, "public virtual void UpdateView() { }"sv, ""sv, 36, -1},
-    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "世丁丝丈七丟三丅丁"sv, "protected virtual GameObject 世丁丝丈七丟三丅丁() { }"sv, ""sv, 38, -1},
+    {"Rilisoft.FortItemSceneMaterialView"sv, "method"sv, "上丆丐业业丙丙丁丘"sv, "protected virtual GameObject 上丆丐业业丙丙丁丘() { }"sv, ""sv, 38, -1},
 }};
 }

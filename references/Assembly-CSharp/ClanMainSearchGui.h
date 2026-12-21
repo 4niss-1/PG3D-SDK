@@ -8,21 +8,21 @@ namespace pg3d::sdk_reference::file_6a41af35625e82826523 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanMainSearchGui.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {""sv, "class"sv, "ClanMainSearchGui"sv, "internal abstract class ClanMainSearchGui : PGBehaviour, 上三与世专丗丞丟丑"sv, ""sv, 3, -1},
+    {""sv, "class"sv, "ClanMainSearchGui"sv, "internal abstract class ClanMainSearchGui : PGBehaviour, 丐丆丌丕专万与丝丒"sv, ""sv, 3, -1},
     {"ClanMainSearchGui"sv, "class"sv, "<>c"sv, "private sealed class <>c"sv, "[CompilerGenerated]"sv, 6, -1},
     {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9"sv, "public static readonly <>c <>9; //Field offset: 0x0"sv, ""sv, 8, 0},
-    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<丞丛丁专丙丕七丟一, 丞丛丁专丙丕七丟一> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
-    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_1"sv, "public static Func<IGrouping`2<Int32, 丞丛丁专丙丕七丟一>, Int32> <>9__2_1; //Field offset: 0x10"sv, ""sv, 10, 16},
-    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_2"sv, "public static Func<IGrouping`2<Int32, 丞丛丁专丙丕七丟一>, IEnumerable`1<丞丛丁专丙丕七丟一>> <>9__2_2; //Field offset: 0x18"sv, ""sv, 11, 24},
+    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_0"sv, "public static Func<丞上东丌丗丂三丑丐, 丞上东丌丗丂三丑丐> <>9__2_0; //Field offset: 0x8"sv, ""sv, 9, 8},
+    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_1"sv, "public static Func<IGrouping`2<Int32, 丞上东丌丗丂三丑丐>, Int32> <>9__2_1; //Field offset: 0x10"sv, ""sv, 10, 16},
+    {"ClanMainSearchGui.<>c"sv, "field"sv, "<>9__2_2"sv, "public static Func<IGrouping`2<Int32, 丞上东丌丗丂三丑丐>, IEnumerable`1<丞上东丌丗丂三丑丐>> <>9__2_2; //Field offset: 0x18"sv, ""sv, 11, 24},
     {"ClanMainSearchGui.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 13, -1},
     {"ClanMainSearchGui.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 15, -1},
-    {"ClanMainSearchGui.<>c"sv, "method"sv, "一丕丘丏丆丑丝丑丌"sv, "internal 丞丛丁专丙丕七丟一 一丕丘丏丆丑丝丑丌(丞丛丁专丙丕七丟一 element) { }"sv, ""sv, 17, -1},
-    {"ClanMainSearchGui.<>c"sv, "method"sv, "与丅丈一丆业下丟丟"sv, "internal int 与丅丈一丆业下丟丟(IGrouping<Int32, 丞丛丁专丙丕七丟一> x) { }"sv, ""sv, 19, -1},
-    {"ClanMainSearchGui.<>c"sv, "method"sv, "东丛丁丝七丏专东丞"sv, "internal IEnumerable<丞丛丁专丙丕七丟一> 东丛丁丝七丏专东丞(IGrouping<Int32, 丞丛丁专丙丕七丟一> x) { }"sv, ""sv, 21, -1},
+    {"ClanMainSearchGui.<>c"sv, "method"sv, "丏且丗丅丁丏一丈上"sv, "internal int 丏且丗丅丁丏一丈上(IGrouping<Int32, 丞上东丌丗丂三丑丐> x) { }"sv, ""sv, 17, -1},
+    {"ClanMainSearchGui.<>c"sv, "method"sv, "专下三不丂专丘丏一"sv, "internal 丞上东丌丗丂三丑丐 专下三不丂专丘丏一(丞上东丌丗丂三丑丐 element) { }"sv, ""sv, 19, -1},
+    {"ClanMainSearchGui.<>c"sv, "method"sv, "业一丒丘丙专丌世丑"sv, "internal IEnumerable<丞上东丌丗丂三丑丐> 业一丒丘丙专丌世丑(IGrouping<Int32, 丞上东丌丗丂三丑丐> x) { }"sv, ""sv, 21, -1},
     {"ClanMainSearchGui"sv, "method"sv, "ClanMainSearchGui"sv, "protected ClanMainSearchGui() { }"sv, ""sv, 26, -1},
-    {"ClanMainSearchGui"sv, "method"sv, "JoinClanFromSearch"sv, "public override void JoinClanFromSearch(string 一丛丛丑七丛丒丙丝) { }"sv, ""sv, 28, -1},
-    {"ClanMainSearchGui"sv, "method"sv, "ShowJoinRequestDialogFromSearch"sv, "public override void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 上丈七丑丏丆丑三七) { }"sv, ""sv, 30, -1},
-    {"ClanMainSearchGui"sv, "method"sv, "丌世丐丈丗三丕丒丅"sv, "internal static int 丌世丐丈丗三丕丒丅(丞丛丁专丙丕七丟一 万丙且丕丑丛丕下下) { }"sv, "[CompilerGenerated]"sv, 33, -1},
-    {"ClanMainSearchGui"sv, "method"sv, "丝世业丏下丗丐不七"sv, "protected List<丞丛丁专丙丕七丟一> 丝世业丏下丗丐不七(List<丞丛丁专丙丕七丟一> 丘万万丁丁不专丞丗) { }"sv, ""sv, 35, -1},
+    {"ClanMainSearchGui"sv, "method"sv, "JoinClanFromSearch"sv, "public override void JoinClanFromSearch(string 万专万丄丐业世丐东) { }"sv, ""sv, 28, -1},
+    {"ClanMainSearchGui"sv, "method"sv, "ShowJoinRequestDialogFromSearch"sv, "public override void ShowJoinRequestDialogFromSearch(ClanSearchWrapGridItem 丗丁丌丕世与一专丏) { }"sv, ""sv, 30, -1},
+    {"ClanMainSearchGui"sv, "method"sv, "丄丛一一丝上丙丟世"sv, "protected List<丞上东丌丗丂三丑丐> 丄丛一一丝上丙丟世(List<丞上东丌丗丂三丑丐> 丅丅上丑不丙丏上丅) { }"sv, ""sv, 32, -1},
+    {"ClanMainSearchGui"sv, "method"sv, "丅丝丗专且丈丞丘丐"sv, "internal static int 丅丝丗专且丈丞丘丐(丞上东丌丗丂三丑丐 丂丛且丒且丈上不东) { }"sv, "[CompilerGenerated]"sv, 35, -1},
 }};
 }

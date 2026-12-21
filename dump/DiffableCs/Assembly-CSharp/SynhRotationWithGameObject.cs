@@ -4,7 +4,7 @@ public class SynhRotationWithGameObject : MonoBehaviour
 {
 	public Transform gameObject; //Field offset: 0x20
 	public bool transformPos; //Field offset: 0x28
-	private Transform 丙业丝业专丂且与一; //Field offset: 0x30
+	private Transform 丟丞世专上丆七丑丟; //Field offset: 0x30
 	public Vector3 addpos; //Field offset: 0x38
 
 	public SynhRotationWithGameObject() { }

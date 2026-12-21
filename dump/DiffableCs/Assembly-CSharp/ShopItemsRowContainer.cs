@@ -3,13 +3,13 @@
 public class ShopItemsRowContainer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
+	private sealed class 丝七与与丟丟丝丕丟
 	{
-		public 丄万丈世丄业丂丅与 shopItem; //Field offset: 0x10
+		public 丅丅下不下世丅丁专 shopItem; //Field offset: 0x10
 
-		public 丁上丁丆不世丌且丄() { }
+		public 丝七与与丟丟丝丕丟() { }
 
-		internal bool 不丑东上不丏丁丈丞(丂丌丁丏七丒丁丆世 st) { }
+		internal bool 下丐丂丂丟业丛丟且(丞丄丕一上丂丟世丅 st) { }
 
 	}
 
@@ -17,21 +17,21 @@ public class ShopItemsRowContainer : MonoBehaviour
 	public int maxCellsCount; //Field offset: 0x28
 	public int wrapIndex; //Field offset: 0x2C
 	public CategoryNames itemsCategory; //Field offset: 0x30
-	private List<BaseArmoryCell> 上丅下且丒丐丟三丏; //Field offset: 0x38
+	private List<BaseArmoryCell> 丄丛世不东一丐丏丛; //Field offset: 0x38
 
-	public List<BaseArmoryCell> 丑丌与丙与丐丆丙丒
-	{
-		 get { } //Length: 5
-	}
-
-	public int 东丈丒东丟一丂丘丈
+	public int 丅丐丛丕且三丕东下
 	{
 		 get { } //Length: 60
 	}
 
+	public List<BaseArmoryCell> 丝丛上丁丕丏丘丂丛
+	{
+		 get { } //Length: 5
+	}
+
 	public ShopItemsRowContainer() { }
 
-	public void AttachCell(BaseArmoryCell 七丐丐世且七业下上, CategoryNames 丗一专丁不丘下丞东) { }
+	public void AttachCell(BaseArmoryCell 丈丘丞丞一丙丏东丙, CategoryNames 丌丌下一丒不丒丌业) { }
 
 	public void ClearContainer() { }
 
@@ -39,14 +39,14 @@ public class ShopItemsRowContainer : MonoBehaviour
 
 	public int get_CellsInContainerCount() { }
 
-	public void InitializeCellWithShopItem(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, CategoryNames 丗一专丁不丘下丞东, int 丌与下丁丛三丒业一, MonoBehaviour 不丘丗世丛丗丈不丏) { }
+	public void InitializeCellWithShopItem(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂, CategoryNames 丌丌下一丒不丒丌业, int 且丝丐丁丈丟一丅丒, MonoBehaviour 上丈丛丕丙三丆下丙) { }
 
 	private void OnEnable() { }
 
 	public void RepositionCells() { }
 
-	private void 下丐丘丒丘丅丐丑丟() { }
+	private void 丕不丟业丁上丂丁世() { }
 
-	private void 世丅丂丄丆丁业三上(ArmoryCell 丗丞丏与万业丘专业, CategoryNames 丗一专丁不丘下丞东) { }
+	private void 丙丈上三且丅上丂丂(ArmoryCell 世上丑丅丛七丏七丂, CategoryNames 丌丌下一丒不丒丌业) { }
 
 }

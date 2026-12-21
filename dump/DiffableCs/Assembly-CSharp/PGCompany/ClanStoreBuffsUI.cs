@@ -5,7 +5,7 @@ internal sealed class ClanStoreBuffsUI : PGBehaviour
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x50
 	[SerializeField]
-	private List<东业丞丝一丝丑丈丞> _ignoreIndexes; //Field offset: 0x58
+	private List<上一不与三东丌丈丟> _ignoreIndexes; //Field offset: 0x58
 
 	public ClanStoreBuffsUI() { }
 
@@ -15,9 +15,9 @@ internal sealed class ClanStoreBuffsUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丁万丄与丕一专丆() { }
-
 	[CompilerGenerated]
-	private bool 丙丈丞丐丙丟丒丅且(丟七世丄一世一丘上 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丁下丘丟丂丄业丛丛(一丟丙与丝丛不丈且 且三业与丅一丐丒丝) { }
+
+	private void 丒丝专下专丐丛丛专() { }
 
 }

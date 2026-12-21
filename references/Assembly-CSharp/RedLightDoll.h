@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RedLightDoll.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RedLightDoll"sv, "internal sealed class RedLightDoll : PGBehaviour"sv, ""sv, 3, -1},
-    {"RedLightDoll"sv, "field"sv, "一专丙丛丐丁丞万业"sv, "private Animation 一专丙丛丐丁丞万业; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"RedLightDoll"sv, "field"sv, "与丆丝三七下万丁丛"sv, "private string 与丆丝三七下万丁丛; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"RedLightDoll"sv, "field"sv, "东丐丝丏万丌丅丗丑"sv, "private string 东丐丝丏万丌丅丗丑; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"RedLightDoll"sv, "field"sv, "丛丞与丗下且丈丈与"sv, "private Animation 丛丞与丗下且丈丈与; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"RedLightDoll"sv, "field"sv, "丛丆丐丆且丒东丞丞"sv, "private string 丛丆丐丆且丒东丞丞; //Field offset: 0x58"sv, ""sv, 6, 88},
+    {"RedLightDoll"sv, "field"sv, "丅不丞丌丒丅丅丝丆"sv, "private string 丅不丞丌丒丅丅丝丆; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"RedLightDoll"sv, "method"sv, "RedLightDoll"sv, "public RedLightDoll() { }"sv, ""sv, 9, -1},
     {"RedLightDoll"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"RedLightDoll"sv, "method"sv, "PlayAttack"sv, "public void PlayAttack() { }"sv, ""sv, 13, -1},

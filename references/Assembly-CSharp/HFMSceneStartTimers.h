@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/HFMSceneStartTimers.
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "HFMSceneStartTimers"sv, "internal sealed class HFMSceneStartTimers : MonoBehaviour"sv, ""sv, 3, -1},
     {"HFMSceneStartTimers"sv, "field"sv, "timers"sv, "private TextMesh[] timers; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"HFMSceneStartTimers"sv, "field"sv, "丙丛丏不专丞丈专世"sv, "private int 丙丛丏不专丞丈专世; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"HFMSceneStartTimers"sv, "field"sv, "丘丘丂世丄万丛丏世"sv, "private HideFromMonsterModeController 丘丘丂世丄万丛丏世; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"HFMSceneStartTimers"sv, "field"sv, "丕丙丘不丗丙丝丗东"sv, "private int 丕丙丘不丗丙丝丗东; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"HFMSceneStartTimers"sv, "field"sv, "丕丌七丞下丙丞丅丐"sv, "private HideFromMonsterModeController 丕丌七丞下丙丞丅丐; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"HFMSceneStartTimers"sv, "method"sv, "HFMSceneStartTimers"sv, "public HFMSceneStartTimers() { }"sv, ""sv, 10, -1},
     {"HFMSceneStartTimers"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"HFMSceneStartTimers"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"HFMSceneStartTimers"sv, "method"sv, "丛丐丘七丘丂三丁丅"sv, "private void 丛丐丘七丘丂三丁丅() { }"sv, ""sv, 16, -1},
+    {"HFMSceneStartTimers"sv, "method"sv, "东与七业世上丐七不"sv, "private void 东与七业世上丐七不() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_CloseSeason"sv, "public void U_CloseSeason() { }"sv, ""sv, 16, -1},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_GetLevels"sv, "public void U_GetLevels() { }"sv, ""sv, 18, -1},
     {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "U_GetPremium"sv, "public void U_GetPremium() { }"sv, ""sv, 20, -1},
-    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
+    {"PixelPassSeasonEndWarningPanel"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 22, -1},
 }};
 }

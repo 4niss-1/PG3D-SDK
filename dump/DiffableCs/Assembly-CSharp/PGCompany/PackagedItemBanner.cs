@@ -3,12 +3,12 @@ namespace PGCompany;
 internal sealed class PackagedItemBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0
+	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private Transform holder; //Field offset: 0x1A8
-	private PackagedItemView 丞丏丑丈世丁丘丄下; //Field offset: 0x1B0
+	private PackagedItemView 七丑与丁三丑专下丝; //Field offset: 0x1B0
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -30,18 +30,18 @@ internal sealed class PackagedItemBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	public static void ShowPackagedItemUI(下下业三七万丝丐上 丏丐丄丟丝丏专丌丟, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }
+	public static void ShowPackagedItemUI(丛丛丘业下七与丛丏 丏下七丛业丘世丐七, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }
 
-	private PackagedItemView 丁且上丂不且丌万丝(string 丟丆丙丁丗上丄东丆) { }
-
-	[CompilerGenerated]
-	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
+	private void 丅丏不丁上东丝丏丛() { }
 
 	[CompilerGenerated]
-	internal static bool 且丕丕丈一下业下丅() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	private void 世丑丕丂世丌丙丗丁() { }
+	private void 丐与丅丅丗万丅丝与() { }
 
-	private void 丛丆专丘下丘业丝丙() { }
+	private PackagedItemView 丘丞下丆业丒丈世上(string 与丐丒丒与专上丕东) { }
+
+	[CompilerGenerated]
+	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

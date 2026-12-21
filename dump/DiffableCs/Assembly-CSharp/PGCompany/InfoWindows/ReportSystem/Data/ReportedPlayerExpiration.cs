@@ -5,10 +5,10 @@ internal class ReportedPlayerExpiration : ExpirationDataValue
 	[JsonProperty("i")]
 	public int playerId; //Field offset: 0x18
 	[JsonProperty("r")]
-	public 且丗丆丗丝上丞世丞 reportType; //Field offset: 0x1C
+	public 一丞丈丁专丌一与丆 reportType; //Field offset: 0x1C
 	[JsonProperty("a")]
 	public bool isAi; //Field offset: 0x1D
 
-	public ReportedPlayerExpiration(int 丙丁丆专丘丆与丌上, long 丛丌七丞丁专下七丘, 且丗丆丗丝上丞世丞 七丅下丐丆丒丞丛丄, bool 丄丅世专丏专丙丗丆) { }
+	public ReportedPlayerExpiration(int 丝丑七丌万丁丆七丏, long 丂业丏丂丄丐七丘丁, 一丞丈丁专丌一与丆 不丁丁丏丑丒丙东丗, bool 丐丛丛丐专下三世丑) { }
 
 }

@@ -35,7 +35,7 @@ inline constexpr std::array<Declaration, 159> declarations{{
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator"sv, "property"sv, "Key"sv, "public override object Key"sv, ""sv, 63, -1},
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator.Key"sv, "accessor"sv, "get"sv, "get { } //Length: 121"sv, ""sv, 65, -1},
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator"sv, "property"sv, "Value"sv, "public override object Value"sv, ""sv, 68, -1},
-    {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 92"sv, ""sv, 70, -1},
+    {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator.Value"sv, "accessor"sv, "get"sv, "get { } //Length: 328"sv, ""sv, 70, -1},
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator"sv, "method"sv, "DictionaryEnumerator"sv, "internal DictionaryEnumerator(ConcurrentDictionary<TKey, TValue> dictionary) { }"sv, ""sv, 73, -1},
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator"sv, "method"sv, "get_Current"sv, "public override object get_Current() { }"sv, ""sv, 75, -1},
     {"System.Collections.Concurrent.ConcurrentDictionary.DictionaryEnumerator"sv, "method"sv, "get_Entry"sv, "public override DictionaryEntry get_Entry() { }"sv, ""sv, 77, -1},

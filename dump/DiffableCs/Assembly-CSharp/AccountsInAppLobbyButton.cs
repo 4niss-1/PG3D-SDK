@@ -2,7 +2,7 @@
 
 public class AccountsInAppLobbyButton : MonoBehaviour
 {
-	private static AccountsInAppLobbyButton 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static AccountsInAppLobbyButton 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _hint; //Field offset: 0x20
 
@@ -14,6 +14,6 @@ public class AccountsInAppLobbyButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private bool 三三丄丑东丏且且丝() { }
+	private bool 丏专不且丄丞丛丝丟() { }
 
 }

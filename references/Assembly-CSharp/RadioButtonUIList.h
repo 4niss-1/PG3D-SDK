@@ -11,11 +11,11 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "RadioButtonUIList"sv, "internal sealed class RadioButtonUIList : PGBehaviour"sv, ""sv, 3, -1},
     {"RadioButtonUIList"sv, "field"sv, "_pool"sv, "private MiniPoolMonoBehaviour _pool; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"RadioButtonUIList"sv, "field"sv, "_layout"sv, "private WidgetLayout _layout; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"RadioButtonUIList"sv, "field"sv, "丑三丟丘丈丑且丟一"sv, "private List<RadioButtonUI> 丑三丟丘丈丑且丟一; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"RadioButtonUIList"sv, "field"sv, "东丕且丕下下丏丝丑"sv, "private List<RadioButtonUI> 东丕且丕下下丏丝丑; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"RadioButtonUIList"sv, "method"sv, "RadioButtonUIList"sv, "public RadioButtonUIList() { }"sv, ""sv, 11, -1},
-    {"RadioButtonUIList"sv, "method"sv, "一丄丝东丛丈丂丙丝"sv, "internal void 一丄丝东丛丈丂丙丝(int 与丘不丟丅丈丅丆一, int 丈三丟丘世且丐丂丑) { }"sv, ""sv, 13, -1},
-    {"RadioButtonUIList"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 15, -1},
-    {"RadioButtonUIList"sv, "method"sv, "专丞丁东与专不丄丏"sv, "internal void 专丞丁东与专不丄丏() { }"sv, ""sv, 17, -1},
-    {"RadioButtonUIList"sv, "method"sv, "世丒东丏丟丛丏丂丗"sv, "internal void 世丒东丏丟丛丏丂丗(int 与丘不丟丅丈丅丆一, int 丟丟丟三丘丄丘丑上) { }"sv, ""sv, 19, -1},
+    {"RadioButtonUIList"sv, "method"sv, "丌不丁丏丂丟不丌下"sv, "internal void 丌不丁丏丂丟不丌下() { }"sv, ""sv, 13, -1},
+    {"RadioButtonUIList"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(int 世丟下丝万丆丂且与) { }"sv, ""sv, 15, -1},
+    {"RadioButtonUIList"sv, "method"sv, "丗丈丟丞丝丒三丁丁"sv, "internal void 丗丈丟丞丝丒三丁丁(int 丞不丌丘三下世丈世, int 一丆东东丅丅上上不) { }"sv, ""sv, 17, -1},
+    {"RadioButtonUIList"sv, "method"sv, "世丆一丁丝下丏丄下"sv, "internal void 世丆一丁丝下丏丄下(int 丞不丌丘三下世丈世, int 不丂丏与丂丄丁下丙) { }"sv, ""sv, 19, -1},
 }};
 }

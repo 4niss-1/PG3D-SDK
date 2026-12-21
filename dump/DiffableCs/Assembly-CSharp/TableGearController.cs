@@ -10,24 +10,24 @@ public class TableGearController : MonoBehaviour
 		InvisibilityPotion = 3,
 	}
 
-	internal static TableGearController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static TableGearController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	public TimePotionUpdate[] potionLables; //Field offset: 0x20
 	public UITable table; //Field offset: 0x28
 	public UILabel activatePotionLabel; //Field offset: 0x30
-	private String[] 丐丝丑三丝业上与丁; //Field offset: 0x38
-	private String[] 丗丈下世丁丙三丁与; //Field offset: 0x40
-	private float 丕与七东丟一不丆丏; //Field offset: 0x48
+	private String[] 丌且丕丌不丝丟专专; //Field offset: 0x38
+	private String[] 丏且丘业丛丟丂丒专; //Field offset: 0x40
+	private float 七与丛丈丏下丂丙丂; //Field offset: 0x48
 
 	public TableGearController() { }
 
 	private void OnDestroy() { }
 
-	public void ReactivatePotion(string 专丘世丏上东丄七三) { }
+	public void ReactivatePotion(string 丘丂不丅丕与与业丁) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	private void 专丑丑丌且且专丏丂() { }
+	private void 丑丁万与丟丘丁丐与() { }
 
 }

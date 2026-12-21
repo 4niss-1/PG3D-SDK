@@ -16,6 +16,6 @@ internal sealed class TurretControllerScene_Laser : TurretControllerScene_Tower
 
 	public TurretControllerScene_Laser() { }
 
-	protected virtual void 丝丁世丘世上七丙丑() { }
+	protected virtual void 丒三丘丆丛一东专丐() { }
 
 }

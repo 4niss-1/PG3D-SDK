@@ -10,8 +10,8 @@ internal sealed class CalendarProgressCellOpenerView : PGBehaviour
 	private SimpleTweenePlayerSequence animation; //Field offset: 0x60
 	[SerializeField]
 	private float openDelay; //Field offset: 0x68
-	private 丄上专丝三世丗东一 丏世丄丄丁丟世万丛; //Field offset: 0x70
-	protected IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x78
+	private 七万丄丘七丘丅丝丁 丟世丁丄万且万万丑; //Field offset: 0x70
+	protected IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x78
 
 	public CalendarProgressCellOpenerView() { }
 
@@ -21,10 +21,10 @@ internal sealed class CalendarProgressCellOpenerView : PGBehaviour
 
 	public void U_Skip() { }
 
-	private void 与丏丘丞七一丙上三() { }
+	private bool 丂丅业丅丟丗丄下丕() { }
 
-	private bool 丏业一世丟七丈丒上() { }
+	internal void 上丅丝万与丄万一丘(七万丄丘七丘丅丝丁 世上丑丅丛七丏七丂) { }
 
-	internal void 丛丆世丌丄不业丂丆(丄上专丝三世丗东一 丗丞丏与万业丘专业) { }
+	private void 丘丂三三丙东丄丞业() { }
 
 }

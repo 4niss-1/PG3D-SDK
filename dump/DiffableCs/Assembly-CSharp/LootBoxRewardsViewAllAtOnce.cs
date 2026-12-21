@@ -12,12 +12,12 @@ internal sealed class LootBoxRewardsViewAllAtOnce : LootBoxRewardsView
 
 		public <>c() { }
 
-		internal void 丒丝丒丕丐丆丒三丒(UIRect x) { }
+		internal void 丄丁丁丘丛丈且东丙(UIRect x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丕丈丄丂丒丝丌下 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业上万丌东东上丂丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,7 +37,7 @@ internal sealed class LootBoxRewardsViewAllAtOnce : LootBoxRewardsView
 		}
 
 		[DebuggerHidden]
-		public 专丕丈丄丂丒丝丌下(int <>1__state) { }
+		public 业上万丌东东上丂丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -77,18 +77,18 @@ internal sealed class LootBoxRewardsViewAllAtOnce : LootBoxRewardsView
 
 	public LootBoxRewardsViewAllAtOnce() { }
 
-	private void 下丐丒且丈丅不丟丄() { }
+	[IteratorStateMachine(typeof(业上万丌东东上丂丘))]
+	protected virtual IEnumerator 下丏七丙丟下丘丏世() { }
 
-	private void 丏丙丞三丆丅业丗上() { }
-
-	internal virtual void 专丞丁东与专不丄丏() { }
-
-	internal virtual void 世丅专与且万丌丗七(与与丂丝丝下丌丅上 下丏丕专丕丞世与丄) { }
+	internal virtual void 丌不丁丏丂丟不丌下() { }
 
 	[CompilerGenerated]
-	private void 丝丐丕丈东丌一世丌() { }
+	private void 不丗丆丒丏丈丆丒丙() { }
 
-	[IteratorStateMachine(typeof(专丕丈丄丂丒丝丌下))]
-	protected virtual IEnumerator 丟七万丄丏丈丘丗丛() { }
+	private void 丐上丞不业丏下丗丆() { }
+
+	private void 丕一丌三上上专丏丆() { }
+
+	internal virtual void 丘丅业丅不丑丟丗丟(丌七三丘丁上丞丅丄 业丄丞丙丐业丕下世) { }
 
 }

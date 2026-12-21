@@ -6,24 +6,24 @@ public class NewsLobbyController : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<业丅不丗业下一丑丞, Boolean> <>9__48_0; //Field offset: 0x8
-		public static Func<业丅不丗业下一丑丞, Boolean> <>9__48_1; //Field offset: 0x10
+		public static Func<丐丏丘丆业不丏七丆, Boolean> <>9__48_0; //Field offset: 0x8
+		public static Func<丐丏丘丆业不丏七丆, Boolean> <>9__48_1; //Field offset: 0x10
 		public static Func<MonoBehaviour, MailBoxScrollItem> <>9__69_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 七三且上三丄丞丟丟(业丅不丗业下一丑丞 x) { }
+		internal bool 一丁世丒丏业与丂丄(丐丏丘丆业不丏七丆 x) { }
 
-		internal bool 下丄上丂且专丙丑丑(业丅不丗业下一丑丞 x) { }
+		internal MailBoxScrollItem 三丆与万丟丙世丆丗(MonoBehaviour x) { }
 
-		internal MailBoxScrollItem 丝丒丌丟丘丟三丝三(MonoBehaviour x) { }
+		internal bool 丙丈丗丝丐丈七丌东(丐丏丘丆业不丏七丆 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丄丑一与丛丝与丑丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且下丒且下不世丗下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -49,7 +49,7 @@ public class NewsLobbyController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丑一与丛丝与丑丝(int <>1__state) { }
+		public 且下丒且下不世丗下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,7 +68,46 @@ public class NewsLobbyController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丂丘一丟万万丈专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丛丛丒万丄三丑丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public NewsLobbyController <>4__this; //Field offset: 0x20
+		public bool saveCurrentMessage; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丘丛丛丒万丄三丑丛(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丛万七丆丂世丌丑专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -89,7 +128,7 @@ public class NewsLobbyController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丂丘一丟万万丈专(int <>1__state) { }
+		public 丛万七丆丂世丌丑专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -107,61 +146,22 @@ public class NewsLobbyController : PGBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丗丒丐七丈世丗丄世 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public NewsLobbyController <>4__this; //Field offset: 0x20
-		public bool saveCurrentMessage; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丗丒丐七丈世丗丄世(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	internal const int 丑一丒业丟丒丏专七; //Field offset: 0x0
-	private const int 业世丁丁七丒丗七丑; //Field offset: 0x0
-	private const string 丞丂丟丂丂下丞专丐; //Field offset: 0x0
-	internal static NewsLobbyController 丘下一丐丕丑与东丝; //Field offset: 0x0
-	private readonly List<Object> 丞且丕七专不丌丆丙; //Field offset: 0x50
-	private readonly List<CellMailBoxReward> 世丂丕丌丑丝丂世三; //Field offset: 0x58
-	private readonly Dictionary<丕丏丟世丝东三七丝, String> 丗丗丌且丏丌丐下东; //Field offset: 0x60
-	private readonly Dictionary<丕丏丟世丝东三七丝, String> 丞丕丈丝丘丐丘丞丐; //Field offset: 0x68
-	private MailBoxFullContent 丂丌丂七世三丕丐丐; //Field offset: 0x70
+	internal const int 三东不丅丏东三七七; //Field offset: 0x0
+	private const int 丑丁丞且世丙且三业; //Field offset: 0x0
+	private const string 丌一三丗丄下丄业丘; //Field offset: 0x0
+	internal static NewsLobbyController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
+	private readonly List<Object> 丕丌丑丐丆且丝丆丄; //Field offset: 0x50
+	private readonly List<CellMailBoxReward> 丌丗丂丈丌专不丛丛; //Field offset: 0x58
+	private readonly Dictionary<丂丐专丟丟世丈丝东, String> 丈一丌七丘上万丟专; //Field offset: 0x60
+	private readonly Dictionary<丂丐专丟丟世丈丝东, String> 且三丁世且东上丐丝; //Field offset: 0x68
+	private MailBoxFullContent 丏丝丝下丏丌丙丙丏; //Field offset: 0x70
 	[CanBeNull]
-	private 业丅不丗业下一丑丞 丘与东七三不三丏丏; //Field offset: 0x78
-	private MailBoxScrollItem 丏与丙与且丁丛与丘; //Field offset: 0x80
-	private bool 丘与丁东丐不丝上丟; //Field offset: 0x88
-	private 丑丑丗丂丝丗丕三专 丏丂丆上东下丌东丙; //Field offset: 0x8C
-	private Dictionary<丕丏丟世丝东三七丝, Texture> 丁三丁丛三不丙不世; //Field offset: 0x98
-	private Coroutine 丂丈丏丁专丞丏丑丞; //Field offset: 0xA0
+	private 丐丏丘丆业不丏七丆 丄上世与下丁业丐不; //Field offset: 0x78
+	private MailBoxScrollItem 一专丐丙不业丏丛下; //Field offset: 0x80
+	private bool 丑上专丄三丏丐世且; //Field offset: 0x88
+	private 丅丂丈丄丆丟专丟万 下三东业业丑丅且丅; //Field offset: 0x8C
+	private Dictionary<丂丐专丟丟世丈丝东, Texture> 与丟丙丘丐且丈与上; //Field offset: 0x98
+	private Coroutine 丙丝丐万万丘丗丑丈; //Field offset: 0xA0
 	[SerializeField]
 	private GiftUnpackFullContent _giftUnpackFullContent; //Field offset: 0xA8
 	[SerializeField]
@@ -176,7 +176,7 @@ public class NewsLobbyController : PGBehaviour
 	private MonoBehaviourListUI _cellsListUi; //Field offset: 0xD0
 	[SerializeField]
 	private ScrollViewHelper _cellScrollViewHelper; //Field offset: 0xD8
-	private int 丕丈东丒丅丘丏丗下; //Field offset: 0xE0
+	private int 上丝丑丅下丆万且万; //Field offset: 0xE0
 	[SerializeField]
 	internal List<ShareButtonMailbox> ShareButtons; //Field offset: 0xE8
 	public string currentURL; //Field offset: 0xF0
@@ -187,7 +187,7 @@ public class NewsLobbyController : PGBehaviour
 	public List<MailBoxScrollItem> mailBoxItems; //Field offset: 0x118
 	public UIScrollView fullNewsScroll; //Field offset: 0x120
 
-	private MailBoxFullContent 丐丛丟七丘业丐丁丄
+	private MailBoxFullContent 世丈丂丑一丞丕七丂
 	{
 		private get { } //Length: 500
 	}
@@ -206,73 +206,73 @@ public class NewsLobbyController : PGBehaviour
 
 	public void OnURLClick() { }
 
-	private void 七一业丁丒且丈丘业(bool 丞丟丙丅下万丒丙七) { }
+	private void 一丌丙丗万丆与世东(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑, MailBoxFullContent 与丌丞万业三不万上, MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	[IteratorStateMachine(typeof(丗丒丐七丈世丗丄世))]
-	private IEnumerator 丄一上丏丅丐丗世业(bool 丆丂丞且专不业七业 = false) { }
+	private void 一与丗丈丁丂丏丟丛(丏与世业丛万丄丝丗 丏丂丈丞丏丂丝丅丙, GiftUnpackFullContent 与丌丞万业三不万上) { }
 
-	internal void 丈丁丒东丟三丁丝丄(int 东三丑丗丟丟丑丘与, MailBoxScrollItem 东丑丂丌与丛丗丕丛) { }
+	internal void 一丏丁丝东丂丞七丒(bool 丟丘东世世丝与下丅 = false) { }
 
-	private void 丈丆丐与丒丏东丏丏(List<Object> 不世万丏丁丁丅丒万) { }
+	private void 丂不丒丐世丌万丛丂() { }
 
-	internal Texture 上丏且丞丑丄专专万(丕丏丟世丝东三七丝 一丙丈丘丆丟上一丈) { }
+	internal static string 丂丏丙七丂丗与丂丕() { }
 
-	private void 下一丒丕丒丅丕丘一() { }
+	private void 七东丟丏丝不丈且丄(int 世丟下丝万丆丂且与) { }
 
-	private void 下丝下一下丘丕丂万(string 丛丗丛丘丕丛丌丁丞) { }
+	private void 丅丁丑专丒丟丈丝世() { }
 
-	private void 下丝丘丂丁上丆丟丛(MailBoxScrollItem 丈三丄一专丌一不丙) { }
+	private void 丅七丟丌丆丆丑专丐() { }
 
-	private void 与丏专专丗专丅丙丛() { }
+	private void 丆丌丁丅丐且丅万丝() { }
 
-	internal string 与且丆下丆专万一丆(丕丏丟世丝东三七丝 一丙丈丘丆丟上一丈) { }
+	private void 丆专丙业七七丌七专(MailBoxFullContent 与丌丞万业三不万上, MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	[IteratorStateMachine(typeof(丄丑一与丛丝与丑丝))]
-	private IEnumerator 丏专业丒七丌与七下(int 丘丑且世业七下丑丌, string 丆丌下且丑丒下丁业, MailBoxFullContent 丆丁丕丏业丗丏丈丗, MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	private void 丆且东东世丟丐丈丝() { }
 
-	private void 丐丄下丏丞专丗世丆(MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	internal static void 丆丕万丐丅丂七丌不(int 丝丑万业丏丁专与下, int 丘业世不丒丙丛丙丟, int 业东专三丈丛上万丈, int 不万丆丝丂丈丐丌一) { }
 
-	private void 丐与丗丘丆丈专一东(七万七丛丛丕丗丝万 丂下七不丌丘东丘丙, GiftUnpackFullContent 丆丁丕丏业丗丏丈丗) { }
+	[IteratorStateMachine(typeof(丘丛丛丒万丄三丑丛))]
+	private IEnumerator 万丌东丆丘与下三丐(bool 丟丘东世世丝与下丅 = false) { }
 
-	internal static void 丐世专丑丐丁丄丏丆(int 专丞丁丂丙丌丅丌丈, int 东世一丁丏丛丙专丏, int 丄丑丞一上丝且丌不, int 丌业丆丘丝丒丄丝丈) { }
+	private void 万丗丙丗世世丅不万(MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	private void 丑上不且丘丏丗丂丂(业丅不丗业下一丑丞 上丂丞上丆与丒丟与, MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	private void 万丛与东丆业丝下七(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private static List<Object> 丑且丅丁丒且万三丆() { }
+	private void 丈丅丒上丕丈万世专(string 世丟丒丙丗丛丗丏丝) { }
 
-	private void 丑东丗丗丒丅丈丆下() { }
+	internal Texture 三一丘丝业丂且七丟(丂丐专丟丟世丈丝东 且世下下丅丆丄丅与) { }
 
-	private void 丒丁丘丟丑丌丌丒丛(MailBoxFullContent 丆丁丕丏业丗丏丈丗, MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	private void 三丏业丄丒丁丑丟丏(List<Object> 不丗丝丐一东丐上与) { }
 
-	private void 专上丄丆万丈世业丝(MailBoxScrollItem 丝一丑丄丅丏不丐丗, 七万七丛丛丕丗丝万 丂下七不丌丘东丘丙) { }
+	private void 不丝丘业万丈丗丘与(MailBoxScrollItem 丝丟下万万丐丄世丐) { }
 
-	private void 专丕世丒丈丌不不丝() { }
+	internal void 丏丘丟东丗专丗丙丄(int 丄三东丂丘丅丅丄一, MailBoxScrollItem 丂丟丄丝丈与下下万) { }
 
-	private void 丗丞七丗丐专丂世与() { }
+	private void 丑专丏丒丄不丅世丒() { }
 
-	private void 丕三业东且丕万七丒(业丅不丗业下一丑丞 上丂丞上丆与丒丟与, MailBoxFullContent 丆丁丕丏业丗丏丈丗, MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	private void 丑丕丒且丅丆世丘丅(bool 丒丂丐丘丂三丅丐丕, MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	internal void 丕下丁丟丕一东下万(bool 丆丂丞且专不业七业 = false) { }
+	private void 丕一丗与丂丁东丁世(MailBoxScrollItem 丂业且丞万丒且丕丘, 丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑) { }
 
-	private void 丘丑丌丝与且丐丞丛() { }
+	[IteratorStateMachine(typeof(且下丒且下不世丗下))]
+	private IEnumerator 丕丂丐丐丌丏丌丑一(int 丗丅丌丌业上业三专, string 丏丁且七丂丙丐东丂, MailBoxFullContent 与丌丞万业三不万上, MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	private MailBoxFullContent 丘丙丗丆三与丞与不() { }
+	private void 丕下万世丄世丆丟丁() { }
 
-	[IteratorStateMachine(typeof(丈丂丘一丟万万丈专))]
-	private IEnumerator 业丈丒丂丞丕丕丑丗() { }
+	internal string 丕丌丞丑丞丁丛业七(丂丐专丟丟世丈丝东 且世下下丅丆丄丅与) { }
 
-	private void 业丛丝七丙三丟丏丗(bool 丞丟丙丅下万丒丙七, MailBoxChildFullContet 一丘丘丏丝丅丒丒业) { }
+	private void 丕丐丘丗丞专丘丒丛(丐丏丘丆业不丏七丆 丕丘东丌丗丑丕不丑, MailBoxChildFullContet 丟丗且丘丆丁丘丛下) { }
 
-	private void 丛上丗不不三丄丁丗(int 丗丟世下不不丂丄丁) { }
+	internal static bool 丛丈丗丐不丝丈丘丏(丂丐专丟丟世丈丝东 且世下下丅丆丄丅与, string 不丏丟丆且与东丞东 = "") { }
 
-	internal static bool 东不三丕万丛丑丙三(丕丏丟世丝东三七丝 一丙丈丘丆丟上一丈, string 丒业世丝不七丗丑丒 = "") { }
+	private MailBoxFullContent 东丙专不丌丁七万丅() { }
 
-	private void 东东与七丌上丘不丐() { }
+	private static List<Object> 丝丄丈丁丛丗丈丐专() { }
 
-	private void 丝且丌丝丐世丟一丞(MailBoxScrollItem 丝一丑丄丅丏不丐丗, 业丅不丗业下一丑丞 上丂丞上丆与丒丟与) { }
+	private void 丞丒丟世丏万丐不上(MailBoxScrollItem 丂业且丞万丒且丕丘, 丏与世业丛万丄丝丗 丏丂丈丞丏丂丝丅丙) { }
 
-	internal static string 丝丛与不七且东专丗() { }
+	private void 丟七与一且世万丛上(SmartUiGrid 丕丆丈丟丈丐丂专不, GameObject 丆丅丐丌丄世丁丟且, OfferItem 丄世丗丌丂丗丙丅丞, bool 与丒丗丈丟三丞七且) { }
 
-	private void 丟丟三丈丌业丈东丂(SmartUiGrid 且丂七且丅下丐丞丕, GameObject 丄业丑业丂丕下丈与, OfferItem 丘丑丐丁丈东丈东丕, bool 丐丙专一东丟丕丑丞) { }
+	[IteratorStateMachine(typeof(丛万七丆丂世丌丑专))]
+	private IEnumerator 丟丝丂丆一丁丐丛不() { }
 
 }

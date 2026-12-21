@@ -16,11 +16,11 @@ internal sealed class ItemCraftBarView : PGBehaviour
 	public UILabel _infoLabel; //Field offset: 0xA8
 	public bool hideIfCrafted; //Field offset: 0xB0
 	public bool disableAnimation; //Field offset: 0xB1
-	private 丟七世丄一世一丘上 东三专上业万丏丙丞; //Field offset: 0xB8
-	private 上丕丂业丈丐七丆上 下丑丏东丘丈丌万东; //Field offset: 0xC0
-	private Action 丘业丏丞丁业丘丗七; //Field offset: 0x100
+	private 一丟丙与丝丛不丈且 丞丝丏丙丆世丝丁丘; //Field offset: 0xB8
+	private 七丗丛丁丗与三不万 世丆丆丑丐丌三且丝; //Field offset: 0xC0
+	private Action 不七不丗与世丝丑业; //Field offset: 0x100
 
-	internal Action 三一丘专上上丑丆丏
+	internal Action 丛下三专丘丌上上丂
 	{
 		internal get { } //Length: 8
 		internal set { } //Length: 165
@@ -28,24 +28,24 @@ internal sealed class ItemCraftBarView : PGBehaviour
 
 	public ItemCraftBarView() { }
 
-	private bool 丅万丘万丐丟丁丐下() { }
+	private void 万且丈丏丟丂且丞丘() { }
 
-	private bool 万丄下丐专三丆丞丟(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	private void 丈业上丁丅上丂丒一() { }
 
-	internal void 上且丑丁丕上丛丐丙(Action 丞丟丙丅下万丒丙七) { }
+	private bool 不丗丝世与上丏上丕(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	private void 丌丟丟丒专丟丆一丝() { }
+	internal Action 丒专三丟专上丄丙丘() { }
 
-	internal Action 丐世专丕丞丝丅丛丒() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 专丌专丙丅丆丐上丑(与专七丒七丆丒丏七 不丌丅丑丝三丐丑世) { }
 
-	private void 且丂丝丂且丅丙丁丑() { }
+	internal void 且与业丒业丐三丒东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 且丄丑与丟万七丞丛(丞丌丞业下七丈丂丁 丗丗东丅丝丆丗且七) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆, Action 丐东丙丕丐丞东业丕 = null) { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东, Action 且三丈丝丆世丙丄丕 = null) { }
+	private bool 丝丑与丐且三三丕丒() { }
 
-	private void 东七丟丈丞丝丄丞丐() { }
+	private void 丞丝七一万丙丝丕丂() { }
 
 }

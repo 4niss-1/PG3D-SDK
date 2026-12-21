@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/EventBonusHeadZone.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany"sv, "class"sv, "EventBonusHeadZone"sv, "public class EventBonusHeadZone : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.EventBonusHeadZone"sv, "field"sv, "世三与丙不丟丅七七"sv, "internal static List<EventBonusHeadZone> 世三与丙不丟丅七七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.EventBonusHeadZone"sv, "field"sv, "万上东丄一丌与丝丘"sv, "internal static List<EventBonusHeadZone> 万上东丄一丌与丝丘; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.EventBonusHeadZone"sv, "field"sv, "_team"sv, "protected int _team; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"PGCompany.EventBonusHeadZone"sv, "field"sv, "_radius"sv, "protected float _radius; //Field offset: 0x2C"sv, "[SerializeField]"sv, 9, 44},
     {"PGCompany.EventBonusHeadZone"sv, "field"sv, "_height"sv, "protected float _height; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
-    {"PGCompany.EventBonusHeadZone"sv, "property"sv, "业丁丕下丁世丑丑丂"sv, "internal int 业丁丕下丁世丑丑丂"sv, ""sv, 13, -1},
-    {"PGCompany.EventBonusHeadZone.业丁丕下丁世丑丑丂"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 15, -1},
+    {"PGCompany.EventBonusHeadZone"sv, "property"sv, "一丁业丈丈业丕不丐"sv, "internal int 一丁业丈丈业丕不丐"sv, ""sv, 13, -1},
+    {"PGCompany.EventBonusHeadZone.一丁业丈丈业丕不丐"sv, "accessor"sv, "get"sv, "internal get { } //Length: 4"sv, ""sv, 15, -1},
     {"PGCompany.EventBonusHeadZone"sv, "method"sv, "EventBonusHeadZone"sv, "private static EventBonusHeadZone() { }"sv, ""sv, 18, -1},
     {"PGCompany.EventBonusHeadZone"sv, "method"sv, "EventBonusHeadZone"sv, "public EventBonusHeadZone() { }"sv, ""sv, 20, -1},
     {"PGCompany.EventBonusHeadZone"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 22, -1},
     {"PGCompany.EventBonusHeadZone"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 24, -1},
     {"PGCompany.EventBonusHeadZone"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 26, -1},
-    {"PGCompany.EventBonusHeadZone"sv, "method"sv, "一丑丙丑世且丂东丟"sv, "protected override void 一丑丙丑世且丂东丟() { }"sv, ""sv, 28, -1},
-    {"PGCompany.EventBonusHeadZone"sv, "method"sv, "丙丝丆东一丆丕与不"sv, "internal int 丙丝丆东一丆丕与不() { }"sv, ""sv, 30, -1},
+    {"PGCompany.EventBonusHeadZone"sv, "method"sv, "丁丈世丅丈丅东丑丂"sv, "internal int 丁丈世丅丈丅东丑丂() { }"sv, ""sv, 28, -1},
+    {"PGCompany.EventBonusHeadZone"sv, "method"sv, "且专业一丝丕万丆丏"sv, "protected override void 且专业一丝丕万丆丏() { }"sv, ""sv, 30, -1},
 }};
 }

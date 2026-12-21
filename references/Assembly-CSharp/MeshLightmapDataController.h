@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MeshLightmapDataController.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "MeshLightmapDataController"sv, "public class MeshLightmapDataController : MonoBehaviour"sv, "[RequireComponent(typeof(MeshRenderer))]"sv, 4, -1},
-    {"MeshLightmapDataController"sv, "field"sv, "丙丆丗丘丗三七一丗"sv, "private static List<MeshLightmapDataController> 丙丆丗丘丗三七一丗; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"MeshLightmapDataController"sv, "field"sv, "丅且丝丏万丂丌丐丆"sv, "internal static Dictionary<Int32, Int32> 丅且丝丏万丂丌丐丆; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"MeshLightmapDataController"sv, "field"sv, "丏且业与丄丅丅七东"sv, "private static List<MeshLightmapDataController> 丏且业与丄丅丅七东; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"MeshLightmapDataController"sv, "field"sv, "丛业世丈专丞一丙丑"sv, "internal static Dictionary<Int32, Int32> 丛业世丈专丞一丙丑; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"MeshLightmapDataController"sv, "field"sv, "groupIndex"sv, "public int groupIndex; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"MeshLightmapDataController"sv, "field"sv, "m_lightmapScaleOffset"sv, "public Vector4 m_lightmapScaleOffset; //Field offset: 0x24"sv, ""sv, 9, 36},
-    {"MeshLightmapDataController"sv, "field"sv, "三下东丗丘七业丁业"sv, "private MeshRenderer 三下东丗丘七业丁业; //Field offset: 0x38"sv, ""sv, 10, 56},
+    {"MeshLightmapDataController"sv, "field"sv, "丌丛丅丄丕世丝世一"sv, "private MeshRenderer 丌丛丅丄丕世丝世一; //Field offset: 0x38"sv, ""sv, 10, 56},
     {"MeshLightmapDataController"sv, "field"sv, "lightmap"sv, "public Texture2D lightmap; //Field offset: 0x40"sv, ""sv, 11, 64},
     {"MeshLightmapDataController"sv, "method"sv, "MeshLightmapDataController"sv, "private static MeshLightmapDataController() { }"sv, ""sv, 13, -1},
     {"MeshLightmapDataController"sv, "method"sv, "MeshLightmapDataController"sv, "public MeshLightmapDataController() { }"sv, ""sv, 15, -1},
     {"MeshLightmapDataController"sv, "method"sv, "SaveLmUvScale"sv, "public void SaveLmUvScale() { }"sv, ""sv, 17, -1},
     {"MeshLightmapDataController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 19, -1},
-    {"MeshLightmapDataController"sv, "method"sv, "不丛丕一丙丒丅丑丌"sv, "private void 不丛丕一丙丒丅丑丌() { }"sv, ""sv, 21, -1},
-    {"MeshLightmapDataController"sv, "method"sv, "与下丝丑上丄一丒丈"sv, "private bool 与下丝丑上丄一丒丈(int 万丈丆上专世丑上万) { }"sv, ""sv, 23, -1},
-    {"MeshLightmapDataController"sv, "method"sv, "丐丕七一丂业七世万"sv, "private void 丐丕七一丂业七世万() { }"sv, ""sv, 25, -1},
-    {"MeshLightmapDataController"sv, "method"sv, "业不一与丙丑万与丘"sv, "internal static ValueTuple<Boolean, Texture2D> 业不一与丙丑万与丘(int 丘丄丒三不丒丑丞丝, Texture2D 不丆世丝丒丞丒万且) { }"sv, ""sv, 27, -1},
-    {"MeshLightmapDataController"sv, "method"sv, "丝丞丄下丝且丞丙丒"sv, "private void 丝丞丄下丝且丞丙丒() { }"sv, ""sv, 29, -1},
+    {"MeshLightmapDataController"sv, "method"sv, "丁不丆丕业丞三上七"sv, "private void 丁不丆丕业丞三上七() { }"sv, ""sv, 21, -1},
+    {"MeshLightmapDataController"sv, "method"sv, "丄丁一丒一丅业丝丒"sv, "private void 丄丁一丒一丅业丝丒() { }"sv, ""sv, 23, -1},
+    {"MeshLightmapDataController"sv, "method"sv, "万七不丗上丏丘丄与"sv, "private void 万七不丗上丏丘丄与() { }"sv, ""sv, 25, -1},
+    {"MeshLightmapDataController"sv, "method"sv, "丘下丆丂丅东丁丞丞"sv, "private bool 丘下丆丂丅东丁丞丞(int 且丁丗丑丈专丄丙丐) { }"sv, ""sv, 27, -1},
+    {"MeshLightmapDataController"sv, "method"sv, "东丛丄丝且世丝一丁"sv, "internal static ValueTuple<Boolean, Texture2D> 东丛丄丝且世丝一丁(int 丙丁丟丏万专与且丑, Texture2D 上丞丁丝丞上丆世业) { }"sv, ""sv, 29, -1},
 }};
 }

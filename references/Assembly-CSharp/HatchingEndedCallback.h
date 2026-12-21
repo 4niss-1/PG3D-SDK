@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HatchingEndedCallback.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "HatchingEndedCallback"sv, "public class HatchingEndedCallback : MonoBehaviour"sv, ""sv, 3, -1},
-    {"HatchingEndedCallback"sv, "field"sv, "不丄东丟丌丒丆丒丞"sv, "private static Action 不丄东丟丌丒丆丒丞; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"HatchingEndedCallback"sv, "event"sv, "不丄东丟丌丒丆丒丞"sv, "internal static event Action 不丄东丟丌丒丆丒丞"sv, ""sv, 8, -1},
-    {"HatchingEndedCallback.不丄东丟丌丒丆丒丞"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"HatchingEndedCallback.不丄东丟丌丒丆丒丞"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"HatchingEndedCallback"sv, "field"sv, "丅一丘东丕丙丂万丁"sv, "private static Action 丅一丘东丕丙丂万丁; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"HatchingEndedCallback"sv, "event"sv, "丅一丘东丕丙丂万丁"sv, "internal static event Action 丅一丘东丕丙丂万丁"sv, ""sv, 8, -1},
+    {"HatchingEndedCallback.丅一丘东丕丙丂万丁"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"HatchingEndedCallback.丅一丘东丕丙丂万丁"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"HatchingEndedCallback"sv, "method"sv, "HatchingEndedCallback"sv, "public HatchingEndedCallback() { }"sv, ""sv, 16, -1},
     {"HatchingEndedCallback"sv, "method"sv, "HatchingCompleted"sv, "public void HatchingCompleted() { }"sv, ""sv, 18, -1},
-    {"HatchingEndedCallback"sv, "method"sv, "下上丕丌丐上丒不专"sv, "internal static void 下上丕丌丐上丒不专(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 21, -1},
-    {"HatchingEndedCallback"sv, "method"sv, "丒丗丆三丙东丕丌丗"sv, "internal static void 丒丗丆三丙东丕丌丗(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 24, -1},
+    {"HatchingEndedCallback"sv, "method"sv, "丗丟丛丏丏世丟东一"sv, "internal static void 丗丟丛丏丏世丟东一(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 21, -1},
+    {"HatchingEndedCallback"sv, "method"sv, "且且不上丁丒丂一丘"sv, "internal static void 且且不上丁丒丂一丘(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 24, -1},
 }};
 }

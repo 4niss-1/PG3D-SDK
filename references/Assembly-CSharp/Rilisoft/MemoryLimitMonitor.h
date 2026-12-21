@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/MemoryLimitMonitor.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"Rilisoft"sv, "class"sv, "MemoryLimitMonitor"sv, "internal sealed class MemoryLimitMonitor : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "丈专且一专不三丛丟"sv, "private int 丈专且一专不三丛丟; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "且丒丛世一丗丒下丈"sv, "private long 且丒丛世一丗丒下丈; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "一丘且丏丟万丝专业"sv, "private long 一丘且丏丟万丝专业; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "丐东业世丆丆与七业"sv, "private string 丐东业世丆丆与七业; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "丘万丑丈一与丗丒丘"sv, "private int 丘万丑丈一与丗丒丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "下丗丟七下七万与且"sv, "private long 下丗丟七下七万与且; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "丑丘丆东丆丁东丙丟"sv, "private long 丑丘丆东丆丁东丙丟; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"Rilisoft.MemoryLimitMonitor"sv, "field"sv, "世丅丄万不丑丑丕不"sv, "private string 世丅丄万不丑丑丕不; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"Rilisoft.MemoryLimitMonitor"sv, "method"sv, "MemoryLimitMonitor"sv, "public MemoryLimitMonitor() { }"sv, ""sv, 10, -1},
-    {"Rilisoft.MemoryLimitMonitor"sv, "method"sv, "世丕丑丁丆丁丙与一"sv, "private static int 世丕丑丁丆丁丙与一(TextureFormat 丗三丌丄业下丄丑不) { }"sv, ""sv, 12, -1},
+    {"Rilisoft.MemoryLimitMonitor"sv, "method"sv, "丈丈专丝丟丛丛专丙"sv, "private static int 丈丈专丝丟丛丛专丙(TextureFormat 三世上丌且丂丑世一) { }"sv, ""sv, 12, -1},
 }};
 }

@@ -75,7 +75,7 @@ public class ConcurrentQueue : IEnumerable<T>, IEnumerable, ICollection, IReadOn
 
 		internal int FreezeOffset
 		{
-			internal get { } //Length: 28
+			internal get { } //Length: 312
 		}
 
 		public Segment(int boundedLength) { }

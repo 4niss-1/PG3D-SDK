@@ -2,45 +2,45 @@
 
 public sealed class LeaderboardsController : Singleton<LeaderboardsController>
 {
-	[JsonObject(MemberSerialization::OptIn (1))]
-	private sealed class 不丛丗丙上与三丅世
-	{
-		[JsonProperty("d")]
-		internal Dictionary<RatingLeague, List`1<TournamentPlayer>> data; //Field offset: 0x10
-
-		public 不丛丗丙上与三丅世() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 丘且万上丂丘万丐丛
+	private sealed class 丈丏丏丐东丝七丄丄
 	{
 		public bool pullClans; //Field offset: 0x10
 		public bool pullShortPlayersTop; //Field offset: 0x11
 		public RatingLeague pullFullPlayersTopForLeague; //Field offset: 0x14
 
-		public 丘且万上丂丘万丐丛() { }
+		public 丈丏丏丐东丝七丄丄() { }
 
-		internal bool 丏丅业专丘七与下丕() { }
+		internal bool 七丗丂丂丗丌万七丈() { }
 
-		internal bool 且丐丕三世丄世丗与() { }
+		internal bool 丒上丞一丄不三万丐() { }
 
-		internal bool 业且丂不丙且不与七() { }
+		internal bool 丒丗丄丒一丂世丌万() { }
 
 	}
 
-	private const int 三丕丛三丛万丙世丕; //Field offset: 0x0
-	private const int 丕丈丘丈丂三丙与上; //Field offset: 0x0
-	[CompilerGenerated]
-	private static Action 丞东丗丄专三世上七; //Field offset: 0x0
-	private const string 丅上丗丒丈且下丛丝; //Field offset: 0x0
-	private const string 且丛丄东丕丛东丕专; //Field offset: 0x0
-	private const string 专三丏东万丏下丑东; //Field offset: 0x0
-	private const string 丘丙丁三不丘三且三; //Field offset: 0x0
-	private List<不专丛丑上不丞上东> 专丗丄一丐丙三万丘; //Field offset: 0x20
-	private 不丛丗丙上与三丅世 丘上三丁且下丂丑丘; //Field offset: 0x28
+	[JsonObject(MemberSerialization::OptIn (1))]
+	private sealed class 与丕丟丝世丂丆与下
+	{
+		[JsonProperty("d")]
+		internal Dictionary<RatingLeague, List`1<TournamentPlayer>> data; //Field offset: 0x10
 
-	internal static event Action 丞东丗丄专三世上七
+		public 与丕丟丝世丂丆与下() { }
+
+	}
+
+	private const int 丄丒与丆丅一丅丘丌; //Field offset: 0x0
+	private const int 一丐业丏丕丘七东丅; //Field offset: 0x0
+	[CompilerGenerated]
+	private static Action 丝且丕业专丘与丏业; //Field offset: 0x0
+	private const string 一丆且丏丘一且丂万; //Field offset: 0x0
+	private const string 万丁上丝丗丒丏丕丟; //Field offset: 0x0
+	private const string 与丆丙丌世不东丝下; //Field offset: 0x0
+	private const string 东丒丄丝丞丅下专丒; //Field offset: 0x0
+	private List<丟丅下世丗丏丛丅与> 且世一专东丌与业下; //Field offset: 0x20
+	private 与丕丟丝世丂丆与下 专三七不七七丝一丁; //Field offset: 0x28
+
+	internal static event Action 丝且丕业专丘与丏业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -50,38 +50,38 @@ public sealed class LeaderboardsController : Singleton<LeaderboardsController>
 
 	public LeaderboardsController() { }
 
-	private void 七下丐丝世丑丏丒万() { }
+	internal void 丁七东下万下万业丝() { }
 
-	private void 丄三不且丆下与丗上(Dictionary<String, Object> 下业丏丐丒丙丐丐东) { }
+	private void 丁丗丄一丈丘与丝丄(Dictionary<String, Object> 世一下丝与丛上丗不) { }
 
-	private void 丆七丌一丁丒丁丌丘(bool 不不与且丄丑丘下东, bool 丟下丂上世丒丅专丈, RatingLeague 丈下丂丌丈不丌丙东) { }
+	private void 丄丞业一万一且下丙(bool 丝丛丙丅七丘世丝丘, bool 万丌一丏丅丂世丅上, RatingLeague 丁丟三与丐丐丙丐世) { }
 
-	internal void 丌丕丘丅业一丘丑世() { }
-
-	internal static List<不专丛丑上不丞上东> 与丘丙丏丅专且丏丙(List<Object> 丕丙丐三丁丑丆下丙) { }
-
-	internal void 丐一丘万丌丆丆丐七() { }
-
-	private void 丐丐丘丒下丁丂专丑(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
-
-	private void 丐丛丛专丅丞丙丅丈(List<Object> 业丐丙丟丝丞三丄丐) { }
-
-	internal void 丗丑丕业丏丆七与一(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 万丂上业且不与丞丅() { }
 
 	[CompilerGenerated]
-	internal static void 丘丘丘一世世丞上世(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丌丅专丏丅丟业世丂(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal List<不专丛丑上不丞上东> 丙丁丐丂七下与专万() { }
+	internal void 与丂丆丛丟东不专专(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private void 丙上丙专不丐丂丈世() { }
+	private void 丗丕丟下专七东丞丏(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
+
+	private static string 且丞丕丐三专一丘不(RatingLeague 业丒上丟丕丄丄一丂) { }
+
+	internal void 丕与世七与丞丌丙业() { }
+
+	internal List<丟丅下世丗丏丛丅与> 丘七丌一丈不丅万丏() { }
+
+	private Dictionary<RatingLeague, List`1<TournamentPlayer>> 丙且丌丄丗丕丆专业(Dictionary<String, Object> 世业丛丗上丄丅三丈) { }
+
+	private void 丛丄七业世丆丕丗丘() { }
+
+	internal Dictionary<RatingLeague, List`1<TournamentPlayer>> 丛丕万上下万丒下下() { }
+
+	private void 丝且丂丏丞丏丁且丙(List<Object> 丅丂丁丒丁丟不下万) { }
+
+	internal static List<丟丅下世丗丏丛丅与> 丞丒三东业丘丂丄丛(List<Object> 且丙专三丏丄丌七丅) { }
 
 	[CompilerGenerated]
-	internal static void 业三丟丅丏丘上丄且(Action 丞丟丙丅下万丒丙七) { }
-
-	internal Dictionary<RatingLeague, List`1<TournamentPlayer>> 丛丆丁丗七丞业七丅() { }
-
-	private static string 丛世丌丒丁世丙丌丑(RatingLeague 丟丅丄与专上丆丙三) { }
-
-	private Dictionary<RatingLeague, List`1<TournamentPlayer>> 丛丝东丁丆丛专七不(Dictionary<String, Object> 丆丈七丁丒东丝丝丅) { }
+	internal static void 丟丐东上不万世丕世(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,7 +3,7 @@
 public class SlowLoadingBannerController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒丅丕丂丛丞丂丐世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丈丙三与东下丛上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class SlowLoadingBannerController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒丅丕丂丛丞丂丐世(int <>1__state) { }
+		public 世丈丙三与东下丛上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,10 +42,10 @@ public class SlowLoadingBannerController : MonoBehaviour
 
 	}
 
-	private const float 下丛上丄一丏且三丈; //Field offset: 0x0
-	private const float 丟且丞七丅七丄万丁; //Field offset: 0x0
-	private const float 不丘东丈丑丐专丐世; //Field offset: 0x0
-	private const float 丕丄丝一丝且丒丞且; //Field offset: 0x0
+	private const float 与三丏业丏丁丙丕丒; //Field offset: 0x0
+	private const float 丁丛丁世丄丑不丆丄; //Field offset: 0x0
+	private const float 世丌丞七不世丁丄丙; //Field offset: 0x0
+	private const float 丒丛丌七丆丒下丏丙; //Field offset: 0x0
 
 	public SlowLoadingBannerController() { }
 
@@ -53,9 +53,9 @@ public class SlowLoadingBannerController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丒丅丕丂丛丞丂丐世))]
-	private IEnumerator 丕丁丗下丂与丄丕丙(UIPanel 与丛丆丌与丞丂丗丐, float 丆丒丂上丌万丟丗丗) { }
+	private float 丒一丝丕不丁丌丕万() { }
 
-	private float 业丄丈世丗上丏与丐() { }
+	[IteratorStateMachine(typeof(世丈丙三与东下丛上))]
+	private IEnumerator 丕东丂丐下丈业丆丆(UIPanel 丂丟上下丏不丝丒一, float 上丆丈丗且丝丙丞七) { }
 
 }

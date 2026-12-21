@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"FortFieldItemInfo"sv, "field"sv, "subcategoryName"sv, "internal string subcategoryName; //Field offset: 0x10"sv, "[JsonProperty(\"s\")] [SerializeField]"sv, 7, 16},
     {"FortFieldItemInfo"sv, "field"sv, "name"sv, "internal string name; //Field offset: 0x18"sv, "[JsonProperty(\"n\")] [SerializeField]"sv, 10, 24},
     {"FortFieldItemInfo"sv, "method"sv, "FortFieldItemInfo"sv, "internal FortFieldItemInfo() { }"sv, ""sv, 12, -1},
-    {"FortFieldItemInfo"sv, "method"sv, "FortFieldItemInfo"sv, "internal FortFieldItemInfo(string 丞七专万丞丐一三丒, string 丝丗一万东三与丟万) { }"sv, ""sv, 14, -1},
-    {"FortFieldItemInfo"sv, "method"sv, "世丞东丟不下东丛丁"sv, "internal void 世丞东丟不下东丛丁(string 丞七专万丞丐一三丒, string 丝丗一万东三与丟万) { }"sv, ""sv, 16, -1},
+    {"FortFieldItemInfo"sv, "method"sv, "FortFieldItemInfo"sv, "internal FortFieldItemInfo(string 丆万丘丑七专丆七且, string 三丁丙丛丝丐不下丂) { }"sv, ""sv, 14, -1},
+    {"FortFieldItemInfo"sv, "method"sv, "丆丛丁丂东丕丑与丄"sv, "internal void 丆丛丁丂东丕丑与丄(string 丆万丘丑七专丆七且, string 三丁丙丛丝丐不下丂) { }"sv, ""sv, 16, -1},
 }};
 }

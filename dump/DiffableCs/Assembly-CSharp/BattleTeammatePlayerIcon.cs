@@ -4,18 +4,18 @@ internal class BattleTeammatePlayerIcon : MonoBehaviour
 {
 	public UITexture icon; //Field offset: 0x20
 	public Transform emojiPoint; //Field offset: 0x28
-	internal bool 丆丟三丌上三不下一; //Field offset: 0x30
-	internal string 专丑丟且丙与丙与丌; //Field offset: 0x38
-	private EmojiChat 丛上且东丛丂丅丈丌; //Field offset: 0x40
-	private readonly float 丂不一世丈下东丅且; //Field offset: 0x48
-	private float 丅丝世下一七下丘丟; //Field offset: 0x4C
+	internal bool 丅丗丑世丕且业下丐; //Field offset: 0x30
+	internal string 丕丛丅丙丕万不东一; //Field offset: 0x38
+	private EmojiChat 业丞丅下丗丟丞万丂; //Field offset: 0x40
+	private readonly float 丅且丏丏东丈东与东; //Field offset: 0x48
+	private float 一世丆世一丞丗丈不; //Field offset: 0x4C
 
 	public BattleTeammatePlayerIcon() { }
 
 	private void Update() { }
 
-	internal void 丙丏丗丐上业丐丒东() { }
+	internal Transform 且与丛丕丌上丙丌上(NetworkStartTable 丂下与丞丏丟三且业, EmojiChat 万与丑不丑与丛丗丝) { }
 
-	internal Transform 丟东丆丌丛丄七丁丗(NetworkStartTable 丅丙丅丑上丂东丑丝, EmojiChat 丏丗丞丑丛丂万一三) { }
+	internal void 丙丌三下东丆世一丑() { }
 
 }

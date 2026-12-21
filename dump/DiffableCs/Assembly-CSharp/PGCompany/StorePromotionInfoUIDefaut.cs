@@ -6,9 +6,9 @@ internal class StorePromotionInfoUIDefaut : StorePromotionInfoUIAbstract
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__1_0; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__1_1; //Field offset: 0x10
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__1_2; //Field offset: 0x18
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__1_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__1_1; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__1_2; //Field offset: 0x18
 		public static Func<OfferItem, Boolean> <>9__5_0; //Field offset: 0x20
 		public static Func<OfferItem, Boolean> <>9__5_1; //Field offset: 0x28
 
@@ -16,30 +16,30 @@ internal class StorePromotionInfoUIDefaut : StorePromotionInfoUIAbstract
 
 		public <>c() { }
 
-		internal bool 专七丗丂丐七丗丅一(上丕丂业丈丐七丆上 x) { }
+		internal bool 丅且丙丙与三三东丂(OfferItem r) { }
 
-		internal bool 且上与丅丅丛丟业上(上丕丂业丈丐七丆上 x) { }
+		internal bool 万丌丗丟三世丐世丈(OfferItem r) { }
 
-		internal bool 且世丏丘丞万三丁丑(OfferItem r) { }
+		internal bool 万丘专丒丘丕丈丄丁(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丘万丗与丗丑丒东世(OfferItem r) { }
+		internal bool 丐上丘下不七丘世一(七丗丛丁丗与三不万 x) { }
 
-		internal bool 东且丈上丐下丆东丌(上丕丂业丈丐七丆上 x) { }
+		internal bool 丐丙万丈丆一丅上丌(七丗丛丁丗与三不万 x) { }
 
 	}
 
-	private ItemViewer 丟丑七七不且不下东; //Field offset: 0x88
+	private ItemViewer 丆专世三东丁丐丕万; //Field offset: 0x88
 
 	public StorePromotionInfoUIDefaut() { }
 
-	protected virtual void 丒丁万丄与丕一专丆() { }
+	private void 七丆丞丂东丅东与丞(List<OfferItem> 丘丞东丐丛丂下不丕) { }
 
-	private void 丘丈不与东丐上丆下() { }
+	private List<OfferItem> 丆丌丕丛丞丆丝丁丗(List<七丗丛丁丗与三不万> 与七丞丂万丈丙丈丕) { }
 
-	private void 丙丈一丂丞丈一丐丂(List<OfferItem> 丒东丁丏东丛上丂七) { }
+	private 丆丐七一丐东丌丙丗 丆丞丈丅丂下与丘万(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private 丁丏与与下丝丐丏三 丟东丕且丈丈丂世专(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private void 丐下东万丑丒上丐一() { }
 
-	private List<OfferItem> 丟丞且丗丅不东上丑(List<上丕丂业丈丐七丆上> 丛丕丘丅丙丛专丅丑) { }
+	protected virtual void 丒丝专下专丐丛丛专() { }
 
 }

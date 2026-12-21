@@ -15,10 +15,10 @@ internal sealed class TaskUIImposterModeRefuelEngine : TaskUIImposterModeFillAbs
 
 	protected virtual void OnDisable() { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	protected virtual void 下丛丂七丟丌丑丗七(bool 丘丟七丘一一丏丝业) { }
 
-	protected virtual void 三七七上丁与一且东() { }
+	protected virtual void 丕丏丛七上丕东且丅() { }
 
-	protected virtual void 专丘专下下下业世丁(bool 丁丟丗丏丑丙七丑不) { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

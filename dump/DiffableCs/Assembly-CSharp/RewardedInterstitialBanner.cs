@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
-	private static Action 一三丂丁专一丄丞丌; //Field offset: 0x0
+	private static Action 下丝丏上丛丄丟万丈; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丁丛丘丏业丈下丛丛; //Field offset: 0x8
+	private static Action 丕专丘上丝丁一与丏; //Field offset: 0x8
 	[CompilerGenerated]
-	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x10
+	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x10
 	[SerializeField]
 	private RewardedInterstitialView _rewardedInterstitialView; //Field offset: 0x1A8
 
-	internal static event Action 一三丂丁专一丄丞丌
+	internal static event Action 下丝丏上丛丄丟万丈
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -19,7 +19,7 @@ internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 丞且�
 		internal remove { } //Length: 180
 	}
 
-	internal static event Action 丁丛丘丏业丈下丛丛
+	internal static event Action 丕专丘上丝丁一与丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
@@ -27,7 +27,7 @@ internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 丞且�
 		internal remove { } //Length: 184
 	}
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 55
@@ -60,23 +60,23 @@ internal sealed class RewardedInterstitialBanner : BannerWindowWithBack, 丞且�
 	public override void TurnOn() { }
 
 	[CompilerGenerated]
-	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
+	internal static void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄丈七丘丌丘且丌丏(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丒世业东丂且与丕业() { }
+	internal static void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 且丌且一丞且丝丟且(Action 丞丟丙丅下万丒丙七) { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
 	[CompilerGenerated]
-	internal static bool 且丕丕丈一下业下丅() { }
+	internal static void 丙一且东不世丘丝丌(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 东丞三业丗丕丂丈东() { }
 
 	[CompilerGenerated]
-	internal static void 丙丅丛丈丒丛丈专丝(Action 丞丟丙丅下万丒丙七) { }
+	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

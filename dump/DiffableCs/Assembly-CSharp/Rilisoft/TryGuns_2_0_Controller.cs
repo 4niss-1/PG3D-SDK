@@ -16,8 +16,8 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 		public static Func<CategoryNames, Int32, <>f__AnonymousType6`2<CategoryNames, Int32>> <>9__66_10; //Field offset: 0x40
 		public static Func<CategoryNames, Int32, <>f__AnonymousType6`2<CategoryNames, Int32>> <>9__66_12; //Field offset: 0x48
 		public static Func<CategoryNames, Int32, <>f__AnonymousType6`2<CategoryNames, Int32>> <>9__66_14; //Field offset: 0x50
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, Boolean> <>9__69_0; //Field offset: 0x58
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, IEnumerable`1<String>> <>9__69_1; //Field offset: 0x60
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, Boolean> <>9__69_0; //Field offset: 0x58
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, IEnumerable`1<String>> <>9__69_1; //Field offset: 0x60
 		public static Func<ItemRecord, Boolean> <>9__71_4; //Field offset: 0x68
 		public static Func<ItemRecord, Boolean> <>9__71_5; //Field offset: 0x70
 		public static Func<ItemRecord, Single> <>9__71_6; //Field offset: 0x78
@@ -30,115 +30,113 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丅丄下丌丒丞业万丄(ItemRecord r) { }
+		internal bool 丂且丑丛不专丏丐丄(ItemRecord r) { }
 
-		internal IEnumerable<String> 万丗万且上丒丗丑丄(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal bool 七下丂业上丁七一世(ItemRecord r) { }
 
-		internal int 万丕三且丄一上丛丘(IGrouping<Int32, Int32> x) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 丅丝上丕专丑不三丕(CategoryNames c, int index) { }
 
-		internal bool 万丕不丗丝一业一三(ItemRecord r) { }
+		internal int 丆丄丐世丏丂一业万(ItemRecord r) { }
 
-		internal int 上世丁世丆丐一丞不(ItemRecord r) { }
+		internal bool 丆丒丌丂丕业专一丗(ItemRecord r) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 下丁三丘上丌与丄丘(CategoryNames c, int index) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 丌丁且东丆丏且丈丂(CategoryNames c, int index) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 下丌丝丒业不万丞丁(CategoryNames c, int index) { }
+		internal int 不丏上三丈丝丂丞丙(GameCurrencyData x) { }
 
-		internal float 与丝丅三与三上丈丐(ItemRecord r) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 不丏且东丆丗丐丒丏(CategoryNames c, int index) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 丏丅丟丂东丗丆丕丆(CategoryNames c, int index) { }
+		internal IEnumerable<Int32> 与三丕丛丒丒丑丝丛(IGrouping<Int32, Int32> x) { }
 
-		internal bool 丏且丆下万丆丏三东(ItemRecord r) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 与专一丁万丌丌下三(CategoryNames c, int index) { }
 
-		internal bool 丑专丛丈丆丞丗丏丕(ItemRecord r) { }
+		internal CategoryNames 丐万丗丗上上且丒丕(int i) { }
 
-		internal CategoryNames 丑业丈丗一丅丙丘三(int i) { }
+		internal IEnumerable<String> 丐下万丅丙丝一一丐(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
-		internal int 丒东丟丙丄丏与不不(GameCurrencyData x) { }
+		internal bool 丑丄丙丕且丞且东丏(ItemRecord r) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 专与丑丁专东丟丌不(CategoryNames c, int index) { }
+		internal float 丑丐世东丏东丗丑丗(ItemRecord r) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 丕丆三世专业丕丄丝(CategoryNames c, int index) { }
+		internal int 丒丈三且世与丞东上(IGrouping<Int32, Int32> x) { }
 
-		internal ItemRecord 丙丈三丛丅一三丗世(string tg) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 专丙专丛丗丂万丆万(CategoryNames c, int index) { }
 
-		internal <>f__AnonymousType6<CategoryNames, Int32> 丙专丞丄东丐丏丌丐(CategoryNames c, int index) { }
+		internal bool 且且丐万丅业丌东丙(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
-		internal bool 业丙丈世丅丙丈三丌(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal <>f__AnonymousType6<CategoryNames, Int32> 且丞万丘且丐丑且东(CategoryNames c, int index) { }
 
-		internal IEnumerable<Int32> 丛丐丘上丑丈丟东三(IGrouping<Int32, Int32> x) { }
+		internal ItemRecord 业丏丟三丂丒丄上下(string tg) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丅丘丆丒丏丟丁七且
+	private sealed class 丄专上丅丕丟专丘丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
-		public CategoryNames category; //Field offset: 0x10
-		public TryGuns_2_0_Controller <>4__this; //Field offset: 0x18
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TryGuns_2_0_Controller <>4__this; //Field offset: 0x20
 
-		public 丅丘丆丒丏丟丁七且() { }
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal bool 上丕丐丟丆丆丙上一(ItemRecord r) { }
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
 
-		internal bool 丙丌世丟丌一丕一丈(ItemRecord r) { }
+		[DebuggerHidden]
+		public 丄专上丅丕丟专丘丌(int <>1__state) { }
 
-		internal bool 丝丕丌丁丏丑丙专东(ItemRecord r) { }
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 三丂不丗丌丗不丁下
-	{
-		public float dollars; //Field offset: 0x10
-
-		public 三丂不丗丌丗不丁下() { }
-
-		internal bool 丘与东丅丟世专七丏(int q) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐东丏不万东下丙丙
+	private sealed class 上丏丗丘且丙世丟一
 	{
 		public TryGuns_2_0_Controller <>4__this; //Field offset: 0x10
 		public string firstWeapon; //Field offset: 0x18
 		public string secondWeapon; //Field offset: 0x20
 		public string thirdWeapon; //Field offset: 0x28
-		public 丘下丑且丛丑丁三三 statistics; //Field offset: 0x30
+		public 丕丕万丐丏丞丆丝与 statistics; //Field offset: 0x30
 
-		public 丐东丏不万东下丙丙() { }
+		public 上丏丗丘且丙世丟一() { }
 
-		internal bool 七丝丐丛丛丑丟丅丛(<>f__AnonymousType6<CategoryNames, Int32> x) { }
+		internal bool 丈丅丕丛下丏丆一丄(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
-		internal bool 丈世丙丛七丈东丕三(<>f__AnonymousType6<CategoryNames, Int32> x) { }
+		internal bool 上一上丁丄丗丆丕世(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
-		internal bool 与且三丄丑上丟丘东(<>f__AnonymousType6<CategoryNames, Int32> x) { }
+		internal bool 与七丝七万上丕丂且(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
-		internal bool 丏丘三且与丑业丑世(<>f__AnonymousType6<CategoryNames, Int32> x) { }
+		internal int 与下丑业不丘丆丑一(int category) { }
 
-		internal bool 且丕七丑万丆丑丘万(<>f__AnonymousType6<CategoryNames, Int32> x) { }
+		internal bool 丑丙与丛丅不与丘东(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
-		internal int 丙业丏丏丂东丛丞一(int category) { }
+		internal bool 丛三丌万东丐丛业一(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
-		internal bool 业丂世万三丞丛世东(<>f__AnonymousType6<CategoryNames, Int32> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丘丕丞丑且丘丘专上
-	{
-		public int needDetails; //Field offset: 0x10
-
-		public 丘丕丞丑且丘丘专上() { }
-
-		internal bool 丂丞丕丈丅丁丟丝丕(KeyValuePair<Int32, Int32> kvp) { }
-
-		internal bool 东丅丅丛丘丅专丗丈(KeyValuePair<Int32, Int32> kvp) { }
+		internal bool 东丂专且世丐万丞丂(<>f__AnonymousType6<CategoryNames, Int32> x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丟丆丘丗丄业一丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丆业丛丏丂专丌世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -158,7 +156,7 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丟丆丘丗丄业一丁(int <>1__state) { }
+		public 且丆业丛丏丂专丌世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -177,66 +175,69 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞不丆不丆丘丁丅丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丄下丟丄丛丗丙丘
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public TryGuns_2_0_Controller <>4__this; //Field offset: 0x20
+		public CategoryNames category; //Field offset: 0x10
+		public TryGuns_2_0_Controller <>4__this; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 丛丄下丟丄丛丗丙丘() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		internal bool 与丘丑世丌世丒丂丅(ItemRecord r) { }
 
-		[DebuggerHidden]
-		public 丞不丆不丆丘丁丅丘(int <>1__state) { }
+		internal bool 丕丙业三丆丟丒世丂(ItemRecord r) { }
 
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal bool 东丐世与丛丐丐三丂(ItemRecord r) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 下万丗三丈丗不不且; //Field offset: 0x0
-	[CompilerGenerated]
-	private static Action 丛三丟丗一丙丌丙且; //Field offset: 0x8
-	private static 丝世万专不且丑七丕 丝丝丙丘丌丗丞丅丁; //Field offset: 0x10
-	private static long 丑丒丕丒丅丘丒不丌; //Field offset: 0x18
-	private static long 丝东东丌丄万万丒丐; //Field offset: 0x20
-	private static long 专三丄与丞丐丗丕且; //Field offset: 0x28
-	private static long 下世丅上丝七丕且与; //Field offset: 0x30
-	private static int 东丟丈丁丞丛业丘丞; //Field offset: 0x38
-	private static int 丝东丆且七七丒丑丙; //Field offset: 0x3C
-	internal static List<KeyValuePair`2<Int32, Int32>> 下丙丛丟丗万不丌丞; //Field offset: 0x40
-	internal static List<KeyValuePair`2<Int32, Int32>> 一丟专下且丞丅万丄; //Field offset: 0x48
-	private static TryGuns_2_0_Controller 丛丗丝丌丒专丘丏丂; //Field offset: 0x50
-	private static string 三与万专丑丄丏丄三; //Field offset: 0x58
-	private bool 丝专三七三丌丙丕丈; //Field offset: 0x20
-	private Coroutine 丁丆不丈且下丙丂丆; //Field offset: 0x28
-	private HashSet<String> 丈不业丟丂丒丌丐三; //Field offset: 0x30
-	private String[] 东丆丞丅丈与丝丄万; //Field offset: 0x38
-	private List<String> 丂丑丙丛丒丄丏三丐; //Field offset: 0x40
-	private RentChestData 丅丅丏丆丁与丝上丕; //Field offset: 0x48
+	private sealed class 丞与丄丄丐丏丒世丅
+	{
+		public int needDetails; //Field offset: 0x10
 
-	internal static event Action 下万丗三丈丗不不且
+		public 丞与丄丄丐丏丒世丅() { }
+
+		internal bool 一丏东不丘丈不丘丟(KeyValuePair<Int32, Int32> kvp) { }
+
+		internal bool 丄下丏一丐下丞丕丂(KeyValuePair<Int32, Int32> kvp) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丝东上丙不丏丂一
+	{
+		public float dollars; //Field offset: 0x10
+
+		public 丟丝东上丙不丏丂一() { }
+
+		internal bool 且丗下东业丈世东万(int q) { }
+
+	}
+
+	[CompilerGenerated]
+	private static Action 丏下丆东丗丑丘丌丝; //Field offset: 0x0
+	[CompilerGenerated]
+	private static Action 丘不丈丘业一丐七丙; //Field offset: 0x8
+	private static 丛丝上丂世丁丒万丝 丏下丑丒且丄丐丞丅; //Field offset: 0x10
+	private static long 与且丑丄三专七不丄; //Field offset: 0x18
+	private static long 丁专丝丆丒丞万上东; //Field offset: 0x20
+	private static long 丂丒丘丝东丙丏丒丗; //Field offset: 0x28
+	private static long 一丙丗一一不丏万丄; //Field offset: 0x30
+	private static int 与丗丐与丏丏丂专三; //Field offset: 0x38
+	private static int 万丈丞不丅万丌下丁; //Field offset: 0x3C
+	internal static List<KeyValuePair`2<Int32, Int32>> 下世丟丑与丗丏专丏; //Field offset: 0x40
+	internal static List<KeyValuePair`2<Int32, Int32>> 三丐世东丕丗丈丒丌; //Field offset: 0x48
+	private static TryGuns_2_0_Controller 丏世丑丌且丂业丒世; //Field offset: 0x50
+	private static string 丝一丅丝且丘丁丆丐; //Field offset: 0x58
+	private bool 下业丅业万三丁万丒; //Field offset: 0x20
+	private Coroutine 专丑丝丁一丅丟丟丈; //Field offset: 0x28
+	private HashSet<String> 丆丏丌丗业一丑丌丘; //Field offset: 0x30
+	private String[] 一丁丌且丛丄丘专且; //Field offset: 0x38
+	private List<String> 丞丗丙丗丟丞丆丈万; //Field offset: 0x40
+	private RentChestData 且丈丏丛丙下七丛丟; //Field offset: 0x48
+	private RentChestData 丏丝一丕下东丄丌不; //Field offset: 0x50
+
+	internal static event Action 丏下丆东丗丑丘丌丝
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -244,7 +245,7 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 		internal remove { } //Length: 238
 	}
 
-	internal static event Action 丛三丟丗一丙丌丙且
+	internal static event Action 丘不丈丘业一丐七丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -252,76 +253,76 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal static List<KeyValuePair`2<Int32, Int32>> 七丒丌丞丈丝丁丑万
-	{
-		internal get { } //Length: 79
-		private set { } //Length: 110
-	}
-
-	internal static int 丆丏丐东丘且世丆丐
-	{
-		internal get { } //Length: 78
-		private set { } //Length: 83
-	}
-
-	internal bool 丈且丁丝丟一业丏丗
-	{
-		internal get { } //Length: 60
-	}
-
-	internal List<String> 与业不且丂丐丙一丄
-	{
-		internal get { } //Length: 127
-	}
-
-	internal static bool 丏丂一丁七丆一下丕
+	internal static bool 丂丌丝与三三丕上丛
 	{
 		internal get { } //Length: 3
 		private set { } //Length: 3
 	}
 
-	internal static TryGuns_2_0_Controller 丑一三丏不丞上丅万
+	private HashSet<String> 七下丝业不丒丏丁下
 	{
-		internal get { } //Length: 375
+		private get { } //Length: 646
 	}
 
-	internal static long 且丁世不丏丘专丄丒
-	{
-		internal get { } //Length: 79
-		private set { } //Length: 85
-	}
-
-	internal static List<KeyValuePair`2<Int32, Int32>> 丘且专丁一丞丘丙下
+	internal static List<KeyValuePair`2<Int32, Int32>> 丄万丗丒丈丁万丒三
 	{
 		internal get { } //Length: 79
 		private set { } //Length: 110
 	}
 
-	internal static long 业丅东上丂丆丙丝不
+	internal List<String> 丄丞丒丂下一三丅不
+	{
+		internal get { } //Length: 127
+	}
+
+	internal bool 丅丑一且丐丝丌丘丘
+	{
+		internal get { } //Length: 60
+	}
+
+	internal static long 丅丕且丗专丄七丘东
+	{
+		internal get { } //Length: 199
+	}
+
+	internal static int 丅丞丅丝七丛丅丟丙
+	{
+		internal get { } //Length: 78
+		private set { } //Length: 83
+	}
+
+	internal static TryGuns_2_0_Controller 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 375
+	}
+
+	internal long 下丗丝专一世三七丒
+	{
+		internal get { } //Length: 84
+	}
+
+	internal static long 丌丆丒丑三万专业丏
 	{
 		internal get { } //Length: 79
 		private set { } //Length: 85
 	}
 
-	private HashSet<String> 丛丐东丂且丅丂丞丈
-	{
-		private get { } //Length: 646
-	}
-
-	internal static long 丛世丙丟丛上丗一丑
-	{
-		internal get { } //Length: 199
-	}
-
-	internal long 丞世丆丄丄丙丒丛丞
-	{
-		internal get { } //Length: 84
-	}
-
-	internal int 丞世丛不三丞下丛世
+	internal int 丗丛丅上丄丑丌丙丘
 	{
 		internal get { } //Length: 78
 		private set { } //Length: 83
+	}
+
+	internal static long 且丒丒丄一丏七七且
+	{
+		internal get { } //Length: 79
+		private set { } //Length: 85
+	}
+
+	internal static List<KeyValuePair`2<Int32, Int32>> 丝世丛丌东专丂丟专
+	{
+		internal get { } //Length: 79
+		private set { } //Length: 110
 	}
 
 	private static TryGuns_2_0_Controller() { }
@@ -330,114 +331,114 @@ internal sealed class TryGuns_2_0_Controller : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
-
 	private void OnApplicationQuit() { }
 
 	private void OnDestroy() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丞不丆不丆丘丁丅丘))]
-	private IEnumerator 丂丛丙丝丞丌丘丐丞() { }
+	internal long 一丄丏丄丘不丄且七() { }
 
-	private void 七丛丂丈丆丈三丙且(int 丞丟丙丅下万丒丙七) { }
+	private HashSet<String> 一不丗丞丑丁专七丈() { }
 
-	private void 丄下丅丑丗三丒丝丅() { }
-
-	internal long 丄丟一丈丒丟业万丌() { }
-
-	internal bool 丅丕且业丆下丌丙丝() { }
-
-	private static void 丆丅丝三丏七七丌东(List<KeyValuePair`2<Int32, Int32>> 丞丟丙丅下万丒丙七) { }
-
-	internal static bool 丆丒丒丟丞丏丑万专() { }
-
-	private static void 丆且业世丘丙丁丌丁(bool 丞丟丙丅下万丒丙七) { }
-
-	internal static int 丆业丏丅丕丆世丘丂(string 且丌丏丒世丏丞专丝) { }
-
-	internal void 万丆丘丙丑丘丟专丙() { }
+	private static bool 丁七丞丕丑一丘丟与() { }
 
 	[CompilerGenerated]
-	internal static void 万不专万丟七世丕且(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丁丘与丟业一丅丈丐(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丈专且下丙丑丐丒丏(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	private void 七万丅丁丞上东三专() { }
 
-	private void 上丌丆与丟不且上七() { }
+	internal static long 七东世一丈丒丁丁丒() { }
 
-	private string 下丄丐丌丟东与丙且(CategoryNames 丗一专丁不丘下丞东) { }
+	private static void 丄一不丒丙与丆一丐(List<KeyValuePair`2<Int32, Int32>> 丒丂丐丘丂三丅丐丕) { }
 
-	[CompilerGenerated]
-	internal static void 丌七不丏三七丄丛丌(Action 丞丟丙丅下万丒丙七) { }
+	private string 丄丈七丗一且丕与万(CategoryNames 丌丌下一丒不丒丌业) { }
 
-	internal static TryGuns_2_0_Controller 丌丗丆丌不丑丝世下() { }
+	private static void 丅一下东丕万东丞且(long 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丌丗上丂丞丞专丏与() { }
+	[IteratorStateMachine(typeof(且丆业丛丏丂专丌世))]
+	private IEnumerator 丅万丘万丂东丅下一(bool 丐丅丆丈丄下专丟七) { }
 
-	internal static List<KeyValuePair`2<Int32, Int32>> 不丒丏丐丑丒丛丅丞() { }
+	internal static int 丅上丞丁丂丁一与上(string 丘丑丞且丅丈丑丄丄) { }
 
-	private void 与七丄业下丏不丑东(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丅丌不一专丆万丈不() { }
 
-	internal static List<KeyValuePair`2<Int32, Int32>> 丏丛不丑丗世丂丙丂() { }
+	private void 丅丗丛不不丟万丘丒(int 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(丝丟丆丘丗丄业一丁))]
-	private IEnumerator 丐一丕丏丈下万丂东(bool 丑与丒专丆业与专三) { }
+	private void 丆三丙东上丘丗万丗(bool 七丟丄一三丆与丏不) { }
 
-	private void 丐丏丐丑丛丂丑丄丑(string 丗丁下三丁丕丏丈东) { }
+	private void 万一上丝丑三丁丛三(bool 丐丅丆丈丄下专丟七) { }
 
-	private void 丒丒三且世三丏业丒() { }
+	internal static List<KeyValuePair`2<Int32, Int32>> 万三丒一丕丄丌丈上() { }
 
-	internal static long 丒东东丂丈万丌上丅() { }
+	private void 万不丅专丏丂丝丞专(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	private static void 专万丙不不丗不丑丅(List<KeyValuePair`2<Int32, Int32>> 丞丟丙丅下万丒丙七) { }
-
-	internal static int 专业东东与丝上丏丏(string 且丌丏丒世丏丞专丝) { }
-
-	private void 丗不丗丝丛不与丅一(OfferModule 下三丄丐丁与业丝丐) { }
-
-	private static bool 且丕丁丕不丑丈一丞() { }
-
-	internal int 且丘丟丕丐丌丟丈上() { }
-
-	internal static long 丕丆丘业三丕专七一() { }
-
-	private static void 丕丏丏不丂丁丝世万() { }
-
-	private static void 世丕丛丒七下三上上(int 丞丟丙丅下万丒丙七) { }
+	private static void 丈丁不七一东丐七三(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丘不下专七丁丏丐与(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 三丁丐丒丕丐丞下丘(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 丘丛丂业丂不下丞一(long 丞丟丙丅下万丒丙七) { }
+	internal static int 三丅丆专上丗专业且() { }
 
-	private void 丙丌丑丙丝丑丙且专() { }
+	private void 三三丐丏丗丌丘丝七() { }
+
+	internal static List<KeyValuePair`2<Int32, Int32>> 丌丞丅七丗万丈不且() { }
+
+	internal bool 与丅丙丝丐丁专丙丁() { }
+
+	private void 与丛丒且不一丌上下(OfferModule 丆东丟丁丅丏丞下丄) { }
+
+	internal int 丏七丑世丝下丟丞业() { }
+
+	private bool 丐万专丒丛丆丈业不() { }
+
+	internal static int 丐丘且与丝丒丅丙东(string 丘丑丞且丅丈丑丄丄) { }
+
+	internal static bool 丑万丏丝三丆丕下万() { }
+
+	private void 丒七丑丒七丟丏丟丁(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
+
+	internal static TryGuns_2_0_Controller 专丅丈丅丗七一丕丛() { }
+
+	internal static long 丗丌世万丕丂一丛且() { }
+
+	private static void 丗丒丛丈业不丐丌丆() { }
+
+	private void 且上丅丞丂丗不丅丆(bool 丐丅丆丈丄下专丟七) { }
+
+	private void 丕一与万丂三下丙丑() { }
+
+	private void 丕丏不三东丄与七丙(ItemRecord 不丒丁丞且丝丈业七, 丞丁业丝丁丒七一丏 丄丙下下丝丄万丟丗, 丞丁业丝丁丒七一丏 专专且丏丄下万万丑, bool 丙丁丈专三东丞上下) { }
+
+	private static void 丕世丞丞三丁丛与世(List<KeyValuePair`2<Int32, Int32>> 丒丂丐丘丂三丅丐丕) { }
+
+	private static void 世丟丛丏丙丞丅不丗(int 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丘丑丅丝三丆丂下丛() { }
 
 	[CompilerGenerated]
-	internal static void 丙丗世丅丟丐丛万一(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丘且东丟万下三丂丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 丙丙丝与且丄丝丒丗(long 丞丟丙丅下万丒丙七) { }
+	private void 业一丝丙丝上丑七丘(string 丐丂丗丐丞丁七丝上) { }
 
-	private void 丙东七丄七与三万业(ItemRecord 丐丟丁丞丑不世七丐, 万丙丑业七丆丛丐东 丈丆丌丁丑下丙丗七, 万丙丑业七丆丛丐东 丁丂且万业丒丈丞丈, bool 且业丗三丟世丞丈下) { }
+	internal List<String> 业丈丛业丛丅丁一上() { }
 
-	internal List<String> 业业丕丆丌且丕丄万() { }
+	private void 业丒丒万业丝上万业() { }
 
-	private void 丛下专三万下丟丏丄(bool 丑与丒专丆业与专三) { }
+	[IteratorStateMachine(typeof(丄专上丅丕丟专丘丌))]
+	private IEnumerator 业丞丈丗丕丈丛丆丐() { }
 
-	private HashSet<String> 东世业万丏不丟丒丆() { }
+	[CompilerGenerated]
+	internal static void 丛丘丑一丒业丁东上(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丝万且业万丂丟业丝(bool 丑与丒专丆业与专三) { }
+	private static void 丛丟丟一上丛丒丐丐(long 丒丂丐丘丂三丅丐丕) { }
 
-	internal static long 丝丐丆丆七世东丕丝() { }
+	private void 东万世丐专业业丆三() { }
 
-	private void 丞上上万丙丄三上七() { }
+	internal static long 丝丆东万与上且世丒() { }
 
-	private void 丞丘丅业丅万丁丏与() { }
+	internal void 丞丂上丑上丄专丂丈() { }
 
-	private bool 丞丟丂丐丟丟丑与三() { }
-
-	private void 丟三七丑丄丂丗世丈(ItemRecord 丟丈东丘世丗丆丅丕) { }
-
-	private void 丟与丕丅丝丒丟丟专() { }
+	private void 丟七丛丈上丑丕丐与(ItemRecord 丙丞与三业丛丘丅丝) { }
 
 }

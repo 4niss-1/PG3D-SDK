@@ -3,13 +3,13 @@ namespace PGCompany;
 internal sealed class ClanPromoteBanner : BannerWindow
 {
 	[CompilerGenerated]
-	private sealed class 七一万不丁丐与丕三
+	private sealed class 丝丗丒丏丛三业丛丒
 	{
 		public string clanId; //Field offset: 0x10
 
-		public 七一万不丁丐与丕三() { }
+		public 丝丗丒丏丛三业丛丒() { }
 
-		internal void 与专丌丅丕与丙丐且() { }
+		internal void 丘丙三东不下三与世() { }
 
 	}
 
@@ -27,7 +27,7 @@ internal sealed class ClanPromoteBanner : BannerWindow
 	private UITexture _myClanLogo; //Field offset: 0x1C8
 	[SerializeField]
 	private UILabel _myClanMotto; //Field offset: 0x1D0
-	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x1D8
+	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x1D8
 
 	public ClanPromoteBanner() { }
 
@@ -43,8 +43,8 @@ internal sealed class ClanPromoteBanner : BannerWindow
 
 	private void Update() { }
 
-	private void 丒丞丄丗丌丘丌丙丅() { }
+	private void 丅丌丂丈一丂专丏且() { }
 
-	private void 丟丌上丝业不丂丗丅() { }
+	private void 万世专万丁三业专不() { }
 
 }

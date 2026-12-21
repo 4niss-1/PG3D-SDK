@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"Rilisoft"sv, "class"sv, "OfferPackSaleViewer"sv, "public class OfferPackSaleViewer : MonoBehaviour"sv, ""sv, 3, -1},
     {"Rilisoft.OfferPackSaleViewer"sv, "field"sv, "_saleLabels"sv, "private List<UILabel> _saleLabels; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
     {"Rilisoft.OfferPackSaleViewer"sv, "method"sv, "OfferPackSaleViewer"sv, "public OfferPackSaleViewer() { }"sv, ""sv, 8, -1},
-    {"Rilisoft.OfferPackSaleViewer"sv, "method"sv, "SetSale"sv, "public void SetSale(string 丟丗万丐丆丅与丝丝) { }"sv, ""sv, 10, -1},
+    {"Rilisoft.OfferPackSaleViewer"sv, "method"sv, "SetSale"sv, "public void SetSale(string 丄丐与一丏丙与万七) { }"sv, ""sv, 10, -1},
 }};
 }

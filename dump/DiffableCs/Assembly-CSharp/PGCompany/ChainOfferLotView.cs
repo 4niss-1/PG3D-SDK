@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class ChainOfferLotView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下上下丂且丗业丑与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞且不专丞丌丆业丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class ChainOfferLotView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下上下丂且丗业丑与(int <>1__state) { }
+		public 丞且不专丞丌丆业丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -68,19 +68,19 @@ internal sealed class ChainOfferLotView : PGBehaviour
 	private GameObject[] currentHighlight; //Field offset: 0xA8
 	[SerializeField]
 	private GameObject[] idleBackground; //Field offset: 0xB0
-	private 丙丛东专一丄专丌丙 丘丁丁与丟丟丞下三; //Field offset: 0xB8
-	private 不丆且丆丞且丘七且 三丐丛丆丛三业丞且; //Field offset: 0xC0
-	private 专万丘七东丛七丁丗 丒且丏丂东丁丆丏丞; //Field offset: 0xC8
-	private UIKitPriceBadgeApplier 丑丝丞丗丆丂东丙丌; //Field offset: 0xD0
-	private UIKitButton 丄一七丐世且丈丒丛; //Field offset: 0xD8
-	private int 丈东丛丑丘万丁丟丐; //Field offset: 0xE0
-	private Coroutine 丅业下丁丄丌上丐丗; //Field offset: 0xE8
+	private 丟丙专丕下丁上下七 丂且丂丛丁丟丝丒丂; //Field offset: 0xB8
+	private 丞万丄不丛丂丑丝丑 丑丑且三上丗下丒丌; //Field offset: 0xC0
+	private 业丄丝丈万世丞丟不 丑专丄丏丆丞三丄且; //Field offset: 0xC8
+	private UIKitPriceBadgeApplier 三丞丞七丈丟丁丌一; //Field offset: 0xD0
+	private UIKitButton 丁丐丗丟丛丒丈丐丛; //Field offset: 0xD8
+	private int 不丑丝万东丙七丂丙; //Field offset: 0xE0
+	private Coroutine 丆七东上丙上三丆专; //Field offset: 0xE8
 	[CompilerGenerated]
-	private Action<ChainOfferLotView> 丈丝丏丄丅一不丐丅; //Field offset: 0xF0
+	private Action<ChainOfferLotView> 丘丆东与丆丗丐丂业; //Field offset: 0xF0
 	[CompilerGenerated]
-	private Action<ChainOfferLotView> 丕丑丌与丌与三丗不; //Field offset: 0xF8
+	private Action<ChainOfferLotView> 丅下万丟三七丗丆七; //Field offset: 0xF8
 
-	internal event Action<ChainOfferLotView> 丈丝丏丄丅一不丐丅
+	internal event Action<ChainOfferLotView> 丅下万丟三七丗丆七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -88,7 +88,7 @@ internal sealed class ChainOfferLotView : PGBehaviour
 		internal remove { } //Length: 186
 	}
 
-	internal event Action<ChainOfferLotView> 丕丑丌与丌与三丗不
+	internal event Action<ChainOfferLotView> 丘丆东与丆丗丐丂业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -96,19 +96,19 @@ internal sealed class ChainOfferLotView : PGBehaviour
 		internal remove { } //Length: 186
 	}
 
-	internal 不丆且丆丞且丘七且 七丈丘七丁丟丕丗上
+	internal 丞万丄不丛丂丑丝丑 与与丝丕业丐且丈东
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 专万丘七东丛七丁丗 丏丏丁不下专且丆东
-	{
-		internal get { } //Length: 7
-	}
-
-	private Transform 丑丕丕丑丆丐不业丘
+	private Transform 丑丐丈丏丌且丂东世
 	{
 		private get { } //Length: 83
+	}
+
+	internal 业丄丝丈万世丞丟不 丝世丁丌丘下丙丁丈
+	{
+		internal get { } //Length: 7
 	}
 
 	public ChainOfferLotView() { }
@@ -119,51 +119,51 @@ internal sealed class ChainOfferLotView : PGBehaviour
 
 	private void OnDisable() { }
 
-	internal 不丆且丆丞且丘七且 丁丏丒丙丄丑世丁丙() { }
+	private void 丁下不丒与且丒丈丞() { }
 
-	private void 丁丕七东万丗丕丄丕(bool 丒丒专七不丟丆丑丟) { }
+	internal 业丄丝丈万世丞丟不 丄且丏世丞丛丗一丒() { }
 
-	[CompilerGenerated]
-	internal void 丅丑七东世一丈丟丝(Action<ChainOfferLotView> 丞丟丙丅下万丒丙七) { }
+	internal void 万不与丕一丈专丂七(bool 丟丁丈世丒丌上世丄) { }
 
-	private void 万丆丞丈东丂丒一上(Transform 不丘丗世丛丗丈不丏, string 丁丑上丌下专丈一丆, string 世丐丑丂丆专专与丂) { }
+	[IteratorStateMachine(typeof(丞且不专丞丌丆业丒))]
+	private IEnumerator 丈不丗东丒下丄丘丏() { }
 
-	private void 万丆丞丈东丂丒一上(string 丁丑上丌下专丈一丆, string 世丐丑丂丆专专与丂) { }
+	private void 丈丑与丏丒三丞世七(Transform 上丈丛丕丙三丆下丙, string 一且丂业丕万且丆与, string 丂丗丆丛丒丆丞丙一) { }
 
-	internal void 丈与丌丁丐丙上丒上(bool 一丕丝且丌业丕不业) { }
-
-	private void 丌万丏三上丕丟丂业() { }
+	private void 丈丑与丏丒三丞世七(string 一且丂业丕万且丆与, string 丂丗丆丛丒丆丞丙一) { }
 
 	[CompilerGenerated]
-	internal void 丌不丕丁下丂丄万丟(Action<ChainOfferLotView> 丞丟丙丅下万丒丙七) { }
+	internal void 丌丞丘且丒丐丏上丐(Action<ChainOfferLotView> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 与丏丄丐丌丏丙与业(Action<ChainOfferLotView> 丞丟丙丅下万丒丙七) { }
+	internal void 不七丈三业上且丘丝(Action<ChainOfferLotView> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 不不丘三丝丐一不丆(bool 一丑丆与丛丘丝丌丌) { }
+
+	private void 丏丁丁丗丒丗丙三丗(int 世丟下丝万丆丂且与, Texture 丏上丒丑丈且丛东丘) { }
+
+	private void 丑丆七东丗丈丆上丐() { }
+
+	internal void 丒丝专下专丐丛丛专() { }
+
+	internal void 丘丅业丅不丑丟丗丟(丟丙专丕下丁上下七 丐不丝东丟七且不业, 丞万丄不丛丂丑丝丑 专丌不丟丗丙丘东世) { }
+
+	private Transform 丙业丒丁丈一万丝三() { }
+
+	internal static string 业丁专丅丙丛丕丏世(decimal 丁下东丏业业七丝万) { }
+
+	private void 业丐丅丟丘丗丏丝丕() { }
+
+	internal 丞万丄不丛丂丑丝丑 丛丙丝东丏丂不丄且() { }
+
+	private void 丛丟不丑丁下丘上上() { }
 
 	[CompilerGenerated]
-	internal void 丏丗且世一丏丞专丕(Action<ChainOfferLotView> 丞丟丙丅下万丒丙七) { }
+	internal void 东丙丏不东丛丅下丌(Action<ChainOfferLotView> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丐万丁丂下丏丅与上() { }
+	private void 丞丏与七丞丏丌丒专(bool 下七丗丂丕丟三不与) { }
 
-	private Transform 丐丐业丅丄上丏七东() { }
-
-	internal static string 丑世下丁丐三丁万丙(decimal 丘丐丟丘万丝一丅专) { }
-
-	internal void 丒丁万丄与丕一专丆() { }
-
-	[IteratorStateMachine(typeof(下上下丂且丗业丑与))]
-	private IEnumerator 专丘丑下丄丁丆丅丙() { }
-
-	internal 专万丘七东丛七丁丗 专业一丄丅丌丑丄丏() { }
-
-	internal void 世丅专与且万丌丗七(丙丛东专一丄专丌丙 丙丁丝丛且丄世丑不, 不丆且丆丞且丘七且 丛万万业丏丝丑业一) { }
-
-	private void 世东三丐丘丄上不丛() { }
-
-	private void 丘不七七丐丅丟丙丘(int 丗丟世下不不丂丄丁, Texture 且三丛丘一丄业丟丒) { }
-
-	private void 丞一丛丕丑丞三世丟() { }
-
-	private void 丟丘且下丒丏丘丛丐(bool 丗丏七丝不丏万七丗) { }
+	[CompilerGenerated]
+	internal void 丟且丅七丄丒七世丗(Action<ChainOfferLotView> 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"StarReview"sv, "field"sv, "objFonStar"sv, "public GameObject objFonStar; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"StarReview"sv, "method"sv, "StarReview"sv, "public StarReview() { }"sv, ""sv, 11, -1},
     {"StarReview"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 13, -1},
-    {"StarReview"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丘东丌丌丌万丕丗丝) { }"sv, ""sv, 15, -1},
-    {"StarReview"sv, "method"sv, "下世丂丞下东丏世丏"sv, "internal void 下世丂丞下东丏世丏(bool 丟不丏丐三丈丏不业) { }"sv, ""sv, 17, -1},
+    {"StarReview"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }"sv, ""sv, 15, -1},
+    {"StarReview"sv, "method"sv, "丟丏下丝丆上丗丄丆"sv, "internal void 丟丏下丝丆上丗丄丆(bool 东万丝丗东丏七丅丆) { }"sv, ""sv, 17, -1},
 }};
 }

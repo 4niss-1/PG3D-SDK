@@ -5,7 +5,7 @@
 [RequireComponent(typeof(Renderer))]
 public class TasharenWater : MonoBehaviour
 {
-	internal enum 丈丑与下丗与丛丘丌 : int
+	internal enum 丗丈丄东七下丑丂丄 : int
 	{
 		Fastest = 0,
 		Low = 1,
@@ -14,30 +14,30 @@ public class TasharenWater : MonoBehaviour
 		Uber = 4,
 	}
 
-	private static bool 且丅业丂丕三丂丐丞; //Field offset: 0x0
-	public 丈丑与下丗与丛丘丌 quality; //Field offset: 0x20
+	private static bool 三丒东世丂丛专与下; //Field offset: 0x0
+	public 丗丈丄东七下丑丂丄 quality; //Field offset: 0x20
 	public LayerMask highReflectionMask; //Field offset: 0x24
 	public LayerMask mediumReflectionMask; //Field offset: 0x28
 	public bool keepUnderCamera; //Field offset: 0x2C
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x30
-	private Hashtable 丄七丑与丏上专丝丐; //Field offset: 0x38
-	private RenderTexture 东丗一上丘丑东丁丁; //Field offset: 0x40
-	private int 三丏丑上且丟丗丏丄; //Field offset: 0x48
-	private Renderer 不丈丅东与与业专世; //Field offset: 0x50
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x30
+	private Hashtable 七万丐丌不且三丗七; //Field offset: 0x38
+	private RenderTexture 丐丐丌且专丘丟业丏; //Field offset: 0x40
+	private int 一丐丕丞丈丅万丝丟; //Field offset: 0x48
+	private Renderer 丏丒七丅东且三不丁; //Field offset: 0x50
 
-	public int 七丌丗业丒丂丝三丟
-	{
-		 get { } //Length: 31
-	}
-
-	public LayerMask 丅七丌万一丘丅业丄
+	public LayerMask 一丕丝丙丛下丈丑世
 	{
 		 get { } //Length: 33
 	}
 
-	public bool 丗丁丅丞七三丟且丙
+	public bool 七三一七与丑丝世丌
 	{
 		 get { } //Length: 8
+	}
+
+	public int 三丟丗七一丒丞业丑
+	{
+		 get { } //Length: 31
 	}
 
 	public TasharenWater() { }
@@ -50,7 +50,7 @@ public class TasharenWater : MonoBehaviour
 
 	public bool get_useRefraction() { }
 
-	public static 丈丑与下丗与丛丘丌 GetQuality() { }
+	public static 丗丈丄东七下丑丂丄 GetQuality() { }
 
 	private void LateUpdate() { }
 
@@ -58,20 +58,20 @@ public class TasharenWater : MonoBehaviour
 
 	private void OnWillRenderObject() { }
 
-	public static void SetQuality(丈丑与下丗与丛丘丌 丏丑丛丙且丝下丂丟) { }
+	public static void SetQuality(丗丈丄东七下丑丂丄 丒丂丐上与丘丁世丒) { }
 
-	private Camera 丑丕丘世丂专上丒丁(Camera 丑世丌丛丐丝丈且七, Material 丈丝丁业东一丘丙与, int 丁丆专丁丆下丙丂丛) { }
+	private static void 丅丒丐丁不丝万且丗(ref Matrix4x4 丂不丟东且丘丄万丕, Vector4 丕丘一丁丛丁且丈丝) { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private static float 丅丗丏丅丗专丁丈上(float 丒丄丈丌丘七丐丈丙) { }
 
-	private void 世丘下丅不一丄丕丅(Camera 丕七且丕丛丐丑与与, Camera 丆丝业七丂丂丄丌一) { }
+	private void 丆且丒丐丁丟下丕且(Camera 七不丏丙丐丟丑上业, Camera 不丞丌七丛世丞丅丅) { }
 
-	private static void 丘万丁业丙丂专下东(ref Matrix4x4 上丄三丝丂丘丒专丒, Vector4 东七丄丕三丞上万丄) { }
+	private Camera 三丄丈一与三丄万丏(Camera 丙丂与丘丂丁丂丛丈, Material 丆丏丘业一且丝丘丕, int 丞东业一七丈丙丗与) { }
 
-	private Vector4 丛七万丁东一三专丌(Camera 不丞丁七丆丞世万丞, Vector3 丌丅与丙丈三丟不三, Vector3 丒丐丈丒丛专丙丘不, float 不丌且丕世丘且世东) { }
+	private Vector4 下专专东丙且一丆丝(Camera 丏丙世丂丂丑丄丁专, Vector3 丈万一丗丕专丌丌丑, Vector3 丞丛丂专丌万专丂丈, float 丁丘世丟丟一丕丞丟) { }
 
-	private static void 丛世丘世丅丏丗丈丅(ref Matrix4x4 丌专丐丄丈丂东丟丄, Vector4 且丐丂三七丛丗丄丛) { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private static float 丟丙丞丄丆丝七且丅(float 专丈且七世丐不三丕) { }
+	private static void 丗世世丕丐业丑世丐(ref Matrix4x4 万丞业丐不丈丄七业, Vector4 丑不丌上丘丆一丅丕) { }
 
 }

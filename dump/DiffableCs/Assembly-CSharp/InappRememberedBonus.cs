@@ -86,28 +86,28 @@ public class InappRememberedBonus
 	public bool IsUniversalPromotionGift; //Field offset: 0x1D0
 	public int PixelPassPremium; //Field offset: 0x1D4
 	public string StringParams1; //Field offset: 0x1D8
-	private 丁万丟丒丒丕一丂丝 _storePromotion; //Field offset: 0x1E0
-	private 丛世与丌专丌三且丘 _promotionIdentificator; //Field offset: 0x1E8
+	private 丗丕一万三丘丏丄丕 _storePromotion; //Field offset: 0x1E0
+	private 丕上丂丑丗丈且丝丘 _promotionIdentificator; //Field offset: 0x1E8
 	public string BuyerId; //Field offset: 0x1F0
 
-	internal 丛世与丌专丌三且丘 PromotionIdentificator
+	internal 丕上丂丑丗丈且丝丘 PromotionIdentificator
 	{
 		internal get { } //Length: 147
 	}
 
-	internal 丁万丟丒丒丕一丂丝 StorePromotion
+	internal 丗丕一万三丘丏丄丕 StorePromotion
 	{
 		internal get { } //Length: 341
 	}
 
 	public InappRememberedBonus() { }
 
-	internal 丛世与丌专丌三且丘 get_PromotionIdentificator() { }
+	internal 丕上丂丑丗丈且丝丘 get_PromotionIdentificator() { }
 
-	internal 丁万丟丒丒丕一丂丝 get_StorePromotion() { }
+	internal 丗丕一万三丘丏丄丕 get_StorePromotion() { }
 
 	public virtual string ToString() { }
 
-	internal static List<OfferItem> 业万丄东丝丛一与下(InappRememberedBonus 丂丑下丌丌专东下三) { }
+	internal static List<OfferItem> 不七丗丕丏世丞上丘(InappRememberedBonus 丆丕东丛万业丗业下) { }
 
 }

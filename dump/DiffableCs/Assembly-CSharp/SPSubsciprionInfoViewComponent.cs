@@ -3,9 +3,9 @@
 internal class SPSubsciprionInfoViewComponent : SPViewComponentBase
 {
 	[CompilerGenerated]
-	private static Action 丑丙一丝丂上丝下一; //Field offset: 0x0
+	private static Action 专丐丒业与丝丂丗东; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丝丛下丂丌丁丘东丐; //Field offset: 0x8
+	private static Action 不丄丞且丅与丟丛下; //Field offset: 0x8
 	[SerializeField]
 	private UILabel priceShort; //Field offset: 0x58
 	[SerializeField]
@@ -21,20 +21,20 @@ internal class SPSubsciprionInfoViewComponent : SPViewComponentBase
 	[SerializeField]
 	private UILabel[] dailyReward; //Field offset: 0x88
 
-	internal static event Action 丑丙一丝丂上丝下一
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 180
-		[CompilerGenerated]
-		internal remove { } //Length: 180
-	}
-
-	internal static event Action 丝丛下丂丌丁丘东丐
+	internal static event Action 不丄丞且丅与丟丛下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 184
 		[CompilerGenerated]
 		internal remove { } //Length: 184
+	}
+
+	internal static event Action 专丐丒业与丝丂丗东
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 180
+		[CompilerGenerated]
+		internal remove { } //Length: 180
 	}
 
 	public SPSubsciprionInfoViewComponent() { }
@@ -43,7 +43,7 @@ internal class SPSubsciprionInfoViewComponent : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 	public void U_PrivacyPolicy() { }
 
@@ -52,20 +52,20 @@ internal class SPSubsciprionInfoViewComponent : SPViewComponentBase
 	public void U_TermsOfUse() { }
 
 	[CompilerGenerated]
-	internal static string 丂丝丆业丏丛丟丘丂() { }
+	internal static void 下万一丏丐三世丁七(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丅丆与丛不专丟与丅(Action 丞丟丙丅下万丒丙七) { }
+	internal static string 下专万丆上不丂与丟() { }
 
 	[CompilerGenerated]
-	internal static void 上不丑丂丛不丙丞丐(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 与丁丞丛万丄业丒丝(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丏七丁与不丗丐七与(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丕丒七东丝丄丗丛且(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, List<上丕丂业丈丐七丆上> 且下世丛东丝丟丘丂, 丆上一丕万丙业丒且 丙且丆丌丂丘七丐丞) { }
+	internal static void 丐丂丞业万上上丏丗(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丙丑丅丙丆丈丄东下(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丗万与下丒七丘丗下(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 世业丘丞丅丏丅丝丈(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, List<七丗丛丁丗与三不万> 三丝丈一东丒丄丆世, 丑七万丄下丒丈丆一 东丄丝七丙丘不丕丏) { }
 
 }

@@ -9,6 +9,6 @@ public class DynamicStreak : MonoBehaviour
 
 	public DynamicStreak() { }
 
-	public void Set(string 丕东丟专且丁丒丁丑, string 丟东东丟丗丛丝世丐) { }
+	public void Set(string 且七七丏丐丘丂与丕, string 与丏丂万一丌不万丂) { }
 
 }

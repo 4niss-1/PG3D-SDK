@@ -2,30 +2,22 @@
 
 public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 {
-	internal class 下世丘下丘下丌丒丑
+	internal class 七丛丝丂一丄且上丆
 	{
 		[CompilerGenerated]
-		private string <丘丒东不丌三丗万一>k__BackingField; //Field offset: 0x10
+		private string <丑与丄丄丂业丆东丈>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private Texture <与丑丄丒丙上丌丘丆>k__BackingField; //Field offset: 0x18
+		private Texture <丕丛丏丌万丅丒世丞>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private string <丞丝七万业一丐丁丂>k__BackingField; //Field offset: 0x20
+		private string <丌丂丏丑七专专且业>k__BackingField; //Field offset: 0x20
 		[CompilerGenerated]
-		private int <万丑三上丈丌丅丂丐>k__BackingField; //Field offset: 0x28
+		private int <七业丂丙丛丝与丛丏>k__BackingField; //Field offset: 0x28
 		[CompilerGenerated]
-		private int <丕七丛丅丕丂三丆且>k__BackingField; //Field offset: 0x2C
+		private int <上不丁与丈丞丕丏与>k__BackingField; //Field offset: 0x2C
 		[CompilerGenerated]
-		private int <业丞丄丒丐丄丞丝一>k__BackingField; //Field offset: 0x30
+		private int <一丕丑丛丅丌丘丌且>k__BackingField; //Field offset: 0x30
 
-		public int 一丂东丒丂且丆丕丁
-		{
-			[CompilerGenerated]
-			 get { } //Length: 4
-			[CompilerGenerated]
-			 set { } //Length: 4
-		}
-
-		public Texture 七不一不丗且丁丐丛
+		public string 丅丅业丕丆丄专丑丁
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -33,7 +25,7 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 13
 		}
 
-		public string 丆下且与下丐七丅三
+		public string 万丈一丙丝下三丈丏
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -41,7 +33,7 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 13
 		}
 
-		public int 三丒丒丏世丛专丞丈
+		public int 上丙丝丂七丑丝丈东
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -49,7 +41,7 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 4
 		}
 
-		public int 下不丛与丘世万东丑
+		public int 下丐丐丁且丛丙不丞
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -57,7 +49,7 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 4
 		}
 
-		public string 世丐丏专丝七七丄丐
+		public Texture 丏丅丄丙万丙丒丌丒
 		{
 			[CompilerGenerated]
 			 get { } //Length: 5
@@ -65,52 +57,60 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 13
 		}
 
-		public 下世丘下丘下丌丒丑() { }
+		public int 东上丕丞丄一世丄丄
+		{
+			[CompilerGenerated]
+			 get { } //Length: 4
+			[CompilerGenerated]
+			 set { } //Length: 4
+		}
+
+		public 七丛丝丂一丄且上丆() { }
 
 		[CompilerGenerated]
-		public void 丁上丈丅丗丝丛丛丄(int 丞丟丙丅下万丒丙七) { }
+		public Texture 丆丄丞业丏专不丑七() { }
 
 		[CompilerGenerated]
-		public string 丂丟丛上业丁丐不七() { }
+		public void 下丙三丞丞丂丛丗东(int 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public int 三丒丝丌业七三丒丕() { }
+		public string 不万世世丈万与与丒() { }
 
 		[CompilerGenerated]
-		public string 上世丂丂丞东丟丒业() { }
+		public string 与世业丄不且专业世() { }
 
 		[CompilerGenerated]
-		public void 丒世三上丌七丈丝丂(Texture 丞丟丙丅下万丒丙七) { }
+		public int 丐丌不东丒七不东丟() { }
 
 		[CompilerGenerated]
-		public void 专上丏丕七世且丑丅(int 丞丟丙丅下万丒丙七) { }
+		public int 丑丑东丘丅业丁不丌() { }
 
 		[CompilerGenerated]
-		public void 丕丐丆丒丒丑丙丛丛(string 丞丟丙丅下万丒丙七) { }
+		public void 丒丁三丑丂不业丁东(int 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public int 丘一东万丂丏丘丄丞() { }
+		public void 丗丌丟与丕东上万丐(string 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public int 丙丈丈丛丐丕东丂丛() { }
+		public void 且丕七丈丐专丘丕丆(string 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public void 东丒且一丏丅七一万(int 丞丟丙丅下万丒丙七) { }
+		public void 丕下下丅丝丑丅丟丅(int 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public Texture 东世丙丙丌丁丁丗丛() { }
+		public int 丕丛丐丕丐且七丛一() { }
 
 		[CompilerGenerated]
-		public void 东东丗丘丛丌丁丌且(string 丞丟丙丅下万丒丙七) { }
+		public void 丝世丗丏下丕七上东(Texture 丒丂丐丘丂三丅丐丕) { }
 
 	}
 
-	internal sealed class 丞丂三万丕世七丅丑 : 下世丘下丘下丌丒丑
+	internal sealed class 丏东丙下丑丘丏三丈 : 七丛丝丂一丄且上丆
 	{
 		[CompilerGenerated]
-		private 丅一丈丟丈一丁丝丑 <业丗东专丌丝丝丈丏>k__BackingField; //Field offset: 0x38
+		private 丄业上丁不专不丗丐 <丈丝丈与丞丏不丕且>k__BackingField; //Field offset: 0x38
 
-		public 丅一丈丟丈一丁丝丑 下与上丌三丌七丐丕
+		public 丄业上丁不专不丗丐 下丅丅丝丅东万与丝
 		{
 			[CompilerGenerated]
 			 get { } //Length: 4
@@ -118,18 +118,18 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 			 set { } //Length: 4
 		}
 
-		public 丞丂三万丕世七丅丑() { }
+		public 丏东丙下丑丘丏三丈() { }
 
 		[CompilerGenerated]
-		public void 且丞一丞丟且丕万丛(丅一丈丟丈一丁丝丑 丞丟丙丅下万丒丙七) { }
+		public void 丁丟丘丅丄一业东上(丄业上丁不专不丗丐 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		public 丅一丈丟丈一丁丝丑 丙丕丁与丄丆世专业() { }
+		public 丄业上丁不专不丗丐 丂丈三丟三丌丏丟丕() { }
 
 	}
 
 	[CompilerGenerated]
-	private 下世丘下丘下丌丒丑 <丝上丆丐三丂丙七丐>k__BackingField; //Field offset: 0x30
+	private 七丛丝丂一丄且上丆 <东三丙七丂丗丞丟丑>k__BackingField; //Field offset: 0x30
 	[SerializeField]
 	private Transform _portraitPrefabParent; //Field offset: 0x38
 	[SerializeField]
@@ -151,7 +151,7 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 	[SerializeField]
 	internal List<GameObject> infoBlackListed; //Field offset: 0x80
 
-	public private 下世丘下丘下丌丒丑 丕专丘丌三七丑下不
+	public private 七丛丝丂一丄且上丆 下丆丕丞丅上丟丑丗
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -162,25 +162,25 @@ public class GiftRecipientDynamicWrapItem : DynamicWrapGridItem
 	public GiftRecipientDynamicWrapItem() { }
 
 	[CompilerGenerated]
-	public 下世丘下丘下丌丒丑 get_ViewData() { }
+	public 七丛丝丂一丄且上丆 get_ViewData() { }
 
 	public void U_HideInfoBlackListed() { }
 
 	public void U_ShowInfoBlackListed() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
-	private void 丁丅不与丘丒丌万丛(丞丂三万丕世七丅丑 上丗丝万七丅丏万且) { }
+	private bool 七丟丒丗业东丌丈七(七丛丝丂一丄且上丆 业丑丞世丝丟丞丂丕) { }
 
-	private void 丒丒丄丆世丂专丂丆() { }
+	private void 丅丈丝丐丘丄世丌业() { }
+
+	private void 与七丈下丏七丌不丗(七丛丝丂一丄且上丆 业丑丞世丝丟丞丂丕) { }
 
 	[CompilerGenerated]
-	private void 丒丛万丛丐东丄丁专(下世丘下丘下丌丒丑 丞丟丙丅下万丒丙七) { }
+	private void 且且与丞下丒世专丟(七丛丝丂一丄且上丆 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 专丁业丌业丈丒丈丌(下世丘下丘下丌丒丑 上丗丝万七丅丏万且) { }
+	private void 东丕七万上丞丅一丄(七丛丝丂一丄且上丆 业丑丞世丝丟丞丂丕) { }
 
-	private void 丗丈丂不丈世丛丟丅(下世丘下丘下丌丒丑 上丗丝万七丅丏万且) { }
-
-	private void 丘上不丘且七不丟与(下世丘下丘下丌丒丑 上丗丝万七丅丏万且) { }
+	private void 丞专丅七丟一丕丕丘(丏东丙下丑丘丏三丈 业丑丞世丝丟丞丂丕) { }
 
 }

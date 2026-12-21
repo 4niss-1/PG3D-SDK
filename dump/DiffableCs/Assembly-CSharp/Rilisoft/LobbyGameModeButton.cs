@@ -3,7 +3,7 @@ namespace Rilisoft;
 public sealed class LobbyGameModeButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂不丆丆万丂丁丈专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丛专丒万专丏丌丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class LobbyGameModeButton : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂不丆丆万丂丁丈专(int <>1__state) { }
+		public 七丛专丒万专丏丌丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,8 +47,8 @@ public sealed class LobbyGameModeButton : MonoBehaviour
 	private List<UIButton> _buttons; //Field offset: 0x28
 	[SerializeField]
 	private List<UILabel> _levelRequiredLabel; //Field offset: 0x30
-	public 与丁东一丛丕不丄丞 Mode; //Field offset: 0x38
-	private Coroutine 丁丌丏与丌丟丁业丐; //Field offset: 0x40
+	public 丅丐不丈丐下丒丝丈 Mode; //Field offset: 0x38
+	private Coroutine 丕世丐丂东丐三七丒; //Field offset: 0x40
 
 	public LobbyGameModeButton() { }
 
@@ -56,7 +56,7 @@ public sealed class LobbyGameModeButton : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丂不丆丆万丂丁丈专))]
-	private IEnumerator 下丐东下不丅丛丁世() { }
+	[IteratorStateMachine(typeof(七丛专丒万专丏丌丐))]
+	private IEnumerator 业丆一丞丞不丌丈上() { }
 
 }

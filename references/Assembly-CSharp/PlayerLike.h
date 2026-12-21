@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PlayerLike"sv, "field"sv, "playerId"sv, "internal string playerId; //Field offset: 0x10"sv, "[JsonProperty(\"pId\")]"sv, 6, 16},
     {"PlayerLike"sv, "field"sv, "playerName"sv, "internal string playerName; //Field offset: 0x18"sv, "[JsonProperty(\"pName\")]"sv, 8, 24},
     {"PlayerLike"sv, "field"sv, "timeToDelete"sv, "internal long timeToDelete; //Field offset: 0x20"sv, "[JsonProperty(\"timeToDel\")]"sv, 10, 32},
-    {"PlayerLike"sv, "field"sv, "likeType"sv, "internal 丙下且东万下与且万 likeType; //Field offset: 0x28"sv, "[JsonProperty(\"lType\")]"sv, 12, 40},
-    {"PlayerLike"sv, "method"sv, "PlayerLike"sv, "internal PlayerLike(string 三丒丗丙丂一下万万, string 与业世丗不丕丌丆丐, long 不下丝七丂丂丁丄丗, 丙下且东万下与且万 东丅业且丒丄丅下东) { }"sv, "[JsonConstructor]"sv, 15, -1},
+    {"PlayerLike"sv, "field"sv, "likeType"sv, "internal 丁丄丆丙丑下上丈三 likeType; //Field offset: 0x28"sv, "[JsonProperty(\"lType\")]"sv, 12, 40},
+    {"PlayerLike"sv, "method"sv, "PlayerLike"sv, "internal PlayerLike(string 丂丏丏丄丈丙丙且丆, string 三与丑世丄丆丑专丈, long 不丌丙下七万丏丌丗, 丁丄丆丙丑下上丈三 上丞丞丞丙三丂一丘) { }"sv, "[JsonConstructor]"sv, 15, -1},
 }};
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RedLightButtonInLobby.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "RedLightButtonInLobby"sv, "internal sealed class RedLightButtonInLobby : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RedLightButtonInLobby"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static RedLightButtonInLobby 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RedLightButtonInLobby"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static RedLightButtonInLobby 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"RedLightButtonInLobby"sv, "field"sv, "holder"sv, "private GameObject holder; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"RedLightButtonInLobby"sv, "method"sv, "RedLightButtonInLobby"sv, "public RedLightButtonInLobby() { }"sv, ""sv, 9, -1},
     {"RedLightButtonInLobby"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"RedLightButtonInLobby"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"RedLightButtonInLobby"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
-    {"RedLightButtonInLobby"sv, "method"sv, "一东丏丂丝且丅与丆"sv, "internal static void 一东丏丂丝且丅与丆() { }"sv, ""sv, 17, -1},
-    {"RedLightButtonInLobby"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 19, -1},
-    {"RedLightButtonInLobby"sv, "method"sv, "不七丕上丐丒丂丂丅"sv, "private bool 不七丕上丐丒丂丂丅() { }"sv, ""sv, 21, -1},
+    {"RedLightButtonInLobby"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 17, -1},
+    {"RedLightButtonInLobby"sv, "method"sv, "上丂世丝且丟丗丁丒"sv, "internal static void 上丂世丝且丟丗丁丒() { }"sv, ""sv, 19, -1},
+    {"RedLightButtonInLobby"sv, "method"sv, "丏专三丁三丟丅丂丝"sv, "private bool 丏专三丁三丟丅丂丝() { }"sv, ""sv, 21, -1},
 }};
 }

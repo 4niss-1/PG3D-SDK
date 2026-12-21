@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AlmanachCollectWeaponsStepUI.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "AlmanachCollectWeaponsStepUI"sv, "public class AlmanachCollectWeaponsStepUI : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "丗丆不丐一三丆一丘"sv, "private AlmanachCollectWeaponsStep 丗丆不丐一三丆一丘; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "万丕丂丟丌丒万丞丏"sv, "private AlmanachCollectWeaponsStep 万丕丂丟丌丒万丞丏; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "countLabel"sv, "private UILabel countLabel; //Field offset: 0x28"sv, "[SerializeField]"sv, 7, 40},
     {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "progressBar"sv, "private UISprite progressBar; //Field offset: 0x30"sv, "[SerializeField]"sv, 9, 48},
     {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "rewardUi"sv, "private OfferItemView rewardUi; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
     {"AlmanachCollectWeaponsStepUI"sv, "field"sv, "enableOnComplete"sv, "private List<GameObject> enableOnComplete; //Field offset: 0x40"sv, "[SerializeField]"sv, 13, 64},
     {"AlmanachCollectWeaponsStepUI"sv, "method"sv, "AlmanachCollectWeaponsStepUI"sv, "public AlmanachCollectWeaponsStepUI() { }"sv, ""sv, 15, -1},
     {"AlmanachCollectWeaponsStepUI"sv, "method"sv, "CollectButtonPressed"sv, "public void CollectButtonPressed() { }"sv, ""sv, 17, -1},
-    {"AlmanachCollectWeaponsStepUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(AlmanachCollectWeaponsStep 丗丆不丐一三丆一丘) { }"sv, ""sv, 19, -1},
+    {"AlmanachCollectWeaponsStepUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(AlmanachCollectWeaponsStep 万丕丂丟丌丒万丞丏) { }"sv, ""sv, 19, -1},
 }};
 }

@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PlantedBombExplosion.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "PlantedBombExplosion"sv, "internal sealed class PlantedBombExplosion : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PlantedBombExplosion"sv, "field"sv, "丈丙丞下不丏丄丐东"sv, "private const float 丈丙丞下不丏丄丐东; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PlantedBombExplosion"sv, "field"sv, "万一丕七丕丏丙东丞"sv, "private const float 万一丕七丕丏丙东丞; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"PlantedBombExplosion"sv, "field"sv, "下且不不丕东丞丑上"sv, "private const float 下且不不丕东丞丑上; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PlantedBombExplosion"sv, "field"sv, "专业世丛丙业三七丆"sv, "private const float 专业世丛丙业三七丆; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"PlantedBombExplosion"sv, "field"sv, "bombExplosionSound"sv, "private AudioSource bombExplosionSound; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
     {"PlantedBombExplosion"sv, "field"sv, "effect"sv, "private ParticleSystem effect; //Field offset: 0x28"sv, "[SerializeField]"sv, 10, 40},
-    {"PlantedBombExplosion"sv, "field"sv, "东上丌丒上与丟与丕"sv, "private Vector2 东上丌丒上与丟与丕; //Field offset: 0x30"sv, ""sv, 11, 48},
-    {"PlantedBombExplosion"sv, "field"sv, "丞与与不丐丕丝专七"sv, "private float 丞与与不丐丕丝专七; //Field offset: 0x38"sv, ""sv, 12, 56},
+    {"PlantedBombExplosion"sv, "field"sv, "东东万上东丁丙专上"sv, "private Vector2 东东万上东丁丙专上; //Field offset: 0x30"sv, ""sv, 11, 48},
+    {"PlantedBombExplosion"sv, "field"sv, "丗上丂丁丁一丅丐丝"sv, "private float 丗上丂丁丁一丅丐丝; //Field offset: 0x38"sv, ""sv, 12, 56},
     {"PlantedBombExplosion"sv, "method"sv, "PlantedBombExplosion"sv, "public PlantedBombExplosion() { }"sv, ""sv, 14, -1},
     {"PlantedBombExplosion"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 16, -1},
     {"PlantedBombExplosion"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},
-    {"PlantedBombExplosion"sv, "method"sv, "下丛丛七专丏丌丏不"sv, "internal void 下丛丛七专丏丌丏不() { }"sv, ""sv, 20, -1},
-    {"PlantedBombExplosion"sv, "method"sv, "丕丑丕丒与丝且业万"sv, "private float 丕丑丕丒与丝且业万(float 丛丆丗专丗一世丙专, float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 22, -1},
+    {"PlantedBombExplosion"sv, "method"sv, "丌丂丛下丐三丞丂业"sv, "private float 丌丂丛下丐三丞丂业(float 丈丞万丕专七丆丝丙, float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 20, -1},
+    {"PlantedBombExplosion"sv, "method"sv, "丛专丒丟丂丝世一不"sv, "internal void 丛专丒丟丂丝世一不() { }"sv, ""sv, 22, -1},
 }};
 }

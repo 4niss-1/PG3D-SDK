@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.NotificationMessageViewDefault"sv, "field"sv, "_uiBasicSprite"sv, "private UIBasicSprite _uiBasicSprite; //Field offset: 0x80"sv, "[SerializeField]"sv, 8, 128},
     {"PGCompany.NotificationMessageViewDefault"sv, "field"sv, "_bgWidget"sv, "private UIWidget _bgWidget; //Field offset: 0x88"sv, "[SerializeField]"sv, 10, 136},
     {"PGCompany.NotificationMessageViewDefault"sv, "method"sv, "NotificationMessageViewDefault"sv, "public NotificationMessageViewDefault() { }"sv, ""sv, 12, -1},
-    {"PGCompany.NotificationMessageViewDefault"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七() { }"sv, ""sv, 14, -1},
+    {"PGCompany.NotificationMessageViewDefault"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 14, -1},
 }};
 }

@@ -2,8 +2,8 @@
 
 public class MapEventWindowRate : MonoBehaviour
 {
-	internal static string 不丞且丑上且丆且专; //Field offset: 0x0
-	internal static Dictionary<Int32, Int32> 丏与丐丝丘七丙丈与; //Field offset: 0x8
+	internal static string 丐与一业丑下七世丌; //Field offset: 0x0
+	internal static Dictionary<Int32, Int32> 专丒丈丑丂丗上丐丝; //Field offset: 0x8
 	public Animator animator; //Field offset: 0x20
 	public UISprite rateBar; //Field offset: 0x28
 	public UILabel dislikePercentLabel; //Field offset: 0x30
@@ -14,8 +14,8 @@ public class MapEventWindowRate : MonoBehaviour
 	public GameObject dislikeGlow; //Field offset: 0x58
 	public UIButton likeBtn; //Field offset: 0x60
 	public UIButton dislikeBtn; //Field offset: 0x68
-	private bool 不专且丛七且丗丑且; //Field offset: 0x70
-	private 世不上丒丈丅三丄丛 丝下丕丕上丌上七七; //Field offset: 0x78
+	private bool 丗丗与东丆七丂丛丈; //Field offset: 0x70
+	private 一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞; //Field offset: 0x78
 
 	private static MapEventWindowRate() { }
 
@@ -25,16 +25,16 @@ public class MapEventWindowRate : MonoBehaviour
 
 	public void HandleSetLike() { }
 
-	internal void 一万世丛世不丝丆七(int 丗专丈七一丕丆丙不, int 丞丟丙丅下万丒丙七) { }
+	internal void 丂三丂丁丄与丘丕七(一且下丅丙丂一丒丕 丅丁丒丐丌专丗与丞) { }
 
-	internal static int 丅不万丒丞丒丙丙三(int 丑丙不丕丘丛丂七丛) { }
+	internal void 丂丑丝丈丆丝丂丌丏(bool 丈丛万丞丛万不丆且) { }
 
-	internal static void 丌丅丈丂下丐世丘业() { }
+	internal static void 丌丝丑不且丛丒丘丕() { }
 
-	internal static void 与丆丈丏丏丝万上一(int 丑丙不丕丘丛丂七丛, int 丞丟丙丅下万丒丙七) { }
+	internal static int 不丘专丐丐丘下丂不(int 专丆丅丑丟丙三丞业) { }
 
-	internal void 丐专万丑世与丌丏业(bool 丗且七不丕丕丏东丗) { }
+	internal static void 丙与丑七下业丈业世(int 专丆丅丑丟丙三丞业, int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 且业丁且丌业丞三丌(世不上丒丈丅三丄丛 丝下丕丕上丌上七七) { }
+	internal void 丙业丙不丟与万丟丝(int 世丈世丐业万一丑丝, int 丒丂丐丘丂三丅丐丕) { }
 
 }

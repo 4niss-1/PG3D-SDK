@@ -3,7 +3,7 @@
 internal sealed class FreePlayThematicSoundsController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 不万世丁丏丌丐上丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丁上丛七且与丏东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 不万世丁丏丌丐上丝(int <>1__state) { }
+		public 七丁上丛七且与丏东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,13 +43,13 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞丘三丂一丕丗东丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下上丌丗丄丈丘与丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public FreePlayThematicSoundsController <>4__this; //Field offset: 0x20
 		public string clipName; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
 		private BackgroundMusicController <backgroundMusicController>5__3; //Field offset: 0x38
 		private MenuBackgroundMusic <menuBackgroundMusic>5__4; //Field offset: 0x40
 
@@ -66,7 +66,7 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞丘三丂一丕丗东丞(int <>1__state) { }
+		public 下上丌丗丄丈丘与丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -85,14 +85,14 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static FreePlayThematicSoundsController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
+	private static FreePlayThematicSoundsController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
 	[CompilerGenerated]
-	private string <且上丘丙且东丗不丘>k__BackingField; //Field offset: 0x50
-	private readonly string 丑不专丁丏三丈丒丗; //Field offset: 0x58
-	private float 丆丝丏丙丑七丞三丒; //Field offset: 0x60
-	private Coroutine 丏世丘一且丙丈东专; //Field offset: 0x68
+	private string <丘专丙丗上丅丒丏丞>k__BackingField; //Field offset: 0x50
+	private readonly string 丛丄下三丛上丟丞丂; //Field offset: 0x58
+	private float 丄下丝丂丗丘丂丘不; //Field offset: 0x60
+	private Coroutine 不丑丏丐与丟且丛东; //Field offset: 0x68
 
-	internal static FreePlayThematicSoundsController 丑一三丏不丞上丅万
+	internal static FreePlayThematicSoundsController 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -100,7 +100,7 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 		private set { } //Length: 81
 	}
 
-	internal string 丑丏丞丐丆万丈七丘
+	internal string 丌丝丙丄丑丌丄丘与
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -114,26 +114,26 @@ internal sealed class FreePlayThematicSoundsController : PGBehaviour
 
 	private void OnDestroy() { }
 
-	[CompilerGenerated]
-	internal string 丂丗丈一丂丟丛上丛() { }
-
-	internal void 丄与丙丄业丞不且与(string 丅东东万丄三丝丌丞) { }
-
-	internal void 丅丈且丏丕东丟丕丙() { }
+	[IteratorStateMachine(typeof(七丁上丛七且与丏东))]
+	private IEnumerator 丄丝业世且丗丒丄专() { }
 
 	[CompilerGenerated]
-	internal static FreePlayThematicSoundsController 丌丗丆丌不丑丝世下() { }
+	private void 丅丈丒不东丛七与丙(string 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丌下丕与丘丕丄丈万() { }
 
 	[CompilerGenerated]
-	private static void 丌且丏丗且丞丐丟东(FreePlayThematicSoundsController 丞丟丙丅下万丒丙七) { }
+	private static void 丏丂丟丑丈专七丟下(FreePlayThematicSoundsController 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(不万世丁丏丌丐上丝))]
-	private IEnumerator 丕丈上下上丈东丑丆() { }
+	[IteratorStateMachine(typeof(下上丌丗丄丈丘与丞))]
+	private IEnumerator 丏丌七丐丒丂三丞丙(string 丌丕丁丒不丁一丕上) { }
 
-	[IteratorStateMachine(typeof(丞丘三丂一丕丗东丞))]
-	private IEnumerator 丕丟与丅丈丑丈世专(string 丅东东万丄三丝丌丞) { }
+	internal void 丐丒且丕一不丙丕丗(string 丌丕丁丒不丁一丕上) { }
 
 	[CompilerGenerated]
-	private void 丙东丌丐丈丅且上丈(string 丞丟丙丅下万丒丙七) { }
+	internal string 丑丙丄丌丆丕三且丙() { }
+
+	[CompilerGenerated]
+	internal static FreePlayThematicSoundsController 专丅丈丅丗七一丕丛() { }
 
 }

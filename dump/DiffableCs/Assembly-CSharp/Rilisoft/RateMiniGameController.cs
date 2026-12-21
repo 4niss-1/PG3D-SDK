@@ -3,22 +3,22 @@ namespace Rilisoft;
 internal sealed class RateMiniGameController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丟丐世万丌一下丑
+	private sealed class 丐不业丗七丐且丛上
 	{
 		public int index; //Field offset: 0x10
 		public RateMiniGameController <>4__this; //Field offset: 0x18
 
-		public 业丟丐世万丌一下丑() { }
+		public 丐不业丗七丐且丛上() { }
 
-		internal void 下下丅专丏丄下丒专(object sender, EventArgs e) { }
+		internal void 下丐世丒与丞丈丝丝(object sender, EventArgs e) { }
 
 	}
 
 	private readonly List<UILabel> _gameTitleLabels; //Field offset: 0x20
-	private readonly Dictionary<与丁东一丛丕不丄丞, DateTime> _lastSentTimestamps; //Field offset: 0x28
+	private readonly Dictionary<丅丐不丈丐下丒丝丈, DateTime> _lastSentTimestamps; //Field offset: 0x28
 	private IDisposable _backSubscription; //Field offset: 0x30
 	private int _currentRatingInGui; //Field offset: 0x38
-	private 与丁东一丛丕不丄丞 _gameMode; //Field offset: 0x3C
+	private 丅丐不丈丐下丒丝丈 _gameMode; //Field offset: 0x3C
 	[SerializeField]
 	private GameObject _gameTitle; //Field offset: 0x40
 	private string _miniGameRatingKey; //Field offset: 0x48
@@ -27,7 +27,7 @@ internal sealed class RateMiniGameController : MonoBehaviour
 	[SerializeField]
 	private StarView[] _starViews; //Field offset: 0x58
 
-	internal 与丁东一丛丕不丄丞 GameMode
+	internal 丅丐不丈丐下丒丝丈 GameMode
 	{
 		internal get { } //Length: 4
 		internal set { } //Length: 93
@@ -42,7 +42,7 @@ internal sealed class RateMiniGameController : MonoBehaviour
 
 	private void Awake() { }
 
-	internal 与丁东一丛丕不丄丞 get_GameMode() { }
+	internal 丅丐不丈丐下丒丝丈 get_GameMode() { }
 
 	private string get_MiniGameRatingKey() { }
 
@@ -50,23 +50,23 @@ internal sealed class RateMiniGameController : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	internal void set_GameMode(与丁东一丛丕不丄丞 丞丟丙丅下万丒丙七) { }
+	internal void set_GameMode(丅丐不丈丐下丒丝丈 丒丂丐丘丂三丅丐丕) { }
 
-	private void 七丂一不丞丝丐丒丘(int 且一丟丌丌上丑丗三) { }
+	private void 丄丕业一丙丂丆与丑(int 七丘丕丌东丝丛丝万) { }
 
-	private void 丆丆丐丝专业丄丙丟() { }
+	private void 万丅专三万业丙丁丛() { }
 
-	internal void 下丂上万三不丙下丗(bool 三丂丆丐丌丛东丆与) { }
+	private void 丒丙丝下丁丂专丄丈() { }
+
+	internal void 专丒丘丁丘丏丙丈丙(bool 丝丅丂丟与且丆丗丐) { }
+
+	private void 丗不东丏丐丏丈丅不() { }
+
+	private void 丕丐业丂丆专丟丌专(int 丄三东丂丘丅丅丄一) { }
+
+	private void 东七专丅丞三业丑且(Dictionary<String, Object> 专丂业七三万东三且, Dictionary<Object, Object> 丝不丟丘丌丌业丏丆, List<Byte[]> 下丟业丕丞万丒三丂) { }
 
 	[CompilerGenerated]
-	private void 与丛丘丏万丟上丕丙() { }
-
-	private void 业丂上丌不上丆与丗(int 东三丑丗丟丟丑丘与) { }
-
-	private void 丝丘丑丗上丐丞下丈() { }
-
-	private void 丝丟七万业下三下丌(Dictionary<String, Object> 丂丂业丏丆且万丛丞, Dictionary<Object, Object> 丁专七世丈一丐丌丙, List<Byte[]> 丗丐丘丕丏上下丈丙) { }
-
-	private void 丞且上丁丝世专丞下() { }
+	private void 丞丄且世丏丌丞丈丁() { }
 
 }

@@ -129,6 +129,14 @@ public class Application
 		 get { } //Length: 222
 	}
 
+	public static ThreadPriority backgroundLoadingPriority
+	{
+		[FreeFunction("GetPreloadManager().GetThreadPriority")]
+		 get { } //Length: 42
+		[FreeFunction("GetPreloadManager().SetThreadPriority")]
+		 set { } //Length: 49
+	}
+
 	public static string buildGUID
 	{
 		[FreeFunction("Application_Bindings::GetBuildGUID")]
@@ -308,6 +316,9 @@ public class Application
 
 	private static void get_absoluteURL_Injected(out ManagedSpanWrapper ret) { }
 
+	[FreeFunction("GetPreloadManager().GetThreadPriority")]
+	public static ThreadPriority get_backgroundLoadingPriority() { }
+
 	[FreeFunction("Application_Bindings::GetBuildGUID")]
 	public static string get_buildGUID() { }
 
@@ -435,10 +446,10 @@ public class Application
 
 	private static void OpenURL_Injected(ref ManagedSpanWrapper url) { }
 
-	public static void Quit() { }
-
 	[FreeFunction("GetInputManager().QuitApplication")]
 	public static void Quit(int exitCode) { }
+
+	public static void Quit() { }
 
 	[Obsolete("Application.RegisterLogCallback is deprecated. Use Application.logMessageReceived instead.")]
 	public static void RegisterLogCallback(LogCallback handler) { }
@@ -462,6 +473,9 @@ public class Application
 
 	[CompilerGenerated]
 	public static void remove_quitting(Action value) { }
+
+	[FreeFunction("GetPreloadManager().SetThreadPriority")]
+	public static void set_backgroundLoadingPriority(ThreadPriority value) { }
 
 	[FreeFunction("SetPlayerSettingsRunInBackground")]
 	public static void set_runInBackground(bool value) { }

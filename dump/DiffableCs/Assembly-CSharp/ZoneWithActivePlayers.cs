@@ -2,23 +2,23 @@
 
 internal class ZoneWithActivePlayers : MonoBehaviour
 {
-	protected 丂丈丏丂丁丄与丕三 东丒且丕下万不丒世; //Field offset: 0x20
-	private PlayerDetector 丌与丕七下不业七丂; //Field offset: 0x28
-	private bool 一七丆丁丒丏一丙丂; //Field offset: 0x30
+	protected 丑丘世三世世丑万丕 丙丅丏丁七一与丂丁; //Field offset: 0x20
+	private PlayerDetector 世丐三万丏且七七丘; //Field offset: 0x28
+	private bool 丑世下丐丁丘下丆丈; //Field offset: 0x30
 
-	internal bool 丁丑丌丒且丄丘丆专
+	internal bool 丈丘丗丟丁上丄丌世
 	{
 		internal get { } //Length: 5
 	}
 
-	internal bool 丗丗丗世丂七丛丌三
-	{
-		internal get { } //Length: 35
-	}
-
-	internal int 丞丝丈丌丐下与丈七
+	internal int 丒丆丐丙丗丁丈且万
 	{
 		internal get { } //Length: 29
+	}
+
+	internal bool 业上丂丙丟丐丈丏丟
+	{
+		internal get { } //Length: 35
 	}
 
 	public ZoneWithActivePlayers() { }
@@ -27,18 +27,18 @@ internal class ZoneWithActivePlayers : MonoBehaviour
 
 	internal override void Reset() { }
 
-	internal void 一丏世丏丒丆一丄丕(int 万丒丁丒东下一丁丑) { }
+	internal bool 丂三七丙丏丕与丄不() { }
 
-	protected override void 一丟丐丌万丞下世丒(bool 丞不东专三且丗世丟) { }
+	internal bool 万丕丗七三上东不一() { }
 
-	internal override void 丂丏专丆七不世丅丂(int 万丒丁丒东下一丁丑) { }
+	internal void 丌丛丙业专丄专丌东(int 世下专上丁丂丘三丌) { }
 
-	internal int 七丝一丏丝丙七丆丆() { }
+	protected override void 专不丄丟丁不丆一专(bool 丗丘丕与丑丗且丐丛) { }
 
-	internal void 上丂一三丏丕与丒丛(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal override void 丘丐丝丙丘丂丞丛丕(int 世下专上丁丂丘三丌) { }
 
-	internal bool 丌七世丑三且丑七丙() { }
+	internal void 丙丒专下丏世丄丙与(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal bool 丏丌丂不专且丝一丛() { }
+	internal int 丙丟丝下丏丗丏东丝() { }
 
 }

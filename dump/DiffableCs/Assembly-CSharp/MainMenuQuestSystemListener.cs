@@ -2,7 +2,7 @@
 
 internal sealed class MainMenuQuestSystemListener : MonoBehaviour
 {
-	private static MainMenuQuestSystemListener 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static MainMenuQuestSystemListener 丏世丑丌且丂业丒世; //Field offset: 0x0
 	public DailyQuestItem dailyQuestItem; //Field offset: 0x20
 
 	public MainMenuQuestSystemListener() { }
@@ -13,8 +13,8 @@ internal sealed class MainMenuQuestSystemListener : MonoBehaviour
 
 	private void Start() { }
 
-	internal static void 七专丕丝丅下一丟丆() { }
+	internal static void 与东世三与丞丒三东() { }
 
-	private void 丑丙丛丆三专丌专丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 世丝上丅七丌丅一丄(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

@@ -2,9 +2,9 @@
 
 public class ScoresLabel : MonoBehaviour
 {
-	private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20
-	private bool 与下下丏业丐不丆丈; //Field offset: 0x28
-	private string 不丁丂丐丈丒丕三七; //Field offset: 0x30
+	private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20
+	private bool 丁不万丅丝万上丏丄; //Field offset: 0x28
+	private string 丞世与丁丟一七丆三; //Field offset: 0x30
 
 	public ScoresLabel() { }
 

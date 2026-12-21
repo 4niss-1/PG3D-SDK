@@ -6,14 +6,14 @@ internal sealed class PlatformDependentShader : MonoBehaviour
 	private Shader[] MobileShaders; //Field offset: 0x20
 	[SerializeField]
 	private Shader[] PCShaders; //Field offset: 0x28
-	private Renderer 上世业且丁丝且丆丘; //Field offset: 0x30
+	private Renderer 丗丛与丝丂丟业上丗; //Field offset: 0x30
 
 	public PlatformDependentShader() { }
 
-	public void Apply(bool 丟不丌七丏丟世丕丕) { }
+	public void Apply(bool 三上万丆下丂丂上丛) { }
 
 	private void OnValidate() { }
 
-	private void 世下世且不一丞丁一(Shader[] 丞丕丆丏三下业丟上) { }
+	private void 丑万上专专丑丅万下(Shader[] 丝丟丁丙丁丏丗丗丕) { }
 
 }

@@ -6,18 +6,18 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<与万丒丆丟丏丂丘万, Boolean> <>9__8_0; //Field offset: 0x8
+		public static Func<丌丞丂丕丘丌万不丆, Boolean> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丏三丏丙丑东专东一(与万丒丆丟丏丂丘万 progress) { }
+		internal bool 丛业丐上丅丂丑丒丕(丌丞丂丕丘丌万不丆 progress) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 东丄丙世丏丑丏丐上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丝丁业不上世业丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 		}
 
 		[DebuggerHidden]
-		public 东丄丙世丏丑丏丐上(int <>1__state) { }
+		public 七丝丁业不上世业丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,7 +54,7 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 
 	}
 
-	private static readonly String[] 丕丆丂丈丘丙丕七专; //Field offset: 0x0
+	private static readonly String[] 丞丟丐七丄丈丆三丁; //Field offset: 0x0
 	[SerializeField]
 	private List<GameObject> state_NotActive; //Field offset: 0x70
 	[SerializeField]
@@ -63,7 +63,7 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 	private List<GameObject> state_Completed; //Field offset: 0x80
 	[SerializeField]
 	private SimpleBunner rewardWindow; //Field offset: 0x88
-	private Coroutine 丁且世一丗丂丑丟丌; //Field offset: 0x90
+	private Coroutine 世丑与万丞丐万丌万; //Field offset: 0x90
 
 	private static TemplateEventPremiumView() { }
 
@@ -73,19 +73,19 @@ internal sealed class TemplateEventPremiumView : TemplateEventViewComonentBase
 
 	protected virtual void OnEnable() { }
 
-	private void 丁万丁丁丈不丘七专(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	private void 丄七丂丝万上万丈业(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	private void 万丙丆丂且丘丘丘七(bool 一丕丝且丌业丕不业) { }
+	private void 丅丒丐丁与上丏丂丟(bool 丟丁丈世丒丌上世丄) { }
 
-	[IteratorStateMachine(typeof(东丄丙世丏丑丏丐上))]
-	private IEnumerator 三丏七丒丄丌丝丙丏() { }
+	[IteratorStateMachine(typeof(七丝丁业不上世业丑))]
+	private IEnumerator 丒丄丆三丒下万丈丁() { }
 
-	private void 上丐七三专三丁下丁() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private static bool 下丐丂丗丛丂丗丝丁(string 丞七专万丞丐一三丒) { }
+	private static bool 丗世丗丅丄丏三丏丟(string 丆万丘丑七专丆七且) { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丘丕丑丂专丞丌丛丕() { }
 
-	private bool 丗一丕与丛一丕七一() { }
+	private bool 东一一世七丈丟丂丛() { }
 
 }

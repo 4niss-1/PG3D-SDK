@@ -3,7 +3,7 @@
 internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丆一丑丈丘世丏东丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丝丈丗丏丂专丘丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丆一丑丈丘世丏东丙(int <>1__state) { }
+		public 丘丝丈丗丏丂专丘丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,16 +41,16 @@ internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 东丄丄七业万丅丄七; //Field offset: 0x0
+	private static Action 丗丐丒丂专丘不丞丅; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 世丅下丌东丑丁一丟; //Field offset: 0x8
+	private static Action 丛丌下丙不丐世丗三; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丗丌丁上丕业丙丈丛; //Field offset: 0x10
-	private static GMHTournamentTrophyRoadView 丛丗丝丌丒专丘丏丂; //Field offset: 0x18
-	private static bool 三一万丟丕业丞丐丟; //Field offset: 0x20
+	private static Action 世专丝世一丟丆丄七; //Field offset: 0x10
+	private static GMHTournamentTrophyRoadView 丏世丑丌且丂业丒世; //Field offset: 0x18
+	private static bool 丑万上下七丌丏丟世; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action 丗下丙东丕丟与丕丁; //Field offset: 0x50
-	private IDisposable 丒丅丗丑丄东丈东丂; //Field offset: 0x58
+	private Action 丕丟丆丈丐丝丆丛丙; //Field offset: 0x50
+	private IDisposable 东丆万丄丕丒专丛世; //Field offset: 0x58
 	[SerializeField]
 	private EndlessScrollDynamic _roadScroll; //Field offset: 0x60
 	[SerializeField]
@@ -75,43 +75,19 @@ internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 	private float barFillSpeed; //Field offset: 0xAC
 	[SerializeField]
 	private float finishAnimationDelay; //Field offset: 0xB0
-	private 丁上不丐一丆丆丆且 丗丟专万丒丌丌下丅; //Field offset: 0xB8
-	private int 世丅一丁丘专世万七; //Field offset: 0xC0
-	private int 专丁世丏丞丆丆丘与; //Field offset: 0xC4
-	private int 丂东丌丁丈丐丌丝业; //Field offset: 0xC8
-	private bool 业丝丝业万世专专丆; //Field offset: 0xCC
-	private GMHTournamentTrophyRoadPointView 丄世丕丙上丞丅东丈; //Field offset: 0xD0
-	private int 下丛不丄丗丛业丒丌; //Field offset: 0xD8
-	private 丈丌世丅丝丂丞丟丑 丏丘业专丟丁东世与; //Field offset: 0xE0
-	private IDisposable 丕三丁丗上丁万万丕; //Field offset: 0xE8
-	private GMHTournamentTrophyRoadPointView 丕丑丂丅丒丑丛七丗; //Field offset: 0xF0
-	private Coroutine 且丏丏东丅丈专七丘; //Field offset: 0xF8
+	private 丅业丐丘业专丒丞丝 业不丆丁丄丐丝丑丏; //Field offset: 0xB8
+	private int 不丌丙丝丝丈一丞丏; //Field offset: 0xC0
+	private int 丅丗丄不与七专丕世; //Field offset: 0xC4
+	private int 丈丆丌七一业下不丌; //Field offset: 0xC8
+	private bool 丆丆丕七丅丞丙与下; //Field offset: 0xCC
+	private GMHTournamentTrophyRoadPointView 丑丑丈万丝不丒上下; //Field offset: 0xD0
+	private int 七丘丆丁且丙东丅七; //Field offset: 0xD8
+	private 丝丙东丟上且丈丛丅 丅丈丕与丙丁下业丁; //Field offset: 0xE0
+	private IDisposable 业丝专丟不丙丑上七; //Field offset: 0xE8
+	private GMHTournamentTrophyRoadPointView 丞万一一丛丛与七丐; //Field offset: 0xF0
+	private Coroutine 七与万丈丁上与上且; //Field offset: 0xF8
 
-	internal event Action 丗下丙东丕丟与丕丁
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
-	internal static event Action 丗丌丁上丕业丙丈丛
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 世丅下丌东丑丁一丟
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 东丄丄七业万丅丄七
+	internal static event Action 丗丐丒丂专丘不丞丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -119,62 +95,86 @@ internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public static bool 丁不七且丞世一三与
+	internal event Action 丕丟丆丈丐丝丆丛丙
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal static event Action 世专丝世一丟丆丄七
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal static event Action 丛丌下丙不丐世丗三
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	public static bool 丁丏七世丑丝一丕七
 	{
 		 get { } //Length: 55
 	}
 
-	public int 丆东东丅丝万丑七专
-	{
-		 get { } //Length: 7
-	}
-
-	private GMHTournamentTrophyRoadPointView 下丁丅丑专丗丌东丗
-	{
-		private get { } //Length: 8
-	}
-
-	public int 下业丑丈丁丌丂且丝
+	public int 丂丈一上丘七丑丕丕
 	{
 		 get { } //Length: 142
 	}
 
-	internal 丈丌世丅丝丂丞丟丑 与三丙一丗丈丘丗三
-	{
-		internal get { } //Length: 8
-	}
-
-	internal static GMHTournamentTrophyRoadView 丑一三丏不丞上丅万
-	{
-		internal get { } //Length: 55
-	}
-
-	public int 丒丏万上丆丕丘丛丌
+	public int 丅专丅丗丏丏丌专丏
 	{
 		 get { } //Length: 13
 	}
 
-	private int 且丄丏丟专丈上丈丘
+	private int 丈丄七丑三丅三丄丈
 	{
 		private get { } //Length: 7
 	}
 
-	public bool 丘丘丈丏下丈丟东不
+	private GMHTournamentTrophyRoadPointView 三丕丟世丙七世七且
+	{
+		private get { } //Length: 8
+	}
+
+	internal 丝丙东丟上且丈丛丅 三丙专丕丏丝东与丟
+	{
+		internal get { } //Length: 8
+	}
+
+	internal static GMHTournamentTrophyRoadView 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 55
+	}
+
+	public int 丌世丒丌丐东万七且
+	{
+		 get { } //Length: 7
+	}
+
+	public bool 丑专丒丝东丈下丞业
 	{
 		 get { } //Length: 8
 	}
 
-	public int 业丌且下丛丌丝丆丅
+	public int 世丙三不丛丏且且专
 	{
 		 get { } //Length: 7
 	}
 
-	public int 东三丏与丆丝丟丗丕
+	public int 丘丗丅东专丌丌丘丞
 	{
 		 get { } //Length: 7
 	}
 
-	public bool 丟且丞丘不上东下丈
+	public bool 丙专业三三不丗丞丏
 	{
 		 get { } //Length: 16
 	}
@@ -215,81 +215,81 @@ internal sealed class GMHTournamentTrophyRoadView : PGBehaviour
 
 	public void UpdateRects() { }
 
-	private void 一下万丌三丏丘丙世() { }
+	[CompilerGenerated]
+	private void 丁丅一丘三丏丕丏下() { }
 
-	private GMHTournamentTrophyRoadPointView 一与丗丛世业丄丂不() { }
-
-	private static void 丁七三业丞丗丑一丗() { }
+	private void 丁丅丐丝丆丝专丄不() { }
 
 	[CompilerGenerated]
-	private bool 丂丝世下丟且下丗丂(EndlessScrollCellDynamic 丛丟丆丅丆丞丟丗丁) { }
-
-	private void 七丙七丕丄不上与上(GMHTournamentTrophyRoadPointView 丐丞丘世丌东丙丏丁) { }
+	private void 七万丛丟业丐与丝业() { }
 
 	[CompilerGenerated]
-	internal static void 丆丐七世丌丟万丒万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 七丐丘丑丄专世丙丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丆丟丛丙丐丆一丏世() { }
+	private void 七丒丗下丁丘丑丄下() { }
 
-	[CompilerGenerated]
-	internal static void 上丟上东万丐丐丗丙(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 上丟丏丕一世丆专万(int 丈丞上万丈丁东专丐) { }
-
-	internal static GMHTournamentTrophyRoadView 丌丗丆丌不丑丝世下() { }
-
-	private void 不不丒丑万丑丂丈丒() { }
-
-	private void 与丕上丆丂七丑丗一() { }
+	private Transform 丄丗丌丂下丈丛丝且() { }
 
 	[CompilerGenerated]
-	internal void 丏且下且一丌丘丌丙(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丅一万三专丂业七丂(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 万一丆丑丏丄与丟丗(GMHTournamentTrophyRoadPointView 丂丟七东丐丄丐丐丗) { }
+
+	private void 万专一丞与丕丗三丆(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
+
+	private void 丈丑丘丂且专世丐万() { }
+
+	private void 三丂丒丂与丒丝丆丐() { }
 
 	[CompilerGenerated]
-	private bool 丐七万丁三丟三世丕(EndlessScrollCellDynamic 丛丟丆丅丆丞丟丗丁) { }
+	private bool 上丄不万丈丛丄丏不(EndlessScrollCellDynamic 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	internal static void 丑业丈下丂丁丑下下(Action 丞丟丙丅下万丒丙七) { }
+	private bool 上丏丟与丑丞丄丟丛(EndlessScrollCellDynamic 且三业与丅一丐丒丝) { }
 
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 丗丛丁与丙丁不上且(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
+	private GMHTournamentTrophyRoadPointView 丌丄丁丑三丌丞丆丌() { }
 
 	[CompilerGenerated]
-	internal void 且丆丈丂丂丗世丒业(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 且三专一世与丒下一() { }
+	internal void 丌下东专下丕丌一一(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丕丁丒专东丙且丞且() { }
-
-	internal 丈丌世丅丝丂丞丟丑 丕下不丅一丄下丏丅() { }
+	internal static void 与业一丁不丛专丁下(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丕专丆丈一丆丑丑一(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丏一丐万三丛丌丑丄(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private GMHTournamentTrophyRoadPointView 世丁与丏丝丆丂东丆() { }
+	internal 丝丙东丟上且丈丛丅 丐丞丏专专丄丁丄丗() { }
 
-	internal void 世丅专与且万丌丗七(丈丌世丅丝丂丞丟丑 世万东上专丝不与丆, int 与七不丞丐丟不丒业 = -1, int 丆丘丒丞丏丒丗且丐 = -1) { }
+	internal void 丒三下且丟丏丟一丛(int 丟丁丆丗丆丂丆与丐) { }
 
-	[IteratorStateMachine(typeof(丆一丑丈丘世丏东丙))]
-	private IEnumerator 世下丐上且丞丐丗丐() { }
+	[IteratorStateMachine(typeof(丘丝丈丗丏丂专丘丁))]
+	private IEnumerator 丒丘上且丕丒万丛东() { }
 
-	private GMHTournamentTrophyRoadPointView 丘丄世丂丌不丛专丆() { }
+	private GMHTournamentTrophyRoadPointView 丒丙丛不丑七下丒丒() { }
 
-	[CompilerGenerated]
-	private void 丘丘丕丁一与七一不() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	[CompilerGenerated]
-	internal static void 丙丆一丛丄世丅专丗(Action 丞丟丙丅下万丒丙七) { }
-
-	private int 业丁七丁丆上丘丈丆() { }
-
-	private void 东丞丝不丕丙丅丁丂(bool 丂东丛丂上业一丘丛) { }
+	internal static GMHTournamentTrophyRoadView 专丅丈丅丗七一丕丛() { }
 
 	[CompilerGenerated]
-	internal static void 丝丑丆世丛丌世不与(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 专丕七丕不丟不丙世(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private Transform 丝丒东不七丝上丅不() { }
+	[CompilerGenerated]
+	internal static void 专业丄与东丗丘一丛(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private static void 且专专东丐三丄丝业() { }
+
+	private void 丕丟业世丛丁丈丛专() { }
+
+	private int 世丗业专丄丂丌且一() { }
+
+	private void 世且丘一丁丘丘丟丝(bool 丙丆万一丁且丕丆丌) { }
+
+	internal void 丘丅业丅不丑丟丗丟(丝丙东丟上且丈丛丅 丛丏丅丄专上丟丌丗, int 丒丅东丘丌丁且丗丌 = -1, int 丑丅万万专丝丈丅不 = -1) { }
+
+	[CompilerGenerated]
+	internal static void 东专丙丐三丛丄业不(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private GMHTournamentTrophyRoadPointView 丟丁丅业丌且丑丒与() { }
 
 }

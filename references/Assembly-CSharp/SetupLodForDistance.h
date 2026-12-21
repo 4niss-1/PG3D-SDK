@@ -12,11 +12,11 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"SetupLodForDistance"sv, "field"sv, "Lod"sv, "public LODGroup[] Lod; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"SetupLodForDistance"sv, "field"sv, "defaultFov"sv, "public float defaultFov; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"SetupLodForDistance"sv, "field"sv, "distanceLevels"sv, "public Single[] distanceLevels; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"SetupLodForDistance"sv, "field"sv, "丅丆不丈世一丌不一"sv, "private Single[] 丅丆不丈世一丌不一; //Field offset: 0x38"sv, ""sv, 8, 56},
+    {"SetupLodForDistance"sv, "field"sv, "丐丄不三七丌丝七丞"sv, "private Single[] 丐丄不三七丌丝七丞; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"SetupLodForDistance"sv, "method"sv, "SetupLodForDistance"sv, "public SetupLodForDistance() { }"sv, ""sv, 10, -1},
-    {"SetupLodForDistance"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "private void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 12, -1},
-    {"SetupLodForDistance"sv, "method"sv, "丗丛丐丆且丝丑七丈"sv, "private float 丗丛丐丆且丝丑七丈(LODGroup 丈与丕丙丛万上丕下) { }"sv, ""sv, 14, -1},
-    {"SetupLodForDistance"sv, "method"sv, "丛丄丏丆三万专上丈"sv, "private float 丛丄丏丆三万专上丈(Transform 丝丟丟下七丟三且丞) { }"sv, ""sv, 16, -1},
-    {"SetupLodForDistance"sv, "method"sv, "丟丐七不一丝业三丄"sv, "private float 丟丐七不一丝业三丄(float 丅不七丛丁丒丗丄丅, float 世丞丞一丒不业丁丟) { }"sv, ""sv, 18, -1},
+    {"SetupLodForDistance"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "private void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 12, -1},
+    {"SetupLodForDistance"sv, "method"sv, "专丑东丞丗丈丂世丑"sv, "private float 专丑东丞丗丈丂世丑(Transform 东世丂丗丄丏丁不丝) { }"sv, ""sv, 14, -1},
+    {"SetupLodForDistance"sv, "method"sv, "专丛三丅丌三三丕丙"sv, "private float 专丛三丅丌三三丕丙(float 一丘丄一丆三丛丝丏, float 上丟下丈丑丛丂下丁) { }"sv, ""sv, 16, -1},
+    {"SetupLodForDistance"sv, "method"sv, "丘丟七丈七七不丏丗"sv, "private float 丘丟七丈七七不丏丗(LODGroup 业丂丂丝世丞三丏丟) { }"sv, ""sv, 18, -1},
 }};
 }

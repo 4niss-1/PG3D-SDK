@@ -10,8 +10,8 @@ public class FogSettings
 
 	public FogSettings() { }
 
-	internal static FogSettings 万丒丟与丈丁丆上下() { }
+	internal static FogSettings 丝七丂丆三上东丝丁() { }
 
-	public void 上丝丑丂丕不丒上丕() { }
+	public void 丞东丌丞丌丟丐丄不() { }
 
 }

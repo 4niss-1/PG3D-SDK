@@ -3,16 +3,16 @@
 [DefaultExecutionOrder(1000)]
 internal sealed class NguiCameraContentGate : MonoBehaviour
 {
-	private Camera 丒丕丁东专丒专不丟; //Field offset: 0x20
+	private Camera 丅丅专下丂与丈丙丘; //Field offset: 0x20
 
 	public NguiCameraContentGate() { }
 
 	private void LateUpdate() { }
 
-	internal static void 万上丙丛丅丘与丞丛(GameObject 下丑丆丘专丙丌与丆, string 一丝丟不一丈丐上丘) { }
+	internal static void 丁丏丙丏上下不丝三(GameObject 丘与与丌丕一丙丂且, string 且与专丅下丑与丅七) { }
 
-	internal static void 丈专丏丞下上丗丆丞(Camera 专丅丌专三且专世下) { }
+	internal static void 丕丁丞万上丙丒上三(Camera 三与丂丐丘丅不东不) { }
 
-	private static bool 丒丂丛丒三世业丒东(int 丗丑丛东三丘三丒丑) { }
+	private static bool 丘丕丛丙世丁丗且丌(int 不不一东不丑不丂上) { }
 
 }

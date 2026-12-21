@@ -12,13 +12,13 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "_itemView"sv, "private InventoryItemView _itemView; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "_itemTimerLabel"sv, "private UILabel _itemTimerLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "_promotionBuyLabel"sv, "private UILabel _promotionBuyLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
-    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "丘丁丁与丟丟丞下三"sv, "private 丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三; //Field offset: 0x68"sv, ""sv, 11, 104},
-    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "丁丟丟丟丌丗上丞且"sv, "private 丟七世丄一世一丘上 丁丟丟丟丌丗上丞且; //Field offset: 0x70"sv, ""sv, 12, 112},
+    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "丂且丂丛丁丟丝丒丂"sv, "private 丗丕一万三丘丏丄丕 丂且丂丛丁丟丝丒丂; //Field offset: 0x68"sv, ""sv, 11, 104},
+    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "field"sv, "三七丄丆下丞丐丐业"sv, "private 一丟丙与丝丛不丈且 三七丄丆下丞丐丐业; //Field offset: 0x70"sv, ""sv, 12, 112},
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "ClanStoreBuffsOrPromotionsUI"sv, "public ClanStoreBuffsOrPromotionsUI() { }"sv, ""sv, 14, -1},
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "Reset"sv, "private void Reset() { }"sv, ""sv, 16, -1},
     {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "U_GoToClanStore"sv, "public void U_GoToClanStore() { }"sv, ""sv, 18, -1},
-    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 20, -1},
-    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "丂三丁丗丘丛与下丁"sv, "internal void 丂三丁丗丘丛与下丁(丟七世丄一世一丘上 上丞上丕与丈丆丐专) { }"sv, ""sv, 22, -1},
-    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "丒与丙丄三丒三丅丕"sv, "private void 丒与丙丄三丒三丅丕() { }"sv, ""sv, 24, -1},
+    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 20, -1},
+    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "下丘丕万丕丒丁丏三"sv, "internal void 下丘丕万丕丒丁丏三(一丟丙与丝丛不丈且 丂丕丁与上丁一世丏) { }"sv, ""sv, 22, -1},
+    {"PGCompany.ClanStoreBuffsOrPromotionsUI"sv, "method"sv, "丐东上丛丛丐七业丑"sv, "private void 丐东上丛丛丐七业丑() { }"sv, ""sv, 24, -1},
 }};
 }

@@ -3,17 +3,17 @@
 internal sealed class EventCenterEntryGroupView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丘专专丑一丏丗万丝; //Field offset: 0x50
+	private Action 不世与不东丐丗丐专; //Field offset: 0x50
 	[SerializeField]
 	internal EventCenterEntryListView withEventsEntryListView; //Field offset: 0x58
 	[SerializeField]
 	internal EventCenterSelectedEntryView selectedEntryView; //Field offset: 0x60
-	private List<丁丂丌世丆丆丞专丈> 万丕一业七丟丈东上; //Field offset: 0x68
-	private 一丅东东丟丐丙世丈 世丂七丑世丂丝七专; //Field offset: 0x70
-	private EventCenterEntryBaseView 七业下丈丒世东丑三; //Field offset: 0x78
-	private 一丅东东丟丐丙世丈 丁丘丈丞丝东丐丈丄; //Field offset: 0x80
+	private List<丟丛万丏三丞丄丌丅> 三丑丞东东上丅专上; //Field offset: 0x68
+	private 上丏丁丕丂与丘丙丄 丛丗不三丂丈丄丗丑; //Field offset: 0x70
+	private EventCenterEntryBaseView 丘业丙丏万与丅丁丕; //Field offset: 0x78
+	private 上丏丁丕丂与丘丙丄 不丟一三丈丑丌不且; //Field offset: 0x80
 
-	internal event Action 丘专专丑一丏丗万丝
+	internal event Action 不世与不东丐丗丐专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -21,17 +21,17 @@ internal sealed class EventCenterEntryGroupView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal List<丁丂丌世丆丆丞专丈> 丂东丛丝丐丞丗丈丒
+	internal List<丟丛万丏三丞丄丌丅> 下丛丘与世丙丒七丁
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 一丅东东丟丐丙世丈 丕世丟丗丈与七下丗
+	internal EventCenterEntryBaseView 不业丕丏丝丟七丏丏
 	{
 		internal get { } //Length: 5
 	}
 
-	internal EventCenterEntryBaseView 丙业丕丅丆丕万丘丟
+	internal 上丏丁丕丂与丘丙丄 丝丝丝且丗丕丛专丈
 	{
 		internal get { } //Length: 5
 	}
@@ -42,26 +42,26 @@ internal sealed class EventCenterEntryGroupView : PGBehaviour
 
 	private void OnEnable() { }
 
-	internal EventCenterEntryBaseView 丂与与七万丌丆丝丑() { }
-
-	internal List<丁丂丌世丆丆丞专丈> 丌丒且三丟三丈七丐() { }
-
-	internal 一丅东东丟丐丙世丈 不丑东丙丁下丞丅丈() { }
-
-	internal void 丑丅丈东丟丞丑丆且() { }
-
-	internal void 专丞丁东与专不丄丏() { }
+	internal void 七世丞不七一丑三丅() { }
 
 	[CompilerGenerated]
-	internal void 丗东丆三三业三丂丂(Action 丞丟丙丅下万丒丙七) { }
+	internal void 七丘丗丗丏丆与不三(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 世丅专与且万丌丗七(丛七丗万不丂丝丕丐 丄七丟丐丏丄丄且业, 一丅东东丟丐丙世丈 丝与丅丙不专东世丕 = null) { }
+	internal List<丟丛万丏三丞丄丌丅> 丄东丌丈丅丞东丁丈() { }
 
-	internal void 世丅专与且万丌丗七(List<丁丂丌世丆丆丞专丈> 丝丞下丗丅丈且专丆 = null, 一丅东东丟丐丙世丈 丝与丅丙不专东世丕 = null) { }
+	private void 丆且丘业丅丑业丂丑() { }
 
-	private void 丛丞专丕七一丗且丒() { }
+	internal void 丌不丁丏丂丟不丌下() { }
+
+	internal 上丏丁丕丂与丘丙丄 专下丕七丕丕丁丂与() { }
+
+	internal EventCenterEntryBaseView 丗丏丄丅丗丈东丛上() { }
+
+	internal void 丘丅业丅不丑丟丗丟(三丐丏上七丅丗丗下 丞业丄业丅丘丕丈丌, 上丏丁丕丂与丘丙丄 与业丅丆丐丗专丌东 = null) { }
+
+	internal void 丘丅业丅不丑丟丗丟(List<丟丛万丏三丞丄丌丅> 丂丕不不丏与专丘丐 = null, 上丏丁丕丂与丘丙丄 与业丅丆丐丗专丌东 = null) { }
 
 	[CompilerGenerated]
-	internal void 丟丞与丕丘与丌丂丈(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丟且专下丘丏业丛丕(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

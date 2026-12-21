@@ -6,9 +6,9 @@ internal class EventCenterEntryMainView : EventCenterEntryBaseView
 	private List<UIRect> rectsToUpdate; //Field offset: 0xE0
 	[SerializeField]
 	private GameObject precentationButton; //Field offset: 0xE8
-	private EventCenterView 丈丙不丗丐丄丆下丂; //Field offset: 0xF0
+	private EventCenterView 丟下丗七专丐不万丄; //Field offset: 0xF0
 
-	internal EventCenterView 东丟丐丂丙丞丟丈丟
+	internal EventCenterView 丘东业丈丗丒丂丞业
 	{
 		internal get { } //Length: 175
 	}
@@ -19,14 +19,14 @@ internal class EventCenterEntryMainView : EventCenterEntryBaseView
 
 	public void U_ToBattle() { }
 
-	internal EventCenterView 丄丏丄丄丁丒万三不() { }
+	internal EventCenterView 丆专不且丙与东专丘() { }
 
-	private void 不丅上丆丝丙丌丄丝() { }
+	private void 不丁丏一上丅丟上专() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	private void 世丁丕丆丆丗丘世上() { }
+	private void 丕丌丞丅专丝世丘丑() { }
 
-	internal virtual void 世丅专与且万丌丗七(丁丂丌世丆丆丞专丈 丗业丄业世丈丙世七) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丟丛万丏三丞丄丌丅 丐丟丑丈丆丕丄业三) { }
 
 }

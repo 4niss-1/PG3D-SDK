@@ -10,23 +10,23 @@ public class DungeonsUI : MonoBehaviour
 	public UILabel tipLabel; //Field offset: 0x48
 	public GameObject backButton; //Field offset: 0x50
 	public GameObject restartButton; //Field offset: 0x58
-	private String[] 一业丘业专丁上丌丗; //Field offset: 0x60
-	private float 丘丁丂丏丗业丌与丑; //Field offset: 0x68
-	private float 丅与丝丈丒丑丑东丗; //Field offset: 0x6C
-	private int 丄七世丏丟丐丁丈丑; //Field offset: 0x70
-	private string 七丁业丞丐万丝丗丂; //Field offset: 0x78
-	private string 丑丏丕丐丈一丒不丑; //Field offset: 0x80
+	private String[] 丝七丆丌且丕丝专丛; //Field offset: 0x60
+	private float 丈丟丑专七丆丙丛东; //Field offset: 0x68
+	private float 七专丕专丘世丏丗丒; //Field offset: 0x6C
+	private int 七丂专丞上七丂专七; //Field offset: 0x70
+	private string 丁业丄东丅与东丏且; //Field offset: 0x78
+	private string 丌丐丑丄丑且丂专丒; //Field offset: 0x80
 
 	public DungeonsUI() { }
 
 	public void ShowStartInterface() { }
 
-	internal void 丐丅丟丝丁丙丌三丐() { }
+	internal void 三丈上丛东一丁与专() { }
 
-	private void 且不丛一丞丏丐东丕() { }
+	internal void 专丐上丙下世丄丆丒(bool 丟丁丈世丒丌上世丄, int 丑上丐丟丑业丂上不, bool 且丌丑丆丞丆上丄业) { }
 
-	internal void 世丞丅丈丄不丝世丁() { }
+	internal void 丛丌一丆丑丟与专不() { }
 
-	internal void 丘丈丟丒世业下丏丙(bool 一丕丝且丌业丕不业, int 万东丌世三丂丁业丁, bool 上业丙丘丏丙丅丑不) { }
+	private void 东丛东丒丗丑丑丄丑() { }
 
 }

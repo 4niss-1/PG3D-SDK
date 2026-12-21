@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"SPViewComponentMainRewards"sv, "field"sv, "allItemListUI"sv, "private ItemListUI allItemListUI; //Field offset: 0x60"sv, "[SerializeField]"sv, 8, 96},
     {"SPViewComponentMainRewards"sv, "field"sv, "currencyItemListUI"sv, "private ItemListUI currencyItemListUI; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"SPViewComponentMainRewards"sv, "method"sv, "SPViewComponentMainRewards"sv, "public SPViewComponentMainRewards() { }"sv, ""sv, 12, -1},
-    {"SPViewComponentMainRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 14, -1},
-    {"SPViewComponentMainRewards"sv, "method"sv, "丂丈丙丘世丄一丞丈"sv, "private List<上丕丂业丈丐七丆上> 丂丈丙丘世丄一丞丈(string 世丑丞丄一与丞业专, 丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 16, -1},
+    {"SPViewComponentMainRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 14, -1},
+    {"SPViewComponentMainRewards"sv, "method"sv, "一丒丅业不丂丗丌丈"sv, "private List<七丗丛丁丗与三不万> 一丒丅业不丂丗丌丈(string 丘丝丛丌丌七丏东丗, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
 }};
 }

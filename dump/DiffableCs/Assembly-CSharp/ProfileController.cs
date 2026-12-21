@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万丒东
+internal sealed class ProfileController : MonoBehaviour, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -13,62 +13,62 @@ internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万�
 
 		public <>c() { }
 
-		internal void 丐丏丛七丙丝丄丟丈(bool result, string error) { }
+		internal void 下业专丏丌丈丅下下(bool result, string error) { }
 
-		internal void 业上丙与世丟丏丆业(bool result, string error) { }
+		internal void 专丄一七丘丑上东丈(bool result, string error) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丌丏与丄与丄丁丗
+	private sealed class 丙丛与丛东丘丕丝七
 	{
 		public string desiredPrefabName; //Field offset: 0x10
 
-		public 一丌丏与丄与丄丁丗() { }
+		public 丙丛与丛东丘丕丝七() { }
 
-		internal bool 丈丄丑丟业丝且丐东(三东不丁丟丛专一丝 w) { }
+		internal bool 丘三丏下丝世丘一丆(丞丟东丕丞下一丛丘 w) { }
 
 	}
 
-	internal const string 一丅丈丈丂丙丕丅丁; //Field offset: 0x0
-	public static 丑丑丗丂丝丗丕三专 countGameTotalShoot; //Field offset: 0x0
-	internal const string 丈一丝丄丈东一万丗; //Field offset: 0x0
-	public static 丑丑丗丂丝丗丕三专 countGameTotalHit; //Field offset: 0x8
-	public static 丑丑丗丂丝丗丕三专 countLikes; //Field offset: 0x10
-	internal static String[] 丗七丕下丐丐专下丏; //Field offset: 0x18
-	private static string 丝丒专丄丆丘丆丗丟; //Field offset: 0x20
-	private static ProfileController 丛丗丝丌丒专丘丏丂; //Field offset: 0x28
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	internal const string 丘丐丆丄丕丁万丌且; //Field offset: 0x0
+	public static 丅丂丈丄丆丟专丟万 countGameTotalShoot; //Field offset: 0x0
+	internal const string 丄丐上丕三丆专业下; //Field offset: 0x0
+	public static 丅丂丈丄丆丟专丟万 countGameTotalHit; //Field offset: 0x8
+	public static 丅丂丈丄丆丟专丟万 countLikes; //Field offset: 0x10
+	internal static String[] 丏丏丑三丙丂丕丂丛; //Field offset: 0x18
+	private static string 丟丅丄丏丛丝丟不丕; //Field offset: 0x20
+	private static ProfileController 丏世丑丌且丂业丒世; //Field offset: 0x28
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private Camera _camera3D; //Field offset: 0x28
-	private bool 万丛七丒且丘丌不丂; //Field offset: 0x30
-	private bool 七业下丂且丄丛七与; //Field offset: 0x31
-	private float 丂丄业丕丟专丈丆丞; //Field offset: 0x34
-	private Quaternion 专七丁丛七丐万丂上; //Field offset: 0x38
-	private bool 丁上丄丌七业丙丏丐; //Field offset: 0x48
-	private float 七业万丁丐丌与丁丌; //Field offset: 0x4C
+	private bool 丄丑业丛丞业丏丂专; //Field offset: 0x30
+	private bool 下丏东丅专丛与下丙; //Field offset: 0x31
+	private float 丘丌与丛业丗丟丕丘; //Field offset: 0x34
+	private Quaternion 东且专七专丈东丛丈; //Field offset: 0x38
+	private bool 世专丟丅且丗丌丒丑; //Field offset: 0x48
+	private float 丑东丑丅丈丛丒万业; //Field offset: 0x4C
 	[SerializeField]
 	private CategoryButtonsController _statsTabButtonsController; //Field offset: 0x50
-	private Nullable<Rect> 一丒不丌丌丝丞七丒; //Field offset: 0x58
+	private Nullable<Rect> 专丗丞丒与丂一上丗; //Field offset: 0x58
 	public ProfileView profileView; //Field offset: 0x70
 	[CompilerGenerated]
-	private string <丌丁丏丘三不与七一>k__BackingField; //Field offset: 0x78
+	private string <东东专与丞东丙一上>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private EventHandler 业丆丆业丝丝丈丛丒; //Field offset: 0x80
+	private EventHandler 世丂不世七丂与世丝; //Field offset: 0x80
 
-	public event EventHandler 上七丞世丘上世且七
-	{
-		 add { } //Length: 262
-		 remove { } //Length: 262
-	}
-
-	public event EventHandler<业丞丟且三一丐丅丟> 不丄丑东丝丁世丞丆
+	public event EventHandler<三上丏丙丙丁丘丅丂> 丅丁丗与丝与丗丛丈
 	{
 		 add { } //Length: 132
 		 remove { } //Length: 132
 	}
 
-	private event EventHandler 业丆丆业丝丝丈丛丒
+	public event EventHandler 下丐丈丏丛丐三丘万
+	{
+		 add { } //Length: 262
+		 remove { } //Length: 262
+	}
+
+	private event EventHandler 世丂不世七丂与世丝
 	{
 		[CompilerGenerated]
 		private add { } //Length: 162
@@ -76,17 +76,33 @@ internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万�
 		private remove { } //Length: 162
 	}
 
-	internal static string 丁丘丐世且专丐一丙
+	public bool 丅丞丟丈丕丒不三丏
+	{
+		 get { } //Length: 202
+		 set { } //Length: 891
+	}
+
+	internal static string 万七丗业丌世丘下丟
 	{
 		internal get { } //Length: 647
 	}
 
-	public Camera 万丟与丕丛万万专丗
+	internal static int 上丝丝七丞丂世丞专
+	{
+		internal get { } //Length: 254
+	}
+
+	internal static ProfileController 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 79
+	}
+
+	public Camera 丗丌七丈上丌丗丄下
 	{
 		 get { } //Length: 5
 	}
 
-	public string 三与与业世七丄不且
+	public string 丛一且丄专丗丙与丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -94,29 +110,13 @@ internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万�
 		 set { } //Length: 13
 	}
 
-	internal static int 与丟东且七与丐丅一
-	{
-		internal get { } //Length: 254
-	}
-
-	internal static ProfileController 丑一三丏不丞上丅万
-	{
-		internal get { } //Length: 79
-	}
-
-	public bool 丙丌丟丑不与丁上丐
-	{
-		 get { } //Length: 202
-		 set { } //Length: 891
-	}
-
 	private static ProfileController() { }
 
 	public ProfileController() { }
 
-	public void add_BackRequested(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void add_BackRequested(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
-	public void add_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
+	public void add_NicknameInput(EventHandler<三上丏丙丙丁丘丅丂> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Awake() { }
 
@@ -145,18 +145,18 @@ internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万�
 
 	private void OnEnable() { }
 
-	public void remove_BackRequested(EventHandler 丞丟丙丅下万丒丙七) { }
+	public void remove_BackRequested(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
-	public void remove_NicknameInput(EventHandler<业丞丟且三一丐丅丟> 丞丟丙丅下万丒丙七) { }
+	public void remove_NicknameInput(EventHandler<三上丏丙丙丁丘丅丂> 丒丂丐丘丂三丅丐丕) { }
 
-	public void SaveNamePlayer(string 不丐丞不丅业丝业丗) { }
+	public void SaveNamePlayer(string 丌丘丗丐丛下业丂东) { }
 
 	[CompilerGenerated]
-	public void set_DesiredWeaponTag(string 丞丟丙丅下万丒丙七) { }
+	public void set_DesiredWeaponTag(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_InterfaceEnabled(bool 丞丟丙丅下万丒丙七) { }
+	public void set_InterfaceEnabled(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetStaticticTab(下万三丆丒丙东丂与 东上丛丞专丗丌七丁) { }
+	public void SetStaticticTab(丂不丈一不丙丄世丞 丕专丏丑丗丕丞不丆) { }
 
 	public void ShowInterface() { }
 
@@ -168,73 +168,73 @@ internal sealed class ProfileController : MonoBehaviour, 丞且世东丟世万�
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 丁与丅上丌丙丞与不() { }
+	internal static int 一丏丒不万且丌丙丈(int 专世专专丒丑丂丏丈) { }
 
-	private void 七专丕丝丅下一丟丆(bool 丏丄丞上丕丁丒丕丈 = true) { }
+	internal static float 丂七丕下下丕且丁丒(int 丘丒万丐丈丞不丙丁, int 丐万不丘且丆丟丘丆) { }
 
-	internal static int 七丘且丒丝丆丐丕东() { }
+	internal static string 丆丘且三且丛丆丟丂() { }
 
-	internal static string 七丝上丟丙东业丄丒() { }
+	private void 丆丝七丏业丝丄万丈() { }
 
-	internal static string 丅丅七丝丑丑丟丁丙() { }
+	private void 万丐丌丂业不世丅与(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丅业丁且丈丒丏世丈() { }
+	private void 丈三丛下丙丙业业业(int 丛世三丘且丝世丞丘) { }
 
-	private void 丆丙下三万上三专丆(object 丑丝东不且丂七且丞, 业丞丟且三一丐丅丟 丝一丒丙丕丄一丙丙) { }
+	internal static string 丈上丞万业丛丅丟丈() { }
 
-	internal static string 万丑且丂丐专东丒丙() { }
+	private void 丈丐丕丘万丗丆专丄(object 丈丌与东不丁丌丏东, 三上丏丙丙丁丘丅丂 世与丄不丕上世丄丆) { }
 
-	private void 三丑上丄上丞东丟不() { }
+	private void 丈世丄丟丕丟丁专一() { }
 
-	private string 上上丌丘万丐专一且(int 万上丄上丈丝丌一丁) { }
+	private void 上丐七万且丛上丕三() { }
 
-	private void 下七丄不三丂丐丝丏(int 且与上丘丈丛丌丅一, int 东东丒丟丄丗丁丁丑) { }
+	internal static void 下丑丕丙不丏丟丟上(string 丌丘丗丐丛下业丂东) { }
 
-	internal static string 下丈丈丆丁不丄与丕() { }
+	private void 丌丌一丝丝东丂丞上() { }
 
-	internal static ProfileController 丌丗丆丌不丑丝世下() { }
+	private void 不三丞丁丕丅丁丌丂(int 丛世三丘且丝世丞丘, int 万丆下丛丕丄专不丘) { }
 
-	internal static int 不下丌业丏丝且丝丌(int 且世丈丈与丏一一丝) { }
+	private string 与丄丝丂丒世世业丙(int 七与丒丘丏丛丆且丟) { }
 
-	private void 与与丗丁丗不一丟丕(int 且与上丘丈丛丌丅一, int 东东丒丟丄丗丁丁丑) { }
+	internal static void 与丆一世世丂丄丟一() { }
 
-	internal static void 丏不丅七丝上丒丝不() { }
-
-	private void 丏世丆丁且丘丗丗丗() { }
-
-	private void 丐且丘世一丑丈七三(int 且与上丘丈丛丌丅一) { }
-
-	private void 丒丈不且东丅下丐丂() { }
-
-	internal static float 丒下丌丂一丛七丌丄(int 且丕与业丈丙七丞丑, int 丄丙丈丒上一丕丈东) { }
-
-	internal static void 丒下丑丁丟丟丌一丘() { }
-
-	internal static void 专一专世上万丄丒与() { }
-
-	private void 丗丄且丞丂丐万丝丟(UIButton 丑丑东且上不丅丛丙, string 丕东丟专且丁丒丁丑) { }
+	private void 与东世三与丞丒三东(bool 丟东丑丟不七且专下 = true) { }
 
 	[CompilerGenerated]
-	private void 丗丝三且丑丁丛与丂(EventHandler 丞丟丙丅下万丒丙七) { }
+	private void 丏丑丈丗丈上丐丆丟(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丕丗丟丏丝丘上丈世(int 且世丈丈与丏一一丝) { }
+	internal static void 丐丆丝与丏世专丅丛() { }
 
-	internal static void 世丕业一下丆与世与() { }
+	internal static int 丑专丗丑东丗万一业() { }
 
-	private void 丘世丂上万丗世丂专() { }
+	internal static ProfileController 专丅丈丅丗七一丕丛() { }
 
-	private void 业七七专丈丐丑丐与(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
-
-	private void 业丐丒丁丟下丅万丞() { }
-
-	internal static void 东一丏与丆世丑丂丒(string 不丐丞不丅业丝业丗) { }
-
-	private string 丝丘丟丛丛且专丁上(上丕丗丑丂丈丗丌与 不丘东丁且专七且丅) { }
-
-	internal static void 丞丞丂丂下与丛与丗() { }
+	internal static void 专三丈丈上丄丐丘丛() { }
 
 	[CompilerGenerated]
-	private void 丟丝丑丏丞丐七丑世(EventHandler 丞丟丙丅下万丒丙七) { }
+	private void 专丙且丘丕七丈丆丆() { }
+
+	[CompilerGenerated]
+	private void 丕丁丄世丄丄七与丟(EventHandler 丒丂丐丘丂三丅丐丕) { }
+
+	private string 丕丈丙东不丁丂丛丘(丏丌且丏丄不丗三专 丝专世一专丌丅万丟) { }
+
+	internal static void 丕东丑三丏丒丐丈丞() { }
+
+	internal static string 世一一一不丘专与丐() { }
+
+	private void 世丗丒丅七丝丈丐丂(int 丛世三丘且丝世丞丘, int 万丆下丛丕丄专不丘) { }
+
+	private void 世业丒丈丛丗丘业丝() { }
+
+	internal static int 丘专不丂万丅丂丒丙(int 专世专专丒丑丂丏丈) { }
+
+	private void 东不丝丌丌丄丈丛丆() { }
+
+	internal static void 东丛丛丏丅三丟万丙() { }
+
+	internal static string 丝七万三丏七上与丕() { }
+
+	private void 丟丕东丗丝丁丒东丌(UIButton 丑丈丈丂丄丟东丁丄, string 且七七丏丐丘丂与丕) { }
 
 }

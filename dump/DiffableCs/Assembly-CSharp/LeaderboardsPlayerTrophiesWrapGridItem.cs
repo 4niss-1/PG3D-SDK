@@ -2,7 +2,7 @@
 
 public class LeaderboardsPlayerTrophiesWrapGridItem : DynamicWrapGridItem
 {
-	private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30
+	private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30
 	[SerializeField]
 	private GameObject firstPlaceObj; //Field offset: 0x38
 	[SerializeField]
@@ -13,7 +13,7 @@ public class LeaderboardsPlayerTrophiesWrapGridItem : DynamicWrapGridItem
 	private GameObject parentWindowObj; //Field offset: 0x50
 	[SerializeField]
 	private UILabel placeLabel; //Field offset: 0x58
-	private 丛不一丁丆丟丛万丛 一丐丈世丐世丙丙一; //Field offset: 0x60
+	private 三丅丁不丞不丏丒下 且丈丂下万专丆丅丅; //Field offset: 0x60
 	[SerializeField]
 	private UILabel ratingLabel; //Field offset: 0x68
 	[SerializeField]
@@ -27,9 +27,9 @@ public class LeaderboardsPlayerTrophiesWrapGridItem : DynamicWrapGridItem
 
 	public void U_SelfClick() { }
 
-	public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }
+	public virtual void UpdateContent(object 且三专不丗不丄下丙) { }
 
 	[CompilerGenerated]
-	private void 业丛丒七丂且丈不丛(bool 一东丏不丗下丛专世) { }
+	private void 不丄三万丝丐丘丆丆(bool 丏一丒专丗专丘丒七) { }
 
 }

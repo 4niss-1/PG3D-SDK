@@ -3,13 +3,13 @@
 internal sealed class GameModeShopCategoryButtonView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 丗丂丞专东丞一三丟
 	{
-		public 上丕丂业丈丐七丆上 equippedItem; //Field offset: 0x10
+		public 七丗丛丁丗与三不万 equippedItem; //Field offset: 0x10
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 丗丂丞专东丞一三丟() { }
 
-		internal bool 丙七丒下专业丕丕丝(KeyValuePair<Int32, 世丙业丌丕丙丘下上> cell) { }
+		internal bool 与万丟丆三丌丑三丌(KeyValuePair<Int32, 专一丈东且一丟与丟> cell) { }
 
 	}
 
@@ -25,9 +25,9 @@ internal sealed class GameModeShopCategoryButtonView : PGBehaviour
 	private GameObject notEquipped_Armor; //Field offset: 0x70
 	[SerializeField]
 	private GameObject notEquipped_Tools; //Field offset: 0x78
-	private 一丘丞丑丑与丅丄丆 丑丈丘丞丅丑丂丒且; //Field offset: 0x80
+	private 丈专专下丐丒下专丁 丐丐万与上丅且且丛; //Field offset: 0x80
 
-	internal 一丘丞丑丑与丅丄丆 且三丄三丐一七丑七
+	internal 丈专专下丐丒下专丁 且业丗世丗三下万一
 	{
 		internal get { } //Length: 8
 	}
@@ -38,14 +38,14 @@ internal sealed class GameModeShopCategoryButtonView : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂东丞丄丛专东丂丅(上丕丂业丈丐七丆上 下丈丄丑上丘丁丁丞) { }
+	private void 万专一丞与丕丗三丆(专一丈东且一丟与丟 世上丑丅丛七丏七丂) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丌专丅丙丝丁丞丄(七丗丛丁丗与三不万 东丐丗丄丛七丅丅三) { }
 
-	private void 丗丛丁与丙丁不上且(世丙业丌丕丙丘下上 丗丞丏与万业丘专业) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal 一丘丞丑丑与丅丄丆 丕丂丌七不丑万丌丒() { }
+	internal 丈专专下丐丒下专丁 丗东三丟丗世不丌丞() { }
 
-	internal void 世丅专与且万丌丗七(一丘丞丑丑与丅丄丆 丗一专丁不丘下丞东) { }
+	internal void 丘丅业丅不丑丟丗丟(丈专专下丐丒下专丁 丌丌下一丒不丒丌业) { }
 
 }

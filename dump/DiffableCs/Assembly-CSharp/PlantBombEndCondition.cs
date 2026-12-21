@@ -3,7 +3,7 @@
 internal sealed class PlantBombEndCondition : BaseConditionEndRound
 {
 	[CompilerGenerated]
-	private sealed class 丝东东丕一世丝丕丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丁丙丝与丅丐丞丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class PlantBombEndCondition : BaseConditionEndRound
 		}
 
 		[DebuggerHidden]
-		public 丝东东丕一世丝丕丁(int <>1__state) { }
+		public 丁丁丙丝与丅丐丞丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,15 +40,15 @@ internal sealed class PlantBombEndCondition : BaseConditionEndRound
 
 	}
 
-	private Coroutine 丗丞丗且丒丈三一与; //Field offset: 0x30
+	private Coroutine 丙丐丘一丕三丘丘三; //Field offset: 0x30
 
 	public PlantBombEndCondition() { }
 
-	internal virtual void 三丛丑丈丘世专丈下() { }
+	internal virtual void 不丞丂丈与下丌丕丏() { }
 
-	[IteratorStateMachine(typeof(丝东东丕一世丝丕丁))]
-	private IEnumerator 丗三丕万丐万不丈丂() { }
+	[IteratorStateMachine(typeof(丁丁丙丝与丅丐丞丈))]
+	private IEnumerator 丛一一丛东丄丏丏东() { }
 
-	internal virtual void 丝丝丙万一丏丛丁世() { }
+	internal virtual void 丟丙七万丟丂丐三丙() { }
 
 }

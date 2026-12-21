@@ -15,7 +15,7 @@ public class EggHatchingWindowController : GeneralBannerWindow
 	public UISprite newUpgradeIndicator; //Field offset: 0x80
 	public UIInput petsNameInput; //Field offset: 0x88
 	public UISprite darkenSprite; //Field offset: 0x90
-	private bool 丄丞丒不业丛丒丁东; //Field offset: 0x98
+	private bool 丆万丈丐丛丟丞丟与; //Field offset: 0x98
 	public AnimationCoroutineRunner petProfileAnimationRunner; //Field offset: 0xA0
 	[Header("panel upgrade settings")]
 	public GameObject btnClose; //Field offset: 0xA8
@@ -32,14 +32,14 @@ public class EggHatchingWindowController : GeneralBannerWindow
 
 	public void SavePetsName() { }
 
-	public void SetPetsNameToInput(string 上丆丒业丐丕丘丏丙) { }
+	public void SetPetsNameToInput(string 丆丒万七丘世丁丒世) { }
 
 	public void SetRenameMode() { }
 
 	private void Start() { }
 
-	private void 上万丄世上丝丐且丝() { }
+	protected virtual void 三上丅丘丄东与丈一() { }
 
-	protected virtual void 丗丄不丏丌丙与丗丆() { }
+	private void 与丏下丁丁且丑东万() { }
 
 }

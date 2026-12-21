@@ -143,7 +143,7 @@ inline constexpr std::array<Declaration, 215> declarations{{
     {"System.Collections.Generic.SortedList.Count"sv, "accessor"sv, "get"sv, "get { } //Length: 4"sv, ""sv, 287, -1},
     {"System.Collections.Generic.SortedList"sv, "property"sv, "Item"sv, "public override TValue Item"sv, ""sv, 290, -1},
     {"System.Collections.Generic.SortedList.Item"sv, "accessor"sv, "get"sv, "get { } //Length: 277"sv, ""sv, 292, -1},
-    {"System.Collections.Generic.SortedList.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 219"sv, ""sv, 293, -1},
+    {"System.Collections.Generic.SortedList.Item"sv, "accessor"sv, "set"sv, "set { } //Length: 388"sv, ""sv, 293, -1},
     {"System.Collections.Generic.SortedList"sv, "property"sv, "Keys"sv, "public IList<TKey> Keys"sv, ""sv, 296, -1},
     {"System.Collections.Generic.SortedList.Keys"sv, "accessor"sv, "get"sv, "get { } //Length: 23"sv, ""sv, 298, -1},
     {"System.Collections.Generic.SortedList"sv, "property"sv, "System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly"sv, "private override bool System.Collections.Generic.ICollection<System.Collections.Generic.KeyValuePair<TKey,TValue>>.IsReadOnly"sv, ""sv, 301, -1},

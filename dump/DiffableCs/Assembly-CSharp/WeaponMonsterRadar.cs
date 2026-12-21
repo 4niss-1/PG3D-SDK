@@ -3,20 +3,20 @@
 internal sealed class WeaponMonsterRadar : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业丐丅上丂丙丁丈三
+	private sealed class 丈三不丌丂不不丛不
 	{
 		public float sqrRadius; //Field offset: 0x10
 		public Vector3 myPlayerPosition; //Field offset: 0x14
 
-		public 业丐丅上丂丙丁丈三() { }
+		public 丈三不丌丂不不丛不() { }
 
-		internal bool 丒万丅世丄丛一与丛(Transform x) { }
+		internal int 丐丑与丗下丗丒世丟(Transform hit1, Transform hit2) { }
 
-		internal int 丞丑万丕业丞丕丐专(Transform hit1, Transform hit2) { }
+		internal bool 丒丒丞世与不丄与丗(Transform x) { }
 
 	}
 
-	private const float 丞与丐丅丄东丒丈丒; //Field offset: 0x0
+	private const float 专且东丗丈一丗万上; //Field offset: 0x0
 	public float detectionRadius; //Field offset: 0x20
 	public Transform[] compassNeedles; //Field offset: 0x28
 	[SerializeField]
@@ -28,11 +28,11 @@ internal sealed class WeaponMonsterRadar : MonoBehaviour
 	public Transform[] distanceIndicationParts; //Field offset: 0x40
 	public AudioSource locatorSound; //Field offset: 0x48
 	public AudioClip locatorClip; //Field offset: 0x50
-	private float 丏东丞丗丈七丁丐万; //Field offset: 0x58
-	private float 丅丒七丁世丈丝丆东; //Field offset: 0x5C
-	private float 丐丛东丑丈不丑专一; //Field offset: 0x60
-	private WeaponSounds 丙丗丛丟丁万丕东世; //Field offset: 0x68
-	private float 丞丏丑丘一与万丝丄; //Field offset: 0x70
+	private float 七丁七丆一丗丛丅丛; //Field offset: 0x58
+	private float 丕丌丅万万丒丄丛丌; //Field offset: 0x5C
+	private float 丛丕与东万丐不万万; //Field offset: 0x60
+	private WeaponSounds 丆丌丝不世东不上七; //Field offset: 0x68
+	private float 丒七丁专丑业丂上业; //Field offset: 0x70
 
 	public WeaponMonsterRadar() { }
 
@@ -42,20 +42,20 @@ internal sealed class WeaponMonsterRadar : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丅丘业丄丁不三丘丄(int 七丂丛万丘与丆丒且) { }
+	private void 丂丏世一丅丌不万丛(float 一丘丄一丆三丛丝丏) { }
 
-	private float 丆丄丞专且东丌专专(Transform 上世业且丁丝且丆丘) { }
+	private void 七丌东丏世不丏丂下(int 丁丕丏丕丘世丈不世) { }
 
-	private Transform 三且丌一下东七丛三() { }
+	private void 丄丕业七丗丌丝三丙() { }
 
-	private bool 丐丛丌且丗丂丝丝丙(float 丅不七丛丁丒丗丄丅) { }
+	private float 丈丐丛万万业丄丐丈(Transform 丗丛与丝丂丟业上丗) { }
 
-	private void 丑专丌东丏丕丈丅丙() { }
+	private Transform 丏丄丂七东丌三丒丟() { }
 
-	private void 丗上丁下不丒丒且丟() { }
+	private void 世丈丁丗世丕丙丄丟() { }
 
-	private void 丙丌业丏丞东丐丒丕(int 丌下丕专丆一丂丒丘) { }
+	private bool 东丈丄丒丄世丘丒东(float 一丘丄一丆三丛丝丏) { }
 
-	private void 业丗万一与业丄丈丄(float 丅不七丛丁丒丗丄丅) { }
+	private void 丞丁丑丑世丄丏上丂(int 上且丏丂丛下七丅丁) { }
 
 }

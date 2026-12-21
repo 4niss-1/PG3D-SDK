@@ -7,7 +7,7 @@
 namespace pg3d::sdk_reference::file_81ea45e7f92c51945c8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "mscorlib/System/Threading/Volatile.cs"sv;
-inline constexpr std::array<Declaration, 13> declarations{{
+inline constexpr std::array<Declaration, 15> declarations{{
     {"System.Threading"sv, "class"sv, "Volatile"sv, "public static class Volatile"sv, ""sv, 3, -1},
     {"System.Threading.Volatile"sv, "struct"sv, "VolatileBoolean"sv, "private struct VolatileBoolean"sv, ""sv, 5, -1},
     {"System.Threading.Volatile.VolatileBoolean"sv, "field"sv, "Value"sv, "public bool Value; //Field offset: 0x0"sv, ""sv, 7, 0},
@@ -18,8 +18,10 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"System.Threading.Volatile"sv, "method"sv, "Read"sv, "public static bool Read(ref bool location) { }"sv, "[Intrinsic]"sv, 25, -1},
     {"System.Threading.Volatile"sv, "method"sv, "Read"sv, "public static int Read(ref int location) { }"sv, "[Intrinsic]"sv, 28, -1},
     {"System.Threading.Volatile"sv, "method"sv, "Read"sv, "public static T Read(ref T location) { }"sv, "[Intrinsic]"sv, 31, -1},
-    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref bool location, bool value) { }"sv, "[Intrinsic]"sv, 34, -1},
-    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref int location, int value) { }"sv, "[Intrinsic]"sv, 37, -1},
-    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref T location, T value) { }"sv, "[Intrinsic]"sv, 40, -1},
+    {"System.Threading.Volatile"sv, "method"sv, "Read"sv, "public static long Read(ref long location) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 34, -1},
+    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref bool location, bool value) { }"sv, "[Intrinsic]"sv, 37, -1},
+    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref int location, int value) { }"sv, "[Intrinsic]"sv, 40, -1},
+    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref T location, T value) { }"sv, "[Intrinsic]"sv, 43, -1},
+    {"System.Threading.Volatile"sv, "method"sv, "Write"sv, "public static void Write(ref long location, long value) { }"sv, "[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]"sv, 46, -1},
 }};
 }

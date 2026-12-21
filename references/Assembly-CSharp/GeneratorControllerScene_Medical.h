@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/GeneratorControllerS
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "GeneratorControllerScene_Medical"sv, "internal sealed class GeneratorControllerScene_Medical : GeneratorControllerScene"sv, ""sv, 3, -1},
     {"GeneratorControllerScene_Medical"sv, "field"sv, "_healingTime"sv, "private float _healingTime; //Field offset: 0xD8"sv, "[SerializeField]"sv, 6, 216},
-    {"GeneratorControllerScene_Medical"sv, "field"sv, "上丄业丄丁七丆丅丁"sv, "private bool 上丄业丄丁七丆丅丁; //Field offset: 0xDC"sv, ""sv, 7, 220},
-    {"GeneratorControllerScene_Medical"sv, "field"sv, "世业东丝丒丆丟丛丄"sv, "private Transform 世业东丝丒丆丟丛丄; //Field offset: 0xE0"sv, ""sv, 8, 224},
-    {"GeneratorControllerScene_Medical"sv, "field"sv, "一丗丂世丐与与丅三"sv, "private float 一丗丂世丐与与丅三; //Field offset: 0xE8"sv, ""sv, 9, 232},
+    {"GeneratorControllerScene_Medical"sv, "field"sv, "专下丁丆不丄与万一"sv, "private bool 专下丁丆不丄与万一; //Field offset: 0xDC"sv, ""sv, 7, 220},
+    {"GeneratorControllerScene_Medical"sv, "field"sv, "丈不丘不东丄丞丏上"sv, "private Transform 丈不丘不东丄丞丏上; //Field offset: 0xE0"sv, ""sv, 8, 224},
+    {"GeneratorControllerScene_Medical"sv, "field"sv, "业丄上不东丗不丒丅"sv, "private float 业丄上不东丗不丒丅; //Field offset: 0xE8"sv, ""sv, 9, 232},
     {"GeneratorControllerScene_Medical"sv, "method"sv, "GeneratorControllerScene_Medical"sv, "public GeneratorControllerScene_Medical() { }"sv, ""sv, 11, -1},
     {"GeneratorControllerScene_Medical"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 13, -1},
-    {"GeneratorControllerScene_Medical"sv, "method"sv, "上上与丛专丏丒丆业"sv, "internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }"sv, ""sv, 15, -1},
-    {"GeneratorControllerScene_Medical"sv, "method"sv, "与丞丐三丐业专且丘"sv, "internal void 与丞丐三丐业专且丘(Transform 上丅丟丂丌东丛下丝) { }"sv, ""sv, 17, -1},
-    {"GeneratorControllerScene_Medical"sv, "method"sv, "丘丙丕丘一丑下与丄"sv, "private void 丘丙丕丘一丑下与丄() { }"sv, ""sv, 19, -1},
+    {"GeneratorControllerScene_Medical"sv, "method"sv, "丒专丕专丗丑丘丈世"sv, "internal void 丒专丕专丗丑丘丈世(Transform 丟上下不一业东万上) { }"sv, ""sv, 15, -1},
+    {"GeneratorControllerScene_Medical"sv, "method"sv, "丒丙丝上世丟丙丏丑"sv, "internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }"sv, ""sv, 17, -1},
+    {"GeneratorControllerScene_Medical"sv, "method"sv, "世且丞不上丑丛东丘"sv, "private void 世且丞不上丑丛东丘() { }"sv, ""sv, 19, -1},
 }};
 }

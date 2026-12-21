@@ -18,8 +18,8 @@ internal sealed class FortTrapClasterExplosion : FortTrapExposion
 
 	public virtual void StartDeactivate() { }
 
-	private void 下且三一七一与丗且() { }
+	private void 丄丕丂丑世丞丌丒丛() { }
 
-	private void 东三丌业丂丄丛万七(Vector3 万丏丐丒七丁丙丈丕) { }
+	private void 万丆七世丗丒丆专丂(Vector3 丅丑丌专丙专丞下丈) { }
 
 }

@@ -7,42 +7,42 @@ internal class MultiCountingLabel : MonoBehaviour
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<Int32, String> <>9__16_0; //Field offset: 0x8
-		public static Func<丛业丞丁业丄上世丘, Int32> <>9__22_0; //Field offset: 0x10
+		public static Func<丞丞丈丞丏丌丑一丏, Int32> <>9__22_0; //Field offset: 0x10
 		public static Func<Int32, String> <>9__23_0; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 万上专丂一丟丟丆上(int x) { }
+		internal string 丅丈丘专东不丅丈与(int x) { }
 
-		internal string 下丛业丂丙三东一业(int x) { }
+		internal string 万丛丅丁丟丈七丛丝(int x) { }
 
-		internal int 专丆下丏丞丌丞丈与(丛业丞丁业丄上世丘 c) { }
+		internal int 丏丏东七丌丐丐丂丑(丞丞丈丞丏丌丑一丏 c) { }
 
 	}
 
-	public class 丛业丞丁业丄上世丘
+	public class 丞丞丈丞丏丌丑一丏
 	{
 		[CompilerGenerated]
-		private readonly int <下丙丁东丌与丑不七>k__BackingField; //Field offset: 0x10
+		private readonly int <丄丐不丞丐丄丘东丒>k__BackingField; //Field offset: 0x10
 		[CompilerGenerated]
-		private readonly int <丒下丐丐七东上丘丂>k__BackingField; //Field offset: 0x14
+		private readonly int <丈丈丘丄上丅丐丌丞>k__BackingField; //Field offset: 0x14
 		[CompilerGenerated]
-		private bool <下业三丐丑专业一七>k__BackingField; //Field offset: 0x18
+		private bool <丕专专丝丁丒丌下东>k__BackingField; //Field offset: 0x18
 		[CompilerGenerated]
-		private int <丆丘业丅万丈丆丙丟>k__BackingField; //Field offset: 0x1C
-		private float 丟与丟丌三丕丏丟丐; //Field offset: 0x20
-		private readonly bool 东丏丄丒丈三丂丅业; //Field offset: 0x24
-		private readonly float 丆丐丏丙丈东丏万丒; //Field offset: 0x28
+		private int <丐东丌丄丒七世丕丛>k__BackingField; //Field offset: 0x1C
+		private float 丌丒丆丄丁丆丁丈丄; //Field offset: 0x20
+		private readonly bool 三丐世丘丌丕东丅七; //Field offset: 0x24
+		private readonly float 下丒丝丘丛丌丒丗丂; //Field offset: 0x28
 
-		internal int 一三一丅不东一丗七
+		internal int 不丙东三丆丐东世世
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
 		}
 
-		internal bool 一丒丑且丆东丅东不
+		internal bool 丑不上丝七丗东丈丐
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 5
@@ -50,7 +50,7 @@ internal class MultiCountingLabel : MonoBehaviour
 			private set { } //Length: 4
 		}
 
-		internal int 丂万世丞世丟世丞东
+		internal int 丙上丏丂不三七丝丘
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
@@ -58,62 +58,62 @@ internal class MultiCountingLabel : MonoBehaviour
 			private set { } //Length: 4
 		}
 
-		internal int 丒丌丅三专丒世不下
+		internal int 东且丗下专世且世丘
 		{
 			[CompilerGenerated]
 			internal get { } //Length: 4
 		}
 
-		internal 丛业丞丁业丄上世丘(int 且丆丑不丄且丂东与, int 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗) { }
+		internal 丞丞丈丞丏丌丑一丏(int 丘丞丏下且丛丒上丈, int 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七) { }
 
 		[CompilerGenerated]
-		private void 丄万丂丒丑丆一丌丐(int 丞丟丙丅下万丒丙七) { }
-
-		internal void 万丂丅丁丗东丟世不(float 东丌丏丁丆七丐七东) { }
+		private void 丁三东丐七丕丗丌丗(bool 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		internal int 丐丅丏一丁丌且丆世() { }
+		internal int 与丐业丗丕丛业世下() { }
 
 		[CompilerGenerated]
-		private void 世丕万东丑丁一丂与(bool 丞丟丙丅下万丒丙七) { }
+		private void 丐丝丏丂丈丄丈丑丛(int 丒丂丐丘丂三丅丐丕) { }
 
 		[CompilerGenerated]
-		internal int 丘丁丕丅丘丒丁丒丅() { }
+		internal bool 丗业丞丑丂且丈三丄() { }
+
+		internal void 且下丞世一丑丞下与(float 丐与丝世丙丆上丕丁) { }
 
 		[CompilerGenerated]
-		internal int 丘丂专丕丌丐丑上世() { }
+		internal int 丙丅丐丏丑丌与丘丟() { }
 
 		[CompilerGenerated]
-		internal bool 丙专丗丁三且三丈丆() { }
+		internal int 业专丝丞丑三丂万丙() { }
 
 	}
 
 	public AudioClip tickSound; //Field offset: 0x20
 	public UILabel[] targets; //Field offset: 0x28
 	[CompilerGenerated]
-	private string <与丄丘丌丒丁丕丟下>k__BackingField; //Field offset: 0x30
+	private string <丕丛东下丌丅丆丟丄>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private bool <丝东丝丘下业丐丘丆>k__BackingField; //Field offset: 0x38
-	private Int32[] 丗丐丙丌东丗一万丙; //Field offset: 0x40
+	private bool <不一专丞东丐丙七丑>k__BackingField; //Field offset: 0x38
+	private Int32[] 丆下且丅世世丄七万; //Field offset: 0x40
 	[SerializeField]
 	private float duration; //Field offset: 0x48
-	private bool 世丐丒上丛世上丂丆; //Field offset: 0x4C
-	private 丛业丞丁业丄上世丘[] 丒丈丘丆丘丐丘且丟; //Field offset: 0x50
+	private bool 东丄专七丁世三七丐; //Field offset: 0x4C
+	private 丞丞丈丞丏丌丑一丏[] 一丅丁上万丄业一三; //Field offset: 0x50
 
-	internal bool 丅上丒丄丏万丅业丘
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	internal string 丑丟丂三丄丒丄丒丏
+	internal string 三丏丟专丟七丌丐丈
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
 		[CompilerGenerated]
 		private set { } //Length: 13
+	}
+
+	internal bool 丝丈丄专万丝万丗丞
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
 	}
 
 	public MultiCountingLabel() { }
@@ -122,38 +122,38 @@ internal class MultiCountingLabel : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 一丒丒丅东三丞下与(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 一丞三丞丘丅丆丐丂() { }
-
-	internal void 丁与下上东丛丑东丐() { }
-
-	internal void 丂丁丐丟丟丛且上丞(Int32[] 不东丐丏丗丞业丛丑, Int32[] 丞丗丅一丏丂万专世, string 丗专丌丑一丛且丐丗 = "") { }
-
-	internal void 三丂丞丒丟一与上业() { }
+	internal void 一丒一丞丐专丒业丙() { }
 
 	[CompilerGenerated]
-	private void 下上丙丑且一下三不(string 丞丟丙丅下万丒丙七) { }
+	internal bool 丁一世不东丝不丗且() { }
+
+	private void 丁丟七丈丛东七丑丂(string 丁业丞万丌丄丘丕上) { }
+
+	internal void 上且上丕丌丛丕丁不(Int32[] 东丌丟三丁三上丄丂, Int32[] 丐三丛丘且丁丝丟丁, string 丟丕丛且丏丞丌丐丐 = "") { }
 
 	[CompilerGenerated]
-	internal bool 丌丞丕业丅世一专丄() { }
+	private void 下丕丟丆专丈丏一三(string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 与下上丐丁上七不三(Int32[] 丅丝丑丏专丐与三下, string 丗专丌丑一丛且丐丗) { }
+	internal void 丌专丈丅业丁丟业丂(Int32[] 东丌丟三丁三上丄丂, Int32[] 丐三丛丘且丁丝丟丁, float 万丐丙丝下丛丁丛业, string 丟丕丛且丏丞丌丐丐 = "") { }
 
-	internal void 丐丌与业丌丅丄丟丑(Int32[] 丅丝丑丏专丐与三下, string 丗专丌丑一丛且丐丗 = "") { }
+	internal void 丏东丕丆丏丌丟丈不() { }
 
 	[CompilerGenerated]
-	internal string 丒业丕三丑七上东丟() { }
+	private void 丏丟丛丗世专丞丐七(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丕丅丄丏专专丂丟丏() { }
+	internal void 丘丁三丘丞丅丛万万(float 上丆丈丗且丝丙丞七) { }
 
-	private void 世丆丒一万丑丝丑丗(string 丘业丑丕丕丅丙与不) { }
+	private void 丙世丑丏丛丕与丌丗() { }
 
-	internal void 丛丙丌丌丏万丁丅丙(Int32[] 不东丐丏丗丞业丛丑, Int32[] 丞丗丅一丏丂万专世, float 万一丏三丕业三下丙, string 丗专丌丑一丛且丐丗 = "") { }
+	private void 业业丈一丐丞丁下丒(Int32[] 丕丅上丁三丐三上业, string 丟丕丛且丏丞丌丐丐) { }
 
-	internal void 丞下丂七丁且三七丆() { }
+	[CompilerGenerated]
+	internal string 丛不丆一丗丘丂丟下() { }
 
-	internal void 丟丑丆丏下不丟丌一(float 丆丒丂上丌万丟丗丗) { }
+	internal void 丛丏三不下丒丑上丗() { }
+
+	internal void 丝万丕七丂丗丑丑丆() { }
+
+	internal void 丝三业丐丛丙丛上七(Int32[] 丕丅上丁三丐三上业, string 丟丕丛且丏丞丌丐丐 = "") { }
 
 }

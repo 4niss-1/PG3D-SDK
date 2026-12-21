@@ -2,25 +2,25 @@
 
 public class WeaponCustomCrosshair : MonoBehaviour
 {
-	internal const string 上东丗丁丆下丗三丛; //Field offset: 0x0
-	private static CrosshairsSo 丐丟专丙一丑丐丐业; //Field offset: 0x0
-	private CrosshairData 丅丅丏丆丁与丝上丕; //Field offset: 0x20
+	internal const string 丟业丒丄丕丗丟一丅; //Field offset: 0x0
+	private static CrosshairsSo 不不世丘三丏上与世; //Field offset: 0x0
+	private CrosshairData 且丈丏丛丙下七丛丟; //Field offset: 0x20
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private int _dataId; //Field offset: 0x28
 
-	public CrosshairData 丈丄丐业一下丝一且
-	{
-		 get { } //Length: 325
-	}
-
-	public int 不丐下万丕丕丒丝丌
+	public int 丄丞且三丙丁不上丏
 	{
 		 get { } //Length: 4
 		 set { } //Length: 22
 	}
 
-	internal static CrosshairsSo 东且万一丛丑丛下丅
+	public CrosshairData 丅世丗丈东丌丏丑丛
+	{
+		 get { } //Length: 325
+	}
+
+	internal static CrosshairsSo 丒三丆丕丞一七丂丆
 	{
 		internal get { } //Length: 189
 	}
@@ -31,11 +31,11 @@ public class WeaponCustomCrosshair : MonoBehaviour
 
 	public int get_DataId() { }
 
-	public void set_DataId(int 丞丟丙丅下万丒丙七) { }
+	public void set_DataId(int 丒丂丐丘丂三丅丐丕) { }
+
+	internal static CrosshairsSo 丈丕丈不丈丝世丆七() { }
 
 	[CompilerGenerated]
-	private bool 丄下丆三业世丛一与(CrosshairData 不丆上东丆东丘丆丒) { }
-
-	internal static CrosshairsSo 丛世业世丂丛世东下() { }
+	private bool 东丄与专且丐丁丄丅(CrosshairData 丏丝业丗东下丁且七) { }
 
 }

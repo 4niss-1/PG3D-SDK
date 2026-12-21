@@ -1,26 +1,26 @@
 //Type is in global namespace
 
-public class TankController : MonoBehaviour, 丌三业丗丞与丕下丅
+public class TankController : MonoBehaviour, 丂丘东丈三丏专丈专
 {
-	internal static TankController 上业三三专丝世业世; //Field offset: 0x0
+	internal static TankController 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	public TankObject tankObject; //Field offset: 0x20
-	internal TankDamageable 一丗丟丙且丟丟丆丁; //Field offset: 0x28
-	internal PhotonView 世丄与丛丌丑且世业; //Field offset: 0x30
-	private List<Player_move_c> 下丈丑一丒七丌世丏; //Field offset: 0x38
+	internal TankDamageable 丄业业丅丐丅丆业丙; //Field offset: 0x28
+	internal PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x30
+	private List<Player_move_c> 丘丙丂丟丄三一丘丂; //Field offset: 0x38
 	public Single[] resurrectSpeed; //Field offset: 0x40
-	internal float 东专丕丆丞丄丁三专; //Field offset: 0x48
+	internal float 丄丞丁下一世丂丘丌; //Field offset: 0x48
 	public float timeToMoveBack; //Field offset: 0x4C
-	private float 丈丘丈丄业丕上丄且; //Field offset: 0x50
-	private float 丄丌与丈东丏丂业世; //Field offset: 0x54
-	internal float 与丑丑丐不三下丏世; //Field offset: 0x58
+	private float 东丏丈丁下丘上丗世; //Field offset: 0x50
+	private float 丘丑丝世丌丝丑丁丕; //Field offset: 0x54
+	internal float 丆丆丝丞不丒丆丄丁; //Field offset: 0x58
 	public TrainPathController trainPath; //Field offset: 0x60
-	internal bool 丛丑丟丆丈丛丒不丆; //Field offset: 0x68
+	internal bool 丐丞且丏丗丝世万丞; //Field offset: 0x68
 	[SerializeField]
 	private List<HitBox> _listAdditionalTankPoint; //Field offset: 0x70
 	[CompilerGenerated]
-	private Action 丏丛丑丆上三世七丏; //Field offset: 0x78
+	private Action 万万万丌世世一丞丕; //Field offset: 0x78
 
-	public event Action 丏丛丑丆上三世七丏
+	public event Action 万万万丌世世一丞丕
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -28,98 +28,98 @@ public class TankController : MonoBehaviour, 丌三业丗丞与丕下丅
 		 remove { } //Length: 158
 	}
 
-	internal List<HitBox> 一业三丞一万三丂丒
-	{
-		internal get { } //Length: 5
-	}
-
-	internal bool 丅三与下丘丟丒丏丛
-	{
-		internal get { } //Length: 64
-	}
-
-	internal bool 上一丘丂下不丗丘万
+	internal bool 丁丘专三丂万丐丅丐
 	{
 		internal get { } //Length: 137
 	}
 
-	internal bool 丕且丆丙丆东上业丂
+	internal bool 七丁丌东丂丞丛专丑
+	{
+		internal get { } //Length: 64
+	}
+
+	internal bool 丆世丆丐且万丌不丌
 	{
 		internal get { } //Length: 83
+	}
+
+	internal List<HitBox> 且业丒业世丌丂万一
+	{
+		internal get { } //Length: 5
 	}
 
 	public TankController() { }
 
 	[CompilerGenerated]
-	public void add_onEndReached(Action 丞丟丙丅下万丒丙七) { }
+	public void add_onEndReached(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public int AttackPlayersOnTram() { }
 
 	private void Awake() { }
 
-	public 丏丏丒丘丙丞下万下 GetCheckpointsProgress() { }
+	public 业东丘且丕一专专丞 GetCheckpointsProgress() { }
 
 	public float GetCurrentDistanceProgress() { }
 
 	public float GetCurrentProgress() { }
 
-	public float GetDistanceProgressFor(float 丈丞上万丈丁东专丐) { }
+	public float GetDistanceProgressFor(float 丟丁丆丗丆丂丆与丐) { }
 
-	public void OnCheckpointReached(TramPath 丟丆丙丁丗上丄东丆) { }
+	public void OnCheckpointReached(TramPath 与丐丒丒与专上丕东) { }
 
 	private void OnDestroy() { }
 
-	public void OnEndReached(TramPath 丟丆丙丁丗上丄东丆) { }
+	public void OnEndReached(TramPath 与丐丒丒与专上丕东) { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
 	public void OnTankDestroyed() { }
 
-	public void RegisterMyPlayerInTram(bool 丞不东专三且丗世丟) { }
+	public void RegisterMyPlayerInTram(bool 丗丘丕与丑丗且丐丛) { }
 
-	public void RegisterTankObject(TankObject 丐丆丄专丛丅丄丁与) { }
+	public void RegisterTankObject(TankObject 三且丙世专三丟业丂) { }
 
 	[CompilerGenerated]
-	public void remove_onEndReached(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_onEndReached(Action 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
-	private bool 丂丏七丐丆一业丟丂(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 丁一七丟丝丁下七丗() { }
 
-	private void 丂丞丌丞一丟丕一丟(float 万丏丌业东丈丏丅丗) { }
+	internal void 七丆丁丑一与丐一丘() { }
 
-	internal bool 七丅且不丞丏丂业七() { }
+	internal void 丆与万不世且丐丘且() { }
 
-	internal void 三丙业且丙丘七丙业() { }
+	internal void 丆与上丏丝丁万不丕() { }
 
-	private void 上下丁与丑七世不丑(float 丈丞上万丈丁东专丐) { }
+	private void 三不丌丕专丂丅七一(TramPath 与丐丒丒与专上丕东) { }
 
-	internal void 不丄东不丟丌上丌丐() { }
+	private void 三不丝一丙上丐丙三(int 世下专上丁丂丘三丌) { }
 
-	internal void 不与且丘与丅世丈万(float 七丆丞专东丙丁丁东) { }
+	private void 下不丒上丛上丐丘丅(int 世下专上丁丂丘三丌) { }
 
-	internal void 不专一丞下丐丗丘三() { }
+	internal bool 丐丌丄下丘丂丏丒三() { }
 
-	internal void 与丅丕七丂一专丙万(float 七丆丞专东丙丁丁东) { }
+	private bool 丒下丝上丗丗一丂丈(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	private void 专万丅一丐业丌丗万(int 万丒丁丒东下一丁丑) { }
+	private void 丕不丄且丞丗丛丄业(float 丟丁丆丗丆丂丆与丐) { }
 
-	internal List<HitBox> 丗丝业七专丂上丒丈() { }
+	private bool 丕世业上丈丕且与丕(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	internal void 且丅丛丑丛业一上丏() { }
+	internal bool 丕丘东丐丑丅丙丁丈() { }
 
-	private bool 且丏丁丑上丄丝丑丏(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 世丕丄东丒丏万丞丛(float 不七业丕丆上丆丕下) { }
 
-	private void 丕丂丏丑丘丛丐上专(TramPath 丟丆丙丁丗上丄东丆) { }
+	internal bool 丘丆丌东上丟丗丐与() { }
 
-	internal bool 业丐丑七丕业丑丟丗() { }
+	internal void 丙丅丄丌七丑丂丒且(float 不七业丕丆上丆丕下) { }
 
-	private void 丛丈与丘东丆丕丗且(int 万丒丁丒东下一丁丑) { }
+	internal List<HitBox> 丙且丗上丙丐上丝丛() { }
 
-	internal bool 东丝丑丟丁丒丝丝不() { }
+	private void 东三上丑丗丗丕东丅(float 丁丝专东丗一丈七三) { }
 
-	private void 丟专丐丏丒丅与丏丁(float 丈丞上万丈丁东专丐) { }
+	private void 丟丗丌丅丅三丄丙丌(float 丟丁丆丗丆丂丆与丐) { }
 
 }

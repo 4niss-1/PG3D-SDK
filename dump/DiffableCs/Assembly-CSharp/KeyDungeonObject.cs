@@ -3,7 +3,7 @@
 internal class KeyDungeonObject : SubscribeOnTriggerObject
 {
 	[CompilerGenerated]
-	private sealed class 丂下世业七丕丝世丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三丆丏丑丕丞丞世下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 		}
 
 		[DebuggerHidden]
-		public 丂下世业七丕丝世丕(int <>1__state) { }
+		public 三丆丏丑丕丞丞世下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,13 +41,13 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 	}
 
 	[CompilerGenerated]
-	private static Action 丗丁丞丗业丕一丘丘; //Field offset: 0x0
-	private WorldPosIndicationItem_Distanced 丈丟丏丆与上丈东不; //Field offset: 0x30
-	private bool 丛丌与上丘丝丞丘丁; //Field offset: 0x38
+	private static Action 丝东不万丘丐丕丆丟; //Field offset: 0x0
+	private WorldPosIndicationItem_Distanced 一下丗业不丗不丅七; //Field offset: 0x30
+	private bool 东七丗丄不与世丘东; //Field offset: 0x38
 	[SerializeField]
 	private AudioClip _clip; //Field offset: 0x40
 
-	internal static event Action 丗丁丞丗业丕一丘丘
+	internal static event Action 丝东不万丘丐丕丆丟
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -59,19 +59,19 @@ internal class KeyDungeonObject : SubscribeOnTriggerObject
 
 	private void OnDestroy() { }
 
-	private void OnMasterClientSwitched(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnMasterClientSwitched(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	[IteratorStateMachine(typeof(丂下世业七丕丝世丕))]
+	[IteratorStateMachine(typeof(三丆丏丑丕丞丞世下))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal static void 丄不东与三与丁世三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 一丟世上丈七上丏丈(Action 丒丂丐丘丂三丅丐丕) { }
 
-	protected virtual void 不丛丅丈不专丌一丏(int 丂丌万丞下一且丁丁) { }
+	protected virtual void 万丙丌丂丄下丁丘与(int 丌丄丝万业世丅丛且) { }
 
 	[CompilerGenerated]
-	internal static void 丙丟不丂东万丐七丟(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丈与不七不丛丑丘丏(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

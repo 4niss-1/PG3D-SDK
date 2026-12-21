@@ -10,14 +10,14 @@ inline constexpr std::string_view source = "Assembly-CSharp/MiniBannerViewPromot
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MiniBannerViewPromotion"sv, "internal sealed class MiniBannerViewPromotion : UniversalMiniBannerView"sv, ""sv, 3, -1},
     {"MiniBannerViewPromotion"sv, "field"sv, "promotionView"sv, "private StorePromotionViewBase promotionView; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
-    {"MiniBannerViewPromotion"sv, "property"sv, "丅丐丘不世上三丌不"sv, "private 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不"sv, ""sv, 8, -1},
-    {"MiniBannerViewPromotion.丅丐丘不世上三丌不"sv, "accessor"sv, "get"sv, "private get { } //Length: 27"sv, ""sv, 10, -1},
+    {"MiniBannerViewPromotion"sv, "property"sv, "丐丐丕丗不丗丗丟丞"sv, "private 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞"sv, ""sv, 8, -1},
+    {"MiniBannerViewPromotion.丐丐丕丗不丗丗丟丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 27"sv, ""sv, 10, -1},
     {"MiniBannerViewPromotion"sv, "method"sv, "MiniBannerViewPromotion"sv, "public MiniBannerViewPromotion() { }"sv, ""sv, 13, -1},
     {"MiniBannerViewPromotion"sv, "method"sv, "U_ShowPromotionInfo"sv, "public void U_ShowPromotionInfo() { }"sv, ""sv, 15, -1},
     {"MiniBannerViewPromotion"sv, "method"sv, "U_ShowStorePromotionInfo"sv, "public void U_ShowStorePromotionInfo() { }"sv, ""sv, 17, -1},
-    {"MiniBannerViewPromotion"sv, "method"sv, "不丑丐丝丂丞丈丘业"sv, "private 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }"sv, ""sv, 19, -1},
-    {"MiniBannerViewPromotion"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 21, -1},
-    {"MiniBannerViewPromotion"sv, "method"sv, "专下七专丑三丈丟丐"sv, "private bool 专下七专丑三丈丟丐(上丈丏丁丗三丑世丑 上丕东世丁丗丌三丅) { }"sv, "[CompilerGenerated]"sv, 24, -1},
-    {"MiniBannerViewPromotion"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(UniversalMiniBannerData 丝丗丅业专丆丑专丘, 丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 26, -1},
+    {"MiniBannerViewPromotion"sv, "method"sv, "七丛世丑且丂丞丝丙"sv, "private 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }"sv, ""sv, 19, -1},
+    {"MiniBannerViewPromotion"sv, "method"sv, "上丞丝与丗丟与丂丑"sv, "private bool 上丞丝与丗丟与丂丑(上东下丑三丂丈丗三 三丈东下七丙丑丏丙) { }"sv, "[CompilerGenerated]"sv, 22, -1},
+    {"MiniBannerViewPromotion"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
+    {"MiniBannerViewPromotion"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(UniversalMiniBannerData 丈丌与万丝丕丂丟专, 丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 26, -1},
 }};
 }

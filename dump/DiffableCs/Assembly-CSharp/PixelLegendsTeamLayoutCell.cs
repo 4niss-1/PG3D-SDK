@@ -5,8 +5,8 @@ internal sealed class PixelLegendsTeamLayoutCell : PGBehaviour
 	public UITexture icon; //Field offset: 0x50
 	public UITexture secondIcon; //Field offset: 0x58
 	public GameObject killAnim; //Field offset: 0x60
-	private bool 丛丞一业丗业丘下世; //Field offset: 0x68
-	private bool 丆上丛七丅东不丝丌; //Field offset: 0x69
+	private bool 下一一丒丏丄丗丟丒; //Field offset: 0x68
+	private bool 不万丛丝丗不丄一世; //Field offset: 0x69
 	[HideInInspector]
 	public string pixelbookID; //Field offset: 0x70
 	public NetworkStartTable myTable; //Field offset: 0x78
@@ -14,7 +14,7 @@ internal sealed class PixelLegendsTeamLayoutCell : PGBehaviour
 	public GameObject stateDead; //Field offset: 0x88
 	public GameObject stateChar; //Field offset: 0x90
 	public SimpleTweenePlayer deadTween; //Field offset: 0x98
-	private bool 丒丙下丅丌丏丄下丅; //Field offset: 0xA0
+	private bool 丛丌丈东东丛丌丂三; //Field offset: 0xA0
 
 	public PixelLegendsTeamLayoutCell() { }
 
@@ -30,6 +30,6 @@ internal sealed class PixelLegendsTeamLayoutCell : PGBehaviour
 
 	public void UpdateState() { }
 
-	internal void 丐且丞不丐丈丆业丄(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal void 丑万丌下七丆丂丝丐(NetworkStartTable 丂下与丞丏丟三且业) { }
 
 }

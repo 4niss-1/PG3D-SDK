@@ -12,23 +12,23 @@ public class AlmanachTutorialManager : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 下丂丆下七下专丁丐(AlmanachWeaponSet x) { }
+		internal bool 丌与七丆东一丁丒东(AlmanachWeaponSet x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丒丛且丈不一丙与世; //Field offset: 0x0
-	private static bool 丞下丅丂丕丁东丞与; //Field offset: 0x8
+	private static Action 丁丌一丕丐一三丄业; //Field offset: 0x0
+	private static bool 不万丗丛丕丂世丂上; //Field offset: 0x8
 	public static int TutorialWeaponIndex; //Field offset: 0xC
 	public static string TutorialWeaponSetId; //Field offset: 0x10
-	private static 且七丗丑丒万业丒业 业三东丒丗丘专东万; //Field offset: 0x18
-	private static AlmanachWeaponSet 下丙丘丒业丗丞丕三; //Field offset: 0x20
-	private AlmanachTutorialStep 丄一丙东上东丏世专; //Field offset: 0x20
+	private static 且丈丆丕丒丒且丁与 东丌丗丞且丏丗万丞; //Field offset: 0x18
+	private static AlmanachWeaponSet 东东丈丘丛丌三与丂; //Field offset: 0x20
+	private AlmanachTutorialStep 一丗一丈专丂丙丝万; //Field offset: 0x20
 	public GameObject holder; //Field offset: 0x28
 	public GameObject stepsHplder; //Field offset: 0x30
 	public List<AlmanachTutorialStep> steps; //Field offset: 0x38
 
-	public static event Action 丒丛且丈不一丙与世
+	public static event Action 丁丌一丕丐一三丄业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 238
@@ -36,25 +36,25 @@ public class AlmanachTutorialManager : MonoBehaviour
 		 remove { } //Length: 238
 	}
 
-	internal static 且七丗丑丒万业丒业 丂与丙万丕丞丐丕丟
+	internal static 且丈丆丕丒丒且丁与 丅业不三丅丝丅丅上
 	{
 		internal get { } //Length: 366
 	}
 
-	public static bool 与专万业三丙丐万三
+	public static bool 下且丙丌丌丝丄丂丕
 	{
-		 get { } //Length: 79
+		 get { } //Length: 96
+		 set { } //Length: 133
 	}
 
-	internal static AlmanachWeaponSet 专与丌丂丟丏业丞丑
+	internal static AlmanachWeaponSet 丒丘丟一丅业丘业丑
 	{
 		internal get { } //Length: 556
 	}
 
-	public static bool 丕丆东丙专丙丝丙三
+	public static bool 丛七丏不不不且丕七
 	{
-		 get { } //Length: 96
-		 set { } //Length: 133
+		 get { } //Length: 79
 	}
 
 	private static AlmanachTutorialManager() { }
@@ -62,7 +62,7 @@ public class AlmanachTutorialManager : MonoBehaviour
 	public AlmanachTutorialManager() { }
 
 	[CompilerGenerated]
-	public static void add_onTutorialFinished(Action 丞丟丙丅下万丒丙七) { }
+	public static void add_onTutorialFinished(Action 丒丂丐丘丂三丅丐丕) { }
 
 	public static bool get_IsRunning() { }
 
@@ -75,18 +75,18 @@ public class AlmanachTutorialManager : MonoBehaviour
 	private void OnDisable() { }
 
 	[CompilerGenerated]
-	public static void remove_onTutorialFinished(Action 丞丟丙丅下万丒丙七) { }
+	public static void remove_onTutorialFinished(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public static void set_TutorialFinished(bool 丞丟丙丅下万丒丙七) { }
+	public static void set_TutorialFinished(bool 丒丂丐丘丂三丅丐丕) { }
 
 	public void ToNextStep() { }
 
-	internal static AlmanachWeaponSet 丁专丙万丌丆丞丛丒() { }
+	internal static 且丈丆丕丒丒且丁与 丁丌丆与丑万丈丟专() { }
 
-	private void 丁丙丆丒一丂上上且() { }
+	private void 丁东丐丘丞丝七丈丘() { }
 
-	internal static 且七丗丑丒万业丒业 下与丗丞丑三三丄不() { }
+	private AlmanachTutorialStep 与丐且与丏七丏丗丗() { }
 
-	private AlmanachTutorialStep 下专东丁丘七丒丙丗() { }
+	internal static AlmanachWeaponSet 丗丞丆东丗专上业丘() { }
 
 }

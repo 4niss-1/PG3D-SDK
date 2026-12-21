@@ -14,19 +14,19 @@ public class SoundFXOnOff : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 七丛三世专丘丅丂丙(GameObject x) { }
+		internal void 丈丅七三丌丈丒世丌(GameObject x) { }
 
-		internal void 丗专上丅丂丛上万丌(GameObject x) { }
+		internal void 不三不三丙丅丕丘丙(GameObject x) { }
 
-		internal void 且丟丟下专丛丞丒丐(GameObject x) { }
+		internal void 丕丅丅专丘不丝丛丝(GameObject x) { }
 
 	}
 
-	private GameObject 丒丂丌业丒三丕一业; //Field offset: 0x20
+	private GameObject 丏丗丐丅丏专丁丁一; //Field offset: 0x20
 	[SerializeField]
 	private List<GameObject> soundFXDynamicList; //Field offset: 0x28
-	private bool 丄丝东丂丗丈丁丅丙; //Field offset: 0x30
-	private List<AudioSource> 东一丙丝丆下丐不七; //Field offset: 0x38
+	private bool 丌丟三丐三万与三丞; //Field offset: 0x30
+	private List<AudioSource> 丝丘丝七丂丏业丄丙; //Field offset: 0x38
 
 	public SoundFXOnOff() { }
 
@@ -34,6 +34,6 @@ public class SoundFXOnOff : MonoBehaviour
 
 	private void Update() { }
 
-	private void 不丝丙丙不丗丝丌丙() { }
+	private void 下丒世与万丗世丏与() { }
 
 }

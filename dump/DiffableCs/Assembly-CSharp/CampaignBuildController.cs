@@ -15,105 +15,105 @@ public class CampaignBuildController : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 丈上丈不丕世七三业(CampaignBuildArea x) { }
+		internal void 丅七一丆丕丅世丒丈() { }
 
-		internal bool 丈丌且丗三丟丒且丗(CampaignBuildArea x) { }
+		internal bool 丘丑丆丛丄与丒丂丈(CampaignBuildArea x) { }
 
-		internal bool 下上七业一丟且丒七(CampaignBuildArea x) { }
+		internal bool 丛丂上丁丌下与丛且(CampaignBuildArea x) { }
 
-		internal void 丟丒丄东上世丞丏丟() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 万丙丗丕下丟丛一丝 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public CampaignBuildController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 万丙丗丕下丟丛一丝(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal bool 东丗丐万丄丅三上东(CampaignBuildArea x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丆丌与丈丞丏与丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public CampaignBuildController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 世丆丌与丈丞丏与丂(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丐丅上丂丙丁丈三
+	private sealed class 丈三不丌丂不不丛不
 	{
 		public CampaignBuildArea buildArea; //Field offset: 0x10
 		public BuildingUI label; //Field offset: 0x18
 
-		public 业丐丅上丂丙丁丈三() { }
+		public 丈三不丌丂不不丛不() { }
 
-		internal void 丒业且丂七世丐丅丒(string text) { }
+		internal void 丆丗丁丐七丂丒丗七(string text) { }
 
 	}
 
-	private const string 专丙一丞万丑世上东; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 三一七丒三专丞丑丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CampaignBuildController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 三一七丒三专丞丑丂(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丌七七专世丈下丁上 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public CampaignBuildController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丌七七专世丈下丁上(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private const string 丟业不丟丅丆丌不丒; //Field offset: 0x0
 	[SerializeField]
 	private CampaignBuildSettings _campaignBuildSettings; //Field offset: 0x50
 	[SerializeField]
@@ -137,21 +137,16 @@ public class CampaignBuildController : PGBehaviour
 	[SerializeField]
 	private List<Behaviour> _objectsToActivate; //Field offset: 0xA0
 	[CompilerGenerated]
-	private int <丕丝丞不东丟世业丁>k__BackingField; //Field offset: 0xA8
+	private int <丘世下丙丄丅且世专>k__BackingField; //Field offset: 0xA8
 	public List<CampaignBuildArea> BuildAreas; //Field offset: 0xB0
-	private StringBuilder 七世丄七丄业丞丟丘; //Field offset: 0xB8
-	private KeyValuePair<Int32, String> 丘丘与七丒且丛丂与; //Field offset: 0xC0
-	private float 世丈丆一丁丑不丞世; //Field offset: 0xD0
-	private int 世一丗丒专丑丙丂业; //Field offset: 0xD4
-	private Coroutine 丕三不丟万丙不丞丄; //Field offset: 0xD8
-	private bool 世三丁与丂丐万丐一; //Field offset: 0xE0
+	private StringBuilder 丑丛丁丗丑丄丑丙丗; //Field offset: 0xB8
+	private KeyValuePair<Int32, String> 丘东与世丏丌丂丞丄; //Field offset: 0xC0
+	private float 不不一丁东三不丁东; //Field offset: 0xD0
+	private int 丘丄丐丙丒丞三三东; //Field offset: 0xD4
+	private Coroutine 丁丌与世丗丄丝上丝; //Field offset: 0xD8
+	private bool 与且丁世丗丕万丌一; //Field offset: 0xE0
 
-	private InGameGUIPart_Campaign_debug_campaign5 丁丏下上东丏一丕丟
-	{
-		private get { } //Length: 95
-	}
-
-	public private int 下不世丒丕丄丟丙丏
+	public private int 丌七业世丏丁丅丙不
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -159,9 +154,14 @@ public class CampaignBuildController : PGBehaviour
 		private set { } //Length: 7
 	}
 
+	private InGameGUIPart_Campaign_debug_campaign5 不与丈丏丐业丞万丅
+	{
+		private get { } //Length: 95
+	}
+
 	public CampaignBuildController() { }
 
-	public void DestroyNotification(string 丟东东丟丗丛丝世丐) { }
+	public void DestroyNotification(string 与丏丂万一丌不万丂) { }
 
 	[CompilerGenerated]
 	public int get_PlayerResourceCount() { }
@@ -176,44 +176,44 @@ public class CampaignBuildController : PGBehaviour
 
 	public void OnPickup() { }
 
-	public void SetResourceCount(int 丒万专专丞丞丆丌专) { }
+	public void SetResourceCount(int 丅万丟万丙丅三丝东) { }
 
-	[IteratorStateMachine(typeof(世丆丌与丈丞丏与丂))]
+	[IteratorStateMachine(typeof(三一七丒三专丞丑丂))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	public void UpdateHeathView(上下丘业且丙丛丟丂 世万丞丌东丑丄丂丏, float 丛东丁业丅一东七丐) { }
+	public void UpdateHeathView(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, float 丟丄丒万专丙且丄丙) { }
 
-	private void 三与丞七世下丞一与(CampaignBase 不丆七丁七丂丏丞丏) { }
+	private void 七丅丆丙丙下丐丈与(CampaignBase 丝且丈丐世丏上丈东) { }
 
-	[CompilerGenerated]
-	private void 下丘丏与万专丁丏专() { }
+	private InGameGUIPart_Campaign_debug_campaign5 七与与三上丝丅丕丅() { }
 
-	[IteratorStateMachine(typeof(万丙丗丕下丟丛一丝))]
-	private IEnumerator 丌与丞且且丄丟丈丌() { }
+	private void 丅丘与丆丝丞丌丄丛() { }
 
 	[CompilerGenerated]
-	private bool 丏丅丟丗丏丒丆丛丈() { }
+	private void 不丒丗丄上丌东东一() { }
 
-	private void 丑丁丙丑丛丞丅丅丕(string 丁丑上丌下专丈一丆) { }
-
-	[CompilerGenerated]
-	private BuildingUI 丗一三丛丟专丄专丈(int 三丄丛丛丌丂三丂丏, 上下丘业且丙丛丟丂 一丐专三丛万丟上丁) { }
-
-	private void 且丈丑丂丄丙丄丑丌() { }
-
-	private void 且丝丑不丙世不丙丑(int 丟丙万丑丈丑丞丂丝) { }
-
-	private void 丘丞丅三丌东丂上且(上下丘业且丙丛丟丂 世万丞丌东丑丄丂丏, int 丟丂丞业业下丅东不) { }
+	private void 与丒丌丝丌丒一丆丑(string 一且丂业丕万且丆与) { }
 
 	[CompilerGenerated]
-	private void 丙丅丟丂丕丞丟业与(int 丞丟丙丅下万丒丙七) { }
+	private void 且丏丑与丒丄丐上上(int 丒丂丐丘丂三丅丐丕) { }
 
-	private InGameGUIPart_Campaign_debug_campaign5 业丅丑丆三丑丝丈丏() { }
+	private void 世丙丁三丁一丕丝丛(丄丄丅丑专丕万丂一 丈与丄丂业丅丞不一, int 业丘七业专丝东丕丏) { }
 
-	private string 丝丙丛丂丐万丐丐丑(int 不丙丏下世丞上丐丟) { }
+	private void 世丙丂丆丕丙丕且丑() { }
 
-	private void 丞丄丙东世丐且丞丘() { }
+	[CompilerGenerated]
+	private bool 丘世丕丄丄丑丙丅丛() { }
+
+	[CompilerGenerated]
+	private BuildingUI 丘丝丛七丆丙一丂且(int 丅丐丝与一丌丛丑丒, 丄丄丅丑专丕万丂一 丕七上七丅业丕与丛) { }
+
+	[IteratorStateMachine(typeof(丌七七专世丈下丁上))]
+	private IEnumerator 丙专丏丐世丟世不业() { }
+
+	private void 业丌丕丒丙与丈专丏(int 丙丗一专下丐丘丅万) { }
+
+	private string 丟丆上且东丞丙不下(int 丆丐丒丝丕丂不丟一) { }
 
 }

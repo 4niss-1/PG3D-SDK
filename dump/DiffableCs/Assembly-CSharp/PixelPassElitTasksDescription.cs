@@ -5,7 +5,7 @@ internal sealed class PixelPassElitTasksDescription : PGBehaviour
 	[SerializeField]
 	private UILabel descriptionLabel; //Field offset: 0x50
 
-	internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且
+	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
 	{
 		internal get { } //Length: 79
 	}
@@ -18,8 +18,8 @@ internal sealed class PixelPassElitTasksDescription : PGBehaviour
 
 	private void UpdateDescription() { }
 
-	internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }
+	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
 
-	private void 丙万不万与七丄丌丙(丄丌丈丄丘与业丕丄 且与上丘丈丛丌丅一, bool 东东丒丟丄丗丁丁丑) { }
+	private void 丗丘东万世丆丄一丛(万丏不世丌三三丐且 丛世三丘且丝世丞丘, bool 万丆下丛丕丄专不丘) { }
 
 }

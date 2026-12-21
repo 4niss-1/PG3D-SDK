@@ -2,9 +2,9 @@ namespace PGCompany;
 
 internal sealed class ConstructableAdsOffersTestController : PGBehaviour
 {
-	private static ConstructableAdsOffersTestController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static ConstructableAdsOffersTestController 丏世丑丌且丂业丒世; //Field offset: 0x0
 
-	internal static ConstructableAdsOffersTestController 丑一三丏不丞上丅万
+	internal static ConstructableAdsOffersTestController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 288
 	}
@@ -13,6 +13,6 @@ internal sealed class ConstructableAdsOffersTestController : PGBehaviour
 
 	private void Awake() { }
 
-	internal static ConstructableAdsOffersTestController 丌丗丆丌不丑丝世下() { }
+	internal static ConstructableAdsOffersTestController 专丅丈丅丗七一丕丛() { }
 
 }

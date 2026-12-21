@@ -9,7 +9,7 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ElixirSprite.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "ElixirSprite"sv, "public class ElixirSprite : MonoBehaviour"sv, ""sv, 3, -1},
-    {"ElixirSprite"sv, "field"sv, "世专丙不业丞丞丈三"sv, "private UISprite 世专丙不业丞丞丈三; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"ElixirSprite"sv, "field"sv, "丐丐丁丘丂丝丐丗丆"sv, "private UISprite 丐丐丁丘丂丝丐丗丆; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"ElixirSprite"sv, "method"sv, "ElixirSprite"sv, "public ElixirSprite() { }"sv, ""sv, 7, -1},
     {"ElixirSprite"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 9, -1},
     {"ElixirSprite"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 11, -1},

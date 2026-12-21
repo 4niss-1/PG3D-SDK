@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ClanLeaderBunner"sv, "field"sv, "logo"sv, "public string logo; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"ClanLeaderBunner"sv, "field"sv, "texture"sv, "internal Texture2D texture; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"ClanLeaderBunner"sv, "method"sv, "ClanLeaderBunner"sv, "internal ClanLeaderBunner() { }"sv, ""sv, 10, -1},
-    {"ClanLeaderBunner"sv, "method"sv, "ClanLeaderBunner"sv, "internal ClanLeaderBunner(string 三丄丛丛丌丂三丂丏, string 丞七专万丞丐一三丒, string 丐三万不七丑丏丂丐) { }"sv, ""sv, 12, -1},
-    {"ClanLeaderBunner"sv, "method"sv, "丟东丏东丅丏丕丛东"sv, "internal void 丟东丏东丅丏丕丛东() { }"sv, ""sv, 14, -1},
+    {"ClanLeaderBunner"sv, "method"sv, "ClanLeaderBunner"sv, "internal ClanLeaderBunner(string 丅丐丝与一丌丛丑丒, string 丆万丘丑七专丆七且, string 丗丟丐丛业万不丈丐) { }"sv, ""sv, 12, -1},
+    {"ClanLeaderBunner"sv, "method"sv, "下东丙丌世丞丘丂丈"sv, "internal void 下东丙丌世丞丘丂丈() { }"sv, ""sv, 14, -1},
 }};
 }

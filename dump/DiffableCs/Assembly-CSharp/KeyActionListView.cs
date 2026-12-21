@@ -8,23 +8,23 @@ internal sealed class KeyActionListView : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x58
 	[SerializeField]
 	private ScrollViewHelper scrollHelper; //Field offset: 0x60
-	private List<KeyActionData> 一丈丅与业丗丝三不; //Field offset: 0x68
-	private KeyMappingView 丐丄丄丈世与丏丗不; //Field offset: 0x70
-	private List<KeyActionView> 丕一与丅一丛万业东; //Field offset: 0x78
+	private List<KeyActionData> 东业丅七丁不丌东万; //Field offset: 0x68
+	private KeyMappingView 世专丁且下丞丆东丌; //Field offset: 0x70
+	private List<KeyActionView> 丅万丁丛万丏与丞丏; //Field offset: 0x78
 
-	internal List<KeyActionView> 万丂丏七万丄一丘丁
+	internal List<KeyActionView> 东丄且东下丟上下丒
 	{
 		internal get { } //Length: 5
 	}
 
 	public KeyActionListView() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal List<KeyActionView> 丒三丘专与七丒丒丌() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	internal void 丘丅业丅不丑丟丗丟(List<KeyActionData> 丘东三丞丐三不丙不, KeyMappingView 东业丄一丁丕下丂丄) { }
 
-	internal void 世丅专与且万丌丗七(List<KeyActionData> 不丗丙丌一不丂丕与, KeyMappingView 丙丛丗丘上七丐丞丟) { }
+	internal List<KeyActionView> 东丆丅丁三丏丏下一() { }
 
 }

@@ -13,22 +13,22 @@ public class FortItemEffectFreeGems : FortItemEffectPerInterval
 
 		public <>c() { }
 
-		internal float 丁万丅丟业丏丕世丕(FortItemBuff m) { }
+		internal bool 丅丒专丟丅专业丕丐(FortItemBuff b) { }
 
-		internal bool 丗丗丞丒下丙丁不丄(FortItemBuff b) { }
+		internal float 下丂丂丄丑丈丛丌丈(FortItemBuff m) { }
 
 	}
 
 
-	protected virtual long 丐丗专东七且丈三丝
+	protected virtual long 丅丁丅一且丗丁丆丁
 	{
 		 get { } //Length: 6
 	}
 
 	public FortItemEffectFreeGems() { }
 
-	protected virtual bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
+	protected virtual bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
 
-	protected virtual long 三丘东丛与丁三不丕() { }
+	protected virtual long 专且业丆丙丙丒丒丙() { }
 
 }

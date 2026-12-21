@@ -15,7 +15,7 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"WearInfoBanner"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
     {"WearInfoBanner"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
     {"WearInfoBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 16, -1},
-    {"WearInfoBanner"sv, "method"sv, "丁丂三丐丏东一丙丅"sv, "internal static void 丁丂三丐丏东一丙丅(上丕丂业丈丐七丆上 不丗且丑业世丐丅丝, BankBannersHolder 丝东丌下丛丕与上丐 = null) { }"sv, ""sv, 18, -1},
-    {"WearInfoBanner"sv, "method"sv, "丒世业东丂且与丕业"sv, "private void 丒世业东丂且与丕业() { }"sv, ""sv, 20, -1},
+    {"WearInfoBanner"sv, "method"sv, "丗丟丕丕丘丟不不丐"sv, "internal static void 丗丟丕丕丘丟不不丐(七丗丛丁丗与三不万 丒丙丙丟丛丆且万丒, BankBannersHolder 丒下丏丂丅丈一丘下 = null) { }"sv, ""sv, 18, -1},
+    {"WearInfoBanner"sv, "method"sv, "东丞三业丗丕丂丈东"sv, "private void 东丞三业丗丕丂丈东() { }"sv, ""sv, 20, -1},
 }};
 }

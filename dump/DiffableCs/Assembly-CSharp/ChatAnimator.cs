@@ -3,7 +3,7 @@
 public class ChatAnimator : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丞东丒专丁东专七丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丁业丑且上三丐丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public class ChatAnimator : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丞东丒专丁东专七丈(int <>1__state) { }
+		public 丑丁业丑且上三丐丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ public class ChatAnimator : MonoBehaviour
 
 	}
 
-	private const int 丁丄且丝丟丏丐三丘; //Field offset: 0x0
+	private const int 三丈丐丏丘丑丅丈丒; //Field offset: 0x0
 	public GameObject SendButton; //Field offset: 0x20
 	public UIPanel StickersPanel; //Field offset: 0x28
 	public bool isKeyboardShow; //Field offset: 0x30
@@ -57,10 +57,10 @@ public class ChatAnimator : MonoBehaviour
 	public int KeyBoardHeight; //Field offset: 0x68
 	public float animTime; //Field offset: 0x6C
 	public float animTimer; //Field offset: 0x70
-	private bool 丅三丂丛与丅丞与丅; //Field offset: 0x74
-	private Vector3[] 万丕万丘不丄丏丙丞; //Field offset: 0x78
+	private bool 丅丅丙与丏丙业专丘; //Field offset: 0x74
+	private Vector3[] 丁丟丞三下世丄丞一; //Field offset: 0x78
 
-	private Vector3[] 万东七丛下丆一不专
+	private Vector3[] 东与丟丗丈丌丆丐丏
 	{
 		private get { } //Length: 229
 	}
@@ -79,9 +79,9 @@ public class ChatAnimator : MonoBehaviour
 	[ContextMenu("show stickers")]
 	public void ShowStickers() { }
 
-	private Vector3[] 丒三七七丝七丅丕三() { }
+	[IteratorStateMachine(typeof(丑丁业丑且上三丐丘))]
+	private IEnumerator 七丟下万丟三丝一丞() { }
 
-	[IteratorStateMachine(typeof(丞东丒专丁东专七丈))]
-	private IEnumerator 丗七丕万丌丁一丛丏() { }
+	private Vector3[] 下丙丂丛三专丁与下() { }
 
 }

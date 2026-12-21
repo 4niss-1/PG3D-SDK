@@ -3,11 +3,11 @@ namespace PGCompany.Armory.UI;
 internal class ArmoryBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action 丛业三丐丟丄丌丒丌; //Field offset: 0x0
+	private static Action 三丆丒与不丐丌上且; //Field offset: 0x0
 	[SerializeField]
 	private ArmoryView _mainView; //Field offset: 0x1A8
 
-	internal static event Action 丛业三丐丟丄丌丒丌
+	internal static event Action 三丆丒与不丐丌上且
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -26,11 +26,11 @@ internal class ArmoryBanner : BannerWindowWithBack
 	public virtual void Show() { }
 
 	[CompilerGenerated]
-	internal static void 三业丂丛丗丄三丑且(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄丟丂丐丒专丗与丗(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丐业不丐与丈三三世() { }
+	private void 丐上丒业万丈与上且() { }
 
 	[CompilerGenerated]
-	internal static void 丕丆丆丙丞东七丁专(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 且一丐丐丙万丑丌三(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

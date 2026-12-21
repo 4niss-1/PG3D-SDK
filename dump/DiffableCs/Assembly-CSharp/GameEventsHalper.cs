@@ -5,8 +5,8 @@ public class GameEventsHalper : ScriptableObject
 {
 	public class AnimationSettings
 	{
-		[Header("Dice")]
 		[Header("Roulettes")]
+		[Header("Dice")]
 		[SerializeField]
 		[Space(10)]
 		internal float diceStep; //Field offset: 0x10
@@ -78,52 +78,52 @@ public class GameEventsHalper : ScriptableObject
 
 	internal static GameEventsHalper get_Instance() { }
 
-	internal static void 丁专世丑业一专万丕(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, Color 丘东专丑七丗丌业世) { }
+	internal static void 一上丙丐丐东三丄万(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 丕七丁丈丏丒万业上) { }
 
-	internal static Texture 丂万丁丅万丑且丂丂(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
+	internal static T 一丛丕丌业丞三业丌(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
 
-	internal static Texture 丂万丁丅万丑且丂丂(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
+	internal static Texture 丂丑万且专不丞一丏(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
 
-	internal static T 丂丗丌丙丗万丝上上(string 丄丁丛七丟丛丗丄丄, string 丞七专万丞丐一三丒, bool 丅丂一丈七不丞丆丟 = false) { }
+	internal static Texture 丂丑万且专不丞一丏(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
 
-	internal static Color 七丛丝下丕丐七七丑(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
+	internal static string 丂丒专万丙东丌与丛(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
 
-	internal static Color 七丛丝下丕丐七七丑(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
+	internal static string 丂丒专万丙东丌与丛(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
 
-	public static EventGuiSettings 丅丑丂丛丑丒业万丂(string 丙丝不一且一七下丈) { }
+	public static void 七丅丑丁丏且丐丒与() { }
 
-	internal static string 丆专业东东丒与丞丈(string 丞七专万丞丐一三丒) { }
+	internal static string 丄丌与丁丛丌丂丞且(业丕丆三丁丏丒且丒 丒丐一世丁不与专万) { }
 
-	internal static Material 丏丟丛丙丈万万丝万(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
+	internal static string 丄丌与丁丛丌丂丞且(GameEventType 上丏七三丗世丗与丐) { }
 
-	internal static Material 丏丟丛丙丈万万丝万(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
+	internal static string 丄丝丂丆万且丆三丞(丛万不丏专丏丁丈与 丌丐上丄丑丛与东上, string 丆万丘丑七专丆七且) { }
 
-	internal static void 丑万与丙七万东一上(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丕东丟专且丁丒丁丑) { }
+	internal static string 丄丝丂丆万且丆三丞(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
 
-	internal static void 丑业丒且三丞丟丈丌(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丗上与丕丘丌七丕丐) { }
+	internal static string 下一丝丘东丒丑东丅(string 丆万丘丑七专丆七且) { }
 
-	internal static T 专丝业丄丂丟丟丒三(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
+	internal static string 下丒丏万不丗丛丙丕(string 丛不万且丙七丛与东, string 丆万丘丑七专丆七且) { }
 
-	internal static string 且丑丞专丞专丄下丛(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
+	internal static Material 与世业丗业丅丁丌丌(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
 
-	internal static string 且丑丞专丞专丄下丛(丈丄丁丟不不丐万丝 丗丙世丗万东丌丈丆, string 丞七专万丞丐一三丒) { }
+	internal static Material 与世业丗业丅丁丌丌(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
 
-	internal static void 丕丛丞三与丄七丝丐(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒, string 丘丐且专业万丙丑丈) { }
+	internal static void 与丞万丂丒东东丏上(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 丄三丘丞丒丗与丘丌) { }
 
-	internal static string 业丌上丙下上丞专下(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒) { }
+	internal static T 丒丛丑丙丐万且丄下(string 丛不万且丙七丛与东, string 丆万丘丑七专丆七且, bool 丒专丂且丒丙丌丝东 = false) { }
 
-	internal static string 业丌上丙下上丞专下(string 丙丝不一且一七下丈, string 丞七专万丞丐一三丒) { }
+	internal static T 且丏专丛丞丗丈三丑(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且, Transform 上丈丛丕丙三丆下丙, bool 丙丝丒世丈丂下且丄) { }
 
-	public static void 东七丂丅丕丂三业丑() { }
+	internal static T 且丏专丛丞丗丈三丑(string 专丛丒丟丝世丂丄七, string 丆万丘丑七专丆七且, Transform 上丈丛丕丙三丆下丙, bool 丙丝丒世丈丂下且丄) { }
 
-	internal static string 东丄丄丏丕丕东丐丟(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟) { }
+	public static EventGuiSettings 且丐且七与不下丈丗(string 丑上丝丗丘业丂丐丞) { }
 
-	internal static string 东丄丄丏丕丕东丐丟(GameEventType 世下丘东专丏丏业与) { }
+	internal static Color 丘且丄专专丁且三上(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, string 丆万丘丑七专丆七且) { }
 
-	internal static T 丝丅丞东丁东且下丅(string 丒丝上世丝且三三丗, string 丞七专万丞丐一三丒, Transform 不丘丗世丛丗丈不丏, bool 丘专不丌丘丑丘丄且) { }
+	internal static Color 丘且丄专专丁且三上(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且) { }
 
-	internal static T 丝丅丞东丁东且下丅(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, string 丞七专万丞丐一三丒, Transform 不丘丗世丛丗丈不丏, bool 丘专不丌丘丑丘丄且) { }
+	internal static void 丙不丆丗丈丏与与丆(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, Color 丌丆丗丙专丄东与丕) { }
 
-	internal static string 丞丌丑丛丞七丂丝丞(string 丄丁丛七丟丛丗丄丄, string 丞七专万丞丐一三丒) { }
+	internal static void 丞三专丂专七且丌东(string 丑上丝丗丘业丂丐丞, string 丆万丘丑七专丆七且, string 且七七丏丐丘丂与丕) { }
 
 }

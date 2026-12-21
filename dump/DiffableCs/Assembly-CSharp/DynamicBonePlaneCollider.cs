@@ -3,11 +3,11 @@
 [AddComponentMenu("Dynamic Bone/Dynamic Bone Plane Collider")]
 public class DynamicBonePlaneCollider : DynamicBoneColliderBase
 {
-	private Plane 丞丅下七丛丄丒丙丈; //Field offset: 0x38
+	private Plane 一丗丞上一丂丂丆丁; //Field offset: 0x38
 
 	public DynamicBonePlaneCollider() { }
 
-	public virtual bool Collide(ref Vector3 不丄丑丕丌丞丙丞丒, float 东上丟三专东丂丆丈) { }
+	public virtual bool Collide(ref Vector3 丟三东丕丌丕丙丟丆, float 东一丝丏丅丅三且丗) { }
 
 	private void OnDrawGizmosSelected() { }
 

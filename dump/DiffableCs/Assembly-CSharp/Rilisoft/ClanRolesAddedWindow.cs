@@ -2,13 +2,13 @@ namespace Rilisoft;
 
 public class ClanRolesAddedWindow : MonoBehaviour
 {
-	private static 丝世万专不且丑七丕 丒丛万三七不业七丝; //Field offset: 0x0
-	private static ClanRolesAddedWindow 丛丗丝丌丒专丘丏丂; //Field offset: 0x8
+	private static 丛丝上丂世丁丒万丝 东万且一丝丐丆下丌; //Field offset: 0x0
+	private static ClanRolesAddedWindow 丏世丑丌且丂业丒世; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x10
-	private IDisposable 丅丑业万丈业丆下丏; //Field offset: 0x20
+	private static Action 东下七丑不一七一丞; //Field offset: 0x10
+	private IDisposable 专丏丁丛丗业东丘且; //Field offset: 0x20
 
-	internal static event Action 丝世丑丝不丝且一丏
+	internal static event Action 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 242
@@ -16,7 +16,7 @@ public class ClanRolesAddedWindow : MonoBehaviour
 		internal remove { } //Length: 242
 	}
 
-	internal static bool 丄丑三丄丌丐丝丌且
+	internal static bool 业丗上丏丏丑丒丑丄
 	{
 		internal get { } //Length: 221
 	}
@@ -35,16 +35,16 @@ public class ClanRolesAddedWindow : MonoBehaviour
 
 	public void U_Back() { }
 
-	internal static void 丂三丁丗丘丛与下丁(Transform 万丛丄丝且丅丒丂丑) { }
+	[CompilerGenerated]
+	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 丈丙丘万丌东丑丛丝() { }
+	internal static void 下丁专丏丝丅世万丞(int 一丗与丕丌丙业三丒) { }
 
-	internal static void 与丘上一七丟丙丑丆(int 丗与东七丂丂不世万) { }
+	internal static void 下丘丕万丕丒丁丏三(Transform 下业丁专三丄丑东丟) { }
 
-	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal static bool 丙丌丞丌上丐万下世() { }
 
 }

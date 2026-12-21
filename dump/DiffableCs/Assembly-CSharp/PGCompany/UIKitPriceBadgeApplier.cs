@@ -14,14 +14,14 @@ public class UIKitPriceBadgeApplier : MonoBehaviour
 
 	public UIKitPriceBadgeApplier() { }
 
-	public void Apply(UIKitPriceBadgeSettings 且丗丑丁万不不丐上) { }
+	public void Apply(UIKitPriceBadgeSettings 丛万下三丐且专丂丆) { }
 
 	private void OnEnable() { }
 
-	public void SetEnough(bool 业业东丂下丘上世世) { }
+	public void SetEnough(bool 丐世丐丁与七丟东丐) { }
 
-	public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 业业东丂下丘上世世) { }
+	public void SetPrice(int 丕业丕丄三丏丗七专, bool 丐世丐丁与七丟东丐) { }
 
-	public void SetSize(int 东三丑丗丟丟丑丘与) { }
+	public void SetSize(int 丄三东丂丘丅丅丄一) { }
 
 }

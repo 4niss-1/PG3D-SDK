@@ -9,19 +9,19 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CheatDetectedBanner.cs"sv;
 inline constexpr std::array<Declaration, 15> declarations{{
     {""sv, "class"sv, "CheatDetectedBanner"sv, "public class CheatDetectedBanner : MonoBehaviour"sv, "[Obsolete]"sv, 4, -1},
-    {"CheatDetectedBanner"sv, "field"sv, "七丏丙世与世业丞丅"sv, "internal const string 七丏丙世与世业丞丅; //Field offset: 0x0"sv, ""sv, 6, 0},
-    {"CheatDetectedBanner"sv, "field"sv, "且丂丁丆丌与丏一丏"sv, "private static string 且丂丁丆丌与丏一丏; //Field offset: 0x0"sv, ""sv, 7, 0},
+    {"CheatDetectedBanner"sv, "field"sv, "丐东丘七丄七丘丌丞"sv, "internal const string 丐东丘七丄七丘丌丞; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {"CheatDetectedBanner"sv, "field"sv, "丛万专丂丁世丕丒东"sv, "private static string 丛万专丂丁世丕丒东; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"CheatDetectedBanner"sv, "field"sv, "txFon"sv, "public UITexture txFon; //Field offset: 0x20"sv, ""sv, 8, 32},
     {"CheatDetectedBanner"sv, "field"sv, "exitButton"sv, "public UIButton exitButton; //Field offset: 0x28"sv, ""sv, 9, 40},
-    {"CheatDetectedBanner"sv, "field"sv, "下三丄丕丂丑与丟三"sv, "private bool 下三丄丕丂丑与丟三; //Field offset: 0x30"sv, ""sv, 10, 48},
-    {"CheatDetectedBanner"sv, "field"sv, "丙丂丆丘丞丈丐丁一"sv, "private bool 丙丂丆丘丞丈丐丁一; //Field offset: 0x31"sv, ""sv, 11, 49},
+    {"CheatDetectedBanner"sv, "field"sv, "且三与丘上丂丒七丄"sv, "private bool 且三与丘上丂丒七丄; //Field offset: 0x30"sv, ""sv, 10, 48},
+    {"CheatDetectedBanner"sv, "field"sv, "丑丘丑丘一丞七下下"sv, "private bool 丑丘丑丘一丞七下下; //Field offset: 0x31"sv, ""sv, 11, 49},
     {"CheatDetectedBanner"sv, "method"sv, "CheatDetectedBanner"sv, "private static CheatDetectedBanner() { }"sv, ""sv, 13, -1},
     {"CheatDetectedBanner"sv, "method"sv, "CheatDetectedBanner"sv, "public CheatDetectedBanner() { }"sv, ""sv, 15, -1},
     {"CheatDetectedBanner"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"CheatDetectedBanner"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 19, -1},
-    {"CheatDetectedBanner"sv, "method"sv, "一丁丘丞丁丌专丙丐"sv, "private static void 一丁丘丞丁丌专丙丐() { }"sv, ""sv, 21, -1},
-    {"CheatDetectedBanner"sv, "method"sv, "七丟丂丘且丄丈丟下"sv, "internal static void 七丟丂丘且丄丈丟下() { }"sv, ""sv, 23, -1},
-    {"CheatDetectedBanner"sv, "method"sv, "下丌丄三东丅丅丘万"sv, "private void 下丌丄三东丅丅丘万() { }"sv, ""sv, 25, -1},
-    {"CheatDetectedBanner"sv, "method"sv, "丟丛丁丕丆东丒万丛"sv, "private void 丟丛丁丕丆东丒万丛() { }"sv, ""sv, 27, -1},
+    {"CheatDetectedBanner"sv, "method"sv, "丅丙与丘丌丕丝业上"sv, "private static void 丅丙与丘丌丕丝业上() { }"sv, ""sv, 21, -1},
+    {"CheatDetectedBanner"sv, "method"sv, "上与丙丞不丟丌丅上"sv, "internal static void 上与丙丞不丟丌丅上() { }"sv, ""sv, 23, -1},
+    {"CheatDetectedBanner"sv, "method"sv, "不丆丗丒东万丅丞上"sv, "private void 不丆丗丒东万丅丞上() { }"sv, ""sv, 25, -1},
+    {"CheatDetectedBanner"sv, "method"sv, "丘丕丛丝一与丙丟万"sv, "private void 丘丕丛丝一与丙丟万() { }"sv, ""sv, 27, -1},
 }};
 }

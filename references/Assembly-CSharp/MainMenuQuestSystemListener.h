@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MainMenuQuestSystemListener.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "MainMenuQuestSystemListener"sv, "internal sealed class MainMenuQuestSystemListener : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MainMenuQuestSystemListener"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static MainMenuQuestSystemListener 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"MainMenuQuestSystemListener"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static MainMenuQuestSystemListener 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"MainMenuQuestSystemListener"sv, "field"sv, "dailyQuestItem"sv, "public DailyQuestItem dailyQuestItem; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"MainMenuQuestSystemListener"sv, "method"sv, "MainMenuQuestSystemListener"sv, "public MainMenuQuestSystemListener() { }"sv, ""sv, 8, -1},
     {"MainMenuQuestSystemListener"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 10, -1},
     {"MainMenuQuestSystemListener"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 12, -1},
     {"MainMenuQuestSystemListener"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 14, -1},
-    {"MainMenuQuestSystemListener"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "internal static void 七专丕丝丅下一丟丆() { }"sv, ""sv, 16, -1},
-    {"MainMenuQuestSystemListener"sv, "method"sv, "丑丙丛丆三专丌专丌"sv, "private void 丑丙丛丆三专丌专丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, ""sv, 18, -1},
+    {"MainMenuQuestSystemListener"sv, "method"sv, "与东世三与丞丒三东"sv, "internal static void 与东世三与丞丒三东() { }"sv, ""sv, 16, -1},
+    {"MainMenuQuestSystemListener"sv, "method"sv, "世丝上丅七丌丅一丄"sv, "private void 世丝上丅七丌丅一丄(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, ""sv, 18, -1},
 }};
 }

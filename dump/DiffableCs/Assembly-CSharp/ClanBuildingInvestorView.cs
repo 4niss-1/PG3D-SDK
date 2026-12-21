@@ -8,10 +8,10 @@ internal sealed class ClanBuildingInvestorView : PGBehaviour
 	private UILabel playerName; //Field offset: 0x58
 	[SerializeField]
 	private InventoryItemView investmentView; //Field offset: 0x60
-	private 一丑上丅丌丛上三丝 东一下丂丙七丝丞丞; //Field offset: 0x68
+	private 丅丟丄丘七丂丒不丑 业世丐丆丈丙丁一丌; //Field offset: 0x68
 
 	public ClanBuildingInvestorView() { }
 
-	public void Setup(一丑上丅丌丛上三丝 东一下丂丙七丝丞丞) { }
+	public void Setup(丅丟丄丘七丂丒不丑 业世丐丆丈丙丁一丌) { }
 
 }

@@ -2,15 +2,15 @@
 
 internal class MinigameScoreTableItem : MonoBehaviour
 {
-	public class 丁丕丆丈丝专丒东丗
+	public class 丒丕丏丈专丙万与丑
 	{
-		internal Texture 丞与业丌丞丒丘丂丁; //Field offset: 0x10
-		internal string 上丗一丄三一丂三丐; //Field offset: 0x18
-		internal bool 丗丆丛丆丞丏丗七丘; //Field offset: 0x20
-		internal string 万丒丁丒东下一丁丑; //Field offset: 0x28
-		internal int 丟丕丌丁丅丟丙丝丞; //Field offset: 0x30
+		internal Texture 丘下丙丌丞丂丕与且; //Field offset: 0x10
+		internal string 且丕万丗丞丌业与世; //Field offset: 0x18
+		internal bool 丞丆丞丁丟丘七丑丛; //Field offset: 0x20
+		internal string 世下专上丁丂丘三丌; //Field offset: 0x28
+		internal int 丁丗丛且丒丙丐丌七; //Field offset: 0x30
 
-		internal 丁丕丆丈丝专丒东丗(Texture 丞与业丌丞丒丘丂丁, string 上丗一丄三一丂三丐, bool 丗丆丛丆丞丏丗七丘, string 万丒丁丒东下一丁丑, int 丟丕丌丁丅丟丙丝丞) { }
+		internal 丒丕丏丈专丙万与丑(Texture 丘下丙丌丞丂丕与且, string 且丕万丗丞丌业与世, bool 丞丆丞丁丟丘七丑丛, string 世下专上丁丂丘三丌, int 丁丗丛且丒丙丐丌七) { }
 
 	}
 
@@ -23,15 +23,15 @@ internal class MinigameScoreTableItem : MonoBehaviour
 	public Color notMyPlayerAvaBorder; //Field offset: 0x58
 	public Color myPlayerBG; //Field offset: 0x68
 	public Color myPlayerAvaBorder; //Field offset: 0x78
-	internal string 万丒丁丒东下一丁丑; //Field offset: 0x88
-	internal NetworkStartTable 丑丈世与且丌上丕东; //Field offset: 0x90
+	internal string 世下专上丁丂丘三丌; //Field offset: 0x88
+	internal NetworkStartTable 丏丙丑丌丅丘丟丒丛; //Field offset: 0x90
 	[CompilerGenerated]
-	private int <丐万丏上不丏丗丌丌>k__BackingField; //Field offset: 0x98
+	private int <专丑丅丘丄东丌三丄>k__BackingField; //Field offset: 0x98
 	[CompilerGenerated]
-	private bool <七丐丟丄丅且丛专丅>k__BackingField; //Field offset: 0x9C
-	private bool 三一万丟丕业丞丐丟; //Field offset: 0x9D
+	private bool <下万七万丂丆与上下>k__BackingField; //Field offset: 0x9C
+	private bool 丑万上下七丌丏丟世; //Field offset: 0x9D
 
-	internal int 三丌丁丙丂七丕丂丑
+	internal int 丒丒东丙丑丁丕丆世
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -39,12 +39,7 @@ internal class MinigameScoreTableItem : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	internal bool 与丄丕丁丌丟丏丝东
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丝一万丌丗下丂丆丄
+	internal bool 丘上丑丂丘丆丆一业
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -52,32 +47,37 @@ internal class MinigameScoreTableItem : MonoBehaviour
 		private set { } //Length: 7
 	}
 
+	internal bool 丝与丕业丕丒丐丅万
+	{
+		internal get { } //Length: 8
+	}
+
 	public MinigameScoreTableItem() { }
 
-	[CompilerGenerated]
-	internal int 一丆上丒专丝不三丁() { }
+	internal void 一专不丒东丘丄丌与() { }
 
-	internal void 丁丘专一上丌万丄专() { }
+	internal void 丄丈三丗三不东不东(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	internal bool 万不三东一丏世丘世() { }
-
-	[CompilerGenerated]
-	internal bool 三业丏一丆丘丑不丙() { }
+	internal void 三丟丑世丆丅丐丛丌() { }
 
 	[CompilerGenerated]
-	private void 下丑丗丒丑丑丄丆丞(int 丞丟丙丅下万丒丙七) { }
-
-	internal void 与万丈专万丏三东丄() { }
-
-	internal void 与业丌丂业丁丒下丆(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
-
-	internal void 丐东丏丈一丄丞上一() { }
+	private void 下丌丐世丘上丒世丗(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 世世丑丗东业三丘上(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 丏丒丟世丛丌万丒丅() { }
 
-	internal void 业丏与丄业业丅且丄(丁丕丆丈丝专丒东丗 丄丞专且世丞丗丘万) { }
+	internal void 丒丄丙一丙世丂丏七(NetworkStartTable 丂下与丞丏丟三且业) { }
 
-	internal void 丛不丄丐丟业一东东(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal bool 且丙丕丅丑丙一丑丆() { }
+
+	[CompilerGenerated]
+	internal int 丛丏丐丟丝一下丏丂() { }
+
+	internal void 丛丐且丑丅丞丈丁世(丒丕丏丈专丙万与丑 丏丟丈不下一丏三丘) { }
+
+	[CompilerGenerated]
+	private void 丟丁丏丞上丈丁丏丁(int 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丟东丝与丙丑丅丝丌() { }
 
 }

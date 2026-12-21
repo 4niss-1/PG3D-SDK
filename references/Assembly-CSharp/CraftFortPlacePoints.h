@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CraftFortPlacePoints.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "CraftFortPlacePoints"sv, "public class CraftFortPlacePoints : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CraftFortPlacePoints"sv, "field"sv, "<丈专丌丁丏丒与丘丝>k__BackingField"sv, "private static CraftFortPlacePoints <丈专丌丁丏丒与丘丝>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"CraftFortPlacePoints"sv, "property"sv, "上业三三专丝世业世"sv, "public private static CraftFortPlacePoints 上业三三专丝世业世"sv, ""sv, 8, -1},
-    {"CraftFortPlacePoints.上业三三专丝世业世"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"CraftFortPlacePoints.上业三三专丝世业世"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"CraftFortPlacePoints"sv, "field"sv, "<专丝丁丕一丅且世与>k__BackingField"sv, "private static CraftFortPlacePoints <专丝丁丕一丅且世与>k__BackingField; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"CraftFortPlacePoints"sv, "property"sv, "三丄丌丛丏丅与丗丏"sv, "public private static CraftFortPlacePoints 三丄丌丛丏丅与丗丏"sv, ""sv, 8, -1},
+    {"CraftFortPlacePoints.三丄丌丛丏丅与丗丏"sv, "accessor"sv, "get"sv, "get { } //Length: 54"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"CraftFortPlacePoints.三丄丌丛丏丅与丗丏"sv, "accessor"sv, "set"sv, "private set { } //Length: 81"sv, "[CompilerGenerated]"sv, 13, -1},
     {"CraftFortPlacePoints"sv, "method"sv, "CraftFortPlacePoints"sv, "public CraftFortPlacePoints() { }"sv, ""sv, 16, -1},
     {"CraftFortPlacePoints"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 18, -1},
     {"CraftFortPlacePoints"sv, "method"sv, "get_instance"sv, "public static CraftFortPlacePoints get_instance() { }"sv, "[CompilerGenerated]"sv, 21, -1},
     {"CraftFortPlacePoints"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 23, -1},
-    {"CraftFortPlacePoints"sv, "method"sv, "丅丂七与下世丐东万"sv, "private static void 丅丂七与下世丐东万(CraftFortPlacePoints 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 26, -1},
+    {"CraftFortPlacePoints"sv, "method"sv, "丌丄一下不东丛丈丆"sv, "private static void 丌丄一下不东丛丈丆(CraftFortPlacePoints 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 26, -1},
 }};
 }

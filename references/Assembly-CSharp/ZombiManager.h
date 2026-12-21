@@ -8,9 +8,9 @@ namespace pg3d::sdk_reference::file_1e6821f70e0d3970c308 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ZombiManager.cs"sv;
 inline constexpr std::array<Declaration, 25> declarations{{
-    {""sv, "class"sv, "ZombiManager"sv, "internal sealed class ZombiManager : MonoBehaviour, 丌三业丗丞与丕下丅"sv, ""sv, 3, -1},
-    {"ZombiManager"sv, "field"sv, "专丟业丑丕丂不与丐"sv, "private const double 专丟业丑丕丂不与丐; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"ZombiManager"sv, "field"sv, "丄丆丅丒丝丌业丌丕"sv, "internal static ZombiManager 丄丆丅丒丝丌业丌丕; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {""sv, "class"sv, "ZombiManager"sv, "internal sealed class ZombiManager : MonoBehaviour, 丂丘东丈三丏专丈专"sv, ""sv, 3, -1},
+    {"ZombiManager"sv, "field"sv, "丟丞丆业丏丟丅与世"sv, "private const double 丟丞丆业丏丟丅与世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"ZombiManager"sv, "field"sv, "丂七丂专丆丅丅丝丆"sv, "internal static ZombiManager 丂七丂专丆丅丅丝丆; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"ZombiManager"sv, "field"sv, "currentWeaponCategory"sv, "public int currentWeaponCategory; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"ZombiManager"sv, "field"sv, "isPizzaMap"sv, "public bool isPizzaMap; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"ZombiManager"sv, "field"sv, "maxTimeGame"sv, "public double maxTimeGame; //Field offset: 0x28"sv, ""sv, 9, 40},
@@ -24,14 +24,14 @@ inline constexpr std::array<Declaration, 25> declarations{{
     {"ZombiManager"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"ZombiManager"sv, "method"sv, "EndMatch"sv, "public void EndMatch() { }"sv, ""sv, 21, -1},
     {"ZombiManager"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 23, -1},
-    {"ZombiManager"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 25, -1},
-    {"ZombiManager"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }"sv, ""sv, 27, -1},
+    {"ZombiManager"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 25, -1},
+    {"ZombiManager"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }"sv, ""sv, 27, -1},
     {"ZombiManager"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 29, -1},
     {"ZombiManager"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 31, -1},
-    {"ZombiManager"sv, "method"sv, "丌丆丆专丁不丑丛丝"sv, "private void 丌丆丆专丁不丑丛丝(int 丑丈丘丞丅丑丂丒且, double 丈丈丈世丄丝一下丟) { }"sv, ""sv, 33, -1},
-    {"ZombiManager"sv, "method"sv, "丗丏丕丐丆丛专东丄"sv, "private void 丗丏丕丐丆丛专东丄() { }"sv, ""sv, 35, -1},
-    {"ZombiManager"sv, "method"sv, "丘丐丛东丐丛世丅七"sv, "private void 丘丐丛东丐丛世丅七(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 37, -1},
-    {"ZombiManager"sv, "method"sv, "丘丑丙三丞专丗丘与"sv, "private void 丘丑丙三丞专丗丘与() { }"sv, ""sv, 39, -1},
-    {"ZombiManager"sv, "method"sv, "丙丘丏丏丂丏丘丑三"sv, "private void 丙丘丏丏丂丏丘丑三(int 丑丈丘丞丅丑丂丒且, double 丈丈丈世丄丝一下丟) { }"sv, ""sv, 41, -1},
+    {"ZombiManager"sv, "method"sv, "下专丝丅一上三丘丕"sv, "private void 下专丝丅一上三丘丕(int 丐丐万与上丅且且丛, double 丕丘专与业丐丝丑上) { }"sv, ""sv, 33, -1},
+    {"ZombiManager"sv, "method"sv, "下丛丕世且丈不七世"sv, "private void 下丛丕世且丈不七世(int 丐丐万与上丅且且丛, double 丕丘专与业丐丝丑上) { }"sv, ""sv, 35, -1},
+    {"ZombiManager"sv, "method"sv, "丏丆专世七丐丟专上"sv, "private void 丏丆专世七丐丟专上() { }"sv, ""sv, 37, -1},
+    {"ZombiManager"sv, "method"sv, "丒三丄丝一丘丏三东"sv, "private void 丒三丄丝一丘丏三东(int 世丟下丝万丆丂且与) { }"sv, ""sv, 39, -1},
+    {"ZombiManager"sv, "method"sv, "丙与世专不丄丑不丅"sv, "private void 丙与世专不丄丑不丅() { }"sv, ""sv, 41, -1},
 }};
 }

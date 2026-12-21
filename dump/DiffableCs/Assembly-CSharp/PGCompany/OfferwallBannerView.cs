@@ -2,11 +2,11 @@ namespace PGCompany;
 
 internal sealed class OfferwallBannerView : MonoBehaviour
 {
-	private InAppBonusLobbyScrollView 一世丅丄上一丕上丒; //Field offset: 0x20
+	private InAppBonusLobbyScrollView 不丄丅一丆万不专不; //Field offset: 0x20
 	[SerializeField]
 	private UIButton _watchButton; //Field offset: 0x28
 
-	internal InAppBonusLobbyScrollView 与丈丛丌丒世丒丏不
+	internal InAppBonusLobbyScrollView 不丒丙丞与下丑专丌
 	{
 		internal get { } //Length: 141
 	}
@@ -15,6 +15,6 @@ internal sealed class OfferwallBannerView : MonoBehaviour
 
 	public void OnButtonClicked() { }
 
-	internal InAppBonusLobbyScrollView 与丟丏丙一东三丕世() { }
+	internal InAppBonusLobbyScrollView 下业丘且丟丑上丕丏() { }
 
 }

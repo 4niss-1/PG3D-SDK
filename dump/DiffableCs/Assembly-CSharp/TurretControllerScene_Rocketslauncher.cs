@@ -19,10 +19,10 @@ internal sealed class TurretControllerScene_Rocketslauncher : TurretControllerSc
 	internal Transform bossAimTarget; //Field offset: 0x2C8
 	[SerializeField]
 	private ParticleSystem[] gunFlashes; //Field offset: 0x2D0
-	private int 业专丐丌业万丑丈下; //Field offset: 0x2D8
-	private BoxCollider 万下丞丄丛丗丞不丛; //Field offset: 0x2E0
+	private int 东丕丕丁丌上丕专丆; //Field offset: 0x2D8
+	private BoxCollider 一下不丛一东丁丆业; //Field offset: 0x2E0
 
-	private float 一丑丞丘丘丗业且丕
+	private float 专丆丘丅丗丐丆万一
 	{
 		private get { } //Length: 4
 	}
@@ -31,16 +31,16 @@ internal sealed class TurretControllerScene_Rocketslauncher : TurretControllerSc
 
 	protected virtual void Start() { }
 
-	private void 丄丅丆丞丂丞丟上丂() { }
+	protected virtual void 丆丁一不专专世丅万() { }
 
-	private void 万七三丅七一专丂丈(int 东三丑丗丟丟丑丘与) { }
+	private void 下丑丄丞且丅丗丙丆() { }
 
-	private float 上丙丏丞丌丗一业一() { }
+	protected virtual void 丒三丘丆丛一东专丐() { }
 
-	protected virtual void 与丗丕三与丏丞七丒() { }
+	private float 专丟世丅丏万不业下() { }
 
-	private void 丕三丘专专丒下丁丐() { }
+	private void 丙丕丆三丆三且丂上(int 丄三东丂丘丅丅丄一) { }
 
-	protected virtual void 丝丁世丘世上七丙丑() { }
+	private void 丝七丞丘上丗不丑丂() { }
 
 }

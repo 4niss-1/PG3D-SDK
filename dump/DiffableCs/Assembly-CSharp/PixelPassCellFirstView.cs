@@ -5,6 +5,6 @@ internal sealed class PixelPassCellFirstView : PixelPassCellBaseView
 
 	public PixelPassCellFirstView() { }
 
-	internal virtual void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }
 
 }

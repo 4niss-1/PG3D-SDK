@@ -3,7 +3,7 @@
 internal sealed class TurretController_HologramProjector : TurretController_Tower
 {
 	[CompilerGenerated]
-	private sealed class 丅丕丌丄丝丄三上丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一与丙七业丘且丏下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 		}
 
 		[DebuggerHidden]
-		public 丅丕丌丄丝丄三上丆(int <>1__state) { }
+		public 一与丙七业丘且丏下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,44 +41,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丞一世七丄丝下丄 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 上丞一世七丄丝下丄(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 下东丑下且丄丗专且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专七丐丅丒丘一丗丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -97,7 +60,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 		}
 
 		[DebuggerHidden]
-		public 下东丑下且丄丗专且(int <>1__state) { }
+		public 专七丐丅丒丘一丗丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -116,11 +79,10 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 	}
 
 	[CompilerGenerated]
-	private sealed class 不丒丟上丌丗丗专一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丛丄世丂业七与丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public TurretController_HologramProjector <>4__this; //Field offset: 0x20
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -135,7 +97,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 		}
 
 		[DebuggerHidden]
-		public 不丒丟上丌丗丗专一(int <>1__state) { }
+		public 专丛丄世丂业七与丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -154,7 +116,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丂丑三东丘丗丕与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且专东七丂专万丏且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -173,7 +135,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 		}
 
 		[DebuggerHidden]
-		public 丗丂丑三东丘丗丕与(int <>1__state) { }
+		public 且专东七丂专万丏且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -192,7 +154,7 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗万丁东丕丂丙丒丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丛丛与丘专丌丄丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -211,7 +173,45 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 		}
 
 		[DebuggerHidden]
-		public 丗万丁东丕丂丙丒丅(int <>1__state) { }
+		public 丙丛丛与丘专丌丄丒(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝丌丟丁丁与丆丆一 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public TurretController_HologramProjector <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丝丌丟丁丁与丆丆一(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -248,41 +248,41 @@ internal sealed class TurretController_HologramProjector : TurretController_Towe
 	private float glossTime; //Field offset: 0x224
 	[SerializeField]
 	private float nonGlossTime; //Field offset: 0x228
-	private bool 丗丘丑丟丐丏不业丐; //Field offset: 0x22C
-	private bool 丗丛丁丁丂丌丌丆丗; //Field offset: 0x22D
+	private bool 与丗七丘丏丕丟且业; //Field offset: 0x22C
+	private bool 丒万丁丂且丝丄丄丕; //Field offset: 0x22D
 
 	public TurretController_HologramProjector() { }
 
-	private void 丅丐丄丁上且丆丈丗(Renderer 丞业丅丌且丁丟与一) { }
+	[IteratorStateMachine(typeof(专丛丄世丂业七与丄))]
+	protected virtual IEnumerator 丁丘且丐上丟东丒丏() { }
 
-	[IteratorStateMachine(typeof(不丒丟上丌丗丗专一))]
-	private IEnumerator 万一丏丏丑丛丕世丅() { }
+	protected virtual void 丆丆不丌世丏丝丂丅() { }
 
-	protected virtual void 三丟丟丄丅专与业丕() { }
+	[IteratorStateMachine(typeof(丙丛丛与丘专丌丄丒))]
+	private IEnumerator 丆丞丝下丄丛专东与() { }
 
-	[IteratorStateMachine(typeof(下东丑下且丄丗专且))]
-	private IEnumerator 上丑丟丛丌丞丑丝丆() { }
+	private void 万丕丙三丈丁东万上(bool 丑丆世丄万专三下丟) { }
 
-	[IteratorStateMachine(typeof(上丞一世七丄丝下丄))]
-	protected virtual IEnumerator 上丟丂丏丕七七丏七() { }
+	private void 丈丑丒下一东丗丌业(Renderer 且丏丙丕且世与七丆) { }
 
-	private void 丏与下丒万下一万丙(Renderer 丞业丅丌且丁丟与一) { }
+	[IteratorStateMachine(typeof(专七丐丅丒丘一丗丑))]
+	private IEnumerator 上丄一专丝不丞丘丝() { }
 
-	[IteratorStateMachine(typeof(丗丂丑三东丘丗丕与))]
-	private IEnumerator 专丞不下上丞下下与() { }
+	protected virtual void 丐上丐丘世丘丄丞丆() { }
 
-	protected virtual void 且丕丐丕丄上丙丟丈() { }
+	protected virtual void 丕丕丂东上丛不万业() { }
 
-	private void 丕一不丈丌丐丟丅东(bool 丅三丅丈业专世下且) { }
+	private void 丘万丑丛丈业丕丟丘(Renderer 且丏丙丕且世与七丆) { }
 
-	protected virtual void 丛丂丆专业丐下且专() { }
+	[IteratorStateMachine(typeof(丝丌丟丁丁与丆丆一))]
+	private IEnumerator 丙丄丒丒丐万丝下丈() { }
 
-	protected virtual void 丛丌不与专专丝专丏() { }
+	protected virtual void 丙且丑且丅丒丟七丙() { }
 
-	[IteratorStateMachine(typeof(丅丕丌丄丝丄三上丆))]
-	private IEnumerator 东丘丏万丌东下一丕() { }
+	[IteratorStateMachine(typeof(一与丙七业丘且丏下))]
+	private IEnumerator 业丕业丈丅丌丄上上() { }
 
-	[IteratorStateMachine(typeof(丗万丁东丕丂丙丒丅))]
-	private IEnumerator 丟丈丛丑丞世丌世丄() { }
+	[IteratorStateMachine(typeof(且专东七丂专万丏且))]
+	private IEnumerator 丝七丏七丝与丁丑丅() { }
 
 }

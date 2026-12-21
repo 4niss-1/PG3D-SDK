@@ -2,8 +2,19 @@
 
 public sealed class AssetBundlesStateMonitorView : PGBehaviour
 {
+	private enum 丌丏丙丝上丞丘丕丑 : int
+	{
+		None = 0,
+		Downloaded = 1,
+		Downloading = 2,
+		InQueue = 3,
+		Paused = 4,
+		ReadyForDownload = 5,
+		Unavailable = 6,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丄丙丘下不丟世丕与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丏且丈丄丐丐丕丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +33,7 @@ public sealed class AssetBundlesStateMonitorView : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丙丘下不丟世丕与(int <>1__state) { }
+		public 丙丏且丈丄丐丐丕丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,20 +51,9 @@ public sealed class AssetBundlesStateMonitorView : PGBehaviour
 
 	}
 
-	private enum 世七丂丈上丄丕业丕 : int
-	{
-		None = 0,
-		Downloaded = 1,
-		Downloading = 2,
-		InQueue = 3,
-		Paused = 4,
-		ReadyForDownload = 5,
-		Unavailable = 6,
-	}
-
-	private const string 丈丟丅丟丌东丝丒丙; //Field offset: 0x0
-	private const string 丆丂东专丅业丒丛与; //Field offset: 0x0
-	private 丝丁丐世上丟下丁丙 不丒与丞不万且丑万; //Field offset: 0x50
+	private const string 丁且专丘一与不丈丞; //Field offset: 0x0
+	private const string 丁丅东丂丕丆与丂丕; //Field offset: 0x0
+	private 丗丑丆东丑世不丆丛 丈七丌与丟三丙丞丗; //Field offset: 0x50
 	[SerializeField]
 	private List<UILabel> nameLabel; //Field offset: 0x58
 	[SerializeField]
@@ -80,12 +80,12 @@ public sealed class AssetBundlesStateMonitorView : PGBehaviour
 	private Color totalMbColor; //Field offset: 0xB8
 	[SerializeField]
 	private List<GameObject> labelsAboveButton; //Field offset: 0xC8
-	private 世七丂丈上丄丕业丕 丙丟丂丝丐七丗下丞; //Field offset: 0xD0
-	private 丝丁丐世上丟下丁丙 专丗丐丁与丗七下丏; //Field offset: 0xD8
-	private UILabel 丞丁丌丑东丝丑专丗; //Field offset: 0xE0
-	private string 丄一下业丂下丙三业; //Field offset: 0xE8
+	private 丌丏丙丝上丞丘丕丑 上下丙万丏丗上上与; //Field offset: 0xD0
+	private 丗丑丆东丑世不丆丛 专上与丘丏丄一丅丕; //Field offset: 0xD8
+	private UILabel 一丈丅丂丏业丁东下; //Field offset: 0xE0
+	private string 丛上丘丛且与丑丙丝; //Field offset: 0xE8
 
-	internal 丝丁丐世上丟下丁丙 丄东丗七业丛丗万丞
+	internal 丗丑丆东丑世不丆丛 丏丁丙丌丈万与丝一
 	{
 		internal get { } //Length: 5
 	}
@@ -102,49 +102,49 @@ public sealed class AssetBundlesStateMonitorView : PGBehaviour
 
 	public void U_ShowBanner() { }
 
-	private void 一丆丑丅且丌丐下七() { }
+	[IteratorStateMachine(typeof(丙丏且丈丄丐丐丕丟))]
+	private IEnumerator 丁三专万业一丈丛丅() { }
 
-	internal void 一丏丐三丂专丕丑下(string 丏丏丏丗丑三丙丌丏, long 丙丆万三丅万专丗且, long 丁丁三丁三丂不丙丛, bool 丆三东丗丈专不丘丕) { }
+	internal 丗丑丆东丑世不丆丛 丅一不丝下丌丕丒丌() { }
 
-	private void 丁丙丗上丏丝丐不且(long 丙丆万三丅万专丗且, long 丁丁三丁三丂不丙丛) { }
+	private void 丅丏丟世下且世丒一() { }
 
-	private void 丂丂丆万丆丙三不丌() { }
+	internal void 丆丅东丆丁业业丕丄(string 东丟七七丛丞且专丕, long 丗丐上业丗丙丝三丅, long 丅专丌丄丝丞不丂上, bool 丙丏下一万丙万丆万) { }
 
-	private void 丂丐专万丅东丑且丝() { }
+	private void 丆丛丙丈业丘东专三() { }
 
-	private void 丂丘七丙丕上东东万(bool 丘下丒丕丞丞丆丅专) { }
+	private void 万丈丘丛丕丞与专丘() { }
 
-	private void 七丙丒东丝丟丟丏专() { }
+	internal void 下与上丐丂丘且丂丕() { }
 
-	internal static string 丅丙三丆丄一丕丌丞() { }
+	private void 与丁下且万专七专丅() { }
 
-	private void 丆丁丙下万丛且丟一() { }
+	private void 与丐上丞丏丈三丈业() { }
 
-	private void 上不丅丟丑丑三丙七() { }
+	private void 丒丈丈丑丆万丂丆丞() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丒丕下一丁丞丌丛丑() { }
 
-	private void 丒丏丘丂专丂一丗丒() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal 丝丁丐世上丟下丁丙 专丘专丞丞丒丐丌专() { }
+	private void 专与三丗三丒丛丆上(bool 丐下丕万丘专东丌丟) { }
 
-	[IteratorStateMachine(typeof(丄丙丘下不丟世丕与))]
-	private IEnumerator 丗世丞丏与丝不三专() { }
+	private void 且不丕且丌丏丐一业() { }
 
-	private void 且丞丈丁丄丏东与丌() { }
+	private void 丘丂丏与世丕丗丛丒() { }
 
-	internal void 丕丆三丛丁丛丏丆丆() { }
+	internal void 丘丅业丅不丑丟丗丟(丗丑丆东丑世不丆丛 丅丄丕专丅丒丙丐业) { }
 
-	private void 丕丛丘不下业丞丒且() { }
+	private void 丘丆不丂丐丆丑丘丁(long 丗丐上业丗丙丝三丅, long 丅专丌丄丝丞不丂上) { }
 
-	private void 世丅丑且丘丞丐丛丒() { }
+	internal static string 业万三丞业三丗丗丂() { }
 
-	internal void 世丅专与且万丌丗七(丝丁丐世上丟下丁丙 丗且丒且七东一丂丒) { }
+	private void 东专万三丕不丘专丏() { }
 
-	private void 丛丑下丙世丆丈丙万() { }
+	private void 东丟丗丙东专丛丁丆() { }
 
-	private void 丛丗东丁丈万不上丆() { }
+	private void 丝丂一丗上丑丝与万() { }
 
-	private void 丟七丛与专丞丟丄丝() { }
+	private void 丞世丏丂丝丞丄七丂() { }
 
 }

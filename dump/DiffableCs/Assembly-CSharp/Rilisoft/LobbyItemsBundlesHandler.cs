@@ -12,7 +12,7 @@ public class LobbyItemsBundlesHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal int 丁不丘一下七业丒丗(LobbyItemsBundle b) { }
+		internal int 丛丝丗丌一丄上丐万(LobbyItemsBundle b) { }
 
 	}
 
@@ -21,6 +21,6 @@ public class LobbyItemsBundlesHandler : MonoBehaviour
 
 	public LobbyItemsBundlesHandler() { }
 
-	internal static List<LobbyItemsBundle> 专丄丌不丗丘万丈丗() { }
+	internal static List<LobbyItemsBundle> 丘丏丛丑下世丁三丌() { }
 
 }

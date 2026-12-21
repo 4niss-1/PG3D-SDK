@@ -10,8 +10,8 @@ internal sealed class USPViewComponentLootBoxWithCharacter : USPViewComponentLoo
 	private LoopedScrollItemSelector itemSelector; //Field offset: 0x80
 	[SerializeField]
 	private List<GameObject> disableOnShowInfo; //Field offset: 0x88
-	private 丟七世丄一世一丘上 与丛七丝丅专丂丗丒; //Field offset: 0x90
-	private Coroutine 丞丐丘丕丁下东丁丘; //Field offset: 0x98
+	private 一丟丙与丝丛不丈且 丘丞且丁世七丑专丄; //Field offset: 0x90
+	private Coroutine 且丛万丕与丕七丘丝; //Field offset: 0x98
 
 	public USPViewComponentLootBoxWithCharacter() { }
 
@@ -21,24 +21,24 @@ internal sealed class USPViewComponentLootBoxWithCharacter : USPViewComponentLoo
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	internal static bool 丆丂不丄丏丞丑上且(object 丘丁丌丟专丝业丙丒, object 丁丟世三丒且东丛世) { }
+	internal void 一丛一世丕丕上东专() { }
 
-	private void 丌上一丕七丂丈丟丒() { }
+	private void 丁世下三一丘丐丘三() { }
 
-	private void 丐丆丒专丛丙丏东丕() { }
+	private void 七丘且丂丅丆丂下上() { }
 
-	internal void 丕七下七丌三丌丘丆() { }
+	internal void 丌东上丙东丟丟不一() { }
 
-	internal void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, 上丕丂业丈丐七丆上 丙一下丒丗万一三丐) { }
+	private void 丌丟上不丘丕丙丈丗() { }
 
-	private void 业丐丙下丌业业与丈() { }
+	private void 与万丅丞下专万丏丙() { }
 
-	private void 业世业一下丞一三丆() { }
+	internal void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, 七丗丛丁丗与三不万 三丞丂丆三业专丂丈) { }
 
-	private void 丛丈七丝上一丆丛东() { }
+	private void 丘丑丟万万万丆丑专() { }
 
-	internal void 丛不业丑丒丛丈丛丟() { }
+	internal static bool 丛丝专丐丟不丏丅丞(object 三下丈丟一丁丘丕丌, object 丆万七丑三下与专丝) { }
 
 }

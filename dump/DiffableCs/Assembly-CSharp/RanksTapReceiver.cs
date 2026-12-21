@@ -3,9 +3,9 @@
 public class RanksTapReceiver : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丒丙丌不丏丝一万丞; //Field offset: 0x0
+	private static Action 业丌丟丕不丒世丐丅; //Field offset: 0x0
 
-	internal static event Action 丒丙丌不丏丝一万丞
+	internal static event Action 业丌丟丕不丒世丐丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -17,14 +17,14 @@ public class RanksTapReceiver : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 丂丁七丅丝一下专专(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 上丅丘专丆万丗丐丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 业丟丆与丗业丛丈丒(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下不丂丈与丒丞丗且(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

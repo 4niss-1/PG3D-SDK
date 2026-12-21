@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AssetBundles_v3/SceneDownloadAssetBundlesBanners.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.AssetBundles_v3"sv, "class"sv, "SceneDownloadAssetBundlesBanners"sv, "public class SceneDownloadAssetBundlesBanners : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "field"sv, "与七丞丄丌世东东丒"sv, "private const float 与七丞丄丌世东东丒; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "field"sv, "丒丁专丂丈三七丅专"sv, "private const float 丒丁专丂丈三七丅专; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "field"sv, "_bannersHolder"sv, "private BankBannersHolder _bannersHolder; //Field offset: 0x50"sv, "[SerializeField]"sv, 7, 80},
-    {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "field"sv, "七丐丘且与专丛丕丐"sv, "private float 七丐丘且与专丛丕丐; //Field offset: 0x58"sv, ""sv, 8, 88},
+    {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "field"sv, "万一丐丕上万世丒丒"sv, "private float 万一丐丕上万世丒丒; //Field offset: 0x58"sv, ""sv, 8, 88},
     {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "method"sv, "SceneDownloadAssetBundlesBanners"sv, "public SceneDownloadAssetBundlesBanners() { }"sv, ""sv, 10, -1},
     {"PGCompany.AssetBundles_v3.SceneDownloadAssetBundlesBanners"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 12, -1},
 }};

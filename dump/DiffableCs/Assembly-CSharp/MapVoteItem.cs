@@ -7,9 +7,9 @@ public class MapVoteItem : MonoBehaviour
 	public UITexture mapPreviewTexture; //Field offset: 0x30
 	public Animator animator; //Field offset: 0x38
 	public UILabel likesCount; //Field offset: 0x40
-	private bool 业不丏下不东丛丐上; //Field offset: 0x48
-	private bool 与七东业丐丛丅下丅; //Field offset: 0x49
-	private bool 丁且丂下丄丌丌丒丄; //Field offset: 0x4A
+	private bool 七三丏丛不丄不下下; //Field offset: 0x48
+	private bool 下下七丞丆万丆不七; //Field offset: 0x49
+	private bool 丏丂丙且丟丒下丕丑; //Field offset: 0x4A
 
 	public MapVoteItem() { }
 
@@ -19,12 +19,12 @@ public class MapVoteItem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetLiked(bool 丞丟丙丅下万丒丙七) { }
+	public void SetLiked(bool 丒丂丐丘丂三丅丐丕) { }
 
 	public void SetMapPreviewTitle() { }
 
 	public void SetShowVotes() { }
 
-	internal void 丁下与丄丒丁与业且(int 丞丟丙丅下万丒丙七) { }
+	internal void 丒丆丙下丐丏丁七东(int 丒丂丐丘丂三丅丐丕) { }
 
 }

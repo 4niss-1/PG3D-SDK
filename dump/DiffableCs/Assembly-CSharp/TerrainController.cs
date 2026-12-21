@@ -3,7 +3,7 @@
 public sealed class TerrainController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁专丝丟上业业丄丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆业且丘丁丙丐丟世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public sealed class TerrainController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁专丝丟上业业丄丞(int <>1__state) { }
+		public 丆业且丘丁丙丐丟世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public sealed class TerrainController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丂丆上与丈丆七丟业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丑丘且丁上丅丕且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ public sealed class TerrainController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丆上与丈丆七丟业(int <>1__state) { }
+		public 专丑丘且丁上丅丕且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -81,16 +81,16 @@ public sealed class TerrainController : MonoBehaviour
 	public Transform terrainPlayerTransform; //Field offset: 0x20
 	public Vector3 terrainPlayerPosition; //Field offset: 0x28
 	public Vector3 prevTerrainPlayerPosition; //Field offset: 0x34
-	private bool 丆丝专丙与丈丆丂万; //Field offset: 0x40
+	private bool 与一专东丐且丄不丙; //Field offset: 0x40
 	public UnityEvent cameraChanged; //Field offset: 0x48
 	public Transform currentCameraTransform; //Field offset: 0x50
 	public Transform globalGameControllerCamera; //Field offset: 0x58
 	public Transform cameraSceneController; //Field offset: 0x60
 	public Transform thirdPersonCamera; //Field offset: 0x68
 	public Transform firstPersonCamera; //Field offset: 0x70
-	private bool 丏且丘丟丏不丙不上; //Field offset: 0x78
-	private Coroutine 不丛丈与丛不丑丗丟; //Field offset: 0x80
-	private WaitForEndOfFrame 东丙丟丒丈丞东一三; //Field offset: 0x88
+	private bool 丞丕丁三丄上三业丛; //Field offset: 0x78
+	private Coroutine 丂三万丒丏专丑丑丛; //Field offset: 0x80
+	private WaitForEndOfFrame 三丄丘丗丝丌业丕上; //Field offset: 0x88
 
 	public TerrainController() { }
 
@@ -98,10 +98,10 @@ public sealed class TerrainController : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丂丆上与丈丆七丟业))]
-	private IEnumerator 七丙专丅丁丝万丈丒() { }
+	[IteratorStateMachine(typeof(丆业且丘丁丙丐丟世))]
+	private IEnumerator 丅与丕丝丅丄丛丈丄() { }
 
-	[IteratorStateMachine(typeof(丁专丝丟上业业丄丞))]
-	private IEnumerator 且丗丐丝丘丕丘丕丅() { }
+	[IteratorStateMachine(typeof(专丑丘且丁上丅丕且))]
+	private IEnumerator 丈丞专丗丒丑丅丝丟() { }
 
 }

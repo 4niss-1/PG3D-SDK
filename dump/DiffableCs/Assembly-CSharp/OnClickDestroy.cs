@@ -1,10 +1,10 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class OnClickDestroy : MonoBehaviour, 丌三业丗丞与丕下丅
+public class OnClickDestroy : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 丑上丝且专丁世丙丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业上七丟世东不一世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class OnClickDestroy : MonoBehaviour, 丌三业丗丞与丕下丅
 		}
 
 		[DebuggerHidden]
-		public 丑上丝且专丁世丙丑(int <>1__state) { }
+		public 业上七丟世东不一世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -45,12 +45,12 @@ public class OnClickDestroy : MonoBehaviour, 丌三业丗丞与丕下丅
 
 	public OnClickDestroy() { }
 
-	[IteratorStateMachine(typeof(丑上丝且专丁世丙丑))]
-	[业丟世丏丈丆东丐丒]
+	[IteratorStateMachine(typeof(业上七丟世东不一世))]
+	[丝丝丙且上专专七丑]
 	internal IEnumerator DestroyRpc() { }
 
 	public void OnClick() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 }

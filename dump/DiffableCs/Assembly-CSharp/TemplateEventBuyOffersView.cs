@@ -16,15 +16,15 @@ internal sealed class TemplateEventBuyOffersView : TemplateEventViewComonentBase
 	private List<GameObject> state_Unlocked; //Field offset: 0x98
 	[SerializeField]
 	private List<SimpleProgressBarWithAnimation> countBarUI; //Field offset: 0xA0
-	private 丞三丄三丑丈世上丕 丝丕丞丘丑丐丞丁三; //Field offset: 0xA8
-	private List<丁万丟丒丒丕一丂丝> 丝丟上丗不丐丟七丅; //Field offset: 0xB0
+	private 丌丁不东三不丕丗七 不万不丐丘且丅丙下; //Field offset: 0xA8
+	private List<丗丕一万三丘丏丄丕> 万丈丕丏七丐丏丂丑; //Field offset: 0xB0
 
-	internal 丞三丄三丑丈世上丕 丘不丘丗丒丈上与丞
+	internal List<丗丕一万三丘丏丄丕> 丄丞万丅三丌世东不
 	{
 		internal get { } //Length: 8
 	}
 
-	internal List<丁万丟丒丒丕一丂丝> 丟世东万丅业丑丙丙
+	internal 丌丁不东三不丕丗七 丝世与丄丌丆丕上丌
 	{
 		internal get { } //Length: 8
 	}
@@ -39,20 +39,20 @@ internal sealed class TemplateEventBuyOffersView : TemplateEventViewComonentBase
 
 	public void U_ShowBuyOffersBanner() { }
 
-	private void 七丆丕丈丈丈丒丑丝(上丈丏丁丗三丑世丑 且与上丘丈丛丌丅一, 下不丗专一世世丙丆 东东丒丟丄丗丁丁丑) { }
+	private void 丆上丂七丑七且丝丕() { }
 
-	private void 万丝且丘且且一丒丁() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
-	internal List<丁万丟丒丒丕一丂丝> 丌丏丑东东丟不丕与() { }
+	private void 且丙世丙且丙丗丙丄(上东下丑三丂丈丗三 丅丆丏丄七丂丑世七) { }
 
-	internal 丞三丄三丑丈世上丕 丑东丝不丁丗不丏三() { }
+	private void 丕三丕丏丐丌业丞不(上东下丑三丂丈丗三 丛世三丘且丝世丞丘, 七丒上丘专丝三万东 万丆下丛丕丄专不丘) { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 丘丏与丗丗丟丂与丛() { }
 
-	private void 专万丌丟丌与七丕东(丞三丄三丑丈世上丕 一丗不七丞三丐丘丛) { }
+	private void 业与丆三丗丝上世丕(丌丁不东三不丕丗七 丕丈丆丂万丒丅世七) { }
 
-	private void 世三三丛一丐七丏丆(上丈丏丁丗三丑世丑 丕世上丌丆丌丑丆且) { }
+	internal 丌丁不东三不丕丗七 丝丐丁丈业一万丆不() { }
 
-	private void 丟丐丈丈丒丅七丝丆() { }
+	internal List<丗丕一万三丘丏丄丕> 丞丄丗且丕专丅万丏() { }
 
 }

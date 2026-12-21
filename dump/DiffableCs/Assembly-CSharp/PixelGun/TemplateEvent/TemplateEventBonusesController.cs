@@ -2,16 +2,16 @@ namespace PixelGun.TemplateEvent;
 
 internal class TemplateEventBonusesController : EventBonusesController
 {
-	private static TemplateEventBonusesController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static TemplateEventBonusesController 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action<String, Int32, Int32, Int32> 丌丌丒丈丑万世东丘; //Field offset: 0x50
+	private Action<String, Int32, Int32, Int32> 丑丕与一丁丐业东丑; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action<Int32, Int32> 丕一丘一丕丆下丗丕; //Field offset: 0x58
-	private TemplateEventPrefabsChecker 世丝一丑丏丝上丂丌; //Field offset: 0x60
-	private Dictionary<Int32, GameObject> 与丏丙下七丞丁丈万; //Field offset: 0x68
-	private 丝丂丝不丂三东上丐 东东三丙一丙丒丅丗; //Field offset: 0x70
+	private Action<Int32, Int32> 七东上上丄丑且丝下; //Field offset: 0x58
+	private TemplateEventPrefabsChecker 丞且丕丘丁丐丌丆丝; //Field offset: 0x60
+	private Dictionary<Int32, GameObject> 东丆丘丙七丑丞丄且; //Field offset: 0x68
+	private 与下丂丅下丄上与丅 丛万且世丞丆丝丄一; //Field offset: 0x70
 
-	internal event Action<String, Int32, Int32, Int32> 丌丌丒丈丑万世东丘
+	internal event Action<Int32, Int32> 七东上上丄丑且丝下
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -19,7 +19,7 @@ internal class TemplateEventBonusesController : EventBonusesController
 		internal remove { } //Length: 172
 	}
 
-	internal event Action<Int32, Int32> 丕一丘一丕丆下丗丕
+	internal event Action<String, Int32, Int32, Int32> 丑丕与一丁丐业东丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -33,32 +33,32 @@ internal class TemplateEventBonusesController : EventBonusesController
 
 	protected virtual void OnDestroy() { }
 
-	public virtual bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public virtual bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	internal void 一丌业不丈丝丕七丘() { }
+	internal static TemplateEventBonusesController 丁丈东世丙上丅丗丘() { }
 
-	internal void 一丗丏丅三东丁三丗(Dictionary<Int32, GameObject> 且万丟三丛万万七专) { }
+	internal void 丄丟丗七丗丑丞丆丈(Dictionary<Int32, GameObject> 且丘丈丈世业丌且丏) { }
 
-	internal static TemplateEventBonusesController 七丂丝东七丝丏世下() { }
+	internal void 丅丂丐丒丘丄丌丐七() { }
 
-	[CompilerGenerated]
-	internal void 万丈丕丂丘丘丕一丌(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal void 万丒丟七不且世与东(Action<String, Int32, Int32, Int32> 丞丟丙丅下万丒丙七) { }
-
-	private void 不丌业业丌业丏丛丛(string 世丏丏不一丘万下丛, int 世丂东上一三丈与不, int 丗丟世下不不丂丄丁) { }
-
-	private void 专丂丂不下丛七丘丌(string 世丏丏不一丘万下丛, int 世丂东上一三丈与不, int 丗丟世下不不丂丄丁) { }
+	private void 丈东丙丞丄丘丕不且(int 丗丑丏丛丒专丈丞东, int 丑上丝丗丘业丂丐丞, Vector3 七万丁丞丒丒丘丛万, int 世丟下丝万丆丂且与, double 丞丝丁世丐丗不丄东) { }
 
 	[CompilerGenerated]
-	internal void 丕丝丒丒丙东丌丝不(Action<String, Int32, Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	internal void 三丕上丛丕丌丄且丒(Action<String, Int32, Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丙不丙一丟丆丛丈丈(int 丕丐不丗世三东丄世, int 丙丝不一且一七下丈, Vector3 上丁丄东专丅丂丏下, int 丗丟世下不不丂丄丁, double 专丕丐丂且丌丒丟丆) { }
+	private void 下丒不丏丟世一与专(string 东一丒丛一丄世不丆, int 丟与万万一且丆丒丒, int 世丟下丝万丆丂且与) { }
+
+	private void 丐七丞丝丕丏东丘丅(string 东一丒丛一丄世不丆, int 丟与万万一且丆丒丒, int 世丟下丝万丆丂且与) { }
 
 	[CompilerGenerated]
-	internal void 业东丂丝丟上上丄一(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	internal void 丑且丙专丞丑不万丐(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	internal Dictionary<Int32, Int32> 丞业丘丈丝东丈丅丌(string 丘专丝丄一三不丁丂) { }
+	[CompilerGenerated]
+	internal void 丗丙丅三下丕丂业七(Action<String, Int32, Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 东上丄丄丛丌万丒丈(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+
+	internal Dictionary<Int32, Int32> 东丗丟丙上丌丘丆七(string 丅丕丟丒丏丐上丘丑) { }
 
 }

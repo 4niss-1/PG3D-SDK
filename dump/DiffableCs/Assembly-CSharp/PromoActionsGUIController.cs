@@ -17,144 +17,81 @@ public class PromoActionsGUIController : MonoBehaviour
 		public static Func<IGrouping`2<Int32, ItemRecord>, Boolean> <>9__24_3; //Field offset: 0x48
 		public static Func<ItemRecord, Single> <>9__24_5; //Field offset: 0x50
 		public static Func<IGrouping`2<Int32, ItemRecord>, IOrderedEnumerable`1<ItemRecord>> <>9__24_4; //Field offset: 0x58
-		public static Func<下七丈丑业万一丛丟, GadgetCategory> <>9__25_1; //Field offset: 0x60
-		public static Func<IGrouping`2<GadgetCategory, 下七丈丑业万一丛丟>, Boolean> <>9__25_2; //Field offset: 0x68
-		public static Func<IOrderedEnumerable`1<下七丈丑业万一丛丟>, 下七丈丑业万一丛丟> <>9__25_4; //Field offset: 0x70
+		public static Func<ItemRecord, Int32> <>9__25_0; //Field offset: 0x60
+		public static Func<ItemRecord, Single> <>9__25_2; //Field offset: 0x68
+		public static Func<IGrouping`2<Int32, ItemRecord>, IOrderedEnumerable`1<ItemRecord>> <>9__25_1; //Field offset: 0x70
+		public static Func<万丕三下丞丛世丄丑, GadgetCategory> <>9__27_1; //Field offset: 0x78
+		public static Func<IGrouping`2<GadgetCategory, 万丕三下丞丛世丄丑>, Boolean> <>9__27_2; //Field offset: 0x80
+		public static Func<IOrderedEnumerable`1<万丕三下丞丛世丄丑>, 万丕三下丞丛世丄丑> <>9__27_4; //Field offset: 0x88
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁丙世丏七丗万不丑(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+		internal int 一丒与万丝丗丝丂丘(ItemRecord r) { }
 
-		internal float 丄丝丂丄丆丅丙东丆(ItemRecord r) { }
+		internal string 丁与七丗丒丌上丟丐(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
 
-		internal <>f__AnonymousType2<String, ItemRecord> 丅丌丞丁且不与一万(string w) { }
+		internal <>f__AnonymousType2<String, ItemRecord> 丄丕丅专丆东与专丆(string w) { }
 
-		internal string 丅丛丛丅丒丙上丟一(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+		internal bool 丆丐七丞三丏一丈与(ItemRecord rec) { }
 
-		internal int 丆七丆丒丌丐丞且丗(ItemRecord r) { }
+		internal float 万一丛业丝丕东丝万(ItemRecord r) { }
 
-		internal IOrderedEnumerable<ItemRecord> 丆业丐丟七与专丝七(IGrouping<Int32, ItemRecord> grouping) { }
+		internal IOrderedEnumerable<ItemRecord> 下东上丝丟丆丗丒丕(IGrouping<Int32, ItemRecord> grouping) { }
 
-		internal 下七丈丑业万一丛丟 万丝丌丅丘丘丂丒且(IOrderedEnumerable<下七丈丑业万一丛丟> grouping) { }
+		internal GadgetCategory 不丟上业且东丏丌丌(万丕三下丞丛世丄丑 gi) { }
 
-		internal bool 上七业且专丘且丁丁(IGrouping<GadgetCategory, 下七丈丑业万一丛丟> grouping) { }
+		internal bool 丒丁丆丅三下三丐丄(IGrouping<Int32, ItemRecord> grouping) { }
 
-		internal bool 与丝上丌丆丝丞专丏(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+		internal int 专东丅与丌丈丑万下(ItemRecord r) { }
 
-		internal bool 丐丒上丞不丛丑丞丛(ItemRecord rec) { }
+		internal bool 丗与丒且丂世下丝丒(IGrouping<GadgetCategory, 万丕三下丞丛世丄丑> grouping) { }
 
-		internal GadgetCategory 丒下七丈丙丏三万丟(下七丈丑业万一丛丟 gi) { }
+		internal IOrderedEnumerable<ItemRecord> 丗丝专丂专丁丄三丐(IGrouping<Int32, ItemRecord> grouping) { }
 
-		internal string 丗丝三丑下丏业丐丞(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+		internal bool 丕一东丑不丄丈万丐(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
 
-		internal bool 世丏上丁丐业不丈业(IGrouping<Int32, ItemRecord> grouping) { }
+		internal float 世丐一三丆一一业且(ItemRecord r) { }
 
-		internal <>f__AnonymousType2<String, ItemRecord> 丛丒丁丒丈世丛下丟(string w) { }
+		internal string 业丑丕丑丏七一丆丑(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+
+		internal bool 业丞不丞丂丏一丄丛(<>f__AnonymousType2<String, ItemRecord> <>h__TransparentIdentifier0) { }
+
+		internal <>f__AnonymousType2<String, ItemRecord> 丝丌一丆上世与丑丘(string w) { }
+
+		internal 万丕三下丞丛世丄丑 丞丗与与丈丙下丌七(IOrderedEnumerable<万丕三下丞丛世丄丑> grouping) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 一丐丕丞丘不一七丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丘丁丄丆不丏丅世
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public PromoActionsGUIController <>4__this; //Field offset: 0x20
+		public int gemsMultiplyer; //Field offset: 0x10
+		public Func<万丕三下丞丛世丄丑, Int32> <>9__5; //Field offset: 0x18
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 丅丘丁丄丆不丏丅世() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		internal IOrderedEnumerable<万丕三下丞丛世丄丑> 丕丏丌不丗丞丑业上(IGrouping<GadgetCategory, 万丕三下丞丛世丄丑> grouping) { }
 
-		[DebuggerHidden]
-		public 一丐丕丞丘不一七丐(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal int 丛丐业丕七丘世且下(万丕三下丞丛世丄丑 gi) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏下不与与丝丄丌万
-	{
-		public int tier; //Field offset: 0x10
-
-		public 丏下不与与丝丄丌万() { }
-
-		internal bool 东丘丝丏下万丑丞丌(下七丈丑业万一丛丟 gi) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业不且与丝丟万专丛 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 业不且与丝丟万专丛(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 业丐丅上丂丙丁丈三
+	private sealed class 丈三不丌丂不不丛不
 	{
 		public int level; //Field offset: 0x10
 		public List<String> unavailableWeapons; //Field offset: 0x18
 
-		public 业丐丅上丂丙丁丈三() { }
+		public 丈三不丌丂不不丛不() { }
 
-		internal bool 丗丞丐业与丒丅丏丗(ItemRecord r) { }
+		internal bool 丌不万丑丁丏丒丆丈(ItemRecord r) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丒丛七丗丄丐丄七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丐丐与丟丆丆三丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -173,7 +110,7 @@ public class PromoActionsGUIController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛丒丛七丗丄丐丄七(int <>1__state) { }
+		public 丌丐丐与丟丆丆三丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -192,32 +129,104 @@ public class PromoActionsGUIController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝七专丟丞万丑丛丏
+	private sealed class 与万上且丆丒丕丌丄
 	{
-		public int gemsMultiplyer; //Field offset: 0x10
-		public Func<下七丈丑业万一丛丟, Int32> <>9__5; //Field offset: 0x18
+		public int tier; //Field offset: 0x10
 
-		public 丝七专丟丞万丑丛丏() { }
+		public 与万上且丆丒丕丌丄() { }
 
-		internal int 一丝下专下丒丂丘丅(下七丈丑业万一丛丟 gi) { }
-
-		internal IOrderedEnumerable<下七丈丑业万一丛丟> 丐下丙丂丟丕与万丙(IGrouping<GadgetCategory, 下七丈丑业万一丛丟> grouping) { }
+		internal bool 丘东丗丙丂丞上丘万(万丕三下丞丛世丄丑 gi) { }
 
 	}
 
-	internal const int 专丏丒七丘丁丌丗专; //Field offset: 0x0
-	internal const int 丘丕上丞世七七一丗; //Field offset: 0x0
-	internal const int 丗七丛丝丂丗丁万丅; //Field offset: 0x0
-	internal const string 不丅丌丟一丂七东丛; //Field offset: 0x0
-	private static List<String> 一三丆丕三丝丈业专; //Field offset: 0x0
-	private static int 业丒丂与丗一丏丈丌; //Field offset: 0x8
+	[CompilerGenerated]
+	private sealed class 丏丆丄丂丛丐不七丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丏丆丄丂丛丐不七丟(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 世下丆不且丁丕丄专 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public PromoActionsGUIController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 世下丆不且丁丕丄专(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	internal const int 丁上万专丈丆丘丒丁; //Field offset: 0x0
+	internal const int 丈丅万丆丈上丝丂下; //Field offset: 0x0
+	internal const int 丒丙三丝与丅丗丒且; //Field offset: 0x0
+	internal const string 丞东上丟丅丘丁丘丕; //Field offset: 0x0
+	private static List<String> 丌万七丝丆业丏丙丂; //Field offset: 0x0
+	private static int 丕东东不丒丒丄丟世; //Field offset: 0x8
 	public UIWrapContent wrapContent; //Field offset: 0x20
 	public UILabel noOffersLabel; //Field offset: 0x28
 	public UILabel checkInternetLabel; //Field offset: 0x30
 	public GameObject fonPromoPanel; //Field offset: 0x38
-	private bool 丈丛丝丈丝一上三下; //Field offset: 0x40
-	private bool 万七丐三丅丁丈专丌; //Field offset: 0x41
-	private int 七丄三丁丏丄一丕世; //Field offset: 0x44
+	private bool 上且一丝丈不世丞丆; //Field offset: 0x40
+	private bool 且与丅丂丙丁不丑丕; //Field offset: 0x41
+	private int 丝不丙不丄丗丏丏丆; //Field offset: 0x44
 
 	public PromoActionsGUIController() { }
 
@@ -227,27 +236,31 @@ public class PromoActionsGUIController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丛丒丛七丗丄丐丄七))]
+	[IteratorStateMachine(typeof(世下丆不且丁丕丄专))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	internal static List<下七丈丑业万一丛丟> 七下丂丘丘与丞业下(int 丑万专丟专东不业丈) { }
+	[IteratorStateMachine(typeof(丌丐丐与丟丆丆三丈))]
+	private IEnumerator 丄专与下东业下丞丗() { }
 
-	internal static List<ItemRecord> 下丕一丌三专丘七丂(int 丝下丏丕丆丂万丑上) { }
+	internal static List<String> 万丌且专丞世丗专丅(IEnumerable<String> 丕丑专丄丑丈不一丗, bool 上专专丂丘丘丂丐丏 = false) { }
 
-	internal static List<String> 丌丕丙世丞丕丙专丗(IEnumerable<String> 万丐丑丛丘业不上丑, bool 丒三丗丝业丑丙丗万 = false) { }
+	private void 与丆上丘丞东七与丆() { }
 
-	private void 丒丗丌丕专且丁丐世() { }
+	private static void 丏与丆世丝下丅丛丝(ref List<String>& 丁丆丑丝丟丑丄丞丒) { }
 
-	[IteratorStateMachine(typeof(业不且与丝丟万专丛))]
-	private IEnumerator 世丁且丑三丄三上七() { }
+	internal static List<万丕三下丞丛世丄丑> 丕专丛东专三且丐丈(int 丑且丑丛丗丐丛丘丂) { }
 
-	private static void 丘丅丟丕万丒丑丗专(ref List<String>& 丛丁丐丈不下丑丈丈) { }
+	private void 世三丛丝与万丕丝上() { }
 
-	[IteratorStateMachine(typeof(一丐丕丞丘不一七丐))]
-	private IEnumerator 丘上丈与世且专丏下() { }
+	internal static Dictionary<Int32, List`1<ItemRecord>> 丘万丅丙下下丂下丌() { }
 
-	private void 业丞下万丂丒丒三东() { }
+	private static bool 丙丌丈丘七丑丟丏丒(ItemRecord 上三丗丈丝丟丆丏丂) { }
+
+	[IteratorStateMachine(typeof(丏丆丄丂丛丐不七丟))]
+	private IEnumerator 东丝丕且业丘丝下丙() { }
+
+	internal static List<ItemRecord> 丝万三丒且丗万不丙(int 丈丐丑丌丕丒丏丂与) { }
 
 }

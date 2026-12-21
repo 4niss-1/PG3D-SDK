@@ -2,42 +2,42 @@
 
 internal class ClansVisitController : Singleton<ClansVisitController>
 {
-	private static 不专丛丑上不丞上东 丐丘与丈丞万丑专丕; //Field offset: 0x0
-	private static bool 丛丁丑世丝三丄丙不; //Field offset: 0x8
-	internal bool 且与不丛丗丕上丅专; //Field offset: 0x20
-	internal string 丘丞下丝丝万且且七; //Field offset: 0x28
-	internal bool 丕丛丈丂丒业丏且丙; //Field offset: 0x30
-	internal bool 下丝专丏下丝丅上丌; //Field offset: 0x31
-	internal bool 业丞丟丂丆七丒丑丐; //Field offset: 0x32
-	internal bool 与丕万丆三丑专丆三; //Field offset: 0x33
-	internal bool 不世丈专丞丅七丛丞; //Field offset: 0x34
-	internal 丏丂丆丂丘丕丌与不 丂万丅不下丕不业丞; //Field offset: 0x38
-	internal 不东丑东专丗三丂丕 丞丌丆且万世丁七丙; //Field offset: 0x3C
-	private 不东丑东专丗三丂丕 丘不丝丗专丆丆不丄; //Field offset: 0x40
-	internal string 丐世丘丙与丂三丅丄; //Field offset: 0x48
-	internal 丘不一丞丄丅业丘丄 丞丆丙丏丙丏丞丛丏; //Field offset: 0x50
-	internal Action<Boolean> 三丑且丛丆不丑丙东; //Field offset: 0x58
+	private static 丟丅下世丗丏丛丅与 丌丑上一丑万世与丈; //Field offset: 0x0
+	private static bool 丑丏万丙丁丑业三世; //Field offset: 0x8
+	internal bool 丘丏东丆丞丗专一下; //Field offset: 0x20
+	internal string 丕丞丑丁上丞专丂万; //Field offset: 0x28
+	internal bool 丒丙丑丅丛丘世丏世; //Field offset: 0x30
+	internal bool 丝三丈丝且丂丞不丛; //Field offset: 0x31
+	internal bool 上丅七丅丌一且世东; //Field offset: 0x32
+	internal bool 不丞丂丆丞东丛专丄; //Field offset: 0x33
+	internal bool 专丆下丏上丆且万不; //Field offset: 0x34
+	internal 丘且丌丕下与业丝丏 丈丘丙与丆上丄与丆; //Field offset: 0x38
+	internal 丒三丘不丑专丗丞业 丂丑丟丞万丒专丕丟; //Field offset: 0x3C
+	private 丒三丘不丑专丗丞业 三丕丒七专一丌一万; //Field offset: 0x40
+	internal string 专七丗丌丂下丅专七; //Field offset: 0x48
+	internal 丞七丈丄七业丌东丘 丛丐丌丒三丟丆丐丈; //Field offset: 0x50
+	internal Action<Boolean> 下丛且与丂丒万丌丂; //Field offset: 0x58
 	[CompilerGenerated]
-	private bool <丛丏丝丆丁丒丒下丒>k__BackingField; //Field offset: 0x60
+	private bool <不三丒业万一且丆三>k__BackingField; //Field offset: 0x60
 
-	public 不专丛丑上不丞上东 丌丛丗七丕上七丑三
+	public bool 丐丙世丈丙丞丏丗丐
+	{
+		 get { } //Length: 55
+		 set { } //Length: 60
+	}
+
+	public 丟丅下世丗丏丛丅与 且下丏上业丕丏丙且
 	{
 		 get { } //Length: 54
 		 set { } //Length: 81
 	}
 
-	public bool 丏丆丄丗万上丗万东
+	public bool 业七丛丁下与与万丆
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
 		[CompilerGenerated]
 		 set { } //Length: 4
-	}
-
-	public bool 丗丐东丘丆上上一丝
-	{
-		 get { } //Length: 55
-		 set { } //Length: 60
 	}
 
 	public ClansVisitController() { }
@@ -49,24 +49,24 @@ internal class ClansVisitController : Singleton<ClansVisitController>
 
 	public bool get_IsVisitClan() { }
 
-	public 不专丛丑上不丞上东 get_VisitClan() { }
+	public 丟丅下世丗丏丛丅与 get_VisitClan() { }
 
 	[CompilerGenerated]
-	public void set_AllowEditClanOnReturnToClanInfo(bool 丞丟丙丅下万丒丙七) { }
+	public void set_AllowEditClanOnReturnToClanInfo(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_IsVisitClan(bool 丞丟丙丅下万丒丙七) { }
+	public void set_IsVisitClan(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_VisitClan(不专丛丑上不丞上东 丞丟丙丅下万丒丙七) { }
+	public void set_VisitClan(丟丅下世丗丏丛丅与 丒丂丐丘丂三丅丐丕) { }
 
 	public void UpdateClanData() { }
 
+	internal void 一丗东丛丂业丏丗且() { }
+
+	internal List<ClanTankEquipInfo> 万东世不丒丝丁丗三() { }
+
 	[CompilerGenerated]
-	private void 三专丄丑不丏丟东丐() { }
+	private void 丈世丏丑丄丁一下丛() { }
 
-	internal List<ClanTankEquipInfo> 且丘与与丈上丙不世() { }
-
-	internal void 丙与丈丟业丟一丙丂(string 与丌下丕丞专丛丘丗, 丘不一丞丄丅业丘丄 丐丄丈业丆七丆不丕, Action<Boolean> 三且丈三七丁丒三丒) { }
-
-	internal void 丝丛丌丌丆丄丙与世() { }
+	internal void 丕丁专世东世丒丛丝(string 七丈丕丑东三丄世丂, 丞七丈丄七业丌东丘 丟丆丆丐丝丙万丑且, Action<Boolean> 丛下下丟丅与七丑与) { }
 
 }

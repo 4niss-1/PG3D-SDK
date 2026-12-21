@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/CountKillsCommandBlue.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "CountKillsCommandBlue"sv, "public class CountKillsCommandBlue : MonoBehaviour"sv, ""sv, 3, -1},
-    {"CountKillsCommandBlue"sv, "field"sv, "丘下与万丙丘三丑丁"sv, "internal static float 丘下与万丙丘三丑丁; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"CountKillsCommandBlue"sv, "field"sv, "丒丛上丌下丏业业丞"sv, "private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"CountKillsCommandBlue"sv, "field"sv, "丞万丝丈万丕丄丑下"sv, "internal static float 丞万丝丈万丕丄丑下; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"CountKillsCommandBlue"sv, "field"sv, "东一七丑上丕丗不丝"sv, "private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20"sv, ""sv, 6, 32},
     {"CountKillsCommandBlue"sv, "field"sv, "isEnemyCommandLabel"sv, "public bool isEnemyCommandLabel; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"CountKillsCommandBlue"sv, "field"sv, "丗丟丙东万丗丏不丞"sv, "private WeaponManager 丗丟丙东万丗丏不丞; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"CountKillsCommandBlue"sv, "field"sv, "丕业上丆丝世丒丕丒"sv, "private WeaponManager 丕业上丆丝世丒丕丒; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"CountKillsCommandBlue"sv, "field"sv, "myBackground"sv, "public GameObject myBackground; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"CountKillsCommandBlue"sv, "field"sv, "丂丟丗丌与七丏一丑"sv, "private Color 丂丟丗丌与七丏一丑; //Field offset: 0x40"sv, ""sv, 10, 64},
+    {"CountKillsCommandBlue"sv, "field"sv, "七七且丘与丐上丒丝"sv, "private Color 七七且丘与丐上丒丝; //Field offset: 0x40"sv, ""sv, 10, 64},
     {"CountKillsCommandBlue"sv, "method"sv, "CountKillsCommandBlue"sv, "private static CountKillsCommandBlue() { }"sv, ""sv, 12, -1},
     {"CountKillsCommandBlue"sv, "method"sv, "CountKillsCommandBlue"sv, "public CountKillsCommandBlue() { }"sv, ""sv, 14, -1},
     {"CountKillsCommandBlue"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},

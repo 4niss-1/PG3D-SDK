@@ -10,16 +10,16 @@ public class TeamNumberOfPlayer : MonoBehaviour
 
 	public TeamNumberOfPlayer() { }
 
-	public void SetValue(int 东世丂丗丐一丐丄丒) { }
+	public void SetValue(int 丕丕丅丝业不业丗丛) { }
 
 	private void Start() { }
 
-	private void 丁丄丁万下专丈丑丌(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丈丏丞丟专丗丄丄万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 万专丛丆丈业丗丂万(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丒且丐丌丞丝丆且丈(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 上与万一与丌且丑不(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丙万丅东丑一七丁与(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 东丝三东丞七丆东丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丛丘三丂三丐丗丞丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

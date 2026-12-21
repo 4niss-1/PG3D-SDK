@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-public class ClanBuildingsMainUI : BannerWindowWithBack, 丞且世东丟世万丒东
+public class ClanBuildingsMainUI : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private ClanBuildingView buildingViewEample; //Field offset: 0x1A8
@@ -11,7 +11,7 @@ public class ClanBuildingsMainUI : BannerWindowWithBack, 丞且世东丟世万�
 	[SerializeField]
 	private WidgetLayout buildingsLayout; //Field offset: 0x1C0
 
-	public static bool 丙丌丟丑不与丁上丐
+	public static bool 丅丞丟丈丕丒不三丏
 	{
 		 get { } //Length: 492
 	}

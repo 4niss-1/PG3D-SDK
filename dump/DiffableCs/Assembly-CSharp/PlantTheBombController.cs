@@ -1,9 +1,29 @@
 //Type is in global namespace
 
-internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与丕下丅
+internal sealed class PlantTheBombController : VTableHolder, 丂丘东丈三丏专丈专
 {
+	internal enum 丁业丆丈丝丄丄丆丂 : int
+	{
+		Waiting = 0,
+		InRound = 1,
+		NotInRound = 2,
+		ChangingSides = 3,
+		End = 4,
+		None = 5,
+	}
+
+	internal enum 丆丝业丟东丁丌丌三 : int
+	{
+		None = 0,
+		KillWin = 1,
+		BombExplodeWin = 2,
+		TimedOutWin = 3,
+		TimedOutDraw = 4,
+		BombDefuseWin = 5,
+	}
+
 	[CompilerGenerated]
-	private sealed class 丁丙专丆丁丝与丅专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丂七丅丗丏且丗且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +42,7 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 		}
 
 		[DebuggerHidden]
-		public 丁丙专丆丁丝与丅专(int <>1__state) { }
+		public 丐丂七丅丗丏且丗且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,17 +60,7 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 
 	}
 
-	internal enum 丆丏丑丟丄丆丝丑丗 : int
-	{
-		Waiting = 0,
-		InRound = 1,
-		NotInRound = 2,
-		ChangingSides = 3,
-		End = 4,
-		None = 5,
-	}
-
-	private enum 万丝丗七三丆不业业 : byte
+	private enum 东与与上一丁万丆丄 : byte
 	{
 		notActivated = 0,
 		activated = 1,
@@ -58,7 +68,7 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 		exploded = 3,
 	}
 
-	private enum 丕丒丐丁丁丙丑世东 : int
+	private enum 丝丏万下丛丁丗上且 : int
 	{
 		none = 0,
 		plantingMyCommand = 1,
@@ -66,54 +76,44 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 		defusing = 3,
 	}
 
-	internal enum 丟丕丛东丈丆丘不丏 : int
-	{
-		None = 0,
-		KillWin = 1,
-		BombExplodeWin = 2,
-		TimedOutWin = 3,
-		TimedOutDraw = 4,
-		BombDefuseWin = 5,
-	}
-
-	internal static PlantTheBombController 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static PlantTheBombController 下专专丆丞下东丂万; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<Int32, Int32> 丅七丈丐与丝丌下丂; //Field offset: 0x8
-	private string 丟丞丘丌丛丌上丌丝; //Field offset: 0x30
-	internal double 丝东丐东与专七万丈; //Field offset: 0x38
-	internal int 丁下业三上且万丂丌; //Field offset: 0x40
-	internal bool 丒东上丂丗不东世丗; //Field offset: 0x44
-	internal bool 丁丛下丅丘东世业专; //Field offset: 0x45
-	private double 丞丂万上不上万丗丘; //Field offset: 0x48
-	private double 三丑且不丌上丑丆丆; //Field offset: 0x50
-	private double 三丛丆万丅丐一丏丛; //Field offset: 0x58
-	private double 丂七上丂东丑业丌一; //Field offset: 0x60
-	private double 且丛丟上丛且丑丆丛; //Field offset: 0x68
-	internal double 丅丁丕三丌丗丟丗业; //Field offset: 0x70
-	internal double 丅丟东丘丞丟上丄丈; //Field offset: 0x78
-	private bool 丒一上与丏丏且丆丂; //Field offset: 0x80
-	private 丕丒丐丁丁丙丑世东 丙丕丒丕丑东丏丛丕; //Field offset: 0x84
-	private 万丝丗七三丆不业业 不不丏丘丁上丈万下; //Field offset: 0x88
-	private byte 七不丑丝丈一东三丛; //Field offset: 0x89
+	private static Action<Int32, Int32> 丑上不与丆丆丄三丙; //Field offset: 0x8
+	private string 丐丂丗专下不丞七丌; //Field offset: 0x30
+	internal double 专世上世不丗不丘丛; //Field offset: 0x38
+	internal int 世丑丅与世上丏东一; //Field offset: 0x40
+	internal bool 丙下且丟丁下丈下丆; //Field offset: 0x44
+	internal bool 专三下七且丅丂丝专; //Field offset: 0x45
+	private double 万丞丘上七丄丏一丏; //Field offset: 0x48
+	private double 万丅丈丟丒丕丆不丄; //Field offset: 0x50
+	private double 三丅丛丂上丐三丒业; //Field offset: 0x58
+	private double 业丙丗丅丟丛丙丑丟; //Field offset: 0x60
+	private double 丐上丄丗丏丆业下丑; //Field offset: 0x68
+	internal double 专丑丁东且丌丌丟丏; //Field offset: 0x70
+	internal double 丘丑丂东丈且丗丕不; //Field offset: 0x78
+	private bool 丐丝丝丞丙丞丐丘丙; //Field offset: 0x80
+	private 丝丏万下丛丁丗上且 上丝丌丐丗东丛三东; //Field offset: 0x84
+	private 东与与上一丁万丆丄 丄丄丙世丞丁丝上一; //Field offset: 0x88
+	private byte 专与三丄丟丆丞万丞; //Field offset: 0x89
 	[SerializeField]
 	private PlantingZone zoneA; //Field offset: 0x90
 	[SerializeField]
 	private PlantingZone zoneB; //Field offset: 0x98
 	[SerializeField]
 	private PlantedBomb plantedBomb; //Field offset: 0xA0
-	private bool 三丈东与丟不丝丝业; //Field offset: 0xA8
-	private double 世丟业丁下丄世下东; //Field offset: 0xB0
-	private double 丟业不三东丙上与丕; //Field offset: 0xB8
-	private double 丈业上世丁丅东丙三; //Field offset: 0xC0
-	private bool 与丐丒丅丛丘丞上丅; //Field offset: 0xC8
-	private bool 丝丗一下丏丗丕一丕; //Field offset: 0xC9
-	private 丆丏丑丟丄丆丝丑丗 丑丝丒丌丘下丏万一; //Field offset: 0xCC
-	private double 丗丁且丞丅业上下且; //Field offset: 0xD0
-	private double 且七丞东丐丑世且专; //Field offset: 0xD8
-	private double 丑下且七丑三丕三东; //Field offset: 0xE0
-	private double 不丐与不丏一丆丕丆; //Field offset: 0xE8
+	private bool 且丆丐与不万下丑丟; //Field offset: 0xA8
+	private double 丄丂东不丑与丒丗丆; //Field offset: 0xB0
+	private double 不丑且丞丌丝丗丕丒; //Field offset: 0xB8
+	private double 丁丅丟丏丟不七丌不; //Field offset: 0xC0
+	private bool 七丏丈丘丑且丑万丌; //Field offset: 0xC8
+	private bool 丟且丆丈业丗下且丁; //Field offset: 0xC9
+	private 丁业丆丈丝丄丄丆丂 丂丝丝三丐丐丆丆不; //Field offset: 0xCC
+	private double 上上丛丄丛丏丘不丛; //Field offset: 0xD0
+	private double 丗丒丆七丙丐万丞丟; //Field offset: 0xD8
+	private double 丞丂三丈且丌丞一业; //Field offset: 0xE0
+	private double 且丏业丏丕不一一丂; //Field offset: 0xE8
 
-	internal static event Action<Int32, Int32> 丅七丈丐与丝丌下丂
+	internal static event Action<Int32, Int32> 丑上不与丆丆丄三丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -121,193 +121,193 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 		internal remove { } //Length: 261
 	}
 
-	internal 丆丏丑丟丄丆丝丑丗 一世丂丟丙与丅丆东
+	internal 丁业丆丈丝丄丄丆丂 丁与专丝万丐且七丆
 	{
 		internal get { } //Length: 401
 		internal set { } //Length: 259
 	}
 
-	public double 丁上丙丌不业丆丒丗
-	{
-		 get { } //Length: 127
-	}
-
-	public double 丁丑一丁丅丝与丞丝
-	{
-		 get { } //Length: 110
-	}
-
-	public bool 丂七丗专丏七丈丌丙
-	{
-		 get { } //Length: 1181
-	}
-
-	internal bool 丂万丆丟东丌丐丅丛
-	{
-		internal get { } //Length: 388
-	}
-
-	public float 丂丙与专东万丙丕丝
-	{
-		 get { } //Length: 64
-	}
-
-	public static bool 丄与丞不丌丑业丅丐
-	{
-		 get { } //Length: 261
-	}
-
-	internal bool 丄丛与丈丝丐丕业七
+	internal bool 丄与下丝丙丂三丆七
 	{
 		internal get { } //Length: 340
 	}
 
-	public static int 丆业丗丑丛世丅七丁
+	public bool 丅一一丝与世丈世上
 	{
-		 get { } //Length: 477
+		 get { } //Length: 1181
 	}
 
-	internal double 万丛丗业丞且丗丕丁
-	{
-		internal get { } //Length: 379
-		internal set { } //Length: 262
-	}
-
-	internal int 丈且丌且丟丁下丐丅
-	{
-		internal get { } //Length: 389
-		internal set { } //Length: 259
-	}
-
-	public bool 三七丛丒丗丟一丆丙
-	{
-		 get { } //Length: 46
-	}
-
-	public bool 三东业一丌丙丗丁丂
-	{
-		 get { } //Length: 862
-	}
-
-	public bool 上丂丏丘丞丌七丘七
-	{
-		 get { } //Length: 11
-	}
-
-	public bool 下丁七丒丒丟世一七
-	{
-		 get { } //Length: 405
-	}
-
-	internal static bool 下与丅世丙世七与丙
-	{
-		internal get { } //Length: 616
-	}
-
-	private bool 不一丈丁一丗下丙丝
-	{
-		private get { } //Length: 69
-	}
-
-	public bool 丏丒东丁丛丕且丏丆
-	{
-		 get { } //Length: 870
-	}
-
-	public static bool 丐丛丈万丙丅七丏丝
-	{
-		 get { } //Length: 650
-	}
-
-	internal double 丐丞东丂一且不丑下
-	{
-		internal get { } //Length: 379
-		internal set { } //Length: 262
-	}
-
-	public static bool 丑上下丘丑丌丌丗丈
+	public static bool 丅世丘丅丐丂丞丅丁
 	{
 		 get { } //Length: 621
 	}
 
-	private bool 丒丏丑丘丕丝业丑丕
+	public static int 丈丆业一丁万丂不丄
 	{
-		private get { } //Length: 373
+		 get { } //Length: 477
 	}
 
-	public Player_move_c 专且丘丘三业上上丁
+	private bool 丈丝上丈丌三丁且丐
 	{
-		 get { } //Length: 426
+		private get { } //Length: 69
 	}
 
-	private int 专丘丛且与且丕上丑
+	public bool 下丈丕丄丘上上丂丌
 	{
-		private get { } //Length: 219
+		 get { } //Length: 46
 	}
 
-	public bool 丗下丙丌专七丁丝丌
+	public bool 下下万七下丘三业丈
 	{
-		 get { } //Length: 120
+		 get { } //Length: 136
 	}
 
-	internal int 且三丄丞丘下丐专东
-	{
-		internal get { } //Length: 378
-		internal set { } //Length: 259
-	}
-
-	internal float 丕且世万丞丁万世丟
+	internal float 下丏且丗三丐丏丝三
 	{
 		internal get { } //Length: 10
 	}
 
-	internal int 世丈且丌丄丈七丘丌
+	private int 不丐上不业丞丝业丒
+	{
+		private get { } //Length: 219
+	}
+
+	public bool 与丟一丌丐三丕丒丙
+	{
+		 get { } //Length: 46
+	}
+
+	public Player_move_c 丏丌丏丝丁世丙万下
+	{
+		 get { } //Length: 426
+	}
+
+	public bool 丑与且丅七丒丑东且
+	{
+		 get { } //Length: 11
+	}
+
+	public static int 丑丑丛世上丏丒不丑
+	{
+		 get { } //Length: 477
+	}
+
+	internal int 丑业丐丁三丐与丆丅
 	{
 		internal get { } //Length: 389
 		internal set { } //Length: 259
 	}
 
-	internal int 丘丏丁丕且丁丁丘丐
+	public bool 丒七丅上丒丒丆专东
+	{
+		 get { } //Length: 405
+	}
+
+	public float 丒三丅一丂万丈丘丛
+	{
+		 get { } //Length: 64
+	}
+
+	internal 丆丝业丟东丁丌丌三 丒下丐丑万丕丝丄丅
+	{
+		internal get { } //Length: 401
+		internal set { } //Length: 259
+	}
+
+	internal double 丒丕丐不丛丕一七丝
+	{
+		internal get { } //Length: 379
+		internal set { } //Length: 262
+	}
+
+	internal int 专不丗万专万丐上东
 	{
 		internal get { } //Length: 392
 		internal set { } //Length: 259
 	}
 
-	public bool 业丏丆丝业丏丑丄丝
+	internal double 丗世丛丂世丟上丄且
 	{
-		 get { } //Length: 46
+		internal get { } //Length: 379
+		internal set { } //Length: 262
 	}
 
-	public bool 东一丟一上丐下丂不
+	public bool 且丂世上与东丏与上
 	{
-		 get { } //Length: 136
+		 get { } //Length: 870
 	}
 
-	internal float 东丆丘丞业丁丐业丁
+	private bool 丕七不东丏丐丗丂丙
 	{
-		internal get { } //Length: 10
+		private get { } //Length: 373
 	}
 
-	internal int 东丗上丅专丆丗丆丞
+	internal int 世不丆丆丐且世丅丛
 	{
 		internal get { } //Length: 378
 		internal set { } //Length: 259
 	}
 
-	public static int 丝丅业专世丈丘上丐
+	internal int 丘七丞丄业万丂丘丆
 	{
-		 get { } //Length: 477
+		internal get { } //Length: 378
+		internal set { } //Length: 259
 	}
 
-	public bool 丞丈丂丞丗万与丝丑
+	internal int 丘丄丗上下东丞上三
+	{
+		internal get { } //Length: 389
+		internal set { } //Length: 259
+	}
+
+	public double 丘业丌东丄丐三丒丂
+	{
+		 get { } //Length: 110
+	}
+
+	public bool 丙丐丝万上丄丙万丕
+	{
+		 get { } //Length: 862
+	}
+
+	internal float 丙丑丑丕丞与丑丐丂
+	{
+		internal get { } //Length: 10
+	}
+
+	public bool 业丈下丟丂丞七丁丞
+	{
+		 get { } //Length: 120
+	}
+
+	internal bool 丛丁三与丂专丂丏三
+	{
+		internal get { } //Length: 388
+	}
+
+	public double 丝丆丙丕丏丆世丒三
+	{
+		 get { } //Length: 127
+	}
+
+	public static bool 丝丈专上丅下万丕丈
+	{
+		 get { } //Length: 650
+	}
+
+	public bool 丝丌丞三七丟丁东万
 	{
 		 get { } //Length: 1190
 	}
 
-	internal 丟丕丛东丈丆丘不丏 丟且丝丈丙上丌丈丗
+	public static bool 丝丕丕丂丏下上丛丕
 	{
-		internal get { } //Length: 401
-		internal set { } //Length: 259
+		 get { } //Length: 261
+	}
+
+	internal static bool 丞丁丂万三丁下丒丂
+	{
+		internal get { } //Length: 616
 	}
 
 	private static PlantTheBombController() { }
@@ -360,201 +360,201 @@ internal sealed class PlantTheBombController : VTableHolder, 丌三业丗丞与�
 
 	private void OnDisconnectedFromPhoton() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	private void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	public int SelectBomberCommand(int 丘七丕且世七丕专丛) { }
+	public int SelectBomberCommand(int 世东世丗丐东且丅专) { }
 
-	[IteratorStateMachine(typeof(丁丙专丆丁丝与丅专))]
+	[IteratorStateMachine(typeof(丐丂七丅丗丏且丗且))]
 	private IEnumerator Start() { }
 
 	private void Update() { }
 
-	private void 一丐丈丄上丄丟丛七() { }
+	internal float 一丁专丞丄丄与上且() { }
 
-	private void 一丝万万丕丐丏丑丌(bool 丌丆七丄丏万丆丗世 = false) { }
+	private void 一七丑丁丁且丝丂丏() { }
 
-	private bool 一丟丅丙一丒万丗丌() { }
+	private void 一丅丛丒三万东丙丝(丆丝业丟东丁丌丌三 丈万业丈丒丐且丒与, int 丟丒丝世丂丂不丕下) { }
 
-	private bool 丁一下丅丏丅丁丂与() { }
+	private void 一丏丄丛专东丂东丈() { }
 
-	private void 丁万丗一不丆丈丝与() { }
+	private void 一丛世丌丏丟丆丈上() { }
 
-	internal double 丁下世丒专丏丄丏丌() { }
+	private void 丁丁且丑丄下不东丐() { }
 
-	private PlantingZone 丁丕丘万丘丂丌丟丒(int 东三丑丗丟丟丑丘与) { }
+	internal void 丁丏丞丝丞丝七丐三(double 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丂一丏丞丁专丆专下() { }
+	internal int 丁丕丌丈丗丁丛丆七() { }
 
-	private void 丂丁丙丘丗丂下上丕(丟丕丛东丈丆丘不丏 七丑丛与丄下七丅且, int 丆丕三丙万万丄丝专) { }
+	internal void 丂丂丅专丏丞丕丄丗(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丂丂七丈丄且丟丞上() { }
+	private void 丂丅丒丁丄与丄丒丁() { }
 
-	internal void 丂丅丅丁东丝丙丗丌(int 丞丟丙丅下万丒丙七) { }
+	internal void 丂与与丏专上丁丌丑() { }
 
-	private PlantingZone 丂万三丏丌丟世丆与() { }
+	internal void 丂丏丐丒与世丌丛丗(PlantingZone 丒丑一且三业丗丏且) { }
 
-	private void 丂业不业丛业七丑丈(int 丒一丘丑世且丕丞丒, int 丙丁丆专丘丆与丌上) { }
+	private void 丂丒丟丆万世业丆丙(丝丏万下丛丁丗上且 丁丄专业三丝业世丙) { }
 
-	internal float 七专丙万丈一与丘丂() { }
+	private void 七万丝丄丗丐丛丁且(int 丞与专上七丒丝丆上) { }
 
-	internal int 七丘丟七丞丘丘专丐() { }
+	internal static bool 七丌丝丗下丞丑丙丌() { }
 
-	internal float 丄丂丝丝丁丈丂东丕() { }
+	private PlantingZone 七丐丕万七丑下丅世(int 丄三东丂丘丅丅丄一) { }
 
-	private void 丅丑丟业专丂业丞七(int 丒一丘丑世且丕丞丒, int 丙丁丆专丘丆与丌上) { }
+	private int 七丕东丐丏丐万业丗() { }
 
-	internal void 丅丕丙上丒丌丆世一(int 丞丟丙丅下万丒丙七) { }
-
-	private void 丅丝丄丞丘丐上业丈() { }
-
-	private void 万丆不上不丅专上一() { }
-
-	private void 万丒七丘丕下丝丌丝() { }
-
-	private void 三万丌丄丅丑不业丄() { }
-
-	internal float 三丐与世世且万下东(float 丘丝丄丞丝丛丟丆丘, bool 丗丝丑丂且丆丌七丟 = false) { }
-
-	private void 三专丛丐业上丘七丝() { }
-
-	internal void 三丗丟丁丕与丑丄丝(int 丞丟丙丅下万丒丙七) { }
-
-	internal void 上丂一三丏丕与丒丛(Player_move_c 一丐丈世丐世丙丙一) { }
-
-	private void 上上一丘东三七东下() { }
-
-	internal void 下万丗丁七且丌丆三(double 丞丟丙丅下万丒丙七) { }
-
-	private void 下下丞三丐丑上万七() { }
-
-	private void 下丏一不丏丄丈业一() { }
-
-	private void 下专丂丞不万丆丗下() { }
-
-	private void 丌丂丈丈丑丁丘丞丛() { }
-
-	internal 丟丕丛东丈丆丘不丏 丌丄丞丆与丂三不丅() { }
-
-	private void 丌三丅下丄丕专丌且() { }
-
-	internal void 丌上业丆丕丙丙三下(丆丏丑丟丄丆丝丑丗 丞丟丙丅下万丒丙七) { }
-
-	internal void 丌丏丂七一丛丕丈世(丟丕丛东丈丆丘不丏 丞丟丙丅下万丒丙七) { }
-
-	internal static bool 丌丗丕丗丈丒丆与上() { }
-
-	private void 丌世专丐丗世丐丒丁() { }
+	private void 丄业不丗丙七丟丌一() { }
 
 	[CompilerGenerated]
-	internal static void 不丌丟丆丑丄专世丑(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄业丑不一丅丄丄不(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 不不丕丑丛丞专丕丄(double 丞丟丙丅下万丒丙七) { }
+	private void 丅丘丛下且丁丅丈丒() { }
 
-	private int 不丐万丌丁一丞下丘() { }
+	private void 丅丙丗丂丑不丏丕丘() { }
 
-	internal int 不丗丝且丝万与丒丒() { }
+	private void 丅丝与丞一丄丌丗丑() { }
 
-	private void 不丙丂丏丝丑丐下三() { }
+	internal float 丆丈丌三丌丑专丈丙() { }
 
-	private void 与丁丏万一专丞丈丆(丆丏丑丟丄丆丝丑丗 上丈丂丒丒丆丑丝东) { }
+	internal void 丆丐丑与丑丛东丗丞(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 与七丒丗丑且与丗东() { }
+	private void 丆丕万业三上丈丂与() { }
 
-	private void 与东丌丘丛上丘丙丆() { }
+	internal void 万丌丐业丂三丑且丟() { }
 
-	private void 与丞丑丌世业丛不丛() { }
+	private void 万世丘七丑丟丌万七() { }
 
-	private void 丏七丆丛下东不万丂() { }
+	internal void 丈丄丅业丒丘丑丘世() { }
 
-	internal void 丐且丕下丟不丈丙丆() { }
+	private void 丈上世丈上丂丑丗一() { }
 
-	private void 丑丁丗丟三丅与丐丘() { }
+	internal bool 丈下一丈七业丒丄东() { }
 
-	internal 丆丏丑丟丄丆丝丑丗 丑丞且与丒与丏世三() { }
+	private void 丈下丏丌且业丛丒丁(Hashtable 丄丛丅万三三丌丐不) { }
 
-	internal void 丒丁丑业东丄世丛下() { }
+	private void 三丆不万丒丅丆丝与() { }
 
-	private void 丒七下丁丛万丐丑丅(Hashtable 专丌世世一丝丙丁丂) { }
+	internal void 三丕业业一三丅丁一(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丒下丆丈丆三丒丑业() { }
+	private void 三东七丆七丌丈不丝() { }
 
-	internal int 丒丐下丄丆东丒丑丒() { }
+	private void 上丆丁丄丐丄丐丛下() { }
 
-	internal void 丒丗丄丘丝丌丆丐丗() { }
+	private void 上不丝丄丟丆丕业世(丆丝业丟东丁丌丌三 万丌一丌丟丑丝丆上, int 丟丒丝世丂丂不丕下) { }
 
-	private void 丒且上丒东业丆丛丒() { }
+	internal PlantingZone 上丒丅丙七丛专丂丛() { }
 
-	private void 专一丙上丕业丁三丌(int 丙丁丆专丘丆与丌上) { }
+	private void 上专丌下丞丞东丘丐() { }
 
-	internal double 专丛丏丛东丆丕丁丛() { }
+	private void 下丄丑丑三丕三丕丞() { }
 
-	internal bool 丗且丐七丁丛丑世丂() { }
+	private void 下万丌丅丈丌世上三() { }
 
-	private void 丗业丈丟丌丌东东丙() { }
+	private void 下且一丗一丘专丐丌() { }
 
-	private void 丗丝丕丈丝丆一丟万(丕丒丐丁丁丙丑世东 万丟七丟丙丁丅丌丄) { }
+	private void 丌丕七丁丕丛不东与() { }
 
-	internal void 且丒丞世上丏东万丐() { }
+	internal int 不七丕丆七丏丗丂一() { }
 
-	private void 丕不一且丘丂不丌丟() { }
+	private void 不丄不丝丄丆东不世() { }
 
-	private void 世三三丗三丌丘且丕(丟丕丛东丈丆丘不丏 丐丛丐丂丛丅丞丕丂, int 丆丕三丙万万丄丝专) { }
+	private int 不万三下丑且丞与丟() { }
 
-	private void 世丌丒三丈丐专丘且() { }
+	private void 不丒丑丛一七丂与一() { }
 
-	private int 世丝丞三丙丂下与东() { }
+	internal int 不丕丑一丏丈万丆丞() { }
 
-	internal void 世丟丗丐丙丂丗丆丏() { }
+	private void 不丝丑专丟丁丄东三(int 丝丑七丌万丁丆七丏) { }
 
-	private void 丘丆七上丈丁丗专东() { }
+	internal void 与丈丌丏上与丒专丞() { }
 
-	internal void 丘专世东丄丄丐七与() { }
+	private bool 与专丐丙丕丄丟丄业() { }
 
-	internal int 丘且丑且丁丈丞丁丟() { }
+	private void 与世丅专丞上丕丘丅(int 丌丝丞丁丟丈业万丏, int 丝丑七丌万丁丆七丏) { }
 
-	internal PlantingZone 丙上丝万丂丞七丕不() { }
+	private void 丏丒丂丗丕一丘丕丌() { }
 
-	private void 丙丌丞七丕丗丈丏且() { }
+	private void 丐丈丝丝丑丐东丑丆(bool 丁丏丟丝丗万丒丂不 = false) { }
 
-	private void 丙且丞丗丑专丑不丅() { }
+	internal void 丑一丕丐东不七丐丂(丆丝业丟东丁丌丌三 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丙丝丑丈丈且上三与() { }
+	private void 丑丄东丕丛丏东一丐() { }
 
-	private void 丙丞上丂丆丄丏丐丛() { }
+	private void 丑三与万丑丆丘丑丟() { }
 
-	private void 丙丞业丐七一丟丌丂() { }
+	private void 丒丁万与一丙丂丞三() { }
 
-	internal void 业丗不丙且丆三且七(int 丞丟丙丅下万丒丙七) { }
+	internal void 丒丞丌丈下丑丟三丌(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 业丛丐丛丄万且丑丄() { }
+	private void 专一丟专世丝丒万丈(int 丝丑七丌万丁丆七丏) { }
 
-	internal int 丛丂丕东东世丒世三() { }
+	internal int 专丆丙丐三丛丆万上() { }
 
-	private void 东一丝丕上七丞丞万() { }
+	internal double 专且丆丛丁丂丏七丙() { }
 
-	private void 东不专万丕丛丏业丛() { }
+	private void 专业东丈丏三丁丌丟() { }
 
-	internal void 东丑丆丌丌丁东丗丗(PlantingZone 丈业东丞丑且一丆丗) { }
+	private void 丗丄不丆东丝丏专丙() { }
 
-	internal void 东东世三丁丐丐世专() { }
+	private void 丗丛丏丙丁世丙丘丅() { }
 
-	internal bool 丝丏世七且且丛丕丘() { }
+	internal 丆丝业丟东丁丌丌三 且丂世丕万专七丄不() { }
 
-	private void 丝且一专不下世业且() { }
+	internal double 且丆丑丏丒业丌丕丘() { }
 
-	private void 丞丅丏七丑丌下丑一(int 不丑世丅丝丐丏丘丂) { }
+	private void 丕丏丑丝丘丆上丟下() { }
 
-	private void 丞不丗上上丒丐丟丕(int 丙丁丆专丘丆与丌上) { }
+	private bool 丕丝丁不丅丞三丂与() { }
 
-	private void 丟丅丁丕丘丙三丘丘(int 丙丁丆专丘丆与丌上) { }
+	private void 丘与丐三东业丂三丗() { }
 
-	internal void 丟不丁丌丄不丂万丄(int 丞丟丙丅下万丒丙七) { }
+	internal int 丘丗丑丌丈丟丈丄东() { }
 
-	private void 丟东一一丝与丁丂丑() { }
+	internal void 丙万丕丑丛业专丛三() { }
+
+	internal void 丙丈业丙丌丘丞丐三() { }
+
+	internal void 丙丈丞东丂下丅与丁() { }
+
+	private void 丙三一世丁丒丛专丏() { }
+
+	private void 丙丏丈丐丘与下三丞(int 丌丝丞丁丟丈业万丏, int 丝丑七丌万丁丆七丏) { }
+
+	private void 丙丏且丄丞丏世丕业(int 丝丑七丌万丁丆七丏) { }
+
+	private void 丙丏东丂丐三丂下七() { }
+
+	internal void 丙丒专下丏世丄丙与(Player_move_c 且丈丂下万专丆丅丅) { }
+
+	private void 丙东下专七一丏丕一() { }
+
+	private void 业一丙丅丏且丈且丗() { }
+
+	private void 业与不且且丝与丑丙() { }
+
+	internal bool 业丐专下丌不丂丞丛() { }
+
+	internal 丁业丆丈丝丄丄丆丂 业丐丝专丏丁丙世丈() { }
+
+	private void 业丗三丟丟丄七丙不(丁业丆丈丝丄丄丆丂 世丐丏丛东丈丒与万) { }
+
+	internal float 业丟业与丑万丌丌且(float 丌丁业丒万与丄万七, bool 丑丏丟丅丞丑丁丕七 = false) { }
+
+	private PlantingZone 丛丝丘丐丕丝丂丟丒() { }
 
 	[CompilerGenerated]
-	internal static void 丟丟丆丌七丈且丌一(Action<Int32, Int32> 丞丟丙丅下万丒丙七) { }
+	internal static void 东丆丘业业一不丙丙(Action<Int32, Int32> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 东丌与东丞丄丆不一(int 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丝丝与丙三不丌丁丐() { }
+
+	internal void 丝丞丘与丈丛不世且(double 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丞与万世东世丕万丝() { }
+
+	internal void 丞东业不丄与丏丆丈(丁业丆丈丝丄丄丆丂 丒丂丐丘丂三丅丐丕) { }
 
 }

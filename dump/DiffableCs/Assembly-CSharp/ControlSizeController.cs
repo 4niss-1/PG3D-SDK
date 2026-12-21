@@ -17,36 +17,36 @@ internal sealed class ControlSizeController : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 上丟丕丛世丘上丅丁(UIBasicSprite sp) { }
+		internal bool 丁世丞丄丐丄丌丏丘(UISprite b) { }
 
-		internal bool 丒下丁丅上丛万丕世(UISprite b) { }
+		internal bool 丄业世丐丘丕丐丅丆(UISprite j) { }
 
-		internal bool 丗与丂丟丐丈丆丛丛(UISprite b) { }
+		internal bool 丈且万三丆丛丝丅且(UIBasicSprite sp) { }
 
-		internal bool 世丐丅丌丗丙专丐丟(UISprite j) { }
+		internal int 丕上且丅丂丕且丟业(UISprite s) { }
 
-		internal int 业三丁丞丁丆一业下(UISprite s) { }
+		internal bool 世且七丟丅丞三丕丝(UISprite b) { }
 
-		internal bool 丟丏业丁与丗专丌丑(UISprite j) { }
+		internal bool 丛下业丌丘丌上丞丑(UISprite j) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丌丙丌丌丄业丛丞丕
+	private sealed class 丈丘丆丕丌世丘丝东
 	{
 		public ControlSizeController <>4__this; //Field offset: 0x10
 		public ControlSize cs; //Field offset: 0x18
 
-		public 丌丙丌丌丄业丛丞丕() { }
+		public 丈丘丆丕丌世丘丝东() { }
 
-		internal 丌万东丝丙丝丈上丈 丆丛万丄万丂一下丈(UISprite j) { }
+		internal 丘丞丅万丗丂丞丒丌 丅上下丆丄一丅丝丛(UISprite j) { }
 
-		internal bool 丝且丗丗丁不业丑丞(float w) { }
+		internal bool 业丕丝丆丅一三丙丄(float w) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丏丄一不丂东丐且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丗丘上丆上丏东下上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -65,7 +65,7 @@ internal sealed class ControlSizeController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丕丏丄一不丂东丐且(int <>1__state) { }
+		public 丗丘上丆上丏东下上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -83,28 +83,28 @@ internal sealed class ControlSizeController : MonoBehaviour
 
 	}
 
-	internal const string 丗丞业世世丝世丄万; //Field offset: 0x0
+	internal const string 丆丝专下一丒东丕一; //Field offset: 0x0
 	[CompilerGenerated]
-	private static ControlSizeController <丛三七七丛世世丆丏>k__BackingField; //Field offset: 0x0
-	internal const string 丆丗丗丟丄丈七业丕; //Field offset: 0x0
-	private float 丄上丁世丁业丕丆丌; //Field offset: 0x20
-	private float 世丝一丅万丄丑丆丕; //Field offset: 0x24
-	private readonly float 丄丈且东丂丄下七丐; //Field offset: 0x28
-	private readonly float 专丂丁丂丛上丗丟丆; //Field offset: 0x2C
+	private static ControlSizeController <不丘世丆丞与世上七>k__BackingField; //Field offset: 0x0
+	internal const string 丈东丝丛丄丙丌东丏; //Field offset: 0x0
+	private float 丆世下上丁上丛丗不; //Field offset: 0x20
+	private float 专丙不与下不世丅丄; //Field offset: 0x24
+	private readonly float 丙世丑业丕业专丈丆; //Field offset: 0x28
+	private readonly float 丛不丙丆丘丘丒万丌; //Field offset: 0x2C
 	public UISprite _currentSprite; //Field offset: 0x30
-	private List<丌万东丝丙丝丈上丈> 丈与丟丕上丞丌丂丆; //Field offset: 0x38
-	private UISprite[] 万东三丄丞七丏丁丘; //Field offset: 0x40
-	private float 丄丕丘且丅丌专丘业; //Field offset: 0x48
-	private Boolean[] 七东东丏丁且不丒丆; //Field offset: 0x50
+	private List<丘丞丅万丗丂丞丒丌> 不且丏世丛且丞不丙; //Field offset: 0x38
+	private UISprite[] 专业丂东丄世丂三丐; //Field offset: 0x40
+	private float 丌丙丏丐三丑上丙丝; //Field offset: 0x48
+	private Boolean[] 丁与丙丐下业丗丆且; //Field offset: 0x50
 	public UISprite _brMap; //Field offset: 0x58
 	public UISprite _weaponPanel; //Field offset: 0x60
 	public UISprite[] _weaponPanelSprites; //Field offset: 0x68
-	internal 丄上丂丛东不且丙七 与丁丗丗丆丕丂丞丗; //Field offset: 0x70
-	internal 东丒丙业丆丗丝东丒 三丞七东与丒丛且丁; //Field offset: 0x78
+	internal 不丙丕下不丙七丏丛 丅丂一丘丗不且丈丞; //Field offset: 0x70
+	internal 丑七丐上丑丏丄丛一 丒丙不丌丞丐三丑世; //Field offset: 0x78
 	public ControlSizeView view; //Field offset: 0x80
-	private Coroutine 一丟业专一丐丈东丛; //Field offset: 0x88
+	private Coroutine 下丛业丈东七且万丘; //Field offset: 0x88
 
-	internal static ControlSizeController 丑一三丏不丞上丅万
+	internal static ControlSizeController 下专专丆丞下东丂万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -118,68 +118,68 @@ internal sealed class ControlSizeController : MonoBehaviour
 
 	public void CheckAllButtonsForCollision() { }
 
-	public bool CheckBRMapCollision(UISprite 上上丆丄东七专丄丐, Vector3 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, out Vector2 丐丑丆丏丛丞与丅东) { }
+	public bool CheckBRMapCollision(UISprite 丞丞丟且丅丒丈丗丈, Vector3 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, out Vector2 丒丁丅丛上万七世下) { }
 
-	public bool CheckBRMapCollision(UISprite 上上丆丄东七专丄丐, Vector3 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上) { }
+	public bool CheckBRMapCollision(UISprite 丞丞丟且丅丒丈丗丈, Vector3 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘) { }
 
-	public bool CheckWeaponPanelCollision(UISprite 上上丆丄东七专丄丐, Vector3 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, bool 丌丑下丅丛三不七丞 = false) { }
+	public bool CheckWeaponPanelCollision(UISprite 丞丞丟且丅丒丈丗丈, Vector3 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, bool 丏不丁丆丑一与专丘 = false) { }
 
-	public bool CheckWeaponPanelCollision(UISprite 上上丆丄东七专丄丐, Vector3 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, out Vector2 丐丑丆丏丛丞与丅东, bool 丌丑下丅丛三不七丞 = false) { }
+	public bool CheckWeaponPanelCollision(UISprite 丞丞丟且丅丒丈丗丈, Vector3 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, out Vector2 丒丁丅丛上万七世下, bool 丏不丁丆丑一与专丘 = false) { }
 
-	public void HandleAlphaSliderChanged(UISlider 丌丗丏丗专丑丛丈东) { }
+	public void HandleAlphaSliderChanged(UISlider 下丘丘上一不丄丞丁) { }
 
 	public void HandleCancelButton() { }
 
-	public void HandleControlButton(UISprite 专下丌与丆丞丛世丗, UISlider 丌丗丏丗专丑丛丈东) { }
+	public void HandleControlButton(UISprite 丕丞丁东丝丂丌下丆, UISlider 下丘丘上一不丄丞丁) { }
 
 	public void HandleDefaultButton() { }
 
 	public void HandleSaveButton() { }
 
-	public void HandleSizeSliderChanged(UISlider 丌丗丏丗专丑丛丈东) { }
+	public void HandleSizeSliderChanged(UISlider 下丘丘上一不丄丞丁) { }
 
 	private void OnDestroy() { }
 
 	public void SaveControlSize() { }
 
-	private void 丂丞丌且东丕丞丝丙(UISlider 丌丗丏丗专丑丛丈东, bool 丏丄世丈丘丏世万丐 = false) { }
+	private float 一专丘万丛丄一丗丝(UISprite 丑丈丈丂丄丟东丁丄) { }
 
-	private bool 七丝丘丐万与丈丈且(UISprite 上上丆丄东七专丄丐, Vector2 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, out Vector2 上东丕业丙丘丗丘丘, bool 业丂丄丙丏七丂丙万 = false) { }
+	private void 丁丆丛丘丗丝丝丌东() { }
 
-	[CompilerGenerated]
-	private float 丅丏丑业东丁下丏丗(UISprite 且丗丑丁万不不丐上) { }
+	internal static void 七丁一世丅丞丈丄丞(bool 世东丐丒丑且业丐东, Action 七丙丂专丄业上不丐 = null) { }
 
-	private bool 丆与丏丁丐丗丙丛丂(ButtonJoystickAdjust 下丘丅不不丟丘丁丅, 丌万东丝丙丝丈上丈 与丘丒丑丅且丟丄丑) { }
+	private void 三业万丗丘下丞东万(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丈三七丏一丒丏万丒(UISprite 专下丌与丆丞丛世丗) { }
+	private bool 三丞三专丏不东丑丘(UISprite 丞丞丟且丅丒丈丗丈, Vector2 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, out Vector2 丙业上丅丈下丗丄丆, bool 万上与丄丝丛业丄专 = false) { }
 
-	private bool 三丘丙丄丐一一丆万(UISprite 上上丆丄东七专丄丐, Vector2 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, out Vector2 丙三三不与丕丂七丂, bool 业丂丄丙丏七丂丙万 = false, bool 丌丑下丅丛三不七丞 = false, int 不丛三万丙丄丘专丕 = 0, int 东下丘一丛丙丙专丏 = 0) { }
+	internal void 上丕东与丏丐不东丄() { }
 
-	private bool 三丘丙丄丐一一丆万(UISprite 上上丆丄东七专丄丐, Vector2 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上, bool 丌丑下丅丛三不七丞 = false, int 不丛三万丙丄丘专丕 = 0, int 东下丘一丛丙丙专丏 = 0) { }
-
-	private bool 三丘丙丄丐一一丆万(UISprite 上上丆丄东七专丄丐, Vector2 上丁丄东专丅丂丏下, int 丗丅不丝万丝丂丁上) { }
-
-	private void 上丈三上丝与三丌丆(UISprite 专下丌与丆丞丛世丗, float 丌丌丘丏丏丘业业丐) { }
-
-	private void 上丐丕万一丏一丁丑() { }
-
-	private float 上专丁世丞丙专丟丁(UISprite 丑丑东且上不丅丛丙) { }
+	private float 下万丄丙丐丛上丄与(float 丒丄丈丌丘七丐丈丙, float 丏丝业丗东下丁且七) { }
 
 	[CompilerGenerated]
-	internal static ControlSizeController 丌丗丆丌不丑丝世下() { }
+	private float 丌丕丑三不业丙丌丞(UISprite 丛万下三丐且专丂丆) { }
+
+	private void 不丆丗七七丘丅丄不(UISprite 丕丞丁东丝丂丌下丆, float 丑丆且丒丝业丗丁东) { }
+
+	private void 不不丒丞专丞丙东丝(UISlider 下丘丘上一不丄丞丁, bool 丟不丈丟丌丗世丙丅 = false) { }
 
 	[CompilerGenerated]
-	internal static void 丌且丏丗且丞丐丟东(ControlSizeController 丞丟丙丅下万丒丙七) { }
+	internal static void 丏丂丟丑丈专七丟下(ControlSizeController 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丐与业丂万丗世丗丌() { }
+	[CompilerGenerated]
+	internal static ControlSizeController 专丅丈丅丗七一丕丛() { }
 
-	internal static void 专丏丛丐丗丄不丏不(bool 丞丄丌世丛世世丒一, Action 万丒下丒且丌业万七 = null) { }
+	private bool 且一且丅万三丛七丁(UISprite 丞丞丟且丅丒丈丗丈, Vector2 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, out Vector2 丐万世且丁下丟丙丒, bool 万上与丄丝丛业丄专 = false, bool 丏不丁丆丑一与专丘 = false, int 丆业丂丗丅且丝丕专 = 0, int 且丝东丈丙丘丒丁丅 = 0) { }
 
-	private void 丕东丂业丝丛丂丌丐(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private bool 且一且丅万三丛七丁(UISprite 丞丞丟且丅丒丈丗丈, Vector2 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘, bool 丏不丁丆丑一与专丘 = false, int 丆业丂丗丅且丝丕专 = 0, int 且丝东丈丙丘丒丁丅 = 0) { }
 
-	[IteratorStateMachine(typeof(丕丏丄一不丂东丐且))]
-	private IEnumerator 丘丌丙丆与丅世七丒() { }
+	private bool 且一且丅万三丛七丁(UISprite 丞丞丟且丅丒丈丗丈, Vector2 七万丁丞丒丒丘丛万, int 业丙丕丒丈东万丙丘) { }
 
-	private float 丞丏丑不东不丆丅三(float 专丈且七世丐不三丕, float 不丆上东丆东丘丆丒) { }
+	private void 且丞丅三世丛丙不丏(UISprite 丕丞丁东丝丂丌下丆) { }
+
+	private bool 丞丂丙丝七丈丙下万(ButtonJoystickAdjust 丘一丟七丏丂丕且业, 丘丞丅万丗丂丞丒丌 丑丝上丘丄丗一东万) { }
+
+	[IteratorStateMachine(typeof(丗丘上丆上丏东下上))]
+	private IEnumerator 丞丗不丁一且丟丂下() { }
 
 }

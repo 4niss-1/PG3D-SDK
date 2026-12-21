@@ -3,11 +3,11 @@
 [AddComponentMenu("NGUI/Internal/Debug")]
 public class NGUIDebug : MonoBehaviour
 {
-	private static bool 丕丆丆丒丝丘丝且丈; //Field offset: 0x0
-	private static List<String> 三丛丘丁丛丟专丒丛; //Field offset: 0x8
-	private static NGUIDebug 丒丝丄东下丘丞丄丝; //Field offset: 0x10
+	private static bool 不丒丈丛业丘丑三丌; //Field offset: 0x0
+	private static List<String> 不下不一上丙一丒且; //Field offset: 0x8
+	private static NGUIDebug 三丈丑丆丛一丐丑丁; //Field offset: 0x10
 
-	public static bool 丝上丅丌丞丁丞丐三
+	public static bool 一丝丗丞丘万丄丁丛
 	{
 		 get { } //Length: 78
 		 set { } //Length: 164
@@ -21,16 +21,16 @@ public class NGUIDebug : MonoBehaviour
 
 	public static void CreateInstance() { }
 
-	public static void DrawBounds(Bounds 丂业上丁七丆丐七且) { }
+	public static void DrawBounds(Bounds 丈不丝下丈与业丏丒) { }
 
 	public static bool get_debugRaycast() { }
 
-	public static void Log(Object[] 万丝七万万丈丟下丟) { }
+	public static void Log(Object[] 丌丙丈丈丘丝丂业丕) { }
 
 	private void OnGUI() { }
 
-	public static void set_debugRaycast(bool 丞丟丙丅下万丒丙七) { }
+	public static void set_debugRaycast(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private static void 丂下东丝丝丁与丄丘(string 丘业丑丕丕丅丙与不) { }
+	private static void 丑丘丂七且丌下与丈(string 丁业丞万丌丄丘丕上) { }
 
 }

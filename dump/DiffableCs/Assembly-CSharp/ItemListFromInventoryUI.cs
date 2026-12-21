@@ -6,38 +6,38 @@ internal sealed class ItemListFromInventoryUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<东业丞丝一丝丑丈丞, Int32> <>9__9_0; //Field offset: 0x8
+		public static Func<上一不与三东丌丈丟, Int32> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丕丝丗世丙丁丐丁丐(东业丞丝一丝丑丈丞 x) { }
+		internal int 丕丈丁丆一丏下专丂(上一不与三东丌丈丟 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 丗丂丞专东丞一三丟
 	{
-		public 与一丁丛丆且丁不专 args; //Field offset: 0x10
+		public 专丛丞丅丅且上丒丐 args; //Field offset: 0x10
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 丗丂丞专东丞一三丟() { }
 
-		internal bool 丑下丑丐丒下丕丘丅(InventoryItemView x) { }
+		internal bool 丝丌上丈丐三业世丄(InventoryItemView x) { }
 
 	}
 
 	[SerializeField]
 	private ItemListUI itemListUI; //Field offset: 0x50
 	[SerializeField]
-	private List<东业丞丝一丝丑丈丞> defautlItemIds; //Field offset: 0x58
+	private List<上一不与三东丌丈丟> defautlItemIds; //Field offset: 0x58
 	[SerializeField]
-	private List<东业丞丝一丝丑丈丞> ignoredItemIds; //Field offset: 0x60
+	private List<上一不与三东丌丈丟> ignoredItemIds; //Field offset: 0x60
 	[SerializeField]
 	private bool resersList; //Field offset: 0x68
-	private List<上丕丂业丈丐七丆上> 下丅且七世丕上且丅; //Field offset: 0x70
+	private List<七丗丛丁丗与三不万> 东丝丅业与丑丘七下; //Field offset: 0x70
 
-	internal List<上丕丂业丈丐七丆上> 下丏丒丁丑下业丙丂
+	internal List<七丗丛丁丗与三不万> 丏且丆东丈一丐丌丛
 	{
 		internal get { } //Length: 5
 	}
@@ -48,16 +48,16 @@ internal sealed class ItemListFromInventoryUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丁丗丘丝丄丁丅丏专(与一丁丛丆且丁不专 丐丂丑丁且上一三丟) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal List<上丕丂业丈丐七丆上> 丑丘上丆丗丛丒一不() { }
+	private void 专丂不丘丌丗丅东丂(专丛丞丅丅且上丒丐 丗丐一丕丏丌丕且丐) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	internal void 丘丅业丅不丑丟丗丟(List<上一不与三东丌丈丟> 丛上且下三一且丗专) { }
 
-	internal void 世丅专与且万丌丗七(List<东业丞丝一丝丑丈丞> 三丟丌丄上丈上丛丑) { }
+	internal void 丘丅业丅不丑丟丗丟(IReadOnlyList<Int32> 丛上且下三一且丗专) { }
 
-	internal void 世丅专与且万丌丗七(IReadOnlyList<Int32> 三丟丌丄上丈上丛丑) { }
+	internal void 丘丅业丅不丑丟丗丟(List<七丗丛丁丗与三不万> 丂丐与丑下丒丁世丆) { }
 
-	internal void 世丅专与且万丌丗七(List<上丕丂业丈丐七丆上> 丗下一东丒丟丙七东) { }
+	internal List<七丗丛丁丗与三不万> 丞且下丟丑丂丂丒世() { }
 
 }

@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ModuleRemoveConfirmPanel.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {"PGCompany"sv, "class"sv, "ModuleRemoveConfirmPanel"sv, "internal class ModuleRemoveConfirmPanel : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "丙丌丈专丟丄丆与七"sv, "internal const string 丙丌丈专丟丄丆与七; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "东丑丆丁丌三一丂下"sv, "internal const string 东丑丆丁丌三一丂下; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "_toggle"sv, "private UIToggle _toggle; //Field offset: 0x20"sv, "[SerializeField]"sv, 7, 32},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "_tweenAlpha"sv, "private TweenAlpha _tweenAlpha; //Field offset: 0x28"sv, "[SerializeField]"sv, 9, 40},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "_toggleSprite"sv, "private UISprite _toggleSprite; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x38"sv, ""sv, 12, 56},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "七丝东丆万万丁丆丒"sv, "private Action 七丝东丆万万丁丆丒; //Field offset: 0x40"sv, ""sv, 13, 64},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x38"sv, ""sv, 12, 56},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "field"sv, "七世丌丆一三丐丏丘"sv, "private Action 七世丌丆一三丐丏丘; //Field offset: 0x40"sv, ""sv, 13, 64},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "ModuleRemoveConfirmPanel"sv, "public ModuleRemoveConfirmPanel() { }"sv, ""sv, 15, -1},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 19, -1},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 21, -1},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "U_ButtonCancel"sv, "public void U_ButtonCancel() { }"sv, ""sv, 23, -1},
     {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "U_ButtonOk"sv, "public void U_ButtonOk() { }"sv, ""sv, 25, -1},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "U_Toggle"sv, "public void U_Toggle(UIToggle 丒丐丕三丌丛丂一七) { }"sv, ""sv, 27, -1},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "与丈丘丕丕一丕丛不"sv, "private void 与丈丘丕丕一丕丛不() { }"sv, ""sv, 29, -1},
-    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(Action 丐世业丞丆丟丈丛丘) { }"sv, ""sv, 31, -1},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "U_Toggle"sv, "public void U_Toggle(UIToggle 上丙与丟丑丈丄丞万) { }"sv, ""sv, 27, -1},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "上丂丕下丐且东丞专"sv, "private void 上丂丕下丐且东丞专() { }"sv, ""sv, 29, -1},
+    {"PGCompany.ModuleRemoveConfirmPanel"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(Action 专丒业丌业上上下丁) { }"sv, ""sv, 31, -1},
 }};
 }

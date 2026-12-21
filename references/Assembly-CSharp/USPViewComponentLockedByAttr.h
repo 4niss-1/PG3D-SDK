@@ -14,7 +14,7 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"USPViewComponentLockedByAttr"sv, "field"sv, "count"sv, "private UILabel count; //Field offset: 0x68"sv, "[SerializeField]"sv, 10, 104},
     {"USPViewComponentLockedByAttr"sv, "method"sv, "USPViewComponentLockedByAttr"sv, "public USPViewComponentLockedByAttr() { }"sv, ""sv, 12, -1},
     {"USPViewComponentLockedByAttr"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
-    {"USPViewComponentLockedByAttr"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 16, -1},
-    {"USPViewComponentLockedByAttr"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"USPViewComponentLockedByAttr"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 16, -1},
+    {"USPViewComponentLockedByAttr"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 18, -1},
 }};
 }

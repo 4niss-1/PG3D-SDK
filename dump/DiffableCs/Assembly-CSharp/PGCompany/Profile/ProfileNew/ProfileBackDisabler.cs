@@ -7,6 +7,6 @@ internal sealed class ProfileBackDisabler : PGBehaviour
 
 	public ProfileBackDisabler() { }
 
-	internal void 七专丕丝丅下一丟丆(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	internal void 与东世三与丞丒三东(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
 }

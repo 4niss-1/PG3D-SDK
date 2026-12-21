@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈, 丕丏丞与三丝丟三丙, 丂上不不与丛丁丞丝
+internal sealed class DevDummyController : MonoBehaviour, 专东与丐丛丈丌丏丙, 丑丁丏丝丗丁丛丈丈, 东丛东丁世丈丒万与, 三丅丂丒丈丗丅丅三
 {
 	[CompilerGenerated]
-	private sealed class 丅丟丌丝东丐丛且丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕东万三七万丁七不 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 		}
 
 		[DebuggerHidden]
-		public 丅丟丌丝东丐丛且丄(int <>1__state) { }
+		public 丕东万三七万丁七不(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,20 +42,20 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 	}
 
 	[CompilerGenerated]
-	private Action<丈丞丑丕丄丟专丐丁> 丏丄丝不三三丌丁丐; //Field offset: 0x20
+	private Action<丂万丐丐上丒一丌丈> 丁丂丏一万丂且且丑; //Field offset: 0x20
 	[CompilerGenerated]
-	private Action<丕丏丞与三丝丟三丙> 丈丗丈丏丕丁丛与东; //Field offset: 0x28
+	private Action<东丛东丁世丈丒万与> 丐丝丌丑丐丆不东万; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<丕三丈丂且丞东丛丏> 世丞丌万丌一丁丈专; //Field offset: 0x30
+	private Action<丕丒万丌丄丟三丟丘> 丅丒上丛丒丒丛丂丌; //Field offset: 0x30
 	public Collider _aimCollider; //Field offset: 0x38
 	public Collider _bodyAimCollider; //Field offset: 0x40
 	public Collider _headAimCollider; //Field offset: 0x48
 	public Animation _animation; //Field offset: 0x50
-	private Collider 丁丌丒丐东三丌专丛; //Field offset: 0x58
-	private SkinnedMeshRenderer 东丗丁七丅三丕丒丆; //Field offset: 0x60
-	private Texture 丑丘丐丁丑丗丘世丐; //Field offset: 0x68
-	private Single[] 丞丘丙丟丑丏专上万; //Field offset: 0x70
-	private int 且世丘三业丐万丂专; //Field offset: 0x78
+	private Collider 万丈万万业丅丗丏三; //Field offset: 0x58
+	private SkinnedMeshRenderer 业丛专丗丌且丟丐丌; //Field offset: 0x60
+	private Texture 一且丌下丒东上专丌; //Field offset: 0x68
+	private Single[] 丆丙三丒丈丏丞丂丌; //Field offset: 0x70
+	private int 丐丙世丂丕丐丈丛下; //Field offset: 0x78
 	[SerializeField]
 	private Texture hitTexture; //Field offset: 0x80
 	[SerializeField]
@@ -70,10 +70,10 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 	private float maxHitPoints; //Field offset: 0xA4
 	[SerializeField]
 	private int takenDamagesCapacity; //Field offset: 0xA8
-	internal List<GameObject> 丒丆与丟丑丁世三丞; //Field offset: 0xB0
-	private readonly string 世丆丏一丐丆且丗丞; //Field offset: 0xB8
-	private float 丗且且丞丕丈丁丂丏; //Field offset: 0xC0
-	private string 丘丈专丒下丏丌丒丗; //Field offset: 0xC8
+	internal List<GameObject> 上下丗万丈丞东丑专; //Field offset: 0xB0
+	private readonly string 不丆丒丅丏一一与不; //Field offset: 0xB8
+	private float 丙丛三且丆万东万丝; //Field offset: 0xC0
+	private string 东丟丙丂且万丄丗丞; //Field offset: 0xC8
 	public bool isFriendly; //Field offset: 0xD0
 	[SerializeField]
 	private bool needShowExplosion; //Field offset: 0xD1
@@ -86,7 +86,7 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 	private float _timeForHide; //Field offset: 0xE4
 	[SerializeField]
 	private float _currentTimeForHide; //Field offset: 0xE8
-	private bool 丙丑丗丂且世世丈东; //Field offset: 0xEC
+	private bool 丒不丑业丈上东万且; //Field offset: 0xEC
 	[SerializeField]
 	private bool _respawnAtStartPoint; //Field offset: 0xED
 	[SerializeField]
@@ -97,12 +97,12 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 	private string _keyLocalizeName; //Field offset: 0x100
 	[SerializeField]
 	private Transform SumDamagesIndicationHolder; //Field offset: 0x108
-	private Shader 丁丈丙丄且丏丕丙丟; //Field offset: 0x110
-	private Shader 丝专丅丟业丐不丘丁; //Field offset: 0x118
+	private Shader 丑丄丒丙上丏丝丁丏; //Field offset: 0x110
+	private Shader 上三丏丕丛丗丘丒东; //Field offset: 0x118
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x120
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x120
 
-	public override event Action<丕丏丞与三丝丟三丙> 丈丗丈丏丕丁丛与东
+	public override event Action<丂万丐丐上丒一丌丈> 丁丂丏一万丂且且丑
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -110,7 +110,7 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 		 remove { } //Length: 172
 	}
 
-	public override event Action<丈丞丑丕丄丟专丐丁> 丏丄丝不三三丌丁丐
+	public override event Action<丕丒万丌丄丟三丟丘> 丅丒上丛丒丒丛丂丌
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -118,7 +118,7 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 		 remove { } //Length: 172
 	}
 
-	public override event Action<丕三丈丂且丞东丛丏> 世丞丌万丌一丁丈专
+	public override event Action<东丛东丁世丈丒万与> 丐丝丌丑丐丆不东万
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -126,52 +126,22 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 		 remove { } //Length: 172
 	}
 
-	public override float 丁三丏丅七三丒世东
+	public override float 丂下丅丆专七丅丗丏
 	{
 		 get { } //Length: 9
 	}
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	public override bool 七专业丈丗丏丈三丘
-	{
-		 get { } //Length: 3
-	}
-
-	public override Vector3 丄三丏与与丛丏丁丑
-	{
-		 get { } //Length: 74
-	}
-
-	public override Transform 丅丆丄丗一一丝三业
-	{
-		 get { } //Length: 8
-	}
-
-	public override Transform 丆丕丞万丁丗东且丝
-	{
-		 get { } //Length: 35
-	}
-
-	public override bool 丆业丁一丌下且丒专
+	public override bool 丂丑丏丛丟丛丒丄丌
 	{
 		 get { } //Length: 102
 	}
 
-	private bool 丆丛丈七七丐七七丞
+	public override Collider 万丆丌上丞丒丟丄业
 	{
-		private get { } //Length: 133
+		 get { } //Length: 5
 	}
 
-	public override Vector3 丏丁丝丏丌丁丂丄不
-	{
-		 get { } //Length: 86
-	}
-
-	public override int 丐丏专专三丂丄且万
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -179,45 +149,75 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 		 set { } //Length: 7
 	}
 
-	public override Collider 丕丛丟丑丞七丙东丟
+	public override Collider 下万丝专丁且三世丁
 	{
 		 get { } //Length: 5
 	}
 
-	public override Collider 丙丗丆丐丂专丐丟且
+	public override Transform 丌丁丘丁与丞丅上三
 	{
-		 get { } //Length: 5
+		 get { } //Length: 35
 	}
 
-	public override bool 业下不业丏丐专丂业
+	public override Vector3 丐上丝丅丒世三丕丛
+	{
+		 get { } //Length: 74
+	}
+
+	private bool 专丏一东丙丌东丗万
+	{
+		private get { } //Length: 133
+	}
+
+	public override Transform 世丏丛丄丘业三且丞
+	{
+		 get { } //Length: 8
+	}
+
+	public override bool 世且不丏丌万东丁丒
 	{
 		 get { } //Length: 3
 	}
 
-	public override float 丟丂丞业业下丅东不
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override Vector3 丙丙不业丆下上不丗
+	{
+		 get { } //Length: 86
+	}
+
+	public override float 业丘七业专丝东丕丏
 	{
 		 get { } //Length: 9
 	}
 
-	public override Collider 丟专专丂三万丛与丏
+	public override Collider 丝丄丌专且一东上且
 	{
 		 get { } //Length: 5
+	}
+
+	public override Transform 丞丈丗下上丕丈七丕
+	{
+		 get { } //Length: 35
 	}
 
 	public DevDummyController() { }
 
 	[CompilerGenerated]
-	public override void add_OnDamagedByMe(Action<丈丞丑丕丄丟专丐丁> 丞丟丙丅下万丒丙七) { }
+	public override void add_OnDamagedByMe(Action<丂万丐丐上丒一丌丈> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void add_OnHealedByMe(Action<丕三丈丂且丞东丛丏> 丞丟丙丅下万丒丙七) { }
+	public override void add_OnHealedByMe(Action<丕丒万丌丄丟三丟丘> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void add_OnHidedFromView(Action<丕丏丞与三丝丟三丙> 丞丟丙丅下万丒丙七) { }
+	public override void add_OnHidedFromView(Action<东丛东丁世丈丒万与> 丒丂丐丘丂三丅丐丕) { }
 
-	public override void AddHealthFromWeaponOnline(丟丙下丒与专下丘丌 一丝万万上丌丙丆上) { }
+	public override void AddHealthFromWeaponOnline(丅且丂丄丏丏丗七丈 丏丐丘万三丄丟丂世) { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
 	private void Awake() { }
 
@@ -252,7 +252,7 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	private void OnDestroy() { }
 
@@ -261,30 +261,30 @@ internal sealed class DevDummyController : MonoBehaviour, 世一世丝三丅丗�
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void remove_OnDamagedByMe(Action<丈丞丑丕丄丟专丐丁> 丞丟丙丅下万丒丙七) { }
+	public override void remove_OnDamagedByMe(Action<丂万丐丐上丒一丌丈> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void remove_OnHealedByMe(Action<丕三丈丂且丞东丛丏> 丞丟丙丅下万丒丙七) { }
+	public override void remove_OnHealedByMe(Action<丕丒万丌丄丟三丟丘> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void remove_OnHidedFromView(Action<丕丏丞与三丝丟三丙> 丞丟丙丅下万丒丙七) { }
+	public override void remove_OnHidedFromView(Action<东丛东丁世丈丒万与> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetTexture(Texture 丛专丗下丕专丆丗丌) { }
+	public void SetTexture(Texture 丅七不丐丏丐丟三七) { }
 
-	public void SetXRayShader(bool 一丕丝且丌业丕不业) { }
+	public void SetXRayShader(bool 丟丁丈世丒丌上世丄) { }
 
 	private void Update() { }
 
-	private void 丂丌不丌丑丅丌丄万() { }
+	private void 七丝与丕丈不丘丆丁(丟下丆三丈三丞丆三 丄丑且丛丝丏不下丘) { }
 
-	private void 万一丈三一丒丛东三(丆七丂不万万丆与下 丗丟丁丘上丛丅丘丘) { }
+	private void 丅丛丈丘专专丗且丘() { }
 
-	[IteratorStateMachine(typeof(丅丟丌丝东丐丛且丄))]
-	private IEnumerator 丈丙丛专丄丑七丑丈(bool 丛丆且七丄丆万一东) { }
+	[IteratorStateMachine(typeof(丕东万三七万丁七不))]
+	private IEnumerator 丐业丂业一丂一丌上(bool 丅三不不专丕丅丁丝) { }
 
-	private bool 与丌丌丏丟下丆丛与() { }
+	private bool 丗丈丌丟不且三东丕() { }
 
 }

@@ -3,18 +3,18 @@
 public class PlaceableItemInfoUI : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丘丕丞丑且丘丘专上
+	private sealed class 丞与丄丄丐丏丒世丅
 	{
-		public 上丕丂业丈丐七丆上 finishPrice; //Field offset: 0x10
+		public 七丗丛丁丗与三不万 finishPrice; //Field offset: 0x10
 
-		public 丘丕丞丑且丘丘专上() { }
+		public 丞与丄丄丐丏丒世丅() { }
 
-		internal void 东不丅与丒丞丑丘丌(ItemCurrencyUI x) { }
+		internal void 上丟丘不专丕丂七业(ItemCurrencyUI x) { }
 
 	}
 
-	private PlaceableItemSettings 下丄一一丆丆丅丕丘; //Field offset: 0x50
-	private 三不丌丅且丅丁且七 下丟万东丛万丁丒业; //Field offset: 0x58
+	private PlaceableItemSettings 专丝丑业丆丅丁与一; //Field offset: 0x50
+	private 丘不业丄且上东业丅 世一丌丘丅丈且下丘; //Field offset: 0x58
 	[SerializeField]
 	private UILabel itemName; //Field offset: 0x60
 	[SerializeField]
@@ -92,7 +92,7 @@ public class PlaceableItemInfoUI : PGBehaviour
 	[SerializeField]
 	private GameObject buttonsHolder; //Field offset: 0x178
 
-	public bool 丗三丈上一丛上丁万
+	public bool 一业丗专丈与丞业丏
 	{
 		 get { } //Length: 35
 	}
@@ -117,28 +117,28 @@ public class PlaceableItemInfoUI : PGBehaviour
 
 	public void RemoveButtonPressed() { }
 
-	public bool Show(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public bool Show(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 	public void SpeedUpUpgrdeButtonPressed() { }
 
 	public void UpgrdeButtonPressed() { }
 
-	private void 丅丂与下丑世丘丞丙() { }
+	private void 丁丞丑专丘丆丕丙丕() { }
 
-	private void 丆丐专不丛丅万不丑(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	private void 丆丘丕专丙与专丂下() { }
 
-	private void 上不丈世丞三下且下() { }
+	private void 丏丅万下丆丁丆丝一(bool 东丞三丁丝丙丘东下, List<世丆丕丞不丘丑丗业> 丏丌专下万丄丟万丞) { }
 
-	private void 丏且丛丘丐专丒丟三(bool 东七七丙世不丙丑丗) { }
+	private void 丑万丄一丝万上万三(bool 丂丟丞丑与丁丘丟一) { }
 
-	private void 丐万丛丆丐丁丗丄丐() { }
+	private void 专丌上丌与丟丑丙丐() { }
 
-	private void 且东丟丄七万丈与万(bool 丈丕丘丒上丛丛丞专, List<世一且专丒丑丌丒与> 下万丆丗一与世且丛) { }
+	private void 专丐丑丆七丑丅一东() { }
 
-	private void 丘丂丂丗且丝丏丕且() { }
+	private void 业业万丑丗丂世丞丁() { }
 
-	private void 丝丗丝丅丒且丏不丑() { }
+	private void 丛丆丕七专专丈丟与() { }
 
-	private void 丟丙上丌下七丝丈丞() { }
+	private void 东丌万丕东三丐东丘(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
 }

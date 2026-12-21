@@ -9,7 +9,7 @@ public class TextureDistributor : MonoBehaviour
 	[SerializeField]
 	[Tooltip("If true, it will update the targets immediately on Start.")]
 	private bool updateOnStart; //Field offset: 0x28
-	private UITexture 丕丁与丘丅丙且丙丘; //Field offset: 0x30
+	private UITexture 丈且不世万丟东丄业; //Field offset: 0x30
 
 	public TextureDistributor() { }
 
@@ -19,6 +19,6 @@ public class TextureDistributor : MonoBehaviour
 
 	private void Start() { }
 
-	public void UpdateTexture(Texture 丅丕且丑且万丅丟丈) { }
+	public void UpdateTexture(Texture 丛丆上丙与丁丁丒三) { }
 
 }

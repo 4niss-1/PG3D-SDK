@@ -11,8 +11,8 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "ProgressRoadPointLevelView"sv, "internal sealed class ProgressRoadPointLevelView : PGBehaviour"sv, ""sv, 3, -1},
     {"ProgressRoadPointLevelView"sv, "field"sv, "levelLabel"sv, "private UILabel levelLabel; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"ProgressRoadPointLevelView"sv, "field"sv, "xpLabel"sv, "private UILabel xpLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
-    {"ProgressRoadPointLevelView"sv, "field"sv, "丂丐丙丛业七且七丄"sv, "private 丕七世丏万丙丅与丐 丂丐丙丛业七且七丄; //Field offset: 0x60"sv, ""sv, 9, 96},
+    {"ProgressRoadPointLevelView"sv, "field"sv, "丝丗丙丄三丒丈万三"sv, "private 丅丑丞与丁下丑丝丞 丝丗丙丄三丒丈万三; //Field offset: 0x60"sv, ""sv, 9, 96},
     {"ProgressRoadPointLevelView"sv, "method"sv, "ProgressRoadPointLevelView"sv, "public ProgressRoadPointLevelView() { }"sv, ""sv, 11, -1},
-    {"ProgressRoadPointLevelView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(丕七世丏万丙丅与丐 丞丈且一与丌且丝业) { }"sv, ""sv, 13, -1},
+    {"ProgressRoadPointLevelView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(丅丑丞与丁下丑丝丞 上丅丞世丁丒丕丆丒) { }"sv, ""sv, 13, -1},
 }};
 }

@@ -464,7 +464,7 @@ inline constexpr std::array<Declaration, 708> declarations{{
     {"System.Linq.Enumerable.<UnionIterator>d__71"sv, "property"sv, "System.Collections.Generic.IEnumerator<TSource>.Current"sv, "private override TSource System.Collections.Generic.IEnumerator<TSource>.Current"sv, ""sv, 1026, -1},
     {"System.Linq.Enumerable.<UnionIterator>d__71.System.Collections.Generic.IEnumerator<TSource>.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 11"sv, "[DebuggerHidden]"sv, 1029, -1},
     {"System.Linq.Enumerable.<UnionIterator>d__71"sv, "property"sv, "System.Collections.IEnumerator.Current"sv, "private override object System.Collections.IEnumerator.Current"sv, ""sv, 1032, -1},
-    {"System.Linq.Enumerable.<UnionIterator>d__71.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 238"sv, "[DebuggerHidden]"sv, 1035, -1},
+    {"System.Linq.Enumerable.<UnionIterator>d__71.System.Collections.IEnumerator.Current"sv, "accessor"sv, "get"sv, "private get { } //Length: 43"sv, "[DebuggerHidden]"sv, 1035, -1},
     {"System.Linq.Enumerable.<UnionIterator>d__71"sv, "method"sv, "<UnionIterator>d__71`1"sv, "public <UnionIterator>d__71`1(int <>1__state) { }"sv, "[DebuggerHidden]"sv, 1039, -1},
     {"System.Linq.Enumerable.<UnionIterator>d__71"sv, "method"sv, "<>m__Finally1"sv, "private void <>m__Finally1() { }"sv, ""sv, 1041, -1},
     {"System.Linq.Enumerable.<UnionIterator>d__71"sv, "method"sv, "<>m__Finally2"sv, "private void <>m__Finally2() { }"sv, ""sv, 1043, -1},

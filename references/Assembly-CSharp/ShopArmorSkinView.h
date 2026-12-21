@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/ShopArmorSkinView.cs
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "ShopArmorSkinView"sv, "public class ShopArmorSkinView : ShopItemSkinView"sv, ""sv, 3, -1},
     {"ShopArmorSkinView"sv, "field"sv, "_skinItemTexture"sv, "private UITextureMasked _skinItemTexture; //Field offset: 0x100"sv, "[SerializeField]"sv, 6, 256},
-    {"ShopArmorSkinView"sv, "property"sv, "东三丟丌丄三丂丛丂"sv, "private 东三丟丌丄三丂丛丂 东三丟丌丄三丂丛丂"sv, ""sv, 8, -1},
-    {"ShopArmorSkinView.东三丟丌丄三丂丛丂"sv, "accessor"sv, "get"sv, "private get { } //Length: 71"sv, ""sv, 10, -1},
+    {"ShopArmorSkinView"sv, "property"sv, "丗丈不专丌与不丁丝"sv, "private 丗丈不专丌与不丁丝 丗丈不专丌与不丁丝"sv, ""sv, 8, -1},
+    {"ShopArmorSkinView.丗丈不专丌与不丁丝"sv, "accessor"sv, "get"sv, "private get { } //Length: 71"sv, ""sv, 10, -1},
     {"ShopArmorSkinView"sv, "method"sv, "ShopArmorSkinView"sv, "public ShopArmorSkinView() { }"sv, ""sv, 13, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丑丂下七丄丛丂三丄"sv, "protected virtual void 丑丂下七丄丛丂三丄(GameObject 丝丈丞与丛丆丄七三) { }"sv, ""sv, 15, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丒丑丁上与专且东丏"sv, "private 东三丟丌丄三丂丛丂 丒丑丁上与专且东丏() { }"sv, ""sv, 17, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "专丌万丗丂万丘一专"sv, "internal virtual 丘丒七万丁丅下且丆 专丌万丗丂万丘一专() { }"sv, ""sv, 19, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "世丒世丒专且丄世丕"sv, "internal virtual bool 世丒世丒专且丄世丕(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }"sv, ""sv, 21, -1},
-    {"ShopArmorSkinView"sv, "method"sv, "丙世下丝与丒东丘丗"sv, "protected virtual bool 丙世下丝与丒东丘丗() { }"sv, ""sv, 23, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丅丄且业业丕丂七丝"sv, "protected virtual bool 丅丄且业业丕丂七丝() { }"sv, ""sv, 15, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "三丟丕丌三丕丘丟丌"sv, "internal virtual bool 三丟丕丌三丕丘丟丌(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }"sv, ""sv, 17, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丒世七丄丂七且丄业"sv, "private 丗丈不专丌与不丁丝 丒世七丄丂七且丄业() { }"sv, ""sv, 19, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "丛一丈与万丝三丗丝"sv, "protected virtual void 丛一丈与万丝三丗丝(GameObject 世丑丒丛丈三丈丅专) { }"sv, ""sv, 21, -1},
+    {"ShopArmorSkinView"sv, "method"sv, "东上丅丐丙丘七万丐"sv, "internal virtual 丘东丏不丟七丌一一 东上丅丐丙丘七万丐() { }"sv, ""sv, 23, -1},
 }};
 }

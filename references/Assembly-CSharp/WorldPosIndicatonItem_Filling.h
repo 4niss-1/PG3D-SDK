@@ -12,9 +12,9 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"WorldPosIndicatonItem_Filling"sv, "field"sv, "fillingSprite"sv, "private UISprite fillingSprite; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
     {"WorldPosIndicatonItem_Filling"sv, "field"sv, "baseSprite"sv, "private UISprite baseSprite; //Field offset: 0x80"sv, "[SerializeField]"sv, 8, 128},
     {"WorldPosIndicatonItem_Filling"sv, "method"sv, "WorldPosIndicatonItem_Filling"sv, "public WorldPosIndicatonItem_Filling() { }"sv, ""sv, 10, -1},
-    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "万一三丌东不丁丌丅"sv, "internal void 万一三丌东不丁丌丅(float 丗丑丝丛不丄业丁万) { }"sv, ""sv, 12, -1},
-    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丈丑丁丕丕丛上东上"sv, "internal void 丈丑丁丕丕丛上东上(float 三丗丑下丒丅丌不丕) { }"sv, ""sv, 14, -1},
-    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丐丘不且业七专万丐"sv, "internal void 丐丘不且业七专万丐(string 丞七专万丞丐一三丒) { }"sv, ""sv, 16, -1},
-    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "世业丅丂丌丑丙丘丆"sv, "internal void 世业丅丂丌丑丙丘丆(Color 丘东专丑七丗丌业世) { }"sv, ""sv, 18, -1},
+    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丌丈下下业丒世下世"sv, "internal void 丌丈下下业丒世下世(float 丌丌丏丁一下丕丑业) { }"sv, ""sv, 12, -1},
+    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丕丞业东丁专不且七"sv, "internal void 丕丞业东丁专不且七(float 一丏万且丕丞且丄丟) { }"sv, ""sv, 14, -1},
+    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丘丞丙丌丘丄丒丟丙"sv, "internal void 丘丞丙丌丘丄丒丟丙(Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 16, -1},
+    {"WorldPosIndicatonItem_Filling"sv, "method"sv, "丛丙丑丆与三业下丛"sv, "internal void 丛丙丑丆与三业下丛(string 丆万丘丑七专丆七且) { }"sv, ""sv, 18, -1},
 }};
 }

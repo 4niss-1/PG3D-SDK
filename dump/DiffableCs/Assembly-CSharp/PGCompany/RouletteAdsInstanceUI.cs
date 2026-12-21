@@ -13,56 +13,43 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 		public static Action<RouletteAdsCommonCellUI> <>9__37_3; //Field offset: 0x28
 		public static Action<RouletteAddProgressBarCellUI> <>9__38_1; //Field offset: 0x30
 		public static Action<RouletteAdsCommonCellUI> <>9__40_0; //Field offset: 0x38
-		public static Action<RouletteAdsCommonCellUI> <>9__46_0; //Field offset: 0x40
-		public static Action<RouletteAdsCommonCellUI> <>9__46_1; //Field offset: 0x48
-		public static Func<丗丞丌丞三丂丕专不, Boolean> <>9__53_0; //Field offset: 0x50
+		public static Action<RouletteAdsCommonCellUI> <>9__48_0; //Field offset: 0x40
+		public static Action<RouletteAdsCommonCellUI> <>9__48_1; //Field offset: 0x48
+		public static Func<七世上丛丛丞下丙业, Boolean> <>9__55_0; //Field offset: 0x50
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 丁丐丂上下三且一丕(RouletteAdsCommonCellUI cell) { }
+		internal void 一世业丝丛丝丌丘专(RouletteAdsCommonCellUI cell) { }
 
-		internal void 丅丞东一世丟七丌上(RouletteAddProgressBarCellUI ui) { }
+		internal void 丄不上业丟丟丕不丐(RouletteAdsCommonCellUI cell) { }
 
-		internal bool 丆且丐万丈东下万世(RouletteAdsCommonCellUI cellUI) { }
+		internal void 丈不与丄丙不丕万七(RouletteAddProgressBarCellUI cell) { }
 
-		internal void 万丁专丏丝东东丗东(RouletteAdsCommonCellUI ui) { }
+		internal void 下业丏七与不世东不(RouletteAdsCommonCellUI cell) { }
 
-		internal void 与一丏万三上下丆丏(RouletteAdsCommonCellUI cell) { }
+		internal bool 丌与丛丕且与丑万丗(七世上丛丛丞下丙业 cell) { }
 
-		internal void 丏下丄丄丂丌丄丌丁(RouletteAdsCommonCellUI cell) { }
+		internal void 丑七东丘上丑与丅世(RouletteAdsCommonCellUI cell) { }
 
-		internal bool 丐东丞且丙丁丆不不(丗丞丌丞三丂丕专不 cell) { }
+		internal void 丙丛丄一丂丈丏丏下(RouletteAdsCommonCellUI ui) { }
 
-		internal void 丗丐丅东七丘丅丂丂(RouletteAdsCommonCellUI cell) { }
+		internal bool 业不丑专丅丌丌丝世(RouletteAdsCommonCellUI cellUI) { }
 
-		internal void 世万丆丙丘丄丅丙丛(RouletteAdsCommonCellUI cell) { }
+		internal void 业丘丅东丈丑丕丕丟(RouletteAdsCommonCellUI cell) { }
 
-		internal void 丛专一丞下丘丐丆下(RouletteAddProgressBarCellUI cell) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丄丑丆业东丗七万丑
-	{
-		public List<丗丞丌丞三丂丕专不> spinResult; //Field offset: 0x10
-		public int currentRewardIndex; //Field offset: 0x18
-		public Func<RouletteAdsCommonCellUI, Boolean> <>9__2; //Field offset: 0x20
-
-		public 丄丑丆业东丗七万丑() { }
-
-		internal bool 丒丆专万七丟下三丌(RouletteAdsCommonCellUI x) { }
+		internal void 丛万上丅丒一丆丕丘(RouletteAddProgressBarCellUI ui) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 上丞丘丄丏丐且丙丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈七丞万丐丅丞三丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public RouletteAdsInstanceUI <>4__this; //Field offset: 0x20
-		private 世业丞专丌三万三丅 <status>5__2; //Field offset: 0x28
+		private 丆丟且丘万丏丘上丕 <status>5__2; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -77,7 +64,7 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上丞丘丄丏丐且丙丏(int <>1__state) { }
+		public 丈七丞万丐丅丞三丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -96,47 +83,20 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 下丘与丟专丄丕一业 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丈丒丗丘丅丁丙丛丛
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public int fromIndex; //Field offset: 0x20
-		public RouletteAdsInstanceUI <>4__this; //Field offset: 0x28
-		private int <currentIndex>5__2; //Field offset: 0x30
+		public List<七世上丛丛丞下丙业> spinResult; //Field offset: 0x10
+		public int currentRewardIndex; //Field offset: 0x18
+		public Func<RouletteAdsCommonCellUI, Boolean> <>9__2; //Field offset: 0x20
 
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
+		public 丈丒丗丘丅丁丙丛丛() { }
 
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 下丘与丟专丄丕一业(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
+		internal bool 丈丒东丈万七万丑下(RouletteAdsCommonCellUI x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 专丅东丝下丈一上丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三业丌丝东东丟上丞 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -158,7 +118,7 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 专丅东丝下丈一上丈(int <>1__state) { }
+		public 三业丌丝东东丟上丞(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -177,13 +137,53 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丝丈东丝业丅丗丈丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专上丄丅丑上丅下且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public List<丗丞丌丞三丂丕专不> spinResult; //Field offset: 0x20
+		public int fromIndex; //Field offset: 0x20
 		public RouletteAdsInstanceUI <>4__this; //Field offset: 0x28
-		private 丄丑丆业东丗七万丑 <>8__1; //Field offset: 0x30
+		private int <currentIndex>5__2; //Field offset: 0x30
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 专上丄丅丑上丅下且(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丘一丝丘业丏丈上丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public List<七世上丛丛丞下丙业> spinResult; //Field offset: 0x20
+		public RouletteAdsInstanceUI <>4__this; //Field offset: 0x28
+		private 丈丒丗丘丅丁丙丛丛 <>8__1; //Field offset: 0x30
 		private int <ind>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -199,7 +199,7 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丈东丝业丅丗丈丑(int <>1__state) { }
+		public 丘一丝丘业丏丈上丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -218,9 +218,9 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 与丞不丙丂不东七业; //Field offset: 0x0
-	internal List<RouletteAdsCommonCellUI> 三丟丄三丝东丝丟丁; //Field offset: 0x50
-	internal List<RouletteAddProgressBarCellUI> 东三丒丗丒万世丆丏; //Field offset: 0x58
+	private static Action 丐丌丌丘丂上万业丏; //Field offset: 0x0
+	internal List<RouletteAdsCommonCellUI> 丁万丘丄世万丆七丗; //Field offset: 0x50
+	internal List<RouletteAddProgressBarCellUI> 丅东丐丛丌万上上丞; //Field offset: 0x58
 	[SerializeField]
 	private List<UILabel> _availableSpinLabels; //Field offset: 0x60
 	[SerializeField]
@@ -271,12 +271,13 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 	private AudioClip dropClip; //Field offset: 0x118
 	[SerializeField]
 	private SimpleBunner infoBanner; //Field offset: 0x120
-	private 丙丟丛丂三上丂丕丐 丞丒业丞丝丟丏丝东; //Field offset: 0x128
-	private IDisposable 丅丞丁七万丄丌丈世; //Field offset: 0x130
-	private Coroutine 丞丛丟万丆且丄丐丒; //Field offset: 0x138
-	private Coroutine 丘世万一丛丛丘丈丟; //Field offset: 0x140
+	private 丒三世七丄不丈七且 东丕且丙丑不丞东丘; //Field offset: 0x128
+	private IDisposable 万下七丞丒丆丘丁丆; //Field offset: 0x130
+	private IDisposable 丘丑下专丝丝丑七丘; //Field offset: 0x138
+	private Coroutine 与一丝丝上丏丕一上; //Field offset: 0x140
+	private Coroutine 上上丏丙丛丛丐丏丄; //Field offset: 0x148
 
-	internal static event Action 与丞不丙丂不东七业
+	internal static event Action 丐丌丌丘丂上万业丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -284,7 +285,7 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	private List<RouletteAddProgressBarCellUI> 下世丆世丈丌世丘丘
+	private List<RouletteAddProgressBarCellUI> 下丆丂丈一丁丘丑丟
 	{
 		private get { } //Length: 126
 	}
@@ -305,51 +306,53 @@ internal sealed class RouletteAdsInstanceUI : PGBehaviour
 
 	public void U_Spin() { }
 
-	[IteratorStateMachine(typeof(丝丈东丝业丅丗丈丑))]
-	private IEnumerator 一丒丐下与丁不丏丅(List<丗丞丌丞三丂丕专不> 丁丅丞丙丐七万丗三) { }
+	[IteratorStateMachine(typeof(丘一丝丘业丏丈上丛))]
+	private IEnumerator 丁不丆丛世下丞丕业(List<七世上丛丛丞下丙业> 丘丙不丄丏丒丛下业) { }
+
+	private void 丂丘上下万与丘一东(List<七世上丛丛丞下丙业> 丘丙不丄丏丒丛下业) { }
+
+	private void 七丏一东与丈且业三() { }
 
 	[CompilerGenerated]
-	private void 丁丌丒七丆下丁丗丙(UILabel 丏丂与下一丏上丑丒) { }
+	internal static void 七丝丈丌丕丕丙丗丕(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丆世下丗下丙丙丂丄() { }
 
 	[CompilerGenerated]
-	internal static void 丁东丏丝丕一丆丐丟(Action 丞丟丙丅下万丒丙七) { }
-
-	private List<RouletteAddProgressBarCellUI> 丁丝丗三世丛丂一丘() { }
-
-	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
-
-	private void 七丘丝丛丅业三丆丂(string 且下世丛东丝丟丘丂, AdInfo 三万丏专下丝丒丛丄) { }
-
-	private void 丅业丌丕下不丅上丙(List<丗丞丌丞三丂丕专不> 丁丅丞丙丐七万丗三) { }
-
-	[IteratorStateMachine(typeof(上丞丘丄丏丐且丙丏))]
-	private IEnumerator 万丄丙三世与丈丘丙() { }
+	internal static void 万丕东丌不且丙不东(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 三一丄丆丌丂丂丏丗(List<丗丞丌丞三丂丕专不> 丁丅丞丙丐七万丗三) { }
+	private void 上一丈丌丅丏万三丙(UILabel 七万丆东丒丂丐丈丂) { }
 
-	private void 不丈丕丅三丞丆丝丞(丑业丅丙丟丘丄东七 丕世上丌丆丌丑丆且) { }
+	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
 
-	[IteratorStateMachine(typeof(专丅东丝下丈一上丈))]
-	private IEnumerator 丐丗不丘丈丌丒上三(int 丛下业三专与上丘业, int 丛业丏丝丄丙丆丏七) { }
+	private List<RouletteAddProgressBarCellUI> 下丆万一不世丒丝丌() { }
 
-	private void 丑丌丌丗丆丌上业业() { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 丒与丙业丑丒七丏丟() { }
+	private void 下丞万上世万丂且与(string 三丝丈一东丒丄丆世, AdInfo 东业丘东且与丂丏丘) { }
 
 	[CompilerGenerated]
-	internal static void 丕丐丐丅不丂与丞丁(Action 丞丟丙丅下万丒丙七) { }
+	private void 丏丆不丆与丛丑丝丅(List<七世上丛丛丞下丙业> 丘丙不丄丏丒丛下业) { }
 
-	internal void 世丅专与且万丌丗七(丙丟丛丂三上丂丕丐 七东丗丏丄丙专丅丂) { }
+	[IteratorStateMachine(typeof(三业丌丝东东丟上丞))]
+	private IEnumerator 丐丛丂丕丞七丗上世(int 丞专丁丅丆不丌丅且, int 下丝丈三丗丞丟且丛) { }
 
-	private void 东丙丘业七业丈万丆() { }
+	private void 丑上且与丛与丐业三(丞七专丟丈丞丙丂丝 丅丆丏丄七丂丑世七) { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
+	private void 专下丑丑且与丝与丆() { }
+
+	[IteratorStateMachine(typeof(专上丄丅丑上丅下且))]
+	private IEnumerator 专专丑丝下丘丘丘丐(int 丞专丁丅丆不丌丅且) { }
+
+	private void 且丞丟丞一一丞丈七() { }
 
 	[CompilerGenerated]
-	private void 东东上上业三丝丈一() { }
+	private void 世业丞丛丈丑三且丆() { }
 
-	[IteratorStateMachine(typeof(下丘与丟专丄丕一业))]
-	private IEnumerator 丟一丙上丕与万万丁(int 丛下业三专与上丘业) { }
+	internal void 丘丅业丅不丑丟丗丟(丒三世七丄不丈七且 万丞丈东七丆丘三三) { }
+
+	[IteratorStateMachine(typeof(丈七丞万丐丅丞三丕))]
+	private IEnumerator 丙专万丈丘与丛丒丁() { }
 
 }

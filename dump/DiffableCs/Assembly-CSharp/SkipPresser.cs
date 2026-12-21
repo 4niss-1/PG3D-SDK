@@ -3,10 +3,10 @@
 public sealed class SkipPresser : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丕丞丂与东丗丕丐丑; //Field offset: 0x0
+	private static Action 万丟丒丈丈三世丑专; //Field offset: 0x0
 	public GameObject windowAnchor; //Field offset: 0x20
 
-	internal static event Action 丕丞丂与东丗丕丐丑
+	internal static event Action 万丟丒丈丈三世丑专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -19,9 +19,9 @@ public sealed class SkipPresser : MonoBehaviour
 	private void Start() { }
 
 	[CompilerGenerated]
-	internal static void 万丟丄一丌丐丘丟丂(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丁下世丗三丛三丄丒(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 三专与丛丂丁丟不万(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丘上丘丐丘丂与丒专(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

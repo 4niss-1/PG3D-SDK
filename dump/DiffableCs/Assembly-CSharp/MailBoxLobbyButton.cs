@@ -17,8 +17,8 @@ internal sealed class MailBoxLobbyButton : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丅下世丄丟丘与丐丑() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 东丆不上丘丆丝七丒() { }
 
 }

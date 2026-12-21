@@ -5,10 +5,10 @@ public class GoMapInEndGame : MonoBehaviour
 	public int mapIndex; //Field offset: 0x20
 	public UITexture mapTexture; //Field offset: 0x28
 	public UILabel mapLabel; //Field offset: 0x30
-	private float 丝万专万丙上不丁丌; //Field offset: 0x38
-	private bool 专丈丂丙不业丒丏且; //Field offset: 0x3C
+	private float 丞丙丈丒不丐丏丂丂; //Field offset: 0x38
+	private bool 三丝丅下世丙专丅三; //Field offset: 0x3C
 
-	public bool 丏丌业丂丂丅与一东
+	public bool 下丂丂三且丙三下丝
 	{
 		 get { } //Length: 5
 		 set { } //Length: 4
@@ -22,10 +22,10 @@ public class GoMapInEndGame : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void SetMap(SceneInfo 东世丄业专丟下丘丕) { }
+	public void SetMap(SceneInfo 丕丁丕丏丒丏下业丒) { }
 
 	private void Start() { }
 
-	protected void 与业丟丞下万丏丆丝(bool 丞丟丙丅下万丒丙七) { }
+	protected void 丙上丟东丈三业丙七(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

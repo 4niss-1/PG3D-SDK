@@ -4,7 +4,7 @@ public sealed class HealEffectsController : PGBehaviour
 {
 	public class NamedHealEffect
 	{
-		public 丙不丄丗丐丗东与三 name; //Field offset: 0x10
+		public 丐丆丙万专丞丕丄世 name; //Field offset: 0x10
 		public PlayGadgetSFX effect; //Field offset: 0x18
 
 		public NamedHealEffect() { }
@@ -18,12 +18,12 @@ public sealed class HealEffectsController : PGBehaviour
 
 	public HealEffectsController() { }
 
-	internal void 丁丗七丈上丁且七与(丙不丄丗丐丗东与三 丝丙且丂东丏与丄丟) { }
+	private void 丁丟七万业丌丝丞丏() { }
 
-	private PlayGadgetSFX 丂丝丝丞丗丌东丙七(丙不丄丗丐丗东与三 丝丙且丂东丏与丄丟) { }
+	internal void 丏万上下不丙丑七丈(丐丆丙万专丞丕丄世 丑世丆专三丅东丟丅) { }
 
-	internal void 丕且下不专不且丟丕(WeaponSounds 丒一一丂世业丒丘不) { }
+	private PlayGadgetSFX 丗丂丁不丌七丞且下(丐丆丙万专丞丕丄世 丑世丆专三丅东丟丅) { }
 
-	private void 丞丞丂丆下下丁丁与() { }
+	internal void 且丈丞丘丝丆万与上(WeaponSounds 丌丅不下丐七丆丑丞) { }
 
 }

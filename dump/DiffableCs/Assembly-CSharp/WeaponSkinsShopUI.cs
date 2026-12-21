@@ -12,51 +12,51 @@ public class WeaponSkinsShopUI : SelectableButtonController
 
 		public <>c() { }
 
-		internal int 丆丅七丂上丘丆丏丙(WeaponSkinSettings x) { }
+		internal int 且七丆下下丆丅丅不(WeaponSkinSettings x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丏与丑下东丑丁丈
+	private sealed class 丈丒丗丘丅丁丙丛丛
 	{
 		public WeaponSkinsShopUI <>4__this; //Field offset: 0x10
-		public 丘丒七万丁丅下且丆 price; //Field offset: 0x18
+		public 一丟丙与丝丛不丈且 item; //Field offset: 0x18
 
-		public 万丏与丑下东丑丁丈() { }
+		public 丈丒丗丘丅丁丙丛丛() { }
 
-		internal void 丏丂丝万丞丝丗丅世() { }
+		internal void 丁一且丛丕丆丐上东() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 且丞丙丅丌丑丞丙丏
+	private sealed class 丗万专丕丕与三丟七
 	{
-		public 丟七世丄一世一丘上 itemBase; //Field offset: 0x10
+		public 一丟丙与丝丛不丈且 itemBase; //Field offset: 0x10
 
-		public 且丞丙丅丌丑丞丙丏() { }
+		public 丗万专丕丕与三丟七() { }
 
-		internal void 不丛东丈丕丙与丗丁(GameLoopSpriteOnButton x) { }
+		internal void 丅三丅丕丞丁不与三(GameLoopSpriteOnButton x) { }
 
-		internal void 丏东丕专且丏世丛丞(GameLoopSpriteOnButton x) { }
+		internal void 上业下丂且丈业丂丞(GameLoopSpriteOnButton x) { }
 
-		internal void 丞丑世丟专丐丙上万(GameLoopSpriteOnButton x) { }
+		internal void 丟三专丆丈丁丁一不(GameLoopSpriteOnButton x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丞一丙丁丟丐丁一七
+	private sealed class 丗不业万丏专三丟丞
 	{
 		public WeaponSkinsShopUI <>4__this; //Field offset: 0x10
-		public 丟七世丄一世一丘上 item; //Field offset: 0x18
+		public 丘东丏不丟七丌一一 price; //Field offset: 0x18
 
-		public 丞一丙丁丟丐丁一七() { }
+		public 丗不业万丏专三丟丞() { }
 
-		internal void 一万丕丟业丅世丑东() { }
+		internal void 丅专丒业与丘丟丁丞() { }
 
 	}
 
-	private 不业业一丈三丒丑与 东三丌丛三上丛丞丒; //Field offset: 0x68
-	private ShopItemSkinView 东丆丝丌丅丟专业丁; //Field offset: 0x70
+	private 丆丅三丈不丘丅丙丂 万丄东上丙丌丆丌丙; //Field offset: 0x68
+	private ShopItemSkinView 丄丈丞丄丐三丆丈万; //Field offset: 0x70
 	[SerializeField]
 	private bool selectOnShow; //Field offset: 0x78
 	[SerializeField]
@@ -114,8 +114,8 @@ public class WeaponSkinsShopUI : SelectableButtonController
 	private ScrollViewHelper scrollViewHelper; //Field offset: 0x148
 	[SerializeField]
 	private UIPlaySound buySound; //Field offset: 0x150
-	private 丟七世丄一世一丘上 且专丆与丞丐业且丑; //Field offset: 0x158
-	private 丝丁丐世上丟下丁丙 与丈东业上万七丑丞; //Field offset: 0x160
+	private 一丟丙与丝丛不丈且 丙丏丟丞丕丏丟不丙; //Field offset: 0x158
+	private 丗丑丆东丑世不丆丛 万丝丂丟丁不丐丟不; //Field offset: 0x160
 
 	public WeaponSkinsShopUI() { }
 
@@ -131,45 +131,45 @@ public class WeaponSkinsShopUI : SelectableButtonController
 
 	public void OnUnequipSkinPressed() { }
 
-	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
+	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
 
 	public void SetDefault() { }
 
-	private void 丄丈丛丙丄丕一七与() { }
+	private void 七上业丐丟丈丕万万(七丌万不七丕丌且丈 丑三丌丙丒专三专万) { }
 
-	private void 丅丈下丅丟丂丆丏丄(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
-
-	private void 万丒万丝丒与丒一丅(七丌丆一丒上一丏丕 丅丕丛丒万丒丐丐丛) { }
-
-	private void 三丗不三丞上且丑丌(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
-
-	private void 丌丗丒三与丅丆丛丐() { }
-
-	private void 不丑丏丞七丗丌丈丂(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }
-
-	private ShopItemSkinView 丏丂丅且丁丝下丂与() { }
-
-	private void 丐上东丐万世丑丘丅(丟七世丄一世一丘上 一丒不万丕丟丞丆丆 = null) { }
+	private void 丄下丒丐丛东下不丏(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }
 
 	[CompilerGenerated]
-	private void 专丙丗丙专丌世世不() { }
+	private void 丄丑不丈专丗丗丂与() { }
 
-	private void 丗丏丅丏丘下三万一() { }
+	private void 上不上丝丝丐丂七丑(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业 = null) { }
 
-	private void 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	internal void 丌东丆丄丞世丞丐丛(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	private void 世上丞东一世丞丅万(七丌丆一丒上一丏丕 丅丕丛丒万丒丐丐丛, GameplayLoopType 世丛丙丆丙三且业丙) { }
+	internal void 丌丞丌丌丝丄三不丈(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }
 
-	internal void 丙丏丄丁丏丅丏丒丏(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }
+	private void 不丅丝丟七丕不丑丄(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	private void 业丐丘丞丆丌东业一() { }
+	private void 与丞上一且专丑丈业(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	private static 丄万丈世丄业丂丅与 东下东一不上丏业丐(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }
+	private void 丏丛丒七丝丝丅丞且() { }
 
-	private void 丝丈业东且丏与不丟() { }
+	private void 专丌丝丒丘丝一丗业() { }
 
-	internal void 丞丗丕丐丝丝丂丞丒(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	private void 丗世业丄丕业丝七东(丗丑丆东丑世不丆丛 丛下一丗一丆丕七丗) { }
 
-	private void 丞丙丛七丆丛业丂丁(丝丁丐世上丟下丁丙 丅丒丅丆上不丄与万) { }
+	private void 丗丟丄万且丕世丐下() { }
+
+	private void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
+
+	private static 丅丅下不下世丅丁专 业丈上七不丝世丞一(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }
+
+	private void 业丘丕上丄与专丞东() { }
+
+	private void 东丅丆七丐与丞三下() { }
+
+	private void 东丅东丄丅丒下丆业(七丌万不七丕丌且丈 丑三丌丙丒专三专万, GameplayLoopType 丟丅三丅一丈七丐丞) { }
+
+	private ShopItemSkinView 丞丞丕业丌丏不丒不() { }
 
 }

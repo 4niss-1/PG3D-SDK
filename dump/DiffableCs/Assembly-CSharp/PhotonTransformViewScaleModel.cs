@@ -2,7 +2,7 @@
 
 public class PhotonTransformViewScaleModel
 {
-	internal enum 丏丐丕不七丈丐丏丌 : int
+	internal enum 与丆世丞东业丏丐丛 : int
 	{
 		Disabled = 0,
 		MoveTowards = 1,
@@ -10,7 +10,7 @@ public class PhotonTransformViewScaleModel
 	}
 
 	public bool SynchronizeEnabled; //Field offset: 0x10
-	public 丏丐丕不七丈丐丏丌 InterpolateOption; //Field offset: 0x14
+	public 与丆世丞东业丏丐丛 InterpolateOption; //Field offset: 0x14
 	public float InterpolateMoveTowardsSpeed; //Field offset: 0x18
 	public float InterpolateLerpSpeed; //Field offset: 0x1C
 

@@ -18,7 +18,7 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"ImposterVoteChatMessageUi"sv, "field"sv, "_aliveBackgroundWidget"sv, "private UIWidget _aliveBackgroundWidget; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
     {"ImposterVoteChatMessageUi"sv, "field"sv, "_ghostBackgroundWidget"sv, "private UIWidget _ghostBackgroundWidget; //Field offset: 0x88"sv, "[SerializeField]"sv, 20, 136},
     {"ImposterVoteChatMessageUi"sv, "method"sv, "ImposterVoteChatMessageUi"sv, "public ImposterVoteChatMessageUi() { }"sv, ""sv, 22, -1},
-    {"ImposterVoteChatMessageUi"sv, "method"sv, "丐丘一七业丏世丆丅"sv, "internal UIWidget 丐丘一七业丏世丆丅() { }"sv, ""sv, 24, -1},
-    {"ImposterVoteChatMessageUi"sv, "method"sv, "业万丝不一东丝世万"sv, "internal void 业万丝不一东丝世万(丁丆下且丐上丛丌上 丑业东丅丞丙万丘业) { }"sv, ""sv, 26, -1},
+    {"ImposterVoteChatMessageUi"sv, "method"sv, "丑世七东丂丝丘上且"sv, "internal UIWidget 丑世七东丂丝丘上且() { }"sv, ""sv, 24, -1},
+    {"ImposterVoteChatMessageUi"sv, "method"sv, "东丆丅丗丒丐三丅丐"sv, "internal void 东丆丅丗丒丐三丅丐(且上丙丞丘丑三世专 丄且丝丑丙丐丅下丑) { }"sv, ""sv, 26, -1},
 }};
 }

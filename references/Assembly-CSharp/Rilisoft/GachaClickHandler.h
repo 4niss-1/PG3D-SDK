@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/GachaClickHandler.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"Rilisoft"sv, "class"sv, "GachaClickHandler"sv, "internal class GachaClickHandler : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.GachaClickHandler"sv, "field"sv, "丞丞丂丏七丛丝世丘"sv, "private static GachaClickHandler 丞丞丂丏七丛丝世丘; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"Rilisoft.GachaClickHandler"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static GachaClickHandler 丑一三丏不丞上丅万"sv, ""sv, 7, -1},
-    {"Rilisoft.GachaClickHandler.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, ""sv, 9, -1},
+    {"Rilisoft.GachaClickHandler"sv, "field"sv, "丞世世丟丐下丛丒丌"sv, "private static GachaClickHandler 丞世世丟丐下丛丒丌; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"Rilisoft.GachaClickHandler"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static GachaClickHandler 下专专丆丞下东丂万"sv, ""sv, 7, -1},
+    {"Rilisoft.GachaClickHandler.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 54"sv, ""sv, 9, -1},
     {"Rilisoft.GachaClickHandler"sv, "method"sv, "GachaClickHandler"sv, "public GachaClickHandler() { }"sv, ""sv, 12, -1},
     {"Rilisoft.GachaClickHandler"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"Rilisoft.GachaClickHandler"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 16, -1},
     {"Rilisoft.GachaClickHandler"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 18, -1},
-    {"Rilisoft.GachaClickHandler"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static GachaClickHandler 丌丗丆丌不丑丝世下() { }"sv, ""sv, 20, -1},
+    {"Rilisoft.GachaClickHandler"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static GachaClickHandler 专丅丈丅丗七一丕丛() { }"sv, ""sv, 20, -1},
 }};
 }

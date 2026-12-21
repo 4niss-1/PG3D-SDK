@@ -11,9 +11,9 @@ internal sealed class LootBoxClanPromotionUpdater : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
-	private bool 七丟且丌且下一丆丗(丁万丟丒丒丕一丂丝 丛丟丆丅丆丞丟丗丁) { }
+	private void 世丗与丈上丙一丝专() { }
 
-	private void 丝丘丘三世丙丏丝丒() { }
+	[CompilerGenerated]
+	private bool 业东世且丐丆丁万下(丗丕一万三丘丏丄丕 且三业与丅一丐丒丝) { }
 
 }

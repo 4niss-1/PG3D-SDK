@@ -6,24 +6,31 @@ public class GuiLocalizationApplyer : GuiApplyer
 	[SerializeField]
 	private UILabel ressiver; //Field offset: 0x30
 	public string lockKey; //Field offset: 0x38
-	private string 不丏一世七一丂丐丁; //Field offset: 0x40
-	private string 丑业丛不上与业业丈; //Field offset: 0x48
-	private string 专丂世不业丞不丄三; //Field offset: 0x50
+	private string 业丈一丛丏丏丞丐丂; //Field offset: 0x40
+	private string 丅丈与且且丂与与不; //Field offset: 0x48
+	private bool 七丞且专丗丐万丏东; //Field offset: 0x50
+	private string 丛丂丐丁东丑三丙业; //Field offset: 0x58
+	private string 东丏丑丆与且三丄业; //Field offset: 0x60
+	private string 丗丆丕丛丌上且丏丕; //Field offset: 0x68
 
 	public GuiLocalizationApplyer() { }
 
-	protected virtual void 丁一丟丁不丙丙七丗() { }
+	internal virtual bool 丆丗丛上丝丆丞下丅() { }
 
-	internal void 上丗丐不下丘世万丄() { }
+	internal void 三丘一与丞丅丕丄丄(string 业丂丈丟一丛丑丂世) { }
 
-	internal string 与与世丘丙万丟丄一() { }
+	internal string 与下丙丆与且与丆东() { }
 
-	private void 专上丐一丐三丗丑专() { }
+	private void 丒丟万丙与丌丛丌且() { }
 
-	internal void 且不不丙专上丆丁丈(string 丒下丏丅丝世丗丟丂) { }
+	protected virtual void 且七丗丄丆丆专丐丏() { }
 
-	internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }
 
-	internal virtual bool 世且不丕丟万世丐三() { }
+	internal void 丞丘丏丟丁丘丝且丏() { }
+
+	internal void 丞丘丏丟丁丘丝且丏(丒丛丛丕世七丈丌丂 丅且下丛一丏世丗不) { }
+
+	private void 丟丒上丌三丘丌丐丂() { }
 
 }

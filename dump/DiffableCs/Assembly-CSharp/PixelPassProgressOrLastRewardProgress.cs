@@ -20,9 +20,9 @@ internal sealed class PixelPassProgressOrLastRewardProgress : PGBehaviour
 	private List<GameObject> enableIfLastCell; //Field offset: 0x88
 	[SerializeField]
 	private TimerUI _timerUI; //Field offset: 0x90
-	private 丕丞丙丆专七且丁丝 丈丂丞业丑上丞丑丒; //Field offset: 0x98
+	private 三丝七专业七七丛丆 丟万丘业下下丂丑丘; //Field offset: 0x98
 
-	internal 丕丞丙丆专七且丁丝 丕丌丗丑丅万丗丗且
+	internal 三丝七专业七七丛丆 丛丐专丝丕东一且万
 	{
 		internal get { } //Length: 8
 	}
@@ -33,12 +33,12 @@ internal sealed class PixelPassProgressOrLastRewardProgress : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈丗丝世业丝丂上上(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }
+	private void 七丄专丏丞一上丌万(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
 
-	internal 丕丞丙丆专七且丁丝 下丝丈丂专丗丈丈世() { }
+	internal 三丝七专业七七丛丆 万一丕丁丛专丘丕丒() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(丕丞丙丆专七且丁丝 丄与丞七丐丗丆丘丂) { }
+	internal void 丘丅业丅不丑丟丗丟(三丝七专业七七丛丆 丗丐不丞丗三丞丈丙) { }
 
 }

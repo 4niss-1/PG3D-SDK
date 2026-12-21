@@ -21,10 +21,10 @@ internal sealed class GMHTournamentLeagueCellView : MonoBehaviour
 	[SerializeField]
 	private float lockedIconAlpha; //Field offset: 0x60
 	[CompilerGenerated]
-	private Action<丘丅丒丛下丄丝不丐> 丄世丐丂不不丘丟丒; //Field offset: 0x68
-	private 丘丅丒丛下丄丝不丐 业丛丗丈丞丈丌一丝; //Field offset: 0x70
+	private Action<与丆丙三与三丐下万> 一与下丈丑业丟丙丌; //Field offset: 0x68
+	private 与丆丙三与三丐下万 七丅业世丝丒世上与; //Field offset: 0x70
 
-	internal event Action<丘丅丒丛下丄丝不丐> 丄世丐丂不不丘丟丒
+	internal event Action<与丆丙三与三丐下万> 一与下丈丑业丟丙丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -37,11 +37,11 @@ internal sealed class GMHTournamentLeagueCellView : MonoBehaviour
 	public void U_Tap() { }
 
 	[CompilerGenerated]
-	internal void 丏丘丟三专丈丙丞万(Action<丘丅丒丛下丄丝不丐> 丞丟丙丅下万丒丙七) { }
-
-	internal void 世丅专与且万丌丗七(丘丅丒丛下丄丝不丐 不丒不丈万丁丏丒下, bool 下丆丏丈三丝且上丟, bool 丙世丌丐丙上七丂丝) { }
+	internal void 丄丏丐且丙丅下七丗(Action<与丆丙三与三丐下万> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 东上业三与丅且上且(Action<丘丅丒丛下丄丝不丐> 丞丟丙丅下万丒丙七) { }
+	internal void 丐下丝丆丑且丘丏下(Action<与丆丙三与三丐下万> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(与丆丙三与三丐下万 丘丝丌丝下丅丆丙丗, bool 万且世丞丘丛下与且, bool 丛下不丅丏丌东丐上) { }
 
 }

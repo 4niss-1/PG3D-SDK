@@ -2,7 +2,7 @@
 
 public class BulletStackController : MonoBehaviour
 {
-	internal static BulletStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static BulletStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	[SerializeField]
 	private int prefabsCount; //Field offset: 0x20
 	[SerializeField]
@@ -10,19 +10,19 @@ public class BulletStackController : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private Transform[] bulletStacks; //Field offset: 0x30
-	private GameObject[][] 丝万丗业下丅一上业; //Field offset: 0x38
-	private Int32[] 丑丅丂三丙丙丏丈丟; //Field offset: 0x40
+	private GameObject[][] 不丂丅丆丗丟且世丈; //Field offset: 0x38
+	private Int32[] 与丐上丁丐且丟不东; //Field offset: 0x40
 
 	public BulletStackController() { }
 
 	private void Awake() { }
 
-	public GameObject GetCurrentBullet(int 丐丄丈业丆七丆不丕 = 0) { }
+	public GameObject GetCurrentBullet(int 丟丆丆丐丝丙万丑且 = 0) { }
 
 	private void OnDestroy() { }
 
 	private void Start() { }
 
-	private void 丄丗七专业与业万上(int 东三丑丗丟丟丑丘与, Transform 七业丌丘丛丌丈丑三) { }
+	private void 三不与丂丒与且业丅(int 丄三东丂丘丅丅丄一, Transform 丆丞丗专下专与不且) { }
 
 }

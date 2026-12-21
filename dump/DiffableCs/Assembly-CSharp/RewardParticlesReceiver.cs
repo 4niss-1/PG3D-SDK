@@ -3,7 +3,7 @@
 internal sealed class RewardParticlesReceiver : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下不丘丁下丂丅丘丝 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专万丟七丞丕丗一丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下不丘丁下丂丅丘丝(int <>1__state) { }
+		public 专万丟七丞丕丗一丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,17 +41,17 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private Action 丑万上丒万丏丕与丝; //Field offset: 0x50
+	private Action 与丌丅东丏丂丐丆丆; //Field offset: 0x50
 	[SerializeField]
 	private GameObject enableOnRecive; //Field offset: 0x58
 	[SerializeField]
 	internal SimpleTweenePlayer onReciveAnimation; //Field offset: 0x60
 	[SerializeField]
 	private float enableTime; //Field offset: 0x68
-	private float 世上丐丁丒丕一东专; //Field offset: 0x6C
-	private Coroutine 丑三丅丄丑东丄一且; //Field offset: 0x70
+	private float 丕丅不丏七丘丌东下; //Field offset: 0x6C
+	private Coroutine 上丐一与万丏丒丙丅; //Field offset: 0x70
 
-	internal event Action 丑万上丒万丏丕与丝
+	internal event Action 与丌丅东丏丂丐丆丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -65,19 +65,19 @@ internal sealed class RewardParticlesReceiver : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 万东丆业业万万不丝() { }
-
-	private void 三丛七丂不丞三丄丛() { }
-
-	[IteratorStateMachine(typeof(下不丘丁下丂丅丘丝))]
-	private IEnumerator 丒丆丏丟丂丙与丞三() { }
+	[IteratorStateMachine(typeof(专万丟七丞丕丗一丑))]
+	private IEnumerator 丄丝东丏上不下东丒() { }
 
 	[CompilerGenerated]
-	internal void 且丛上下七丄丞丆丆(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丈世东丂丈丕不丝丙(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 东丅丕丛丑丗丏丝世(RewardParticle 丒丈丝上丝丝业上丆) { }
+	private void 丒丝一业丘丕万丁丒() { }
+
+	internal void 丗丕丅东丁丂丈下丞(RewardParticle 丟万丈丆丛与丝东丂) { }
 
 	[CompilerGenerated]
-	internal void 丟丂丙丛业丆与丞东(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丛丛上业丒丙七丕丐(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丞业丘丙丅世丛丟丂() { }
 
 }

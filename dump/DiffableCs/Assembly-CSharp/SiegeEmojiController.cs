@@ -9,8 +9,8 @@ public class SiegeEmojiController : EmojiController
 
 	protected virtual void Update() { }
 
-	protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }
+	protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }
 
-	internal virtual bool 丏丛丆丈丌丆丁丗业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }
+	internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }
 
 }

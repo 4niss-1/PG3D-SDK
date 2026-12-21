@@ -1,20 +1,20 @@
 //Type is in global namespace
 
 [RequireComponent(typeof(PhotonView))]
-public class OnAwakeUsePhotonView : MonoBehaviour, 丌三业丗丞与丕下丅
+public class OnAwakeUsePhotonView : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 
 	public OnAwakeUsePhotonView() { }
 
 	private void Awake() { }
 
-	[业丟世丏丈丆东丐丒]
+	[丝丝丙且上专专七丑]
 	internal void OnAwakeRPC() { }
 
-	[业丟世丏丈丆东丐丒]
-	internal void OnAwakeRPC(byte 世丑万且三不丑丘丂) { }
+	[丝丝丙且上专专七丑]
+	internal void OnAwakeRPC(byte 丞世丕丆丘万七业不) { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	private void Start() { }
 

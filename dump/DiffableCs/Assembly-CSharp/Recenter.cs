@@ -3,13 +3,13 @@
 public class Recenter : MonoBehaviour
 {
 	public UICenterOnChild centerOnChildScript; //Field offset: 0x20
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	public int nextChild; //Field offset: 0x28
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	public int prevChild; //Field offset: 0x2C
 
 	public Recenter() { }
 
-	public void CenterOn(int 业万下与丐丂丏丂丟) { }
+	public void CenterOn(int 丑丈丗丑万东丒与不) { }
 
 }

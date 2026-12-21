@@ -1032,7 +1032,7 @@ public static class Enumerable
 		private override object System.Collections.IEnumerator.Current
 		{
 			[DebuggerHidden]
-			private get { } //Length: 238
+			private get { } //Length: 43
 		}
 
 		[DebuggerHidden]

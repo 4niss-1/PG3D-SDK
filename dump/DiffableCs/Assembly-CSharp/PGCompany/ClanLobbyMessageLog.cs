@@ -6,13 +6,13 @@ public class ClanLobbyMessageLog : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丁一丐专丝丄丐世不, Boolean> <>9__8_0; //Field offset: 0x8
+		public static Func<丏上丄业丒一世丘丕, Boolean> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丐丅三一丏丝丏专丕(丁一丐专丝丄丐世不 x) { }
+		internal bool 万不一丘七丟七三丞(丏上丄业丒一世丘丕 x) { }
 
 	}
 
@@ -24,7 +24,7 @@ public class ClanLobbyMessageLog : PGBehaviour
 	private ClanLobbyMessageLogEntryView _closedMessageLogView; //Field offset: 0x60
 	[SerializeField]
 	private DynamicStringWrapGrid _openMessageLogGrid; //Field offset: 0x68
-	private bool 专丅三丏丟三且丄下; //Field offset: 0x70
+	private bool 丒丛丛丕丒世业丐丒; //Field offset: 0x70
 
 	public ClanLobbyMessageLog() { }
 
@@ -36,10 +36,10 @@ public class ClanLobbyMessageLog : PGBehaviour
 
 	public void U_OpenLog() { }
 
-	private void 下丟丌下丁一丟与丛() { }
+	private void 丏丂丒丛丞丙专丅丅() { }
 
-	private void 丏丆丒丘三丑丙不丑(bool 下专七七丙业丏丛丞) { }
+	private void 丘丘丑丐丗丏丆丁丗(bool 上丐丄丈丟丁下丐丈) { }
 
-	private void 丘丂东丟专丐丗丌专() { }
+	private void 丟丁丂丈丝丝不专丆() { }
 
 }

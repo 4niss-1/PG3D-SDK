@@ -6,13 +6,13 @@ public class ContinuousTrail : MonoBehaviour
 	private LineRenderer lineRenderer; //Field offset: 0x20
 	[SerializeField]
 	private float maxDistance; //Field offset: 0x28
-	private Transform 丌丘丁丙丁丞上丁丞; //Field offset: 0x30
-	private Transform 丝丞东丌丅与专丘丒; //Field offset: 0x38
-	private bool 丏业专三业一且丛丂; //Field offset: 0x40
-	private Vector3 业丑丙丐丄丐丄七丐; //Field offset: 0x44
-	private Vector3[] 专丑且业丗丐丈丏万; //Field offset: 0x50
-	private Camera 丘东丑一丛上丘世世; //Field offset: 0x58
-	private Camera 丐丐丕万丒丌七万丈; //Field offset: 0x60
+	private Transform 丏丛不丂丗丙东且丛; //Field offset: 0x30
+	private Transform 东七七下丘且与业丁; //Field offset: 0x38
+	private bool 丛丗丐三丝三业业下; //Field offset: 0x40
+	private Vector3 丒三丟万丅丛丘丂业; //Field offset: 0x44
+	private Vector3[] 丛丟业丘一丆下丈且; //Field offset: 0x50
+	private Camera 一专丘一下丟与下三; //Field offset: 0x58
+	private Camera 丕丄丘七与丛世丛丈; //Field offset: 0x60
 
 	public ContinuousTrail() { }
 
@@ -22,12 +22,12 @@ public class ContinuousTrail : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private Vector3 丆丞专丙丑东且丄丄() { }
+	internal void 不丏丈丆丛丛丗业丕(Transform 丘丞丏下且丛丒上丈, Transform 丟丛上丗三丒丗丘丁, float 且丙丈丟丂三丗丈丈) { }
 
-	internal void 业丈与丝丆丐丝丟且(Transform 且丆丑不丄且丂东与, Transform 丌丆丆丘丞丁一丘且, float 丗丒业东丂一世七业) { }
+	internal void 不丏丈丆丛丛丗业丕(Transform 丘丞丏下且丛丒上丈, Transform 丟丛上丗三丒丗丘丁) { }
 
-	internal void 业丈与丝丆丐丝丟且(Transform 且丆丑不丄且丂东与, Transform 丌丆丆丘丞丁一丘且) { }
+	private Vector3 业专丂丌丛且专丕业() { }
 
-	internal void 丞东丛丐丏与上与丌(Camera 丞丅丏三丙丛丒丝丗, Camera 丐丞丁丄东丘丌世丂) { }
+	internal void 丞丐丅丙丞丛七业业(Camera 丄丙专丒东丕丑东丒, Camera 丌与业丑东不专丘七) { }
 
 }

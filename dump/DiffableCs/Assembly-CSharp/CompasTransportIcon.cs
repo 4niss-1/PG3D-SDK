@@ -2,7 +2,7 @@
 
 internal class CompasTransportIcon : MonoBehaviour
 {
-	public 下丞丂丒丂业上丒万 transportType; //Field offset: 0x20
+	public 丂不丌丐丙丙一丂专 transportType; //Field offset: 0x20
 	public UIWidget widget; //Field offset: 0x28
 
 	public CompasTransportIcon() { }

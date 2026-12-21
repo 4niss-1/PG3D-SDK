@@ -2,22 +2,22 @@
 
 public class ControlFireSettings : ISerializable
 {
-	internal 丄上丂丛东不且丙七 Type; //Field offset: 0x10
-	internal 丗世丙丞一业丝丟丛 Style; //Field offset: 0x14
+	internal 不丙丕下不丙七丏丛 Type; //Field offset: 0x10
+	internal 丁丝业下丄丙丈丝丟 Style; //Field offset: 0x14
 	internal bool IsSelected; //Field offset: 0x18
 	internal bool IsAiming; //Field offset: 0x19
 	internal bool IsAutoShooting; //Field offset: 0x1A
-	internal 上上三丟丑丏专丈丕 GameSecondFireButtonMode; //Field offset: 0x1C
+	internal 丌且丛丒丌丟丄丑不 GameSecondFireButtonMode; //Field offset: 0x1C
 	internal bool IsLeftHanded; //Field offset: 0x20
 
 	internal ControlFireSettings() { }
 
-	internal ControlFireSettings(SerializationInfo 丄丞专且世丞丗丘万, StreamingContext 丁丝七丟丅丑丁丛丌) { }
+	internal ControlFireSettings(SerializationInfo 丏丟丈不下一丏三丘, StreamingContext 丅且下丛一丏世丗不) { }
 
-	public override void GetObjectData(SerializationInfo 丄丞专且世丞丗丘万, StreamingContext 丁丝七丟丅丑丁丛丌) { }
+	public override void GetObjectData(SerializationInfo 丏丟丈不下一丏三丘, StreamingContext 丅且下丛一丏世丗不) { }
 
-	internal static ControlFireSettings 三世丟丏丁下丌上丟(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕) { }
+	internal static ControlFireSettings 三丌三丟丞与专丘东(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }
 
-	internal static ControlFireSettings 与丏丛丁丟万丛下丟(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕, 丗世丙丞一业丝丟丛 丗丅世丕世且丏世不 = 0) { }
+	internal static ControlFireSettings 东上丛丘丛丐丅丑万(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且, 丁丝业下丄丙丈丝丟 丕丄丅不丁一七丂下 = 0) { }
 
 }

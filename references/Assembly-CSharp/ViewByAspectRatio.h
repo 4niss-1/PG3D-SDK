@@ -14,10 +14,10 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"ViewByAspectRatio"sv, "field"sv, "AR_16x9"sv, "private List<GameObject> AR_16x9; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"ViewByAspectRatio"sv, "field"sv, "AR_2x1"sv, "private List<GameObject> AR_2x1; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"ViewByAspectRatio"sv, "field"sv, "AR_iPhoneX"sv, "private List<GameObject> AR_iPhoneX; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
-    {"ViewByAspectRatio"sv, "field"sv, "丑世丌丛丐丝丈且七"sv, "private 丁丞丗丐丟丛丂丅丟 丑世丌丛丐丝丈且七; //Field offset: 0x78"sv, ""sv, 15, 120},
+    {"ViewByAspectRatio"sv, "field"sv, "丙丂与丘丂丁丂丛丈"sv, "private 东丐丐世丅上丐丒丌 丙丂与丘丂丁丂丛丈; //Field offset: 0x78"sv, ""sv, 15, 120},
     {"ViewByAspectRatio"sv, "method"sv, "ViewByAspectRatio"sv, "public ViewByAspectRatio() { }"sv, ""sv, 17, -1},
     {"ViewByAspectRatio"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 19, -1},
     {"ViewByAspectRatio"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 21, -1},
-    {"ViewByAspectRatio"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 23, -1},
+    {"ViewByAspectRatio"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 23, -1},
 }};
 }

@@ -17,39 +17,39 @@ public class PriceView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丄丟丙丗丙世丂丛世(UILabel l) { }
+		internal void 丈一东万丄七与丙与(GameObject o) { }
 
-		internal void 万丌丕丅丙丄业丄丞(GameObject o) { }
+		internal void 上丄丐上丒上丆七与(UILabel l) { }
 
-		internal void 丈丏丝业丕丕业且丂(UILabel l) { }
+		internal void 下丒丂上丝丟丝丘一(UILabel l) { }
 
-		internal void 丑专丐丕东专不七丟(GameObject o) { }
+		internal void 丘万丕丘丅不不万专(GameObject o) { }
 
-		internal void 世七世丒丈与丟丟丈(GameObject o) { }
+		internal void 丛且丁丁丞丂丗丅东(GameObject o) { }
 
-		internal void 丛七丌丝不与一丂丛(UILabel l) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 七一万不丁丐与丕三
-	{
-		public string priceText; //Field offset: 0x10
-
-		public 七一万不丁丐与丕三() { }
-
-		internal void 丗丒与七世丙三世丕(UILabel l) { }
+		internal void 丟丄七业丘专万丒丕(UILabel l) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丕丞丛丙世丝丁丈丑
+	private sealed class 丗丂丞专东丞一三丟
 	{
 		public string text; //Field offset: 0x10
 
-		public 丕丞丛丙世丝丁丈丑() { }
+		public 丗丂丞专东丞一三丟() { }
 
-		internal void 七万三丘丕丗上三丐(UILabel l) { }
+		internal void 丑丏下丘丄丅下七丕(UILabel l) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝丗丒丏丛三业丛丒
+	{
+		public string priceText; //Field offset: 0x10
+
+		public 丝丗丒丏丛三业丛丒() { }
+
+		internal void 东丈一丝丌丝一七丙(UILabel l) { }
 
 	}
 
@@ -70,9 +70,9 @@ public class PriceView : MonoBehaviour
 	[SerializeField]
 	private GameObject _objGems; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丟不丙东下丟丏丒专; //Field offset: 0x60
+	private Action 丁丙丞丞丛与丂一丗; //Field offset: 0x60
 
-	public event Action 丟不丙东下丟丏丒专
+	public event Action 丁丙丞丞丛与丂一丗
 	{
 		[CompilerGenerated]
 		 add { } //Length: 158
@@ -83,19 +83,19 @@ public class PriceView : MonoBehaviour
 	public PriceView() { }
 
 	[CompilerGenerated]
-	public void add_OnClicked(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnClicked(Action 丒丂丐丘丂三丅丐丕) { }
 
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClicked(Action 丞丟丙丅下万丒丙七) { }
+	public void remove_OnClicked(Action 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetPrice(int 丈丁不丟丅丙丌丄业, bool 丝不丑三丑丟七且世, string 专丟业丟丄丁丅丘丗) { }
+	public void SetPrice(int 丕业丕丄三丏丗七专, bool 丛且丗东东上丑一丆, string 丗丌七且丏丈与丙一) { }
 
-	public void SetRealPrice(string 丘业丑丕丕丅丙与不) { }
+	public void SetRealPrice(string 丁业丞万丌丄丘丕上) { }
 
-	private void 丈不丁丘丕丐丈世下() { }
+	private void 一丟丄丂丅丘丈世丌() { }
 
-	internal void 世丑丆丁业专丈丘世(丘丒七万丁丅下且丆 丈丁不丟丅丙丌丄业, string 专丟业丟丄丁丅丘丗 = null) { }
+	internal void 丁下丒丟丙不世丈丙(丘东丏不丟七丌一一 丕业丕丄三丏丗七专, string 丗丌七且丏丈与丙一 = null) { }
 
 }

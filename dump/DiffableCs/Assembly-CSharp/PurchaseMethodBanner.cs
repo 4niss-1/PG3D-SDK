@@ -3,14 +3,14 @@
 public sealed class PurchaseMethodBanner : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private sealed class 丂丈丁丙丝丛丙与不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丆三丄上丟不业丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string path; //Field offset: 0x20
 		public PurchaseMethodBanner <>4__this; //Field offset: 0x28
 		public int request; //Field offset: 0x30
-		private IEnumerator<丙丛七丙丛丒且丁且> <loading>5__2; //Field offset: 0x38
+		private IEnumerator<丘万世丅丂且万丐丅> <loading>5__2; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -25,7 +25,7 @@ public sealed class PurchaseMethodBanner : BannerWindowWithBack
 		}
 
 		[DebuggerHidden]
-		public 丂丈丁丙丝丛丙与不(int <>1__state) { }
+		public 七丆三丄上丟不业丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,21 +44,21 @@ public sealed class PurchaseMethodBanner : BannerWindowWithBack
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗丂丟丒丐世丁且一
+	private sealed class 丗丘与丌且丕丛丑丟
 	{
 		public Action handler; //Field offset: 0x10
 
-		public 丗丂丟丒丐世丁且一() { }
+		public 丗丘与丌且丕丛丑丟() { }
 
-		internal void 丒丆丌与业丑世丈丙(object _, EventArgs _) { }
+		internal void 一且丛丗丂丄丝丌丏(object _, EventArgs _) { }
 
 	}
 
-	private const string 丁丝丅丅丄丛丐东丑; //Field offset: 0x0
-	internal const string 丌上丈且丒丈东丐丟; //Field offset: 0x0
-	internal const string 万丐丕世丕丁一且丌; //Field offset: 0x0
-	internal const string 与丙丈丗丄丅世业七; //Field offset: 0x0
-	internal const string 丐且丆上不丝丈丘且; //Field offset: 0x0
+	private const string 丂丌丘丘丕丆丌三丁; //Field offset: 0x0
+	internal const string 丏丛丈且上丄丙三业; //Field offset: 0x0
+	internal const string 丒丞一下业不下三丞; //Field offset: 0x0
+	internal const string 丘丏丑三丝丟业丝丈; //Field offset: 0x0
+	internal const string 丅丞丑东丘丂丛下丂; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _appStorePriceLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -81,13 +81,13 @@ public sealed class PurchaseMethodBanner : BannerWindowWithBack
 	private UILabel[] _storeNameLabels; //Field offset: 0x1F0
 	[SerializeField]
 	private UILabel _storeDescriptionLabel; //Field offset: 0x1F8
-	private Action 丗丅且且丁丝丌丈不; //Field offset: 0x200
-	private Action 专世丅丐丞丒下丐丐; //Field offset: 0x208
-	private Action 丞丅七丘与丝丁丆丗; //Field offset: 0x210
-	private Action<Boolean> 万专世丙世且不丞丈; //Field offset: 0x218
-	private bool 东万丐一丒丌丑三七; //Field offset: 0x220
-	private int 丛丝丗丛丑丌丂丝丟; //Field offset: 0x224
-	private bool 丏丘丑万丒丄且东丛; //Field offset: 0x228
+	private Action 专丕丟业丂下丂丗丟; //Field offset: 0x200
+	private Action 上丑丆丛业丆世下专; //Field offset: 0x208
+	private Action 丝丒业世丗东丙丑丟; //Field offset: 0x210
+	private Action<Boolean> 丕七丌丙丆业丂丂上; //Field offset: 0x218
+	private bool 丞丐一丑丛上且一业; //Field offset: 0x220
+	private int 丟丞丑一丈丗丌丙万; //Field offset: 0x224
+	private bool 且万丅丟丛且丞三上; //Field offset: 0x228
 
 	public PurchaseMethodBanner() { }
 
@@ -97,33 +97,33 @@ public sealed class PurchaseMethodBanner : BannerWindowWithBack
 
 	protected virtual void OnDisable() { }
 
-	private void 七与丞丁一丐专丌上() { }
+	private void 一丄丝丅丐东业业丄() { }
 
-	internal static string 丄丌丘世七万一业丅(丟东丅丆丕丏且丐丘 东东不丏丅丌上丒专) { }
+	private void 丁丕一东丆丘丘与且(string 专与丈专丘丈丂丙丟) { }
 
-	private void 丅与丏丟丁七丂丈丒() { }
+	private void 七丟丙丄七丟上与丆() { }
 
-	private void 丅丝丛丏一丌下下世(Action 东七下丆且丗东丏丞) { }
+	internal static string 丅丗丛丕业丁万一东(string 一丒世丆专业丌一七, string 丅下丙世丐丐专世且) { }
 
-	[IteratorStateMachine(typeof(丂丈丁丙丝丛丙与不))]
-	private IEnumerator 万丛丕丂世丘世丕丘(string 丟丆丙丁丗上丄东丆, int 丁专七世丈一丐丌丙) { }
+	private void 丆丘丈上丂丑一业丙(ButtonHandler 丗丛与丝丂丟业上丗, Action 七丙丂专丄业上不丐) { }
 
-	private void 丈丐丆丘世丏东丅丈() { }
+	private void 三丄业丕丘三丛丁东(bool 世东丐丒丑且业丐东) { }
 
-	private void 上丘且丘丒与丘丑丘() { }
+	internal static string 丌一丆丂丂专且丒丄(丌万丙丂且丙丌业下 丛丞丙丏东丐丙丐三) { }
 
-	private void 不丒丂世与丏一丑三() { }
+	private void 丌丐丝丘一丕上丏丗(丁上丈丁丘与与丗不 不下不不三与三丗丅, 世丁且丌丐下业与一 丝丘丑丐万丕丝丑丕, int 丝丄丆三专丗丁业丈) { }
 
-	internal static string 与世不丑一丝丐世丅(string 万七东丈丅丌丙丛丂, string 世丙专丈丝丝上丂专) { }
+	private void 丌丒不丁丁专丄一丆() { }
 
-	private void 与世丕丁下丙七业万(string 且丈丆丐丙丝与丆丈) { }
+	private void 丐丙丂丌东丕一与丒() { }
 
-	private void 丏专丞丂丗丐丗丗且(丝丗丈丘三丈业世一 东东下丁一丕且丒丁, 且且丌丂丟万且东丌 丗三丝且且丐丘丂丏, int 一丗三丞丁不丘万上) { }
+	private void 丒丄业万丝丝一丏业() { }
 
-	private void 专丗丘丟东丛业丗世(ButtonHandler 上世业且丁丝且丆丘, Action 万丒下丒且丌业万七) { }
+	[IteratorStateMachine(typeof(七丆三丄上丟不业丁))]
+	private IEnumerator 专丞业七一丂丁下丟(string 与丐丒丒与专上丕东, int 丝不丟丘丌丌业丏丆) { }
 
-	internal void 世丅专与且万丌丗七(string 丈丆丑丂一万专丒丐, int 一丗三丞丁不丘万上, 丗业与丂世丆万丅丒 丟丑万丙七三世专且, 丝丗丈丘三丈业世一 东东下丁一丕且丒丁, 且且丌丂丟万且东丌 丗三丝且且丐丘丂丏, bool 七世三世三业丞丛丟) { }
+	internal void 丘丅业丅不丑丟丗丟(string 东丒丁丈不丅东丘丂, int 丝丄丆三专丗丁业丈, 七下丈丂与业丛丈丈 丑丆丆丛与与丂丒丙, 丁上丈丁丘与与丗不 不下不不三与三丗丅, 世丁且丌丐下业与一 丝丘丑丐万丕丝丑丕, bool 丁不丝丐专丛丑上万) { }
 
-	private void 丟丞丘丞丏丆万丘东(bool 丞丄丌世丛世世丒一) { }
+	private void 丙丑一丈丌丗丛且丗(Action 与丅丞专丆丈丄且丞) { }
 
 }

@@ -8,21 +8,21 @@ namespace pg3d::sdk_reference::file_77c746ffedba46731a82 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/NetworkCullingHandler.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {""sv, "class"sv, "NetworkCullingHandler"sv, "public class NetworkCullingHandler : MonoBehaviour, 业丅丌万下丞丁丅丅"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
-    {"NetworkCullingHandler"sv, "field"sv, "东东万丘丈不七丌丟"sv, "private int 东东万丘丈不七丌丟; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"NetworkCullingHandler"sv, "field"sv, "不专丅丝丟丒丛丛丝"sv, "private CullArea 不专丅丝丟丒丛丛丝; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"NetworkCullingHandler"sv, "field"sv, "业丒丁丒丈丆丏丅丕"sv, "private List<Byte> 业丒丁丒丈丆丏丅丕; //Field offset: 0x30"sv, ""sv, 8, 48},
-    {"NetworkCullingHandler"sv, "field"sv, "下下与丛与三丙世丕"sv, "private List<Byte> 下下与丛与三丙世丕; //Field offset: 0x38"sv, ""sv, 9, 56},
-    {"NetworkCullingHandler"sv, "field"sv, "丂上专丄与不丞业丁"sv, "private PhotonView 丂上专丄与不丞业丁; //Field offset: 0x40"sv, ""sv, 10, 64},
-    {"NetworkCullingHandler"sv, "field"sv, "丏下丘丏丆丙丒专丄"sv, "private Vector3 丏下丘丏丆丙丒专丄; //Field offset: 0x48"sv, ""sv, 11, 72},
-    {"NetworkCullingHandler"sv, "field"sv, "世丏下下不一一东丑"sv, "private Vector3 世丏下下不一一东丑; //Field offset: 0x54"sv, ""sv, 12, 84},
+    {""sv, "class"sv, "NetworkCullingHandler"sv, "public class NetworkCullingHandler : MonoBehaviour, 世且丁丂丝丑丏丐丝"sv, "[RequireComponent(typeof(PhotonView))]"sv, 4, -1},
+    {"NetworkCullingHandler"sv, "field"sv, "三业丏丐下丆丄三万"sv, "private int 三业丏丐下丆丄三万; //Field offset: 0x20"sv, ""sv, 6, 32},
+    {"NetworkCullingHandler"sv, "field"sv, "丙世丆丘丟丆丕丐丄"sv, "private CullArea 丙世丆丘丟丆丕丐丄; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"NetworkCullingHandler"sv, "field"sv, "丟上丘丙不上丌丐丅"sv, "private List<Byte> 丟上丘丙不上丌丐丅; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"NetworkCullingHandler"sv, "field"sv, "丄丘万不与丞丐丘世"sv, "private List<Byte> 丄丘万不与丞丐丘世; //Field offset: 0x38"sv, ""sv, 9, 56},
+    {"NetworkCullingHandler"sv, "field"sv, "丂丞丞丅丏丅万一丈"sv, "private PhotonView 丂丞丞丅丏丅万一丈; //Field offset: 0x40"sv, ""sv, 10, 64},
+    {"NetworkCullingHandler"sv, "field"sv, "丗丐丂万丗东丄上与"sv, "private Vector3 丗丐丂万丗东丄上与; //Field offset: 0x48"sv, ""sv, 11, 72},
+    {"NetworkCullingHandler"sv, "field"sv, "东下业丙七丞下丞丆"sv, "private Vector3 东下业丙七丞下丞丆; //Field offset: 0x54"sv, ""sv, 12, 84},
     {"NetworkCullingHandler"sv, "method"sv, "NetworkCullingHandler"sv, "public NetworkCullingHandler() { }"sv, ""sv, 14, -1},
     {"NetworkCullingHandler"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 16, -1},
     {"NetworkCullingHandler"sv, "method"sv, "OnGUI"sv, "private void OnGUI() { }"sv, ""sv, 18, -1},
-    {"NetworkCullingHandler"sv, "method"sv, "OnPhotonSerializeView"sv, "public override void OnPhotonSerializeView(丙丁丗丛丄丙丒七东 且丗专丅三丗丘一丗, 业且东丕三丁丟与世 丄丞专且世丞丗丘万) { }"sv, ""sv, 20, -1},
+    {"NetworkCullingHandler"sv, "method"sv, "OnPhotonSerializeView"sv, "public override void OnPhotonSerializeView(丛不丞丟丙丗且丗下 三丟世丛世万丒下业, 丑一业丂丛丁专丛万 丏丟丈不下一丏三丘) { }"sv, ""sv, 20, -1},
     {"NetworkCullingHandler"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 22, -1},
     {"NetworkCullingHandler"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 24, -1},
-    {"NetworkCullingHandler"sv, "method"sv, "丝下丝丈丛三丅丞丟"sv, "private void 丝下丝丈丛三丅丞丟() { }"sv, ""sv, 26, -1},
-    {"NetworkCullingHandler"sv, "method"sv, "丟丞丂东丁丗丌丟丑"sv, "private bool 丟丞丂东丁丗丌丟丑() { }"sv, ""sv, 28, -1},
+    {"NetworkCullingHandler"sv, "method"sv, "丅丕一丈丁丄丘丐丞"sv, "private bool 丅丕一丈丁丄丘丐丞() { }"sv, ""sv, 26, -1},
+    {"NetworkCullingHandler"sv, "method"sv, "东丞丄丕丄丞丟丗七"sv, "private void 东丞丄丕丄丞丟丗七() { }"sv, ""sv, 28, -1},
 }};
 }

@@ -15,8 +15,8 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft.PlayerStepsSoundsData"sv, "field"sv, "WalkMech"sv, "public AudioClip WalkMech; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"Rilisoft.PlayerStepsSoundsData"sv, "field"sv, "WalkMechBear"sv, "public AudioClip WalkMechBear; //Field offset: 0x30"sv, ""sv, 9, 48},
     {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "PlayerStepsSoundsData"sv, "public PlayerStepsSoundsData() { }"sv, ""sv, 11, -1},
-    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "丆丈与丅丙世一专丂"sv, "internal void 丆丈与丅丙世一专丂(SkinName 上丗丝万七丅丏万且) { }"sv, ""sv, 13, -1},
-    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "丌不七丈丞丐丈丞三"sv, "internal static PlayerStepsSoundsData 丌不七丈丞丐丈丞三(SkinName 上丗丝万七丅丏万且) { }"sv, ""sv, 15, -1},
-    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "丟丐不与丞丆丕东丑"sv, "internal bool 丟丐不与丞丆丕东丑(SkinName 上丗丝万七丅丏万且) { }"sv, ""sv, 17, -1},
+    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "且丗且一业丕丟不丈"sv, "internal bool 且丗且一业丕丟不丈(SkinName 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 13, -1},
+    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "丙世世丗丑丁丆丆七"sv, "internal void 丙世世丗丑丁丆丆七(SkinName 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 15, -1},
+    {"Rilisoft.PlayerStepsSoundsData"sv, "method"sv, "丟丄丗丑不三丏丄万"sv, "internal static PlayerStepsSoundsData 丟丄丗丑不三丏丄万(SkinName 业丑丞世丝丟丞丂丕) { }"sv, ""sv, 17, -1},
 }};
 }

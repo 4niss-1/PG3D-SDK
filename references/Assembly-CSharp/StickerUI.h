@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"StickerUI"sv, "field"sv, "colorRessivers_bg"sv, "private List<UIWidget> colorRessivers_bg; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"StickerUI"sv, "field"sv, "colorRessivers_bord"sv, "private List<UIWidget> colorRessivers_bord; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"StickerUI"sv, "method"sv, "StickerUI"sv, "public StickerUI() { }"sv, ""sv, 14, -1},
-    {"StickerUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 丘业丑丕丕丅丙与不, string 不万丐下不丄丟下万) { }"sv, ""sv, 16, -1},
+    {"StickerUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丁业丞万丌丄丘丕上, string 七丞上丑万丗丘与专) { }"sv, ""sv, 16, -1},
 }};
 }

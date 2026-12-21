@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RanksTapReceiver.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "RanksTapReceiver"sv, "public class RanksTapReceiver : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RanksTapReceiver"sv, "field"sv, "丒丙丌不丏丝一万丞"sv, "private static Action 丒丙丌不丏丝一万丞; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
-    {"RanksTapReceiver"sv, "event"sv, "丒丙丌不丏丝一万丞"sv, "internal static event Action 丒丙丌不丏丝一万丞"sv, ""sv, 8, -1},
-    {"RanksTapReceiver.丒丙丌不丏丝一万丞"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
-    {"RanksTapReceiver.丒丙丌不丏丝一万丞"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"RanksTapReceiver"sv, "field"sv, "业丌丟丕不丒世丐丅"sv, "private static Action 业丌丟丕不丒世丐丅; //Field offset: 0x0"sv, "[CompilerGenerated]"sv, 6, 0},
+    {"RanksTapReceiver"sv, "event"sv, "业丌丟丕不丒世丐丅"sv, "internal static event Action 业丌丟丕不丒世丐丅"sv, ""sv, 8, -1},
+    {"RanksTapReceiver.业丌丟丕不丒世丐丅"sv, "accessor"sv, "add"sv, "internal add { } //Length: 180"sv, "[CompilerGenerated]"sv, 11, -1},
+    {"RanksTapReceiver.业丌丟丕不丒世丐丅"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 180"sv, "[CompilerGenerated]"sv, 13, -1},
     {"RanksTapReceiver"sv, "method"sv, "RanksTapReceiver"sv, "public RanksTapReceiver() { }"sv, ""sv, 16, -1},
     {"RanksTapReceiver"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 18, -1},
-    {"RanksTapReceiver"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 上丝上丏丟丑万丘丂) { }"sv, ""sv, 20, -1},
+    {"RanksTapReceiver"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 东丕与丒丅不丟丈上) { }"sv, ""sv, 20, -1},
     {"RanksTapReceiver"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 22, -1},
-    {"RanksTapReceiver"sv, "method"sv, "丂丁七丅丝一下专专"sv, "internal static void 丂丁七丅丝一下专专(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"RanksTapReceiver"sv, "method"sv, "业丟丆与丗业丛丈丒"sv, "internal static void 业丟丆与丗业丛丈丒(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"RanksTapReceiver"sv, "method"sv, "上丅丘专丆万丗丐丛"sv, "internal static void 上丅丘专丆万丗丐丛(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"RanksTapReceiver"sv, "method"sv, "下不丂丈与丒丞丗且"sv, "internal static void 下不丂丈与丒丞丗且(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

@@ -12,12 +12,12 @@ internal sealed class WeaponChargeShield : PGBehaviour
 
 		public <>c() { }
 
-		internal int 与丈丛丁丐丁丏专丛(RaycastHit hit, RaycastHit raycastHit) { }
+		internal int 丒业不一丞万专丆东(RaycastHit hit, RaycastHit raycastHit) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世且丕专万三一世七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂丕丄丝丄丂丅丌三 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal sealed class WeaponChargeShield : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世且丕专万三一世七(int <>1__state) { }
+		public 丂丕丄丝丄丂丅丌三(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -65,14 +65,14 @@ internal sealed class WeaponChargeShield : PGBehaviour
 	private float protectParticleShowTime; //Field offset: 0x68
 	[SerializeField]
 	private GameObject destroyParticlesObj; //Field offset: 0x70
-	private GameObject 世丏丅与丛专丂丝丝; //Field offset: 0x78
-	internal WeaponSounds 丙一下丒丗万一三丐; //Field offset: 0x80
+	private GameObject 世与与丒丕丑万万世; //Field offset: 0x78
+	internal WeaponSounds 三丞丂丆三业专丂丈; //Field offset: 0x80
 	[CompilerGenerated]
-	private bool <丟且下丂丛丆丒丂丞>k__BackingField; //Field offset: 0x88
+	private bool <上丂丕丗三丆万丛丗>k__BackingField; //Field offset: 0x88
 	public float speedMultiplier; //Field offset: 0x8C
-	private Coroutine 丘丘丙丟丑丌丂丆七; //Field offset: 0x90
+	private Coroutine 丈丞上一丘丞丐丞丐; //Field offset: 0x90
 
-	internal bool 丞专丂丐丒丑丘东与
+	internal bool 丐丞不不丙世丐丅丌
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -88,27 +88,27 @@ internal sealed class WeaponChargeShield : PGBehaviour
 
 	private void Update() { }
 
-	internal bool 丂专七丛下丐丘一下(Collider 且丁丝丌业丁上业世) { }
+	internal void 丁丈业业丕世一丞丟() { }
 
-	private bool 丂专七丛下丐丘一下(Vector3 丙下世丙丘丁丌上与) { }
+	private bool 丁世三丄七万业丑七() { }
 
-	private bool 七三丛丞丕丙丂东丑() { }
+	internal void 丂业丗万丈东丅东下() { }
 
-	internal void 上东丗丕上丂一丗丐() { }
-
-	[CompilerGenerated]
-	private void 不丈丟丁世丁丒一丒(bool 丞丟丙丅下万丒丙七) { }
-
-	internal void 不丘与丄与丑下丐丒() { }
-
-	internal static bool 丏世东丘丘丟丌丌丑(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏, Collider 且丁丝丌业丁上业世, Vector3 丐丏世丝丑丌丐万丙, float 丛东丁业丅一东七丐 = 0, string 一丐丅世丑丑丙丞且 = "") { }
+	private void 七丅七不三丘丈丆丝() { }
 
 	[CompilerGenerated]
-	internal bool 丕丄丁下三丘上丁下() { }
+	internal bool 丅丙丕东丈且丛且丄() { }
 
-	private void 丙丛丐丐丅一与丗丐() { }
+	internal bool 万万丑专丁业丟丑丟(Collider 业丝上丏万丂丙丒上) { }
 
-	[IteratorStateMachine(typeof(世且丕专万三一世七))]
-	private IEnumerator 东上丙下丌丐丐丟丞() { }
+	private bool 万万丑专丁业丟丑丟(Vector3 丅丝丒且东一丐丟丐) { }
+
+	[IteratorStateMachine(typeof(丂丕丄丝丄丂丅丌三))]
+	private IEnumerator 下上丄丗业业丒世丏() { }
+
+	[CompilerGenerated]
+	private void 丝下丌与东七丐丟丁(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal static bool 丞业万三与专业丆上(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万, Collider 业丝上丏万丂丙丒上, Vector3 丈丁丑丐丛丘丆一东, float 丟丄丒万专丙且丄丙 = 0, string 丕丘专丝万丟丂丐丟 = "") { }
 
 }

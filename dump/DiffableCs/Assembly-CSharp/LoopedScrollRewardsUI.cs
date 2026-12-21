@@ -12,12 +12,23 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丑丄丗丞丈且丅三三(UIRect x) { }
+		internal void 丗丕丏丄且丆丑世下(UIRect x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业且丟丘丞丂且七丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三且世丆丑世丂丁丏
+	{
+		public 丙业上丌下丐丌下三 item; //Field offset: 0x10
+
+		public 三且世丆丑世丂丁丏() { }
+
+		internal bool 上七上且丆丟三丁丞(LootBoxRewardView x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 不专丛丏业丘世下下 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +47,7 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业且丟丘丞丂且七丛(int <>1__state) { }
+		public 不专丛丏业丘世下下(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -55,22 +66,11 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛丂上丗丕丐丝丑与
-	{
-		public 专丗三丛丗不丟且专 item; //Field offset: 0x10
-
-		public 丛丂上丗丕丐丝丑与() { }
-
-		internal bool 丈专丑业丛七七丕丂(LootBoxRewardView x) { }
-
-	}
-
+	private Action 丗丂且丟丈丘丆下不; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丆丌丑丅丁七丄丐东; //Field offset: 0x50
+	private Action<丙业上丌下丐丌下三> 丕丌丑丂丞下丏丝丑; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action<专丗三丛丗不丟且专> 丐丘七与丟丌丏丑不; //Field offset: 0x58
-	[CompilerGenerated]
-	private Action 丛丑丗丙丄专专丆万; //Field offset: 0x60
+	private Action 丄东七丕丕丂与上世; //Field offset: 0x60
 	[SerializeField]
 	private MiniPoolMonoBehaviour itemViewPool; //Field offset: 0x68
 	[SerializeField]
@@ -98,18 +98,18 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 	public float distanceDelta; //Field offset: 0xC4
 	public float scrollSpeed; //Field offset: 0xC8
 	public float scrollAcceleration; //Field offset: 0xCC
-	private List<专丗三丛丗不丟且专> 丂丄丕丈丏丙丟丌专; //Field offset: 0xD0
-	private List<专丗三丛丗不丟且专> 与丂丒下七三上且丁; //Field offset: 0xD8
-	private List<LootBoxRewardView> 丒不丒丑一丆上丟丝; //Field offset: 0xE0
-	private List<LootBoxRewardView> 一不丄下丐丟万丄丕; //Field offset: 0xE8
-	private float 下丐丝业丏与上丄丈; //Field offset: 0xF0
-	private Coroutine 丏丐丌丁丈且丟丐丅; //Field offset: 0xF8
-	private LootBoxRewardView 上世业且丁丝且丆丘; //Field offset: 0x100
-	private Nullable<Vector3> 丁与上丟丈丗东丅万; //Field offset: 0x108
-	private Nullable<Vector3> 丙与丈丅丞三上丄业; //Field offset: 0x118
-	private float 万一三丕丝丛东丝丘; //Field offset: 0x128
+	private List<丙业上丌下丐丌下三> 丑丅丗丏业业丏丘东; //Field offset: 0xD0
+	private List<丙业上丌下丐丌下三> 万丆丌丙且丅丈丄三; //Field offset: 0xD8
+	private List<LootBoxRewardView> 丝七丅丝丞专丈专丁; //Field offset: 0xE0
+	private List<LootBoxRewardView> 丘丝七丐丗下一丈三; //Field offset: 0xE8
+	private float 丄世丞不丕丄丄丌丑; //Field offset: 0xF0
+	private Coroutine 丁业丘丄上世三丒丄; //Field offset: 0xF8
+	private LootBoxRewardView 丗丛与丝丂丟业上丗; //Field offset: 0x100
+	private Nullable<Vector3> 丁下丗丑丏上世丏丆; //Field offset: 0x108
+	private Nullable<Vector3> 七丟丙东上丑世丑丛; //Field offset: 0x118
+	private float 丏丘丗业业一丈业不; //Field offset: 0x128
 
-	internal event Action 丆丌丑丅丁七丄丐东
+	internal event Action 丄东七丕丕丂与上世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -117,7 +117,15 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action<专丗三丛丗不丟且专> 丐丘七与丟丌丏丑不
+	internal event Action 丗丂且丟丈丘丆下不
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 158
+		[CompilerGenerated]
+		internal remove { } //Length: 158
+	}
+
+	internal event Action<丙业上丌下丐丌下三> 丕丌丑丂丞下丏丝丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -125,66 +133,58 @@ internal sealed class LoopedScrollRewardsUI : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal event Action 丛丑丗丙丄专专丆万
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 158
-		[CompilerGenerated]
-		internal remove { } //Length: 158
-	}
-
 	public LoopedScrollRewardsUI() { }
 
 	public void SetFinalTargetPosition() { }
 
-	[CompilerGenerated]
-	private void 一丕丒丆丐与丂丁七() { }
+	private float 一下世丘丂不三丌丕() { }
 
-	internal void 七丌丙丆丌丄丈丑丕(专丗三丛丗不丟且专 三丕丝丈丞丟丞丂与) { }
+	internal void 七丑丏丆丑丛七东世(List<丙业上丌下丐丌下三> 丐丄专世丙丟丄万丁) { }
 
-	internal void 七丌丙丆丌丄丈丑丕(List<专丗三丛丗不丟且专> 七三与丈丑丒七七丗) { }
-
-	[CompilerGenerated]
-	internal void 丅东且万丞与丐丈且(Action 丞丟丙丅下万丒丙七) { }
+	internal void 七丑丏丆丑丛七东世(丙业上丌下丐丌下三 丙七丛七丞一业万丄) { }
 
 	[CompilerGenerated]
-	internal void 万丄一业丟丙丆专丄(Action<专丗三丛丗不丟且专> 丞丟丙丅下万丒丙七) { }
+	internal void 丆一一业下丒下丅丒(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丈丂七七丂与丅与不() { }
+	private void 万东东丌一丛丐专世(丙业上丌下丐丌下三 丙七丛七丞一业万丄) { }
 
-	private void 下丐丒且丈丅不丟丄() { }
+	private void 丈丆丗与不丑丈丘与() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	[IteratorStateMachine(typeof(不专丛丏业丘世下下))]
+	private IEnumerator 下丏七丙丟下丘丏世() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	internal void 丌不丁丏丂丟不丌下() { }
 
-	private float 丒世丁丁专丌业丄世(LootBoxRewardView 上世业且丁丝且丆丘) { }
+	private void 不世丅专业业丗丆万() { }
 
-	[CompilerGenerated]
-	internal void 专三丂万丝丐丙一丆(Action 丞丟丙丅下万丒丙七) { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal void 专丞丁东与专不丄丏() { }
+	private void 丐上丞不业丏下丗丆() { }
 
-	[CompilerGenerated]
-	internal void 丗业三一且不丙丒三(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal void 丕丗丌丄且丂东丄上(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 世丅专与且万丌丗七(List<专丗三丛丗不丟且专> 与万丒东东丗丕下丑) { }
-
-	private void 世丛丐不丒丅丗不一() { }
+	private void 丑丂丗万丒丕东丐丐() { }
 
 	[CompilerGenerated]
-	internal void 丙丄丈丗丏丄且世三(Action<专丗三丛丗不丟且专> 丞丟丙丅下万丒丙七) { }
+	internal void 丒丑丏丙丆业不东丂(Action<丙业上丌下丐丌下三> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 业丕丛上上业且丌不() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private float 丝丞世三下丗丏丟丆() { }
+	[CompilerGenerated]
+	internal void 丗丞与丅丅丆丈丁丏(Action<丙业上丌下丐丌下三> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丞丅一东且丑东上东(专丗三丛丗不丟且专 三丕丝丈丞丟丞丂与) { }
+	[CompilerGenerated]
+	internal void 且丑丒丝丂丟下不丂(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(业且丟丘丞丂且七丛))]
-	private IEnumerator 丟七万丄丏丈丘丗丛() { }
+	internal void 丘丅业丅不丑丟丗丟(List<丙业上丌下丐丌下三> 世丟丞丝三丝丗丁丆) { }
+
+	[CompilerGenerated]
+	internal void 丘万一丆丄东丂丕丂(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private float 丙丈七三丝丈七世上(LootBoxRewardView 丗丛与丝丂丟业上丗) { }
+
+	[CompilerGenerated]
+	internal void 丛与丑上丒世丗丟东(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	private void 丝世不丅丑丛丗丙业() { }
 
 }

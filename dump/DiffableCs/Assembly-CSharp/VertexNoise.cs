@@ -9,10 +9,10 @@ public class VertexNoise : MonoBehaviour
 	public bool Z; //Field offset: 0x26
 	public float cycleDuration; //Field offset: 0x28
 	public AnimationCurve displacementCurve; //Field offset: 0x30
-	private Vector3[] 丑丟丝丘丗丑丆丝丝; //Field offset: 0x38
-	private Vector3[] 丅丟与丕丛丛丗万丘; //Field offset: 0x40
-	private Mesh 东万丄丐与下丈丅丁; //Field offset: 0x48
-	private float 丙丑丛丆业丗丆丂丆; //Field offset: 0x50
+	private Vector3[] 丂丑丞一丁三丛丛丑; //Field offset: 0x38
+	private Vector3[] 丏丒不一与且且不与; //Field offset: 0x40
+	private Mesh 上丄业丒丝丏丕丗上; //Field offset: 0x48
+	private float 丑丁一丗东丛一三与; //Field offset: 0x50
 
 	public VertexNoise() { }
 
@@ -20,6 +20,6 @@ public class VertexNoise : MonoBehaviour
 
 	private void Update() { }
 
-	private void 业丑东世东丐丒一业() { }
+	private void 丁丑丆丁上与与专三() { }
 
 }

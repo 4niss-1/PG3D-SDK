@@ -6,30 +6,30 @@ internal class TransitionController : MonoBehaviour
 	private sealed class <>c__29
 	{
 		public static readonly <>c__29<T> <>9; //Field offset: 0x0
-		public static Func<丞且世东丟世万丒东, Boolean> <>9__29_0; //Field offset: 0x0
+		public static Func<一丙丘七东丂世专丒, Boolean> <>9__29_0; //Field offset: 0x0
 
 		private static <>c__29`1() { }
 
 		public <>c__29`1() { }
 
-		internal bool 丈上丐丟丈丅丕丅丗(丞且世东丟世万丒东 x) { }
+		internal bool 七丛专丅丂专丟丞丛(一丙丘七东丂世专丒 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<丞且世东丟世万丒东> 丂不丛丛丟与丅且丙; //Field offset: 0x0
+	private static Action<一丙丘七东丂世专丒> 三丆业七丑丟七上世; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<丞且世东丟世万丒东> 丟不丏与丈丁丁丅丂; //Field offset: 0x8
+	private static Action<一丙丘七东丂世专丒> 丒一三丕业丒丌丙丌; //Field offset: 0x8
 	[CompilerGenerated]
-	private static Action 七专下丑七丁与丝下; //Field offset: 0x10
+	private static Action 丛一丛上与丙丆专丄; //Field offset: 0x10
 	[CompilerGenerated]
-	private static Action 丕下丄丞一丏丏一万; //Field offset: 0x18
+	private static Action 丝丟丙专丆业一丆丗; //Field offset: 0x18
 	[CompilerGenerated]
-	private static Action<丞且世东丟世万丒东> 业丙业丑丛丌丑上丗; //Field offset: 0x20
-	private static TransitionController 丛丗丝丌丒专丘丏丂; //Field offset: 0x28
-	private readonly List<丞且世东丟世万丒东> 丌且丗丟与世丟丈丆; //Field offset: 0x20
+	private static Action<一丙丘七东丂世专丒> 与丘七三三丁丞丘七; //Field offset: 0x20
+	private static TransitionController 丏世丑丌且丂业丒世; //Field offset: 0x28
+	private readonly List<一丙丘七东丂世专丒> 丟世丛万一丝东丕丂; //Field offset: 0x20
 
-	internal static event Action<丞且世东丟世万丒东> 丂不丛丛丟与丅且丙
+	internal static event Action<一丙丘七东丂世专丒> 三丆业七丑丟七上世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -37,23 +37,7 @@ internal class TransitionController : MonoBehaviour
 		internal remove { } //Length: 215
 	}
 
-	internal static event Action 七专下丑七丁与丝下
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 丕下丄丞一丏丏一万
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action<丞且世东丟世万丒东> 业丙业丑丛丌丑上丗
+	internal static event Action<一丙丘七东丂世专丒> 与丘七三三丁丞丘七
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -61,7 +45,7 @@ internal class TransitionController : MonoBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static event Action<丞且世东丟世万丒东> 丟不丏与丈丁丁丅丂
+	internal static event Action<一丙丘七东丂世专丒> 丒一三丕业丒丌丙丌
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -69,7 +53,23 @@ internal class TransitionController : MonoBehaviour
 		internal remove { } //Length: 223
 	}
 
-	internal static TransitionController 丑一三丏不丞上丅万
+	internal static event Action 丛一丛上与丙丆专丄
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal static event Action 丝丟丙专丆业一丆丗
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal static TransitionController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 264
 	}
@@ -81,53 +81,53 @@ internal class TransitionController : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	internal static void 丁东丁不丌丏丟世专(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
+	internal static void 一丗丆丁三丑七上丕(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal 一丙丘七东丂世专丒 丆业丕上丗丁丛丄世() { }
+
+	internal bool 丆东丅一上丝世丟丏() { }
+
+	internal int 万丗丛丞三业丆丆丙() { }
 
 	[CompilerGenerated]
-	internal static void 七丕一丒业与丒丙丘(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 三下丞丞丂丞丛上且(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 七丞万丁丙丙丅丗三(Action 丞丟丙丅下万丒丙七) { }
-
-	internal bool 丅上东丏丈丁万丈一() { }
+	internal static void 三不丛且丒且丞丈丁(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 万且丝且丛万七丏丗(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
-
-	internal void 三业丟万一七丗丌上(丞且世东丟世万丒东 丑丒丆丐丕专下与丂) { }
-
-	internal void 下七上世且业丆世丟(丞且世东丟世万丒东 丑丒丆丐丕专下与丂) { }
-
-	internal bool 下下丒一丌万丗丐东() { }
-
-	internal static TransitionController 丌丗丆丌不丑丝世下() { }
+	internal static void 三丕丛丕东丛丈丁丈(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 不丐丞丞丑专东丑丂(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
-
-	internal T 丏丌丐丟一一不下万() { }
-
-	internal 丞且世东丟世万丒东 丏业丝丝且丛下万丗() { }
+	internal static void 下上丛丝与丈丝万丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丑丁丕上丐丄专丁丒(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
+	internal static void 与丅丙东万且丄一丗(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丏专东丏丈七三丝丌() { }
 
 	[CompilerGenerated]
-	internal static void 丑丏丟丌丁丄丐丌上(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
+	internal static void 丐丌上万丒万丂丑丁(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
+
+	internal T 丐丝万丒上业专丛丟() { }
+
+	internal void 丒世丑且丕丅东丁七(一丙丘七东丂世专丒 丙丁丝丁丐丑丛不丌) { }
 
 	[CompilerGenerated]
-	internal static void 专下丞业丛丑不丏丞(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丒丙专与不丟丑不不(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal static TransitionController 专丅丈丅丗七一丕丛() { }
+
+	internal static bool 世七丟丂丗丏且丒且() { }
 
 	[CompilerGenerated]
-	internal static void 丙东丅丗丗丄丐上丒(Action<丞且世东丟世万丒东> 丞丟丙丅下万丒丙七) { }
+	internal static void 东丗丛丅与丂业丌丐(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
 
-	internal int 东丕且东丂与且丂丐() { }
+	internal bool 东且三专且丌丐七专() { }
+
+	internal void 丟丌且丆丞丆丈丕丛(一丙丘七东丂世专丒 丙丁丝丁丐丑丛不丌) { }
 
 	[CompilerGenerated]
-	internal static void 丝丏丌一丗丗丙三丅(Action 丞丟丙丅下万丒丙七) { }
-
-	internal static bool 丞丗与丘丂丞丂丘业() { }
-
-	internal void 丞丞东且丂丘丆一上() { }
+	internal static void 丟丏丂一与不不七丟(Action<一丙丘七东丂世专丒> 丒丂丐丘丂三丅丐丕) { }
 
 }

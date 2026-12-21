@@ -15,77 +15,26 @@ public class HexTileMap : MonoBehaviour
 
 		public <>c() { }
 
-		internal HexCoords 丂三下丈三下不丅丆(HexPosition pos) { }
+		internal HexCoords 上三丌丝丌丈万丄丙(HexPosition pos) { }
 
-		internal IEnumerable<HexTileData> 下丙丕丈丅丄丏丝丏(HexChunk chunk) { }
+		internal IEnumerable<HexTileData> 丒丟丁丅丆丙不且丕(HexChunk chunk) { }
 
-		internal void 丕世丏丒丆业丒丕丆(GameObject child) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 一丌丏与丄与丄丁丗
-	{
-		public HexCoords position; //Field offset: 0x10
-
-		public 一丌丏与丄与丄丁丗() { }
-
-		internal bool 不一丘丗丛丑丞丏东(HexChunk c) { }
+		internal void 业且丗丈且专丑丁万(GameObject child) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丈丑丕丐丐专下一丞
+	private sealed class 七丝东且不上丌不丏
 	{
-		public HexCoords coordinates; //Field offset: 0x10
-		public Func<HexPosition, Boolean> <>9__1; //Field offset: 0x18
+		public HexCoords coords; //Field offset: 0x10
 
-		public 丈丑丕丐丐专下一丞() { }
+		public 七丝东且不上丌不丏() { }
 
-		internal bool 一丈丏丗上丗丛不丞(HexPosition tile) { }
-
-		internal bool 世万丘丐丆且三丄丟(HexChunk c) { }
+		internal bool 丞丙世丈东丝丛丆且(HexTileData t) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丒丄一丐丘丅丗下丐
-	{
-		public HexTileMap <>4__this; //Field offset: 0x10
-		public Vector3 position; //Field offset: 0x18
-
-		public 丒丄一丐丘丅丗下丐() { }
-
-		internal Vector4 且丘丟与不业丐世丌(Vector3 v) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒万丁丐三万七丒丌
-	{
-		public HexCoords coordinates; //Field offset: 0x10
-		public Material material; //Field offset: 0x18
-
-		public 丒万丁丐三万七丒丌() { }
-
-		internal bool 世丗丙丈丟丕丛丐丐(HexChunk c) { }
-
-		internal bool 业下丁丌三丁丒下丄(HexChunk c) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丗丅一万一上七丐专
-	{
-		public HexChunk chunk; //Field offset: 0x10
-
-		public 丗丅一万一上七丐专() { }
-
-		internal HexTileData 丏业丒丙丘且上下丂(HexPosition tile) { }
-
-	}
-
-	internal enum 丗丈丐丛丆丑丈丅丆 : int
+	internal enum 万丁世丌丛丈丌业丗 : int
 	{
 		Axial = 0,
 		OffsetOddQ = 1,
@@ -93,13 +42,64 @@ public class HexTileMap : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛世下丆丑万且丝东
+	private sealed class 丘丂丑七丗丘丞丁丄
 	{
-		public HexCoords coords; //Field offset: 0x10
+		public HexCoords coordinates; //Field offset: 0x10
+		public Material material; //Field offset: 0x18
 
-		public 丛世下丆丑万且丝东() { }
+		public 丘丂丑七丗丘丞丁丄() { }
 
-		internal bool 丌丛七丘不丒不丈与(HexTileData t) { }
+		internal bool 与丛丟丗世丑丌丏丈(HexChunk c) { }
+
+		internal bool 业七丛丞与世丞丆丕(HexChunk c) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丗丌东丟丒且专且
+	{
+		public HexChunk chunk; //Field offset: 0x10
+
+		public 丙丗丌东丟丒且专且() { }
+
+		internal HexTileData 丕丒丟丈且丂丟丏丂(HexPosition tile) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丕丐万世丆丞丟一
+	{
+		public HexCoords coordinates; //Field offset: 0x10
+		public Func<HexPosition, Boolean> <>9__1; //Field offset: 0x18
+
+		public 丙丕丐万世丆丞丟一() { }
+
+		internal bool 丗丆世丌丆丄世丑与(HexPosition tile) { }
+
+		internal bool 业丝丝上三丟万丙丆(HexChunk c) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丛与丛东丘丕丝七
+	{
+		public HexCoords position; //Field offset: 0x10
+
+		public 丙丛与丛东丘丕丝七() { }
+
+		internal bool 丑业七业丁上丐且丂(HexChunk c) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丝丒下丕丅七丁丐丞
+	{
+		public HexTileMap <>4__this; //Field offset: 0x10
+		public Vector3 position; //Field offset: 0x18
+
+		public 丝丒下丕丅七丁丐丞() { }
+
+		internal Vector4 七丝丟世丁丐三丑丝(Vector3 v) { }
 
 	}
 
@@ -114,34 +114,23 @@ public class HexTileMap : MonoBehaviour
 	[SerializeField]
 	private bool drawWireframeWhenSelected; //Field offset: 0x38
 	[CompilerGenerated]
-	private 丗丈丐丛丆丑丈丅丆 <丏且业丅上七丁业丅>k__BackingField; //Field offset: 0x3C
-	private IList<HexChunk> 丁世丌丌一三丏丁丛; //Field offset: 0x40
+	private 万丁世丌丛丈丌业丗 <丗丄丄丛丒七丁专丕>k__BackingField; //Field offset: 0x3C
+	private IList<HexChunk> 三且丗丆丐丞丏丂上; //Field offset: 0x40
 	[SerializeField]
 	private Material currentMaterial; //Field offset: 0x48
-	private HexCoords 与丟七丄丕业丙丟丅; //Field offset: 0x50
+	private HexCoords 且三丘丌世丆丛万业; //Field offset: 0x50
 	[CompilerGenerated]
-	private IEnumerable<HexPosition> <下丞业丐丑丒丂丒丝>k__BackingField; //Field offset: 0x58
+	private IEnumerable<HexPosition> <丄丐七且三丕丁专丌>k__BackingField; //Field offset: 0x58
 	[CompilerGenerated]
-	private IEnumerable<HexPosition> <丆丐丐丆丐丑专业丌>k__BackingField; //Field offset: 0x60
+	private IEnumerable<HexPosition> <丂万专下业万丒一一>k__BackingField; //Field offset: 0x60
 
-	private IList<HexChunk> 丂丆与丅东不丄一丈
-	{
-		private get { } //Length: 436
-	}
-
-	public Material 丄万丛三上丘丙三丌
+	public bool 七下丛世丒丛丐丏丝
 	{
 		 get { } //Length: 5
-		 set { } //Length: 13
+		 set { } //Length: 4
 	}
 
-	public GameObject 丆业丄且且七丏与丘
-	{
-		 get { } //Length: 5
-		 set { } //Length: 13
-	}
-
-	public 丗丈丐丛丆丑丈丅丆 万丅业与丅七丙世丕
+	public 万丁世丌丛丈丌业丗 丅丞丅丅丕丄东上三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -149,7 +138,19 @@ public class HexTileMap : MonoBehaviour
 		 set { } //Length: 4
 	}
 
-	public IEnumerable<HexPosition> 不下不丟丑不丞七七
+	public GameObject 丈丂丏丅世丅世丕专
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
+
+	public Material 三东丙下专上丌丒下
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
+
+	public IEnumerable<HexPosition> 不丞丑丄上丒丙丟丟
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -157,41 +158,40 @@ public class HexTileMap : MonoBehaviour
 		 set { } //Length: 13
 	}
 
-	public int 丏丙上世丞丌丞丝丒
+	private IList<HexChunk> 丒且且且丆下下专三
+	{
+		private get { } //Length: 436
+	}
+
+	public int 专三与丏丂丌丏丛丟
 	{
 		 get { } //Length: 6
 		 set { } //Length: 127
 	}
 
-	private IEnumerable<HexTileData> 丏丙下丄一丆东丂万
+	public IEnumerable<HexPosition> 专丟丗丅丛丗业世丙
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		 set { } //Length: 13
+	}
+
+	public bool 丗丝七下不专丟丐丁
+	{
+		 get { } //Length: 5
+		 set { } //Length: 4
+	}
+
+	public HexCoords 世不世丛丝一下丁万
+	{
+		 get { } //Length: 5
+		 set { } //Length: 13
+	}
+
+	private IEnumerable<HexTileData> 丝丐丑丁下世丈东丗
 	{
 		private get { } //Length: 288
-	}
-
-	public HexCoords 专丐丘丐业丑丑丙丕
-	{
-		 get { } //Length: 5
-		 set { } //Length: 13
-	}
-
-	public bool 丕下丞丁丏下丘丒丛
-	{
-		 get { } //Length: 5
-		 set { } //Length: 4
-	}
-
-	public IEnumerable<HexPosition> 丙丅万丈上丁业丒上
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		 set { } //Length: 13
-	}
-
-	public bool 东业专业丄丘丏三专
-	{
-		 get { } //Length: 5
-		 set { } //Length: 4
 	}
 
 	public HexTileMap() { }
@@ -200,13 +200,13 @@ public class HexTileMap : MonoBehaviour
 
 	public void ClearChunkCache() { }
 
-	public bool ContainsTile(HexCoords 丆专丄丞丙丅业专专) { }
+	public bool ContainsTile(HexCoords 专业丄业东丆丞丘丏) { }
 
-	public 丐丈东三一丙丐万一 CreateAndAddTile(HexPosition 上丁丄东专丅丂丏下, Material 丑业三丛丞丝丑丈三) { }
+	public 丗丆丞丕丝与业世丒 CreateAndAddTile(HexPosition 七万丁丞丒丒丘丛万, Material 丏与丆丁世一丅丂丌) { }
 
-	public HexChunk FindChunkForCoordinates(HexCoords 丗丟丈丈丟丏不丛三) { }
+	public HexChunk FindChunkForCoordinates(HexCoords 与丟丝万丁且七丆下) { }
 
-	public HexChunk FindChunkForCoordinatesAndMaterial(HexCoords 丗丟丈丈丟丏不丛三, Material 丑业三丛丞丝丑丈三) { }
+	public HexChunk FindChunkForCoordinatesAndMaterial(HexCoords 与丟丝万丁且七丆下, Material 丏与丆丁世一丅丂丌) { }
 
 	public int get_ChunkSize() { }
 
@@ -217,7 +217,7 @@ public class HexTileMap : MonoBehaviour
 	public bool get_DrawWireframeWhenSelected() { }
 
 	[CompilerGenerated]
-	public 丗丈丐丛丆丑丈丅丆 get_HexPositionHandleFormat() { }
+	public 万丁世丌丛丈丌业丗 get_HexPositionHandleFormat() { }
 
 	[CompilerGenerated]
 	public IEnumerable<HexPosition> get_HighlightedTiles() { }
@@ -231,64 +231,64 @@ public class HexTileMap : MonoBehaviour
 
 	public IEnumerable<HexTileData> GetAllTiles() { }
 
-	public Vector3 HexPositionToWorldPosition(HexPosition 上丁丄东专丅丂丏下) { }
+	public Vector3 HexPositionToWorldPosition(HexPosition 七万丁丞丒丒丘丛万) { }
 
 	private void OnDrawGizmosSelected() { }
 
-	public Vector3 QuantizePositionToHexGrid(Vector3 专业世丝丘不一且丈) { }
+	public Vector3 QuantizePositionToHexGrid(Vector3 七丛丒丐东东丅不不) { }
 
-	public HexCoords QuantizeVector3ToHexCoords(Vector3 专业世丝丘不一且丈) { }
+	public HexCoords QuantizeVector3ToHexCoords(Vector3 七丛丒丐东东丅不不) { }
 
-	public IEnumerable<丐丈东三一丙丐万一> RegenerateAllTiles() { }
+	public IEnumerable<丗丆丞丕丝与业世丒> RegenerateAllTiles() { }
 
-	public 丐丈东三一丙丐万一 ReplaceMaterialOnTile(HexCoords 丆专丄丞丙丅业专专, Material 丑业三丛丞丝丑丈三) { }
+	public 丗丆丞丕丝与业世丒 ReplaceMaterialOnTile(HexCoords 专业丄业东丆丞丘丏, Material 丏与丆丁世一丅丂丌) { }
 
-	public void set_ChunkSize(int 丞丟丙丅下万丒丙七) { }
+	public void set_ChunkSize(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_CurrentMaterial(Material 丞丟丙丅下万丒丙七) { }
+	public void set_CurrentMaterial(Material 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DrawHexPositionHandles(bool 丞丟丙丅下万丒丙七) { }
+	public void set_DrawHexPositionHandles(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_DrawWireframeWhenSelected(bool 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	public void set_HexPositionHandleFormat(丗丈丐丛丆丑丈丅丆 丞丟丙丅下万丒丙七) { }
+	public void set_DrawWireframeWhenSelected(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_HighlightedTiles(IEnumerable<HexPosition> 丞丟丙丅下万丒丙七) { }
+	public void set_HexPositionHandleFormat(万丁世丌丛丈丌业丗 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void set_NextTilePositions(IEnumerable<HexPosition> 丞丟丙丅下万丒丙七) { }
+	public void set_HighlightedTiles(IEnumerable<HexPosition> 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_SelectedTile(HexCoords 丞丟丙丅下万丒丙七) { }
+	[CompilerGenerated]
+	public void set_NextTilePositions(IEnumerable<HexPosition> 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_TilePrefab(GameObject 丞丟丙丅下万丒丙七) { }
+	public void set_SelectedTile(HexCoords 丒丂丐丘丂三丅丐丕) { }
 
-	public bool TryGetTile(HexCoords 丆专丄丞丙丅业专专, out HexTileData 上丗丝万七丅丏万且) { }
+	public void set_TilePrefab(GameObject 丒丂丐丘丂三丅丐丕) { }
 
-	public bool TryRemovingTile(HexCoords 上丁丄东专丅丂丏下) { }
+	public bool TryGetTile(HexCoords 专业丄业东丆丞丘丏, out HexTileData 业丑丞世丝丟丞丂丕) { }
+
+	public bool TryRemovingTile(HexCoords 七万丁丞丒丒丘丛万) { }
 
 	public bool UpdateTileChunks() { }
 
+	private void 丁丘上丝丆且且丄丆(HexCoords 七万丁丞丒丒丘丛万, HexChunk 丒一丆专万丒丆丆丛) { }
+
+	private IEnumerable<HexTileData> 丄丅丈业丁丌与上三() { }
+
+	private GameObject 丄丏丁丕世与丆世世(HexPosition 七万丁丞丒丒丘丛万) { }
+
 	[CompilerGenerated]
-	private 丐丈东三一丙丐万一 丆丅与丈丈丌世不丗(HexTileData 丑丛专不丏丑丆世丆) { }
+	private 丗丆丞丕丝与业世丒 万丌上丂丆丒丄丏七(HexTileData 丛丅东丁丘下丄三三) { }
 
-	private IList<HexChunk> 丆下丑下丝丆丑丗丝() { }
+	private HexTileData 上丈丏丛丗丌丌丙丟(HexCoords 丟三丟丒丁世丈七丈) { }
 
-	private GameObject 万三丈丅丂丏丗丐丒(HexPosition 上丁丄东专丅丂丏下) { }
+	private void 不丘三丝万上丐丕丁(Vector3 七万丁丞丒丒丘丛万, Color 丌丆丗丙专丄东与丕) { }
 
-	private HexChunk 上丕丟不丑丈丂丌丑(HexCoords 丗丟丈丈丟丏不丛三, Material 丑业三丛丞丝丑丈三) { }
+	private HexChunk 与上丅丝丗丛丗世丗(HexCoords 与丟丝万丁且七丆下, Material 丏与丆丁世一丅丂丌) { }
 
-	private HexTileData 丌一丁业丌丒丑上丅(HexCoords 丟且丐丈丙七丙丟丑) { }
+	private static int 丑丞三万丌世丞丌万(int 丕丑专丄丑丈不一丗, int 七丛丘与丒丅丑丕丞) { }
 
-	private static int 与东丆丆与丝一上丘(int 万丐丑丛丘业不上丑, int 下上丈丈下丞丟七七) { }
+	private HexChunk 丒万且丟丕丅丅丅丙(HexCoords 丘丆丙丅丝丙专丙丂, HexCoords 三丛下上上专一丆丆, Material 丏与丆丁世一丅丂丌) { }
 
-	private HexChunk 丒丕万且丞丟丆丏丁(HexCoords 丝丟丟丌丟丏东且丌, HexCoords 丑丄丐东丘丕丕东丛, Material 丑业三丛丞丝丑丈三) { }
-
-	private void 丛丈三丁业七不七与(HexCoords 上丁丄东专丅丂丏下, HexChunk 丌东丒丂丈丟七且丂) { }
-
-	private IEnumerable<HexTileData> 东丆丒丑丁上不东丈() { }
-
-	private void 丞丁丙丑世专丘丛丑(Vector3 上丁丄东专丅丂丏下, Color 丘东专丑七丗丌业世) { }
+	private IList<HexChunk> 丞丈丂且丄丌且丂万() { }
 
 }

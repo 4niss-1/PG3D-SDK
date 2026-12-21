@@ -2,15 +2,15 @@ namespace Rilisoft;
 
 public abstract class GameEventFakeCellView : MonoBehaviour
 {
-	internal enum 丏丏丁不下专且丆东 : int
+	internal enum 丝世丁丌丘下丙丁丈 : int
 	{
 		Normal = 0,
 		Selected = 1,
 	}
 
-	private Nullable<丏丏丁不下专且丆东> 业丑专丛三世丈丞丟; //Field offset: 0x20
+	private Nullable<丝世丁丌丘下丙丁丈> 世不丕丁丟丑且且丅; //Field offset: 0x20
 
-	public Nullable<丏丏丁不下专且丆东> 丏丈世丟丑丑丟丅上
+	public Nullable<丝世丁丌丘下丙丁丈> 三丄丄丝上丒丐专丄
 	{
 		 get { } //Length: 5
 		 set { } //Length: 134
@@ -18,10 +18,10 @@ public abstract class GameEventFakeCellView : MonoBehaviour
 
 	protected GameEventFakeCellView() { }
 
-	public Nullable<丏丏丁不下专且丆东> get_CurrentState() { }
+	public Nullable<丝世丁丌丘下丙丁丈> get_CurrentState() { }
 
-	public void set_CurrentState(Nullable<丏丏丁不下专且丆东> 丞丟丙丅下万丒丙七) { }
+	public void set_CurrentState(Nullable<丝世丁丌丘下丙丁丈> 丒丂丐丘丂三丅丐丕) { }
 
-	protected abstract void 丆丁丙下万丛且丟一() { }
+	protected abstract void 万丈丘丛丕丞与专丘() { }
 
 }

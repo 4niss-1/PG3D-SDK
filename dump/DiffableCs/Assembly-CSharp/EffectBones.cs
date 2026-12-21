@@ -10,6 +10,6 @@ public struct EffectBones
 	public bool alwaysShowSkipBones; //Field offset: 0x12
 	public bool disableThisWithGlider; //Field offset: 0x13
 
-	public EffectBones(Transform 下丑丆丘专丙丌与丆, Transform 七不与丅丛丌下东三, bool 丛丒丗丈七丙不三丙, bool 丆丂三丐一丝一丝丑 = false) { }
+	public EffectBones(Transform 丘与与丌丕一丙丂且, Transform 丛丕丏上丄丙丙三丏, bool 丒丘三七丁丂专丐一, bool 丁丐丂丝不丂不丛丟 = false) { }
 
 }

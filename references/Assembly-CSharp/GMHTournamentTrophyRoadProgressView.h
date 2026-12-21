@@ -16,13 +16,13 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"GMHTournamentTrophyRoadProgressView"sv, "field"sv, "levelLabel"sv, "private UILabel levelLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"GMHTournamentTrophyRoadProgressView"sv, "field"sv, "levelSprites"sv, "private List<UISprite> levelSprites; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"GMHTournamentTrophyRoadProgressView"sv, "field"sv, "nextReward"sv, "private ItemListUI nextReward; //Field offset: 0x80"sv, "[SerializeField]"sv, 18, 128},
-    {"GMHTournamentTrophyRoadProgressView"sv, "field"sv, "丗万丟世东丏七丗丟"sv, "private bool 丗万丟世东丏七丗丟; //Field offset: 0x88"sv, ""sv, 19, 136},
+    {"GMHTournamentTrophyRoadProgressView"sv, "field"sv, "丆三下万丌丆丌丑丈"sv, "private bool 丆三下万丌丆丌丑丈; //Field offset: 0x88"sv, ""sv, 19, 136},
     {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "GMHTournamentTrophyRoadProgressView"sv, "public GMHTournamentTrophyRoadProgressView() { }"sv, ""sv, 21, -1},
     {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 23, -1},
     {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 25, -1},
-    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丂丑东一三丑丒丈不"sv, "private void 丂丑东一三丑丒丈不(丅一下三三三丈丄丝 丐丂丑丁且上一三丟) { }"sv, ""sv, 27, -1},
-    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丌丈与丘专东一丛专"sv, "internal void 丌丈与丘专东一丛专(int 三业丁丟不丌丙丙丟, int 且丑七丂丕丝丟丕一) { }"sv, ""sv, 29, -1},
-    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丏丝且专丑下七丗丞"sv, "private void 丏丝且专丑下七丗丞(上下丏丁且丏且丆丅 丁不上丝丘东与世下, int 三业丁丟不丌丙丙丟, int 且丑七丂丕丝丟丕一, bool 下丄专丅上丂丑丄不) { }"sv, ""sv, 31, -1},
-    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 33, -1},
+    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丈丛丙丒三丝下丈丂"sv, "internal void 丈丛丙丒三丝下丈丂(int 业万专不丝丂丑上丆, int 上丙丁丗丟与与丕且) { }"sv, ""sv, 27, -1},
+    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 29, -1},
+    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丗丌丌世万丟三丞七"sv, "private void 丗丌丌世万丟三丞七(业丄丄丝丄不丛与丙 丐丄不三世丈七丐上, int 业万专不丝丂丑上丆, int 上丙丁丗丟与与丕且, bool 与世丛丝丕丅丄七丑) { }"sv, ""sv, 31, -1},
+    {"GMHTournamentTrophyRoadProgressView"sv, "method"sv, "丟业七世丞丐丟丑专"sv, "private void 丟业七世丞丐丟丑专(与丌上万丆七丙且丂 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 33, -1},
 }};
 }

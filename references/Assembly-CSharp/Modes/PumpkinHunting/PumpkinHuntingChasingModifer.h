@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Modes/PumpkinHunting/PumpkinHuntingChasingModifer.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"Modes.PumpkinHunting"sv, "class"sv, "PumpkinHuntingChasingModifer"sv, "internal sealed class PumpkinHuntingChasingModifer : ChasingAreaModifierController"sv, ""sv, 3, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "field"sv, "丞业且丏丙丄丝丆上"sv, "private BaseBot 丞业且丏丙丄丝丆上; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "field"sv, "丛丂万一东不丑三且"sv, "private BaseBot 丛丂万一东不丑三且; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "method"sv, "PumpkinHuntingChasingModifer"sv, "public PumpkinHuntingChasingModifer() { }"sv, ""sv, 7, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "method"sv, "丅丙下万丘丕东丕丟"sv, "internal void 丅丙下万丘丕东丕丟(BaseBot 丗上丟丙丏且七丒万) { }"sv, ""sv, 9, -1},
-    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "method"sv, "丟丞上丙下丗丒七丛"sv, "internal virtual bool 丟丞上丙下丗丒七丛(Vector3 上丅丟丂丌东丛下丝) { }"sv, ""sv, 11, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "method"sv, "丂丅世不东下丞世万"sv, "internal void 丂丅世不东下丞世万(BaseBot 三专三与丝丏不丏丟) { }"sv, ""sv, 9, -1},
+    {"Modes.PumpkinHunting.PumpkinHuntingChasingModifer"sv, "method"sv, "下万下三丝丞丟一丆"sv, "internal virtual bool 下万下三丝丞丟一丆(Vector3 丟上下不一业东万上) { }"sv, ""sv, 11, -1},
 }};
 }

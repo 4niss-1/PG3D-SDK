@@ -7,6 +7,6 @@ public class UnreadNewsCounter : MonoBehaviour
 
 	public UnreadNewsCounter() { }
 
-	public void UpdateUnreadNewsCount(int 丗丟世下不不丂丄丁) { }
+	public void UpdateUnreadNewsCount(int 世丟下丝万丆丂且与) { }
 
 }

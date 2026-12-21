@@ -19,10 +19,10 @@ public class PGTest : Singleton<PGTest>
 
 	private void Update() { }
 
-	private void 一丅七下丑丏一三丒() { }
+	private void 万一丙且一业丗丈世() { }
 
-	private void 丅七丏丟与专丆丘丛() { }
+	private void 丈丁丑丕丛世专丞业() { }
 
-	private void 丏万万七三丟丝且丅() { }
+	private void 丙丁丄丝不不业丞丝() { }
 
 }

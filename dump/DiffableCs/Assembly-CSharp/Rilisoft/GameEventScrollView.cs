@@ -3,19 +3,19 @@ namespace Rilisoft;
 public class GameEventScrollView : MonoBehaviour
 {
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private GameEventItemData _item; //Field offset: 0x20
 	[SerializeField]
-	[丐丂丅东东丂丂丄丆]
+	[丟世世三下一七丆丄]
 	private string _uid; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameEventScrollView> 且万丑丑丂丆丐丛且; //Field offset: 0x30
+	private Action<GameEventScrollView> 丐万丙上丛世不丁丁; //Field offset: 0x30
 	[SerializeField]
 	private UIBasicSprite _itemTexture; //Field offset: 0x38
 	[SerializeField]
 	private UILabel _testLabel; //Field offset: 0x40
 
-	public event Action<GameEventScrollView> 且万丑丑丂丆丐丛且
+	public event Action<GameEventScrollView> 丐万丙上丛世不丁丁
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -23,25 +23,25 @@ public class GameEventScrollView : MonoBehaviour
 		 remove { } //Length: 172
 	}
 
-	private UIBasicSprite 丄丄丑丄丟丌丗丛丙
+	public GameEventItemData 与上万丞丒专丟七丘
+	{
+		 get { } //Length: 5
+	}
+
+	public string 专上丐丂世丁丘一一
+	{
+		 get { } //Length: 5
+	}
+
+	private UIBasicSprite 丗三丟丗丞丕丝丛上
 	{
 		private get { } //Length: 204
-	}
-
-	public GameEventItemData 世丄丞万上丞丞丄丆
-	{
-		 get { } //Length: 5
-	}
-
-	public string 丙丛七不不丂世业丝
-	{
-		 get { } //Length: 5
 	}
 
 	public GameEventScrollView() { }
 
 	[CompilerGenerated]
-	public void add_OnClickAction(Action<GameEventScrollView> 丞丟丙丅下万丒丙七) { }
+	public void add_OnClickAction(Action<GameEventScrollView> 丒丂丐丘丂三丅丐丕) { }
 
 	public GameEventItemData get_Item() { }
 
@@ -50,12 +50,12 @@ public class GameEventScrollView : MonoBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	public void remove_OnClickAction(Action<GameEventScrollView> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnClickAction(Action<GameEventScrollView> 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetContainer(GameEventItemData 丌丝丗三与丕丈丐丄, string 三丄丛丛丌丂三丂丏 = "") { }
+	public void SetContainer(GameEventItemData 丈专丂七专丑业与丈, string 丅丐丝与一丌丛丑丒 = "") { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private UIBasicSprite 下上丑且丗丟上上丆() { }
 
-	private UIBasicSprite 丘下丛丕下丒丐丗丏() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

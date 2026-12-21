@@ -29,7 +29,7 @@ public sealed class WriteOnlyBufferedStream : Stream
 	public virtual long Position
 	{
 		 get { } //Length: 5
-		 set { } //Length: 1700
+		 set { } //Length: 319
 	}
 
 	public WriteOnlyBufferedStream(Stream stream, int bufferSize) { }

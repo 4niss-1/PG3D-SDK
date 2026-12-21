@@ -1,11 +1,11 @@
 namespace PGCompany.Banners;
 
-public class ArmRaceEndBanner : BannerWindow, 丞且世东丟世万丒东
+public class ArmRaceEndBanner : BannerWindow, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private ItemListUI _itemListUI; //Field offset: 0x1A0
 
-	private static 丗丗丒丕丕丑七丁丙 三不下三丌下一万业
+	private static 东与不上丑丕专一丛 丞丗世丞丙丒丂七丅
 	{
 		private get { } //Length: 90
 	}
@@ -28,12 +28,12 @@ public class ArmRaceEndBanner : BannerWindow, 丞且世东丟世万丒东
 
 	public void U_CollectRewards() { }
 
-	private static List<上丕丂业丈丐七丆上> 一丂丌丑且丒丄丁丁() { }
+	private static bool 万丒丘不丌丈丞丆下() { }
 
-	private static List<上丕丂业丈丐七丆上> 丆丐东丛丐丟专丞丛() { }
+	private static 东与不上丑丕专一丛 丙丈丕丈专万丅不丝() { }
 
-	private static bool 丈丄丝丐丑丆丂丆丛() { }
+	private static List<七丗丛丁丗与三不万> 丛不丑丗丆丞与下三() { }
 
-	private static 丗丗丒丕丕丑七丁丙 上丘丛丞丞丛业世与() { }
+	private static List<七丗丛丁丗与三不万> 丟丄一丕丛丒丟丛上() { }
 
 }

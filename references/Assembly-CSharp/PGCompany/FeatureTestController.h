@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/FeatureTestController.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {"PGCompany"sv, "class"sv, "FeatureTestController"sv, "internal sealed class FeatureTestController : PGBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.FeatureTestController"sv, "field"sv, "丛丗丝丌丒专丘丏丂"sv, "private static FeatureTestController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"PGCompany.FeatureTestController"sv, "property"sv, "丑一三丏不丞上丅万"sv, "internal static FeatureTestController 丑一三丏不丞上丅万"sv, ""sv, 7, -1},
-    {"PGCompany.FeatureTestController.丑一三丏不丞上丅万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 288"sv, ""sv, 9, -1},
+    {"PGCompany.FeatureTestController"sv, "field"sv, "丏世丑丌且丂业丒世"sv, "private static FeatureTestController 丏世丑丌且丂业丒世; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"PGCompany.FeatureTestController"sv, "property"sv, "下专专丆丞下东丂万"sv, "internal static FeatureTestController 下专专丆丞下东丂万"sv, ""sv, 7, -1},
+    {"PGCompany.FeatureTestController.下专专丆丞下东丂万"sv, "accessor"sv, "get"sv, "internal get { } //Length: 288"sv, ""sv, 9, -1},
     {"PGCompany.FeatureTestController"sv, "method"sv, "FeatureTestController"sv, "public FeatureTestController() { }"sv, ""sv, 12, -1},
     {"PGCompany.FeatureTestController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
-    {"PGCompany.FeatureTestController"sv, "method"sv, "丌丗丆丌不丑丝世下"sv, "internal static FeatureTestController 丌丗丆丌不丑丝世下() { }"sv, ""sv, 16, -1},
+    {"PGCompany.FeatureTestController"sv, "method"sv, "专丅丈丅丗七一丕丛"sv, "internal static FeatureTestController 专丅丈丅丗七一丕丛() { }"sv, ""sv, 16, -1},
 }};
 }

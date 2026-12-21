@@ -1,86 +1,9 @@
 //Type is in global namespace
 
-internal class HelicopterController : TransportControllerBase, 丌三业丗丞与丕下丅
+internal class HelicopterController : TransportControllerBase, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 一三丗且七万三丏下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public HelicopterController <>4__this; //Field offset: 0x20
-		public string viewId; //Field offset: 0x28
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 一三丗且七万三丏下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丌丌万丞丈不丂丟丂 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public HelicopterController <>4__this; //Field offset: 0x20
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丌丌万丞丈不丂丟丂(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 与世丝丂丙丈丗丞不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丁丑丞丝丛丒万丒丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -100,7 +23,7 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 		}
 
 		[DebuggerHidden]
-		public 与世丝丂丙丈丗丞不(int <>1__state) { }
+		public 丁丑丞丝丛丒万丒丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -119,7 +42,7 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 	}
 
 	[CompilerGenerated]
-	private sealed class 且不七一万丞丙上丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丞东丈丞七东三丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -138,7 +61,7 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 		}
 
 		[DebuggerHidden]
-		public 且不七一万丞丙上丈(int <>1__state) { }
+		public 上丞东丈丞七东三丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -156,7 +79,84 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 
 	}
 
-	private const float 业丁专丝世世三丏丅; //Field offset: 0x0
+	[CompilerGenerated]
+	private sealed class 丐下丝与丅丂且丛丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public HelicopterController <>4__this; //Field offset: 0x20
+		public string viewId; //Field offset: 0x28
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丐下丝与丅丂且丛丆(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑东专丑下且丂丑且 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public HelicopterController <>4__this; //Field offset: 0x20
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丑东专丑下且丂丑且(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	private const float 丐丕丄东丈丆且上丛; //Field offset: 0x0
 	public HelicopterEngine engine; //Field offset: 0xF0
 	public HelicopterView view; //Field offset: 0xF8
 	public GameObject[] colliders; //Field offset: 0x100
@@ -178,35 +178,60 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 	public float maxSpeed; //Field offset: 0x174
 	public float pitchStep; //Field offset: 0x178
 	public AnimationCurve pitchCurve; //Field offset: 0x180
-	private int 丕丐丙丈东丒不丈专; //Field offset: 0x188
+	private int 东丏上丄丐三万丌万; //Field offset: 0x188
 	public bool isAccelerates; //Field offset: 0x18C
-	private float 不丄世丘丝丅与丅七; //Field offset: 0x190
-	private float 七万上丑东丏世且丗; //Field offset: 0x194
-	private float 丛丌一丞丐丐丘丒丛; //Field offset: 0x198
-	private Player_move_c[] 丕丅丈丙丟不世丗丆; //Field offset: 0x1A0
-	private Vector3 万不丁与丛不下丘丏; //Field offset: 0x1A8
+	private float 丞丌丙丈丌不丕丕丘; //Field offset: 0x190
+	private float 世丙上一与丙丘丅上; //Field offset: 0x194
+	private float 丙东丏业丙上一下丐; //Field offset: 0x198
+	private Player_move_c[] 世丈三与丈丁东世丟; //Field offset: 0x1A0
+	private Vector3 且丙丌丏丘万丆一丛; //Field offset: 0x1A8
 	[CompilerGenerated]
-	private FreeplayVehicleSpawnPoint <丂一丒下七下三丕东>k__BackingField; //Field offset: 0x1B8
-	private bool 专丏丁丘丁丆丘丑丝; //Field offset: 0x1C0
-	private float 一丏上世丁丝专与丅; //Field offset: 0x1C4
-	private float 上业丐丁不丙丁丒七; //Field offset: 0x1C8
-	private float 与业一丂丞丒丛丌业; //Field offset: 0x1CC
-	private bool 丈不东丅丌下三丒丐; //Field offset: 0x1D0
-	private 与丐东丏上与丟与丞 下丗丌丛丂丟丈丂一; //Field offset: 0x1D8
-	private 与丐东丏上与丟与丞 业世万丛与一丙丆东; //Field offset: 0x1E0
-	private 与丐东丏上与丟与丞 丆东丈不丈丂一丂丛; //Field offset: 0x1E8
-	private 与丐东丏上与丟与丞 下丙丟三丄不世下丞; //Field offset: 0x1F0
-	private 与丐东丏上与丟与丞 下上丑丒丅七丐世丒; //Field offset: 0x1F8
-	private 与丐东丏上与丟与丞 丆丞丈丈专丄丙七丘; //Field offset: 0x200
-	private 与丐东丏上与丟与丞 丞业且一丞不丞东上; //Field offset: 0x208
-	private bool 丆万丟上丞丙丈丁一; //Field offset: 0x210
-	private float 丑丁丗丅丞业与丛丂; //Field offset: 0x214
+	private FreeplayVehicleSpawnPoint <丞丌丕丏丌东与业世>k__BackingField; //Field offset: 0x1B8
+	private bool 丒丂丐上丝丗丁丄丄; //Field offset: 0x1C0
+	private float 与丈丆丈丑丏且丒丈; //Field offset: 0x1C4
+	private float 丟上专丞上丆东与丕; //Field offset: 0x1C8
+	private float 业七上业丗业七专丞; //Field offset: 0x1CC
+	private bool 东万世与丄丑一东业; //Field offset: 0x1D0
+	private 丘且丄丗三万丘丑丗 丑丅七万下业七丕丈; //Field offset: 0x1D8
+	private 丘且丄丗三万丘丑丗 与不上不丂世七丞业; //Field offset: 0x1E0
+	private 丘且丄丗三万丘丑丗 丁丟七与丁丗三丞丒; //Field offset: 0x1E8
+	private 丘且丄丗三万丘丑丗 丄三世专丏丘丟不丑; //Field offset: 0x1F0
+	private 丘且丄丗三万丘丑丗 丘一丟三丑丗丞丘丘; //Field offset: 0x1F8
+	private 丘且丄丗三万丘丑丗 上丏下不专丝东东与; //Field offset: 0x200
+	private 丘且丄丗三万丘丑丗 下下三与专丈丏丑七; //Field offset: 0x208
+	private bool 不丞东七丂七丁丅丆; //Field offset: 0x210
+	private float 丛一丁业丞且丄丅丏; //Field offset: 0x214
 	[CompilerGenerated]
-	private readonly float <丟丌丂丏丙万与丆丐>k__BackingField; //Field offset: 0x218
-	private Coroutine 丅丝丐专丂与丐丘丈; //Field offset: 0x220
-	private bool 七且丏丅丆丗丝三丞; //Field offset: 0x228
+	private readonly float <丑七丄丙东丗丞丁七>k__BackingField; //Field offset: 0x218
+	private Coroutine 专丆丙丟上与丛丕七; //Field offset: 0x220
+	private bool 丏万丞丙丝丐丌上且; //Field offset: 0x228
 
-	internal FreeplayVehicleSpawnPoint 一下丐丄丈丅上丆丏
+	internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专
+	{
+		internal get { } //Length: 6
+	}
+
+	internal virtual 丙下专与专丁丒世丛 丄丟丘七丐上且上上
+	{
+		internal get { } //Length: 6
+	}
+
+	internal virtual GameObject[] 下世丈东丞丛丌丘丁
+	{
+		internal get { } //Length: 8
+	}
+
+	internal virtual Player_move_c[] 丏丞丈上与丝东业丙
+	{
+		internal get { } //Length: 8
+	}
+
+	internal virtual Transform 丑丈丗且丛丞一丙丅
+	{
+		internal get { } //Length: 30
+	}
+
+	internal FreeplayVehicleSpawnPoint 丑三丁一下丆丝业万
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -214,65 +239,40 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 		internal set { } //Length: 19
 	}
 
-	internal virtual Player_move_c[] 丆且丑且丄不上丙丈
-	{
-		internal get { } //Length: 8
-	}
-
-	internal virtual Transform 丆丙不上丟七丆上下
-	{
-		internal get { } //Length: 30
-	}
-
-	internal virtual 丂万丙丟丒丕丒丒丁 万专世丒丕世下七丙
+	internal virtual 专丌一丅业上丘七七 专丌一丅业上丘七七
 	{
 		internal get { } //Length: 6
 	}
 
-	internal virtual 万丙丑丞不丞与丗丝 万丙丑丞不丞与丗丝
-	{
-		internal get { } //Length: 6
-	}
-
-	internal virtual string 下丗丙专世七丂且丗
+	internal virtual string 东丅丙七丁丑世与丑
 	{
 		internal get { } //Length: 44
 	}
 
-	internal virtual 下丞丂丒丂业上丒万 下丞丂丒丂业上丒万
-	{
-		internal get { } //Length: 6
-	}
-
-	internal virtual GameObject[] 丌丐丏丁丘丏丞丌业
-	{
-		internal get { } //Length: 8
-	}
-
-	internal virtual TransportViewBase 专丟下丒业丁丙世丈
-	{
-		internal get { } //Length: 8
-	}
-
-	internal virtual TransportEngineBase 丗上七丄下不丐丁丕
-	{
-		internal get { } //Length: 8
-	}
-
-	internal virtual 丂万丙丟丒丕丒丒丁 世丕丗一丂丆丅与丑
-	{
-		internal get { } //Length: 6
-	}
-
-	internal virtual string 丞丆丄不丛不丌且下
-	{
-		internal get { } //Length: 44
-	}
-
-	internal virtual float 丟丄丘上丏丆丏丟丙
+	internal virtual float 丝丝丞与丄丛不三丏
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 9
+	}
+
+	internal virtual 丙下专与专丁丒世丛 丞丏丝丆丟丌丆丒世
+	{
+		internal get { } //Length: 6
+	}
+
+	internal virtual string 丞业丕丟三丂东丛丌
+	{
+		internal get { } //Length: 44
+	}
+
+	internal virtual TransportEngineBase 丟世丞一专丐丁七七
+	{
+		internal get { } //Length: 8
+	}
+
+	internal virtual TransportViewBase 丟丛东丆丛丅丑丝上
+	{
+		internal get { } //Length: 8
 	}
 
 	public HelicopterController() { }
@@ -283,101 +283,101 @@ internal class HelicopterController : TransportControllerBase, 丌三业丗丞�
 
 	protected virtual void OnDestroy() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
 	protected virtual void Update() { }
 
-	internal virtual string 丁七丐丂丐丌东丛丕() { }
-
-	[IteratorStateMachine(typeof(与世丝丂丙丈丗丞不))]
-	protected virtual IEnumerator 丁丆丐丒丘世丞丅东(float 丅丅上东丄不专万丝) { }
+	private void 一三丒且丞专万丐东() { }
 
 	[CompilerGenerated]
-	private float 丁丏丅丕丌下东丏丂() { }
+	internal FreeplayVehicleSpawnPoint 一上丝丂丄丕丛丌专() { }
 
-	private void 丂丘丈丂丘专丅丗丏() { }
+	internal virtual Transform 一与与万不丐丕丏不() { }
 
-	internal virtual 丂万丙丟丒丕丒丒丁 七上下丂丂东东上丆() { }
+	internal virtual TransportEngineBase 丁世下丘上丐丂且丁() { }
 
-	[CompilerGenerated]
-	private float 丄丐上丛不丆下丅丂() { }
+	protected virtual void 丁丝丞丟七丕世三世() { }
 
-	[CompilerGenerated]
-	internal FreeplayVehicleSpawnPoint 丄东丈七丒下丘丂专() { }
+	private void 丂不三不三丐丐丒丏() { }
 
-	[CompilerGenerated]
-	private float 丆丄丗丕丒丙三丟丅() { }
-
-	internal virtual 万丙丑丞不丞与丗丝 丆万丂丌下丟丏且丗() { }
-
-	[IteratorStateMachine(typeof(丌丌万丞丈不丂丟丂))]
-	private IEnumerator 丆丑丙丏丂丁专不丅() { }
-
-	private void 丈世丙丂丂丈丆不东() { }
-
-	internal virtual TransportViewBase 丈丛东丞丅万丁丞丅() { }
-
-	[IteratorStateMachine(typeof(一三丗且七万三丏下))]
-	protected virtual IEnumerator 上丐丏万丝丌东丄丗(string 丁丗业丑丗万东丁丙) { }
-
-	protected virtual void 下不丟东不七丂丗丁(int 丌丞万与丕东万丁丂) { }
+	[IteratorStateMachine(typeof(上丞东丈丞七东三丐))]
+	private IEnumerator 丄丏丐丝业不三一丁() { }
 
 	[CompilerGenerated]
-	internal void 丌一丕丟丅丌丑丂业(FreeplayVehicleSpawnPoint 丞丟丙丅下万丒丙七) { }
-
-	internal virtual 丂万丙丟丒丕丒丒丁 不丘丆丛丝丏丑丕丕() { }
-
-	internal virtual TransportEngineBase 不丟丅丅与丞上丐丐() { }
+	private float 丈万丈下丆丈丂丄下() { }
 
 	[CompilerGenerated]
-	private float 与丆丆业不丄丕万丐() { }
+	private float 上丅丈丘专一下丑丛() { }
 
-	private int 丐且丌万丏丞丞丕丞(float 丌丏丛丐丆与丄丄与) { }
+	protected virtual void 上丝下丙丛丑万丌丟(int 丁丏丒业丘丈丛世丛) { }
 
-	[CompilerGenerated]
-	private float 丒一业下丐世丞丛丙() { }
+	[IteratorStateMachine(typeof(丑东专丑下且丂丑且))]
+	private IEnumerator 上丟三丑丌丘丑丝三() { }
 
-	internal virtual void 专东七丂丞丂七丄丆(bool 丅三丅丈业专世下且) { }
+	internal virtual 专丌一丅业上丘七七 下丛丘丕不丄万丆丆() { }
 
-	internal virtual GameObject[] 丗丕丅业丛丟丛丈丏() { }
+	internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }
 
-	internal virtual bool 且丈丌上丗丁下丌丄() { }
+	internal virtual 丙下专与专丁丒世丛 丌丅丂一丅丂下专丈() { }
 
-	private void 且不丄下丆丆丘丟丝() { }
+	internal virtual GameObject[] 丌三丘丂一丑丑丛下() { }
 
-	private void 丕丗丘三丟丌不东丄() { }
+	private void 丌丗丅丂不丁丘丘丌() { }
 
-	private Vector3 世下丒丗一丐丗上丂() { }
+	internal virtual TransportViewBase 丌丞丗丆一丝丕丐下() { }
 
-	internal void 世丗上且丈丗丁丙丅() { }
+	private void 不万专三丞且丛专丏() { }
 
-	internal virtual void 丘丛丟丈不专不丌丆(丞丌丄丝不业丙下万 丆丁世一一三与上丄) { }
+	internal virtual 丙下专与专丁丒世丛 不业丙丞丟丁丟丞下() { }
 
-	internal virtual string 业业丛丒不业三丘丒() { }
-
-	internal virtual Player_move_c[] 业丛不下丟丛一丒丑() { }
-
-	private void 丛丄丑丆丑专专与一() { }
-
-	private void 丛丛丆丝东丝专不丟() { }
-
-	internal virtual 下丞丂丒丂业上丒万 东七丒与七丑丁一业() { }
-
-	protected virtual void 丝七丛丄丝不丅丏七() { }
-
-	[IteratorStateMachine(typeof(且不七一万丞丙上丈))]
-	private IEnumerator 丝不上丗丄东丟一不() { }
-
-	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
-
-	internal virtual Transform 丞丅三丐丗与与丌丄() { }
+	private Vector3 与丕丁丌丘丗丌丛七() { }
 
 	[CompilerGenerated]
-	private float 丞丏丌三丙与万丝业() { }
+	private float 丏不丐万丂丘下一丞() { }
 
-	private Vector3 丟一上丞丟丑七丗丐() { }
+	internal void 丑丟丗三且东且丒丄() { }
 
 	[CompilerGenerated]
-	internal virtual float 丟七丌丛不三丗丗且() { }
+	private float 专丆东不丗丑丘丟不() { }
+
+	private int 专下丞一一丝丞上丕(float 丐丂丝与万七丞丁丂) { }
+
+	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
+
+	internal virtual bool 丗丕丗丐丑丌丒丂丁() { }
+
+	[CompilerGenerated]
+	internal virtual float 丗丙丆一三丈七丂且() { }
+
+	internal virtual void 丗丞丝与一东丂七丂(丞丑不丛丈丈不不万 丗丕丘丞丙东丟丏世) { }
+
+	[IteratorStateMachine(typeof(丁丑丞丝丛丒万丒丌))]
+	protected virtual IEnumerator 丕丆丟不丑丞丐丄丟(float 丂丗丙丗丌万丟丙丗) { }
+
+	internal virtual Player_move_c[] 丕万专丂世上世丘丒() { }
+
+	[CompilerGenerated]
+	internal void 丕丙七东丗丂丒丒丙(FreeplayVehicleSpawnPoint 丒丂丐丘丂三丅丐丕) { }
+
+	internal virtual string 丕丛丗专丅万三下一() { }
+
+	internal virtual void 丘丂不下且不万世丁(bool 丑丆世丄万专三下丟) { }
+
+	[CompilerGenerated]
+	private float 丘丑丝丁丘与丘丝与() { }
+
+	[CompilerGenerated]
+	private float 业丁丞丝丌丐丅业丘() { }
+
+	[IteratorStateMachine(typeof(丐下丝与丅丂且丛丆))]
+	protected virtual IEnumerator 丛丏与丅上业专丘丕(string 丏丛世一且丒东丗丏) { }
+
+	private void 丛东下丄丒七丈专下() { }
+
+	private Vector3 东业三丟与世丄且丙() { }
+
+	internal virtual string 丞丝世业丑丗东与一() { }
+
+	private void 丟上丈丏与三下业丐() { }
 
 }

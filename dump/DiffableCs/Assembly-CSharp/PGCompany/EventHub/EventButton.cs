@@ -16,16 +16,16 @@ public sealed class EventButton : PGBehaviour
 	private UILabel[] _eventName; //Field offset: 0x78
 	[SerializeField]
 	private AssetBundlesStateMonitorView _resourcesMonitorView; //Field offset: 0x80
-	private 丌丕丞上丟丕丒上丐 丅丅丏丆丁与丝上丕; //Field offset: 0x88
-	private 丈专丂且世一业上且 下丁丄丗丕丟上丅丑; //Field offset: 0x90
-	private 丕丁丝丑丟业丈丐三 东专丟与七不东且三; //Field offset: 0x98
-	private 丝丁丐世上丟下丁丙 业三上一世丐丙丈丒; //Field offset: 0xA0
-	private bool 丝丙丒丞丑丏丗上上; //Field offset: 0xA8
-	private float 丗丁丁丈丅丂专丟丟; //Field offset: 0xAC
+	private 七不丌业丅三不丄丑 且丈丏丛丙下七丛丟; //Field offset: 0x88
+	private 不丟与三丑丈三下丐 下丕一丁丌丞丆三丌; //Field offset: 0x90
+	private 丑业丅丛丕丕丂七丙 丙丏丂丕丞业丞丑一; //Field offset: 0x98
+	private 丗丑丆东丑世不丆丛 三专丝丟丂与业丑丂; //Field offset: 0xA0
+	private bool 丘丙丑三丙丕专丏丌; //Field offset: 0xA8
+	private float 丄上丁丒一丙专丂丑; //Field offset: 0xAC
 	[CompilerGenerated]
-	private 万世丝七丁丌且丅丏 <丞丐丁丕丆丝丅丞丏>k__BackingField; //Field offset: 0xB0
+	private 三一且丆万丏丟三丝 <一东丝丅丝丆上丆不>k__BackingField; //Field offset: 0xB0
 
-	internal 万世丝七丁丌且丅丏 一丌丆丒业丗丛丂上
+	internal 三一且丆万丏丟三丝 丙丗七丝一丘一下丄
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -37,26 +37,26 @@ public sealed class EventButton : PGBehaviour
 
 	private void Update() { }
 
-	private void 一丛丘丘丙丄专丗且() { }
+	internal bool 丁丐丛上上不不丐丂() { }
 
-	internal bool 丁且世丈与丞丂丕丐() { }
+	private string 丄丒丝万丂丏丘丅上(int 丈万不丑丝一丏丗丅) { }
+
+	private void 丄丞丙世丂丄丐丈丑() { }
 
 	[CompilerGenerated]
-	internal void 七丄不业丝七且丒东(万世丝七丁丌且丅丏 丞丟丙丅下万丒丙七) { }
+	internal void 万上东丏丁丐丒专丁(三一且丆万丏丟三丝 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丐三万丂丗丄一上业() { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
+	private void 专丐上丙下世丄丆丒() { }
+
+	internal bool 丗丆下丟专丘与世万() { }
+
+	internal void 丘丅业丅不丑丟丗丟(七不丌业丅三不丄丑 业丑丞世丝丟丞丂丕, 丑业丅丛丕丕丂七丙 丏七丏丌丌且丌世丂, 不丟与三丑丈三下丐 丏丝三丄下三丆丐丝) { }
 
 	[CompilerGenerated]
-	internal 万世丝七丁丌且丅丏 上专丛丐丐且丕万丝() { }
-
-	private void 丑一丐丂丛一业丄丐() { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	internal bool 专丄丐丗专丅丈与丘() { }
-
-	internal void 世丅专与且万丌丗七(丌丕丞上丟丕丒上丐 上丗丝万七丅丏万且, 丕丁丝丑丟业丈丐三 与与丛丄丞三丗丆丞, 丈专丂且世一业上且 世不丅丅丒丆世世丈) { }
-
-	private string 丘丄丟丟丂丒丝丏丘(int 七万专丂丐丘丒丏丟) { }
-
-	private void 丘丈丟丒世业下丏丙() { }
+	internal 三一且丆万丏丟三丝 丙丝丝七丐东专不专() { }
 
 }

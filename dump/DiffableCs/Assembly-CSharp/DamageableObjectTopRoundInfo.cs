@@ -1,13 +1,13 @@
 //Type is in global namespace
 
-internal sealed class DamageableObjectTopRoundInfo : PGBehaviour, 世丁上与丂万业东丌
+internal sealed class DamageableObjectTopRoundInfo : PGBehaviour, 一丕丗丈世丆丘万丒
 {
 	[SerializeField]
 	private DamageableObject _damageableObject; //Field offset: 0x50
-	private string 丏丙丏七万不丟丙世; //Field offset: 0x58
+	private string 三东业丅业丕丒一世; //Field offset: 0x58
 	[SerializeField]
 	private string _iconName; //Field offset: 0x60
-	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x68
+	private int 丗上丌世丗丛丅丈东; //Field offset: 0x68
 
 	public DamageableObjectTopRoundInfo() { }
 
@@ -21,12 +21,12 @@ internal sealed class DamageableObjectTopRoundInfo : PGBehaviour, 世丁上与�
 
 	private void OnDestroy() { }
 
-	public override void SetIndexMiniPool(int 东三丑丗丟丟丑丘与) { }
+	public override void SetIndexMiniPool(int 丄三东丂丘丅丅丄一) { }
 
-	internal void 丌世丐丏丌丌且丆不(DamageableObject 上下专七丆丙丞丄与) { }
+	private void 丂丞七丄丟丑丒丑万() { }
 
-	private void 且丂丕丕丄丐七上丝() { }
+	internal void 业业丒丆且上丛丛世(DamageableObject 三业丂三三与丛丐丑) { }
 
-	private void 世丞丅丈丄不丝世丁() { }
+	private void 丛丌一丆丑丟与专不() { }
 
 }

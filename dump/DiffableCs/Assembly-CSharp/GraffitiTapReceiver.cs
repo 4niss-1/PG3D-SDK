@@ -11,22 +11,22 @@ internal sealed class GraffitiTapReceiver : PGBehaviour
 
 		public <>c() { }
 
-		internal void 丑丗七丝丘丄业丕丄() { }
+		internal void 丑丌且东丒丞丘丑三() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丙上七丅丈丟上且东; //Field offset: 0x0
+	private static Action 万三丆丟与丏丅丕丁; //Field offset: 0x0
 	[SerializeField]
 	private UISprite graffitiBtnSprite; //Field offset: 0x50
-	private UIButton 下丕世专丘与丒丙与; //Field offset: 0x58
-	private bool 丑万丙三专丐丂丁丆; //Field offset: 0x60
-	private bool 丗三丟上丌丘丝且丕; //Field offset: 0x61
-	private bool 丌丂与丝丐丅世丄丛; //Field offset: 0x62
-	private float 一丞三丆丂丗丏与万; //Field offset: 0x64
-	internal Rect 丈丏且丅丁丈丙与世; //Field offset: 0x68
+	private UIButton 丌与丞丞丂不世丌丐; //Field offset: 0x58
+	private bool 万丝七丄丗业业丅丑; //Field offset: 0x60
+	private bool 丞丙东下丈丂丞丑丕; //Field offset: 0x61
+	private bool 七专丏丒与丒丌东丈; //Field offset: 0x62
+	private float 丏丘丄丛丁丙丗且且; //Field offset: 0x64
+	internal Rect 丂业丙业丘丏丐丙丈; //Field offset: 0x68
 
-	internal static event Action 丙上七丅丈丟上且东
+	internal static event Action 万三丆丟与丏丅丕丁
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 238
@@ -49,17 +49,17 @@ internal sealed class GraffitiTapReceiver : PGBehaviour
 	private void Update() { }
 
 	[CompilerGenerated]
-	internal static void 丂丕丈丒丗丙丘丌三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丆丙与下七丅丑丌丝(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 万丅丝下丁丂丈下丌(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 上丏七丒丁与世不东(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 万三东下与丒丒丛丘(bool 丒丕三丗七且丑丄且) { }
+	private void 丒丒不业丈丈丌丆丏(bool 且专丆丑与丂丟不与) { }
 
-	private void 专与上丙丅业丌丛丙(bool 丒丕三丗七且丑丄且) { }
+	private void 丗专专丙专丘丕一丛(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
 
-	private void 专丞丐东万丒且丂与() { }
+	private void 丕丈丁业丗一丕丛一(bool 且专丆丑与丂丟不与) { }
 
-	private void 丝丑上丝业下七丗且(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
+	private void 丟丑丗丆丘丒丙丄一() { }
 
 }

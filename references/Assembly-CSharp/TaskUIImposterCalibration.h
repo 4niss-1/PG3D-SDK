@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/TaskUIImposterCalibr
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "TaskUIImposterCalibration"sv, "internal class TaskUIImposterCalibration : TaskUIImposterModeAbstract"sv, ""sv, 3, -1},
     {"TaskUIImposterCalibration"sv, "field"sv, "_controls"sv, "private List<ControlGroup> _controls; //Field offset: 0x68"sv, "[SerializeField]"sv, 6, 104},
-    {"TaskUIImposterCalibration"sv, "field"sv, "丞三丆丗丂丛万业丌"sv, "private int 丞三丆丗丂丛万业丌; //Field offset: 0x70"sv, ""sv, 7, 112},
-    {"TaskUIImposterCalibration"sv, "field"sv, "专丆丛一一丏丕丝丌"sv, "private Random 专丆丛一一丏丕丝丌; //Field offset: 0x78"sv, ""sv, 8, 120},
+    {"TaskUIImposterCalibration"sv, "field"sv, "世丑东不丙丈丌不丙"sv, "private int 世丑东不丙丈丌不丙; //Field offset: 0x70"sv, ""sv, 7, 112},
+    {"TaskUIImposterCalibration"sv, "field"sv, "东丐丌丏丂世丕下丌"sv, "private Random 东丐丌丏丂世丕下丌; //Field offset: 0x78"sv, ""sv, 8, 120},
     {"TaskUIImposterCalibration"sv, "method"sv, "TaskUIImposterCalibration"sv, "public TaskUIImposterCalibration() { }"sv, ""sv, 10, -1},
     {"TaskUIImposterCalibration"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 12, -1},
     {"TaskUIImposterCalibration"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 14, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "一丅世丏丛丆丌丈且"sv, "protected virtual void 一丅世丏丛丆丌丈且() { }"sv, ""sv, 16, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 18, -1},
-    {"TaskUIImposterCalibration"sv, "method"sv, "丏丛万丗丕三丝丞且"sv, "private void 丏丛万丗丕三丝丞且(ControlGroup 丈丑丘丗丄丛世丛三) { }"sv, ""sv, 20, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丄丑丅万一丗业丑丈"sv, "private void 丄丑丅万一丗业丑丈(ControlGroup 三丐丝丈且丟丅丐丕) { }"sv, ""sv, 16, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丙丑丆万丁丂丈下与"sv, "protected virtual void 丙丑丆万丁丂丈下与() { }"sv, ""sv, 18, -1},
+    {"TaskUIImposterCalibration"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 20, -1},
 }};
 }

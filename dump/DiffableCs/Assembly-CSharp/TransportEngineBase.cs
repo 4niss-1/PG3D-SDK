@@ -6,16 +6,16 @@ public abstract class TransportEngineBase : PGBehaviour
 	public float TouchDeadZone; //Field offset: 0x54
 	public float TouchLerpV; //Field offset: 0x58
 	public float TouchLerpH; //Field offset: 0x5C
-	protected int 上下不丟丕一不丏三; //Field offset: 0x60
-	protected float 丒丄丒丅三丟七丅丒; //Field offset: 0x64
-	protected PhotonView 丕丐丒业下丏丗丌且; //Field offset: 0x68
+	protected int 三东七丏丙丗且丂业; //Field offset: 0x60
+	protected float 丅丞丟业丏丗丏丄丞; //Field offset: 0x64
+	protected PhotonView 丁且丄丐上专上丒丒; //Field offset: 0x68
 
-	internal override float 七万丕丆三丁丕世万
+	internal override float 丛丅丕三与业丆丞丁
 	{
 		internal get { } //Length: 126
 	}
 
-	internal abstract float 丆丑不丝业东丈丄丏
+	internal abstract float 丞丐丝丑东世丂丘丌
 	{
 		internal get { } //Length: 0
 	}
@@ -24,8 +24,8 @@ public abstract class TransportEngineBase : PGBehaviour
 
 	protected override void Awake() { }
 
-	internal override float 七丒专丆与万丑丄一() { }
+	internal abstract float 丟丄上丑万丆专丝丂() { }
 
-	internal abstract float 丏丘东不丞丙丙丅七() { }
+	internal override float 丟丟万丆丘丈且万丒() { }
 
 }

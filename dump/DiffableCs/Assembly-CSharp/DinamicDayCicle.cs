@@ -3,7 +3,7 @@
 public class DinamicDayCicle : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈东世三下丅丒丆丁 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丄且且不一上七丛 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class DinamicDayCicle : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈东世三下丅丒丆丁(int <>1__state) { }
+		public 丟丄且且不一上七丛(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,11 +43,11 @@ public class DinamicDayCicle : MonoBehaviour
 
 	public MaterialToChange[] matToChange; //Field offset: 0x20
 	public float lerpFactor; //Field offset: 0x28
-	private int 丑世丂丏丛丑万下丂; //Field offset: 0x2C
-	private float 丁七丐丛丙丄业丆七; //Field offset: 0x30
+	private int 丌丝丂七万丑下丛丗; //Field offset: 0x2C
+	private float 与专丂丘丆丐丗东七; //Field offset: 0x30
 	public int currentCicle; //Field offset: 0x34
-	private float 业丏丝不业丆上丌丝; //Field offset: 0x38
-	private float 丛丒一丞丂丂丟丑下; //Field offset: 0x3C
+	private float 且丛下丈丕丐丙丞丆; //Field offset: 0x38
+	private float 且不万东丆丒丝下丛; //Field offset: 0x3C
 
 	public DinamicDayCicle() { }
 
@@ -55,9 +55,9 @@ public class DinamicDayCicle : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丈东世三下丅丒丆丁))]
-	private IEnumerator 下万丗丐丑业丘丞丞() { }
+	[IteratorStateMachine(typeof(丟丄且且不一上七丛))]
+	private IEnumerator 三业丆且丆上丙上丒() { }
 
-	private void 与丟万丅丆丏上丕一() { }
+	private void 东丟不丁丆世丆丙丒() { }
 
 }

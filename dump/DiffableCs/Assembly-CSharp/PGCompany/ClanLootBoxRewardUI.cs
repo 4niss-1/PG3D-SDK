@@ -12,12 +12,12 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 
 		public <>c() { }
 
-		internal void 丛丏丛丐丅万丘丙丘(InventoryItemView x) { }
+		internal void 上万丒丗丅丌丌万丛(InventoryItemView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丞丅丞专丗与丙上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丝丂丑丆丄丐一丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -38,7 +38,7 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 		}
 
 		[DebuggerHidden]
-		public 丙丞丅丞专丗与丙上(int <>1__state) { }
+		public 专丝丂丑丆丄丐一丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -54,18 +54,18 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛上丏丌不不丛丆丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业丂丟三丏丘丈丑丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public ClanLootBoxRewardUI <>4__this; //Field offset: 0x20
-		private List<上丕丂业丈丐七丆上> <allRewardList>5__2; //Field offset: 0x28
-		private Enumerator<List<上丕丂业丈丐七丆上>> <>7__wrap2; //Field offset: 0x30
+		private List<七丗丛丁丗与三不万> <allRewardList>5__2; //Field offset: 0x28
+		private Enumerator<List<七丗丛丁丗与三不万>> <>7__wrap2; //Field offset: 0x30
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -80,7 +80,7 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 		}
 
 		[DebuggerHidden]
-		public 丛上丏丌不不丛丆丕(int <>1__state) { }
+		public 业丂丟三丏丘丈丑丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -96,11 +96,11 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
-	internal static bool 丗三丈上一丛上丁万; //Field offset: 0x0
+	internal static bool 一业丗专丈与丞业丏; //Field offset: 0x0
 	[SerializeField]
 	private UILabel _titleLabel; //Field offset: 0x68
 	[SerializeField]
@@ -131,26 +131,26 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 	[Header("Multi Open Animation Speed Scaler")]
 	[SerializeField]
 	private float multiOpenSpeedScale; //Field offset: 0xD0
-	private ModuleChestAnimationController 下丘丏丈不丄世丄一; //Field offset: 0xD8
-	private List<InventoryItemView> 万下七丞专丐丁丅丌; //Field offset: 0xE0
-	private int 一与丝丟丟丕丝丗业; //Field offset: 0xE8
-	private 丗下丏丐丁且丗一丂 丒专世丂专丘一丂七; //Field offset: 0xF0
-	private Coroutine 丅不世丕丄丐丌世三; //Field offset: 0xF8
-	private bool 下东丆且上不业三专; //Field offset: 0x100
-	private 丑丑丗丂丝丗丕三专 丞丁万丙一与世丗七; //Field offset: 0x104
-	private Dictionary<Int32, List`1<Int32>> 丛东东丌下丈丘一丗; //Field offset: 0x110
-	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x118
-	private List<InventoryItemView> 丞丌丑不丕丐丆与业; //Field offset: 0x120
-	private AudioClip 丛丌上一下丘专丞万; //Field offset: 0x128
+	private ModuleChestAnimationController 丂丐上业丄丗东丗丗; //Field offset: 0xD8
+	private List<InventoryItemView> 丏丛丛业丘与世丝丂; //Field offset: 0xE0
+	private int 丘丒万不丝丞世丞丐; //Field offset: 0xE8
+	private 丈丑丐丘丘万下丆丈 丅且丝丁丅丑丗丕丆; //Field offset: 0xF0
+	private Coroutine 丌丄且丆丛专业专丕; //Field offset: 0xF8
+	private bool 且丞上丐丆与丘丏丛; //Field offset: 0x100
+	private 丅丂丈丄丆丟专丟万 与七丒丈丘不万不丑; //Field offset: 0x104
+	private Dictionary<Int32, List`1<Int32>> 丌业上丕专下丒丈丌; //Field offset: 0x110
+	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x118
+	private List<InventoryItemView> 丞丄丐丙丒丅世一丞; //Field offset: 0x120
+	private AudioClip 丒下丏丗下丂丄丅业; //Field offset: 0x128
 
-	private AudioClip 丂丆丆丄丙丙丒下丐
-	{
-		private get { } //Length: 100
-	}
-
-	private AudioClip 专且且业丒丒丒丘与
+	private AudioClip 丑丘东丟丟丝丐业东
 	{
 		private get { } //Length: 202
+	}
+
+	private AudioClip 丙丈三七丑丘专丙丁
+	{
+		private get { } //Length: 100
 	}
 
 	public ClanLootBoxRewardUI() { }
@@ -165,37 +165,37 @@ internal sealed class ClanLootBoxRewardUI : StorePromotionRewardUIAbstract
 
 	public virtual void U_Hide() { }
 
-	internal Dictionary<String, 上丕丂业丈丐七丆上> 丅七世三不丄七下丟(List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
+	private bool 七丏丅业不丕上丘丂(OfferItem 与且一丞丌丞丗且万) { }
+
+	[IteratorStateMachine(typeof(业丂丟三丏丘丈丑丕))]
+	private IEnumerator 丄东丈丒东丙丞三丟() { }
+
+	internal Dictionary<String, 七丗丛丁丗与三不万> 丅丕丑丏丙丙丑专丟(List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
+
+	private void 丈三三丅三与业世丗() { }
+
+	private AudioClip 与上与丟丐丟丈丅一() { }
+
+	[IteratorStateMachine(typeof(专丝丂丑丆丄丐一丙))]
+	private IEnumerator 丏丁丌业上丒三业丆() { }
+
+	private void 丏上一丐专东专丆丅() { }
+
+	protected virtual void 丒丝专下专丐丛丛专() { }
+
+	private bool 世丟世丐下丁丛丌一(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
+
+	internal virtual void 丘丅业丅不丑丟丗丟(丗丕一万三丘丏丄丕 丐不丝东丟七且不业, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七, object 业丑丞世丝丟丞丂丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(丈丑丐丘丘万下丆丈 丂不丘丗丂丈业七丕, List<七丗丛丁丗与三不万> 丂丅丞一与丆丏丏七) { }
+
+	private void 丘丌丏丕下万丘上不() { }
+
+	private AudioClip 丘丒丛丐丞丞且东丛() { }
+
+	private void 丙丒丝丝上丞丈且丒() { }
 
 	[CompilerGenerated]
-	private void 三丆丐丈万丌丌丈一() { }
-
-	private bool 上丆丙丏万丝丞丗东(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
-
-	[IteratorStateMachine(typeof(丛上丏丌不不丛丆丕))]
-	private IEnumerator 丌与丞丌丆丟丌一世() { }
-
-	private AudioClip 丐世丐丗上丁一丑丏() { }
-
-	private bool 丑丄丁丆丄下丁丂与(OfferItem 丏丅丙丐丐丗业上丐) { }
-
-	protected virtual void 丒丁万丄与丕一专丆() { }
-
-	private void 专一三专业丏且且万() { }
-
-	private void 且丄丕丕丁七东丟丝() { }
-
-	internal virtual void 世丅专与且万丌丗七(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不, List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅, object 上丗丝万七丅丏万且) { }
-
-	internal void 世丅专与且万丌丗七(丗下丏丐丁且丗一丂 丞丄丞丌上丅丘丐丁, List<上丕丂业丈丐七丆上> 丗丂下丐东下一三丅) { }
-
-	private void 世丘丅世丛丑丗七与() { }
-
-	private void 丛丁丅丆与丒东世下() { }
-
-	private AudioClip 东丂丛丝丒丁丝丛丕() { }
-
-	[IteratorStateMachine(typeof(丙丞丅丞专丗与丙上))]
-	private IEnumerator 东丛丅一上丐丐丐与() { }
+	private void 丞丄一世丞丘丄专上() { }
 
 }

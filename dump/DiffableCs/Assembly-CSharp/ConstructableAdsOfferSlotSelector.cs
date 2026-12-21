@@ -6,25 +6,25 @@ internal sealed class ConstructableAdsOfferSlotSelector : SelectableButtonContro
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__16_0; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__16_1; //Field offset: 0x10
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__16_2; //Field offset: 0x18
-		public static Func<上丕丂业丈丐七丆上, Boolean> <>9__16_3; //Field offset: 0x20
-		public static Func<三东不丁丟丛专一丝, Boolean> <>9__18_0; //Field offset: 0x28
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__16_0; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__16_1; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__16_2; //Field offset: 0x18
+		public static Func<七丗丛丁丗与三不万, Boolean> <>9__16_3; //Field offset: 0x20
+		public static Func<丞丟东丕丞下一丛丘, Boolean> <>9__18_0; //Field offset: 0x28
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 万丟丁丙下丌丞丁丁(上丕丂业丈丐七丆上 x) { }
+		internal bool 七丁丛业丞丅与丌业(七丗丛丁丗与三不万 x) { }
 
-		internal bool 丌业与一丑丈丄丌下(上丕丂业丈丐七丆上 x) { }
+		internal bool 不丂三东一丟丏丅丌(七丗丛丁丗与三不万 x) { }
 
-		internal bool 与丐世丝下业丝一一(三东不丁丟丛专一丝 x) { }
+		internal bool 丐丂业丐丏丒丄丙丞(七丗丛丁丗与三不万 x) { }
 
-		internal bool 且丘丝丑业丁丞丌万(上丕丂业丈丐七丆上 x) { }
+		internal bool 且专七丐丌丕丏且下(丞丟东丕丞下一丛丘 x) { }
 
-		internal bool 丘东丆丕丕丟一丂丏(上丕丂业丈丐七丆上 x) { }
+		internal bool 丕与丆丈丆业丂且丒(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -34,43 +34,43 @@ internal sealed class ConstructableAdsOfferSlotSelector : SelectableButtonContro
 	private StoreCharacterHelper _character; //Field offset: 0x70
 	[SerializeField]
 	private GameObject shootButton; //Field offset: 0x78
-	private 丏丝丅专丆丕丆专丄 丟上世丒丅七专丏丙; //Field offset: 0x80
-	private List<ConstructableAdsOfferSlotView> 丂专世丙与丐不万丂; //Field offset: 0x88
+	private 丑世丆七丁丕丕丁不 世一丒丆丒三丐丝七; //Field offset: 0x80
+	private List<ConstructableAdsOfferSlotView> 丕丈且丘丞丐丏丑专; //Field offset: 0x88
 
-	private 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不
-	{
-		private get { } //Length: 27
-	}
-
-	private 上丕丂业丈丐七丆上 丕万丌丌丏丞丕丞丌
+	private 七丗丛丁丗与三不万 七丏丏丈丞丑且丗丐
 	{
 		private get { } //Length: 258
 	}
 
+	private 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞
+	{
+		private get { } //Length: 27
+	}
+
 	public ConstructableAdsOfferSlotSelector() { }
 
-	public virtual bool SelectButton(SelectableButton 与不丏且丈丛丕下丗) { }
+	public virtual bool SelectButton(SelectableButton 丝丌丙与一三专丄丕) { }
 
-	private 上丕丂业丈丐七丆上 丈丒世丏丐丝上一不() { }
+	private void 丁世下三一丘丐丘三() { }
 
-	private 丁万丟丒丒丕一丂丝 不丑丐丝丂丞丈丘业() { }
+	private 丗丕一万三丘丏丄丕 七丛世丑且丂丞丝丙() { }
 
-	private 上丕丂业丈丐七丆上 丏丘丗世一不业不丄() { }
+	private 七丗丛丁丗与三不万 三一丌下业七丈丙丞() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private List<七丗丛丁丗与三不万> 上丞丂丌丘东丈万不() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丌丟上不丘丕丙丈丗() { }
 
-	internal void 世丅专与且万丌丗七(丏丝丅专丆丕丆专丄 不下丄不丞丙万丙丑) { }
+	private 七丗丛丁丗与三不万 与丅东丛丆丁不丁丘() { }
 
-	private List<上丕丂业丈丐七丆上> 丙丌七业丛下三丄丂() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 业丐丙下丌业业与丈() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	private void 业世业一下丞一三丆() { }
+	internal void 丘丅业丅不丑丟丗丟(丑世丆七丁丕丕丁不 业丁丑丒一与丟一业) { }
 
-	private void 丛丈七丝上一丆丛东() { }
+	private void 丘丑丟万万万丆丑专() { }
 
 }

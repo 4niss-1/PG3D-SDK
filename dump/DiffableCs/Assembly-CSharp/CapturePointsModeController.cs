@@ -3,11 +3,11 @@
 internal sealed class CapturePointsModeController : OnlineModeController
 {
 	[SerializeField]
-	internal ModeStartCondition startCondition; //Field offset: 0x320
-	private List<TeamScorePointConditionEndRound> 丈七与丆丈专丙世丕; //Field offset: 0x328
-	private string 丞七业下世丙丞丛不; //Field offset: 0x330
-	private string 一且丒丙丂东三不不; //Field offset: 0x338
-	private string 丝丅丛丐丕东丅不万; //Field offset: 0x340
+	internal ModeStartCondition startCondition; //Field offset: 0x330
+	private List<TeamScorePointConditionEndRound> 丒上丆专丞一丒一一; //Field offset: 0x338
+	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x340
+	private string 丑与丈丅丏一上丘三; //Field offset: 0x348
+	private string 丐上丘丁丑丐专与丗; //Field offset: 0x350
 
 	public CapturePointsModeController() { }
 
@@ -15,30 +15,30 @@ internal sealed class CapturePointsModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
 
-	private void 一丁丆丆丒丝丗不丄() { }
+	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
 
-	private void 丁且丄与丘三丄丕丆() { }
+	private void 七丛丂三上丝世东下() { }
 
-	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
+	internal virtual bool 丆丏丈丗丝上东丄且() { }
 
-	private void 七世丌丏且万专丞且() { }
+	internal virtual void 丆业三丆丁丑上丒丙() { }
 
-	internal virtual bool 丄丅丛丂丘上万东丟() { }
+	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
 
-	internal virtual void 上丝丆三丅七万丞丄(丂七丗下与丌丌万丌 上丕丆世丁三世丘丙) { }
+	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
 
-	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	private void 丗丂世丄丗与不与丒() { }
 
-	internal virtual bool 不丌丗丙下东丗丄丒() { }
+	internal virtual void 且一一下七丄丐下业(且不丑丈且丟丏丝丒 丏丁上丙丘东丌丌丕) { }
 
-	internal virtual void 专丛丐七丐专丗丂上() { }
+	protected virtual void 丘与丏丛万丐丂世不() { }
 
-	protected virtual void 丕丝丒七丝丗东业专() { }
+	private void 丛丅东丌三三上世专() { }
 
-	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
+	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
 
-	internal virtual void 丟上丝丛丗业丁下丌() { }
+	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
 }

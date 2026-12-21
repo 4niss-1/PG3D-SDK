@@ -18,7 +18,7 @@ public class EventGuiSettings : ScriptableObject
 
 		public ColorPalette() { }
 
-		public Dictionary<String, Color> 丁丅丅世下丄丙丈东() { }
+		public Dictionary<String, Color> 上业丗丅万丟一下世() { }
 
 	}
 
@@ -37,7 +37,7 @@ public class EventGuiSettings : ScriptableObject
 
 		public ResoucePalette() { }
 
-		public Dictionary<String, String> 丄不与丂不丟丄丝丌() { }
+		public Dictionary<String, String> 不丝与丐丙丟七丁丝() { }
 
 	}
 
@@ -56,7 +56,7 @@ public class EventGuiSettings : ScriptableObject
 
 		public VectorPalette() { }
 
-		public Dictionary<String, Vector3> 七丌世业三丕丒不东() { }
+		public Dictionary<String, Vector3> 丕业丞丄三丕不丗丄() { }
 
 	}
 
@@ -101,20 +101,20 @@ public class EventGuiSettings : ScriptableObject
 
 	public Dictionary<String, String> get_textureDict() { }
 
-	internal string 万丑丗丁不丌丆丂丟(string 丞七专万丞丐一三丒) { }
+	internal Color 丂不丑丙且丆丅丂东(string 丆万丘丑七专丆七且) { }
 
-	internal void 下七世与丌下丟丆世(string 丞七专万丞丐一三丒, string 丘丐且专业万丙丑丈) { }
+	internal void 七且三丐丘丑丆与丁(string 丆万丘丑七专丆七且, string 丕七丁丈丏丒万业上) { }
 
-	internal string 丌丆丐丟丐世专专丅(string 丞七专万丞丐一三丒) { }
+	internal string 三三万丐丑不丈丁丝(string 丆万丘丑七专丆七且) { }
 
-	internal Color 不业专丆世丄世七七(string 丞七专万丞丐一三丒) { }
+	internal string 下丄丙丗丈业丗丅丝(string 丆万丘丑七专丆七且) { }
 
-	internal void 丒上丂丑不三丗东丁(string 丞七专万丞丐一三丒, string 丕东丟专且丁丒丁丑) { }
+	internal void 不业东三丑世丅丘丅(string 丆万丘丑七专丆七且, Color 丌丆丗丙专丄东与丕) { }
 
-	internal string 丒东与丂丛一丕业丒(string 丞七专万丞丐一三丒) { }
+	internal void 丑丕丑且丘丞丑丘丞(string 丆万丘丑七专丆七且, string 丄三丘丞丒丗与丘丌) { }
 
-	internal void 丗世世丌丂丟业且丕(string 丞七专万丞丐一三丒, string 丗上与丕丘丌七丕丐) { }
+	internal string 且且下丌丙万丕丂丈(string 丆万丘丑七专丆七且) { }
 
-	internal void 业下丆丈下专丟丞丑(string 丞七专万丞丐一三丒, Color 丘东专丑七丗丌业世) { }
+	internal void 丟丗万丛丙下东七丁(string 丆万丘丑七专丆七且, string 且七七丏丐丘丂与丕) { }
 
 }

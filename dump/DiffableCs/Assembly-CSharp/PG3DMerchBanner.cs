@@ -1,8 +1,8 @@
 //Type is in global namespace
 
-internal sealed class PG3DMerchBanner : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class PG3DMerchBanner : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
-	internal static bool 丄丑三丄丌丐丝丌且; //Field offset: 0x0
+	internal static bool 业丗上丏丏丑丒丑丄; //Field offset: 0x0
 
 	public PG3DMerchBanner() { }
 
@@ -24,6 +24,6 @@ internal sealed class PG3DMerchBanner : BannerWindowWithBack, 丞且世东丟世
 
 	public void U_GoToWebStore() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

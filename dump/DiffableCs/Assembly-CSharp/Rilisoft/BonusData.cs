@@ -11,18 +11,7 @@ public class BonusData
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 世丅业丐丟与丒丑丅
-	{
-		public Nullable<GameEventType> eventType; //Field offset: 0x10
-
-		public 世丅业丐丟与丒丑丅() { }
-
-		internal bool 三丒丗丐丘世万丗丏(EventCurrencyData d) { }
-
-	}
-
-	internal enum 东丈丞丂丅丑丅专丐 : int
+	internal enum 丆东丞丗丟丆下世丏 : int
 	{
 		Unknown = 0,
 		Currency = 1,
@@ -57,6 +46,17 @@ public class BonusData
 		ChangeLog = 30,
 	}
 
+	[CompilerGenerated]
+	private sealed class 业丒万东丈一丅丂丘
+	{
+		public Nullable<GameEventType> eventType; //Field offset: 0x10
+
+		public 业丒万东丈一丅丂丘() { }
+
+		internal bool 丕丌上丄丂丈丝与丄(EventCurrencyData d) { }
+
+	}
+
 	private List<BonusData> _subBonuses; //Field offset: 0x10
 	public string Action; //Field offset: 0x18
 	public string Procreator; //Field offset: 0x20
@@ -71,7 +71,7 @@ public class BonusData
 	public string FortItemDetailsTag; //Field offset: 0x60
 	public int FullPack; //Field offset: 0x68
 	public List<String> Gadgets; //Field offset: 0x70
-	public 丝丒七不丟丄丕下丄 GameEvent; //Field offset: 0x78
+	public 业丕丆三丁丏丒且丒 GameEvent; //Field offset: 0x78
 	public int Gems; //Field offset: 0x80
 	public bool IsGems; //Field offset: 0x84
 	public bool IsTypePack; //Field offset: 0x85
@@ -80,7 +80,7 @@ public class BonusData
 	public int LeprechaunDays; //Field offset: 0x98
 	public int LeprechaunPerDay; //Field offset: 0x9C
 	public List<String> LobbyItems; //Field offset: 0xA0
-	public 丈丌不丟丟万丌上世 Offer; //Field offset: 0xA8
+	public 丗丞丙丟且上丒与丗 Offer; //Field offset: 0xA8
 	public OfferModule OfferModule; //Field offset: 0xB0
 	public string PetId; //Field offset: 0xB8
 	public decimal Profit; //Field offset: 0xC0
@@ -89,7 +89,7 @@ public class BonusData
 	public int ShowedEnd; //Field offset: 0xE0
 	public int ShowedPack; //Field offset: 0xE4
 	public long StartTime; //Field offset: 0xE8
-	public 东丈丞丂丅丑丅专丐 Type; //Field offset: 0xF0
+	public 丆东丞丗丟丆下世丏 Type; //Field offset: 0xF0
 	public int VipSeconds; //Field offset: 0xF4
 	public int WeaponDetails; //Field offset: 0xF8
 	public string WeaponDetailsTag; //Field offset: 0x100
@@ -124,7 +124,7 @@ public class BonusData
 
 	public BonusData() { }
 
-	public BonusData(Dictionary<String, Object> 丂丑下丌丌专东下三) { }
+	public BonusData(Dictionary<String, Object> 丆丕东丛万业丗业下) { }
 
 	public int get_End() { }
 
@@ -136,14 +136,14 @@ public class BonusData
 	public List<BonusData> get_SubBonuses() { }
 
 	[CompilerGenerated]
-	private void set_RawData(Dictionary<String, Object> 丞丟丙丅下万丒丙七) { }
+	private void set_RawData(Dictionary<String, Object> 丒丂丐丘丂三丅丐丕) { }
 
-	private void set_SubBonuses(List<BonusData> 丞丟丙丅下万丒丙七) { }
+	private void set_SubBonuses(List<BonusData> 丒丂丐丘丂三丅丐丕) { }
 
-	public void 丈不万丟东专丟业丒(Dictionary<String, Object> 丄丝丁业且丙丛丈丐, bool 丏东世丅专不上三丐 = false) { }
+	public void 万下丈丈丈丕丒七与(Dictionary<String, Object> 丘东丂丙下业下丄丏, bool 丞丂上丂丅丅与东三 = false) { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal static T 丕上一丈丛丟丐一业(Dictionary<String, Object> 且丆丑不丄且丂东与, string 七丒不世万三与丙丌) { }
+	internal static T 丘丆丘不丐七东丄丁(Dictionary<String, Object> 丘丞丏下且丛丒上丈, string 丂不万丛不且七且一) { }
 
 }

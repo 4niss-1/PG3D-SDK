@@ -3,7 +3,7 @@
 public class ChangeStepSpagetti : MonoBehaviour
 {
 	public float timeChangeStep; //Field offset: 0x20
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x24
+	private float 且丞丅业下下世丛丆; //Field offset: 0x24
 	public GameObject[] steps; //Field offset: 0x28
 
 	public ChangeStepSpagetti() { }
@@ -12,6 +12,6 @@ public class ChangeStepSpagetti : MonoBehaviour
 
 	private void Update() { }
 
-	private void 下丏业且一业丗丅上(int 丅丙不丞不三丙丗不) { }
+	private void 业万世丒丗一丏丐丑(int 不丞丙七世丌三三丆) { }
 
 }

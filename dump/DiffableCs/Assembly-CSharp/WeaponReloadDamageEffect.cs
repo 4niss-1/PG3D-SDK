@@ -3,7 +3,7 @@
 public class WeaponReloadDamageEffect : WeaponReloadEffect
 {
 	[CompilerGenerated]
-	private sealed class 丕丄丙丐且七丛与业 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 下丟丕专一丈一且丕 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class WeaponReloadDamageEffect : WeaponReloadEffect
 		}
 
 		[DebuggerHidden]
-		public 丕丄丙丐且七丛与业(int <>1__state) { }
+		public 下丟丕专一丈一且丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,18 +52,18 @@ public class WeaponReloadDamageEffect : WeaponReloadEffect
 	[SerializeField]
 	private float damageMultiplier; //Field offset: 0x3C
 	[SerializeField]
-	private 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x40
+	private 世丆业三下丟一丙丈 typeDead; //Field offset: 0x40
 	[SerializeField]
 	private bool isPoison; //Field offset: 0x44
 	[SerializeField]
 	private WeaponInfoForPoison poisonSettings; //Field offset: 0x48
-	private Coroutine 丈东业世丁丅丅丅丙; //Field offset: 0x50
+	private Coroutine 丅丄万丆业丄七丙丑; //Field offset: 0x50
 
 	public WeaponReloadDamageEffect() { }
 
-	internal virtual void 一丞三丞丘丅丆丐丂() { }
+	internal virtual void 丝万丕七丂丗丑丑丆() { }
 
-	[IteratorStateMachine(typeof(丕丄丙丐且七丛与业))]
-	private IEnumerable 丟且丕业与丁丕七丅() { }
+	[IteratorStateMachine(typeof(下丟丕专一丈一且丕))]
+	private IEnumerable 丟东丁丛丞世东丂一() { }
 
 }

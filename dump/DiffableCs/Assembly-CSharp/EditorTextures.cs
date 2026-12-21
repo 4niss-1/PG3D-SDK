@@ -2,26 +2,26 @@
 
 internal sealed class EditorTextures : MonoBehaviour
 {
-	private Color 丁世丌丕丌不丄三三; //Field offset: 0x20
+	private Color 且东丅丅丕丐丐丐丂; //Field offset: 0x20
 	public UITexture canvasTexture; //Field offset: 0x30
-	private bool 东丏下丟丕丈万丕丌; //Field offset: 0x38
-	private Vector2 下丟丂且上专上丈不; //Field offset: 0x3C
-	private bool 丌丄业下丝东三丐丄; //Field offset: 0x44
+	private bool 东丞万丆与丈专且丕; //Field offset: 0x38
+	private Vector2 不业丈丟丕一丟丟一; //Field offset: 0x3C
+	private bool 丙专丘丒丙下不丕丒; //Field offset: 0x44
 	public UITexture fonCanvas; //Field offset: 0x48
 	public ButtonHandler prevHistoryButton; //Field offset: 0x50
 	public ButtonHandler nextHistoryButton; //Field offset: 0x58
-	private UIButton 与丆丏丙下丁上丟丈; //Field offset: 0x60
-	private UIButton 丕丈丟丕东世丕丟丛; //Field offset: 0x68
+	private UIButton 一与丄与丞丞丙东上; //Field offset: 0x60
+	private UIButton 丝丐丂与与丕不丑丒; //Field offset: 0x68
 	public ArrayList arrHistory; //Field offset: 0x70
 	public int currentHistoryIndex; //Field offset: 0x78
 	public GameObject saveFrame; //Field offset: 0x80
-	private bool 丐且三丘丟丟丕丟不; //Field offset: 0x88
+	private bool 丝不专世丝丈丗与业; //Field offset: 0x88
 
 	public EditorTextures() { }
 
 	public void AddCanvasTextureInHistory() { }
 
-	public void SetStartCanvas(Texture2D 丗丅下且一七不万丒) { }
+	public void SetStartCanvas(Texture2D 丙业万一丅七且不丁) { }
 
 	private void Start() { }
 
@@ -31,22 +31,22 @@ internal sealed class EditorTextures : MonoBehaviour
 
 	public void UpdateFonCanvas() { }
 
-	private bool 丁下丟万丈丞业丁专(Vector2 丌丅与丙丈三丟不三) { }
+	private void 一丛丟东丑丙丘丄丝() { }
 
-	private void 丁丝丂丒七丟丏丄东() { }
+	private void 丅丄丕丑丟七丞丆丒(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丄东世一三三丂七一() { }
+	private bool 丌丛丒一丂一下且不(Vector2 丈万一丗丕专丌丌丑) { }
 
-	private Vector2 丅上万丆丏专丏丆丙(Vector2 丌丅与丙丈三丟不三) { }
+	private void 丘丕业丑上丙丕上下(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丐丈下上一丘丝丏丙(Vector2 丌丅与丙丈三丟不三) { }
+	private Vector2 丙丄丛万专丐且丙丘(Vector2 丈万一丗丕专丌丌丑) { }
 
-	internal static Texture2D 业丏与业丙丈三上丙(Texture 丂业丄上丝丆丟与万) { }
+	internal static Texture2D 业丐下丙专万丐丞专(Texture 丗专与东丞专下且丐) { }
 
-	internal static Texture2D 业丏与业丙丈三上丙(Texture2D 丂业丄上丝丆丟与万) { }
+	internal static Texture2D 业丐下丙专万丐丞专(Texture2D 丗专与东丞专下且丐) { }
 
-	private void 丝且丂丌一上三万三(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丛下丆丌专丕万下丏(Vector2 丈万一丗丕专丌丌丑) { }
 
-	private void 丟丌东世业丘丂丛专(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 东丒丑丛丝万丕下丒() { }
 
 }

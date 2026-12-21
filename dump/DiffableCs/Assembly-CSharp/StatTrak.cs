@@ -15,21 +15,21 @@ internal sealed class StatTrak : PGBehaviour
 	[Range(0, 1)]
 	[SerializeField]
 	private float invisibilityAlpha; //Field offset: 0x74
-	private WeaponSounds 丒一丅一丂不丆丞上; //Field offset: 0x78
-	private int 东丛三丌丆丈不丏丑; //Field offset: 0x80
-	private bool 七丌丏专下七不丆下; //Field offset: 0x84
-	private float 东世丝丈丄丗上丝丟; //Field offset: 0x88
+	private WeaponSounds 东丗东丘丝丙丟丆丆; //Field offset: 0x78
+	private int 且丈丕丙七且丒丙东; //Field offset: 0x80
+	private bool 世世且丁丞且丌丑丆; //Field offset: 0x84
+	private float 丌丕丟丂一丟丏且丂; //Field offset: 0x88
 
 	public StatTrak() { }
 
 	private void Awake() { }
 
-	public void ChangeKills(int 万万丘万丟丂七丅业) { }
+	public void ChangeKills(int 丘丗丕丌七丂丑丂与) { }
 
-	public void CheckKills(int 万万丘万丟丂七丅业) { }
+	public void CheckKills(int 丘丗丕丌七丂丑丂与) { }
 
 	private void Update() { }
 
-	private void 且丑东丅丆丐丒丅三(float 专丈且七世丐不三丕) { }
+	private void 丛丒丆七丟丗专东丛(float 丒丄丈丌丘七丐丈丙) { }
 
 }

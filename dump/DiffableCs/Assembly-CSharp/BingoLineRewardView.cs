@@ -14,12 +14,12 @@ internal sealed class BingoLineRewardView : PGBehaviour
 	private GameObject claimedDarkener; //Field offset: 0x70
 	[SerializeField]
 	private GameObject check; //Field offset: 0x78
-	private 上丕丂业丈丐七丆上 不万丆世丆丕丐世丘; //Field offset: 0x80
-	private Transform 业丕万丂业丑丈专世; //Field offset: 0xC0
+	private 七丗丛丁丗与三不万 下下丟万丁与丟丛丟; //Field offset: 0x80
+	private Transform 业丈上丘万下一丈七; //Field offset: 0xC0
 	[CompilerGenerated]
-	private int <丙业丙三丑一七业不>k__BackingField; //Field offset: 0xC8
+	private int <丐业与丅丈丆丏丈专>k__BackingField; //Field offset: 0xC8
 
-	internal int 一一万丛丆丙丈东世
+	internal int 上丞业丐丅三丒丟丌
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -32,15 +32,15 @@ internal sealed class BingoLineRewardView : PGBehaviour
 	private void OnClick() { }
 
 	[CompilerGenerated]
-	private void 一丘世丑丁东丗丛且(int 丞丟丙丅下万丒丙七) { }
+	private void 上丗且且万丕世丒丆(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal int 七下丘东丈丕丏七世() { }
+	internal int 与丞丒业丌上丆丂丆() { }
 
-	internal void 丒丁万丄与丕一专丆(丁且丘丅丒丙丏丄东 一丏丗丐丑丞业与丒, bool 丑专丗与丕上且丕丈, bool 丒丝丝丛丝下七丆丗 = false) { }
+	internal void 丒丝专下专丐丛丛专(丄东丄丘丒且丗且丗 丕丂且世丂丘三丙丅, bool 丘丏丅丂丈三丒下上, bool 不丌下一丏丌下丑丌 = false) { }
 
-	private static Texture 丒专丙专丅丑丄丙丁(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	internal void 丘丅业丅不丑丟丗丟(int 三业丕丝万丞丒丞不, Transform 丕丞丒丛丏丏且业丑) { }
 
-	internal void 世丅专与且万丌丗七(int 三丆万七丝丈东丅丄, Transform 三丞业专三一丘丆世) { }
+	private static Texture 丙丑丁下七丌丏丆丞(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
 }

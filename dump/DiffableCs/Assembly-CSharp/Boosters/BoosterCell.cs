@@ -3,7 +3,7 @@ namespace Boosters;
 internal sealed class BoosterCell : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action<BoosterCell> 丈上丌不丑且上丞丗; //Field offset: 0x50
+	private Action<BoosterCell> 与且丑丛丛世丟一三; //Field offset: 0x50
 	public UIWidget Widget; //Field offset: 0x58
 	[SerializeField]
 	private GameObject _selectedContainer; //Field offset: 0x60
@@ -14,9 +14,9 @@ internal sealed class BoosterCell : PGBehaviour
 	[SerializeField]
 	private BoosterView _boosterView; //Field offset: 0x78
 	[CompilerGenerated]
-	private 不丝丐三丙丛不专丁 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x80
+	private 丏丁专且丗丟三丆三 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0x80
 
-	internal event Action<BoosterCell> 丈上丌不丑且上丞丗
+	internal event Action<BoosterCell> 与且丑丛丛世丟一三
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 172
@@ -24,7 +24,7 @@ internal sealed class BoosterCell : PGBehaviour
 		internal remove { } //Length: 172
 	}
 
-	internal 不丝丐三丙丛不专丁 世丄丞万上丞丞丄丆
+	internal 丏丁专且丗丟三丆三 与上万丞丒专丟七丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -32,7 +32,7 @@ internal sealed class BoosterCell : PGBehaviour
 		private set { } //Length: 16
 	}
 
-	internal int 丞丄专丙东下业丛丗
+	internal int 专丝一丂三丕丁丐丟
 	{
 		internal get { } //Length: 29
 	}
@@ -43,26 +43,26 @@ internal sealed class BoosterCell : PGBehaviour
 
 	public void U_Click() { }
 
-	internal void 七丗丕丁丆一下且丒() { }
+	[CompilerGenerated]
+	private void 一丅丄丙三专丂丑丞(丏丁专且丗丟三丆三 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 三丙业世与东且丆丒() { }
+	internal void 丁丑七且丟丐丑业丛() { }
+
+	internal void 丄丁一丒一丅业丝丒() { }
 
 	[CompilerGenerated]
-	internal void 下丑专上东业丏世万(Action<BoosterCell> 丞丟丙丅下万丒丙七) { }
+	internal void 丅丏丏丈一七不下丐(Action<BoosterCell> 丒丂丐丘丂三丅丐丕) { }
+
+	internal int 丈与上七丛丕七一丗() { }
 
 	[CompilerGenerated]
-	internal 不丝丐三丙丛不专丁 丌丁丌丒丈三丐三丒() { }
+	internal 丏丁专且丗丟三丆三 三东丕世上丆上且丙() { }
 
 	[CompilerGenerated]
-	internal void 丌丕丛世一下丗丁丙(Action<BoosterCell> 丞丟丙丅下万丒丙七) { }
+	internal void 上丝万且东三丕业丝(Action<BoosterCell> 丒丂丐丘丂三丅丐丕) { }
 
-	[CompilerGenerated]
-	private void 丑丌丝万丝上且且丁(不丝丐三丙丛不专丁 丞丟丙丅下万丒丙七) { }
+	internal void 丕丕丙不世丆七三丛() { }
 
-	internal void 世丅专与且万丌丗七(不丝丐三丙丛不专丁 万丙且丕丑丛丕下下) { }
-
-	internal int 业丁万万丑下丝上东() { }
-
-	internal void 丝丞丄下丝且丞丙丒() { }
+	internal void 丘丅业丅不丑丟丗丟(丏丁专且丗丟三丆三 丂丛且丒且丈上不东) { }
 
 }

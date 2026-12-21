@@ -66,6 +66,6 @@ public class GadgetsSFX : MonoBehaviour
 
 	public GadgetsSFX() { }
 
-	public PlayGadgetSFX GetCustomBurningEffect(string 丞七专万丞丐一三丒) { }
+	public PlayGadgetSFX GetCustomBurningEffect(string 丆万丘丑七专丆七且) { }
 
 }

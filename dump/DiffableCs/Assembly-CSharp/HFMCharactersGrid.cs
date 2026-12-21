@@ -6,32 +6,32 @@ internal sealed class HFMCharactersGrid : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<丆不一专万丒下上丅> <>9__8_0; //Field offset: 0x8
+		public static Comparison<丅一三丝丅丗丅不三> <>9__8_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丘丘丏丏丙上丑丑丅(丆不一专万丒下上丅 a, 丆不一专万丒下上丅 b) { }
+		internal int 丟丅不业万上上且专(丅一三丝丅丗丅不三 a, 丅一三丝丅丗丅不三 b) { }
 
 	}
 
 	[SerializeField]
 	private HFMCharacterHolder[] holders; //Field offset: 0x20
-	private Vector3 丆与丛丄且七东丙丘; //Field offset: 0x28
-	private int 上下专丘丛丌丈丟业; //Field offset: 0x34
-	private bool 丟七丒丕丆专丄专丂; //Field offset: 0x38
+	private Vector3 丘丑与万下东且且且; //Field offset: 0x28
+	private int 丁丄七丒与业丄丑东; //Field offset: 0x34
+	private bool 丅且丌不丒不且丟丞; //Field offset: 0x38
 
 	public HFMCharactersGrid() { }
 
 	private void Awake() { }
 
-	private void 一与一一丕丞业与丝(ref int 一丈丐丄丞丙丁丒且) { }
+	internal void 七丞上丅七世丛万丗(List<丅一三丝丅丗丅不三> 丗丛丞丄丏丌丙丐世) { }
 
-	private List<丆不一专万丒下上丅> 上丆丄丄东丄万丙丂() { }
+	private int 上丄与丛丈且丟世丏() { }
 
-	internal void 丑与东丙万专丏业不(List<丆不一专万丒下上丅> 专丞丒万一丟丆且七) { }
+	private void 丕丆丛丛丐上丈专万(ref int 业上世专万丐丐三世) { }
 
-	private int 东丏下丄丁上丙丆丕() { }
+	private List<丅一三丝丅丗丅不三> 丛专丒一丏不七丌三() { }
 
 }

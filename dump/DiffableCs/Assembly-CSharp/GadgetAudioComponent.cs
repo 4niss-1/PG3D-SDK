@@ -3,7 +3,7 @@
 internal sealed class GadgetAudioComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丂与不丄下且丑东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丂与丌丙上丝丞丄丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class GadgetAudioComponent : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丂与不丄下且丑东(int <>1__state) { }
+		public 丂与丌丙上丝丞丄丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class GadgetAudioComponent : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑专丗专三丞丐不与 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世业丝丟丏丑不万丐 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class GadgetAudioComponent : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑专丗专三丞丐不与(int <>1__state) { }
+		public 世业丝丟丏丑不万丐(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -91,12 +91,12 @@ internal sealed class GadgetAudioComponent : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(一丂与不丄下且丑东))]
-	private IEnumerator 万七丈丈丘上且与不() { }
+	[IteratorStateMachine(typeof(世业丝丟丏丑不万丐))]
+	private IEnumerator 丆丐与丛丝丄丄丏丕() { }
 
-	[IteratorStateMachine(typeof(丑专丗专三丞丐不与))]
-	private IEnumerator 三丈丌世且丅丈世东() { }
+	[IteratorStateMachine(typeof(丂与丌丙上丝丞丄丟))]
+	private IEnumerator 下丙一一世不丅丝不() { }
 
-	internal void 丏与世东三丟丏丟丞() { }
+	internal void 丏业万不一上丝丄万() { }
 
 }

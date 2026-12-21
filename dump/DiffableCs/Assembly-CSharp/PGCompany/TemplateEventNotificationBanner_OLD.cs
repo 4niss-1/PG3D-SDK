@@ -3,7 +3,7 @@ namespace PGCompany;
 internal sealed class TemplateEventNotificationBanner_OLD : BannerWindowWithBack
 {
 	[CompilerGenerated]
-	private static Action<七丛三丂丆丑丛东丈> 丝世丑丝不丝且一丏; //Field offset: 0x0
+	private static Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞; //Field offset: 0x0
 	[Header("Start Soon")]
 	[SerializeField]
 	private GameObject _infoHolder; //Field offset: 0x1A8
@@ -34,10 +34,10 @@ internal sealed class TemplateEventNotificationBanner_OLD : BannerWindowWithBack
 	[Header("Common")]
 	[SerializeField]
 	private GuiApplyersGroup guiApplyersGroup; //Field offset: 0x200
-	private 三下丒丞丗丛丒下丘 丏丘不丈不丑丘丂不; //Field offset: 0x208
-	private 七丛三丂丆丑丛东丈 丅上世东万下丌丞丁; //Field offset: 0x210
+	private 一丄与丒丐丌丆万丅 世丁丟丘七世丆一丑; //Field offset: 0x208
+	private 丒丁丗丝丛丝专世丟 万与丅业丞丞专专丆; //Field offset: 0x210
 
-	internal static event Action<七丛三丂丆丑丛东丈> 丝世丑丝不丝且一丏
+	internal static event Action<丒丁丗丝丛丝专世丟> 东下七丑不一七一丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -55,20 +55,20 @@ internal sealed class TemplateEventNotificationBanner_OLD : BannerWindowWithBack
 
 	public void U_GoToEvent() { }
 
-	private void 丁丑丅不世丟丁丐丆() { }
+	private void 丂丑且专丏丑专三与() { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action<七丛三丂丆丑丛东丈> 丞丟丙丅下万丒丙七) { }
-
-	private void 三丙丁丂七丐东丞不() { }
-
-	private void 不丂丑丝一世丄丗丙() { }
-
-	private void 丒丒丄丆世丂专丂丆() { }
-
-	private void 丗丞七七丅丟业丙丑() { }
+	internal static void 七丕下丂世丈专世丛(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action<七丛三丂丆丑丛东丈> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action<丒丁丗丝丛丝专世丟> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丅丈丝丐丘丄世丌业() { }
+
+	private void 丑丙丑丛丅丄丏丝丄() { }
+
+	private void 业丏上丅专丟业丙丄() { }
+
+	private void 业丟丈丙丅万丝不七() { }
 
 }

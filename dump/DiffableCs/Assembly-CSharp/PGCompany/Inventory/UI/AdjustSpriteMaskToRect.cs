@@ -21,6 +21,6 @@ internal class AdjustSpriteMaskToRect : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丘世世丂世上丛且丆() { }
+	private void 丆世三丁丗丏专业七() { }
 
 }

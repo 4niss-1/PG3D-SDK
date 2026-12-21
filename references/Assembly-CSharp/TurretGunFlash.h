@@ -10,11 +10,11 @@ inline constexpr std::string_view source = "Assembly-CSharp/TurretGunFlash.cs"sv
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TurretGunFlash"sv, "public class TurretGunFlash : MonoBehaviour"sv, ""sv, 3, -1},
     {"TurretGunFlash"sv, "field"sv, "activeTime"sv, "private float activeTime; //Field offset: 0x20"sv, "[SerializeField]"sv, 6, 32},
-    {"TurretGunFlash"sv, "field"sv, "业七丑丘丗丕丏三丛"sv, "private float 业七丑丘丗丕丏三丛; //Field offset: 0x24"sv, ""sv, 7, 36},
-    {"TurretGunFlash"sv, "field"sv, "丅丛丛专丘丗丘不万"sv, "private ParticleSystem 丅丛丛专丘丗丘不万; //Field offset: 0x28"sv, ""sv, 8, 40},
+    {"TurretGunFlash"sv, "field"sv, "丈且丁丑丝丗丆三丆"sv, "private float 丈且丁丑丝丗丆三丆; //Field offset: 0x24"sv, ""sv, 7, 36},
+    {"TurretGunFlash"sv, "field"sv, "丂丞下丟丂万丐业丕"sv, "private ParticleSystem 丂丞下丟丂万丐业丕; //Field offset: 0x28"sv, ""sv, 8, 40},
     {"TurretGunFlash"sv, "method"sv, "TurretGunFlash"sv, "public TurretGunFlash() { }"sv, ""sv, 10, -1},
     {"TurretGunFlash"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 12, -1},
     {"TurretGunFlash"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"TurretGunFlash"sv, "method"sv, "丑且业丗下丕丄丒丕"sv, "private void 丑且业丗下丕丄丒丕() { }"sv, ""sv, 16, -1},
+    {"TurretGunFlash"sv, "method"sv, "丒丂专一丂丒丄业七"sv, "private void 丒丂专一丂丒丄业七() { }"sv, ""sv, 16, -1},
 }};
 }

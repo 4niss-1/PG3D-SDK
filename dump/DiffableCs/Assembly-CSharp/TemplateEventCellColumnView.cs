@@ -10,41 +10,41 @@ internal sealed class TemplateEventCellColumnView : PGBehaviour
 	private Transform content; //Field offset: 0x60
 	[SerializeField]
 	private UIPanel panel; //Field offset: 0x68
-	private int 专丘丌丕世丒丙丏丝; //Field offset: 0x70
-	internal TemplateEventCellColumnView 丈丐与专丗丟丝与丝; //Field offset: 0x78
-	private 上不业东东丗丒丂丕 丆丆丏丘丕丂丒丒不; //Field offset: 0x80
-	private BaseProgressView 丏丘丐东上丞丏丗不; //Field offset: 0x88
-	protected List<BranchedProgressCellView> 丏且与与丘丌丐三上; //Field offset: 0x90
+	private int 丙丑东上丐一丈丘丙; //Field offset: 0x70
+	internal TemplateEventCellColumnView 世专世丛丈业丞世丏; //Field offset: 0x78
+	private 世世万上丐丛丛一丛 且东不丕丏丕丐三丘; //Field offset: 0x80
+	private BaseProgressView 丁上丅丞丈上丑丛丒; //Field offset: 0x88
+	protected List<BranchedProgressCellView> 世不丏丝丟且丗下下; //Field offset: 0x90
 
-	internal List<BranchedProgressCellView> 七专丐丆世丑丗三丈
+	internal List<BranchedProgressCellView> 丁丞丈丙丘一丁三丅
 	{
 		internal get { } //Length: 8
 	}
 
-	internal BaseProgressView 丌专丝下与丟丆不丅
+	internal BaseProgressView 丏丁丒丅丑东丟业丕
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 上不业东东丗丒丂丕 丛一上丟丌三丏丈三
+	internal 世世万上丐丛丛一丛 且下丒丄万与丂丝丑
 	{
 		internal get { } //Length: 8
 	}
 
 	public TemplateEventCellColumnView() { }
 
-	internal List<BranchedProgressCellView> 一丗丐丏三丙专丌丄() { }
+	internal 世世万上丐丛丛一丛 丐丄丌东专三丞丅丑() { }
 
-	internal BaseProgressView 七丝东业三丒丒丘丛() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 丅上丅不不丕丝且丙() { }
+	internal BaseProgressView 且万丕丄世丑与丘一() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	internal void 丕丙丟丗丁七丌不丕() { }
 
-	internal void 丑丌丆丈三丌丕丈丝() { }
+	internal List<BranchedProgressCellView> 丘一东丌下丙丛一丐() { }
 
-	internal void 世丅专与且万丌丗七(上不业东东丗丒丂丕 业丅丙世丕丆且丛丛, BaseProgressView 丟丏业三专丆七业丌) { }
+	internal void 丘丅业丅不丑丟丗丟(世世万上丐丛丛一丛 丒一丂三业万丘丕丑, BaseProgressView 七丒丗丆丞一丑丆丆) { }
 
-	internal 上不业东东丗丒丂丕 业丛专丆七业东丁丁() { }
+	private void 丘三上丈一且万业丝() { }
 
 }

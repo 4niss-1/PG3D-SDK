@@ -3,7 +3,7 @@
 public class AnimationCoroutineRunner : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 业东丗丙丏丂丏丌丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且丁且丈业专业与丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -30,7 +30,7 @@ public class AnimationCoroutineRunner : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 业东丗丙丏丂丏丌丗(int <>1__state) { }
+		public 且丁且丈业专业与丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -51,9 +51,9 @@ public class AnimationCoroutineRunner : MonoBehaviour
 
 	public AnimationCoroutineRunner() { }
 
-	[IteratorStateMachine(typeof(业东丗丙丏丂丏丌丗))]
-	public IEnumerator Play(Animation 下七丒三丗丏丟丈丏, string 丅东东万丄三丝丌丞, bool 专一丟东且丙丂世丗, Action 一丝丙一丅三不丒丞) { }
+	[IteratorStateMachine(typeof(且丁且丈业专业与丝))]
+	public IEnumerator Play(Animation 丝上上丑丝丏业丆与, string 丌丕丁丒不丁一丕上, bool 丕下七丈丝下丘丙七, Action 七且丏丁专世三丕丕) { }
 
-	public void StartPlay(Animation 下七丒三丗丏丟丈丏, string 丅东东万丄三丝丌丞, bool 专一丟东且丙丂世丗, Action 一丝丙一丅三不丒丞) { }
+	public void StartPlay(Animation 丝上上丑丝丏业丆与, string 丌丕丁丒不丁一丕上, bool 丕下七丈丝下丘丙七, Action 七且丏丁专世三丕丕) { }
 
 }

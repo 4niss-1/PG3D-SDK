@@ -5,7 +5,7 @@ namespace PGCompany;
 public class AddBlinkIndication : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丟与丘业丙丈丐一丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 上丌丆不丞丗丗丘且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ public class AddBlinkIndication : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丟与丘业丙丈丐一丆(int <>1__state) { }
+		public 上丌丆不丞丗丗丘且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,10 +46,10 @@ public class AddBlinkIndication : PGBehaviour
 	public Color normalColor; //Field offset: 0x50
 	public Color blinkColor; //Field offset: 0x60
 	public bool stopBlinkingOnEnable; //Field offset: 0x70
-	private string 上丝丁丛丒下丄丌丒; //Field offset: 0x78
-	private UISprite 丑丛丅万上业丟丙丂; //Field offset: 0x80
+	private string 与丆丈丆世专丏东万; //Field offset: 0x78
+	private UISprite 丏丏下一丝丈一三业; //Field offset: 0x80
 
-	private UISprite 且东万下上上与丐丄
+	private UISprite 业丐丘丂丘丞东丘下
 	{
 		private get { } //Length: 153
 	}
@@ -58,9 +58,9 @@ public class AddBlinkIndication : PGBehaviour
 
 	public void Indicate() { }
 
-	[IteratorStateMachine(typeof(丟与丘业丙丈丐一丆))]
-	private IEnumerator 下丙丗丏丒不且丅丐() { }
+	[IteratorStateMachine(typeof(上丌丆不丞丗丗丘且))]
+	private IEnumerator 万专丘丝且丝丙东丟() { }
 
-	private UISprite 丑丙业丌丐丝三丙丆() { }
+	private UISprite 丝丟丅一丞业丆丒丆() { }
 
 }

@@ -2,22 +2,22 @@
 
 public class TouchButtonDelayed : TouchButton
 {
-	private float 世丂七丑与丁丒丂与; //Field offset: 0x88
-	private Vector2 东一东丁丕丄丕丞丁; //Field offset: 0x8C
-	private float 上上世丗丆丞丂与丁; //Field offset: 0x94
-	private float 丒且丈丁世丆丙丑专; //Field offset: 0x98
-	private bool 世丞丕丗丐东丟丈上; //Field offset: 0x9C
-	private bool 丕不丗丞丏东丂与丒; //Field offset: 0x9D
-	private bool 与丒丟七丈丛下丑丘; //Field offset: 0x9E
-	private int 丂上丝丒东丗丄世专; //Field offset: 0xA0
-	private int 万丏丐丄与丄七丆丞; //Field offset: 0xA4
-	protected float 丛丙且丅丘一丈丘丞; //Field offset: 0xA8
+	private float 三与上下丏与万业丗; //Field offset: 0x88
+	private Vector2 丐丂丄丙丑一七丞与; //Field offset: 0x8C
+	private float 丛一且三丙丏三一世; //Field offset: 0x94
+	private float 丐丐且专丁丘丒丐丂; //Field offset: 0x98
+	private bool 业丝不丟世丙丐丂丐; //Field offset: 0x9C
+	private bool 丝丂丟不下丕丈业丐; //Field offset: 0x9D
+	private bool 丅丏丐且丑三丆丕丛; //Field offset: 0x9E
+	private int 丟七且丙丄丒不丟丐; //Field offset: 0xA0
+	private int 丄丏丗丑丈丙丏万丅; //Field offset: 0xA4
+	protected float 丑丕下东不世丂丟一; //Field offset: 0xA8
 
 	public TouchButtonDelayed() { }
 
 	public virtual void ButtonUpdate() { }
 
-	public virtual bool OnPress(bool 丘东丌丌丌万丕丗丝, Vector3 上丁丄东专丅丂丏下) { }
+	public virtual bool OnPress(bool 丌丁丅专丁丐丏丒丈, Vector3 七万丁丞丒丒丘丛万) { }
 
 	public virtual void Reset() { }
 

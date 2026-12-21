@@ -10,17 +10,17 @@ internal sealed class PromotionCellView : PGBehaviour
 	private GameObject locked; //Field offset: 0x60
 	[SerializeField]
 	private GameObject selectionPanel; //Field offset: 0x68
-	private 丆丞丟上丌丞七丂丘 业丙七丙丌丝丐七世; //Field offset: 0x70
+	private 与世丙世丁一丟七丕 丐丅丆丅丒丗丕上丕; //Field offset: 0x70
 
-	internal 丆丞丟上丌丞七丂丘 丘丞丞丐万丙东丅丙
+	internal 与世丙世丁一丟七丕 且丒丆丂丅丄上丘丄
 	{
 		internal get { } //Length: 5
 	}
 
 	public PromotionCellView() { }
 
-	internal 丆丞丟上丌丞七丂丘 丑丐丙丙一丟丌丁专() { }
+	internal 与世丙世丁一丟七丕 与下丛丐丁丆业万丏() { }
 
-	internal void 世丅专与且万丌丗七(丆丞丟上丌丞七丂丘 丗丞丏与万业丘专业) { }
+	internal void 丘丅业丅不丑丟丗丟(与世丙世丁一丟七丕 世上丑丅丛七丏七丂) { }
 
 }

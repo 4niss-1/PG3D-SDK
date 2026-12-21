@@ -17,6 +17,6 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"Rilisoft.LotteryPityEventCenterTabView"sv, "field"sv, "_tagGun"sv, "private GameObject _tagGun; //Field offset: 0x60"sv, "[SerializeField]"sv, 16, 96},
     {"Rilisoft.LotteryPityEventCenterTabView"sv, "field"sv, "_tagSuper"sv, "private GameObject _tagSuper; //Field offset: 0x68"sv, "[SerializeField]"sv, 18, 104},
     {"Rilisoft.LotteryPityEventCenterTabView"sv, "method"sv, "LotteryPityEventCenterTabView"sv, "public LotteryPityEventCenterTabView() { }"sv, ""sv, 20, -1},
-    {"Rilisoft.LotteryPityEventCenterTabView"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "protected virtual void 七专丕丝丅下一丟丆(丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, 一丙东丛下丛丂丁丆 丒丕三丗七且丑丄且) { }"sv, ""sv, 22, -1},
+    {"Rilisoft.LotteryPityEventCenterTabView"sv, "method"sv, "与东世三与丞丒三东"sv, "protected virtual void 与东世三与丞丒三东(业丕丆三丁丏丒且丒 丒丐一世丁不与专万, 万丙丁丈三丟丟不一 且专丆丑与丂丟不与) { }"sv, ""sv, 22, -1},
 }};
 }

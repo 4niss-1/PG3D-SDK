@@ -3,20 +3,20 @@
 public class LegacyModeController : OnlineModeController
 {
 	[SerializeField]
-	internal ModeStartCondition startCondition; //Field offset: 0x320
-	internal List<Player_move_c> 三不且丒丈上万东丁; //Field offset: 0x328
-	internal List<Player_move_c> 业丕丌丟一丗且丒丁; //Field offset: 0x330
-	internal FlagController 一丒专万丁丛一丐上; //Field offset: 0x338
-	internal FlagController 丈三丄丂丟丗且不世; //Field offset: 0x340
-	internal string 业专业与业上丄与丞; //Field offset: 0x348
-	private string 丞七业下世丙丞丛不; //Field offset: 0x350
-	private string 一且丒丙丂东三不不; //Field offset: 0x358
-	private string 丝丅丛丐丕东丅不万; //Field offset: 0x360
+	internal ModeStartCondition startCondition; //Field offset: 0x330
+	internal List<Player_move_c> 丙丅丛东万丄丅丗丄; //Field offset: 0x338
+	internal List<Player_move_c> 专丗丒丅一东万丞东; //Field offset: 0x340
+	internal FlagController 丟不丈丄一丒丟丆丟; //Field offset: 0x348
+	internal FlagController 万一丄一上与丗丛专; //Field offset: 0x350
+	internal string 与与丁丗不七丟丕下; //Field offset: 0x358
+	private string 丛丛丌丈丟三丛丗不; //Field offset: 0x360
+	private string 丑与丈丅丏一上丘三; //Field offset: 0x368
+	private string 丐上丘丁丑丐专与丗; //Field offset: 0x370
 	[SerializeField]
-	private AudioSourcesManager audioManager; //Field offset: 0x368
-	private bool 与丙丒丂丗丙丄丌丁; //Field offset: 0x370
+	private AudioSourcesManager audioManager; //Field offset: 0x378
+	private bool 丐丛三专一丝丁业与; //Field offset: 0x380
 
-	internal virtual bool 丁世丁丁丐丁丂丙丑
+	internal virtual bool 丆丑丑丄与丒丏丄与
 	{
 		internal get { } //Length: 64
 	}
@@ -27,50 +27,50 @@ public class LegacyModeController : OnlineModeController
 
 	public virtual void Initialize() { }
 
-	public virtual void LocalEndMode(BaseConditionEndRound 丛丅专丌丐丕丄东丕) { }
+	public virtual void LocalEndMode(BaseConditionEndRound 丕世七丑丘丘丕丈万) { }
 
-	private void 一丁丆丆丒丝丗不丄() { }
+	internal virtual bool 一专专丆丅万上不且() { }
 
-	protected virtual void 七专七三一不丆三丞(bool 七丗不丑丈丘丞丅丄) { }
+	internal virtual bool 丂丆丑丛丙与丟丑丂() { }
 
-	private void 七世丌丏且万专丞且() { }
+	private void 七丛丂三上丝世东下() { }
 
-	internal virtual bool 丄丅丛丂丘上万东丟() { }
+	internal void 丄专丈丌丘丙三与丒() { }
 
-	internal virtual bool 丅丗七七丏东万且丕(AudioSourseOnOff 丕万世丒专丄业不丝) { }
+	internal virtual bool 丆丏丈丗丝上东丄且() { }
 
-	internal void 丅丛丗丏业丘丂丘丒() { }
+	internal virtual void 丆业三丆丁丑上丒丙() { }
 
-	internal virtual void 三上三丛丂丛丂专丟() { }
+	internal virtual void 丈三丄丕丛业丑丁丆(AudioSourseOnOff 丛丞七不上丘丒丆上) { }
 
-	protected virtual 丅丞丅丙丟世世上丐 上丟万丄不专世丛且(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	internal virtual void 丈丞丟丂专丂丒丆丝() { }
 
-	internal virtual bool 不丌丗丙下东丗丄丒() { }
+	protected virtual void 上专丟丛一丈丁丁丅(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
-	internal virtual bool 与丅丒丕丘专不丝丄() { }
+	internal virtual void 丏丄丘丒丄丙丌丗丆() { }
 
-	internal virtual bool 丏丗丌丘丏与丗世三() { }
+	internal virtual bool 丏万且世丒丙下丈丈() { }
 
-	protected virtual void 丑丏丑且丙丝丄下丁() { }
+	internal void 丏且丐丆一上丒一三() { }
 
-	internal virtual void 专丛丐七丐专丗丂上() { }
+	internal virtual bool 丏东丟丈东丂世丈一(且不丑丈且丟丏丝丒 且专丆丑与丂丟不与) { }
 
-	protected virtual void 丗丛不三专专与丟东(东丄一与上业丌丒丏 丛丁丐丈不下丑丈丈) { }
+	internal virtual bool 丒丈不丘一丛丛丈世() { }
 
-	internal virtual void 且丁世丗丝一丄丛丛() { }
+	protected virtual void 专丄一丂一丗下丌与() { }
 
-	protected virtual void 丕丝丒七丝丗东业专() { }
+	internal virtual void 专丙世丁丒丏丁丈一() { }
 
-	internal virtual bool 世丌三业丟七丕丄下() { }
+	private void 丗丂世丄丗与不与丒() { }
 
-	internal virtual void 世丙丟上上丐下丂丝(丅丞丅丙丟世世上丐 丈不专丌丑丂丝东丕) { }
+	internal virtual void 世丁丄丁东世业且下(丘丗丏丝七丘万七丐 上丙丘七丝丕丄世丁) { }
 
-	internal virtual void 丛丌专丗丌丁丞专世(AudioSourseOnOff 丕万世丒专丄业不丝) { }
+	protected virtual void 丘与丏丛万丐丂世不() { }
 
-	internal void 丛丑三专上丑丝丆丌() { }
+	internal virtual bool 丙丒丐丌世专业与丆(AudioSourseOnOff 丛丞七不上丘丒丆上) { }
 
-	internal virtual bool 丝上下丁丞丐与东丑(丂七丗下与丌丌万丌 丒丕三丗七且丑丄且) { }
+	protected virtual void 东丝七且丕丅世丘不(bool 丄且东专丅丛丐一丏) { }
 
-	internal virtual void 丟上丝丛丗业丁下丌() { }
+	protected virtual 丘丗丏丝七丘万七丐 丟三万丗丁丘不丝上(丆丆丐下丕丒丟不一 丁丆丑丝丟丑丄丞丒) { }
 
 }

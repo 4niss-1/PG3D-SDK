@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GMHTournamentModeScoresEntryView"sv, "field"sv, "icon"sv, "private UIBasicSprite icon; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"GMHTournamentModeScoresEntryView"sv, "field"sv, "layout"sv, "private WidgetLayout layout; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
     {"GMHTournamentModeScoresEntryView"sv, "method"sv, "GMHTournamentModeScoresEntryView"sv, "public GMHTournamentModeScoresEntryView() { }"sv, ""sv, 14, -1},
-    {"GMHTournamentModeScoresEntryView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(string 下丁专七丏东不世世, string 丄与三丟丙丄三丝丕, Color 丘东专丑七丗丌业世) { }"sv, ""sv, 16, -1},
+    {"GMHTournamentModeScoresEntryView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(string 丅东下七世丛丞万七, string 丛丗丁丙丈一业一丈, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,24 +3,24 @@
 public class GiftCategory
 {
 	[CompilerGenerated]
-	private sealed class 丗丅一万一上七丐专
+	private sealed class 丈丏丏丐东丝七丄丄
 	{
-		public string id; //Field offset: 0x10
+		public string giftId; //Field offset: 0x10
 
-		public 丗丅一万一上七丐专() { }
+		public 丈丏丏丐东丝七丄丄() { }
 
-		internal bool 七一丞丒丌丙与丈下(GiftInfo g) { }
+		internal bool 丙丌下一不专丂且丗(GiftInfo g) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘且万上丂丘万丐丛
+	private sealed class 丙丗丌东丟丒且专且
 	{
-		public string giftId; //Field offset: 0x10
+		public string id; //Field offset: 0x10
 
-		public 丘且万上丂丘万丐丛() { }
+		public 丙丗丌东丟丒且专且() { }
 
-		internal bool 一丘业上丒丆丄丑丂(GiftInfo g) { }
+		internal bool 七丁万且丐上不丄丝(GiftInfo g) { }
 
 	}
 
@@ -29,7 +29,7 @@ public class GiftCategory
 	private List<String> _availableRandomProducts; //Field offset: 0x20
 	public int ListPosition; //Field offset: 0x28
 	private int parity; //Field offset: 0x2C
-	internal 丑丑丗丂丝丗丕三专 Parity; //Field offset: 0x30
+	internal 丅丂丈丄丆丟专丟万 Parity; //Field offset: 0x30
 	public GiftCategoryType Type; //Field offset: 0x38
 	private readonly int unlockLevel; //Field offset: 0x3C
 	private readonly float partAllowedPercent; //Field offset: 0x40
@@ -64,21 +64,21 @@ public class GiftCategory
 
 	public int get_AvaliableGiftsCount() { }
 
-	public void 七丁且与万丝丛丗丑() { }
-
-	public void 丅上丘丟丌丞一专专(GiftInfo 丄丞专且世丞丗丘万) { }
-
-	public bool 与上丑丄上丞与丑丕(string 且丒东上丂丝丂丒与) { }
-
-	public bool 与上丑丄上丞与丑丕(GiftInfo 东丒东丟丏一丂一下, GiftCategoryType 丁万丌专丘丅丟七七) { }
-
-	private GiftInfo 丑丛丄丑丝丂丌专丈(string 三丄丛丛丌丂三丂丏) { }
-
-	internal GiftInfo 丘专丈丛丙世丘丝丌(string 三丄丛丛丌丂三丂丏, bool 不丑丌上七丛与万丙 = false) { }
-
-	public GiftInfo 丝丄不丕一丅丒上丛(bool 不丑丌上七丛与万丙 = false) { }
+	internal GiftInfo 丂与东且丞上丈丌丙(string 丅丐丝与一丌丛丑丒, bool 丞业三且丕不专丁三 = false) { }
 
 	[CompilerGenerated]
-	private bool 丟一一丘丟丏丟丘丕(GiftInfo 丏丘东丗万东丕丗丑) { }
+	private bool 丄丐丗丘丏世且不丅(GiftInfo 丕丘丞丁丈业世丏丑) { }
+
+	public void 上业与不万丘丌丛丒() { }
+
+	public void 下丆世丏丞丟丟东丄(GiftInfo 丏丟丈不下一丏三丘) { }
+
+	private GiftInfo 丑东三且丟东上丙丙(string 丅丐丝与一丌丛丑丒) { }
+
+	public GiftInfo 业专与东丛丛一丈丁(bool 丞业三且丕不专丁三 = false) { }
+
+	public bool 丞七丅丕丐丒万一丞(string 丛丛丑丑丒丛下丕丛) { }
+
+	public bool 丞七丅丕丐丒万一丞(GiftInfo 丏丗且上丂丛上业不, GiftCategoryType 丄上丞丝不东丝专丅) { }
 
 }

@@ -11,7 +11,7 @@ internal class TreasureHuntingEventGiftView : TemplateEventViewComonentBase
 	[SerializeField]
 	private GameObject _stateUnvailable; //Field offset: 0x88
 
-	private 下丑丂丛丄丙丟不一 专丆丛丛丅丅丘上下
+	private 丏丛世下丈丛丆丗专 丂东丙一丈丈丌丄丞
 	{
 		private get { } //Length: 7
 	}
@@ -24,8 +24,8 @@ internal class TreasureHuntingEventGiftView : TemplateEventViewComonentBase
 
 	public void U_OpenGiftWindow() { }
 
-	private 下丑丂丛丄丙丟不一 丂东丕且丅丞且丆丄() { }
+	private 丏丛世下丈丛丆丗专 丁三一三丝丗丟丂万() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
 }

@@ -3,7 +3,7 @@
 public sealed class BotHealth : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄丄丏丂丞丌丂丆万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三上东丟丐一下丕丝 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public sealed class BotHealth : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丄丄丏丂丞丌丂丆万(int <>1__state) { }
+		public 三上东丟丐一下丕丝(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ public sealed class BotHealth : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丆专丌万丌丗丅世 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丅丝丗专丗丞丙丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ public sealed class BotHealth : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丆专丌万丌丗丅世(int <>1__state) { }
+		public 丝丅丝丗专丗丞丙丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,44 +78,44 @@ public sealed class BotHealth : MonoBehaviour
 
 	}
 
-	internal static bool 丕丈丕丛丑丛丒万丞; //Field offset: 0x0
-	private static SkinsManagerPixlGun 丈上丄丆业丏丐业丕; //Field offset: 0x8
-	private bool 三丌丗丈与丛丒世万; //Field offset: 0x20
-	private GameObject 丂丄专丈丗丆丘丒上; //Field offset: 0x28
-	private Texture 三丙三与下丄丐丐下; //Field offset: 0x30
-	private Sounds 丅世丟丟丘丕万丑下; //Field offset: 0x38
-	private bool 丕世三丆丄不丁丑丆; //Field offset: 0x40
-	private BotAI 丐万与丅上且业与七; //Field offset: 0x48
-	private Player_move_c 丄业一丛东丞丆丗丆; //Field offset: 0x50
+	internal static bool 丁下丝丛丞丞丗七丙; //Field offset: 0x0
+	private static SkinsManagerPixlGun 上丑丒丝丏丞丈业丞; //Field offset: 0x8
+	private bool 下丟丅万丞丑丑丐万; //Field offset: 0x20
+	private GameObject 丅丝丈丙丕一上下一; //Field offset: 0x28
+	private Texture 丘三下业丌丑七丌万; //Field offset: 0x30
+	private Sounds 一丟丈业丘上丌丅丏; //Field offset: 0x38
+	private bool 下且丕东丗丅丑万丟; //Field offset: 0x40
+	private BotAI 丏世与三世三业丙丌; //Field offset: 0x48
+	private Player_move_c 丌丐丒丗下丅且丕三; //Field offset: 0x50
 	public Texture hitTexture; //Field offset: 0x58
-	private bool 不万丑丁丙丗丐万丌; //Field offset: 0x60
+	private bool 丆丁丁丅丐丙不丝丑; //Field offset: 0x60
 	public string myName; //Field offset: 0x68
-	private AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x70
+	private AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x70
 
 	public BotHealth() { }
 
-	public void adjustHealth(float 丂丄丌丄丌丁业丟丒, Transform 上世业且丁丝且丆丘) { }
+	public void adjustHealth(float 丌丞丒与丅万丛三丏, Transform 丗丛与丝丂丟业上丗) { }
 
 	private void Awake() { }
 
 	public bool getIsLife() { }
 
-	public bool RequestPlayHurt(float 丏一且世不丟三丒东) { }
+	public bool RequestPlayHurt(float 丏下丑丒丂丑与丙丘) { }
 
 	private void Start() { }
 
-	internal static void 丂丟七上丝下丅丞七(GameObject 丕世上丌丆丌丑丆且, Texture 一丒丄丅不专下丝丁) { }
+	private void 一丁丑丌丑业七业下() { }
 
-	[IteratorStateMachine(typeof(丄丄丏丂丞丌丂丆万))]
-	private IEnumerator 丄东三七丕专丏七丝() { }
+	internal static string 丆丁丝丂丐不丆丆丆(string 专丟不丝丁丕丄丛东) { }
 
-	[IteratorStateMachine(typeof(世丆专丌万丌丗丅世))]
-	private IEnumerator 不丂丟与三东丞三丙(float 丏一且世不丟三丒东) { }
+	internal static void 下三丆专丅万万专丆(GameObject 丅丆丏丄七丂丑世七, Texture 丒世世丁丟丝丗上丙) { }
 
-	internal static Texture 丐丅丁丆丄丂丁世丗(GameObject 丂丄丝丂业一丝丆丟) { }
+	[IteratorStateMachine(typeof(三上东丟丐一下丕丝))]
+	private IEnumerator 世且丛万不丄东丕七() { }
 
-	internal static string 东丈丙丟丛与丙一下(string 万丆且丛业丙丈丛丙) { }
+	[IteratorStateMachine(typeof(丝丅丝丗专丗丞丙丅))]
+	private IEnumerator 丙丆丆丒丁丙丆业丗(float 丏下丑丒丂丑与丙丘) { }
 
-	private void 东专丒丏丙丁专不丛() { }
+	internal static Texture 丟东丝与丛丛下丆丘(GameObject 东丂东下丂与下丂与) { }
 
 }

@@ -11,10 +11,10 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "TapGesture"sv, "internal class TapGesture : BaseGesture"sv, ""sv, 3, -1},
     {"TapGesture"sv, "field"sv, "maxTapTime"sv, "private float maxTapTime; //Field offset: 0x78"sv, "[SerializeField]"sv, 6, 120},
     {"TapGesture"sv, "field"sv, "maxDistance"sv, "private float maxDistance; //Field offset: 0x7C"sv, "[SerializeField]"sv, 8, 124},
-    {"TapGesture"sv, "field"sv, "七丗下一丙丐丛且丞"sv, "private float 七丗下一丙丐丛且丞; //Field offset: 0x80"sv, ""sv, 9, 128},
+    {"TapGesture"sv, "field"sv, "丅丁丗丞且丐业业丗"sv, "private float 丅丁丗丞且丐业业丗; //Field offset: 0x80"sv, ""sv, 9, 128},
     {"TapGesture"sv, "method"sv, "TapGesture"sv, "public TapGesture() { }"sv, ""sv, 11, -1},
-    {"TapGesture"sv, "method"sv, "丒丄丟丌业七丄业丏"sv, "protected override void 丒丄丟丌业七丄业丏(Touch 不丂万丕上丛丌丝丗) { }"sv, ""sv, 13, -1},
-    {"TapGesture"sv, "method"sv, "世丘丛丐丕丏世丙丅"sv, "protected virtual void 世丘丛丐丕丏世丙丅(Touch 不丂万丕上丛丌丝丗) { }"sv, ""sv, 15, -1},
-    {"TapGesture"sv, "method"sv, "丙丁丌下丟东下丐丞"sv, "protected virtual void 丙丁丌下丟东下丐丞(Touch 不丂万丕上丛丌丝丗) { }"sv, ""sv, 17, -1},
+    {"TapGesture"sv, "method"sv, "丂丌丁丟三丂丐与丅"sv, "protected virtual void 丂丌丁丟三丂丐与丅(Touch 东万丗上下丂丏与专) { }"sv, ""sv, 13, -1},
+    {"TapGesture"sv, "method"sv, "丒上丅丈专丟三东丑"sv, "protected virtual void 丒上丅丈专丟三东丑(Touch 东万丗上下丂丏与专) { }"sv, ""sv, 15, -1},
+    {"TapGesture"sv, "method"sv, "丕与丐丆丗丂且世丈"sv, "protected override void 丕与丐丆丗丂且世丈(Touch 东万丗上下丂丏与专) { }"sv, ""sv, 17, -1},
 }};
 }

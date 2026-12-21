@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/UnscaledTimeParticle.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "UnscaledTimeParticle"sv, "public class UnscaledTimeParticle : MonoBehaviour"sv, ""sv, 3, -1},
-    {"UnscaledTimeParticle"sv, "field"sv, "丅丛丛专丘丗丘不万"sv, "private ParticleSystem 丅丛丛专丘丗丘不万; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"UnscaledTimeParticle"sv, "property"sv, "丕下上丒丕丕东丂且"sv, "private ParticleSystem 丕下上丒丕丕东丂且"sv, ""sv, 7, -1},
-    {"UnscaledTimeParticle.丕下上丒丕丕东丂且"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 9, -1},
+    {"UnscaledTimeParticle"sv, "field"sv, "丂丞下丟丂万丐业丕"sv, "private ParticleSystem 丂丞下丟丂万丐业丕; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"UnscaledTimeParticle"sv, "property"sv, "丌丝上且丐丐丏且丅"sv, "private ParticleSystem 丌丝上且丐丐丏且丅"sv, ""sv, 7, -1},
+    {"UnscaledTimeParticle.丌丝上且丐丐丏且丅"sv, "accessor"sv, "get"sv, "private get { } //Length: 141"sv, ""sv, 9, -1},
     {"UnscaledTimeParticle"sv, "method"sv, "UnscaledTimeParticle"sv, "public UnscaledTimeParticle() { }"sv, ""sv, 12, -1},
     {"UnscaledTimeParticle"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"UnscaledTimeParticle"sv, "method"sv, "世丄业丌七丏与世丑"sv, "private ParticleSystem 世丄业丌七丏与世丑() { }"sv, ""sv, 16, -1},
+    {"UnscaledTimeParticle"sv, "method"sv, "丈丛丁三丒丂七东丆"sv, "private ParticleSystem 丈丛丁三丒丂七东丆() { }"sv, ""sv, 16, -1},
 }};
 }

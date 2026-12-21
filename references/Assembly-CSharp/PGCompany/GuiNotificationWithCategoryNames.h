@@ -10,13 +10,13 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/GuiNotific
 inline constexpr std::array<Declaration, 10> declarations{{
     {"PGCompany"sv, "class"sv, "GuiNotificationWithCategoryNames"sv, "internal class GuiNotificationWithCategoryNames : GuiNotification"sv, ""sv, 3, -1},
     {"PGCompany.GuiNotificationWithCategoryNames"sv, "field"sv, "_category"sv, "private CategoryNames _category; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
-    {"PGCompany.GuiNotificationWithCategoryNames"sv, "property"sv, "且三丄三丐一七丑七"sv, "public CategoryNames 且三丄三丐一七丑七"sv, ""sv, 8, -1},
-    {"PGCompany.GuiNotificationWithCategoryNames.且三丄三丐一七丑七"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
-    {"PGCompany.GuiNotificationWithCategoryNames.且三丄三丐一七丑七"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, ""sv, 11, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames"sv, "property"sv, "且业丗世丗三下万一"sv, "public CategoryNames 且业丗世丗三下万一"sv, ""sv, 8, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames.且业丗世丗三下万一"sv, "accessor"sv, "get"sv, "get { } //Length: 7"sv, ""sv, 10, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames.且业丗世丗三下万一"sv, "accessor"sv, "set"sv, "set { } //Length: 7"sv, ""sv, 11, -1},
     {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "GuiNotificationWithCategoryNames"sv, "public GuiNotificationWithCategoryNames() { }"sv, ""sv, 14, -1},
     {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "get_Category"sv, "public CategoryNames get_Category() { }"sv, ""sv, 16, -1},
-    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "SetCategory"sv, "public void SetCategory(CategoryNames 丗一专丁不丘下丞东) { }"sv, ""sv, 18, -1},
-    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "七东丞丄不专丐东七"sv, "protected void 七东丞丄不专丐东七(CategoryNames 丞丟丙丅下万丒丙七) { }"sv, ""sv, 20, -1},
-    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 22, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "SetCategory"sv, "public void SetCategory(CategoryNames 丌丌下一丒不丒丌业) { }"sv, ""sv, 18, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "一丞与丕丕丆业丏不"sv, "protected void 一丞与丕丕丆业丏不(CategoryNames 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 20, -1},
+    {"PGCompany.GuiNotificationWithCategoryNames"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 22, -1},
 }};
 }

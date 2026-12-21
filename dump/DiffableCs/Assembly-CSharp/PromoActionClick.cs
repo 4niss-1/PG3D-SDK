@@ -3,9 +3,9 @@
 public class PromoActionClick : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<String> 丄专丏万丅丙七七且; //Field offset: 0x0
+	private static Action<String> 丕丑丛一丒丟丞丄业; //Field offset: 0x0
 
-	internal static event Action<String> 丄专丏万丅丙七七且
+	internal static event Action<String> 丕丑丛一丒丟丞丄业
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -17,12 +17,12 @@ public class PromoActionClick : MonoBehaviour
 
 	private void OnClick() { }
 
-	private void OnPress(bool 丂万丐丝丒不且与丐) { }
+	private void OnPress(bool 不一丞丘丄丘丐丑丏) { }
 
 	[CompilerGenerated]
-	internal static void 丄三与不丂丞丅且丁(Action<String> 丞丟丙丅下万丒丙七) { }
+	internal static void 丄丈下业一业不下丐(Action<String> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丈上丐万三丐丑专不(Action<String> 丞丟丙丅下万丒丙七) { }
+	internal static void 三丗丑丁丅丂丛三三(Action<String> 丒丂丐丘丂三丅丐丕) { }
 
 }

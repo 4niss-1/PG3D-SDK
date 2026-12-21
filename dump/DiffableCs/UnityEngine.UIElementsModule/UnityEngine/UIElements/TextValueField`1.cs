@@ -70,7 +70,7 @@ public abstract class TextValueField : TextInputBaseField<TValueType>, IValueFie
 	public bool supportExpressions
 	{
 		 get { } //Length: 8
-		 set { } //Length: 147
+		 set { } //Length: 3356
 	}
 
 	private TextValueInput<TValueType> textValueInput

@@ -3,23 +3,23 @@ namespace PGCompany;
 internal struct ClanStoreBuffSetting
 {
 	[JsonProperty("sid")]
-	private 丑丑丗丂丝丗丕三专 _indexContainer; //Field offset: 0x0
+	private 丅丂丈丄丆丟专丟万 _indexContainer; //Field offset: 0x0
 	[JsonProperty("pb")]
-	internal 上丕丂业丈丐七丆上 PriceBuy; //Field offset: 0x8
+	internal 七丗丛丁丗与三不万 PriceBuy; //Field offset: 0x8
 	[JsonProperty("pg")]
-	internal 上丕丂业丈丐七丆上 PriceGift; //Field offset: 0x48
+	internal 七丗丛丁丗与三不万 PriceGift; //Field offset: 0x48
 	[JsonProperty("sb")]
-	internal 丑丑丗丂丝丗丕三专 SecondsBuy; //Field offset: 0x88
+	internal 丅丂丈丄丆丟专丟万 SecondsBuy; //Field offset: 0x88
 	[JsonProperty("sg")]
-	internal 丑丑丗丂丝丗丕三专 SecondsGift; //Field offset: 0x90
+	internal 丅丂丈丄丆丟专丟万 SecondsGift; //Field offset: 0x90
 	[JsonProperty("sf")]
-	internal 丑丑丗丂丝丗丕三专 SecondsFree; //Field offset: 0x98
+	internal 丅丂丈丄丆丟专丟万 SecondsFree; //Field offset: 0x98
 	[JsonProperty("ad")]
-	private 丑丑丗丂丝丗丕三专 _availabilityDependent; //Field offset: 0xA0
+	private 丅丂丈丄丆丟专丟万 _availabilityDependent; //Field offset: 0xA0
 	[JsonProperty("ne")]
-	private 丑丑丗丂丝丗丕三专 _notifyOnEnd; //Field offset: 0xA8
+	private 丅丂丈丄丆丟专丟万 _notifyOnEnd; //Field offset: 0xA8
 	[JsonProperty("nt")]
-	internal List<丑丑丗丂丝丗丕三专> NotifyTimesToEnd; //Field offset: 0xB0
+	internal List<丅丂丈丄丆丟专丟万> NotifyTimesToEnd; //Field offset: 0xB0
 
 	internal bool AvailabilityDependent
 	{
@@ -43,6 +43,6 @@ internal struct ClanStoreBuffSetting
 
 	internal bool get_NotifyOnEnd() { }
 
-	internal void set_Index(int 丞丟丙丅下万丒丙七) { }
+	internal void set_Index(int 丒丂丐丘丂三丅丐丕) { }
 
 }

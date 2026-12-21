@@ -3,9 +3,9 @@
 internal class FortPoisonMushrooms : FortTrap
 {
 	public float damagePercent; //Field offset: 0xF8
-	private float 七与丌丟丏丌下专丛; //Field offset: 0xFC
-	private int 丒一东丈丏丆下丏且; //Field offset: 0x100
-	private float 丙世万丟丞丅上与丂; //Field offset: 0x104
+	private float 东丑七且丙东丕一丝; //Field offset: 0xFC
+	private int 世丁东丄丘丈与丐丙; //Field offset: 0x100
+	private float 且丞丅业下下世丛丆; //Field offset: 0x104
 
 	public FortPoisonMushrooms() { }
 
@@ -15,6 +15,6 @@ internal class FortPoisonMushrooms : FortTrap
 
 	public virtual void StartDeactivate() { }
 
-	private void 丒丏不丁一不上东一() { }
+	private void 丝丅丆丆丁丅丈丞丙() { }
 
 }

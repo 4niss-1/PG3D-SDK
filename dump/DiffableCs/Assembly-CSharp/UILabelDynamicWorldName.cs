@@ -5,7 +5,7 @@
 public class UILabelDynamicWorldName : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 下丛与丐丝丘丈世丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世世丞丄七丘与丙丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class UILabelDynamicWorldName : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 下丛与丐丝丘丈世丑(int <>1__state) { }
+		public 世世丞丄七丘与丙丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,14 +42,14 @@ public class UILabelDynamicWorldName : MonoBehaviour
 
 	}
 
-	public 上丕丁丈一丟一丑一 method; //Field offset: 0x20
+	public 专下万丐丂上丆丗不 method; //Field offset: 0x20
 	public bool showOnStart; //Field offset: 0x24
 	public float fadeInDuration; //Field offset: 0x28
 	public float fadeOutDuration; //Field offset: 0x2C
 	public float hideDelay; //Field offset: 0x30
-	private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x38
-	private TweenColor 七丂与丕世七下丗丒; //Field offset: 0x40
-	private Color 三丗万万丞万丑丅丆; //Field offset: 0x48
+	private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x38
+	private TweenColor 下七与丏三丝不且业; //Field offset: 0x40
+	private Color 丈丒丐业丟与丙且丐; //Field offset: 0x48
 
 	public UILabelDynamicWorldName() { }
 
@@ -57,11 +57,11 @@ public class UILabelDynamicWorldName : MonoBehaviour
 
 	private void Start() { }
 
-	private void 万丅丞丛丑丐上七丁() { }
+	[IteratorStateMachine(typeof(世世丞丄七丘与丙丄))]
+	private IEnumerator 三专世三七下丙业丂() { }
 
-	private void 丛专丒丆一与丞丁与(string 丗且且丏与丘与一丗) { }
+	private void 世丕一丁世丌万三不() { }
 
-	[IteratorStateMachine(typeof(下丛与丐丝丘丈世丑))]
-	private IEnumerator 丛丝不万丟丑丆三丈() { }
+	private void 丟世丞业业丑丏丅丑(string 下丑不丗丞不丙万且) { }
 
 }

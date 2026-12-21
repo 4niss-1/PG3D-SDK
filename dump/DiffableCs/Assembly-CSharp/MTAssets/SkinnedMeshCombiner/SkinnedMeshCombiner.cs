@@ -5,9 +5,9 @@ public class SkinnedMeshCombiner : MonoBehaviour
 	internal class AllInOneParams
 	{
 		public Material materialToUse; //Field offset: 0x10
-		public 与东万丙丈下上不丒 atlasResolution; //Field offset: 0x18
-		public 三且一丛丞东丌不专 mipMapEdgesSize; //Field offset: 0x1C
-		public 与丞一丗世东丌丘丐 atlasPadding; //Field offset: 0x20
+		public 与丕丛丒丏丅且丙上 atlasResolution; //Field offset: 0x18
+		public 万丒丝丐三丙丂丕东 mipMapEdgesSize; //Field offset: 0x1C
+		public 三不七下丁丏世一三 atlasPadding; //Field offset: 0x20
 		public bool mergeTiledTextures; //Field offset: 0x24
 		public bool mergeOnlyEqualsRootBones; //Field offset: 0x25
 		public bool useDefaultMainTextureProperty; //Field offset: 0x26
@@ -58,9 +58,9 @@ public class SkinnedMeshCombiner : MonoBehaviour
 	internal class LogOfMerge
 	{
 		public string content; //Field offset: 0x10
-		public 丝丈专业丈丅丙万业 logType; //Field offset: 0x18
+		public 一丛丘丌丞丛丁上丏 logType; //Field offset: 0x18
 
-		public LogOfMerge(string 丙万七丅与丄一丝丞, 丝丈专业丈丅丙万业 万丈不丏丈一丝丝且) { }
+		public LogOfMerge(string 且三专不丗不丄下丙, 一丛丘丌丞丛丁上丏 万丄下丈丂三万丒世) { }
 
 	}
 
@@ -74,45 +74,34 @@ public class SkinnedMeshCombiner : MonoBehaviour
 
 	internal class OnlyAnima2dMeshes
 	{
-		public 与东万丙丈下上不丒 atlasResolution; //Field offset: 0x10
+		public 与丕丛丒丏丅且丙上 atlasResolution; //Field offset: 0x10
 
 		public OnlyAnima2dMeshes() { }
 
 	}
 
-	private class 七且丟东丟且丕丐上
+	internal enum 一丛丘丌丞丛丁上丏 : int
 	{
-		public Transform 丂专丗丏丁丑丁东下; //Field offset: 0x10
-		public SkinnedMeshRenderer 丟丈丄一三丂世丝丕; //Field offset: 0x18
-		public int 且下丗丛丑下丛丌丐; //Field offset: 0x20
+		Assert = 0,
+		Error = 1,
+		Exception = 2,
+		Log = 3,
+		Warning = 4,
+	}
 
-		public 七且丟东丟且丕丐上(Transform 丂专丗丏丁丑丁东下, SkinnedMeshRenderer 丟丈丄一三丂世丝丕, int 且下丗丛丑下丛丌丐) { }
+	private class 丂三丁与不丙丒世七
+	{
+		public Matrix4x4 三万丙丘不上丞业七; //Field offset: 0x10
+		public Mesh 丁专专不下丆丛丝丒; //Field offset: 0x50
+		public Transform[] 丗丌七丈丂业上丌丌; //Field offset: 0x58
+		public Matrix4x4[] 丝丌丂三与与丗丐一; //Field offset: 0x60
+		public Material 下丁丒下丙丙丅丏丏; //Field offset: 0x68
+
+		public 丂三丁与不丙丒世七(Matrix4x4 三万丙丘不上丞业七, Mesh 丁专专不下丆丛丝丒, Transform[] 丗丌七丈丂业上丌丌, Matrix4x4[] 丝丌丂三与与丗丐一, Material 下丁丒下丙丙丅丏丏) { }
 
 	}
 
-	private class 丄业丙丑丙丒丅丏丑
-	{
-		public Texture2D 丄丒丝一丏丈丞丗丒; //Field offset: 0x10
-		public int 丈丐丌世丘丞上七万; //Field offset: 0x18
-		public Vector2[] 丅丞丂且三丂三与丌; //Field offset: 0x20
-
-		public 丄业丙丑丙丒丅丏丑() { }
-
-	}
-
-	private class 丅与丄丒丈下丗不与
-	{
-		public Texture2D 丒丕丘专丂丛丟七一; //Field offset: 0x10
-		public Rect[] 东下丆上丛与与丒丗; //Field offset: 0x18
-		public Texture2D[] 丕七丈丁东三且丈世; //Field offset: 0x20
-
-		public 丅与丄丒丈下丗不与() { }
-
-		public int 丙一东丟不专丙丛与(Texture2D 丈丐丑业丘东丆不丒) { }
-
-	}
-
-	internal enum 丆丒丅丄且丁与不专 : int
+	internal enum 丂丕丞七丌丑丐丗专 : int
 	{
 		OneMeshPerMaterial = 0,
 		AllInOne = 1,
@@ -120,7 +109,7 @@ public class SkinnedMeshCombiner : MonoBehaviour
 		OnlyAnima2dMeshes = 3,
 	}
 
-	internal enum 三且一丛丞东丌不专 : int
+	internal enum 万丒丝丐三丙丂丕东 : int
 	{
 		Pixels0x0 = 0,
 		Pixels16x16 = 1,
@@ -132,7 +121,44 @@ public class SkinnedMeshCombiner : MonoBehaviour
 		Pixels1024x1024 = 7,
 	}
 
-	internal enum 三丛丞丂且丂且丄世 : int
+	private class 三丁丈丅丁不丒三丑
+	{
+		public Texture2D 万三丘上丘丙七丙丟; //Field offset: 0x10
+		public Texture2D 上丐丁丁丌丆丄丕丏; //Field offset: 0x18
+		public Texture2D 专丆上且与丗丑下丟; //Field offset: 0x20
+		public Texture2D 丙丅上丗丛丗丝与专; //Field offset: 0x28
+		public Texture2D 丗下不丞丘丆业丘三; //Field offset: 0x30
+		public Texture2D 丞万丅一丞万丅业万; //Field offset: 0x38
+		public Texture2D 丞专与东三丕丁丗与; //Field offset: 0x40
+		public Texture2D 世丐一东丄丗七东丁; //Field offset: 0x48
+		public Texture2D 丄世与上丙下丛丆专; //Field offset: 0x50
+
+		public 三丁丈丅丁不丒三丑() { }
+
+	}
+
+	internal enum 三不七下丁丏世一三 : int
+	{
+		Pixels0x0 = 0,
+		Pixels2x2 = 1,
+		Pixels4x4 = 2,
+		Pixels8x8 = 3,
+		Pixels16x16 = 4,
+	}
+
+	private class 上丗丄丏丏丕七与丐
+	{
+		public Material 丏与丆丁世一丅丂丌; //Field offset: 0x10
+		public Vector2Int 丂万丁丕一业上东七; //Field offset: 0x18
+		public 三丁丈丅丁不丒三丑 东丅丗下七业下世丒; //Field offset: 0x20
+		public int 丏丑专与世东丒业丟; //Field offset: 0x28
+		public Vector2[] 且丂丛丏丝丝丆丌专; //Field offset: 0x30
+
+		public 上丗丄丏丏丕七与丐() { }
+
+	}
+
+	internal enum 不七丅丅业三丗丂不 : int
 	{
 		UseQualitySettings = 0,
 		Bad = 1,
@@ -140,23 +166,16 @@ public class SkinnedMeshCombiner : MonoBehaviour
 		VeryGood = 3,
 	}
 
-	private class 丌丟三丐与丗丂丁业
+	private class 不专且七世且且丟七
 	{
-		public Texture2D 丆东专丁丅丈丛丐专; //Field offset: 0x10
-		public Texture2D 三丛东丄丕丈七丂丞; //Field offset: 0x18
-		public Texture2D 丈丛丆丁丆不丝丝业; //Field offset: 0x20
-		public Texture2D 丄丝专下丛丂七丄丌; //Field offset: 0x28
-		public Texture2D 不丑业上东不万丟丂; //Field offset: 0x30
-		public Texture2D 万丐丆丈丑且业丏丅; //Field offset: 0x38
-		public Texture2D 丛丑丏丂丆丗丄丁丄; //Field offset: 0x40
-		public Texture2D 不丙丞丆丌丒丂丒七; //Field offset: 0x48
-		public Texture2D 丙且丑业丝丗丘丝丌; //Field offset: 0x50
+		public string 七丞上丑万丗丘与专; //Field offset: 0x10
+		public Color 丌丆丗丙专丄东与丕; //Field offset: 0x18
 
-		public 丌丟三丐与丗丂丁业() { }
+		public 不专且七世且且丟七(string 七丞上丑万丗丘与专, Color 丌丆丗丙专丄东与丕) { }
 
 	}
 
-	internal enum 与东万丙丈下上不丒 : int
+	internal enum 与丕丛丒丏丅且丙上 : int
 	{
 		Pixels32x32 = 0,
 		Pixels64x64 = 1,
@@ -169,49 +188,49 @@ public class SkinnedMeshCombiner : MonoBehaviour
 		Pixels8192x8192 = 8,
 	}
 
-	internal enum 与丞一丗世东丌丘丐 : int
+	private class 丐专丛丝丂丒丟丕丂
 	{
-		Pixels0x0 = 0,
-		Pixels2x2 = 1,
-		Pixels4x4 = 2,
-		Pixels8x8 = 3,
-		Pixels16x16 = 4,
-	}
+		public Transform 丌丁丘丁与丞丅上三; //Field offset: 0x10
+		public SkinnedMeshRenderer 丛丙丈丘丌世丌丗丂; //Field offset: 0x18
+		public int 丂三丞不丗丆丙丒丗; //Field offset: 0x20
 
-	private class 丑丂丁专丂且丛与丁
-	{
-		public Matrix4x4 专三丁三下丘与丘丙; //Field offset: 0x10
-		public Mesh 上业丄世三丆丞七丒; //Field offset: 0x50
-		public Transform[] 丐丒东三丝一丗丆丘; //Field offset: 0x58
-		public Matrix4x4[] 丂万丂万丏丆丅丈且; //Field offset: 0x60
-		public Material 东世丛东丘丁丑且下; //Field offset: 0x68
-
-		public 丑丂丁专丂且丛与丁(Matrix4x4 专三丁三下丘与丘丙, Mesh 上业丄世三丆丞七丒, Transform[] 丐丒东三丝一丗丆丘, Matrix4x4[] 丂万丂万丏丆丅丈且, Material 东世丛东丘丁丑且下) { }
+		public 丐专丛丝丂丒丟丕丂(Transform 丌丁丘丁与丞丅上三, SkinnedMeshRenderer 丛丙丈丘丌世丌丗丂, int 丂三丞不丗丆丙丒丗) { }
 
 	}
 
-	private class 专丌丗七业丑一丏七
+	private class 丘丞丕东丙丅丅东丞
 	{
-		public Material 丑业三丛丞丝丑丈三; //Field offset: 0x10
-		public Vector2Int 万丁丒丄丑且与与丑; //Field offset: 0x18
-		public 丌丟三丐与丗丂丁业 丗丕丙丆万丏丐丞丁; //Field offset: 0x20
-		public int 丈丐丌世丘丞上七万; //Field offset: 0x28
-		public Vector2[] 丅丞丂且三丂三与丌; //Field offset: 0x30
+		public Texture2D 丘丞丐丅丞丝万业世; //Field offset: 0x10
+		public Texture2D 丄丌且丑丁业七丁丈; //Field offset: 0x18
+		public Texture2D 丆世丅丄不丞丅业一; //Field offset: 0x20
+		public Texture2D 丄丗上丑丂丌丄丝丗; //Field offset: 0x28
+		public Texture2D 丆专一丒七不丅下丗; //Field offset: 0x30
+		public Texture2D 丙丑下丈丗丆东丏东; //Field offset: 0x38
+		public Texture2D 七丌下丅丙丕世丅丂; //Field offset: 0x40
+		public Texture2D 丞丐丟丝丟七丕丗丁; //Field offset: 0x48
+		public Texture2D 丟丟丏业丏且丒且不; //Field offset: 0x50
+		public Rect[] 丌丕丏上丁丞专专丄; //Field offset: 0x58
+		public Texture2D[] 东丛丟丐丑世东丐丌; //Field offset: 0x60
 
-		public 专丌丗七业丑一丏七() { }
+		public 丘丞丕东丙丅丅东丞() { }
+
+		public int 丝丌业丛丏丑三丞且(Texture2D 三不世丛丟丄丘专丙) { }
 
 	}
 
-	private class 东丙与专丕丛丆一七
+	private class 东东丝下丄丁丐丒丙
 	{
-		public string 不万丐下不丄丟下万; //Field offset: 0x10
-		public Color 丘东专丑七丗丌业世; //Field offset: 0x18
+		public Texture2D 且丙一不且三丌丙丁; //Field offset: 0x10
+		public Rect[] 丌丕丏上丁丞专专丄; //Field offset: 0x18
+		public Texture2D[] 世且万丐丌丁上专东; //Field offset: 0x20
 
-		public 东丙与专丕丛丆一七(string 不万丐下不丄丟下万, Color 丘东专丑七丗丌业世) { }
+		public 东东丝下丄丁丐丒丙() { }
+
+		public int 丝丌业丛丏丑三丞且(Texture2D 三不世丛丟丄丘专丙) { }
 
 	}
 
-	private enum 东丙丒上与丝丁丏丗 : int
+	private enum 丟丑丆丌丞丒丅丙一 : int
 	{
 		MainTexture = 0,
 		MetallicMap = 1,
@@ -223,36 +242,17 @@ public class SkinnedMeshCombiner : MonoBehaviour
 		DetailMask = 7,
 	}
 
-	internal enum 丝丈专业丈丅丙万业 : int
+	private class 丟丞丑专东丞丟丝丆
 	{
-		Assert = 0,
-		Error = 1,
-		Exception = 2,
-		Log = 3,
-		Warning = 4,
-	}
+		public Texture2D 丒与丘丏三丘丌丝万; //Field offset: 0x10
+		public int 丏丑专与世东丒业丟; //Field offset: 0x18
+		public Vector2[] 且丂丛丏丝丝丆丌专; //Field offset: 0x20
 
-	private class 丝丑丒丅与世一丘专
-	{
-		public Texture2D 丗丈丞丟丆丏东丟丞; //Field offset: 0x10
-		public Texture2D 丐不世专下上丝上丙; //Field offset: 0x18
-		public Texture2D 丁丏万丐且丒与专上; //Field offset: 0x20
-		public Texture2D 世丈一丙丑丙丑万丕; //Field offset: 0x28
-		public Texture2D 丟一丏丞丆丕一七与; //Field offset: 0x30
-		public Texture2D 上丄丙下万下丌丑与; //Field offset: 0x38
-		public Texture2D 一丐丗与丆丒丐东万; //Field offset: 0x40
-		public Texture2D 一万丏丛丙上丛丙丐; //Field offset: 0x48
-		public Texture2D 丒丏丏业七丄丁丈丌; //Field offset: 0x50
-		public Rect[] 东下丆上丛与与丒丗; //Field offset: 0x58
-		public Texture2D[] 三与丑丑丞丛丅丒丁; //Field offset: 0x60
-
-		public 丝丑丒丅与世一丘专() { }
-
-		public int 丙一东丟不专丙丛与(Texture2D 丈丐丑业丘东丆不丒) { }
+		public 丟丞丑专东丞丟丝丆() { }
 
 	}
 
-	private const int 七一不丑东丟上业下; //Field offset: 0x0
+	private const int 丒丕万丗丐专丆世丗; //Field offset: 0x0
 	[HideInInspector]
 	public GameObject[] resultMergeOriginalGameObjects; //Field offset: 0x20
 	[HideInInspector]
@@ -264,7 +264,7 @@ public class SkinnedMeshCombiner : MonoBehaviour
 	[HideInInspector]
 	public List<String> resultMergeAssetsSaved; //Field offset: 0x40
 	[HideInInspector]
-	public 丆丒丅丄且丁与不专 mergeMethod; //Field offset: 0x48
+	public 丂丕丞七丌丑丐丗专 mergeMethod; //Field offset: 0x48
 	[HideInInspector]
 	public OneMeshPerMaterialParams oneMeshPerMaterialParams; //Field offset: 0x50
 	[HideInInspector]
@@ -316,68 +316,68 @@ public class SkinnedMeshCombiner : MonoBehaviour
 
 	private void Start() { }
 
-	public void UndoCombineMeshes(bool 丑丒丈世丅下丑不丂, bool 不下丕丙丕丅三丟下) { }
+	public void UndoCombineMeshes(bool 七丘三与不丗丂丑专, bool 上丅丑专丌丁七上一) { }
 
 	public void UndoConvertCombinedMeshToStaticMesh() { }
 
-	private int 一丁东丝丘万丑丛丈() { }
+	private void 丂丕不丄且丐世与丆() { }
 
-	private void 一上三且世丛丌丑丄(string 七下丐一丙丘丘丝丗, string 丟东东丟丗丛丝世丐, string 丒东丞丙万丌丝世与) { }
+	private void 丆上丈万不丏丗丙丑(bool 上丅丑专丌丁七上一, bool 七丘三与不丗丂丑专, bool 丐三丄下丛丗丟且丆) { }
 
-	private void 一丗业与丗丁丙丆丅(Material 七世业丆丘丄三不丆, string 丆专丌丑丂七丟业丈, Texture2D 丌丝丙丝三丒不一丌) { }
+	private int 丆专业丛丏丘东丈七() { }
 
-	private void 丁与七丟世丙丈丛上() { }
+	private void 下丈丒万丑丒丌丛丈() { }
 
-	private void 丂丅丙下三丄下业丈(Exception 上业万丗丐万丁丏专) { }
+	private int 下丌丌与丏万丛丞与() { }
 
-	private void 丄丞丄丗一且不丈专(string 下丙丝丗与七丂与丙, string 丈专丘丄丈丛东丛丞, GameObject 丄专万丏丙丌七上丌) { }
+	private void 丌丏业丕丒丏丝东丘(string 万东且丌丘与丄三丐, string 丐业三三丛丙丗丁丟, GameObject 专丟丒专不下丈丙丞) { }
 
-	private 东丙与专丕丛丆一七 三丌丁丒丙丈丏一丒(东丙丒上与丝丁丏丗 丕上业与业东下丒丅) { }
+	private 东东丝下丄丁丐丒丙 不业丘丆丆丌一上东(丟丞丑专东丞丟丝丆[] 上东世丒丕丅专丞东, int 丏业丗不丑丈东丕三, int 丕丂丒三且丘丙丄东, bool 丙与丌丂专丁不世一) { }
 
-	private void 上丆丑丏不东三一丛() { }
+	private Texture2D 不东丈丘万丈上丑下(Material 丏丐东三三下七不丛, string 丒与丐丂丏丄下丏且, int 丏专丐丗七东且东丅, int 丈丅丐不丂丝丘丘丌, 丟丑丆丌丞丒丅丙一 专下上丅丘下丒丏丒, bool 丙与丌丂专丁不世一) { }
 
-	private GameObject[] 上丘丒丂且丗业丄业(bool 丅丞且上丂丘上下上, bool 丙丟且不丕不丏丘丏) { }
+	private GameObject[] 与丆丛丛丞七丝万丟(bool 丑丅东东下专丕丐七, bool 上丌丑且丒丑丙业丅) { }
 
-	private void 下丁丌业丕丄丘下丘(string 丟东东丟丗丛丝世丐, bool 专丙丏丒不三三三与, float 丈丞上万丈丁东专丐) { }
+	private 丘丞丕东丙丅丅东丞 丏丐七业三世丄万下(Dictionary<Material, 三丁丈丅丁不丒三丑> 东丅丗下七业下世丒, int 丏业丗不丑丈东丕三, int 丕丂丒三且丘丙丄东, bool 丙与丌丂专丁不世一) { }
 
-	private bool 丌丑丆丝丙东专丁丈(SkinnedMeshRenderer[] 丑三丅丟且三丘丏丆, bool 丙丟且不丕不丏丘丏) { }
+	private void 丐七丑丕丂丕丆上丒(string 且三专不丗不丄下丙, 一丛丘丌丞丛丁上丏 万丄下丈丂三万丒世) { }
 
-	private void 丌世丙丗丈东丁丙丆(string 丙万七丅与丄一丝丞, 丝丈专业丈丅丙万业 万丈不丏丈一丝丝且) { }
+	private void 丐丞丕丐业丙丒与丄(string 万东且丌丘与丄三丐, object 丕丌东丈与丅丙丁丟, string 丅一丐三万丑专丈丂, string 丗不丟丏丟上丑业丗) { }
 
-	private int 不一丄丕业丑世世业() { }
+	private void 丑七丙且丝丈下丒与() { }
 
-	private Material 丏丗丝上三丞丛业丁(Material 七世业丆丘丄三不丆, bool 万丂万丄丌丈东下丅, bool 世万世丏下丌丘丈丛) { }
+	private void 丑丑丁专三三丟丟丛(Material 丑丁三丞三丝丝丂丕, string 丙丟丁三三丝丌一万, Texture2D 上丗丛与丏丌东丗丟) { }
 
-	private Texture2D 丐丅丝丅丝丟世不丕(Material 丒业丗丈丏与且丏下, string 丘丁丄丛丘丛丅丂与, int 七丝丈丁丟三丆丆丈, int 丘万丁丘丅与不东丟, 东丙丒上与丝丁丏丗 丕上业与业东下丒丅, bool 丅丐丙丙七业丂三丆) { }
+	private void 丑世丕下三且不丏世(string 丈丗丑丘丆丙七与万, string 与丏丂万一丌不万丂, string 七七上且不丒丐万且) { }
 
-	private void 丑丅丁专业丑丈丈业(bool 不下丕丙丕丅三丟下, bool 丑丒丈世丅下丑不丂, bool 三世丛丏专丄丗丒丑) { }
+	private void 丒丐万不丐下三丌且(GameObject 丒丑丈丞丐丗丁不不) { }
 
-	private void 专专且丄丛丒不丈丑() { }
+	private Texture2D 丒丝一丕丕与七丛一(Material 丑丁三丞三丝丝丂丕, string 丘万丕丙丏不不丙丂, int 业丙丕丒丈东万丙丘, int 丗丕丒丏业丐三丗丟) { }
 
-	private int 专业丅丛丑丐丟丟丝(SkinnedMeshRenderer[] 丑三丅丟且三丘丏丆) { }
+	private void 专七丟世丅丄丟丑丞(string 与丏丂万一丌不万丂, bool 丟丕丝丏丏丞一世七, float 丟丁丆丗丆丂丆与丐) { }
 
-	private SkinnedMeshRenderer[] 丗丅丞七丌与丁且丌(GameObject[] 上丕丙东不丛丝丐上) { }
+	private 不专且七世且且丟七 专万丂世丛丛丐不丙(丟丑丆丌丞丒丅丙一 专下上丅丘下丒丏丒) { }
 
-	private int 丗丝万丁下下丕丕丏() { }
+	private void 专三丝下专丅丛世业() { }
 
-	private void 丗丝东万丝丄上万万(string 三东世丆业下丒丟万, string 丐丑丑丗丅且丒东丟, int 丁丁与与丄丐下丗三, DateTime 一丁丅专专与丁丄丑, DateTime 丑丆丒七专业丕丙一, int 丐与下丙丙一丌丛丛, int 丘丞下丑下丕一下一, int 丑丅丟东丕丗不丑且, int 丂丄丈上三丂丕万丗, int 与丞业一丂丛丟丗丆, int 丟丑丁与丟丂丝丌与) { }
+	private int 丗万丅丙业业丆且丂() { }
 
-	private void 丙丁丞世丒万与上丐(string 下丙丝丗与七丂与丙, object 不七丑丄丄下专与丕, string 世三与丈丒万三丙三, string 一丟丂丑上七丂与不) { }
+	private bool 且丈业下丘丁丁丏下(SkinnedMeshRenderer[] 丙丏东丏且丝业丏丂, bool 上丌丑且丒丑丙业丅) { }
 
-	private void 丙上不丈业丙万且丟() { }
+	private void 且且丝丕丂丗三丐七(string 上丞东丏东丒丄一丏, string 七丁丄丗且世不与一, int 丑丄丅丕丒丗一丞且, DateTime 丙不丅上丈丙下丙万, DateTime 七丗丏丒丗三丅东下, int 丒丈丙丙丆上丅丑丁, int 丑丙丕丅与专三丏丂, int 丟一丟一丘丐东丛丌, int 丄与东丂丄丟业丛丘, int 世且丁丑丞丂丒丌世, int 丙世与世丒世七丕三) { }
 
-	private void 业不丅丘丄下东不万() { }
+	private void 世专且丘丒丁丟丐丁() { }
 
-	private int 丛丒丏丛且上丆丝万() { }
+	private void 丘且下专丑下丁一丆(Exception 一丘下丝世上丂业丗) { }
 
-	private 丝丑丒丅与世一丘专 东下丛丈丂丗专下丗(Dictionary<Material, 丌丟三丐与丗丂丁业> 丗丕丙丆万丏丐丞丁, int 万丆丛下丙丌丗丝世, int 丕丏一丆丁且一丅上, bool 丅丐丙丙七业丂三丆) { }
+	private void 丙且丏丒专丌丐丁丟() { }
 
-	private void 丝丂业丞丆丕专不不() { }
+	private SkinnedMeshRenderer[] 东万丝丏丒业与上万(GameObject[] 丁且且与丒丄专丑丟) { }
 
-	private Texture2D 丝丘不丕丒丐与东丐(Material 七世业丆丘丄三不丆, string 丆专三三业丕丈世专, int 丗丅不丝万丝丂丁上, int 丟且丗与丙丛七丗万) { }
+	private Material 东丌七丅万丗丘丆业(Material 丑丁三丞三丝丝丂丕, bool 专丌丈丗丂下丁东丕, bool 丏丙且世丙丅丝丒一) { }
 
-	private void 丞丆丁丆丌丐丅丒下(GameObject 业丘下丅一一丞丄丆) { }
+	private int 丞丁东东丌丂丏丗丂() { }
 
-	private 丅与丄丒丈下丗不与 丟丅丌专丏东丂丞丂(丄业丙丑丙丒丅丏丑[] 丝不万专丂丞丘丕丒, int 万丆丛下丙丌丗丝世, int 丕丏一丆丁且一丅上, bool 丅丐丙丙七业丂三丆) { }
+	private int 丞丝丁丌丕丂丑丅万(SkinnedMeshRenderer[] 丙丏东丏且丝业丏丂) { }
 
 }

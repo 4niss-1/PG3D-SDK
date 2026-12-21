@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public class LobbyItemPlayerInfo : ISerializationCallbackReceiver
 {
-	private 丑丑丗丂丝丗丕三专 _craftStarted; //Field offset: 0x10
+	private 丅丂丈丄丆丟专丟万 _craftStarted; //Field offset: 0x10
 	[SerializeField]
 	private long CraftStarted; //Field offset: 0x18
 	[SerializeField]
@@ -34,7 +34,7 @@ public class LobbyItemPlayerInfo : ISerializationCallbackReceiver
 
 	public LobbyItemPlayerInfo() { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	public int get_CraftStartedTime() { }
 
@@ -44,10 +44,10 @@ public class LobbyItemPlayerInfo : ISerializationCallbackReceiver
 
 	public override void OnBeforeSerialize() { }
 
-	public void set_CraftStartedTime(int 丞丟丙丅下万丒丙七) { }
+	public void set_CraftStartedTime(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_isNew(bool 丞丟丙丅下万丒丙七) { }
+	public void set_isNew(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void 丅丅丏丅丆丁下丁一(LobbyItemPlayerInfo 丕万世丒专丄业不丝) { }
+	public void 东丅丅万丅世丞丛丗(LobbyItemPlayerInfo 丛丞七不上丘丒丆上) { }
 
 }

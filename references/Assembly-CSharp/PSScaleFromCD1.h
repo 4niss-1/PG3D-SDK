@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PSScaleFromCD1.cs"sv;
 inline constexpr std::array<Declaration, 7> declarations{{
     {""sv, "class"sv, "PSScaleFromCD1"sv, "public class PSScaleFromCD1 : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PSScaleFromCD1"sv, "field"sv, "丘与丗丛丒万丅丐且"sv, "private List<Vector4> 丘与丗丛丒万丅丐且; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PSScaleFromCD1"sv, "field"sv, "丝丝业丕东一丕三丞"sv, "private ParticleSystem 丝丝业丕东一丕三丞; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PSScaleFromCD1"sv, "field"sv, "丏丟不与专丑丝丌专"sv, "private List<Vector4> 丏丟不与专丑丝丌专; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PSScaleFromCD1"sv, "field"sv, "东丄丒一丘丙一专丐"sv, "private ParticleSystem 东丄丒一丘丙一专丐; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"PSScaleFromCD1"sv, "field"sv, "startScale"sv, "public Vector3 startScale; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"PSScaleFromCD1"sv, "method"sv, "PSScaleFromCD1"sv, "public PSScaleFromCD1() { }"sv, ""sv, 9, -1},
     {"PSScaleFromCD1"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 11, -1},

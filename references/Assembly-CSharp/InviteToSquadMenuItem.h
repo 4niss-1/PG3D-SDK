@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/InviteToSquadMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "InviteToSquadMenuItem"sv, "public class InviteToSquadMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"InviteToSquadMenuItem"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"InviteToSquadMenuItem"sv, "field"sv, "丂丈下丅丅下丛丕万"sv, "private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"InviteToSquadMenuItem"sv, "field"sv, "text"sv, "private UILabel[] text; //Field offset: 0x30"sv, "[SerializeField]"sv, 7, 48},
     {"InviteToSquadMenuItem"sv, "method"sv, "InviteToSquadMenuItem"sv, "public InviteToSquadMenuItem() { }"sv, ""sv, 9, -1},
     {"InviteToSquadMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
     {"InviteToSquadMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 13, -1},
     {"InviteToSquadMenuItem"sv, "method"sv, "UpdateSelf"sv, "public virtual void UpdateSelf() { }"sv, ""sv, 15, -1},
-    {"InviteToSquadMenuItem"sv, "method"sv, "丏丆丒丘三丑丙不丑"sv, "private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 17, -1},
+    {"InviteToSquadMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 17, -1},
 }};
 }

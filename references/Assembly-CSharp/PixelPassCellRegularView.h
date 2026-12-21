@@ -24,8 +24,8 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"PixelPassCellRegularView"sv, "field"sv, "sizeNormalNotCollected"sv, "private int sizeNormalNotCollected; //Field offset: 0xBC"sv, "[SerializeField]"sv, 30, 188},
     {"PixelPassCellRegularView"sv, "field"sv, "rewardParticle"sv, "public Transform rewardParticle; //Field offset: 0xC0"sv, ""sv, 31, 192},
     {"PixelPassCellRegularView"sv, "method"sv, "PixelPassCellRegularView"sv, "public PixelPassCellRegularView() { }"sv, ""sv, 33, -1},
-    {"PixelPassCellRegularView"sv, "method"sv, "七丆丐世丝与东丒上"sv, "private void 七丆丐世丝与东丒上() { }"sv, "[CompilerGenerated]"sv, 36, -1},
-    {"PixelPassCellRegularView"sv, "method"sv, "三丌丒且丑丒丏上丒"sv, "private void 三丌丒且丑丒丏上丒() { }"sv, ""sv, 38, -1},
-    {"PixelPassCellRegularView"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }"sv, ""sv, 40, -1},
+    {"PixelPassCellRegularView"sv, "method"sv, "丏与丘三丑丑丑且丝"sv, "private void 丏与丘三丑丑丑且丝() { }"sv, ""sv, 35, -1},
+    {"PixelPassCellRegularView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }"sv, ""sv, 37, -1},
+    {"PixelPassCellRegularView"sv, "method"sv, "丘丝专丘东东丌丄丂"sv, "private void 丘丝专丘东东丌丄丂() { }"sv, "[CompilerGenerated]"sv, 40, -1},
 }};
 }

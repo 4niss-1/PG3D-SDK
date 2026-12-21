@@ -11,6 +11,6 @@ internal sealed class TemplateEventViewComonentSquad : TemplateEventViewComonent
 
 	public void U_SquadPressed() { }
 
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
 
 }

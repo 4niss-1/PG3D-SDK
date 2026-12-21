@@ -13,44 +13,44 @@ public class InAppBonusLobbyButtonCollectionManager : MonoBehaviour
 
 		public <>c() { }
 
-		internal object 丄丞丕东丛东丆丒丐(Dictionary<String, Object> d) { }
+		internal object 七七丈丁丟丟丑丛丑(Dictionary<String, Object> d) { }
 
-		internal object 且丘丆丆丝丈丑丒七(Dictionary<String, Object> d) { }
+		internal object 专丙丈下丄丌丘丘丏(Dictionary<String, Object> d) { }
 
 	}
 
-	private InAppBonusLobbyButtonView 丝三丏丞东与且三丏; //Field offset: 0x20
-	private List<Dictionary`2<String, Object>> 丅丅丏丆丁与丝上丕; //Field offset: 0x28
-	private Dictionary<String, Object> 一不丏丏丙丌丆丆丒; //Field offset: 0x30
-	private float 丁丟上丛丑丄丗丁不; //Field offset: 0x38
+	private InAppBonusLobbyButtonView 丅丟丅东丘丒丒三世; //Field offset: 0x20
+	private List<Dictionary`2<String, Object>> 且丈丏丛丙下七丛丟; //Field offset: 0x28
+	private Dictionary<String, Object> 丛丌丏丗丌丄与上丐; //Field offset: 0x30
+	private float 丁七丗丙丝三世丏丈; //Field offset: 0x38
 	public float ChangeDelay; //Field offset: 0x3C
-	private float 七丂三丆丙丁丈丐丌; //Field offset: 0x40
+	private float 七丐世一一丐丁且专; //Field offset: 0x40
 
-	private InAppBonusLobbyButtonView 丌且丏丈且东上丐不
+	private InAppBonusLobbyButtonView 一七一上上丁丅丗丒
 	{
 		private get { } //Length: 141
 	}
 
 	public InAppBonusLobbyButtonCollectionManager() { }
 
-	public void SetData(IEnumerable<Dictionary`2<String, Object>> 上丗丝万七丅丏万且) { }
+	public void SetData(IEnumerable<Dictionary`2<String, Object>> 业丑丞世丝丟丞丂丕) { }
 
 	public void ShowNext() { }
 
 	private void Update() { }
 
-	private InAppBonusLobbyButtonView 丂三上丙丌丆丄丄与() { }
+	private bool 丂丕丂丄丐丒丕世丌(List<Dictionary`2<String, Object>> 丒不丈业丐丅专丟下, List<Dictionary`2<String, Object>> 丈与丞丟专丙丐丐丌) { }
 
-	internal OfferModule 丌丄丁三与七丂不丁() { }
+	internal OfferModule 七东丗与下丂且万世() { }
 
-	private int 丌丆丐丒丁丕丘七丆() { }
+	private void 三丅丌一三万丟七上() { }
 
-	private void 丏丁业三丕丏不东业() { }
+	private InAppBonusLobbyButtonView 丐丈丏且丌世丘丗丆() { }
 
-	private bool 丛丏丈三业业丏万三(List<Dictionary`2<String, Object>> 一一业丏万三丟丆不, List<Dictionary`2<String, Object>> 丙丒丂丆丛专丟丟专) { }
+	private int 丗七丞丑与丌丑一丆() { }
 
-	private int 东三丝专与专万丙丒() { }
+	private int 业且丛丑丈丙丄丞丘() { }
 
-	private int 东丑丕七丂丒丅丅下() { }
+	private int 东丘丐丟丅丈丈丕万() { }
 
 }

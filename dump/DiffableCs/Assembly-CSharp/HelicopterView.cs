@@ -3,7 +3,7 @@
 public class HelicopterView : TransportViewBase
 {
 	[CompilerGenerated]
-	private sealed class 丝丏丄东丝不丄专丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞下丆丞丕东三上丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,7 +26,7 @@ public class HelicopterView : TransportViewBase
 		}
 
 		[DebuggerHidden]
-		public 丝丏丄东丝不丄专丕(int <>1__state) { }
+		public 丞下丆丞丕东三上丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,17 +49,12 @@ public class HelicopterView : TransportViewBase
 	public Material material; //Field offset: 0xC0
 	public Renderer[] renderers; //Field offset: 0xC8
 	public Transform cameraPivot; //Field offset: 0xD0
-	private bool 万丄一三不与东专丐; //Field offset: 0xD8
-	private Material 三丒一丄丐丒世丒丝; //Field offset: 0xE0
+	private bool 与丑丟丑丐丟丛丑丕; //Field offset: 0xD8
+	private Material 万世东丄丘东且丘丂; //Field offset: 0xE0
 	[CompilerGenerated]
-	private HelicopterController <丞丟三下一七万丈东>k__BackingField; //Field offset: 0xE8
+	private HelicopterController <丒丟丅丒三丂上丐丁>k__BackingField; //Field offset: 0xE8
 
-	internal virtual Material 丝丏丏且万丛丂东丕
-	{
-		internal get { } //Length: 311
-	}
-
-	internal HelicopterController 丞丘丝不丑丞丟丅丁
+	internal HelicopterController 专上丂东丑丒下万丁
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -67,19 +62,24 @@ public class HelicopterView : TransportViewBase
 		internal set { } //Length: 19
 	}
 
+	internal virtual Material 世丞丝世丙丄丁一万
+	{
+		internal get { } //Length: 311
+	}
+
 	public HelicopterView() { }
 
-	[IteratorStateMachine(typeof(丝丏丄东丝不丄专丕))]
-	protected virtual IEnumerator 不丘与丆丒万丅下且() { }
-
-	private void 不丝东七不丝丒丛丗() { }
-
-	internal virtual Material 丒丝丂丕且丏世丒丆() { }
+	internal virtual Material 一丐且丂与不丄丟丂() { }
 
 	[CompilerGenerated]
-	internal void 且专丈丞丟丕丒专三(HelicopterController 丞丟丙丅下万丒丙七) { }
+	internal void 丆上丈丙不丌丅丌丙(HelicopterController 丒丂丐丘丂三丅丐丕) { }
+
+	[IteratorStateMachine(typeof(丞下丆丞丕东三上丟))]
+	protected virtual IEnumerator 丈东丁丁丌丛万一丏() { }
 
 	[CompilerGenerated]
-	internal HelicopterController 丞丑且三丏丙丘上丅() { }
+	internal HelicopterController 丙与丈三业不丝丕丁() { }
+
+	private void 丞丘丏丏三丁丁不丞() { }
 
 }

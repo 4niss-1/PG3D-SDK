@@ -26,9 +26,9 @@ internal sealed class PixelPassLevelView : PGBehaviour
 	private GameObject notificationGO; //Field offset: 0xA0
 	[SerializeField]
 	private CompoundTagBehaviour compoundTagBehaviour; //Field offset: 0xA8
-	private 丅丝丏不丙丗与丒专 下业丅与七丐万丟丙; //Field offset: 0xB0
+	private 丒丝丂丁不丙万且丝 丒三丄丈丂丗丈与丅; //Field offset: 0xB0
 
-	internal 丅丝丏不丙丗与丒专 一万丑东丈与世不万
+	internal 丒丝丂丁不丙万且丝 三丝丞三下丆三丘业
 	{
 		internal get { } //Length: 8
 	}
@@ -47,16 +47,16 @@ internal sealed class PixelPassLevelView : PGBehaviour
 
 	public void U_OnLevelPressed() { }
 
-	private bool 一东一丞丕丕一丏三() { }
+	private void 丄七丂丝万上万丈业(丂上丏与上丟丄丘业 上丘东丕丒丟丄上丁) { }
 
-	private void 丁万丁丁丈不丘七专(丈丆丒丑丅下丁丝丛 丅丙与丈专丑丅丝业) { }
+	internal void 丒丅世丛丑与丈丈丆() { }
 
-	internal 丅丝丏不丙丗与丒专 万七丏三专丝丙丆丁() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 丈丑一一东丛与丒丄() { }
+	private bool 专丁丂三与一丈业专() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丘丅业丅不丑丟丗丟(丒丝丂丁不丙万且丝 丏世丞丐上丆丁丁下) { }
 
-	internal void 世丅专与且万丌丗七(丅丝丏不丙丗与丒专 专专丈丁一七丗不不) { }
+	internal 丒丝丂丁不丙万且丝 丙不与万丄专三万丞() { }
 
 }

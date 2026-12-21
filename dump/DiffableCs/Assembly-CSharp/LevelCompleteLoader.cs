@@ -3,7 +3,7 @@
 internal sealed class LevelCompleteLoader : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丗丑丆东且丒与丛 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑丝丌专下丐且下万 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -21,7 +21,7 @@ internal sealed class LevelCompleteLoader : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丗丑丆东且丒与丛(int <>1__state) { }
+		public 丑丝丌专下丐且下万(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -39,11 +39,11 @@ internal sealed class LevelCompleteLoader : MonoBehaviour
 
 	}
 
-	internal static Action 七丏与七丆丐丞丞下; //Field offset: 0x0
-	internal static string 三一丑丕丑丌丈丒三; //Field offset: 0x8
-	private Texture 丕丝丞丐丟上下与上; //Field offset: 0x20
+	internal static Action 丌且丁丘丈丗丅丒丅; //Field offset: 0x0
+	internal static string 丑与不丝丅专丌万丏; //Field offset: 0x8
+	private Texture 下且丟且东丅三丝业; //Field offset: 0x20
 	public UICamera myUICam; //Field offset: 0x28
-	private Texture 三一丞丑七上一丝丙; //Field offset: 0x30
+	private Texture 丐丅专三世丁丑一丂; //Field offset: 0x30
 
 	private static LevelCompleteLoader() { }
 
@@ -51,7 +51,7 @@ internal sealed class LevelCompleteLoader : MonoBehaviour
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(丙丗丑丆东且丒与丛))]
-	private IEnumerator 丙上万三上专丌丘丟() { }
+	[IteratorStateMachine(typeof(丑丝丌专下丐且下万))]
+	private IEnumerator 且不与丏下三丛七丐() { }
 
 }

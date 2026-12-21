@@ -6,31 +6,31 @@ internal class ClanMiniBuffConfig
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<且不丈万丝世上丏丁, Int32> <>9__13_0; //Field offset: 0x8
-		public static Func<且不丈万丝世上丏丁, Int32> <>9__13_1; //Field offset: 0x10
+		public static Func<丆丈且丟丏万丑丏业, Int32> <>9__13_0; //Field offset: 0x8
+		public static Func<丆丈且丟丏万丑丏业, Int32> <>9__13_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丈上东丌丁丌与业专(且不丈万丝世上丏丁 pair) { }
+		internal int 丁丐七丗丐上丕丅丒(丆丈且丟丏万丑丏业 setting) { }
 
-		internal int 丑下与东与丘与丝且(且不丈万丝世上丏丁 setting) { }
+		internal int 丅不丝丑万丙七且丏(丆丈且丟丏万丑丏业 pair) { }
 
 	}
 
 	[JsonProperty("cc")]
-	internal Dictionary<ItemRarity, 丑丑丗丂丝丗丕三专> ChanceCapture; //Field offset: 0x10
+	internal Dictionary<ItemRarity, 丅丂丈丄丆丟专丟万> ChanceCapture; //Field offset: 0x10
 	[JsonProperty("cr")]
-	internal Dictionary<ItemRarity, 丑丑丗丂丝丗丕三专> ChanceReCapture; //Field offset: 0x18
+	internal Dictionary<ItemRarity, 丅丂丈丄丆丟专丟万> ChanceReCapture; //Field offset: 0x18
 	[JsonProperty("cs")]
-	private 丑丑丗丂丝丗丕三专 _cooldownSeconds; //Field offset: 0x20
+	private 丅丂丈丄丆丟专丟万 _cooldownSeconds; //Field offset: 0x20
 	[JsonProperty("plc")]
-	private 丑丑丗丂丝丗丕三专 _promotionClanLootBoxChance; //Field offset: 0x28
+	private 丅丂丈丄丆丟专丟万 _promotionClanLootBoxChance; //Field offset: 0x28
 	[JsonProperty("plt")]
-	private 丑丑丗丂丝丗丕三专 _promotionClanLootBoxTimeUntilEnd; //Field offset: 0x30
+	private 丅丂丈丄丆丟专丟万 _promotionClanLootBoxTimeUntilEnd; //Field offset: 0x30
 	[JsonProperty("mbs")]
-	internal List<且不丈万丝世上丏丁> MiniBuffSettings; //Field offset: 0x38
+	internal List<丆丈且丟丏万丑丏业> MiniBuffSettings; //Field offset: 0x38
 
 	internal int CooldownSeconds
 	{

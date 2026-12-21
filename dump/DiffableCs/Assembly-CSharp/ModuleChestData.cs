@@ -6,26 +6,26 @@ internal class ModuleChestData
 	[JsonConverter(typeof(StringEnumConverter))]
 	[JsonProperty("id")]
 	[SerializeField]
-	internal 三丝丕专丛丂丘七丙 Type; //Field offset: 0x18
+	internal 丁丆下丌三业不与丘 Type; //Field offset: 0x18
 	[JsonProperty("time")]
 	[SerializeField]
-	internal 丑丑丗丂丝丗丕三专 openTime; //Field offset: 0x1C
+	internal 丅丂丈丄丆丟专丟万 openTime; //Field offset: 0x1C
 	[JsonProperty("open_price")]
 	[SerializeField]
-	internal 丘丒七万丁丅下且丆 openPrice; //Field offset: 0x28
+	internal 丘东丏不丟七丌一一 openPrice; //Field offset: 0x28
 	[JsonProperty("mods_count")]
 	[SerializeField]
-	internal 丑丑丗丂丝丗丕三专 modulesCount; //Field offset: 0x30
+	internal 丅丂丈丄丆丟专丟万 modulesCount; //Field offset: 0x30
 	[JsonProperty("types_count")]
 	[SerializeField]
-	internal 丑丑丗丂丝丗丕三专 modulesTypesCount; //Field offset: 0x38
+	internal 丅丂丈丄丆丟专丟万 modulesTypesCount; //Field offset: 0x38
 	[JsonProperty("currency")]
 	[SerializeField]
-	internal 丑丑丗丂丝丗丕三专 currencyReward; //Field offset: 0x40
+	internal 丅丂丈丄丆丟专丟万 currencyReward; //Field offset: 0x40
 	[SerializeField]
-	internal 丛三上三三丆丂丌世 modulesList; //Field offset: 0x48
+	internal 丄下丆与丝丕丏丅一 modulesList; //Field offset: 0x48
 
-	internal 丞丘丄且丟一丘三不 dropType
+	internal 丆丝与丘丁丝一丏世 dropType
 	{
 		internal get { } //Length: 10
 	}
@@ -37,10 +37,10 @@ internal class ModuleChestData
 
 	public ModuleChestData() { }
 
-	internal 丞丘丄且丟一丘三不 get_dropType() { }
+	internal 丆丝与丘丁丝一丏世 get_dropType() { }
 
 	internal string get_id() { }
 
-	internal List<OfferItem> 丁一与东三丁不丐丐() { }
+	internal List<OfferItem> 丐上丘丏丘七专七丐() { }
 
 }

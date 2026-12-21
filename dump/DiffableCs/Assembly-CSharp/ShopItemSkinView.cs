@@ -16,7 +16,7 @@ public class ShopItemSkinView : SelectableButton
 	protected Transform previewScaleObject; //Field offset: 0xA8
 	[SerializeField]
 	protected Transform previewHolder; //Field offset: 0xB0
-	protected GameObject 丆世丈丗东下东丗丛; //Field offset: 0xB8
+	protected GameObject 丌丏下下丁一七专七; //Field offset: 0xB8
 	[SerializeField]
 	protected float previewScale; //Field offset: 0xC0
 	[SerializeField]
@@ -24,14 +24,14 @@ public class ShopItemSkinView : SelectableButton
 	[SerializeField]
 	protected Vector3 previewRotation; //Field offset: 0xD0
 	[CompilerGenerated]
-	private 丟七世丄一世一丘上 <世业丘三丑上丈且丗>k__BackingField; //Field offset: 0xE0
+	private 一丟丙与丝丛不丈且 <专丛丆三丌三丁丕专>k__BackingField; //Field offset: 0xE0
 	[CompilerGenerated]
-	private 丟七世丄一世一丘上 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0xE8
+	private 一丟丙与丝丛不丈且 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0xE8
 	public Transform scrollCenter; //Field offset: 0xF0
 	public float minDistance; //Field offset: 0xF8
 	public float maxDistance; //Field offset: 0xFC
 
-	internal 丟七世丄一世一丘上 世丄丞万上丞丞丄丆
+	internal 一丟丙与丝丛不丈且 丂丗丘丈丅东丁下且
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -39,7 +39,7 @@ public class ShopItemSkinView : SelectableButton
 		private set { } //Length: 19
 	}
 
-	internal 丟七世丄一世一丘上 丛东不一丒丛丆上丐
+	internal 一丟丙与丝丛不丈且 与上万丞丒专丟七丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -52,27 +52,27 @@ public class ShopItemSkinView : SelectableButton
 	protected void LateUpdate() { }
 
 	[CompilerGenerated]
-	private void 七一丑丑丄丞丕不丏(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
+	private void 一丅丄丙三专丂丑丞(一丟丙与丝丛不丈且 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丆丁丙下万丛且丟一() { }
+	protected override bool 丅丄且业业丕丂七丝() { }
 
-	[CompilerGenerated]
-	internal 丟七世丄一世一丘上 丌丁丌丒丈三丐三丒() { }
-
-	protected override void 丑丂下七丄丛丂三丄(GameObject 丝丈丞与丛丆丄七三) { }
+	internal void 万丈丘丛丕丞与专丘() { }
 
 	[CompilerGenerated]
-	private void 丑丌丝万丝上且且丁(丟七世丄一世一丘上 丞丟丙丅下万丒丙七) { }
+	internal 一丟丙与丝丛不丈且 三东丕世上丆上且丙() { }
 
-	internal override 丘丒七万丁丅下且丆 专丌万丗丂万丘一专() { }
+	internal override bool 三丟丕丌三丕丘丟丌(一丟丙与丝丛不丈且 业万丑丕与不丆丒丈) { }
 
-	internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 万丙且丕丑丛丕下下, 丟七世丄一世一丘上 丆丒丅世上丂丒丘丘, GameObject 丝丈丞与丛丆丄七三) { }
-
-	internal override bool 世丒世丒专且丄世丕(丟七世丄一世一丘上 丆丒丅世上丂丒丘丘) { }
-
-	protected override bool 丙世下丝与丒东丘丗() { }
+	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, 一丟丙与丝丛不丈且 业万丑丕与不丆丒丈, GameObject 世丑丒丛丈三丈丅专) { }
 
 	[CompilerGenerated]
-	internal 丟七世丄一世一丘上 丝丑世七丈万丈丅丕() { }
+	internal 一丟丙与丝丛不丈且 丘丛丕丕丛丘一丙丆() { }
+
+	protected override void 丛一丈与万丝三丗丝(GameObject 世丑丒丛丈三丈丅专) { }
+
+	internal override 丘东丏不丟七丌一一 东上丅丐丙丘七万丐() { }
+
+	[CompilerGenerated]
+	private void 丞世丅世丕丅丑丞与(一丟丙与丝丛不丈且 丒丂丐丘丂三丅丐丕) { }
 
 }

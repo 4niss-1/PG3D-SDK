@@ -3,7 +3,7 @@ namespace NJG;
 public class UIMapIconBase : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 与丛下丒与丆下一不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 万丒世丐丝丞丞丅丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class UIMapIconBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 与丛下丒与丆下一不(int <>1__state) { }
+		public 万丒世丐丝丞丞丅丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,29 +40,29 @@ public class UIMapIconBase : MonoBehaviour
 
 	}
 
-	private static List<UIMapIconBase> 不业业丏不丅下丌七; //Field offset: 0x0
+	private static List<UIMapIconBase> 丝下丟专且业丆丌丕; //Field offset: 0x0
 	public NJGMapItem item; //Field offset: 0x20
 	public bool isValid; //Field offset: 0x28
 	public bool isMapIcon; //Field offset: 0x29
 	public bool isVisible; //Field offset: 0x2A
 	public object collider; //Field offset: 0x30
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x38
-	protected bool 不东且丁丒上丝丂且; //Field offset: 0x40
-	protected bool 丗丘万丝丕丏一七世; //Field offset: 0x41
-	protected Vector3 丁丂丘丛丙且专世东; //Field offset: 0x44
-	private float 丝丟丐丑上丗上且丏; //Field offset: 0x50
-	protected bool 丂东且三丅不专丁与; //Field offset: 0x54
-	protected bool 丕七丕万丈丛下东丆; //Field offset: 0x55
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x38
+	protected bool 下一丘丆专丙丏丑不; //Field offset: 0x40
+	protected bool 丅与丛丞东丗丈丕丂; //Field offset: 0x41
+	protected Vector3 三丑世七丙丘专丒丌; //Field offset: 0x44
+	private float 三丝上丕东一下丛丒; //Field offset: 0x50
+	protected bool 丞专丕下丗丝一丁丞; //Field offset: 0x54
+	protected bool 丈丟专一丁丏丁丂丂; //Field offset: 0x55
 
-	public Transform 上专七万丂丅丑七丙
-	{
-		 get { } //Length: 124
-	}
-
-	public float 丗丑丝丛不丄业丁万
+	public float 丌丌丏丁一下丕丑业
 	{
 		 get { } //Length: 6
 		 set { } //Length: 6
+	}
+
+	public Transform 东丙七丁一丟丗世丑
+	{
+		 get { } //Length: 124
 	}
 
 	private static UIMapIconBase() { }
@@ -79,7 +79,7 @@ public class UIMapIconBase : MonoBehaviour
 
 	public override void Select() { }
 
-	public void set_alpha(float 丞丟丙丅下万丒丙七) { }
+	public void set_alpha(float 丒丂丐丘丂三丅丐丕) { }
 
 	protected override void Start() { }
 
@@ -87,17 +87,17 @@ public class UIMapIconBase : MonoBehaviour
 
 	protected override void Update() { }
 
-	protected void 丁丁且丙丑丝七丆丆() { }
+	protected void 不丝丄丄丏丅丕与不() { }
 
-	[IteratorStateMachine(typeof(与丛下丒与丆下一不))]
-	protected IEnumerator 丂七上丁丗且丄万一() { }
+	[IteratorStateMachine(typeof(万丒世丐丝丞丞丅丌))]
+	protected IEnumerator 丏业三世丅一上丆丒() { }
 
-	protected override void 丂丟七不丞丁丐丆丘() { }
+	protected void 丗不丂丟上一丅丐世() { }
 
-	protected override void 三不不丙万一专丘丑() { }
+	protected override void 且上一丙且不东与丑() { }
 
-	protected void 与丝一丛丂不丛丄丕() { }
+	protected override void 丛丁丁丐丛世三业丈() { }
 
-	protected override void 丐丈丟丆七丏与丄丑() { }
+	protected override void 丝不上下丒万丞丘丛() { }
 
 }

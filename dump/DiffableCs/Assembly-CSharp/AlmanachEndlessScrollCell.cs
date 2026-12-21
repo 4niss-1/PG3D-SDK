@@ -2,7 +2,7 @@
 
 public class AlmanachEndlessScrollCell : EndlessScrollCell
 {
-	internal 且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三; //Field offset: 0x50
+	internal 且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上; //Field offset: 0x50
 	[SerializeField]
 	private int spacing; //Field offset: 0x58
 	[SerializeField]
@@ -46,12 +46,12 @@ public class AlmanachEndlessScrollCell : EndlessScrollCell
 
 	public virtual void OnSelectStateUpdate() { }
 
-	private void 七业上丆一丈丌丕世(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
+	private void 七上专丆丛三丄丘丐(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }
 
-	private void 与世不丞且丐丂丗世() { }
+	private void 上丆丟与丁与丙丘丄() { }
 
-	private void 丒不丘业丕世业丅丗() { }
+	private void 丏不丄丅东丗丆不业() { }
 
-	internal void 世丅专与且万丌丗七(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
+	internal void 丘丅业丅不丑丟丗丟(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }
 
 }

@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/AmmoUpdater.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "AmmoUpdater"sv, "internal sealed class AmmoUpdater : MonoBehaviour"sv, ""sv, 3, -1},
-    {"AmmoUpdater"sv, "field"sv, "丒丛上丌下丏业业丞"sv, "private UILabel 丒丛上丌下丏业业丞; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"AmmoUpdater"sv, "field"sv, "东一七丑上丕丗不丝"sv, "private UILabel 东一七丑上丕丗不丝; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"AmmoUpdater"sv, "field"sv, "ammoSprite"sv, "public GameObject ammoSprite; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"AmmoUpdater"sv, "field"sv, "丈东丒丙七丂丅丈万"sv, "private KeyValuePair<Int32, String> 丈东丒丙七丂丅丈万; //Field offset: 0x30"sv, ""sv, 7, 48},
-    {"AmmoUpdater"sv, "field"sv, "丂丐万丞业丁一七三"sv, "private KeyValuePair<下业丑七东丞世与万, String> 丂丐万丞业丁一七三; //Field offset: 0x40"sv, ""sv, 8, 64},
+    {"AmmoUpdater"sv, "field"sv, "且万丕丙丟丁丏丙下"sv, "private KeyValuePair<Int32, String> 且万丕丙丟丁丏丙下; //Field offset: 0x30"sv, ""sv, 7, 48},
+    {"AmmoUpdater"sv, "field"sv, "丑丐丑上丞上下丏与"sv, "private KeyValuePair<丒丟丂丕东不丈丄下, String> 丑丐丑上丞上下丏与; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"AmmoUpdater"sv, "method"sv, "AmmoUpdater"sv, "public AmmoUpdater() { }"sv, ""sv, 10, -1},
     {"AmmoUpdater"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 12, -1},
     {"AmmoUpdater"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 14, -1},
-    {"AmmoUpdater"sv, "method"sv, "万丝专丂与业丏丛下"sv, "private string 万丝专丂与业丏丛下(int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一, int 业万丑丙丈丏万丅丙) { }"sv, ""sv, 16, -1},
-    {"AmmoUpdater"sv, "method"sv, "世丈丒丕丞丕丞丅丂"sv, "private string 世丈丒丕丞丕丞丅丂(int 下一丒专丒丐丟专下, int 丏丌万东丕万与三一) { }"sv, ""sv, 18, -1},
+    {"AmmoUpdater"sv, "method"sv, "一丂丟丌万丛不三丞"sv, "private string 一丂丟丌万丛不三丞(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄, int 丐东丞丈上丟丙丟丐) { }"sv, ""sv, 16, -1},
+    {"AmmoUpdater"sv, "method"sv, "丄丄丘丒丝三七丁丝"sv, "private string 丄丄丘丒丝三七丁丝(int 丝七三丐不丁丗七世, int 世丗丅下不丈一且丄) { }"sv, ""sv, 18, -1},
 }};
 }

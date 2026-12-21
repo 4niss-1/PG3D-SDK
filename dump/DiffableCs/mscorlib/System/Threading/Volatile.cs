@@ -30,6 +30,9 @@ public static class Volatile
 	[Intrinsic]
 	public static T Read(ref T location) { }
 
+	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
+	public static long Read(ref long location) { }
+
 	[Intrinsic]
 	public static void Write(ref bool location, bool value) { }
 
@@ -38,5 +41,8 @@ public static class Volatile
 
 	[Intrinsic]
 	public static void Write(ref T location, T value) { }
+
+	[ReliabilityContract(Consistency::WillNotCorruptState (3), Cer::Success (2))]
+	public static void Write(ref long location, long value) { }
 
 }

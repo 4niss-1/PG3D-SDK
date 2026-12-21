@@ -18,11 +18,11 @@ inline constexpr std::array<Declaration, 16> declarations{{
     {"TransformScaler.ScalingParams"sv, "field"sv, "MaxScaleDelay"sv, "public float MaxScaleDelay; //Field offset: 0x38"sv, "[Tooltip(\"сколько времени в секундах объект находится в Max scale, прежде чем начнет скейлится обратно\")]"sv, 16, 56},
     {"TransformScaler.ScalingParams"sv, "method"sv, "ScalingParams"sv, "public ScalingParams() { }"sv, ""sv, 18, -1},
     {"TransformScaler"sv, "field"sv, "transforms"sv, "private ScalingParams[] transforms; //Field offset: 0x50"sv, "[SerializeField]"sv, 23, 80},
-    {"TransformScaler"sv, "field"sv, "丈与七业七丏丞丌业"sv, "private Single[] 丈与七业七丏丞丌业; //Field offset: 0x58"sv, ""sv, 24, 88},
+    {"TransformScaler"sv, "field"sv, "万东不丗丄丌专丞丒"sv, "private Single[] 万东不丗丄丌专丞丒; //Field offset: 0x58"sv, ""sv, 24, 88},
     {"TransformScaler"sv, "method"sv, "TransformScaler"sv, "public TransformScaler() { }"sv, ""sv, 26, -1},
     {"TransformScaler"sv, "method"sv, "OnValidate"sv, "private void OnValidate() { }"sv, ""sv, 28, -1},
     {"TransformScaler"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 30, -1},
     {"TransformScaler"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 32, -1},
-    {"TransformScaler"sv, "method"sv, "丒专丅世七丛丁丟丝"sv, "private void 丒专丅世七丛丁丟丝() { }"sv, ""sv, 34, -1},
+    {"TransformScaler"sv, "method"sv, "专丙丗东东业丛丛丌"sv, "private void 专丙丗东东业丛丛丌() { }"sv, ""sv, 34, -1},
 }};
 }

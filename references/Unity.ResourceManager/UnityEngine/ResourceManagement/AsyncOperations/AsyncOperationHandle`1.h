@@ -28,7 +28,7 @@ inline constexpr std::array<Declaration, 81> declarations{{
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle.Destroyed"sv, "accessor"sv, "add"sv, "add { } //Length: 138"sv, ""sv, 37, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle.Destroyed"sv, "accessor"sv, "remove"sv, "remove { } //Length: 163"sv, ""sv, 38, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle"sv, "property"sv, "DebugName"sv, "public string DebugName"sv, ""sv, 41, -1},
-    {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle.DebugName"sv, "accessor"sv, "get"sv, "get { } //Length: 238"sv, ""sv, 43, -1},
+    {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle.DebugName"sv, "accessor"sv, "get"sv, "get { } //Length: 342"sv, ""sv, 43, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle"sv, "property"sv, "InternalOp"sv, "internal AsyncOperationBase<TObject> InternalOp"sv, ""sv, 46, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle.InternalOp"sv, "accessor"sv, "get"sv, "internal get { } //Length: 135"sv, ""sv, 48, -1},
     {"UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle"sv, "property"sv, "IsDone"sv, "public bool IsDone"sv, ""sv, 51, -1},

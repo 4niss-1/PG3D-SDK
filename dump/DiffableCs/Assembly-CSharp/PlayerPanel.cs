@@ -3,7 +3,7 @@
 public sealed class PlayerPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丙丁丘丈世丏丒丙丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丟丈丅丐丟专七丞丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public sealed class PlayerPanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丙丁丘丈世丏丒丙丄(int <>1__state) { }
+		public 丟丈丅丐丟专七丞丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,10 +41,10 @@ public sealed class PlayerPanel : MonoBehaviour
 
 	}
 
-	internal static PlayerPanel 上业三三专丝世业世; //Field offset: 0x0
+	internal static PlayerPanel 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	private UILabel raitingLabel; //Field offset: 0x20
-	private string 丞丟丝丂丒丌丒三专; //Field offset: 0x28
+	private string 丆丂万丐丘丑丐丐与; //Field offset: 0x28
 	[SerializeField]
 	public UILabel experienceLabel; //Field offset: 0x30
 	[SerializeField]
@@ -59,41 +59,41 @@ public sealed class PlayerPanel : MonoBehaviour
 	public GameObject trophys; //Field offset: 0x58
 	[SerializeField]
 	public GameObject like; //Field offset: 0x60
-	private int 丘丟丌丛万不丏丏与; //Field offset: 0x68
-	private int 丟丆丄且丄丂七专上; //Field offset: 0x6C
+	private int 业不丑世丌上业与丌; //Field offset: 0x68
+	private int 三丄丑三丄丑丄丈上; //Field offset: 0x6C
 	[SerializeField]
 	private UILabel playerName; //Field offset: 0x70
 	[SerializeField]
 	private UITexture clanIcon; //Field offset: 0x78
 	[SerializeField]
 	private UILabel clanName; //Field offset: 0x80
-	private Vector3 丕丛三世与且下且东; //Field offset: 0x88
-	private string 下丐丝专丞丆丏不丘; //Field offset: 0x98
-	private int 丒东丄丅丗丌丟丟下; //Field offset: 0xA0
-	private WaitForSeconds 下专丌丄丙丑丗丛丑; //Field offset: 0xA8
+	private Vector3 专与东万与且丒七丑; //Field offset: 0x88
+	private string 世三下丕东丆一且与; //Field offset: 0x98
+	private int 丛丗丗丗丌上丞七不; //Field offset: 0xA0
+	private WaitForSeconds 丛丁丈七丘不丁七专; //Field offset: 0xA8
 
-	public string 七专七不丂丄丗丌七
-	{
-		 get { } //Length: 143
-		 set { } //Length: 154
-	}
-
-	public float 与丈专世丛东丙不一
+	public float 万丐丈专丈万七丕万
 	{
 		 get { } //Length: 154
 		 set { } //Length: 193
 	}
 
-	public int 丐丂丛世丐丄东丟丞
+	public string 丈专丈丒业丂丄丕东
 	{
-		 get { } //Length: 4
-		 set { } //Length: 145
+		 get { } //Length: 143
+		 set { } //Length: 154
 	}
 
-	public float 丛丅丅丑七丅丗丈丅
+	public float 专丂丈丒丙丁丆丑丟
 	{
 		 get { } //Length: 154
 		 set { } //Length: 286
+	}
+
+	public int 专丘丒丝丑一丂世丐
+	{
+		 get { } //Length: 4
+		 set { } //Length: 145
 	}
 
 	public PlayerPanel() { }
@@ -116,13 +116,13 @@ public sealed class PlayerPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_CurrentProgress(float 丞丟丙丅下万丒丙七) { }
+	public void set_CurrentProgress(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_ExperienceLabel(string 丞丟丙丅下万丒丙七) { }
+	public void set_ExperienceLabel(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_OldProgress(float 丞丟丙丅下万丒丙七) { }
+	public void set_OldProgress(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_RankSprite(int 丞丟丙丅下万丒丙七) { }
+	public void set_RankSprite(int 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
@@ -134,13 +134,13 @@ public sealed class PlayerPanel : MonoBehaviour
 
 	public void UpdateRating() { }
 
-	private void 丄丌业七丘上丟丝丆() { }
+	private void 丈丄丆丂东专丙丈丗(bool 与专丟七丅下丝丗丝 = false) { }
 
-	private void 与丅世丗世与丟丄丟() { }
+	private void 丑丏丏丌万丗丐三丛() { }
 
-	[IteratorStateMachine(typeof(丙丁丘丈世丏丒丙丄))]
-	private IEnumerator 丕万丒丂丒且丒丅丙() { }
+	private void 专上丈丂且世丌丅万() { }
 
-	private void 丝下丁丒三丂丏丄下(bool 且不丕一丌世丗业丁 = false) { }
+	[IteratorStateMachine(typeof(丟丈丅丐丟专七丞丑))]
+	private IEnumerator 丞丗与丛业丈丏丗丌() { }
 
 }

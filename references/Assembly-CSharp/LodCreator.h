@@ -14,6 +14,6 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"LodCreator"sv, "field"sv, "ls0"sv, "public float ls0; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"LodCreator"sv, "field"sv, "ls1"sv, "public float ls1; //Field offset: 0x34"sv, ""sv, 8, 52},
     {"LodCreator"sv, "method"sv, "LodCreator"sv, "public LodCreator() { }"sv, ""sv, 10, -1},
-    {"LodCreator"sv, "method"sv, "丈不丁丘丕丐丈世下"sv, "private void 丈不丁丘丕丐丈世下() { }"sv, ""sv, 12, -1},
+    {"LodCreator"sv, "method"sv, "一丟丄丂丅丘丈世丌"sv, "private void 一丟丄丂丅丘丈世丌() { }"sv, ""sv, 12, -1},
 }};
 }

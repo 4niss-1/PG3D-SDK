@@ -1,9 +1,9 @@
 namespace Rilisoft;
 
-public class GameEventDiceView : MonoBehaviour, 丕世丆丐万丆三业丒<Int32>, 丌上丛一不业丗丕且
+public class GameEventDiceView : MonoBehaviour, 丟丛一丙丁上丗丛丕<Int32>, 丟业七七丁东丟丄业
 {
 	[CompilerGenerated]
-	private sealed class 不丈丆业丈专丗丏不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 业下与与万专丙丘丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public class GameEventDiceView : MonoBehaviour, 丕世丆丐万丆三业丒<Int3
 		}
 
 		[DebuggerHidden]
-		public 不丈丆业丈专丗丏不(int <>1__state) { }
+		public 业下与与万专丙丘丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,17 +42,17 @@ public class GameEventDiceView : MonoBehaviour, 丕世丆丐万丆三业丒<Int3
 
 	}
 
-	private const string 业丘丞万丂丟丞上丅; //Field offset: 0x0
-	private const string 丗业丅丝丕丏丏丕丆; //Field offset: 0x0
-	private Coroutine 不丕丛一一丙一世丗; //Field offset: 0x20
+	private const string 丆丌丁丒七业世下三; //Field offset: 0x0
+	private const string 丘一丏丑丙与丘专丂; //Field offset: 0x0
+	private Coroutine 丑七丏专不丛丐丏业; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _body; //Field offset: 0x28
 	[SerializeField]
 	private Animator _animator; //Field offset: 0x30
 	[CompilerGenerated]
-	private int <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x38
+	private int <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x38
 
-	public private override int 东三丕东丟万世专丆
+	public private override int 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 4
@@ -65,14 +65,14 @@ public class GameEventDiceView : MonoBehaviour, 丕世丆丐万丆三业丒<Int3
 	[CompilerGenerated]
 	public override int get_Context() { }
 
-	public override void PlayAnimation(一下下下与丈丅业七 丐丒丕丟丞业丘丝七, Action 上下丏丄丂丘世丆业) { }
+	public override void PlayAnimation(丄丌三丟专丗丁丄东 丙丟不丟丑丕七不丙, Action 丈世丈丒丛丏一不丛) { }
 
-	public override void Setup(int 丁丝七丟丅丑丁丛丌) { }
+	public override void Setup(int 丅且下丛一丏世丗不) { }
+
+	[IteratorStateMachine(typeof(业下与与万专丙丘丌))]
+	private IEnumerator 丁丁专丟丑丛丁业专(Action 丈世丈丒丛丏一不丛) { }
 
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(int 丞丟丙丅下万丒丙七) { }
-
-	[IteratorStateMachine(typeof(不丈丆业丈专丗丏不))]
-	private IEnumerator 丄丅丄丘丝不上丟丘(Action 上下丏丄丂丘世丆业) { }
+	private void 丝丛万一一专丛丐一(int 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -8,15 +8,15 @@ internal class ItemRewardSelectableButton : SelectableButton
 	private bool showItemViewer; //Field offset: 0x88
 	[SerializeField]
 	internal Transform itemViewerHolder; //Field offset: 0x90
-	internal bool 且丂丂丂丙三一上丅; //Field offset: 0x98
-	private 不丟丄三丞丑丛丏丘 业业上丘万丁丄专丟; //Field offset: 0xA0
+	internal bool 三业丐七丑世丕丁三; //Field offset: 0x98
+	private 丈丛业一业与丅丘三 专丁丛不丄丞专下三; //Field offset: 0xA0
 
-	internal ItemRewardView 丈丏不丌且丐不业三
+	internal ItemRewardView 万丄丆丙丒丄不一丞
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 不丟丄三丞丑丛丏丘 不丟丄三丞丑丛丏丘
+	internal 丈丛业一业与丅丘三 丈丛业一业与丅丘三
 	{
 		internal get { } //Length: 8
 	}
@@ -25,12 +25,12 @@ internal class ItemRewardSelectableButton : SelectableButton
 
 	public virtual void OnClick() { }
 
-	internal 不丟丄三丞丑丛丏丘 七丙业丛且丕丑丏世() { }
+	internal 丈丛业一业与丅丘三 一丈丌丙七丗下丑丁() { }
 
-	private void 万业丆上丂丗东三丏() { }
+	private void 丌东丏万三丑丅丈丐() { }
 
-	internal ItemRewardView 三丞一丆专丌丝丄且() { }
+	internal ItemRewardView 世丁世丈下丁不丐一() { }
 
-	internal override void 世丅专与且万丌丗七(不丟丄三丞丑丛丏丘 三丕丝丈丞丟丞丂与) { }
+	internal override void 丘丅业丅不丑丟丗丟(丈丛业一业与丅丘三 丙七丛七丞一业万丄) { }
 
 }

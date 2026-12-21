@@ -4,12 +4,12 @@ public class TurretRocketControllerScene : MonoBehaviour
 {
 	[SerializeField]
 	private bool rotateToMoveDirection; //Field offset: 0x20
-	private float 丐专与丌一丁下丆三; //Field offset: 0x24
-	private Rigidbody 丘丘丗丁世丟丞下七; //Field offset: 0x28
+	private float 丒东且丄一三不专丞; //Field offset: 0x24
+	private Rigidbody 丏上丗丑丘丕三丝上; //Field offset: 0x28
 	public float splashRadius; //Field offset: 0x30
-	internal bool 丅丙三万万丏丆丞上; //Field offset: 0x34
-	internal bool 一丘丂丅丆丅丕丑不; //Field offset: 0x35
-	internal FortEquipObject 丁且万丌下丙丗不丒; //Field offset: 0x38
+	internal bool 丑丈丗丟下三丅丙专; //Field offset: 0x34
+	internal bool 不丒丈丅业丞丝丄业; //Field offset: 0x35
+	internal FortEquipObject 丟丛专与丛丏专丈丐; //Field offset: 0x38
 	[Header("Использовать точечное нанесение урона или по зоне")]
 	public bool usePointDamage; //Field offset: 0x40
 	[Header("Использовать ли эффект взрыва")]
@@ -23,9 +23,9 @@ public class TurretRocketControllerScene : MonoBehaviour
 	public float objectAfterDestroyLifetime; //Field offset: 0x60
 	[Header("Настройки эффектов")]
 	[HideInInspector]
-	public 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x64
+	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x64
 	[HideInInspector]
-	internal 丁不丕三丈下上丏丒 丝上丑丝专丕丁丕丅; //Field offset: 0x68
+	internal 万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈; //Field offset: 0x68
 	[HideInInspector]
 	public float poisonDamageMultipier; //Field offset: 0x6C
 	[HideInInspector]
@@ -33,17 +33,17 @@ public class TurretRocketControllerScene : MonoBehaviour
 	[HideInInspector]
 	public float poisonHitsDelay; //Field offset: 0x74
 	[HideInInspector]
-	internal 丁不丕三丈下上丏丒 丑丂丄上丆世丌七丐; //Field offset: 0x78
+	internal 万丅上丏丈世丙丝丗 七下且丄丕丌丛一丆; //Field offset: 0x78
 	[HideInInspector]
 	public float poisonAreaDamageMultipier; //Field offset: 0x7C
 	[HideInInspector]
 	public float poisonAreaHitsDelay; //Field offset: 0x80
-	private AutoAimTurretRocket 丒一丂丞下丐专上丝; //Field offset: 0x88
-	private Transform 上丅丌丘丟不一东丈; //Field offset: 0x90
-	private float 丈三丙丑丏丈丏丂下; //Field offset: 0x98
-	private float 丅七丏丁丒世与丅不; //Field offset: 0x9C
+	private AutoAimTurretRocket 丕丙上丝丟丅丌丏下; //Field offset: 0x88
+	private Transform 且专专丅与丒丛七业; //Field offset: 0x90
+	private float 七上一丐上业专丈丗; //Field offset: 0x98
+	private float 丌丄丞丌丄丆不东一; //Field offset: 0x9C
 
-	private float 丛东丁业丅一东七丐
+	private float 丟丄丒万专丙且丄丙
 	{
 		private get { } //Length: 133
 	}
@@ -52,24 +52,24 @@ public class TurretRocketControllerScene : MonoBehaviour
 
 	private void Awake() { }
 
-	private void OnCollisionEnter(Collision 丞丒丅丞三丝丅丆与) { }
+	private void OnCollisionEnter(Collision 丐不丌丗丛万丏且专) { }
 
-	internal void SetTarget(Transform 上世业且丁丝且丆丘) { }
+	internal void SetTarget(Transform 丗丛与丝丂丟业上丗) { }
 
 	private void Update() { }
 
-	private void 七丞专万丛与丅丌丕(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	private float 丄丙万业丐丏世丕丁() { }
 
-	private void 丄丝丅丈与丟丏丘丘(Vector3 上丁丄东专丅丂丏下) { }
+	internal void 丅丕丄丐三七丛三丐(float 万丐丙丝下丛丁丛业) { }
 
-	internal void 丈万丑三丕东丞丙丙(float 丝丆丏世丆丅丐业丏) { }
+	private void 丑丐丌丑一下七万丙(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
 
-	internal override bool 下丈丘丁丒丐丝丂万(Player_move_c 一丐丈世丐世丙丙一) { }
+	internal void 专丁丑丟丝丙丄丌丄(float 丝丑丄丝丂且丂与一) { }
 
-	internal void 专丂上丘与专且七丕(丁不丕三丈下上丏丒 丝上丑丝专丕丁丕丅, float 世一业丆丌丌上丈与) { }
+	internal override bool 丗丐丙丅丛世且丗丁(Player_move_c 且丈丂下万专丆丅丅) { }
 
-	private float 专丌丆丟世三三不丈() { }
+	private void 业丒丈业丐丙丅丑丙(Vector3 七万丁丞丒丒丘丛万) { }
 
-	internal void 丕东丈专七丂丑上丗(float 万一丏三丕业三下丙) { }
+	internal void 丝丏下丘丙丅业丄东(万丅上丏丈世丙丝丗 丗世三一丌丆丛丁丈, float 丂专丄丆丆丆丂世丏) { }
 
 }

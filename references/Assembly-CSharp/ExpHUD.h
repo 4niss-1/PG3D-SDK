@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"ExpHUD"sv, "method"sv, "ExpHUD"sv, "public ExpHUD() { }"sv, ""sv, 9, -1},
     {"ExpHUD"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 11, -1},
     {"ExpHUD"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 13, -1},
-    {"ExpHUD"sv, "method"sv, "丑三世丆七丘丗丅丒"sv, "private void 丑三世丆七丘丗丅丒() { }"sv, ""sv, 15, -1},
+    {"ExpHUD"sv, "method"sv, "丏丘丒丈丕丟丑丒丘"sv, "private void 丏丘丒丈丕丟丑丒丘() { }"sv, ""sv, 15, -1},
 }};
 }

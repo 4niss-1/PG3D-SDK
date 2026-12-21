@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class MainMenuMainPanel : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 万丁丌与下丅丈下上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丕与三三丏与丏丈丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal class MainMenuMainPanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丁丌与下丅丈下上(int <>1__state) { }
+		public 丕与三三丏与丏丈丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,7 +50,7 @@ internal class MainMenuMainPanel : MonoBehaviour
 	public GameObject shopButton; //Field offset: 0x50
 	[SerializeField]
 	private GameObject tutorialFirstStep; //Field offset: 0x58
-	private GameObject 丘丙丝丒世下专丙丅; //Field offset: 0x60
+	private GameObject 万丄丐丗丛丌丁丅丌; //Field offset: 0x60
 	[SerializeField]
 	private Transform _almanachArmoryHintPrefab; //Field offset: 0x68
 	[SerializeField]
@@ -68,18 +68,13 @@ internal class MainMenuMainPanel : MonoBehaviour
 	private GameObject _battlePassGo; //Field offset: 0xB8
 	[SerializeField]
 	private UniversalMiniBannerListUI _miniBannerListUI; //Field offset: 0xC0
-	private bool 丐丌七与业丌丌三丞; //Field offset: 0xC8
-	private float 与丁丝丗世与丄丁且; //Field offset: 0xCC
+	private bool 与丆丛丁不丗丆三东; //Field offset: 0xC8
+	private float 丆丕丁下丁一丟丏丝; //Field offset: 0xCC
 	[CompilerGenerated]
-	private int <与丁万丁三三丈丈上>k__BackingField; //Field offset: 0xD0
-	private Coroutine 上丐不丂下丅上丘专; //Field offset: 0xD8
+	private int <东丐专东丈万丅世丐>k__BackingField; //Field offset: 0xD0
+	private Coroutine 丂七七丟丑丙且专东; //Field offset: 0xD8
 
-	private bool 丅丟丕三且丈下专专
-	{
-		private get { } //Length: 333
-	}
-
-	internal int 下万丝一上丏上下丒
+	internal int 丁世丟丁丝丛丁丂丝
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 7
@@ -87,18 +82,23 @@ internal class MainMenuMainPanel : MonoBehaviour
 		private set { } //Length: 7
 	}
 
-	internal static bool 丑丛且丂下丏世丌丄
+	internal static bool 丄不丈丒不与丘专丙
 	{
 		internal get { } //Length: 293
 	}
 
-	private bool 丕丄丌丕丁万七丏丛
+	private bool 丌上丑丛万丆三丈万
 	{
 		private get { } //Length: 96
 		private set { } //Length: 133
 	}
 
-	internal UniversalMiniBannerListUI 东丅丌丛丆下丙丘丅
+	private bool 且丝上丒丗丞丏丗万
+	{
+		private get { } //Length: 333
+	}
+
+	internal UniversalMiniBannerListUI 丙与七三丆一三丄世
 	{
 		internal get { } //Length: 8
 	}
@@ -107,7 +107,7 @@ internal class MainMenuMainPanel : MonoBehaviour
 
 	private void Awake() { }
 
-	public void HandleMultiplayerButtonInstantGoToMatch(object 且下世丛东丝丟丘丂, EventArgs 丌丛丘丈丆丛丝丐下) { }
+	public void HandleMultiplayerButtonInstantGoToMatch(object 三丝丈一东丒丄丆世, EventArgs 与丗且丙专丛丘世丘) { }
 
 	private void OnDestroy() { }
 
@@ -119,27 +119,27 @@ internal class MainMenuMainPanel : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(万丁丌与下丅丈下上))]
-	private IEnumerator 丈与丆丝不东丙丆丘(float 丘丗丙上且三丒丏丛) { }
-
-	private void 下丁业丈丈丆丛不丘(丞且世东丟世万丒东 丑丒丆丐丕专下与丂) { }
-
-	private void 丌丙丌丝七丙东丅专(bool 丞丟丙丅下万丒丙七) { }
-
-	private bool 丏万丌不丈丟丞丛丐() { }
+	private void 七一丅七一丑丌丂丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal int 丏上不七丕专东丙丛() { }
+	internal int 丌且丑丟丏丑世丏丄() { }
 
-	private bool 丒下三丁下丅丁三万() { }
+	private void 与且且丗专丒丞与丟(一丙丘七东丂世专丒 丙丁丝丁丐丑丛不丌) { }
 
-	internal static bool 世专丞丏丛丝丘丆丗() { }
+	private void 丏专东丏丈七三丝丌() { }
 
-	internal UniversalMiniBannerListUI 丛丈丅不世丅丝丐丐() { }
+	[IteratorStateMachine(typeof(丕与三三丏与丏丈丕))]
+	private IEnumerator 丗一万丒丈丂丄三丛(float 世专丏丘丌下业与丄) { }
+
+	private bool 丗丆专丅上丄上一不() { }
+
+	internal static bool 丗丕丁丟丑三丄丛三() { }
+
+	private bool 丕丈世上丌下万丁丛() { }
 
 	[CompilerGenerated]
-	private void 东万丕世世一丌且丂(int 丞丟丙丅下万丒丙七) { }
+	private void 丘东丅丛丝且专下下(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丞丞东且丂丘丆一上() { }
+	internal UniversalMiniBannerListUI 业丙七丟专丄业世丗() { }
 
 }

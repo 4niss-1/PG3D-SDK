@@ -3,7 +3,156 @@
 internal sealed class BannerWindowController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丅东丕丑专丗丑丅丗 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄且一业丛丏丕不专 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BannerWindowType windowType; //Field offset: 0x20
+		public BannerWindowController <>4__this; //Field offset: 0x28
+		public Action onComplete; //Field offset: 0x30
+		public bool async; //Field offset: 0x38
+		public CancellationToken token; //Field offset: 0x40
+		public 丒且丅丗与东丏且丁 bannerParams; //Field offset: 0x48
+		private int <windowIndex>5__2; //Field offset: 0x178
+		private IEnumerator<丘万世丅丂且万丐丅> <_bannerReq>5__3; //Field offset: 0x180
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 丄且一业丛丏丕不专(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 上世丐下七丕且丕丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public string path; //Field offset: 0x20
+		public Action<GameObject> onLoaded; //Field offset: 0x28
+		private IEnumerator<丘万世丅丂且万丐丅> <request>5__2; //Field offset: 0x30
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 上世丐下七丕且丕丏(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 下丘丛丟且丁丅丄丟 : IEnumerator<Object>, IEnumerator, IDisposable
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public BannerWindowController <>4__this; //Field offset: 0x20
+		public AdvertisementController advertisementController; //Field offset: 0x28
+		public CancellationToken token; //Field offset: 0x30
+		private 丞世丐丒且东丕丝丏 <>8__1; //Field offset: 0x38
+
+		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		private override object System.Collections.IEnumerator.Current
+		{
+			[DebuggerHidden]
+			private get { } //Length: 5
+		}
+
+		[DebuggerHidden]
+		public 下丘丛丟且丁丅丄丟(int <>1__state) { }
+
+		private override bool MoveNext() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		[DebuggerHidden]
+		private override object System.Collections.IEnumerator.get_Current() { }
+
+		[DebuggerHidden]
+		private override void System.Collections.IEnumerator.Reset() { }
+
+		[DebuggerHidden]
+		private override void System.IDisposable.Dispose() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丙丕丐万世丆丞丟一
+	{
+		public BannerWindowController <>4__this; //Field offset: 0x10
+		public Action onComplete; //Field offset: 0x18
+
+		public 丙丕丐万世丆丞丟一() { }
+
+		internal void 丅专世世丗上丕丒与() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丞世丐丒且东丕丝丏
+	{
+		public bool showBannerComplete; //Field offset: 0x10
+
+		public 丞世丐丒且东丕丝丏() { }
+
+		internal void 丆丛丞世丙下东万丙() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丟丟上丐不东丂丘与 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +172,7 @@ internal sealed class BannerWindowController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丅东丕丑专丗丑丅丗(int <>1__state) { }
+		public 丟丟上丐不东丂丘与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,188 +190,39 @@ internal sealed class BannerWindowController : MonoBehaviour
 
 	}
 
+	private static readonly BannerWindowType[] 专专丐丙一丘丁不丅; //Field offset: 0x0
+	private const float 三业丑丒丆丑丁丞丈; //Field offset: 0x0
+	private static readonly Int32[] 丑丞上东与丂一且丏; //Field offset: 0x8
 	[CompilerGenerated]
-	private sealed class 丆丞一且丝不丅专专 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BannerWindowController <>4__this; //Field offset: 0x20
-		public AdvertisementController advertisementController; //Field offset: 0x28
-		public CancellationToken token; //Field offset: 0x30
-		private 上丐与丆丝丘丗下专 <>8__1; //Field offset: 0x38
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丆丞一且丝不丅专专(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
+	private static Action<Boolean> 丅丟丈且丙丏世专丙; //Field offset: 0x10
 	[CompilerGenerated]
-	private sealed class 丈丑丕丐丐专下一丞
-	{
-		public BannerWindowController <>4__this; //Field offset: 0x10
-		public Action onComplete; //Field offset: 0x18
-
-		public 丈丑丕丐丐专下一丞() { }
-
-		internal void 丂丅一上丈丛丅丞丌() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 上丐与丆丝丘丗下专
-	{
-		public bool showBannerComplete; //Field offset: 0x10
-
-		public 上丐与丆丝丘丗下专() { }
-
-		internal void 与世丞丞三丆丙丙丌() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丐不丆丝丆万世且丕 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public string path; //Field offset: 0x20
-		public Action<GameObject> onLoaded; //Field offset: 0x28
-		private IEnumerator<丙丛七丙丛丒且丁且> <request>5__2; //Field offset: 0x30
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丐不丆丝丆万世且丕(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丝丝丅东丂不丁丒下 : IEnumerator<Object>, IEnumerator, IDisposable
-	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public BannerWindowType windowType; //Field offset: 0x20
-		public BannerWindowController <>4__this; //Field offset: 0x28
-		public Action onComplete; //Field offset: 0x30
-		public bool async; //Field offset: 0x38
-		public CancellationToken token; //Field offset: 0x40
-		public 丛专世丗不世且丛专 bannerParams; //Field offset: 0x48
-		private int <windowIndex>5__2; //Field offset: 0x178
-		private IEnumerator<丙丛七丙丛丒且丁且> <_bannerReq>5__3; //Field offset: 0x180
-
-		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		private override object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			private get { } //Length: 5
-		}
-
-		[DebuggerHidden]
-		public 丝丝丅东丂不丁丒下(int <>1__state) { }
-
-		private override bool MoveNext() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private override object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private override void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private override void System.IDisposable.Dispose() { }
-
-	}
-
-	private static readonly BannerWindowType[] 丅丕丌万上东丗丐丕; //Field offset: 0x0
-	private const float 丆丆丐丙专丞丅丘丈; //Field offset: 0x0
-	private static readonly Int32[] 丄且丆丅丄一丁丗丐; //Field offset: 0x8
-	[CompilerGenerated]
-	private static Action<Boolean> 上丂下丒丑丙丅丄七; //Field offset: 0x10
-	[CompilerGenerated]
-	private static BannerWindowController <丅丛丙丏三万丐丕丞>k__BackingField; //Field offset: 0x18
-	private static int 三丒丕丘丞丑丅世丒; //Field offset: 0x20
-	private static long 丏丛丁丟丛业专丙东; //Field offset: 0x28
+	private static BannerWindowController <丗三丂丘不丞七丂且>k__BackingField; //Field offset: 0x18
+	private static int 丝丂一丟世万丈丗业; //Field offset: 0x20
+	private static long 下丈丝丙丞丅丁东与; //Field offset: 0x28
 	[Nullable(2)]
-	private string 万与专世不三丝丞不; //Field offset: 0x20
+	private string 丝丁丐丐下丐一丗丈; //Field offset: 0x20
 	public List<BannerWindow> bannerWindows; //Field offset: 0x28
 	public AdvertisementController advertiseController; //Field offset: 0x30
-	private readonly int 万东丆世万专丅世丕; //Field offset: 0x38
-	private float 丁丗上丗丐丞丒一万; //Field offset: 0x3C
-	private Queue<BannerWindow> 丙丘丁丐丟丅丗丝丘; //Field offset: 0x40
-	private BannerWindow 世且丟丑丘丕丟丘七; //Field offset: 0x48
-	private Boolean[] 丈东丙专丑丑世丘且; //Field offset: 0x50
-	private Boolean[] 丆七丁且丐丅丅上丏; //Field offset: 0x58
-	private int 丒业丝丕七丛丒丝专; //Field offset: 0x60
-	private float 上不丏丗一丕丝丝丝; //Field offset: 0x64
-	private float 三专业七专丛下一丁; //Field offset: 0x68
-	private bool 丁世丐东丕专七七丁; //Field offset: 0x6C
-	private int 丐丆丕且丁专丆东丏; //Field offset: 0x70
+	private readonly int 三丌上丛丆万东不万; //Field offset: 0x38
+	private float 丑三业丒万丟上业丂; //Field offset: 0x3C
+	private Queue<BannerWindow> 丂丐万丂丟业丑专丏; //Field offset: 0x40
+	private BannerWindow 丈三七业丙丞丈丕丛; //Field offset: 0x48
+	private Boolean[] 下丗丁业丅三业万下; //Field offset: 0x50
+	private Boolean[] 丛三丛丐且丌不上东; //Field offset: 0x58
+	private int 一且东丗丈业业丒专; //Field offset: 0x60
+	private float 不七上丘上丄丝下一; //Field offset: 0x64
+	private float 丄丞七丈丄丅丒丄丈; //Field offset: 0x68
+	private bool 万丂丐丒七丁七丘丛; //Field offset: 0x6C
+	private int 丐业丈万丅丁丐与且; //Field offset: 0x70
 	public int viewedBannersCountInConnectScene; //Field offset: 0x74
-	private CancellationTokenSource 丄丄丙丕丞丒丐世丆; //Field offset: 0x78
-	private bool 丁世丆丂不丏丐丘丐; //Field offset: 0x80
-	private readonly Dictionary<BannerWindowType, 丈丐丑丐丞丄世丞丕> 万万丂丛丙丕丘丛丅; //Field offset: 0x88
-	private bool 七丌且丑丅丛丕丌七; //Field offset: 0x90
-	private CancellationTokenSource 丙丆与丄不专七七丏; //Field offset: 0x98
-	private 丒万专丁丛丈丕丟丈 七丑上东上丘丐世上; //Field offset: 0xA0
+	private CancellationTokenSource 丒世丅上丆丘丄一丌; //Field offset: 0x78
+	private bool 东丁丞丗丟三丞不且; //Field offset: 0x80
+	private readonly Dictionary<BannerWindowType, 丟丟丑七丙与三丟一> 下专下上东世丞丙丞; //Field offset: 0x88
+	private bool 与丌丞上丅丕与丐丑; //Field offset: 0x90
+	private CancellationTokenSource 不东丆丙专东东丂丑; //Field offset: 0x98
+	private 丑丞三上丄丌丟专丄 专万丘上丕万丑专丆; //Field offset: 0xA0
 
-	internal static event Action<Boolean> 上丂下丒丑丙丅丄七
+	internal static event Action<Boolean> 丅丟丈且丙丏世专丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 261
@@ -230,17 +230,33 @@ internal sealed class BannerWindowController : MonoBehaviour
 		internal remove { } //Length: 261
 	}
 
-	private static bool 丄世丒不与丆丂三一
+	internal bool 一七丏七三丆丒三且
+	{
+		internal get { } //Length: 118
+	}
+
+	private bool 丂丄丑丕万东与丕丕
+	{
+		private get { } //Length: 80
+	}
+
+	private static bool 七丘丒丙丄东与丞丛
 	{
 		private get { } //Length: 7
 	}
 
-	internal bool 丄业三丂丆丒丒丟丕
+	internal bool 上一三丝丕丕与丄上
 	{
-		internal get { } //Length: 8
+		internal get { } //Length: 116
 	}
 
-	internal static BannerWindowController 万丆一与丂丙业丅丈
+	public private BannerWindow 下七一丕丙丑上丏丝
+	{
+		 get { } //Length: 5
+		private set { } //Length: 13
+	}
+
+	internal static BannerWindowController 丗三七世与丅且三不
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 79
@@ -248,40 +264,24 @@ internal sealed class BannerWindowController : MonoBehaviour
 		private set { } //Length: 110
 	}
 
-	internal static long 下不一一且丘丗丆三
+	internal static long 丛丟丌万丘丟丆不七
 	{
 		internal get { } //Length: 455
 		internal set { } //Length: 174
 	}
 
-	internal bool 下东专丅丘丗万丐不
+	internal bool 丞丞与丘一东万上丌
 	{
-		internal get { } //Length: 118
-	}
-
-	private bool 不业业丐丝丞丘与与
-	{
-		private get { } //Length: 80
-	}
-
-	internal bool 丕专丛丏丅万丞与丘
-	{
-		internal get { } //Length: 116
-	}
-
-	public private BannerWindow 丝丄且丝丝一丌不丂
-	{
-		 get { } //Length: 5
-		private set { } //Length: 13
+		internal get { } //Length: 8
 	}
 
 	private static BannerWindowController() { }
 
 	private BannerWindowController() { }
 
-	public void AddBannersTimeout(float 丝三丘丂丛丙专丛丏) { }
+	public void AddBannersTimeout(float 与业业丛丙三丏七丟) { }
 
-	public bool AddBannerToShowQueue(BannerWindowType 丁丒丏丁下丕丝丂丘) { }
+	public bool AddBannerToShowQueue(BannerWindowType 丁丝丟丑丆丆丟七七) { }
 
 	public void AdvertBannerApplyClick() { }
 
@@ -293,9 +293,9 @@ internal sealed class BannerWindowController : MonoBehaviour
 
 	public void ClearBannerStates() { }
 
-	public void ForceShowBanner(BannerWindowType 丞丅丏世丞丞一丌丄, string 业丂且丒丏丞专丁丒 = null, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞 = null) { }
+	public void ForceShowBanner(BannerWindowType 丆丝丂万万万丕下丐, string 丟丌且且且丏丟丙丘 = null, 丒且丅丗与东丏且丁 东丟上与上丝丛丒丟 = null) { }
 
-	public void ForceShowBanner(BannerWindowType 丞丅丏世丞丞一丌丄, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞) { }
+	public void ForceShowBanner(BannerWindowType 丆丝丂万万万丕下丐, 丒且丅丗与东丏且丁 东丟上与上丝丛丒丟) { }
 
 	public BannerWindow get_CurrentBanner() { }
 
@@ -303,10 +303,10 @@ internal sealed class BannerWindowController : MonoBehaviour
 
 	public void HideBannerWindowNoShowNext() { }
 
-	public bool IsBannerShow(BannerWindowType 丁丒丏丁下丕丝丂丘) { }
+	public bool IsBannerShow(BannerWindowType 丁丝丟丑丆丆丟七七) { }
 
-	[IteratorStateMachine(typeof(丅东丕丑专丗丑丅丗))]
-	private IEnumerator OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	[IteratorStateMachine(typeof(丟丟上丐不东丂丘与))]
+	private IEnumerator OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	private void OnDestroy() { }
 
@@ -316,7 +316,7 @@ internal sealed class BannerWindowController : MonoBehaviour
 
 	public void ResetScene() { }
 
-	public void ResetStateBannerShowed(BannerWindowType 丞丅丏世丞丞一丌丄) { }
+	public void ResetStateBannerShowed(BannerWindowType 丆丝丂万万万丕下丐) { }
 
 	public void SorryBannerExitButtonClick() { }
 
@@ -324,115 +324,115 @@ internal sealed class BannerWindowController : MonoBehaviour
 
 	private void Update() { }
 
-	internal bool 一丛丑上业丒丁丈业() { }
+	internal static void 七世东丞七且丟业丕(string 与丐丒丒与专上丕东, Action<GameObject> 丒与丙与丛丌与丛一) { }
 
-	[IteratorStateMachine(typeof(丆丞一且丝不丅专专))]
-	private IEnumerator 丂与东丗丆一丆丙丈(AdvertisementController 三与一与万且丞丅丗, CancellationToken 世丙上丙与不三上且) { }
+	private bool 丅上丗丆丅下丞丂丁() { }
 
-	private void 丂与东丗丆一丆丙丈(AdvertisementController 三与一与万且丞丅丗) { }
+	private void 万与三业丟万丕万业(一丙丘七东丂世专丒 丁丅丒上世下丞丟不) { }
 
-	[CompilerGenerated]
-	private static void 丂丑丈丁上丂丝丂七(BannerWindowController 丞丟丙丅下万丒丙七) { }
-
-	private bool 七丅丘业七丄不丘丒() { }
+	private void 三丐丝丏七丂丙业与() { }
 
 	[CompilerGenerated]
-	internal static BannerWindowController 七丏世丏与三丂丂丗() { }
+	internal static BannerWindowController 三且万专与不丁不丞() { }
 
-	private void 丄丅丞丕丟丗丕业丆(bool 东业上丞专丈丈不丅) { }
+	[IteratorStateMachine(typeof(丄且一业丛丏丕不专))]
+	private IEnumerator 上丂丌丕丗且丈丅丘(BannerWindowType 丆丝丂万万万丕下丐, CancellationToken 丏丙七丙丘与丅丏不, bool 上万丛专七东万与丕, Action 七且丏丁专世三丕丕, 丒且丅丗与东丏且丁 东丟上与上丝丛丒丟) { }
 
-	private void 丄不丛七与专丂丞丕() { }
+	internal bool 上丆下丙丐丆丅丐三(bool 丒丆丑丐丆东东七世) { }
 
-	internal static bool 丅一丁丟三丏丕下且(bool 一世丌万万东世东丝, bool 丕丟丈七丑丝丆丆七) { }
+	private static bool 上不世且丆世丟丌丘() { }
 
-	private bool 丆与丈一丂业且与上() { }
+	private void 上与东万丅丌丐丛不(BannerWindowType 丆丝丂万万万丕下丐) { }
 
-	private void 万上丒业不与万一丅() { }
+	internal static Int32[] 上与丟丗业世不丒东() { }
 
-	[CompilerGenerated]
-	internal static void 丈丝专上丝下丕丏不(Action<Boolean> 丞丟丙丅下万丒丙七) { }
-
-	internal void 三丐丈丟丁丌丅业丕(int 丅专丛丈万丙与万丕) { }
-
-	private bool 三业下专且专丄世丑() { }
-
-	internal bool 上丛下下丂且且丛丘() { }
-
-	private static bool 下世丝丘与丞丁丐丄() { }
-
-	internal static string 丌丗丐万丗东东丈丌(BannerWindowType 丞丅丏世丞丞一丌丄) { }
-
-	private void 与丈且三丁丗丛七丗(BannerWindow 丞丟丙丅下万丒丙七) { }
-
-	private void 丏丌下世丈业丛且三() { }
-
-	internal static void 丏丑丌丁丒丆万丈三(long 丞丟丙丅下万丒丙七) { }
-
-	private void 丏业一丄丆七丛东三() { }
-
-	private void 丐一丒丝丆万丁丒丒(丞且世东丟世万丒东 东丏下丂万丑丘丙丁) { }
-
-	private bool 丐丈一万丕东上丆万() { }
-
-	internal static void 丐且不一三丞丅丒丗(string 丟丆丙丁丗上丄东丆, Action<GameObject> 丑丝东与丗丈丈丄丞) { }
-
-	internal bool 丑七丕丄与丑丕丙丐() { }
-
-	private void 丑三丂丆业丛业丙丞(bool 东业上丞专丈丈不丅) { }
+	internal static bool 上丞七七与三丙丞丗(bool 丄一一丈东上专业丁, bool 丑丈丌东丄丟丁万丞) { }
 
 	[NullableContext(1)]
-	private bool 丑丛丝丑且丒丑丂丈(AdvertisementController 三与一与万且丞丅丗, out string 下丏丗三上丑丐丟世) { }
+	private static void 下一丅丑且丒丘丟丕(string 丘丝丛丌丌七丏东丗, AdvertisementController 丙万丒丏丞丟业万丏, string 丆万丘丑七专丆七且 = "AdvertisementController") { }
+
+	internal bool 下丁丗与丂丛三万丙() { }
+
+	private bool 下东丗丑丛丈下丝丑() { }
+
+	internal static string 丌七丞丏丘丞且丌丗(BannerWindowType 丆丝丂万万万丕下丐) { }
+
+	internal bool 丌丑东丗不东丒丏与() { }
+
+	private void 不丆丈丘丂与丗丙丘() { }
+
+	private bool 不丕丈不丛丞上上丌() { }
+
+	internal static long 不东丗下丑丂七且丆() { }
+
+	private void 与与丌丄丛丆丟丈一() { }
+
+	private void 与丕丕丂丗丗下丝上(bool 丞丄丁与丅丕下丁丘) { }
+
+	private void 与丝丟丄世丑世丁丏(bool 丞丄丁与丅丕下丁丘) { }
+
+	private void 丏丂与丕丂不丄业丑() { }
+
+	private void 丏丛丂与一丟上一丟() { }
+
+	private bool 丏丝七丏丒丐丒且专() { }
 
 	[CompilerGenerated]
-	internal static void 丑东一丁丁丁上专万(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	internal static void 丐丂丘丏丕上东丟丞(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 丒东一丐丝世万且东() { }
+	[IteratorStateMachine(typeof(上世丐下七丕且丕丏))]
+	private static IEnumerator 丐世丕上丑丑丐东丞(string 与丐丒丒与专上丕东, Action<GameObject> 丒与丙与丛丌与丛一) { }
 
-	private void 专丅丕且不东万三丈() { }
+	internal static void 丐丙丟世七且丆丌丕(long 丒丂丐丘丂三丅丐丕) { }
 
-	internal static bool 专丑丂专丞丏丅丒专(BannerWindowType 丞丅丏世丞丞一丌丄) { }
+	private bool 丑不丙下万丌东业丐() { }
 
-	private void 专丗丟与万业丏东丆(BannerWindowType 丞丅丏世丞丞一丌丄) { }
+	internal void 丑丏世丞且丗丁丞丝(int 下上丈丁丈丛下业丘) { }
 
-	internal static Int32[] 专丟丕丄丏丑丐七业() { }
+	private void 丒一丗丆丙上丕丑丅() { }
 
-	[IteratorStateMachine(typeof(丝丝丅东丂不丁丒下))]
-	private IEnumerator 丗不丘业丛丟下丟业(BannerWindowType 丞丅丏世丞丞一丌丄, CancellationToken 世丙上丙与不三上且, bool 三丞丘下丆业丆丙丙, Action 一丝丙一丅三不丒丞, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞) { }
+	private void 丒丑七上丆丗丐丂专(BannerWindowType 丆丝丂万万万丕下丐, bool 上万丛专七东万与丕, string 丕丞不丟丝丅业丐丑, Action 七且丏丁专世三丕丕 = null, 丒且丅丗与东丏且丁 东丟上与上丝丛丒丟 = null) { }
 
-	internal bool 丗丙丟丂丁丄与丈丁() { }
+	internal bool 专三丒与专丞丆丏一() { }
 
-	private bool 且上丘专丅且七七专() { }
+	private bool 专丝万七丄且下丕丁() { }
 
-	internal bool 且下世丁东丁丈三专(bool 专万且丞丏万且丘丑) { }
+	private bool 丗丄丞丂丌下丟丙丏() { }
 
-	private void 世丞东丒世东一丄且() { }
+	[CompilerGenerated]
+	internal static void 丕万丏丅丅一世丗三(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丘丄上七丆丈丙丌丛() { }
+	private void 丕且丅丐丂丛三专专(BannerWindow 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 世丈万丕丕丕与丛丁() { }
+
+	[CompilerGenerated]
+	private static void 世专丛丗丌东丐丛三(BannerWindowController 丒丂丐丘丂三丅丐丕) { }
+
+	private void 世业丒丛丛丆丂上丅() { }
+
+	[NullableContext(1)]
+	private static bool 丘丏丞丈上丁不丘丂(AdvertisementController 丙万丒丏丞丟业万丏, StringBuilder 丄东七下丞丕丌丅丏, string 丆万丘丑七专丆七且 = "AdvertisementController") { }
 
 	[NullableContext(2)]
-	private void 丙丛丙专丂丏丂三且(AdvertisementController 三与一与万且丞丅丗) { }
+	private void 丘东丝专丒丂丆东世(AdvertisementController 丙万丒丏丞丟业万丏) { }
 
-	internal static long 业与丌与丐丌丙三且() { }
+	internal static bool 业与东丘七万丑丟且(BannerWindowType 丆丝丂万万万丕下丐) { }
 
-	private void 业业丂下丒不丑丈丅() { }
+	private 丐丟不丘丘丐一丗丗 东丑丙丂与丄丆丞且(BannerWindowType 丆丝丂万万万丕下丐) { }
 
-	private bool 丛七一丁东不一业与() { }
+	[IteratorStateMachine(typeof(下丘丛丟且丁丅丄丟))]
+	private IEnumerator 东丘丟丌业丌丐丟丛(AdvertisementController 丙万丒丏丞丟业万丏, CancellationToken 丏丙七丙丘与丅丏不) { }
 
-	private 丈丞丑三丄东一丑丐 丛丅上下丛不丐丙东(BannerWindowType 丞丅丏世丞丞一丌丄) { }
+	private void 东丘丟丌业丌丐丟丛(AdvertisementController 丙万丒丏丞丟业万丏) { }
 
-	private void 丛丘丌丐三丅丈不丝(BannerWindowType 丞丅丏世丞丞一丌丄, bool 三丞丘下丆业丆丙丙, string 丗丑世丌丌丐丙丟丐, Action 一丝丙一丅三不丒丞 = null, 丛专世丗不世且丛专 丕专丅世丅丟丌丘丞 = null) { }
+	private void 丞丕丞不丝七东业丈() { }
 
-	[NullableContext(1)]
-	private static bool 东七丈丌一丆不丈万(AdvertisementController 三与一与万且丞丅丗, StringBuilder 与与丙丗三丘专丄丄, string 丞七专万丞丐一三丒 = "AdvertisementController") { }
+	internal bool 丟丑万与下丒丌丞世() { }
 
-	internal void 东丆七丞丟丝丑且丅() { }
-
-	[IteratorStateMachine(typeof(丐不丆丝丆万世且丕))]
-	private static IEnumerator 东丐丏丂丁丅丐丏丛(string 丟丆丙丁丗上丄东丆, Action<GameObject> 丑丝东与丗丈丈丄丞) { }
+	private void 丟丕专丄丛丏丛丟丗() { }
 
 	[NullableContext(1)]
-	private static void 东且业不丅业业东丄(string 世丑丞丄一与丞业专, AdvertisementController 三与一与万且丞丅丗, string 丞七专万丞丐一三丒 = "AdvertisementController") { }
-
-	private void 丝下上丛丙丙丌丛丒() { }
+	private bool 丟丙与且丟万世丙丄(AdvertisementController 丙万丒丏丞丟业万丏, out string 丆丞丒丆丝丞丕丘丙) { }
 
 }

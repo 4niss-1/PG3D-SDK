@@ -2,7 +2,7 @@
 
 public class ProgressBarHealth : MonoBehaviour
 {
-	internal enum 丐丕丏丅东丏丘且丑 : int
+	internal enum 丈三世丒丄专不丘丟 : int
 	{
 		Off = 0,
 		Health = 1,
@@ -23,23 +23,23 @@ public class ProgressBarHealth : MonoBehaviour
 	public UISprite healthSprite; //Field offset: 0x48
 	public UIBasicSprite barSprite; //Field offset: 0x50
 	public UIBasicSprite barBackSprite; //Field offset: 0x58
-	private float 丝丝世丌东丆丝丅业; //Field offset: 0x60
-	public 丐丕丏丅东丏丘且丑 curTypeBar; //Field offset: 0x64
-	private float 丒且丐下丏世丛丝丆; //Field offset: 0x68
-	private float 丙与不三丙丟业上丄; //Field offset: 0x6C
-	private StringBuilder 业丛下下丌丅丑丛且; //Field offset: 0x70
+	private float 丒丂东丂丗丕世下丅; //Field offset: 0x60
+	public 丈三世丒丄专不丘丟 curTypeBar; //Field offset: 0x64
+	private float 丈丐世丌丏丗东下丒; //Field offset: 0x68
+	private float 东丘世下丈专丑丗下; //Field offset: 0x6C
+	private StringBuilder 世与丌丑丙丂丁丙且; //Field offset: 0x70
 
-	private float 一丝业丂业丌丐与丗
+	private float 丄丝丛且丁丈与世丌
 	{
 		private get { } //Length: 735
 	}
 
-	private float 下丛丐万三丏丑丏丝
+	private float 与世七丌一丆丅丂丛
 	{
 		private get { } //Length: 976
 	}
 
-	private float 丞与三与专专丟丂丑
+	private float 丐三丄丛丏丝丏丐丟
 	{
 		private get { } //Length: 942
 	}
@@ -48,20 +48,20 @@ public class ProgressBarHealth : MonoBehaviour
 
 	public ProgressBarHealth() { }
 
-	public void SetTypeBar(丐丕丏丅东丏丘且丑 丙下丘丙东丌丑丒丛) { }
+	public void SetTypeBar(丈三世丒丄专不丘丟 丂丅专丈丆丌且世东) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	public void UpdateHealthBar(float 丂丄丌丄丌丁业丟丒 = -1) { }
+	public void UpdateHealthBar(float 丌丞丒与丅万丛三丏 = -1) { }
 
 	public void UpdateStringBuilder() { }
 
-	private float 丑三与丒丕丞丘丕丒() { }
+	private float 丈三上业下且丅上丗() { }
 
-	private float 丝上丕不业丆东下世() { }
+	private float 丌丐不丈三丘丁下丗() { }
 
-	private float 丟丒丕世不丏业丘丗() { }
+	private float 丝丁丈丑丞丅东专万() { }
 
 }

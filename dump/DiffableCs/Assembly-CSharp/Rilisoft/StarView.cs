@@ -7,7 +7,7 @@ internal sealed class StarView : MonoBehaviour
 	[CompilerGenerated]
 	private EventHandler Clicked; //Field offset: 0x28
 
-	internal event EventHandler 丑丌七丅丝上万下东
+	internal event EventHandler 业丑丄东丄不丞丅丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -19,12 +19,12 @@ internal sealed class StarView : MonoBehaviour
 
 	private void OnClick() { }
 
-	internal void 下丂上万三不丙下丗(bool 三丂丆丐丌丛东丆与) { }
+	internal void 专丒丘丁丘丏丙丈丙(bool 丝丅丂丟与且丆丗丐) { }
 
 	[CompilerGenerated]
-	internal void 丏丗丆业丐丑不东丛(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 东丏丘丏丄丆丐丟丙(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丑丈丛上丈丙万丙世(EventHandler 丞丟丙丅下万丒丙七) { }
+	internal void 丝丄三丙万业丕丛万(EventHandler 丒丂丐丘丂三丅丐丕) { }
 
 }

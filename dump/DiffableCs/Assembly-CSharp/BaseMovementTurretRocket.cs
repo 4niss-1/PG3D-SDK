@@ -4,7 +4,7 @@ internal class BaseMovementTurretRocket : PGBehaviour
 {
 	[SerializeField]
 	private bool rotateToMoveDirection; //Field offset: 0x50
-	protected Rigidbody 丘丘丗丁世丟丞下七; //Field offset: 0x58
+	protected Rigidbody 丏上丗丑丘丕三丝上; //Field offset: 0x58
 	[SerializeField]
 	protected Transform target; //Field offset: 0x60
 	[SerializeField]
@@ -14,20 +14,20 @@ internal class BaseMovementTurretRocket : PGBehaviour
 
 	private void Awake() { }
 
-	internal override void SetTarget(Transform 上世业且丁丝且丆丘) { }
+	internal override void SetTarget(Transform 丗丛与丝丂丟业上丗) { }
 
 	private void Update() { }
 
-	private void 丌世三业丈七丛丒丛() { }
+	protected override void 一丂丏业丆丛丑丂且() { }
 
-	protected override void 丐丟丞丅丂丞丅业丒() { }
+	internal override void 丅丕丄丐三七丛三丐(float 万丐丙丝下丛丁丛业) { }
 
-	internal override void 专七丒东丈丘上丅丄(Vector3 上世业且丁丝且丆丘, float 万一丏三丕业三下丙, float 丅不七丛丁丒丗丄丅) { }
+	private void 丑丆七丅丆丐丈丛七() { }
 
-	internal override void 专七丒东丈丘上丅丄(Transform 上世业且丁丝且丆丘, float 万一丏三丕业三下丙) { }
+	internal override void 东丙世业丂且丆丙丆(Vector3 丗丛与丝丂丟业上丗, float 万丐丙丝下丛丁丛业, float 一丘丄一丆三丛丝丏) { }
 
-	internal override void 专七丒东丈丘上丅丄(Transform 上世业且丁丝且丆丘, float 万一丏三丕业三下丙, Vector3 丕丌丌一上丘丂与与) { }
+	internal override void 东丙世业丂且丆丙丆(Transform 丗丛与丝丂丟业上丗, float 万丐丙丝下丛丁丛业) { }
 
-	internal override void 丕东丈专七丂丑上丗(float 万一丏三丕业三下丙) { }
+	internal override void 东丙世业丂且丆丙丆(Transform 丗丛与丝丂丟业上丗, float 万丐丙丝下丛丁丛业, Vector3 丏世丝丒丅丐丐丈不) { }
 
 }

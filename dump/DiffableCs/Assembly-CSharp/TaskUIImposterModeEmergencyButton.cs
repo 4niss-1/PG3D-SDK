@@ -3,7 +3,7 @@
 internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbstract
 {
 	[CompilerGenerated]
-	private sealed class 丘上丟丘且丛丈上万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丌上丒丏丏丑业丒 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbst
 		}
 
 		[DebuggerHidden]
-		public 丘上丟丘且丛丈上万(int <>1__state) { }
+		public 世丌上丒丏丏丑业丒(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,16 +42,16 @@ internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbst
 
 	}
 
-	private const string 丌丄丕一且丛丕丘丐; //Field offset: 0x0
-	private const string 丙丒丅东且丅七丛丐; //Field offset: 0x0
-	private const string 丅丁上世丑丏丘不丞; //Field offset: 0x0
+	private const string 丘丆一丄丐丟丒下丘; //Field offset: 0x0
+	private const string 东丈三丂上与丟丞上; //Field offset: 0x0
+	private const string 业不上下丒七下专丌; //Field offset: 0x0
 	[SerializeField]
 	private UILabel statusLabel; //Field offset: 0x68
 	[SerializeField]
 	private GameObject canBePressed; //Field offset: 0x70
 	[SerializeField]
 	private GameObject cannotBePressed; //Field offset: 0x78
-	private Coroutine 专丕丕专丞与丄丅丌; //Field offset: 0x80
+	private Coroutine 上且丗下丟与下世一; //Field offset: 0x80
 
 	public TaskUIImposterModeEmergencyButton() { }
 
@@ -63,11 +63,11 @@ internal sealed class TaskUIImposterModeEmergencyButton : TaskUIImposterModeAbst
 
 	public void U_PressStartVoting() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	[IteratorStateMachine(typeof(世丌上丒丏丏丑业丒))]
+	private IEnumerator 丗丆上丘丈丛丑丆丏() { }
 
-	[IteratorStateMachine(typeof(丘上丟丘且丛丈上万))]
-	private IEnumerator 万丆世丝专下不丁丘() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

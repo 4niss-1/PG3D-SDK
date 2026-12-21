@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-internal sealed class RunEventTicketShortagePopup : BannerWindowWithBack, 丞且世东丟世万丒东
+internal sealed class RunEventTicketShortagePopup : BannerWindowWithBack, 一丙丘七东丂世专丒
 {
 	[CompilerGenerated]
 	private sealed class <>c
@@ -12,22 +12,22 @@ internal sealed class RunEventTicketShortagePopup : BannerWindowWithBack, 丞且
 
 		public <>c() { }
 
-		internal bool 业丗丏丕丙七专下专(UILabel label) { }
+		internal bool 丆丘专下丄丄万丄丘(UILabel label) { }
 
 	}
 
-	internal const string 一且丞丞丟丐丏丌丙; //Field offset: 0x0
-	internal const string 专上专不丑丏丆三丌; //Field offset: 0x0
-	internal const string 丑下东下丐丈世丙丄; //Field offset: 0x0
-	internal const string 丄丙丏丄专丟丂上丏; //Field offset: 0x0
-	private static bool 上一业丗一丗专七不; //Field offset: 0x0
+	internal const string 丛七丕且丝七丒丘丏; //Field offset: 0x0
+	internal const string 七丈丈丁下丈丆丞世; //Field offset: 0x0
+	internal const string 不丞三丗丝东一上与; //Field offset: 0x0
+	internal const string 专丝丐丛万上丌丌东; //Field offset: 0x0
+	private static bool 丈且上丗丟丅丝丏七; //Field offset: 0x0
 	[SerializeField]
 	private UILabel descriptionLabel; //Field offset: 0x1A8
 	[SerializeField]
 	private GameObject shopButton; //Field offset: 0x1B0
-	private 三下丒丞丗丛丒下丘 丅业丈丅不丆一七丘; //Field offset: 0x1B8
-	private bool 丈丈世业丅不丕丕丐; //Field offset: 0x1C0
-	private UILabel[] 一丕丙三丗丙丝丆丌; //Field offset: 0x1C8
+	private 一丄与丒丐丌丆万丅 丌世丕丞丝专不下不; //Field offset: 0x1B8
+	private bool 丐丁丞丑丘三丙丏丕; //Field offset: 0x1C0
+	private UILabel[] 东丙不丅丗丈七丄丄; //Field offset: 0x1C8
 
 	public RunEventTicketShortagePopup() { }
 
@@ -51,12 +51,12 @@ internal sealed class RunEventTicketShortagePopup : BannerWindowWithBack, 丞且
 
 	private void UpdateDescription() { }
 
-	internal static void 丂三丁丗丘丛与下丁(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈) { }
+	internal static void 下丘丕万丕丒丁丏三(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
 
-	private void 丌世万丂丝丌世世下(string 丁丑上丌下专丈一丆) { }
+	internal static void 丑丏丟丒丌丑下丐丈(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙) { }
 
-	internal static void 丙万丂丁万不与丅丅(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈) { }
+	private void 世丒万丙丑丘且丛七(string 一且丂业丕万且丆与) { }
 
-	private static void 业丏丅七丟一丅世丝(三下丒丞丗丛丒下丘 丙丙丐丂下丝万丒丈, bool 丂丆丒丏丆丕世丐且) { }
+	private static void 丛丄丏不丘丘业丛丁(一丄与丒丐丌丆万丅 丟专下且丒丗不丘丙, bool 丅丞丛丑不丐不下一) { }
 
 }

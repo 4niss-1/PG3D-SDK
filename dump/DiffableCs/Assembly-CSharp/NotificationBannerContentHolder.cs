@@ -3,13 +3,13 @@
 public class NotificationBannerContentHolder
 {
 	[CompilerGenerated]
-	private sealed class 不一丏丅丗上丐丐丏
+	private sealed class 丆丛丌三丆丟世一丏
 	{
-		public Nullable<丁丝与丑丏丒丆丕与> bannerType; //Field offset: 0x10
+		public Nullable<东丏与丙丒丘业东丝> bannerType; //Field offset: 0x10
 
-		public 不一丏丅丗上丐丐丏() { }
+		public 丆丛丌三丆丟世一丏() { }
 
-		internal bool 一专丅丞丆丈丑下业(NotificationBannerContent x) { }
+		internal bool 丝不丁不丞丑丕上不(NotificationBannerContent x) { }
 
 	}
 
@@ -17,6 +17,6 @@ public class NotificationBannerContentHolder
 
 	public NotificationBannerContentHolder() { }
 
-	internal NotificationBannerContent 与一东丝丝丁丄上世(Nullable<丁丝与丑丏丒丆丕与> 丁丒丏丁下丕丝丂丘) { }
+	internal NotificationBannerContent 业上丛丝丐且丅专丈(Nullable<东丏与丙丒丘业东丝> 丁丝丟丑丆丆丟七七) { }
 
 }

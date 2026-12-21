@@ -14,22 +14,22 @@ internal sealed class TaskUIImposterModeNumSequence : TaskUIImposterModeAbstract
 
 		public <>c() { }
 
-		internal void 丂丆万丛世且丙万丗(TaskUIImposterNumButton ui) { }
+		internal void 一且与丝丕丏丅丐丆(TaskUIImposterNumButton ui) { }
 
-		internal void 丌专丗丙丆丘丞丌丂(TaskUIImposterNumButton ui) { }
+		internal void 丄业丕丆一丌丏丌丗(TaskUIImposterNumButton ui) { }
 
-		internal void 业丕丐丘丐丏业不丗(TaskUIImposterNumButton ui) { }
+		internal void 丄丞三下丒万丝业丒(TaskUIImposterNumButton ui) { }
 
 	}
 
-	private static readonly int 且丂上且丛丗且专丝; //Field offset: 0x0
+	private static readonly int 三世且丙丕世丑世一; //Field offset: 0x0
 	[SerializeField]
 	private UIGrid _grid; //Field offset: 0x68
 	[SerializeField]
 	private TaskUIImposterNumButton _exampleNumberUI; //Field offset: 0x70
-	private List<TaskUIImposterNumButton> 丞丝丅一丗丆丑丈一; //Field offset: 0x78
-	private List<Int32> 与不三丟东下丄丞丘; //Field offset: 0x80
-	private int 丞丐丘丏丝丅丌丈世; //Field offset: 0x88
+	private List<TaskUIImposterNumButton> 丐万东业丛上丙丂丄; //Field offset: 0x78
+	private List<Int32> 丛世东丂丏业业业丕; //Field offset: 0x80
+	private int 丟丗一丂丌七东丅丑; //Field offset: 0x88
 
 	private static TaskUIImposterModeNumSequence() { }
 
@@ -41,18 +41,18 @@ internal sealed class TaskUIImposterModeNumSequence : TaskUIImposterModeAbstract
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	[CompilerGenerated]
+	private void 丑且丌丛丝丄丙丒丕(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	private void 丑丕丗业丈丐丆丌与() { }
+
+	private void 丗下丐丕上丕丁丄丞(TaskUIImposterNumButton 不七业一丂丆丐丟丕) { }
+
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
 	[CompilerGenerated]
-	private void 且与丞下万丗丘且丂(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
+	private void 丝丐上丘上丅且丐丐(TaskUIImposterNumButton 丛丛丛丅下世丛丏丄) { }
 
-	[CompilerGenerated]
-	private void 业丅丏丈丒丄不七丞(TaskUIImposterNumButton 且丈丞下七一丛丁丙) { }
-
-	private void 业丟丕且东三不丁万(TaskUIImposterNumButton 上丒丗丝三一丅丞丁) { }
-
-	private void 丝不丙丑丄丄丒丏业() { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

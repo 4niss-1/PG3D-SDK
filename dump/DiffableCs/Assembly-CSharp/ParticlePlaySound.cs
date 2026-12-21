@@ -3,7 +3,7 @@
 internal class ParticlePlaySound : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丁丁万三丕丐丗丏 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛丅上业与专业丗业 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class ParticlePlaySound : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丁丁万三丕丐丗丏(int <>1__state) { }
+		public 丛丅上业与专业丗业(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -44,7 +44,7 @@ internal class ParticlePlaySound : MonoBehaviour
 	private ParticleSystem _particleSystem; //Field offset: 0x20
 	[SerializeField]
 	private AudioSource _audioSource; //Field offset: 0x28
-	private Coroutine 丘万专一丑下丝东丅; //Field offset: 0x30
+	private Coroutine 七三三丐丕丗专丑丗; //Field offset: 0x30
 
 	public ParticlePlaySound() { }
 
@@ -52,7 +52,7 @@ internal class ParticlePlaySound : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丈丁丁万三丕丐丗丏))]
-	private IEnumerator 上丁业下丙丙与丒丁() { }
+	[IteratorStateMachine(typeof(丛丅上业与专业丗业))]
+	private IEnumerator 东丂丏万专丗丆专丂() { }
 
 }

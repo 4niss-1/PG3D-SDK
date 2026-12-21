@@ -18,8 +18,8 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
     {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "U_TryGiveMainRewards"sv, "public void U_TryGiveMainRewards() { }"sv, ""sv, 22, -1},
-    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "七丆丕丈丈丈丒丑丝"sv, "private void 七丆丕丈丈丈丒丑丝(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, 丗丅丗丆丁专上丁丅 丅丙与丈专丑丅丝业) { }"sv, ""sv, 24, -1},
-    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 26, -1},
-    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal virtual void 世丅专与且万丌丗七(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 28, -1},
+    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 24, -1},
+    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "丕三丕丏丐丌业丞不"sv, "private void 丕三丕丏丐丌业丞不(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, 三丈丝不丅三丁丏一 上丘东丕丒丟丄上丁) { }"sv, ""sv, 26, -1},
+    {"TemplateEventProgressViewComponentMainReward"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal virtual void 丘丅业丅不丑丟丗丟(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 28, -1},
 }};
 }

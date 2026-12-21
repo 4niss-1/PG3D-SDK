@@ -2,26 +2,26 @@ namespace PGCompany.Gui;
 
 internal abstract class PlayerDamagesIndication : MonoBehaviour
 {
-	protected 丕丏丞与三丝丟三丙 丟上丞丈且业下与丐; //Field offset: 0x20
-	private bool 丛丅丛丐丟丈丅一丈; //Field offset: 0x28
+	protected 东丛东丁世丈丒万与 丂丏世与一丟丌东丐; //Field offset: 0x20
+	private bool 丂丏专三专丘与丝丛; //Field offset: 0x28
 
-	internal bool 一东丂丒一下丁丘业
+	internal bool 丟丂不丐丛专丆丌丈
 	{
 		internal get { } //Length: 14
 	}
 
 	protected PlayerDamagesIndication() { }
 
-	internal void 丄不丛丅业东丂丈东() { }
+	internal bool 丄丞丒丂不丞丌丑丞() { }
 
-	internal bool 三世丌丝不一业丄世(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
+	internal bool 万丄东东丟一丒丈丕(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
 
-	internal override void 上上与丛专丏丒丆业(丕丏丞与三丝丟三丙 上世业且丁丝且丆丘) { }
+	internal void 不丁丑三丆丈丟世丑() { }
 
-	internal bool 专丙专丌丈丌丌丁万() { }
+	internal override void 丐下丌丝三丅上世且(丂万丐丐上丒一丌丈 丏丟丈不下一丏三丘) { }
 
-	internal void 世丞一丆丕一丝丐三() { }
+	internal void 丑一世丒专东丛丐丒() { }
 
-	internal override void 东丆丙丄七丘上专丂(丈丞丑丕丄丟专丐丁 丄丞专且世丞丗丘万) { }
+	internal override void 丒丙丝上世丟丙丏丑(东丛东丁世丈丒万与 丗丛与丝丂丟业上丗) { }
 
 }

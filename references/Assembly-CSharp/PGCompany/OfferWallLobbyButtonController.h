@@ -14,13 +14,13 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"PGCompany.OfferWallLobbyButtonController.<>c"sv, "field"sv, "<>9__4_0"sv, "public static Action<OfferWallView> <>9__4_0; //Field offset: 0x8"sv, ""sv, 9, 8},
     {"PGCompany.OfferWallLobbyButtonController.<>c"sv, "method"sv, "<>c"sv, "private static <>c() { }"sv, ""sv, 11, -1},
     {"PGCompany.OfferWallLobbyButtonController.<>c"sv, "method"sv, "<>c"sv, "public <>c() { }"sv, ""sv, 13, -1},
-    {"PGCompany.OfferWallLobbyButtonController.<>c"sv, "method"sv, "丙丈丞丐丙丟丒丅且"sv, "internal void 丙丈丞丐丙丟丒丅且(OfferWallView view) { }"sv, ""sv, 15, -1},
+    {"PGCompany.OfferWallLobbyButtonController.<>c"sv, "method"sv, "丁下丘丟丂丄业丛丛"sv, "internal void 丁下丘丟丂丄业丛丛(OfferWallView view) { }"sv, ""sv, 15, -1},
     {"PGCompany.OfferWallLobbyButtonController"sv, "field"sv, "_views"sv, "private List<OfferWallView> _views; //Field offset: 0x50"sv, "[SerializeField]"sv, 20, 80},
     {"PGCompany.OfferWallLobbyButtonController"sv, "field"sv, "_widgetLayout"sv, "private WidgetLayout _widgetLayout; //Field offset: 0x58"sv, "[SerializeField]"sv, 22, 88},
     {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "OfferWallLobbyButtonController"sv, "public OfferWallLobbyButtonController() { }"sv, ""sv, 24, -1},
     {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 26, -1},
     {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 28, -1},
-    {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "丄三业七丅丟丈丅且"sv, "private void 丄三业七丅丟丈丅且(丑一丏丛丅丅丘丟不 丕世上丌丆丌丑丆且) { }"sv, ""sv, 30, -1},
-    {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 32, -1},
+    {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 30, -1},
+    {"PGCompany.OfferWallLobbyButtonController"sv, "method"sv, "丘丗下丙世丐且东丐"sv, "private void 丘丗下丙世丐且东丐(丅丄丕丗丛丁丅上丗 丅丆丏丄七丂丑世七) { }"sv, ""sv, 32, -1},
 }};
 }

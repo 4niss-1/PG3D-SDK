@@ -2,7 +2,7 @@ namespace PGCompany;
 
 public class EventBonusHeadZone : MonoBehaviour
 {
-	internal static List<EventBonusHeadZone> 世三与丙不丟丅七七; //Field offset: 0x0
+	internal static List<EventBonusHeadZone> 万上东丄一丌与丝丘; //Field offset: 0x0
 	[SerializeField]
 	protected int _team; //Field offset: 0x28
 	[SerializeField]
@@ -10,7 +10,7 @@ public class EventBonusHeadZone : MonoBehaviour
 	[SerializeField]
 	protected float _height; //Field offset: 0x30
 
-	internal int 业丁丕下丁世丑丑丂
+	internal int 一丁业丈丈业丕不丐
 	{
 		internal get { } //Length: 4
 	}
@@ -25,8 +25,8 @@ public class EventBonusHeadZone : MonoBehaviour
 
 	private void Start() { }
 
-	protected override void 一丑丙丑世且丂东丟() { }
+	internal int 丁丈世丅丈丅东丑丂() { }
 
-	internal int 丙丝丆东一丆丕与不() { }
+	protected override void 且专业一丝丕万丆丏() { }
 
 }

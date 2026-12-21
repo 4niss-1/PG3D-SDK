@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal abstract class BaseEquipmentController : MonoBehaviour, 丌三业丗丞与丕下丅
+internal abstract class BaseEquipmentController : MonoBehaviour, 丂丘东丈三丏专丈专
 {
 	public PhotonView photonView; //Field offset: 0x20
 	public FortEquipObject[] equipObjects; //Field offset: 0x28
@@ -8,58 +8,58 @@ internal abstract class BaseEquipmentController : MonoBehaviour, 丌三业丗丞
 
 	protected BaseEquipmentController() { }
 
-	public FortEquipObject GetEquipmentByID(byte 三丄丛丛丌丂三丂丏) { }
+	public FortEquipObject GetEquipmentByID(byte 丅丐丝与一丌丛丑丒) { }
 
 	public PhotonView GetPhotonView() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	public void SendDamageRPC(FortEquipObject 丁三一与丘丒丕丛丕, float 丛东丁业丅一东七丐, int 且丝下丈丕丁丌丆丙, 丆七丂不万万丆与下 丌丞万与丕东万丁丂) { }
+	public void SendDamageRPC(FortEquipObject 丌东丞丟丙丗丙丙世, float 丟丄丒万专丙且丄丙, int 丞丛世世丏丗丙上不, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛) { }
 
-	public void SendRemoveTargetRPC(FortEquipObject 丁三一与丘丒丕丛丕, int 七丛丆且丙丟丈丁东, byte 丒丟丂世万丅与一丑) { }
+	public void SendRemoveTargetRPC(FortEquipObject 丌东丞丟丙丗丙丙世, int 丑丂丁七不丛丙丙丑, byte 专丕丏业丆不七丌丒) { }
 
-	public void SendSetDestinationRPC(FortEquipObject 丁三一与丘丒丕丛丕, Vector3 丆丝业七丂丂丄丌一, float 丛丞丌一丒且丑丛丈) { }
+	public void SendSetDestinationRPC(FortEquipObject 丌东丞丟丙丗丙丙世, Vector3 不丞丌七丛世丞丅丅, float 丘丝下上七与丈丝七) { }
 
-	public void SendSetTargetRPC(FortEquipObject 丁三一与丘丒丕丛丕, int 七丛丆且丙丟丈丁东, byte 丒丟丂世万丅与一丑) { }
+	public void SendSetTargetRPC(FortEquipObject 丌东丞丟丙丗丙丙世, int 丑丂丁七不丛丙丙丑, byte 专丕丏业丆不七丌丒) { }
 
-	public void SendShotArtilleryRPC(FortEquipObject 丁三一与丘丒丕丛丕, Vector2[] 专万丈丑下上且一丈) { }
+	public void SendShotArtilleryRPC(FortEquipObject 丌东丞丟丙丗丙丙世, Vector2[] 丗专丁丙丛丙丝丗丂) { }
 
-	public void SendShotArtilleryRPC(FortEquipObject 丁三一与丘丒丕丛丕, Vector2[] 专万丈丑下上且一丈, float 专且下业丞丟丝且丛) { }
+	public void SendShotArtilleryRPC(FortEquipObject 丌东丞丟丙丗丙丙世, Vector2[] 丗专丁丙丛丙丝丗丂, float 丆丒七丈丅东且丛业) { }
 
-	public void SendShotRPC(FortEquipObject 丁三一与丘丒丕丛丕, double 丐与丄丞丛丏丕丆丐) { }
+	public void SendShotRPC(FortEquipObject 丌东丞丟丙丗丙丙世, double 万丌且且东业丅且丏) { }
 
-	public void SendShotRPC(FortEquipObject 丁三一与丘丒丕丛丕, double 丐与丄丞丛丏丕丆丐, 丐下丏丘三丙上三三 上世业且丁丝且丆丘) { }
+	public void SendShotRPC(FortEquipObject 丌东丞丟丙丗丙丙世, double 万丌且且东业丅且丏, 万不丝丐丝丘丈且丌 丗丛与丝丂丟业上丗) { }
 
-	public void SendShotRPC(FortEquipObject 丁三一与丘丒丕丛丕) { }
+	public void SendShotRPC(FortEquipObject 丌东丞丟丙丗丙丙世) { }
 
-	public void SendShotTargets(FortEquipObject 丁三一与丘丒丕丛丕, Int32[] 丐与丙丒丑业丏且丝, Byte[] 丂丗丅不万世丏丄且) { }
+	public void SendShotTargets(FortEquipObject 丌东丞丟丙丗丙丙世, Int32[] 七业丏丅丁下丐万世, Byte[] 丁丒丛且丞下丑丅丂) { }
 
 	private void Update() { }
 
-	private void 七下专丒丞世丏一丞(byte 丙丐东万下丘七上下, int 万丒丁丒东下一丁丑, byte 丒丟丂世万丅与一丑) { }
+	private void 丅丏丈丅丅丂万丒丁(byte 世三世丛丌丛丒丝丕, Vector3 不丌万丙世丁丞丁丄) { }
 
-	protected override void 上七丒东丑丁一丑丌() { }
+	private void 丅丏丈丅丅丂万丒丁(byte 世三世丛丌丛丒丝丕, Vector3 不丌万丙世丁丞丁丄, float 丘丝下上七与丈丝七) { }
 
-	private void 丌与丒丑丌丐不丟丁(byte 丙丐东万下丘七上下, float 丛东丁业丅一东七丐, int 东上丝丌丛丞专丏东) { }
+	private void 上丕丕三丈丌与七丄(byte 世三世丛丌丛丒丝丕) { }
 
-	private void 丌与丒丑丌丐不丟丁(byte 丙丐东万下丘七上下, float 丛东丁业丅一东七丐, int 东上丝丌丛丞专丏东, int 丌丞万与丕东万丁丂) { }
+	private void 上丕丕三丈丌与七丄(byte 世三世丛丌丛丒丝丕, Int32[] 七业丏丅丁下丐万世, Byte[] 丁丒丛且丞下丑丅丂) { }
 
-	private void 与丂三丌丕东丈丘丘(byte 丙丐东万下丘七上下) { }
+	private void 上丕丕三丈丌与七丄(byte 世三世丛丌丛丒丝丕, double 万丌且且东业丅且丏) { }
 
-	private void 与丂三丌丕东丈丘丘(byte 丙丐东万下丘七上下, Int32[] 丐与丙丒丑业丏且丝, Byte[] 丂丗丅不万世丏丄且) { }
+	protected override void 下丅东丄丌丐不丈丕() { }
 
-	private void 与丂三丌丕东丈丘丘(byte 丙丐东万下丘七上下, double 丐与丄丞丛丏丕丆丐) { }
+	protected abstract void 丌丗丐丂丁业专丘丗(float 丌丄丏且丛丝且丞丑, Single[] 丁丝专东丗一丈七三, Single[] 专丏丌丝三丟丆丌不) { }
 
-	private void 丏丕丆丁万丐丞且三(byte 丙丐东万下丘七上下, int 万丒丁丒东下一丁丑, byte 丒丟丂世万丅与一丑) { }
+	private void 丏丆万世三丟丟业丆(byte 世三世丛丌丛丒丝丕, Vector2[] 丗专丁丙丛丙丝丗丂) { }
 
-	protected abstract void 丐丟丗丄丂丘丏丗丌(float 丛世丕一丝且下丂东, Single[] 万丏丌业东丈丏丅丗, Single[] 丌且丛丒不丅不世丝) { }
+	private void 丏丆万世三丟丟业丆(byte 世三世丛丌丛丒丝丕, Vector2[] 丗专丁丙丛丙丝丗丂, float 丆丒七丈丅东且丛业) { }
 
-	private void 专下与丞丞丂下七丟(byte 丙丐东万下丘七上下, Vector2[] 专万丈丑下上且一丈) { }
+	private void 丏丝丌三丟东丘且七(byte 世三世丛丌丛丒丝丕, int 世下专上丁丂丘三丌, byte 专丕丏业丆不七丌丒) { }
 
-	private void 专下与丞丞丂下七丟(byte 丙丐东万下丘七上下, Vector2[] 专万丈丑下上且一丈, float 专且下业丞丟丝且丛) { }
+	private void 丝丌丞丄丘丒丂丒丛(byte 世三世丛丌丛丒丝丕, int 世下专上丁丂丘三丌, byte 专丕丏业丆不七丌丒) { }
 
-	private void 丝丈上丝东且丞丘丈(byte 丙丐东万下丘七上下, Vector3 丁丆丞丒世一丂丐丄) { }
+	private void 丞丞丈专东丈丝丕上(byte 世三世丛丌丛丒丝丕, float 丟丄丒万专丙且丄丙, int 三丈丈丌丑万丑丑下) { }
 
-	private void 丝丈上丝东且丞丘丈(byte 丙丐东万下丘七上下, Vector3 丁丆丞丒世一丂丐丄, float 丛丞丌一丒且丑丛丈) { }
+	private void 丞丞丈专东丈丝丕上(byte 世三世丛丌丛丒丝丕, float 丟丄丒万专丙且丄丙, int 三丈丈丌丑万丑丑下, int 丁丏丒业丘丈丛世丛) { }
 
 }

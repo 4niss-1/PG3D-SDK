@@ -12,36 +12,28 @@ internal sealed class NewLobbyUI : PGBehaviour
 
 		public <>c() { }
 
-		internal void 一丗丒丌丗丕丟三东(WidgetLayout widget) { }
+		internal void 三丛一丛世与丕七丕(WidgetLayout widget) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action 丝世丑丝不丝且一丏; //Field offset: 0x8
-	private static NewLobbyUI 丛丗丝丌丒专丘丏丂; //Field offset: 0x10
+	private static Action 东下七丑不一七一丞; //Field offset: 0x8
+	private static NewLobbyUI 丏世丑丌且丂业丒世; //Field offset: 0x10
 	[SerializeField]
 	private GameObject onlineMode; //Field offset: 0x50
-	private GameObject 丕世丘一丌丗丌丌丆; //Field offset: 0x58
+	private GameObject 业七丌丂且一丂上万; //Field offset: 0x58
 	[SerializeField]
 	private List<WidgetLayout> buttonsWidgetsLayout; //Field offset: 0x60
-	private bool 丟三丛丟丆丒丝丟丅; //Field offset: 0x68
-	private List<LobbyButton> 一与丗业丏丑丟与上; //Field offset: 0x70
+	private bool 丌丕业丁丁丈三丟下; //Field offset: 0x68
+	private List<LobbyButton> 不丕世七丑且丌七丆; //Field offset: 0x70
 	[SerializeField]
 	private List<GuiApplyersGroup> storeButtonApplyerGroups; //Field offset: 0x78
 	[SerializeField]
 	private List<GameObject> currencyPlusIcons; //Field offset: 0x80
 
-	internal static event Action 丝世丑丝不丝且一丏
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 丞与丕丙上专不丗丗
+	internal static event Action 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -49,12 +41,20 @@ internal sealed class NewLobbyUI : PGBehaviour
 		internal remove { } //Length: 180
 	}
 
-	internal static NewLobbyUI 丑一三丏不丞上丅万
+	internal static event Action 东下七丑不一七一丞
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	internal static NewLobbyUI 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 55
 	}
 
-	internal List<LobbyButton> 丞三七一丁业丒丟业
+	internal List<LobbyButton> 且丒丅业与七上丄丆
 	{
 		internal get { } //Length: 114
 	}
@@ -119,38 +119,38 @@ internal sealed class NewLobbyUI : PGBehaviour
 
 	public void GoToTournament() { }
 
-	public void LobbyButtonClicked(LobbyButton 丑丑东且上不丅丛丙) { }
+	public void LobbyButtonClicked(LobbyButton 丑丈丈丂丄丟东丁丄) { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
-	internal void 丂三丄丄丐东丘世一() { }
-
-	private void 七丅世世丂业丑丌专(丝世下丂丈丛丆丄万 上七丒万七丙丙丒丈) { }
+	[CompilerGenerated]
+	internal static void 七丕下丂世丈专世丛(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丆下世丐不丅丒丘丗(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丄下丈七丌丑丟业且(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal List<LobbyButton> 丅丘丏丞丁丈一不东() { }
+
+	private void 丆丒世不丐丆丒丌一(业丂丐三丆丐万上丗 丅丆丏丄七丂丑世七) { }
+
+	internal void 丆丘丕专丙与专丂下() { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal List<LobbyButton> 上专丟丏丒一丙七丟() { }
+	private void 丑上且与丛与丐业三(object 丈丌与东不丁丌丏东, 不丄丟丐丙丘丈丕丟 世与丄不丕上世丄丆) { }
 
-	internal static NewLobbyUI 丌丗丆丌不丑丝世下() { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 不丈丕丅三丞丆丝丞(object 丑丝东不且丂七且丞, 丞丞丐丐丑丘下世下 丝一丒丙丕丄一丙丙) { }
+	internal static NewLobbyUI 专丅丈丅丗七一丕丛() { }
 
-	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
+	private void 且丞丕一下丂东下丝(下一丅丘丑丟世丙丈 丕丒丝丏丟丙下丒万) { }
 
-	internal void 丐万丛丆丐丁丗丄丐() { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }
+	internal void 丕三三三丁丟专丂业() { }
 
 	[CompilerGenerated]
-	internal static void 丘业丈丆丐丐与丂上(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

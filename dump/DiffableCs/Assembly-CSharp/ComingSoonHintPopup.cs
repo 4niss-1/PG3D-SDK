@@ -2,7 +2,7 @@
 
 internal sealed class ComingSoonHintPopup : HintPopup
 {
-	private GMHModeInfoHint 专丗七专丄下丝丛东; //Field offset: 0x48
+	private GMHModeInfoHint 万丗丂丕丘丙丗丙丂; //Field offset: 0x48
 
 	public ComingSoonHintPopup() { }
 
@@ -12,8 +12,8 @@ internal sealed class ComingSoonHintPopup : HintPopup
 
 	public void U_ReceiveOnEntity() { }
 
-	protected virtual void 七一丗上丘一丟丐且() { }
+	protected virtual void 三世专丁丐不丝丛丝() { }
 
-	protected virtual void 不丟丌丄丒丌丄万丟() { }
+	protected virtual void 与丟丌丑丂丄下丂与() { }
 
 }

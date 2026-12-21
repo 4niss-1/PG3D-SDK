@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/AlmanachGuiNotification.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "AlmanachGuiNotification"sv, "internal class AlmanachGuiNotification : GuiNotification"sv, ""sv, 3, -1},
-    {"PGCompany.AlmanachGuiNotification"sv, "field"sv, "_almanachNotifType"sv, "private 与丐丟丛丄丏丅专丐 _almanachNotifType; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
+    {"PGCompany.AlmanachGuiNotification"sv, "field"sv, "_almanachNotifType"sv, "private 丄丞丁三丂丌万一丑 _almanachNotifType; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PGCompany.AlmanachGuiNotification"sv, "method"sv, "AlmanachGuiNotification"sv, "public AlmanachGuiNotification() { }"sv, ""sv, 8, -1},
-    {"PGCompany.AlmanachGuiNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 10, -1},
+    {"PGCompany.AlmanachGuiNotification"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -6,16 +6,16 @@ internal class ModuleArmoryInfoScreen : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, Boolean> <>9__16_0; //Field offset: 0x8
-		public static Func<KeyValuePair`2<FilterMaps, 丞丆且丗世业丝丂丞>, IEnumerable`1<String>> <>9__16_1; //Field offset: 0x10
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, Boolean> <>9__16_0; //Field offset: 0x8
+		public static Func<KeyValuePair`2<FilterMaps, 三三丆丗专丁丂东丕>, IEnumerable`1<String>> <>9__16_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丁丙丟丟不丐丕丒丕(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal bool 丈丂丘丙丂丕丝丗丈(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
-		internal IEnumerable<String> 丒丅丆业丗丝丕丁丙(KeyValuePair<FilterMaps, 丞丆且丗世业丝丂丞> kvp) { }
+		internal IEnumerable<String> 丌与丁丟丂丒上丌丂(KeyValuePair<FilterMaps, 三三丆丗专丁丂东丕> kvp) { }
 
 	}
 
@@ -33,11 +33,11 @@ internal class ModuleArmoryInfoScreen : MonoBehaviour
 	private UILabel _propertiesSwitcherLabel; //Field offset: 0x48
 	[SerializeField]
 	private UILabel _armorPropertiesContainer; //Field offset: 0x50
-	private 丄万丈世丄业丂丅与 与丗丈丌丅世丅丙丆; //Field offset: 0x58
-	private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0x60
-	private bool 下业三丒丒丂七下不; //Field offset: 0x68
+	private 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0x58
+	private 丒丒丏世丒东万丌专 一七丙三丟三丅下丛; //Field offset: 0x60
+	private bool 丗丟专丕七丐丏三专; //Field offset: 0x68
 
-	internal ModuleStorageView 与丆且万丝上丅丅与
+	internal ModuleStorageView 丅丙丟专与丟业丐丟
 	{
 		internal get { } //Length: 5
 	}
@@ -50,16 +50,16 @@ internal class ModuleArmoryInfoScreen : MonoBehaviour
 
 	public void SwitchProperties() { }
 
-	internal void 丁丘万丕不丕丝丘丛(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕) { }
+	private void 上且丏且丏万丕业丑() { }
 
-	private void 下三下丆丐丒丁七丟(bool 丒丕三丗七且丑丄且) { }
+	internal void 丑丈丏丞丗丝世万三(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂) { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丑世丂三丄丏三丏不() { }
 
-	private void 专不业世万世丟不丕() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal ModuleStorageView 业丐丘与丈七专丞七() { }
+	internal ModuleStorageView 专业丙丑丒丕丆上丁() { }
 
-	private void 丛三丄丝丐丒上东丅() { }
+	private void 丗三七丐丂业万丈丒(bool 且专丆丑与丂丟不与) { }
 
 }

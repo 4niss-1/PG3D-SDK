@@ -3,7 +3,7 @@ namespace Rilisoft;
 public class VIPRecommendationView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丒且丅丂上万丞七七 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丞丕丁不不丄丟世七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class VIPRecommendationView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒且丅丂上万丞七七(int <>1__state) { }
+		public 丞丕丁不不丄丟世七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,12 +49,12 @@ public class VIPRecommendationView : MonoBehaviour
 	private UILabel[] _description; //Field offset: 0x30
 	[SerializeField]
 	private UILabel[] _header; //Field offset: 0x38
-	private InAppBonusLobbyScrollView 万与与丘且不专丄丙; //Field offset: 0x40
+	private InAppBonusLobbyScrollView 上丆不万丌丛丅丑上; //Field offset: 0x40
 	[SerializeField]
 	private UITexture _texture; //Field offset: 0x48
 	[SerializeField]
 	private UILabel _timer; //Field offset: 0x50
-	private Coroutine 丁丂丑上专丆东七一; //Field offset: 0x58
+	private Coroutine 与丌丗丐丐东丈且丕; //Field offset: 0x58
 
 	public VIPRecommendationView() { }
 
@@ -66,17 +66,17 @@ public class VIPRecommendationView : MonoBehaviour
 
 	public void OnRenewButtonClicked() { }
 
-	private void 七丁丘丘丆丕丟丟丒(string 丘业丑丕丕丅丙与不) { }
+	private void 万丁世丄一丟丙与丒(string 丁业丞万丌丄丘丕上) { }
 
-	[IteratorStateMachine(typeof(丒且丅丂上万丞七七))]
-	private IEnumerator 丌丗丞且丘丅且丄上() { }
+	private void 下丒丐丁万三东丑万() { }
 
-	private void 丌世万丂丝丌世世下(string 丘业丑丕丕丅丙与不) { }
+	private void 与三丈业丕丆七丟且() { }
 
-	private void 丐上丛三下专丟丁丘(int 丏一丒上丛丝丏三丌) { }
+	private void 与丟七丝上丅下丄与(int 丄且丙丐上丞丅且丅) { }
 
-	private void 业丂丌丁丆专一上丁() { }
+	private void 世丒万丙丑丘且丛七(string 丁业丞万丌丄丘丕上) { }
 
-	private void 业丟丏世丏丞丑丗丄() { }
+	[IteratorStateMachine(typeof(丞丕丁不不丄丟世七))]
+	private IEnumerator 世丛业三丗丌丙专世() { }
 
 }

@@ -5,9 +5,9 @@ internal sealed class FreePlayThematicSounds : AreaBase
 	public FreePlayThematicSoundsController controller; //Field offset: 0x60
 	public string clipName; //Field offset: 0x68
 	[CompilerGenerated]
-	private bool <丁丟丅丄万丂丄丗丅>k__BackingField; //Field offset: 0x70
+	private bool <与不且丟东且与丞丈>k__BackingField; //Field offset: 0x70
 
-	private bool 丘丞丘丒上丙一丒业
+	private bool 且下丛丅丒专丐丈世
 	{
 		[CompilerGenerated]
 		private get { } //Length: 5
@@ -17,20 +17,20 @@ internal sealed class FreePlayThematicSounds : AreaBase
 
 	public FreePlayThematicSounds() { }
 
-	private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }
 
-	private void OnTriggerExit(Collider 丙丁不下下丅东丄三) { }
+	private void OnTriggerExit(Collider 丑丙与与万不世丈三) { }
 
-	private void 丂世丁丟丒丛世丌且() { }
+	private void 丁丁丑丟丒丝丐万业() { }
 
-	private void 上与丝一丛业丗专东() { }
-
-	[CompilerGenerated]
-	private void 不万七丑丒丁丟丑与(bool 丞丟丙丅下万丒丙七) { }
-
-	private bool 丛丏丗与与丗丛一丒(Collider 丙丁不下下丅东丄三) { }
+	private bool 丄与三丂万七万丄东(Collider 丑丙与与万不世丈三) { }
 
 	[CompilerGenerated]
-	private bool 丛且丁丙世丞七下不() { }
+	private bool 专丅丂丙世与一丅一() { }
+
+	[CompilerGenerated]
+	private void 业世丂不丞丙丐七丘(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丟东世三世丆业七丘() { }
 
 }

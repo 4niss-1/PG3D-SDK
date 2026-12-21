@@ -3,7 +3,7 @@
 public class SynchNetworkAnimation : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 上且丗丐一业业丟丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丝丗丌丞丞东七丑东 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class SynchNetworkAnimation : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 上且丗丐一业业丟丈(int <>1__state) { }
+		public 丝丗丌丞丞东七丑东(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,14 +41,14 @@ public class SynchNetworkAnimation : MonoBehaviour
 
 	}
 
-	private Animation 专丂丁丞丙世丘丈三; //Field offset: 0x20
-	private AnimationState 下专世三三专丛丌丑; //Field offset: 0x28
+	private Animation 丆丂专丈丂丗丗丘丂; //Field offset: 0x20
+	private AnimationState 丙业丒一不下丑业丞; //Field offset: 0x28
 
 	public SynchNetworkAnimation() { }
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(上且丗丐一业业丟丈))]
-	private IEnumerator 丆丁丙下万丛且丟一() { }
+	[IteratorStateMachine(typeof(丝丗丌丞丞东七丑东))]
+	private IEnumerator 万丈丘丛丕丞与专丘() { }
 
 }

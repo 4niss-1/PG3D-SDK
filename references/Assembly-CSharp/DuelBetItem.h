@@ -21,11 +21,11 @@ inline constexpr std::array<Declaration, 19> declarations{{
     {"DuelBetItem"sv, "field"sv, "coinCurrency"sv, "public GameObject coinCurrency; //Field offset: 0x68"sv, ""sv, 14, 104},
     {"DuelBetItem"sv, "field"sv, "eventCurrency"sv, "public GameObject eventCurrency; //Field offset: 0x70"sv, ""sv, 15, 112},
     {"DuelBetItem"sv, "field"sv, "eventIconTexture"sv, "public UITexture eventIconTexture; //Field offset: 0x78"sv, ""sv, 16, 120},
-    {"DuelBetItem"sv, "field"sv, "丒丏不丅七且业丑不"sv, "private int 丒丏不丅七且业丑不; //Field offset: 0x80"sv, ""sv, 17, 128},
+    {"DuelBetItem"sv, "field"sv, "下丏丈专丂且与万丏"sv, "private int 下丏丈专丂且与万丏; //Field offset: 0x80"sv, ""sv, 17, 128},
     {"DuelBetItem"sv, "method"sv, "DuelBetItem"sv, "public DuelBetItem() { }"sv, ""sv, 19, -1},
-    {"DuelBetItem"sv, "method"sv, "InitializeBet"sv, "public void InitializeBet(int 东三丑丗丟丟丑丘与, 丙丁丁丗丌丗丁丘丝 丅东丑丂丏三丙丈下, string 丙丂丝上丅且丈丒丙) { }"sv, ""sv, 21, -1},
+    {"DuelBetItem"sv, "method"sv, "InitializeBet"sv, "public void InitializeBet(int 丄三东丂丘丅丅丄一, 丑一丞丏丁万丁一丟 丈世业丑丛且与丝丘, string 东上丛丆丏丐丈且与) { }"sv, ""sv, 21, -1},
     {"DuelBetItem"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 23, -1},
-    {"DuelBetItem"sv, "method"sv, "ShowAcceptBetBtn"sv, "public void ShowAcceptBetBtn(bool 专丙丏丒不三三三与) { }"sv, ""sv, 25, -1},
-    {"DuelBetItem"sv, "method"sv, "UpdateBet"sv, "public void UpdateBet(bool 三丙丁丝东上丏丑与, bool 专专丆丅专上丞不丑, bool 与丒丑丙丝丏丂且丘, bool 丐不东万不丅丄业丏, bool 丛丐世丑且东东万丙) { }"sv, ""sv, 27, -1},
+    {"DuelBetItem"sv, "method"sv, "ShowAcceptBetBtn"sv, "public void ShowAcceptBetBtn(bool 丟丕丝丏丏丞一世七) { }"sv, ""sv, 25, -1},
+    {"DuelBetItem"sv, "method"sv, "UpdateBet"sv, "public void UpdateBet(bool 世丌与丘丒三丒丛万, bool 丕丞丞东上不七不丅, bool 一三一不三与丈丌世, bool 七专丌三丄丗丈丌不, bool 丏丄七上上世丅丌丙) { }"sv, ""sv, 27, -1},
 }};
 }

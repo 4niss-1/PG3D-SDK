@@ -2,25 +2,34 @@
 
 public sealed class WeaponSounds : PGBehaviour
 {
-	internal enum 丄丁丗丂与丟丄七丕 : int
+	internal enum 一三丒丏丈下丂上世 : int
+	{
+		Sheep = 0,
+		Beetle = 1,
+		Mutant = 2,
+		Cube = 3,
+		AncKnow = 4,
+	}
+
+	internal enum 丁一丄丈丈世丝一且 : int
+	{
+		None = -1,
+		PlayerShield = 0,
+	}
+
+	internal enum 丄丗丈且丘三不丏丆 : int
+	{
+		Railgun = 0,
+	}
+
+	internal enum 丅丑丒丈一世丞丄丐 : int
 	{
 		X = 0,
 		Y = 1,
 		Z = 2,
 	}
 
-	internal enum 丄且丛下专丅丈业丆 : int
-	{
-		None = -1,
-		Standart = 0,
-	}
-
-	internal enum 万世丞丐丒丛世丙不 : int
-	{
-		Railgun = 0,
-	}
-
-	internal enum 上丑丟丈东丆丐丟与 : int
+	internal enum 不不丈且丙下七丞丘 : int
 	{
 		none = -1,
 		standart = 0,
@@ -44,7 +53,15 @@ public sealed class WeaponSounds : PGBehaviour
 		redSolidSlim = 18,
 	}
 
-	internal enum 下业丏丗丅丁丞丁丂 : int
+	internal enum 丏一丈丑专丕丂丛丛 : int
+	{
+		HeadMagnifier = 0,
+		Polymorpher = 1,
+		Dash = 2,
+		Harpoon = 3,
+	}
+
+	internal enum 世丆业三下丟一丙丈 : int
 	{
 		ragdoll = 0,
 		explosion = 1,
@@ -71,7 +88,13 @@ public sealed class WeaponSounds : PGBehaviour
 		meltRedSoft = 22,
 	}
 
-	internal enum 丑不七丐万三业七丟 : int
+	internal enum 丘下丞丞一一丈丒丟 : int
+	{
+		None = -1,
+		Standart = 0,
+	}
+
+	internal enum 丟丐丐东三丙丏丛丗 : int
 	{
 		Automatic = 0,
 		SingleShot = 1,
@@ -233,80 +256,57 @@ public sealed class WeaponSounds : PGBehaviour
 		None = 99999,
 	}
 
-	internal enum 业丟东丅丌丑丞丛下 : int
-	{
-		Sheep = 0,
-		Beetle = 1,
-		Mutant = 2,
-		Cube = 3,
-		AncKnow = 4,
-	}
-
-	internal enum 丛丛丅丄丄上丅丏世 : int
-	{
-		None = -1,
-		PlayerShield = 0,
-	}
-
-	internal enum 丞丒上上不丕丗丕丘 : int
-	{
-		HeadMagnifier = 0,
-		Polymorpher = 1,
-		Dash = 2,
-		Harpoon = 3,
-	}
-
-	internal const string 丟丝丘丂丑不丞丞业; //Field offset: 0x0
-	private const float 丐丘丘丏丟丑不丝丑; //Field offset: 0x0
-	private const float 丟下三丐东丆且与与; //Field offset: 0x0
-	internal static Dictionary<Int32, Int32> 丟丌不丏上丐世世丕; //Field offset: 0x0
-	internal static readonly string 三丞三下丆丒与丈万; //Field offset: 0x8
-	internal static readonly string 丌丙三三世万业丟专; //Field offset: 0x10
-	internal static readonly string 丟东丂丑丏丛下丝丅; //Field offset: 0x18
-	internal static readonly string 丌丌丑下丞丛业丙丌; //Field offset: 0x20
-	internal static readonly string 丄丙一丛丞丅丆丂丟; //Field offset: 0x28
-	internal static readonly string 丟上专丟丟一业丈万; //Field offset: 0x30
-	internal static readonly string 丗丟不丄丅丏丕丄丛; //Field offset: 0x38
-	internal static readonly string 丂七万丁一丘上丈丘; //Field offset: 0x40
-	internal static readonly string 丌东丐丕丟丙丆不与; //Field offset: 0x48
-	internal static readonly string 且三世丕丝东丁三丞; //Field offset: 0x50
-	internal static readonly string 下东不与专与丏丑丅; //Field offset: 0x58
-	internal static readonly string 万丕专丌丈丌丌丄丁; //Field offset: 0x60
-	internal static readonly string 丂丞丐丈业万且上东; //Field offset: 0x68
-	internal static readonly string 丛丏丛且东三丂丙丘; //Field offset: 0x70
-	internal static readonly string 一万丕七下与上丂丅; //Field offset: 0x78
-	internal static readonly string 丒丐丅上丙丑与丟七; //Field offset: 0x80
-	internal static readonly string 丘丘三专丆丅七丆丞; //Field offset: 0x88
-	private static String[] 丄丌与丙丝丝丅业丂; //Field offset: 0x90
+	internal const string 丝七下七丁七丈丞不; //Field offset: 0x0
+	private const float 丒丗丟世丝丑专上且; //Field offset: 0x0
+	private const float 丌业丅丘丞七丟丑丑; //Field offset: 0x0
+	internal static Dictionary<Int32, Int32> 七丁下专丛丑不下且; //Field offset: 0x0
+	internal static readonly string 丟丅七丕丄世丅丙丝; //Field offset: 0x8
+	internal static readonly string 下丁万丑丒不丗丏与; //Field offset: 0x10
+	internal static readonly string 丏业丆丝丛与万丕丄; //Field offset: 0x18
+	internal static readonly string 丒东丄七万不不专业; //Field offset: 0x20
+	internal static readonly string 丒丗万丌丗丘丆丄与; //Field offset: 0x28
+	internal static readonly string 不丐业丐丘丌丒万东; //Field offset: 0x30
+	internal static readonly string 一七丞专七与业丕上; //Field offset: 0x38
+	internal static readonly string 七丅丝世丞丙东丏丐; //Field offset: 0x40
+	internal static readonly string 一丕丗专不丐丌丑丂; //Field offset: 0x48
+	internal static readonly string 七不一上丌丂丞东丛; //Field offset: 0x50
+	internal static readonly string 不与不丂与专万丌丞; //Field offset: 0x58
+	internal static readonly string 丒万丌丏丄丞丂万丝; //Field offset: 0x60
+	internal static readonly string 丄丕丝万专丈丁万一; //Field offset: 0x68
+	internal static readonly string 丞丕且东丈三丞丞丈; //Field offset: 0x70
+	internal static readonly string 丏与丘与业与上万丝; //Field offset: 0x78
+	internal static readonly string 三丂丑且丘且世丌丐; //Field offset: 0x80
+	internal static readonly string 丐不丌下丆与下丟万; //Field offset: 0x88
+	private static String[] 丏专丂丘丒下丗下丆; //Field offset: 0x90
 	public static String[] alternativeNames; //Field offset: 0x98
-	internal static Vector2 三丙专世丆丗丟丏三; //Field offset: 0xA0
-	internal static float 丞丑东丆丆上丌且丈; //Field offset: 0xA8
-	internal static bool 丌且丈不丁丁丏丐丗; //Field offset: 0xAC
-	internal static bool 不丟丝业丄业丑丐丘; //Field offset: 0xAD
-	internal static bool 七丁东丘与丛丘丒丛; //Field offset: 0xAE
-	internal static bool 丑且丌丘丕丄丏丅丁; //Field offset: 0xAF
+	internal static Vector2 专丁丒丐丒一丏业丑; //Field offset: 0xA0
+	internal static float 东丗且丕丌丞一下万; //Field offset: 0xA8
+	internal static bool 丆丒不下丏下丁七七; //Field offset: 0xAC
+	internal static bool 与丛业丘丞下不丈丅; //Field offset: 0xAD
+	internal static bool 丒上业丒业丂丐丏丅; //Field offset: 0xAE
+	internal static bool 丕专丒丘丛丛世丝丈; //Field offset: 0xAF
 	[CompilerGenerated]
-	private bool <丟一丈下与下东丐三>k__BackingField; //Field offset: 0x50
+	private bool <丙丈业丄丂东业丕丗>k__BackingField; //Field offset: 0x50
 	[CompilerGenerated]
-	private bool <丒丙丅丗丗业丗丝世>k__BackingField; //Field offset: 0x51
+	private bool <不下丑丗丝丑丌一且>k__BackingField; //Field offset: 0x51
 	[CompilerGenerated]
-	private bool <丁丟丏下丙七丕丘丅>k__BackingField; //Field offset: 0x52
+	private bool <丒丄丗一丆丁东与万>k__BackingField; //Field offset: 0x52
 	[CompilerGenerated]
-	private bool <丂丑丑丒专东丑三丂>k__BackingField; //Field offset: 0x53
+	private bool <上丝上丐丟万丑丟三>k__BackingField; //Field offset: 0x53
 	[CompilerGenerated]
-	private bool <丗丟且不下东万丑一>k__BackingField; //Field offset: 0x54
+	private bool <丟下上与丟七丞丛上>k__BackingField; //Field offset: 0x54
 	[CompilerGenerated]
-	private bool <上专业业丛万丟丏与>k__BackingField; //Field offset: 0x55
+	private bool <丟丛一丆丒丘丕丒丆>k__BackingField; //Field offset: 0x55
 	[CompilerGenerated]
-	private bool <一丅丟三丘丕下东丘>k__BackingField; //Field offset: 0x56
+	private bool <丁丌丘与丑丐东且丛>k__BackingField; //Field offset: 0x56
 	[CompilerGenerated]
-	private bool <丒丌丗世万丛且七丟>k__BackingField; //Field offset: 0x57
-	private 丛丂丁丈专世丗丆丛 丄丛丁三丈上万丕丘; //Field offset: 0x58
+	private bool <丐世世丒业丈七丞与>k__BackingField; //Field offset: 0x57
+	private 丕上且丏丂世丌丈丈 专下业丄七丕丟丛丄; //Field offset: 0x58
 	[Tooltip("Место нахождение оружия в нижнем баре игрока (раскладке)")]
-	[下丞东丗一丈丏业丈("Common")]
+	[丆业万丕丏丑不世世("Common")]
 	public int categoryNabor; //Field offset: 0x60
 	public Int32[] filterMap; //Field offset: 0x68
-	public 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x70
+	public 世丆业三下丟一丙丈 typeDead; //Field offset: 0x70
 	public int ammoInClip; //Field offset: 0x74
 	public int InitialAmmo; //Field offset: 0x78
 	public int maxAmmo; //Field offset: 0x7C
@@ -314,20 +314,20 @@ public sealed class WeaponSounds : PGBehaviour
 	public int ammoFromBonus; //Field offset: 0x84
 	public string localizeWeaponKey; //Field offset: 0x88
 	public CustomInvisMaterialConfig[] CustomInvisShaderConfigs; //Field offset: 0x90
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public string alternativeName; //Field offset: 0x98
-	[下丞东丗一丈丏业丈("EventAndClan")]
+	[丆业万丕丏丑不世世("EventAndClan")]
 	public bool IsEvent; //Field offset: 0xA0
 	public bool IsCraftFromSet; //Field offset: 0xA1
 	public bool IsCraft; //Field offset: 0xA2
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool IsClansCraft; //Field offset: 0xA3
-	[下丞东丗一丈丏业丈("Scatter")]
+	[丆业万丕丏丑不世世("Scatter")]
 	public float tekKoof; //Field offset: 0xA4
 	public float upKoofFire; //Field offset: 0xA8
 	public float downKoofFirst; //Field offset: 0xAC
 	public float downKoof; //Field offset: 0xB0
-	internal float 不丁且丈丌丈丞丙丝; //Field offset: 0xB4
+	internal float 丏世且世丕世丐三丆; //Field offset: 0xB4
 	[SerializeField]
 	private float timerForTekKoofVisual; //Field offset: 0xB8
 	[SerializeField]
@@ -335,7 +335,7 @@ public sealed class WeaponSounds : PGBehaviour
 	public float timeForTekKoofVisual; //Field offset: 0xC0
 	[SerializeField]
 	private bool firstShotScatter; //Field offset: 0xC4
-	internal float 七万丐东丁丗与且丏; //Field offset: 0xC8
+	internal float 世世丐丛与丆丞下丈; //Field offset: 0xC8
 	[SerializeField]
 	private float moveScatterCoeff; //Field offset: 0xCC
 	[SerializeField]
@@ -345,14 +345,14 @@ public sealed class WeaponSounds : PGBehaviour
 	[SerializeField]
 	private bool scatterInversion; //Field offset: 0xD2
 	[SerializeField]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	private bool enableRocketScatter; //Field offset: 0xD3
 	[Tooltip("Есть ли у этого оружия зум (прицел)")]
-	[下丞东丗一丈丏业丈("Zoom")]
+	[丆业万丕丏丑不世世("Zoom")]
 	public bool isZooming; //Field offset: 0xD4
 	public bool zoomXray; //Field offset: 0xD5
 	[SerializeField]
-	internal 丑丐丅丒丑丁下东丑 xRayType; //Field offset: 0xD8
+	internal 且与与与丒专丒丈丘 xRayType; //Field offset: 0xD8
 	public GameObject iRayEffect; //Field offset: 0xE0
 	[SerializeField]
 	private float fieldOfViewZomm; //Field offset: 0xE8
@@ -365,10 +365,10 @@ public sealed class WeaponSounds : PGBehaviour
 	public float scopeIncreaceStep; //Field offset: 0x104
 	public bool useZoomSensitivityMultiplierOverride; //Field offset: 0x108
 	[Range(0.01, 2)]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float zoomSensitivityMultiplierOverride; //Field offset: 0x10C
 	[FormerlySerializedAs("startZone")]
-	[下丞东丗一丈丏业丈("ZoomScatter")]
+	[丆业万丕丏丑不世世("ZoomScatter")]
 	public Vector2 startZoneZoom; //Field offset: 0x110
 	[FormerlySerializedAs("maxKoof")]
 	public float maxKoofZoom; //Field offset: 0x118
@@ -378,7 +378,7 @@ public sealed class WeaponSounds : PGBehaviour
 	public float downKoofFirstZoom; //Field offset: 0x120
 	[FormerlySerializedAs("downKoof")]
 	public float downKoofZoom; //Field offset: 0x124
-	internal float 业丛丏与不丒业丆丁; //Field offset: 0x128
+	internal float 丟丏一丁丑丟丒丏三; //Field offset: 0x128
 	[SerializeField]
 	private bool firstShotScatterZoom; //Field offset: 0x12C
 	[SerializeField]
@@ -390,18 +390,18 @@ public sealed class WeaponSounds : PGBehaviour
 	[SerializeField]
 	private bool scatterInversionZoom; //Field offset: 0x136
 	[SerializeField]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float recoilCoeffZoom; //Field offset: 0x138
-	[下丞东丗一丈丏业丈("Shields Penetration")]
+	[丆业万丕丏丑不世世("Shields Penetration")]
 	public bool ignoreBarrier; //Field offset: 0x13C
 	public bool ignoreSlyWolf; //Field offset: 0x13D
 	public bool ignoreReflector; //Field offset: 0x13E
 	[Tooltip("Для всех видов оружия - совмещает три настройки выше и показывает эффект")]
 	public bool IsBarrierAgression; //Field offset: 0x13F
 	[SerializeField]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	internal string BarrierAgressionVFX; //Field offset: 0x140
-	[下丞东丗一丈丏业丈("Bazooka")]
+	[丆业万丕丏丑不世世("Bazooka")]
 	public bool bazooka; //Field offset: 0x148
 	public bool raycastOnRocketFire; //Field offset: 0x149
 	[SerializeField]
@@ -426,9 +426,9 @@ public sealed class WeaponSounds : PGBehaviour
 	public bool fanRocketShoot; //Field offset: 0x185
 	public float fangAngle; //Field offset: 0x188
 	public Int32[] bazookaRandomRockets; //Field offset: 0x190
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool bazookaUltimateShoot; //Field offset: 0x198
-	[下丞东丗一丈丏业丈("Melee")]
+	[丆业万丕丏丑不世世("Melee")]
 	public bool isMelee; //Field offset: 0x199
 	public bool isMeleeSlasher; //Field offset: 0x19A
 	public bool isSlasherCheckToWall; //Field offset: 0x19B
@@ -446,29 +446,29 @@ public sealed class WeaponSounds : PGBehaviour
 	public bool useAngleForRoundMelee; //Field offset: 0x1BC
 	public int meleePunchesCount; //Field offset: 0x1C0
 	public bool IsBackstab; //Field offset: 0x1C4
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float BackstabMultiplier; //Field offset: 0x1C8
-	[下丞东丗一丈丏业丈("Bullet")]
+	[丆业万丕丏丑不世世("Bullet")]
 	public int countShots; //Field offset: 0x1CC
-	public 上丑丟丈东丆丐丟与 typeTracer; //Field offset: 0x1D0
+	public 不不丈且丙下七丞丘 typeTracer; //Field offset: 0x1D0
 	public bool bulletBreakout; //Field offset: 0x1D4
 	public bool bulletExplode; //Field offset: 0x1D5
 	public bool isShotGun; //Field offset: 0x1D6
 	public bool bulletSuperBreakout; //Field offset: 0x1D7
-	public 丄且丛下专丅丈业丆 typeHole; //Field offset: 0x1D8
+	public 丘下丞丞一一丈丒丟 typeHole; //Field offset: 0x1D8
 	public float bulletDelay; //Field offset: 0x1DC
 	public bool bulletDelayHideTracer; //Field offset: 0x1E0
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float shootDelay; //Field offset: 0x1E4
-	[下丞东丗一丈丏业丈("Railgun")]
+	[丆业万丕丏丑不世世("Railgun")]
 	public bool freezer; //Field offset: 0x1E8
 	public int countReflectionRay; //Field offset: 0x1EC
 	public bool railgun; //Field offset: 0x1F0
 	public string railName; //Field offset: 0x1F8
 	public bool railgunStopAtWall; //Field offset: 0x200
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool useSpawnPointRotationOnFreezer; //Field offset: 0x201
-	[下丞东丗一丈丏业丈("Charge")]
+	[丆业万丕丏丑不世世("Charge")]
 	public float superPunchLockAfterDashDuration; //Field offset: 0x204
 	public bool useSuperPunchLockAfterDashDuration; //Field offset: 0x208
 	public bool unlockSuperPunchIfChargeShot; //Field offset: 0x209
@@ -492,9 +492,9 @@ public sealed class WeaponSounds : PGBehaviour
 	public bool useChargeCompleteCrosshairVfx; //Field offset: 0x238
 	[Tooltip("Включает VFX свечения прицела, пока оружие полностью заряжено, для этого оружия.")]
 	public bool useChargedCrosshairVfx; //Field offset: 0x239
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float SlowdownChargeRadius; //Field offset: 0x23C
-	[下丞东丗一丈丏业丈("Effects")]
+	[丆业万丕丏丑不世世("Effects")]
 	public bool isDamageHeal; //Field offset: 0x240
 	public bool isDamageAndArmorHeal; //Field offset: 0x241
 	public float damageHealMultiplier; //Field offset: 0x244
@@ -507,7 +507,7 @@ public sealed class WeaponSounds : PGBehaviour
 	[SerializeField]
 	private float poisonTime; //Field offset: 0x25C
 	[SerializeField]
-	internal 丁不丕三丈下上丏丒 poisonType; //Field offset: 0x260
+	internal 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0x260
 	[SerializeField]
 	internal string customEffectName; //Field offset: 0x268
 	[SerializeField]
@@ -551,12 +551,12 @@ public sealed class WeaponSounds : PGBehaviour
 	[Header("Blind Effect")]
 	public bool isBlindEffect; //Field offset: 0x2D8
 	[SerializeField]
-	internal 丙不丄丗丐丗东与三 blindEffect; //Field offset: 0x2DC
+	internal 丐丆丙万专丞丕丄世 blindEffect; //Field offset: 0x2DC
 	public float isBlindEffectTime; //Field offset: 0x2E0
 	[Header("Heal Effect")]
 	public bool isCustomHealEffect; //Field offset: 0x2E4
 	[SerializeField]
-	internal 丙不丄丗丐丗东与三 customHealEffect; //Field offset: 0x2E8
+	internal 丐丆丙万专丞丕丄世 customHealEffect; //Field offset: 0x2E8
 	[Header("Charm Effect")]
 	public bool isCharm; //Field offset: 0x2EC
 	public float charmTime; //Field offset: 0x2F0
@@ -582,22 +582,22 @@ public sealed class WeaponSounds : PGBehaviour
 	[Header("Instant reload")]
 	public bool IsInstantReload; //Field offset: 0x32C
 	[SerializeField]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	private int _numShotsForInstantReload; //Field offset: 0x330
-	[下丞东丗一丈丏业丈("DamageBoostBuff")]
+	[丆业万丕丏丑不世世("DamageBoostBuff")]
 	public bool teammateDamageBoostBuff; //Field offset: 0x334
 	public float teammateDamageBoostRadius; //Field offset: 0x338
 	public float teammateDamageBoostMultiplier; //Field offset: 0x33C
 	public float teammateDamageBoostZoneTime; //Field offset: 0x340
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float teammateDamageBoostBuffTime; //Field offset: 0x344
-	[下丞东丗一丈丏业丈("Dash")]
+	[丆业万丕丏丑不世世("Dash")]
 	public bool isDash; //Field offset: 0x348
 	public float dashMaxImpulse; //Field offset: 0x34C
 	public float dashDecaySpeed; //Field offset: 0x350
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float dashDeltaImpact; //Field offset: 0x354
-	[下丞东丗一丈丏业丈("Harpoon")]
+	[丆业万丕丏丑不世世("Harpoon")]
 	public bool harpoon; //Field offset: 0x358
 	public Transform harpoonStartPoint; //Field offset: 0x360
 	public float harpoonImpulse; //Field offset: 0x368
@@ -608,15 +608,15 @@ public sealed class WeaponSounds : PGBehaviour
 	public float harpoonMaxDelta; //Field offset: 0x37C
 	public float harpoonMaxDistance; //Field offset: 0x380
 	public float harpoonDeltaImpact; //Field offset: 0x384
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float harpoonMinDistance; //Field offset: 0x388
-	[下丞东丗一丈丏业丈("Polymorph")]
+	[丆业万丕丏丑不世世("Polymorph")]
 	public bool polymorpher; //Field offset: 0x38C
 	public float polymorphDuarationTime; //Field offset: 0x390
-	public 业丟东丅丌丑丞丛下 polymorphType; //Field offset: 0x394
-	[且丏且丘七丟丟上七]
+	public 一三丒丏丈下丂上世 polymorphType; //Field offset: 0x394
+	[丕丒东七且不七七丟]
 	public float polymorphMaxHealth; //Field offset: 0x398
-	[下丞东丗一丈丏业丈("Snow Storm")]
+	[丆业万丕丏丑不世世("Snow Storm")]
 	public bool snowStorm; //Field offset: 0x39C
 	public float snowStormBonusMultiplier; //Field offset: 0x3A0
 	public float snowStormBonusRange; //Field offset: 0x3A4
@@ -627,51 +627,51 @@ public sealed class WeaponSounds : PGBehaviour
 	[Tooltip("Бьёт сквозь стены (без проверки видимости)")]
 	public bool snowStormPenetratesWalls; //Field offset: 0x3B0
 	[Tooltip("Время притягивания (0 = отключить)")]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float snowStormAttractDuration; //Field offset: 0x3B4
-	[下丞东丗一丈丏业丈("Armory preview")]
+	[丆业万丕丏丑不世世("Armory preview")]
 	public string armoryPreviewName; //Field offset: 0x3B8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool useTextureSkinForArmoryPreview; //Field offset: 0x3C0
-	[下丞东丗一丈丏业丈("Damage Reflection")]
+	[丆业万丕丏丑不世世("Damage Reflection")]
 	public bool isDamageReflection; //Field offset: 0x3C1
 	public bool isDamageAbsorption; //Field offset: 0x3C2
 	[Range(0, 1)]
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float damageReflectionValue; //Field offset: 0x3C4
-	[下丞东丗一丈丏业丈("Can affect allies")]
-	[且丏且丘七丟丟上七]
+	[丆业万丕丏丑不世世("Can affect allies")]
+	[丕丒东七且不七七丟]
 	public bool canAffectAllies; //Field offset: 0x3C8
-	[下丞东丗一丈丏业丈("Shield Put Buff")]
+	[丆业万丕丏丑不世世("Shield Put Buff")]
 	public bool isShielder; //Field offset: 0x3C9
 	public int shieldPrefabID; //Field offset: 0x3CC
-	public 丝世丐丑丈丌业丗丐 shieldEffectType; //Field offset: 0x3D0
+	public 丁丅丏一丒丟不丑丙 shieldEffectType; //Field offset: 0x3D0
 	public float shieldPutValue; //Field offset: 0x3D4
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float shieldDuration; //Field offset: 0x3D8
-	[下丞东丗一丈丏业丈("Killed target explode")]
+	[丆业万丕丏丑不世世("Killed target explode")]
 	public bool isKilledTargetExplode; //Field offset: 0x3DC
 	public float killedTargetExplosionRadiusDamage; //Field offset: 0x3E0
 	public float killedTargetExplosionRadiusDamageSelf; //Field offset: 0x3E4
 	public float killedTargetExplosionDamageMultiplier; //Field offset: 0x3E8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public string explosionNameForKilledTarget; //Field offset: 0x3F0
-	[下丞东丗一丈丏业丈("Coin Drop")]
+	[丆业万丕丏丑不世世("Coin Drop")]
 	public bool isCoinDrop; //Field offset: 0x3F8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float coinDropChance; //Field offset: 0x3FC
-	[下丞东丗一丈丏业丈("Ammo Restore")]
+	[丆业万丕丏丑不世世("Ammo Restore")]
 	public bool ammoRestoreShootTemplate; //Field offset: 0x400
 	[Range(0, 1)]
 	public float ammoRestorePercent; //Field offset: 0x404
 	public bool isAmmoRestore; //Field offset: 0x408
 	public int ammoRestoreNumber; //Field offset: 0x40C
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float ammoRestoreTime; //Field offset: 0x410
-	[下丞东丗一丈丏业丈("Flamethrower")]
+	[丆业万丕丏丑不世世("Flamethrower")]
 	public bool flamethrower; //Field offset: 0x414
 	public bool isSimpleFlamethrower; //Field offset: 0x415
-	internal float 丌丒丞上且丟世丈丐; //Field offset: 0x418
+	internal float 上下下专且万专丑七; //Field offset: 0x418
 	public bool dotFlamethrower; //Field offset: 0x41C
 	public float dotTimeFlamethrower; //Field offset: 0x420
 	public bool dotFlameTimeIsDependedOnChargeTime; //Field offset: 0x424
@@ -682,17 +682,17 @@ public sealed class WeaponSounds : PGBehaviour
 	public float FlamethrowerLightningRadius; //Field offset: 0x434
 	public uint CountJumpFlamethrowerLightning; //Field offset: 0x438
 	public Single[] FlamethrowerLightningDamageMultipliers; //Field offset: 0x440
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float FlamethrowerLightningJumpInterval; //Field offset: 0x448
-	[下丞东丗一丈丏业丈("Frost Sword")]
+	[丆业万丕丏丑不世世("Frost Sword")]
 	public bool isFrostSword; //Field offset: 0x44C
 	public float frostDamageMultiplier; //Field offset: 0x450
 	public float frostRadius; //Field offset: 0x454
 	public bool isFrostSwordUseAngle; //Field offset: 0x458
 	public float frostSwordAngle; //Field offset: 0x45C
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float frostSwordnTime; //Field offset: 0x460
-	[下丞东丗一丈丏业丈("Invisible")]
+	[丆业万丕丏丑不世世("Invisible")]
 	public bool isInvisibleReload; //Field offset: 0x464
 	public bool isInvisibleAfterKill; //Field offset: 0x465
 	public float invisibleAfterKillTime; //Field offset: 0x468
@@ -700,9 +700,9 @@ public sealed class WeaponSounds : PGBehaviour
 	public bool isInvisibleAfterRespawn; //Field offset: 0x46D
 	public float invisibleAfterRespawnTime; //Field offset: 0x470
 	[SerializeField]
-	[且丏且丘七丟丟上七]
-	internal 丁丏丒丞丗丈丘丑世 invisibleParticlesType; //Field offset: 0x474
-	[下丞东丗一丈丏业丈("Buff Points")]
+	[丕丒东七且不七七丟]
+	internal 丂丕七丏专丘丒丘丛 invisibleParticlesType; //Field offset: 0x474
+	[丆业万丕丏丑不世世("Buff Points")]
 	public bool isBuffPoints; //Field offset: 0x478
 	public float buffPointsRevenge; //Field offset: 0x47C
 	public bool buffPointsRevengeDesigner; //Field offset: 0x480
@@ -710,23 +710,23 @@ public sealed class WeaponSounds : PGBehaviour
 	public bool buffPointsKillDesigner; //Field offset: 0x488
 	public float buffBonusPointsForAssist; //Field offset: 0x48C
 	public bool buffPointsAssistDesigner; //Field offset: 0x490
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float buffPointsOther; //Field offset: 0x494
-	[下丞东丗一丈丏业丈("ShotgunV2")]
+	[丆业万丕丏丑不世世("ShotgunV2")]
 	public float shotgunMinDamageCoef; //Field offset: 0x498
 	public float shotgunOverDamageDistance; //Field offset: 0x49C
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float shotgunOverDamageCoef; //Field offset: 0x4A0
-	[下丞东丗一丈丏业丈("Sectors AOE")]
+	[丆业万丕丏丑不世世("Sectors AOE")]
 	public bool isSectorsAOE; //Field offset: 0x4A4
 	public float sectorsAOEAngleFront; //Field offset: 0x4A8
 	public float sectorsAOEAngleBack; //Field offset: 0x4AC
 	public float sectorsAOEDamageMultiplierFront; //Field offset: 0x4B0
 	public float sectorsAOEDamageMultiplierSide; //Field offset: 0x4B4
 	public float sectorsAOEDamageMultiplierBack; //Field offset: 0x4B8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float sectorsAOERadiusSectorsAoE; //Field offset: 0x4BC
-	[下丞东丗一丈丏业丈("Portal gun")]
+	[丆业万丕丏丑不世世("Portal gun")]
 	public bool portalGun; //Field offset: 0x4C0
 	public bool isPortalExplosion; //Field offset: 0x4C1
 	[SerializeField]
@@ -734,69 +734,69 @@ public sealed class WeaponSounds : PGBehaviour
 	internal bool _notUsePortalGunGradient; //Field offset: 0x4C2
 	public Gradient portalGunGradient; //Field offset: 0x4C8
 	[SerializeField]
-	[且丏且丘七丟丟上七]
-	internal 丄一丅且世丅丞丙七 portalType; //Field offset: 0x4D0
-	[下丞东丗一丈丏业丈("Armor regeneration")]
+	[丕丒东七且不七七丟]
+	internal 且一上业东七丒丞不 portalType; //Field offset: 0x4D0
+	[丆业万丕丏丑不世世("Armor regeneration")]
 	public bool isArmorRegeneration; //Field offset: 0x4D4
 	public float armorRegenerationPercent; //Field offset: 0x4D8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float armorRegenerationTime; //Field offset: 0x4DC
-	[下丞东丗一丈丏业丈("Ammo Steal")]
+	[丆业万丕丏丑不世世("Ammo Steal")]
 	public bool isAmmoSteal; //Field offset: 0x4E0
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float ammoStealPercent; //Field offset: 0x4E4
-	[下丞东丗一丈丏业丈("IsZoom")]
+	[丆业万丕丏丑不世世("IsZoom")]
 	public float zoomDamageMultiplier; //Field offset: 0x4E8
 	public float shootDistanceIfZoom; //Field offset: 0x4EC
-	[且丏且丘七丟丟上七]
-	public 万世丞丐丒丛世丙不[] ifIsZoom; //Field offset: 0x4F0
-	[下丞东丗一丈丏业丈("IsFullCharged")]
-	public 丞丒上上不丕丗丕丘[] ifIncompleteCharged; //Field offset: 0x4F8
-	[且丏且丘七丟丟上七]
-	public 丞丒上上不丕丗丕丘[] ifFullCharged; //Field offset: 0x500
-	[下丞东丗一丈丏业丈("Increased Damage From Kill")]
+	[丕丒东七且不七七丟]
+	public 丄丗丈且丘三不丏丆[] ifIsZoom; //Field offset: 0x4F0
+	[丆业万丕丏丑不世世("IsFullCharged")]
+	public 丏一丈丑专丕丂丛丛[] ifIncompleteCharged; //Field offset: 0x4F8
+	[丕丒东七且不七七丟]
+	public 丏一丈丑专丕丂丛丛[] ifFullCharged; //Field offset: 0x500
+	[丆业万丕丏丑不世世("Increased Damage From Kill")]
 	public bool isIncreasedDamageFromKill; //Field offset: 0x508
 	public float damageMultiplier; //Field offset: 0x50C
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public int maxStackIncreasedDamage; //Field offset: 0x510
-	[下丞东丗一丈丏业丈("Increased Damage From Headshot")]
+	[丆业万丕丏丑不世世("Increased Damage From Headshot")]
 	public bool isIncreasedDamageFromHeadShot; //Field offset: 0x514
 	public float damageMultiplierAfterHeadshot; //Field offset: 0x518
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public int maxStackIncreasedDamageAfterHeadshot; //Field offset: 0x51C
-	[下丞东丗一丈丏业丈("ElectricShock")]
+	[丆业万丕丏丑不世世("ElectricShock")]
 	public bool isElectricShock; //Field offset: 0x520
 	[Range(0, 1)]
 	public float electricShockCoeff; //Field offset: 0x524
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float electricShockTime; //Field offset: 0x528
-	[下丞东丗一丈丏业丈("Fast After Kill")]
+	[丆业万丕丏丑不世世("Fast After Kill")]
 	public bool isFastAfterKill; //Field offset: 0x52C
 	public float fastMultiplier; //Field offset: 0x530
 	public int maxStackAfterKill; //Field offset: 0x534
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float timeFastAfterKill; //Field offset: 0x538
-	[下丞东丗一丈丏业丈("Critical Setting")]
+	[丆业万丕丏丑不世世("Critical Setting")]
 	public bool isCriticalHitAfterReload; //Field offset: 0x53C
 	public float criticalHitAfterReloadChance; //Field offset: 0x540
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float criticalHitAfterReloadCoef; //Field offset: 0x544
-	[下丞东丗一丈丏业丈("Overlay Setting")]
+	[丆业万丕丏丑不世世("Overlay Setting")]
 	public GameObject overlayHatEndMask; //Field offset: 0x548
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public GameObject cameraSfxPrefab; //Field offset: 0x550
-	[下丞东丗一丈丏业丈("Optical Damage")]
+	[丆业万丕丏丑不世世("Optical Damage")]
 	public bool isOpticalDamage; //Field offset: 0x558
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool isOpticalChainDamage; //Field offset: 0x559
-	[下丞东丗一丈丏业丈("GadgetBlockerArea")]
+	[丆业万丕丏丑不世世("GadgetBlockerArea")]
 	public bool isGadgetBlockerArea; //Field offset: 0x55A
 	public float areaGadgetBlockRadius; //Field offset: 0x55C
 	public float areaGadgetBlockTickIntervalDelay; //Field offset: 0x560
 	public float areaGadgetBlockEffectDuration; //Field offset: 0x564
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool areaGadgetBlockCheckWall; //Field offset: 0x568
-	[下丞东丗一丈丏业丈("Other")]
+	[丆业万丕丏丑不世世("Other")]
 	public bool loseFlagWhenShoot; //Field offset: 0x569
 	public bool isUnlimitedAmmo; //Field offset: 0x56A
 	public bool hideLastBulletsUI; //Field offset: 0x56B
@@ -832,45 +832,45 @@ public sealed class WeaponSounds : PGBehaviour
 	[SerializeField]
 	internal string profileAnimationPath; //Field offset: 0x5A0
 	public string groundEffectName; //Field offset: 0x5A8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public bool useOnGroundEffectWithoutParent; //Field offset: 0x5B0
-	[下丞东丗一丈丏业丈("Weapon is not from config")]
+	[丆业万丕丏丑不世世("Weapon is not from config")]
 	public bool weaponIsNotFromConfig; //Field offset: 0x5B1
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public float lengthShootFromPrefab; //Field offset: 0x5B4
-	[下丞东丗一丈丏业丈("Battle royale settings")]
+	[丆业万丕丏丑不世世("Battle royale settings")]
 	public Vector3 bonusLocalPosition; //Field offset: 0x5B8
-	[且丏且丘七丟丟上七]
+	[丕丒东七且不七七丟]
 	public Vector3 bonusLocalScale; //Field offset: 0x5C4
-	public List<丑不七丐万三业七丟> InShopEffects; //Field offset: 0x5D0
+	public List<丟丐丐东三丙丏丛丗> InShopEffects; //Field offset: 0x5D0
 	public List<EffectSound> EffectSounds; //Field offset: 0x5D8
 	[Header("Auto targeting")]
 	public bool IsActiveAim; //Field offset: 0x5E0
-	private float 丈丘世且东丗三丘与; //Field offset: 0x5E4
-	private BearInnerWeaponPars 丕丒与丘丄与三丛东; //Field offset: 0x5E8
-	private float 丕丅丒丗万丂专丙丁; //Field offset: 0x5F0
-	private float 丆丅专上不丒世丛丈; //Field offset: 0x5F4
-	private float 下且丕丂丂丝上丛丑; //Field offset: 0x5F8
+	private float 与不丘丐丁与东丈丐; //Field offset: 0x5E4
+	private BearInnerWeaponPars 丒丆七东且丂丈丁丕; //Field offset: 0x5E8
+	private float 世丘三专丟丄一丒丈; //Field offset: 0x5F0
+	private float 丈丅丗丁丆丁东丆丘; //Field offset: 0x5F4
+	private float 丗丟丕丝一丁上丅世; //Field offset: 0x5F8
 	[SerializeField]
 	private InnerWeaponPars _innerWeaponPars; //Field offset: 0x600
-	private SkinnedMeshRenderer[] 不东丒不丅丌丙万丝; //Field offset: 0x608
-	private Player_move_c 丒丁丆万丌丑世丂丝; //Field offset: 0x610
-	private FirstPersonControlSharp 且丁丕丏三丁丂且七; //Field offset: 0x618
+	private SkinnedMeshRenderer[] 丑丕丒丙一丌丂丟七; //Field offset: 0x608
+	private Player_move_c 上丝丄丂丞专专专丗; //Field offset: 0x610
+	private FirstPersonControlSharp 专专万丞与丁丞丕万; //Field offset: 0x618
 	[SerializeField]
 	private bool forcedHideArmorArms; //Field offset: 0x620
 	[CompilerGenerated]
-	private MinigunController <丟丌丗丗与东丅且一>k__BackingField; //Field offset: 0x628
+	private MinigunController <丕丏丕丝丂万丈丄一>k__BackingField; //Field offset: 0x628
 	[CompilerGenerated]
-	private GunBonesRotatorController <世且丒丅丑专丅丄丂>k__BackingField; //Field offset: 0x630
+	private GunBonesRotatorController <丆丂丈上丄不丅丒丙>k__BackingField; //Field offset: 0x630
 	[Header("Пушки, которые встроены внутрь рук, вроде рук-базук(Нужна регенерация)")]
 	[SerializeField]
 	private bool isWeaponInsideHands; //Field offset: 0x638
 	[Header("Для перчаток и прочего чтобы аватар не вылазил из пушки")]
 	[SerializeField]
 	internal bool useLowAvatarArms; //Field offset: 0x639
-	private WeaponReloadEffect[] 丂丒下丒丞东丁丒丈; //Field offset: 0x640
+	private WeaponReloadEffect[] 万丏丝一万丄东丝不; //Field offset: 0x640
 	[CompilerGenerated]
-	private readonly List<WeaponDeathEffect> <三丝丟丟丑丁丂丅丕>k__BackingField; //Field offset: 0x648
+	private readonly List<WeaponDeathEffect> <丏世业丏上上专丛一>k__BackingField; //Field offset: 0x648
 	[SerializeField]
 	private WeaponSecondTimeFireAction _secondTimeFireAction; //Field offset: 0x650
 	[SerializeField]
@@ -880,36 +880,36 @@ public sealed class WeaponSounds : PGBehaviour
 	[SerializeField]
 	public WeaponUltimateAbility weaponUltimate; //Field offset: 0x668
 	[CompilerGenerated]
-	private bool <丙丝丑下丟丏丏丐上>k__BackingField; //Field offset: 0x670
+	private bool <丗丆丕上丈七丑东下>k__BackingField; //Field offset: 0x670
 	[Header("Shop")]
 	public string ShopId; //Field offset: 0x678
 	public Vector3 positionShop; //Field offset: 0x680
 	public Vector3 rotationShop; //Field offset: 0x68C
 	public float scaleShop; //Field offset: 0x698
-	private AnimationState 丑世丁丈丒三世丒七; //Field offset: 0x6A0
+	private AnimationState 丑丗业丄七上丒丄万; //Field offset: 0x6A0
 	public int armorPercent; //Field offset: 0x6A8
-	internal 下丒丘丒七丗不专与 东丅丛丆丛七丒丞丌; //Field offset: 0x6B0
-	internal float 丏丛丏丝丞丕丆丈三; //Field offset: 0x6B8
+	internal 且世丛东一丞丁世丛 丟丁一三丘丕丆丛丌; //Field offset: 0x6B0
+	internal float 丁且丟专不丌丒丐不; //Field offset: 0x6B8
 	public bool healingArea; //Field offset: 0x6BC
 	public bool healingHimSelf; //Field offset: 0x6BD
 	[SerializeField]
 	internal float radiusHealing; //Field offset: 0x6C0
-	private Nullable<Single> 丞丝丘丒三丈上不丆; //Field offset: 0x6C4
+	private Nullable<Single> 丗丄丌丐丆丕业丗丆; //Field offset: 0x6C4
 	[SerializeField]
 	internal bool regenArmorArea; //Field offset: 0x6CC
 	[SerializeField]
 	internal bool regenArmorHimSelf; //Field offset: 0x6CD
 	[SerializeField]
 	internal float regenArmorRadius; //Field offset: 0x6D0
-	private Nullable<Single> 丌三上万丐丒丈丒丈; //Field offset: 0x6D4
-	private bool 丆丞丌东丕丁专业七; //Field offset: 0x6DC
-	private GameObject 丏丈丟万丗丟一丝业; //Field offset: 0x6E0
+	private Nullable<Single> 丌东丌专丛业丗丘万; //Field offset: 0x6D4
+	private bool 业丛不与丁丄丞丆丝; //Field offset: 0x6DC
+	private GameObject 丑丅东丌丟上丗丟七; //Field offset: 0x6E0
 	public bool Blik; //Field offset: 0x6E8
-	private List<GameObject> 丘万丁丌专丐且下且; //Field offset: 0x6F0
+	private List<GameObject> 七丄且丁丘丐丏与丝; //Field offset: 0x6F0
 	public bool campaignOnly; //Field offset: 0x6F8
 	public bool CanBuy; //Field offset: 0x6F9
 	public int countShootInBurst; //Field offset: 0x6FC
-	internal float 不丑丗丗丈丐丛三丁; //Field offset: 0x700
+	internal float 与丐世丄丑丕东丐丅; //Field offset: 0x700
 	public Single[] damageByTier; //Field offset: 0x708
 	public Vector2 damageRange; //Field offset: 0x710
 	public DamageWeaponCollider damageWeaponCollider; //Field offset: 0x718
@@ -933,59 +933,98 @@ public sealed class WeaponSounds : PGBehaviour
 	public ItemRarity rarity; //Field offset: 0x780
 	public int scopeNum; //Field offset: 0x784
 	public String[] scopesByAspectRatio; //Field offset: 0x788
-	public 丛丛丅丄丄上丅丏世 specialEffect; //Field offset: 0x790
+	public 丁一丄丈丈世丝一且 specialEffect; //Field offset: 0x790
 	public float speedModifier; //Field offset: 0x794
 	public string StorageId; //Field offset: 0x798
 	public string Tag; //Field offset: 0x7A0
 	public int tier; //Field offset: 0x7A8
-	private float 丏丄丌丑丙世丄丈丑; //Field offset: 0x7AC
-	private float 丆丗丙丕上丐且丁丞; //Field offset: 0x7B0
+	private float 丟万与丁且东下丙世; //Field offset: 0x7AC
+	private float 世丏东丒世丏丐专丏; //Field offset: 0x7B0
 	public bool UseImagesFromFirstUpgrade; //Field offset: 0x7B4
-	internal string 一丐丅世丑丑丙丞且; //Field offset: 0x7B8
+	internal string 丕丘专丝万丟丂丐丟; //Field offset: 0x7B8
 	[Space(10)]
 	public int zoomShop; //Field offset: 0x7C0
 	public bool useLegacyIdleAnimation; //Field offset: 0x7C4
 	public bool useLegacyWalkAnimation; //Field offset: 0x7C5
 	public bool disableDirectionAnimation; //Field offset: 0x7C6
-	private bool 七丅万丛丆丂丄不丗; //Field offset: 0x7C7
+	private bool 丐丙丑业丁不且三丕; //Field offset: 0x7C7
 	public bool is3CatSpam; //Field offset: 0x7C8
 	public bool for3CatSpam; //Field offset: 0x7C9
-	private ItemRecord 下专与丐三丏丗丞一; //Field offset: 0x7D0
-	private bool 丟七丘三三世丙世丘; //Field offset: 0x7D8
-	private int 丒一世东上丙专丄丌; //Field offset: 0x7DC
-	private int 专丞丛三丆丅丑且世; //Field offset: 0x7E0
-	private Nullable<ItemRarity> 丆万丒东丘与丘丅丆; //Field offset: 0x7E4
-	private float 丞丅丗世丅不丑丝丑; //Field offset: 0x7EC
-	private float 丏丘丌丞丗丄丗不丝; //Field offset: 0x7F0
-	private float 丅专万丕丒丒丈一丝; //Field offset: 0x7F4
-	private Renderer[] 丂丄丘专丞丑丐业丕; //Field offset: 0x7F8
-	private Animation 丘丈七丞东世业七不; //Field offset: 0x800
+	private ItemRecord 专丝东丁三丞业丐丝; //Field offset: 0x7D0
+	private bool 与上丆三丈一丈与丅; //Field offset: 0x7D8
+	private int 丙万丄业丄丐下三七; //Field offset: 0x7DC
+	private int 丗丝丏丐丙丟丙三丘; //Field offset: 0x7E0
+	private Nullable<ItemRarity> 丗丆丁不丝丈丛东七; //Field offset: 0x7E4
+	private float 丙专一丅丗丁且丟丕; //Field offset: 0x7EC
+	private float 且丌不专丟丈上三丐; //Field offset: 0x7F0
+	private float 丄丗丗丄丒丕丅东丗; //Field offset: 0x7F4
+	private Renderer[] 丄丑东下丅且丞上丕; //Field offset: 0x7F8
+	private Animation 丘丅丝世不三万丗丕; //Field offset: 0x800
 	[CompilerGenerated]
-	private WeaponAnimParticleEffects <世丒下七东东丅东与>k__BackingField; //Field offset: 0x808
-	private Transform 不丏丐丘丌丂不丞且; //Field offset: 0x810
-	private string 丘丏丅丛上丑丁丏世; //Field offset: 0x818
-	private 丌丆丕且丗丘丟丅丆 丙不丌业丟一丗丏丙; //Field offset: 0x820
-	private float 丛丗丞上丐三不丈丈; //Field offset: 0x828
-	private bool 丏丑丗丅丐丂丏丗丁; //Field offset: 0x82C
-	private bool 一丅丆丙丟与丐丁万; //Field offset: 0x82D
+	private WeaponAnimParticleEffects <丂与丛丟下丒丄丝丗>k__BackingField; //Field offset: 0x808
+	private Transform 世丆丙丛丙丐丑上丞; //Field offset: 0x810
+	private string 丁一丏下下下丞三丁; //Field offset: 0x818
+	private 丐丑下丑丄上下丑丌 丝业丂与丒丌东丈上; //Field offset: 0x820
+	private float 丂丗丙专丞丝上丞丞; //Field offset: 0x828
+	private bool 专丟丘东东丕世下万; //Field offset: 0x82C
+	private bool 丅上与且一三丝丘丁; //Field offset: 0x82D
 
-	internal AudioClip 一上丗丑七且上业丌
+	internal bool 一丐丆丒丈三世丁丄
 	{
-		internal get { } //Length: 287
+		internal get { } //Length: 232
 	}
 
-	internal float 丁七专丟业东世且丏
+	internal AudioClip 一丑业丙丒万丛丅业
 	{
-		internal get { } //Length: 32
+		internal get { } //Length: 143
 	}
 
-	internal List<WeaponDeathEffect> 丁上丘万与丌丒万丟
+	internal WeaponSecondTimeFireAction 一且丂世丐丕上东东
 	{
-		[CompilerGenerated]
 		internal get { } //Length: 8
 	}
 
-	internal GunBonesRotatorController 丁专丒丁丙丒丈丅万
+	internal bool 一丝丘丛丛丒万丞丒
+	{
+		internal get { } //Length: 249
+	}
+
+	public bool 丁丈丑上且丌东丘丁
+	{
+		 get { } //Length: 8
+	}
+
+	internal Transform 丁丕丛丘丂丑东丈丏
+	{
+		internal get { } //Length: 143
+	}
+
+	internal float 丂丁上丕下丝不业上
+	{
+		internal get { } //Length: 162
+	}
+
+	internal float 丂不丟丞丄七丝不丛
+	{
+		internal get { } //Length: 778
+	}
+
+	private bool 丂专丌与下三丁不专
+	{
+		private get { } //Length: 47
+	}
+
+	internal Vector2 丂丕丈上上与不丟且
+	{
+		internal get { } //Length: 944
+	}
+
+	internal Transform[] 丂丕丞丝丐丒三丌业
+	{
+		internal get { } //Length: 140
+	}
+
+	internal GunBonesRotatorController 七丛七上丑丘丛上上
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -993,22 +1032,47 @@ public sealed class WeaponSounds : PGBehaviour
 		private set { } //Length: 19
 	}
 
-	internal float 丁且丑不七三丟三与
-	{
-		internal get { } //Length: 162
-	}
-
-	internal float 丁丙丄丐与万丞丆下
-	{
-		internal get { } //Length: 162
-	}
-
-	internal bool 丁丙不丘丐丒上丛七
+	internal bool 七丛与东且丞一丑丞
 	{
 		internal get { } //Length: 19
 	}
 
-	internal bool 丁业丏丁丗专丙丘丙
+	internal AudioClip 丄丂丁不丏万一丆丌
+	{
+		internal get { } //Length: 231
+	}
+
+	internal float 丄七上丌七丘丗丅丛
+	{
+		internal get { } //Length: 176
+	}
+
+	internal float 丄下七丝丗丞专三丄
+	{
+		internal get { } //Length: 162
+	}
+
+	private float 丄丌丌不丞丒丐丟与
+	{
+		private get { } //Length: 175
+	}
+
+	internal Player_move_c 丄丒七万专丄与丁丝
+	{
+		internal get { } //Length: 439
+	}
+
+	internal float 丄专丞丁丌丞专与丆
+	{
+		internal get { } //Length: 1233
+	}
+
+	private Vector2 丄东三丏丘丄下世七
+	{
+		private get { } //Length: 174
+	}
+
+	internal bool 丅七与丂东丕丁丄三
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -1016,110 +1080,104 @@ public sealed class WeaponSounds : PGBehaviour
 		private set { } //Length: 4
 	}
 
-	public bool 丂丌丄丄丝不且东丝
+	internal float 丅不丑东丅丒下万东
+	{
+		internal get { } //Length: 162
+	}
+
+	internal bool 丅丏丙丛业丆七七丐
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal GameObject 丅丙丛业丈丈下世世
+	{
+		internal get { } //Length: 140
+	}
+
+	internal bool 丅丟丕业丑世丁与丕
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal float 丆一业丌丒丏专丁丁
+	{
+		internal get { } //Length: 162
+	}
+
+	public bool 丆丄丄丏丂不丏丒七
 	{
 		 get { } //Length: 8
 	}
 
-	internal WeaponReloadEffect[] 丂丐丁七丐与丒专丙
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丂丘下不丟丗丈丏丄
-	{
-		internal get { } //Length: 8
-	}
-
-	internal bool 丂丛专一丘丞丟下丅
-	{
-		internal get { } //Length: 8
-	}
-
-	internal float 七丈丑丈上丟丒丂一
-	{
-		internal get { } //Length: 405
-	}
-
-	internal AudioClip 七丗丝丈丛丁丕与丆
-	{
-		internal get { } //Length: 143
-	}
-
-	internal bool 七丘丗七世丞与丕丅
-	{
-		internal get { } //Length: 178
-	}
-
-	internal float 七丛丈三业专丂丅丈
-	{
-		internal get { } //Length: 392
-	}
-
-	internal string 丄七七丒丌下丅东丞
-	{
-		internal get { } //Length: 144
-	}
-
-	internal bool 丄丄丐丘丛丁丗丄一
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	internal Vector2 丄不丒丈丌丐丁丄三
-	{
-		internal get { } //Length: 944
-	}
-
-	internal AudioClip 丄丐丟丞丑丛且与业
+	internal AudioClip 丆不丗丄不丄不业丗
 	{
 		internal get { } //Length: 287
 	}
 
-	public float 丄丗专东丏万万世丄
+	internal Dictionary<Int32, Single> 丆丟丌丏丝丟丆丟业
 	{
-		 get { } //Length: 189
+		internal get { } //Length: 30
 	}
 
-	private float 丄丘丁丘丞丂世且与
-	{
-		private get { } //Length: 816
-	}
-
-	private Renderer[] 丅丑丂丏丅业世且世
+	private SkinnedMeshRenderer[] 万丁丕丅与丐业丘业
 	{
 		private get { } //Length: 99
 	}
 
-	private bool 丅东丈丝东丅丑丕不
+	internal GameObject 万专丙丙丄万丂丂丘
 	{
-		private get { } //Length: 47
+		internal get { } //Length: 140
 	}
 
-	internal float 丆三上丟不丌丝丆丆
+	private float 万世丁专丝丆一上七
 	{
-		internal get { } //Length: 1410
+		private get { } //Length: 816
 	}
 
-	internal Texture 丆世丈丗东下东丗丛
+	internal GameObject 丈丈上丏丆丘东丑丈
 	{
-		internal get { } //Length: 143
+		internal get { } //Length: 180
 	}
 
-	internal float 万丌上丗丈丁下丐丕
+	private bool 丈丞丞丑丄且下丆七
 	{
-		internal get { } //Length: 162
+		private get { } //Length: 186
 	}
 
-	internal AudioClip 万专丛万丅丈丏三东
+	internal WeaponChargeShield 三一丒丞丒丝一专业
 	{
-		internal get { } //Length: 143
+		internal get { } //Length: 8
 	}
 
-	internal bool 万丕不上丘丅丏丏丂
+	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"icon", "name", "description"})]
+	internal static Dictionary<丟丐丐东三丙丏丛丗, ValueTuple`3<String, String, String>> 上丄丏丈丑三丑丏七
+	{
+		internal get { } //Length: 78
+	}
+
+	public float 上不丝东丑且不丏业
+	{
+		 get { } //Length: 189
+	}
+
+	internal bool 下一七丝丘丈东丌丒
+	{
+		internal get { } //Length: 8
+	}
+
+	internal string 下三万丝丘丏世三万
+	{
+		internal get { } //Length: 438
+	}
+
+	internal bool 下上丐七与丄丗丅丟
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -1127,57 +1185,318 @@ public sealed class WeaponSounds : PGBehaviour
 		private set { } //Length: 4
 	}
 
-	internal float 万东且丕丑下丗丌丑
+	internal float 下下丄一丝下业专丘
 	{
-		internal get { } //Length: 778
+		internal get { } //Length: 32
 	}
 
-	public bool 丈丂丐世一丌业丆丛
+	internal Animation 下丝丕不东不不专丙
 	{
-		 get { } //Length: 8
+		internal get { } //Length: 296
 	}
 
-	public float 丈七且丘世三万丆丟
+	internal bool 丌七丗丅丂丙丞丂丈
 	{
-		 get { } //Length: 165
+		internal get { } //Length: 341
 	}
 
-	public float 丈七业万丕丙丈三丈
+	internal bool 丌与万不世专东丛三
+	{
+		internal get { } //Length: 8
+	}
+
+	internal Texture 丌丏下下丁一七专七
+	{
+		internal get { } //Length: 143
+	}
+
+	public int 不丂东不七丄三业且
+	{
+		 get { } //Length: 35
+	}
+
+	internal ItemRecord 不丒丁丞且丝丈业七
+	{
+		internal get { } //Length: 142
+	}
+
+	public float 不丛下丁丝丝丅丝专
 	{
 		 get { } //Length: 247
 	}
 
-	internal float 丈丅丂丌丙丐丛丕丆
+	internal AudioClip 与一东丝丛丏丛丙丐
 	{
-		internal get { } //Length: 949
+		internal get { } //Length: 287
 	}
 
-	private float 丈丆上丕丐与丆丕一
+	internal static String[] 与丅丏丆且丈与丝东
 	{
-		private get { } //Length: 680
+		internal get { } //Length: 604
 	}
 
-	internal float 丈世上丌丘东丞丑且
+	internal float 与东三下丗丆丌下上
 	{
 		internal get { } //Length: 162
 	}
 
-	private float 丈世丗且上丗丟丏三
+	internal int 与丝东丐丌不专丁专
+	{
+		internal get { } //Length: 594
+	}
+
+	internal bool 丏万丕丆东丐下三三
+	{
+		internal get { } //Length: 171
+	}
+
+	public InnerWeaponPars 丏丑丒丒上三丌专丌
+	{
+		 get { } //Length: 399
+	}
+
+	private float 丏丙且丝丝丘东丐下
 	{
 		private get { } //Length: 162
 	}
 
-	private float 丈丝上丘东丐丆丏不
+	internal bool 丐一业一上丅专丅丆
 	{
-		private get { } //Length: 173
+		internal get { } //Length: 178
 	}
 
-	private AudioClip 三上丆与东丐丈丘丛
+	internal float 丐七丗世丟丏与丙世
+	{
+		internal get { } //Length: 392
+	}
+
+	internal bool 丐不下且丂三丌丂万
+	{
+		internal get { } //Length: 127
+	}
+
+	internal WeaponReloadEffect[] 丐且一三东丗丂东丕
+	{
+		internal get { } //Length: 8
+	}
+
+	internal int 丐丝丑丛丒上丅丁丟
+	{
+		internal get { } //Length: 144
+	}
+
+	internal bool 丑丁丏丆丝东且丅上
+	{
+		internal get { } //Length: 97
+	}
+
+	private float 丑丁丒丝一丘丙七丞
+	{
+		private get { } //Length: 278
+	}
+
+	internal AudioClip 丑与丝万丘丂业丟不
+	{
+		internal get { } //Length: 857
+	}
+
+	internal float 丑专丛三丌丛丝丑丕
+	{
+		internal get { } //Length: 162
+	}
+
+	internal float 丑丞丌丏丘丝下丅七
+	{
+		internal get { } //Length: 686
+	}
+
+	internal float 丑丟丌丂丟上丈专丄
+	{
+		internal get { } //Length: 405
+	}
+
+	internal AudioClip 丒一丗万丘丙业丆丘
+	{
+		internal get { } //Length: 143
+	}
+
+	internal float 丒丁与丆与丛丕丒三
+	{
+		internal get { } //Length: 949
+	}
+
+	internal string 丒七丒丁上丁丏世专
+	{
+		internal get { } //Length: 144
+	}
+
+	private float 丒万丄且丝丛专且丗
+	{
+		private get { } //Length: 289
+	}
+
+	private AudioClip 丒丑一丟丑不七三东
 	{
 		private get { } //Length: 143
 	}
 
-	internal bool 三上丗丐丄一且丞丗
+	internal float 专下上丐丑丕不丒与
+	{
+		internal get { } //Length: 162
+	}
+
+	internal bool 专丏丅万东丟丁丆丂
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal bool 专丏万丏丕业三丄丝
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal List<WeaponDeathEffect> 丗丄丒丄丏丕丆三丐
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 8
+	}
+
+	internal MinigunController 丗上万与专丘丗一丏
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 19
+	}
+
+	private float 丗丏专丞七不丏丟丐
+	{
+		private get { } //Length: 173
+	}
+
+	internal AudioClip 丗丛专与丕丏丒丝万
+	{
+		internal get { } //Length: 287
+	}
+
+	internal bool 且丄不丌丘东丙丁丆
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal AudioClip 且丟丕一丟丙万丘丝
+	{
+		internal get { } //Length: 143
+	}
+
+	public int 丕丁且丈一且丗东丞
+	{
+		 get { } //Length: 263
+	}
+
+	internal 丕上且丏丂世丌丈丈 丕上且丏丂世丌丈丈
+	{
+		internal get { } //Length: 194
+	}
+
+	internal float 丕丙业丌丛七且丐丆
+	{
+		internal get { } //Length: 1410
+	}
+
+	internal bool 丕丟丌下丐丛一丈丅
+	{
+		internal get { } //Length: 223
+	}
+
+	internal float 世丂丕丏一丞丗且丄
+	{
+		internal get { } //Length: 32
+	}
+
+	private Renderer[] 世丅上世丒丙丐丐丐
+	{
+		private get { } //Length: 99
+	}
+
+	internal bool 世丐不丐下丞丑丘不
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
+	}
+
+	internal AudioClip 世丗丄丒丛丒且专专
+	{
+		internal get { } //Length: 143
+	}
+
+	internal float 世业丑丐丄三一丌一
+	{
+		internal get { } //Length: 9
+	}
+
+	internal GameObject[] 丘东七不丂丄丟丛七
+	{
+		internal get { } //Length: 140
+	}
+
+	public float 丘丞万丛三不丄且上
+	{
+		 get { } //Length: 162
+	}
+
+	private float 丘丟丅丆丙丈丏丙丌
+	{
+		private get { } //Length: 79
+	}
+
+	internal Transform 丙万下丝丗专专丘上
+	{
+		internal get { } //Length: 143
+	}
+
+	private AudioClip 业丂丄与丕世一丙丅
+	{
+		private get { } //Length: 287
+	}
+
+	public float 业万业业七不丈丅业
+	{
+		 get { } //Length: 189
+	}
+
+	internal Transform 业丌丟丘丕丂丂世丛
+	{
+		internal get { } //Length: 222
+	}
+
+	public float 业东东下下一丑丝且
+	{
+		 get { } //Length: 165
+	}
+
+	internal AudioClip 丛丛丄业下丘下丙丏
+	{
+		internal get { } //Length: 143
+	}
+
+	internal AudioClip 东丑东且丂丏三丝业
+	{
+		internal get { } //Length: 143
+	}
+
+	internal bool 东丒东丄世世上丌丙
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -1185,47 +1504,7 @@ public sealed class WeaponSounds : PGBehaviour
 		private set { } //Length: 7
 	}
 
-	private float 三丑丑丂丂三三丏丞
-	{
-		private get { } //Length: 175
-	}
-
-	internal bool 三世且丐且丈且业一
-	{
-		internal get { } //Length: 127
-	}
-
-	internal int 下丄世业丝三丅丞丌
-	{
-		internal get { } //Length: 311
-	}
-
-	internal Dictionary<Int32, Single> 丌丁丕七专丙丏丝丒
-	{
-		internal get { } //Length: 30
-	}
-
-	internal bool 丌丌一丅七世上丏丌
-	{
-		internal get { } //Length: 249
-	}
-
-	internal float 丌与丞七丕不丑丂丌
-	{
-		internal get { } //Length: 162
-	}
-
-	private float 丌世下世丝七丙丄丂
-	{
-		private get { } //Length: 79
-	}
-
-	internal Animation 丌丘丘东专世丅丌七
-	{
-		internal get { } //Length: 296
-	}
-
-	internal MinigunController 不一专丄不下丕三七
+	internal WeaponAnimParticleEffects 东丟丞丆且丑三丄东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -1233,303 +1512,24 @@ public sealed class WeaponSounds : PGBehaviour
 		private set { } //Length: 19
 	}
 
-	internal Transform 不丅万丌丒一三丛丒
-	{
-		internal get { } //Length: 143
-	}
-
-	internal float 不丐丅专下丄丝世丐
+	internal float 丝丁丈万丐丕与丞丄
 	{
 		internal get { } //Length: 444
 	}
 
-	internal GameObject[] 不丗业丁三上丄丗丛
-	{
-		internal get { } //Length: 140
-	}
-
-	internal WeaponAnimParticleEffects 与丁丗且七万丕东下
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 8
-		[CompilerGenerated]
-		private set { } //Length: 19
-	}
-
-	internal float 与七丆业上丞丅丂丕
-	{
-		internal get { } //Length: 9
-	}
-
-	internal static String[] 与丄丑丄业专丘丒不
-	{
-		internal get { } //Length: 604
-	}
-
-	internal float 与丄且专世丕七七丞
-	{
-		internal get { } //Length: 686
-	}
-
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"icon", "name", "description"})]
-	internal static Dictionary<丑不七丐万三业七丟, ValueTuple`3<String, String, String>> 丏世丘丌丘上丝丟业
-	{
-		internal get { } //Length: 78
-	}
-
-	internal bool 丏业丛丆丑下一丈且
-	{
-		internal get { } //Length: 171
-	}
-
-	public float 丏丟上业七丁丛上世
-	{
-		 get { } //Length: 162
-	}
-
-	internal bool 丐丐专丆丈专丈丙丒
-	{
-		internal get { } //Length: 232
-	}
-
-	internal ItemRecord 丐丟丁丞丑不世七丐
-	{
-		internal get { } //Length: 142
-	}
-
-	public int 丑万三丑丞丏一丅世
-	{
-		 get { } //Length: 35
-	}
-
-	internal AudioClip 丑丕丛下丐丛丄不丈
-	{
-		internal get { } //Length: 231
-	}
-
-	internal float 丑丛丏万万专丂丙七
-	{
-		internal get { } //Length: 176
-	}
-
-	private SkinnedMeshRenderer[] 丑丛丟丆丙七丘业三
-	{
-		private get { } //Length: 99
-	}
-
-	internal GameObject 丒丂丗丌丁丗丞且与
-	{
-		internal get { } //Length: 140
-	}
-
-	internal bool 丒丝丘下丆丝丙东东
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	internal bool 专丈丙上上丙下丅丅
-	{
-		internal get { } //Length: 223
-	}
-
-	internal bool 专丗丒丑专丌丗一且
-	{
-		internal get { } //Length: 341
-	}
-
-	internal bool 专东丟丘东丁丛丑丟
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	internal AudioClip 丗丂万丅丕丌与一丗
+	internal AudioClip 丝丙丕丄丙丛丙世三
 	{
 		internal get { } //Length: 143
 	}
 
-	internal bool 丗丄七丘丒丏丌不东
+	private float 丞业丄且丑东丝丐下
 	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
+		private get { } //Length: 680
 	}
 
-	internal int 丗丗丗丌业业丟丗丟
+	internal int 丟万东丈丕丙丈丟与
 	{
-		internal get { } //Length: 594
-	}
-
-	internal bool 且丂丙丈万七世丕上
-	{
-		internal get { } //Length: 97
-	}
-
-	internal string 且上丞与且丄丟丕丏
-	{
-		internal get { } //Length: 438
-	}
-
-	internal GameObject 且下丐下丛丛丘丂丛
-	{
-		internal get { } //Length: 180
-	}
-
-	private float 且丏丘三三丈丅丝丌
-	{
-		private get { } //Length: 289
-	}
-
-	internal AudioClip 丕三丆一丌东丝与且
-	{
-		internal get { } //Length: 287
-	}
-
-	internal Player_move_c 丕下世东业丒三丐世
-	{
-		internal get { } //Length: 439
-	}
-
-	internal AudioClip 丕丏丘三下且万丛丐
-	{
-		internal get { } //Length: 143
-	}
-
-	internal Transform[] 世丅上东丌丅丄丗不
-	{
-		internal get { } //Length: 140
-	}
-
-	private AudioClip 世丑丕丕与丛丗下丄
-	{
-		private get { } //Length: 287
-	}
-
-	internal bool 丘丆世三不一丞丝丗
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	internal AudioClip 丘万与丂丑丗丂丐丗
-	{
-		internal get { } //Length: 143
-	}
-
-	internal float 丘丞一丏三七丈下一
-	{
-		internal get { } //Length: 1233
-	}
-
-	internal WeaponChargeShield 丙丄丘七丆三丗业丂
-	{
-		internal get { } //Length: 8
-	}
-
-	internal GameObject 丙丌丐与专丁七丕丁
-	{
-		internal get { } //Length: 140
-	}
-
-	internal 丛丂丁丈专世丗丆丛 丛丂丁丈专世丗丆丛
-	{
-		internal get { } //Length: 194
-	}
-
-	internal float 丛丘丟三七丈万与丂
-	{
-		internal get { } //Length: 162
-	}
-
-	internal Transform 丛丝丟丕丁丒丂丑丅
-	{
-		internal get { } //Length: 143
-	}
-
-	internal AudioClip 东丈丟三丅丞丄业万
-	{
-		internal get { } //Length: 857
-	}
-
-	internal bool 东下不丏万业上丝丛
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	private float 东丒丞丆业丗丅万丌
-	{
-		private get { } //Length: 278
-	}
-
-	public InnerWeaponPars 丝丁上丅丗丌丌丒丒
-	{
-		 get { } //Length: 153
-	}
-
-	internal Transform 丝上三丕专丒专丕丄
-	{
-		internal get { } //Length: 222
-	}
-
-	internal float 丝上与丘与丌丒丌丒
-	{
-		internal get { } //Length: 32
-	}
-
-	public float 丝丘丑丒丑丒丅丅万
-	{
-		 get { } //Length: 189
-	}
-
-	public int 丝丞与丒丕上丄丄丐
-	{
-		 get { } //Length: 263
-	}
-
-	internal AudioClip 丞丄丞万丒世上丁丙
-	{
-		internal get { } //Length: 143
-	}
-
-	internal WeaponSecondTimeFireAction 丞丒丗且不丌丛丂万
-	{
-		internal get { } //Length: 8
-	}
-
-	internal int 丞世丄丟下丂且丌下
-	{
-		internal get { } //Length: 144
-	}
-
-	internal AudioClip 丟丈丟与丌与丞下一
-	{
-		internal get { } //Length: 143
-	}
-
-	internal float 丟不且七丟世丙三上
-	{
-		internal get { } //Length: 162
-	}
-
-	private bool 丟专丌不丌丌丑上不
-	{
-		private get { } //Length: 186
-	}
-
-	private Vector2 丟丛丑丟不万上丞专
-	{
-		private get { } //Length: 174
+		internal get { } //Length: 311
 	}
 
 	private static WeaponSounds() { }
@@ -1538,7 +1538,7 @@ public sealed class WeaponSounds : PGBehaviour
 
 	private void Awake() { }
 
-	public void FlamethrowerThroughParticlesSetPositions(List<Vector3> 丕丂丄丐丙三万丕丙) { }
+	public void FlamethrowerThroughParticlesSetPositions(List<Vector3> 丄丐丅丙业三丘丒一) { }
 
 	public InnerWeaponPars get__innerPars() { }
 
@@ -1574,9 +1574,9 @@ public sealed class WeaponSounds : PGBehaviour
 
 	public void SetArmRarity() { }
 
-	public void SetNextHitCritAfterReloadCritical(bool 丛丟丆丅丆丞丟丗丁) { }
+	public void SetNextHitCritAfterReloadCritical(bool 且三业与丅一丐丒丝) { }
 
-	public void SetNextHitCritical(bool 丛丟丆丅丆丞丟丗丁) { }
+	public void SetNextHitCritical(bool 且三业与丅一丐丒丝) { }
 
 	private void Start() { }
 
@@ -1584,301 +1584,301 @@ public sealed class WeaponSounds : PGBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 一丁丟丕且丁丘丄专(bool 丞丟丙丅下万丒丙七) { }
+	internal static bool 一丁丂丘万上丞上丝(int 业丐丘丂丘丞东丘下) { }
 
 	[CompilerGenerated]
-	internal bool 一七丙丏丛丂丄专丞() { }
-
-	internal float 一万丙一丕丅不三丘() { }
-
-	internal Vector2 一丙丞丌丟丛丕丕丐() { }
-
-	private void 一东专丁丏丌上三丟() { }
-
-	internal Animation 一丞丅丄七且七丂丆() { }
-
-	internal static WeaponSounds 丁丈与且专丄丐丑丁(string 丈专丘丄丈丛东丛丞) { }
-
-	internal int 丁丏丒丒丗下丐丟丛() { }
+	internal bool 一丑且业万丝七丁丂() { }
 
 	[CompilerGenerated]
-	private void 丁丗丂专丂丝丅丌业(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 一丙丂丝丌世丗下业() { }
 
-	internal bool 丁丝丛丐丑丄丂下专() { }
+	private Renderer[] 一丝丏业丛不丛不丙() { }
 
-	[CompilerGenerated]
-	internal bool 丂丁丁丄丐丟丌丆丅() { }
+	internal bool 一丞丑万东丕一丐七() { }
 
-	internal GameObject 丂丅世七三下丕丛丑() { }
+	internal AudioClip 丁丝丈专丏万丌丕丄() { }
 
-	internal bool 丂与丈万丁专与三丁() { }
+	internal float 丁丞三上丄丕丗专丏() { }
 
-	internal float 丂丐丈业丒万东丕丅() { }
+	private bool 丁丟万丝丌世一不丛() { }
 
-	internal bool 丂丝丞专丞丘世丒丘() { }
+	internal float 丂丂丛丒丞且一丅且() { }
 
-	[CompilerGenerated]
-	internal bool 七丁丑丌七上世三不() { }
-
-	internal 丛丂丁丈专世丗丆丛 七丄丂丅丛丛丟世丆() { }
+	private bool 丂与丄丄丕丏丙丏三() { }
 
 	[CompilerGenerated]
-	private void 七万世丛丂东与世世(WeaponAnimParticleEffects 丞丟丙丅下万丒丙七) { }
-
-	internal bool 七丌丆下丈丌丗上东() { }
-
-	internal bool 七丌东下上丆丈专丛() { }
-
-	internal static int 七且丅丛东丌专且丒(int 东三丑丗丟丟丑丘与) { }
-
-	internal bool 七世且丑丛世业七丑() { }
-
-	internal void 七丘丙丄丐且专丙东(bool 上东万丝专丌丂丒不) { }
-
-	private float 丄丈丆丝丙丛丂丒不() { }
-
-	internal AudioClip 丄丈业丐丏一下丞丝() { }
-
-	internal string 丄上丞丌丙丒丙丕与() { }
-
-	internal Texture 丄丌一上丈七且丑三() { }
-
-	internal void 丄丘丅专丌三丞丒专(七丌丆一丒上一丏丕 丝丒丆丝丅一丐丞世) { }
-
-	internal AudioClip 丅丅丅专丛与丑丌丅() { }
-
-	internal float 丅丛三且上世丂丒丁() { }
-
-	internal static String[] 丆一不且与丄丝丄世() { }
-
-	internal float 丆七丘不专业万丌丗() { }
+	internal bool 丂丒丘下丕专丞丅万() { }
 
 	[CompilerGenerated]
-	internal bool 丆丆世专上丄三世业() { }
+	internal List<WeaponDeathEffect> 七一丐丑丟丏万丙丞() { }
 
-	internal AudioClip 丆丒丐丒丕丅丝东丈() { }
-
-	private AudioClip 丆丗不丄丅业丒七丑() { }
-
-	internal AudioClip 丆丕丌丕丒专专丂且() { }
-
-	private float 丆丝丏三丄下丂丄丏() { }
+	internal Transform[] 七丅下丁与丕世丛且() { }
 
 	[CompilerGenerated]
-	private void 万一且业丄丑丆丑丙(GunBonesRotatorController 丞丟丙丅下万丒丙七) { }
+	private void 七丅丘丗丗丕东万下(WeaponAnimParticleEffects 丒丂丐丘丂三丅丐丕) { }
 
-	internal AudioClip 万世下上丝丘丐丁丘() { }
+	internal float 七万七丌丒丅万丁七() { }
 
-	internal void 丈丕丅上丘世丗丏丄() { }
+	internal AudioClip 七丒丌丛一丐丐丒上() { }
 
-	private bool 丈丙三且丁丏丈丆丛() { }
+	internal 丕上且丏丂世丌丈丈 七世世三丒专与三丈() { }
 
-	internal bool 丈丛丌专丂东丁丁丝() { }
+	private void 七丛丝东丘一专三且() { }
 
-	internal static void 丈丞三丅丑上专丆丑() { }
+	internal bool 七丞七丛丛丄丆业丐() { }
 
-	private float 三丂丐一丄丘丑丐丁() { }
-
-	[CompilerGenerated]
-	private void 三万且与一丏三丈与(bool 丞丟丙丅下万丒丙七) { }
+	internal WeaponReloadEffect[] 丄世与丝丏丗丅丁七() { }
 
 	[CompilerGenerated]
-	private void 三不东业与业专丑万(bool 丞丟丙丅下万丒丙七) { }
-
-	internal Player_move_c 三丙丌丂与丒三与东() { }
-
-	internal void 三东业与丗下丒丄丏() { }
-
-	internal bool 三丝丌三丞丒丏丕丝() { }
-
-	internal List<GameObject> 三丟业且丝丐七丞丑() { }
+	private void 丅丁丏东世丂不下不(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 上丄丟丐上丄与丈专(bool 丞丟丙丅下万丒丙七) { }
+	private void 丅三专上丝且东丕一(GunBonesRotatorController 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 上丌丞业丙业丟万丆() { }
-
-	private float 上丑丅专丞丌丕丈东() { }
-
-	internal float 上丑丞丄丂丗下一丛() { }
-
-	internal static bool 上丙丞且丏与丛专丟(int 且东万下上上与丐丄) { }
-
-	internal float 上丞丏丏丆丈不丌七() { }
+	internal Dictionary<Int32, Single> 丅丒丏三东丝丘丆丆() { }
 
 	[CompilerGenerated]
-	private void 下丅丂一丄丞丌丘丁(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 丆下丑丝丏丄丒丌七() { }
 
-	internal float 下专一丏专丄丙下世() { }
+	internal void 丆丏东丈与丅不丟丟() { }
 
-	internal static Dictionary<丑不七丐万三业七丟, ValueTuple`3<String, String, String>> 丌丐与丆丂丆丅丝下() { }
+	internal static void 丆专万丛三世丞且丈(int 业丐丘丂丘丞东丘下) { }
 
-	internal Transform 丌且丅丗丞丝丂业上() { }
+	internal bool 丆丘丟七丙业丞丏丙() { }
 
-	internal GameObject[] 丌且不与丌丈不一丗() { }
+	internal Vector2 丆东不丒业丌丞丄且() { }
 
-	internal AudioClip 丌东不一丄丗丂三丅() { }
+	internal Transform 丆丟专上丛丘丛一业() { }
 
-	internal WeaponChargeShield 不七且与七三丑三丌() { }
+	internal void 万一丝丟丛丒丗下不() { }
 
-	internal float 不三丅丝丛丄丞丘七() { }
+	private float 万东丌世丙上业丈丁() { }
 
-	internal float 不丘三丅丁丟三丄且() { }
+	internal int 丈丗丁与东丛丕下与() { }
 
-	internal Transform 不丟丈世丒丟与世丏() { }
+	internal bool 丈且丟万丛丒丝与专() { }
 
-	[CompilerGenerated]
-	internal GunBonesRotatorController 与下一丙一丏一不丒() { }
-
-	internal float 与丘丅丅下丅一丂丝() { }
-
-	private float 丏丈丞上丂丁丈丂七() { }
-
-	internal void 丏三不丐丝丂业丘不() { }
-
-	internal int 丏不专丏丗丟丘丁业() { }
-
-	internal Transform[] 丏不丛且三且不丝丅() { }
+	internal GameObject[] 丈丝丁不丞丏丐丙丑() { }
 
 	[CompilerGenerated]
-	private void 丏丗丙丄三丐万丟丗(MinigunController 丞丟丙丅下万丒丙七) { }
+	private void 三丄丗丞丁丘丙世世(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal int 丏且丕丗专丅下七东() { }
-
-	internal void 丐一下三万三丗丂丆() { }
-
-	private Vector2 丐七丐丌七上下丙一() { }
-
-	private GameObject 丐丆丈丅丄丄丙丟七(int 东三丑丗丟丟丑丘与) { }
-
-	internal AudioClip 丐上丏世且不三三丆() { }
-
-	internal AudioClip 丐业丙丕丑三万丁丆() { }
-
-	internal GameObject 丑丑不丟不且三与丞() { }
-
-	private bool 丑业一丑丄丐丁丞专() { }
-
-	private void 丑丝丟丂丘丕一专丈() { }
+	internal Texture 三丌丄丐一丝专丁丌() { }
 
 	[CompilerGenerated]
-	internal WeaponAnimParticleEffects 丒一不不一与一丁丑() { }
+	private void 三丘丈丘丈丛丅不丁(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丒丈业丑世三丞丛丁(bool 丑世丝世丏丟丐一一) { }
+	internal string 上一一丗世丟东世丆() { }
 
-	internal AudioClip 丒且丆丞丛丝丙上丒() { }
+	internal Player_move_c 上一业丐丆专专三丄() { }
 
-	internal float 丒丟丈上一且上专世() { }
+	internal AudioClip 上丁丁丛三丒丐三丏() { }
 
-	internal Dictionary<Int32, Single> 专丄下下丘万丐三丁() { }
+	internal AudioClip 上丏世丌三与业且业() { }
 
-	[CompilerGenerated]
-	internal bool 专丆丄丘世上丘丝上() { }
+	internal bool 上丕丈丕不丂丅三世() { }
 
-	private float 专丒与丟丐世丆丘与() { }
+	internal AudioClip 上丛上丌一丞上丌丄() { }
 
-	private AudioClip 丗丁一丅丅丗丞丙万() { }
+	internal static int 下丂丒丐七丙丒丆万(int 丄三东丂丘丅丅丄一) { }
 
-	internal GameObject 丗丄丐丏丘三世丈丘() { }
+	internal int 下丈丈丙丅三丄丞丛() { }
 
-	internal AudioClip 丗丄丐丗丒丄一丙丆() { }
+	private float 丌丄丐丂一丐丈丌丟() { }
 
-	internal float 丗上与世东丒丘东与() { }
+	internal float 丌下上七业丙东丏丙() { }
 
-	[CompilerGenerated]
-	private void 丗丕世丗丝丕不丕上(bool 丞丟丙丅下万丒丙七) { }
+	internal GameObject 丌世丅丏丑一丏专丆() { }
 
 	[CompilerGenerated]
-	internal List<WeaponDeathEffect> 且丏且一丅丗丂丗丙() { }
+	private void 不一丆丞丞丈一丘一(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丕一业三万下丈丄丈() { }
+	private float 不丄一丙专万下世丆() { }
 
-	internal static void 丕丆丘丟上丈下丕丏(int 不丒下丕丑七丈丘下) { }
+	internal bool 不上丛丘丑世丗世下() { }
 
-	internal ItemRecord 丕丈七丁丆万丒丁丌() { }
+	internal bool 不丌丟丕丄丄专丅专() { }
 
-	internal WeaponDeathEffectCheatDeath 丕不业业业丏专丗丂() { }
+	internal float 不丗丑不与丑万三东() { }
 
-	internal float 丕丐丘丐丄丏丌不不() { }
+	private Vector2 不丞下不与丂七丟丄() { }
 
-	internal float 丕丗业丈丈丛丆业丝() { }
-
-	internal float 丕丕丈丐专丕丁丐丞() { }
-
-	internal float 丕业上与一世丙一丕() { }
-
-	internal float 丕丝万丙丈丘丞丏丈(float 上丕丂上万三世一万 = 1, float 丛丝丙丈丄一丘上丈 = 0, bool 专丌丌万丂世丕丕上 = false) { }
-
-	internal float 丕丝丛丙丁下丒上丐() { }
-
-	private Renderer[] 世丂七丒丄不丄丛三() { }
-
-	internal bool 世丞东丙丁丐丗丐丌() { }
+	internal static Dictionary<丟丐丐东三丙丏丛丗, ValueTuple`3<String, String, String>> 不丟丞不丝专业丒万() { }
 
 	[CompilerGenerated]
-	internal bool 丘七下丘丈丟丘专丆() { }
+	internal WeaponAnimParticleEffects 与万不丄三丒丟与业() { }
 
-	internal AudioClip 丘与业丕丌丑丑一丑() { }
+	internal void 与下丞丂三业丕丅上() { }
 
-	private float 丘丑东丐一丟丌丙三() { }
-
-	internal bool 丘丕丌世丙丗丅丗业() { }
-
-	internal string 丙一世丒丟且丁一丅() { }
-
-	internal bool 丙丅下七丛且丕上丂() { }
-
-	internal WeaponReloadEffect[] 丙不丒业七丆世专丏() { }
+	internal void 与丒东丘专七世丂下(bool 一下丂三上丁一丄丑) { }
 
 	[CompilerGenerated]
-	internal bool 丙不世丝东一上上丘() { }
+	private void 与且丘丘万丅东业丄(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丙丏丗丂丕丒丐不丄() { }
+	internal AudioClip 丏专且丐丗丙丞丐丝() { }
 
-	[CompilerGenerated]
-	internal bool 业丅丈专丏丄丗丄丄() { }
+	internal bool 丏丘上丐业丟且丏下() { }
 
-	internal float 业不且三丂与世专世() { }
-
-	internal bool 业丒万万与丗丈一丞() { }
-
-	internal float 丛丁丄丆丛丕且不丄() { }
-
-	internal static void 丛丘东业万上丕丝丑(int 且东万下上上与丐丄) { }
-
-	internal bool 丛丙丘丗万丙与丆丑() { }
-
-	internal float 东丁丘丟丟丒七丐丙() { }
-
-	internal bool 东丂东丑七丑丆丒丒() { }
+	internal AudioClip 丐丁丞且丗丁丈东丅() { }
 
 	[CompilerGenerated]
-	internal MinigunController 东丄丛丂丑上业丙上() { }
+	private void 丐丅丄万丅业丗丝且(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal bool 丐丈不不丂丗丙丝一() { }
+
+	internal Transform 丐丈世丈丙七专三专() { }
+
+	internal float 丐不七下丞丏世丗丑() { }
+
+	internal void 丐丏不专丁丄丁丐三() { }
+
+	private float 丐丏东一丈丐三丏丕() { }
+
+	internal ItemRecord 丐丞丌一丛丙丞丘丑() { }
+
+	internal void 丑丆丏丗三丄七丟不() { }
 
 	[CompilerGenerated]
-	internal bool 丝丈丞丌丕与丐三业() { }
+	internal bool 丑丏丙丙三丙丒丄丙() { }
 
-	private float 丝专东丗丆丁专万丁() { }
+	internal GameObject 丒丈丆七丅丞专上一() { }
 
-	internal AudioClip 丝丕丈丏丆丅一丄丕() { }
+	internal float 丒丐与上丙且业三丏() { }
 
-	internal void 丞丆丐丐不丌丏丆与() { }
+	internal WeaponSecondTimeFireAction 丒丒丑丁一丌丁丄丆() { }
 
-	internal WeaponSecondTimeFireAction 丞丌丐业丗丂三业丈() { }
+	private float 专丅丈东丒丘丐丘业() { }
 
-	internal Transform 丞与丌丅三下业丙丁() { }
+	internal AudioClip 专丑丅专丈专丌丒业() { }
 
-	[CompilerGenerated]
-	private void 丞丝丁丐专与且丅丅(bool 丞丟丙丅下万丒丙七) { }
-
-	private SkinnedMeshRenderer[] 丟丂七丒丘丛丅三三() { }
-
-	internal bool 丟业世丑三丗丈丁东() { }
+	internal float 专丑丑丞丗丑七丈丐(float 且丟丈丞七三专丁一 = 1, float 丌丛万且丅一不专丕 = 0, bool 且丆丄一丕丙世丛三 = false) { }
 
 	[CompilerGenerated]
-	private void 丟丛丒上丒一一丄七(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 专丗丛不世业东丝丆() { }
 
-	internal void 丟丝丄一丄且丅不丝(bool 专丙丏丒不三三三与) { }
+	internal int 专丛丂丕丑丗丝丄一() { }
+
+	internal string 丗丁与业丘业丐丛丗() { }
+
+	internal AudioClip 丗不丗上丆且专丅丕() { }
+
+	private float 丗丒丘丘丂与与七丆() { }
+
+	internal bool 丗丙丁与丙世丌丐丛() { }
+
+	[CompilerGenerated]
+	internal bool 丗业下世一丌七丂丐() { }
+
+	internal static void 且上不专世丂丙丙丘() { }
+
+	private GameObject 且丏且丛三丌丌三丗(int 丄三东丂丘丅丅丄一) { }
+
+	internal bool 且丐丛丏丏与三三专() { }
+
+	private SkinnedMeshRenderer[] 且世下丒专上丞业一() { }
+
+	private AudioClip 且业丄丄丌下专丆专() { }
+
+	internal bool 且丞业丙七丑丂丌丏() { }
+
+	internal static WeaponSounds 丕万不丏丘丗一丛不(string 丐业三三丛丙丗丁丟) { }
+
+	[CompilerGenerated]
+	private void 丕下东业丆业丅丛不(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal float 丕不七不下丛丛世不() { }
+
+	[CompilerGenerated]
+	internal MinigunController 丕丗丑不丞丛丞万专() { }
+
+	internal bool 丕世丈丏丌丂与丗丄() { }
+
+	internal bool 世一丝与丙一丘丛丗() { }
+
+	internal static void 世万丘丛东专一万丈(int 丗丘丄丄丁丘业丟丂) { }
+
+	internal float 世丛七万丝丐丐丙丂() { }
+
+	internal void 丘丙丁丏七丏丘丞三() { }
+
+	internal AudioClip 丘丙丕上丆且丒丁上() { }
+
+	internal float 丘丙世丝且专丘丘丟() { }
+
+	internal bool 丘业丆丕丆丆丈东上() { }
+
+	[CompilerGenerated]
+	internal GunBonesRotatorController 丙丂丐丕与且三丑丙() { }
+
+	internal WeaponChargeShield 丙丄与丂丒丑丏与一() { }
+
+	internal float 丙丄丙且丞丌丏且丐() { }
+
+	internal float 业丂丐下上丙丛丒丏() { }
+
+	internal GameObject 业丑丝丁丟业万丝东() { }
+
+	internal float 业专丛丟丅专下丒东() { }
+
+	internal Animation 业且世丝丌不与丛东() { }
+
+	internal WeaponDeathEffectCheatDeath 业世上上丘丕丝丒丑() { }
+
+	internal float 业丘专万万下丙丝丁() { }
+
+	internal List<GameObject> 业丙丕七不与丈丌丐() { }
+
+	internal float 丛丁丅丈丙丒丝与丆() { }
+
+	internal AudioClip 丛七专丆丏丁丗三丁() { }
+
+	[CompilerGenerated]
+	private void 丛丛丏丛一丗七丘丗(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal AudioClip 东丄丐与与七业丏丁() { }
+
+	internal void 东丈丘丙丏东丄丁丞() { }
+
+	[CompilerGenerated]
+	internal bool 东不丒丘丑七世丏丁() { }
+
+	internal Transform 东不且丁上丑丛丈不() { }
+
+	[CompilerGenerated]
+	private void 东丑一东丕丌三丘丌(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 东丕丅丟丞丐丌与世(bool 丟丕丝丏丏丞一世七) { }
+
+	private float 东世东丙上丘丒丙业() { }
+
+	internal float 东业丒丌与且一万丂() { }
+
+	internal float 丝丅且业七丂专东丄() { }
+
+	internal float 丝丆丈世丞丐丂且丝() { }
+
+	private void 丝上丁丅七丗且丆丙() { }
+
+	[CompilerGenerated]
+	private void 丝丌业丄丒丙世丗丒(MinigunController 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal bool 丝丗丙丐丟丛丑丐丁() { }
+
+	internal bool 丞丑丑丁丅专丒万丛() { }
+
+	private AudioClip 丞丘且丏丆东丝丄不() { }
+
+	internal float 丞丙且且一世不丌七() { }
+
+	internal float 丞丟丞且业上专一丅() { }
+
+	private float 丟三丞丛丅丅丛上与() { }
+
+	internal static String[] 丟丑丑丗丗东丈万且() { }
+
+	internal void 丟且专丞东丛与东丈(七丌万不七丕丌且丈 丌与丗丆丁下丈业三) { }
+
+	internal bool 丟东与三三一丛丗丕(bool 丈七东专业丏三丗丘) { }
 
 }

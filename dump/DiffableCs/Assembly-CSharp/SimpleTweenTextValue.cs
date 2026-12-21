@@ -9,7 +9,7 @@ internal sealed class SimpleTweenTextValue : SimpleTween
 	[HideInInspector]
 	public string initial; //Field offset: 0x68
 
-	public UILabel 丙丒丒丗与万且万丌
+	public UILabel 业丅丌丝东丕丈丗丙
 	{
 		 get { } //Length: 141
 	}
@@ -22,10 +22,10 @@ internal sealed class SimpleTweenTextValue : SimpleTween
 
 	public virtual void SetInitial() { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三(float 丑丈丗东七丁东丁东) { }
+	internal void 丅丟丟丑三丞七丅与(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁) { }
 
-	internal void 丛丝丙东丝专丆一业(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且) { }
+	internal void 丅丟丟丑三丞七丅与(float 丘丞丏下且丛丒上丈, float 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }
 
-	internal void 丛丝丙东丝专丆一业(float 且丆丑不丄且丂东与, float 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, AnimationCurve 丈三丗万不丙丙一丝 = null) { }
+	protected virtual void 上下丞东丆丒丒丄三(float 丂与七万丄世丒丘七) { }
 
 }

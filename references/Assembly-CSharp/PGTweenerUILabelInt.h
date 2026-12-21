@@ -15,9 +15,9 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGTweenerUILabelInt"sv, "field"sv, "oneTickDuration"sv, "private float oneTickDuration; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
     {"PGTweenerUILabelInt"sv, "field"sv, "maxAnimationTime"sv, "private float maxAnimationTime; //Field offset: 0x64"sv, "[SerializeField]"sv, 14, 100},
     {"PGTweenerUILabelInt"sv, "method"sv, "PGTweenerUILabelInt"sv, "public PGTweenerUILabelInt() { }"sv, ""sv, 16, -1},
-    {"PGTweenerUILabelInt"sv, "method"sv, "丂且丑与东七丒东不"sv, "protected virtual void 丂且丑与东七丒东不() { }"sv, ""sv, 18, -1},
-    {"PGTweenerUILabelInt"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 20, -1},
-    {"PGTweenerUILabelInt"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(int 且丆丑不丄且丂东与, int 丌丆丆丘丞丁一丘且) { }"sv, ""sv, 22, -1},
-    {"PGTweenerUILabelInt"sv, "method"sv, "丟丕丟丑丒丂下万与"sv, "internal void 丟丕丟丑丒丂下万与(int 且丆丑不丄且丂东与, int 丌丆丆丘丞丁一丘且, float 丆丒丂上丌万丟丗丗, UILabel 丏丂与下一丏上丑丒, AnimationCurve 丈三丗万不丙丙一丝 = null) { }"sv, ""sv, 24, -1},
+    {"PGTweenerUILabelInt"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 18, -1},
+    {"PGTweenerUILabelInt"sv, "method"sv, "丌七丞丝丝与世上丐"sv, "protected virtual void 丌七丞丝丝与世上丐() { }"sv, ""sv, 20, -1},
+    {"PGTweenerUILabelInt"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(int 丘丞丏下且丛丒上丈, int 丟丛上丗三丒丗丘丁) { }"sv, ""sv, 22, -1},
+    {"PGTweenerUILabelInt"sv, "method"sv, "丘丑丆与专丘与丕丘"sv, "internal void 丘丑丆与专丘与丕丘(int 丘丞丏下且丛丒上丈, int 丟丛上丗三丒丗丘丁, float 上丆丈丗且丝丙丞七, UILabel 七万丆东丒丂丐丈丂, AnimationCurve 上丑丕丌专丄不丐丕 = null) { }"sv, ""sv, 24, -1},
 }};
 }

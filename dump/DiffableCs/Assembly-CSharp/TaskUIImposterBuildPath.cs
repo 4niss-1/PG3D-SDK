@@ -11,16 +11,16 @@ internal class TaskUIImposterBuildPath : TaskUIImposterModeAbstract
 	public int currentIndexPoint; //Field offset: 0x8C
 	public AudioClip CheckPointClip; //Field offset: 0x90
 	public AudioSource audioSource; //Field offset: 0x98
-	private IMBuildPathPoint 丝一上丞丄丁丞东业; //Field offset: 0xA0
+	private IMBuildPathPoint 丟丌丛丌丛丐丞丑丑; //Field offset: 0xA0
 
-	private int 一丘上东专丑丅一丂
-	{
-		private get { } //Length: 107
-	}
-
-	private IMBuildPathPoint 七与丒丞丏业下丂丙
+	private IMBuildPathPoint 丄万丆万丝丛丅丂丐
 	{
 		private get { } //Length: 121
+	}
+
+	private int 丑丁一业一一上丄丗
+	{
+		private get { } //Length: 107
 	}
 
 	public TaskUIImposterBuildPath() { }
@@ -29,20 +29,20 @@ internal class TaskUIImposterBuildPath : TaskUIImposterModeAbstract
 
 	private void Update() { }
 
-	private IMBuildPathPoint 一一与上丙下一丆三() { }
+	private int 一丝丙三丘丏专世世() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	private void 丆丐丛万丂丁丛业丝() { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	private void 丒业丑世业丑丐丆丗() { }
 
-	private void 三丅不丁世丒丗丘丏() { }
+	private IMBuildPathPoint 专丁丁丌丙丄与丆专() { }
 
-	private void 下丟丂七丞丟万丛丒() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	private void 丌丒丙丛丈三专不丆() { }
+	private void 丝丗丆丛专丌丙丙丒() { }
 
-	private int 丙丛丄丛丆丅东丆七() { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
-	private void 丟丑丄丗丂不丙丂与() { }
+	private void 丞丆与丟一东丞丈不() { }
 
 }

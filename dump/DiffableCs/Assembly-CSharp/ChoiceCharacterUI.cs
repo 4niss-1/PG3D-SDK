@@ -2,18 +2,18 @@
 
 internal sealed class ChoiceCharacterUI : MonoBehaviour
 {
-	private enum 七丑丘丅丘丌业上丆 : byte
-	{
-		active = 0,
-		blocked = 1,
-		waiting = 2,
-	}
-
-	private enum 丞东丆丗业丘且七丅 : byte
+	private enum 丛业丘丁丛上丐丁丑 : byte
 	{
 		start = 0,
 		firstChoice = 1,
 		changeCharacter = 2,
+	}
+
+	private enum 丝三丄世丁不丗丐丅 : byte
+	{
+		active = 0,
+		blocked = 1,
+		waiting = 2,
 	}
 
 	[SerializeField]
@@ -60,29 +60,29 @@ internal sealed class ChoiceCharacterUI : MonoBehaviour
 	private UILabel playersReadyLabel; //Field offset: 0xC0
 	[SerializeField]
 	private UIGrid gadgetsGrid; //Field offset: 0xC8
-	private bool 丞丏丅专丗世丈且专; //Field offset: 0xD0
-	private bool 三丘上丒且七丂一丙; //Field offset: 0xD1
-	private int 丏丒丘丑丕丈丟业丞; //Field offset: 0xD4
-	private CharactersTracker 东业一丂丁一丝丙丙; //Field offset: 0xD8
-	private float 丗与丁业丙丌万丆不; //Field offset: 0xE0
-	private float 不丕七上专一东丗丕; //Field offset: 0xE4
-	private float 丟丝丝丛下丁业业不; //Field offset: 0xE8
-	private 且世丈万业丛业丈且 丑专丅丐丂丒一丘丁; //Field offset: 0xF0
-	private 丞东丆丗业丘且七丅 七丒丏丛世七三丂丈; //Field offset: 0xF8
+	private bool 且专丐丒三丁三丗丐; //Field offset: 0xD0
+	private bool 丑丅三丗上丕丁丒丛; //Field offset: 0xD1
+	private int 万丗丑丗丁业三万丑; //Field offset: 0xD4
+	private CharactersTracker 且丌丐丐丅丐且七丂; //Field offset: 0xD8
+	private float 业丂丁世丟丒丕丁丆; //Field offset: 0xE0
+	private float 且且丄七丝丌丆丏丁; //Field offset: 0xE4
+	private float 东东万下丄下不丟丁; //Field offset: 0xE8
+	private 丛丆丒丗专丙万丟丁 丄丛丞丗丗丗上丈丘; //Field offset: 0xF0
+	private 丛业丘丁丛上丐丁丑 丈三丒丕丅与东丕世; //Field offset: 0xF8
 
-	private UIBasicSprite 丌上丆东丝世专丗万
-	{
-		private get { } //Length: 119
-	}
-
-	private List<且世丈万业丛业丈且> 丑丟丟万丝丁上丏丕
+	private List<丛丆丒丗专丙万丟丁> 七业业丐丗不下三丛
 	{
 		private get { } //Length: 85
 	}
 
-	internal bool 丝丟丟业丅丄世丕三
+	internal bool 丑丆七丗丌丘丂丐丄
 	{
 		internal get { } //Length: 8
+	}
+
+	private UIBasicSprite 丗三丝业上专业丟不
+	{
+		private get { } //Length: 119
 	}
 
 	public ChoiceCharacterUI() { }
@@ -93,54 +93,54 @@ internal sealed class ChoiceCharacterUI : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丁丐丏丗丒丁丑与且() { }
+	internal bool 一东丟一东丌丏丟丘() { }
 
-	private void 丂丘丆丗丐万丈业万(bool 专丙丏丒不三三三与) { }
+	private void 丆丅丏东丒丑业万一() { }
 
-	private void 丆丞丟不与丞上七三(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 万与丒丈丞丗丄且丗() { }
 
-	private void 万一丐不丈七丂丝丞() { }
+	private void 丈七丅七丈丘上七世() { }
 
-	private void 万丗丐丐专丅丕丈丐() { }
+	private void 丌且丘世丞丂万丒丂(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 丈丌丝丄丆业七三丄() { }
+	private void 不且丑上且业丕丄丞(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private void 三丆丈丌专三丟丛不() { }
+	private void 与丈下专丐且丌丕七() { }
 
-	internal void 上上与丛专丏丒丆业(CharactersTracker 东业一丂丁一丝丙丙) { }
+	internal void 丐丈丐一且丌丟世上(float 丁丛业丛东丁不丛丟) { }
 
-	private void 下丅专丞丘丟三丕丙() { }
+	private void 丐丞丘上丄东丙万丌(CharacterCell 世上丑丅丛七丏七丂) { }
 
-	private void 下业且下丘丝丙七丕(bool 丞丟丙丅下万丒丙七) { }
+	private void 丑丗且丘丁丂丄且丆() { }
 
-	private void 不丞世丅七万世丝丕(七丑丘丅丘丌业上丆 丒丕三丗七且丑丄且) { }
+	private void 丑东丌上丙一且丐七(bool 丟丕丝丏丏丞一世七) { }
 
-	internal void 丏丁丑专丑七丕丌丆(float 上丑三丒丈专丞世丅) { }
+	private void 丒世丌一丛丝丈丝世() { }
 
-	private void 丒丟且且丕七上丆丂(int 丑丝丗上丙丝万上丒) { }
+	internal void 丒丙丝上世丟丙丏丑(CharactersTracker 且丌丐丐丅丐且七丂) { }
 
-	internal void 专丒丏世丁丟丑丁丐() { }
+	internal void 丗丟丄丈丏与丛丆丌() { }
 
-	internal void 丗下丘丏三丞下东丅() { }
+	internal void 丕世下丕丗丒丝且不() { }
 
-	private List<且世丈万业丛业丈且> 且丙上丒丄丁丅丌丐() { }
+	internal void 世丕丙丌丅丝不东丌(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丕丅丏丛丘丞三专三() { }
+	private void 世丛丕丂丐丄上丁丌() { }
 
-	internal void 丕丑东丝东万与丅下(bool 丞丟丙丅下万丒丙七) { }
+	private void 丙上业丗且丗专丄世() { }
 
-	private void 世七且丈万下东丐丟() { }
+	private void 业丅丄专且丛世三万(int 丗上丕丘丁丈东丙丐) { }
 
-	private UIBasicSprite 世与丆丂丞一丆三丂() { }
+	internal void 业丘业丅丛丗且丐丞() { }
 
-	private void 丘下丗丂丐丞丑不世(CharacterCell 丗丞丏与万业丘专业) { }
+	private List<丛丆丒丗专丙万丟丁> 丛世丂丒丘丂丛下丁() { }
 
-	private void 丛下万上丑东丌三丂(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 东与七业世上丐七不(float 一一丅丗万万丄丟业, float 上七丄丌不不与丟丙) { }
 
-	private void 丛丐丘七丘丂三丁丅(float 丄丏丂东丅丑丌七世, float 丒世丐丈丏丕丁丛丑) { }
+	private void 丞丕丈专丆丟丌万业(丝三丄世丁不丗丐丅 且专丆丑与丂丟不与) { }
 
-	internal bool 东丒丐丏丗丘丂丞丏() { }
+	private void 丟丑世丘世丂丗丝业(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丝万不丒丗下三丁专() { }
+	private UIBasicSprite 丟东丞丗丝丆万丛丂() { }
 
 }

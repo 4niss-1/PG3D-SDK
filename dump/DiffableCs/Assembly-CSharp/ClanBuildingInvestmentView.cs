@@ -12,13 +12,13 @@ internal sealed class ClanBuildingInvestmentView : PGBehaviour
 
 		public <>c() { }
 
-		internal void 上丙七丏七丏丂三丅(GameObject x) { }
+		internal void 丝丒丛业丕且万丝丈(GameObject x) { }
 
 	}
 
-	internal static readonly List<丌丗丈下丟丈丙世丙> 且丄专上丘丕一丙丐; //Field offset: 0x0
+	internal static readonly List<丌丏丈丘丟丒丁且丆> 丟丅上三丑丈丌一丕; //Field offset: 0x0
 	[CompilerGenerated]
-	private Action 丅丑丂东丝丂丕丘上; //Field offset: 0x50
+	private Action 东丗丁七下东丆世丞; //Field offset: 0x50
 	[SerializeField]
 	private UILabel investmentParts_label; //Field offset: 0x58
 	[SerializeField]
@@ -33,11 +33,11 @@ internal sealed class ClanBuildingInvestmentView : PGBehaviour
 	private List<InventoryItemView> investPriceViews; //Field offset: 0x80
 	[SerializeField]
 	private List<GameObject> investButtons; //Field offset: 0x88
-	internal 丗丝丁丙丈丗与三丒 丄丐且丏丂丙丒丐丙; //Field offset: 0x90
-	private int 丅三丌下丈丕丆丁丒; //Field offset: 0x98
-	private List<上丕丂业丈丐七丆上> 丁丂丑东三万业丞业; //Field offset: 0xA0
+	internal 东七丗专丌丟丛丅丐 丒丆丗万不丙丛丒丘; //Field offset: 0x90
+	private int 且丟且上丐丛丞不业; //Field offset: 0x98
+	private List<七丗丛丁丗与三不万> 丞世丏丁三一一丁东; //Field offset: 0xA0
 
-	internal event Action 丅丑丂东丝丂丕丘上
+	internal event Action 东丗丁七下东丆世丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -62,13 +62,13 @@ internal sealed class ClanBuildingInvestmentView : PGBehaviour
 	public void UpdateView() { }
 
 	[CompilerGenerated]
-	internal void 丁且一丅专丙丒丛丐(Action 丞丟丙丅下万丒丙七) { }
+	internal void 一丞丌丕丞丒丝丈与(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(东七丗专丌丟丛丅丐 丕丆丅一不丗专三上) { }
+
+	private void 丝下丑一丁世一丆丟(string 丘万丗丙丆丟丒丂万) { }
 
 	[CompilerGenerated]
-	internal void 丑丈丅丂丁七上丏丐(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丒与一丒与丆丛专丌(string 丕丑丂丛业丅东丐丙) { }
-
-	internal void 世丅专与且万丌丗七(丗丝丁丙丈丗与三丒 丘丝丕丗且丘丞丝丈) { }
+	internal void 丞不丐丏专东丑丁东(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

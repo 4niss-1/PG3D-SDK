@@ -1,6 +1,6 @@
 namespace PGCompany;
 
-public class ClanWarScoreViewUI : BannerWindow, 丞且世东丟世万丒东
+public class ClanWarScoreViewUI : BannerWindow, 一丙丘七东丂世专丒
 {
 	[SerializeField]
 	private TimerUI _timer; //Field offset: 0x1A0
@@ -28,9 +28,9 @@ public class ClanWarScoreViewUI : BannerWindow, 丞且世东丟世万丒东
 	private GameObject fewWarScoresContainer; //Field offset: 0x218
 	[SerializeField]
 	private UILabel fewWarScoresLabel; //Field offset: 0x220
-	private List<GameObject> 丞丐七与丝丙且不丞; //Field offset: 0x228
-	private GameObject 一万东丞万丗丞丙丗; //Field offset: 0x230
-	private IDisposable 丟一丟丒业丒丛丈丟; //Field offset: 0x238
+	private List<GameObject> 一万世丐丆丞丅丗万; //Field offset: 0x228
+	private GameObject 丟丗丁下世丄与丏丑; //Field offset: 0x230
+	private IDisposable 丙七丄丄丈丑丐丕万; //Field offset: 0x238
 
 	public ClanWarScoreViewUI() { }
 
@@ -52,14 +52,14 @@ public class ClanWarScoreViewUI : BannerWindow, 丞且世东丟世万丒东
 
 	public void U_Back() { }
 
-	private void 万不七丏丙丑与且三(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	private 丗丕一万三丘丏丄丕 七与东丟丞丆丕丁丏(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	private 丁万丟丒丒丕一丂丝 丗与丐丏东丙丆下一(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	private void 丄丂丟丘三丝业上上() { }
 
-	private void 丕丄丂丙与丐一丌不(StorePromotionInfoUIAbstract 不丗丘丁万丁丅不丏) { }
+	private void 丒丁丄丘东丆丘业丁(StorePromotionInfoUIAbstract 丘业丛丘不丟丄丗丌) { }
 
-	internal static void 丕丑东丝东万与丅下() { }
+	internal static void 世丕丙丌丅丝不东丌() { }
 
-	private void 丙三丏丆丕万东丏丐() { }
+	private void 丝丂丏丅丁丘七丙下(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
 }

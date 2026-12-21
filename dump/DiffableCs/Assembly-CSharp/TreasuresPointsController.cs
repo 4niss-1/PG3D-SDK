@@ -12,17 +12,17 @@ internal sealed class TreasuresPointsController : MonoBehaviour
 
 		public <>c() { }
 
-		internal Vector3 丗丙东丕丗下丗丞三(Transform transform) { }
+		internal Vector3 世丛丁丏丗下丌丏丆(Transform transform) { }
 
 	}
 
-	private static TreasuresPointsController 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static TreasuresPointsController 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[SerializeField]
 	private Transform[] _points; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _treasurePoint; //Field offset: 0x28
 
-	internal static TreasuresPointsController 丑一三丏不丞上丅万
+	internal static TreasuresPointsController 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 54
 	}
@@ -31,12 +31,12 @@ internal sealed class TreasuresPointsController : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 丆丟上丈丝三东万丄(Vector3 上丁丄东专丅丂丏下) { }
+	internal void 与丄世丗丘丟一与专() { }
 
-	internal static TreasuresPointsController 丌丗丆丌不丑丝世下() { }
+	internal static TreasuresPointsController 专丅丈丅丗七一丕丛() { }
 
-	internal Vector3[] 丏丐丄且丁与丟丗东() { }
+	internal void 专丞丛丝丗丛不丆与(Vector3 七万丁丞丒丒丘丛万) { }
 
-	internal void 丑丗丕三丌丐丒与丒() { }
+	internal Vector3[] 东上专丛世万丐一丆() { }
 
 }

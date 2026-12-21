@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "NewItemsProfileCellGuiNotification"sv, "internal class NewItemsProfileCellGuiNotification : GuiNotification"sv, ""sv, 3, -1},
     {"PGCompany.NewItemsProfileCellGuiNotification"sv, "field"sv, "_cell"sv, "private PlayerProfileCell _cell; //Field offset: 0x88"sv, "[SerializeField]"sv, 6, 136},
     {"PGCompany.NewItemsProfileCellGuiNotification"sv, "method"sv, "NewItemsProfileCellGuiNotification"sv, "public NewItemsProfileCellGuiNotification() { }"sv, ""sv, 8, -1},
-    {"PGCompany.NewItemsProfileCellGuiNotification"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "protected virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 10, -1},
+    {"PGCompany.NewItemsProfileCellGuiNotification"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "protected virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 10, -1},
 }};
 }

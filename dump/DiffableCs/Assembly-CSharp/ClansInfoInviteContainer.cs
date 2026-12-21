@@ -5,7 +5,7 @@ public class ClansInfoInviteContainer : MonoBehaviour
 	public UILabel _name; //Field offset: 0x20
 	public UILabel cups; //Field offset: 0x28
 	public UISprite spriteRank; //Field offset: 0x30
-	protected string 三丄丛丛丌丂三丂丏; //Field offset: 0x38
+	protected string 丅丐丝与一丌丛丑丒; //Field offset: 0x38
 	[SerializeField]
 	protected GameObject parentPanel; //Field offset: 0x40
 	public UILabel place; //Field offset: 0x48
@@ -15,9 +15,9 @@ public class ClansInfoInviteContainer : MonoBehaviour
 
 	public void OnClick() { }
 
-	public void UpdateView(丕与三丞且世丝丌上 丅丁世丈丏丅丑丞丕) { }
+	public void UpdateView(上世丘世丞丒丛丈丟 丂丆丁万丏丗丌丞丘) { }
 
 	[CompilerGenerated]
-	private void 与上业丑丄丅丌丈丌(bool 一东丏不丗下丛专世) { }
+	private void 丝丆与丑丛七丙丆丒(bool 丏一丒专丗专丘丒七) { }
 
 }

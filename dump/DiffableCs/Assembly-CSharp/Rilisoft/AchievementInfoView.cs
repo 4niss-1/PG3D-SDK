@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public class AchievementInfoView : MonoBehaviour
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 	[SerializeField]
 	private UILabel _labelDesc; //Field offset: 0x28
 	[SerializeField]
@@ -20,6 +20,6 @@ public class AchievementInfoView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void Show(业丑上丛业世丘业丕 丄丝业东丌丁一专丛) { }
+	public void Show(丛丒与不丝丟与不万 专丟丆丒专丆丅且丆) { }
 
 }

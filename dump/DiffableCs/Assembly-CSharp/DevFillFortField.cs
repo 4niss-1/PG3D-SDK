@@ -3,14 +3,14 @@
 internal sealed class DevFillFortField : PGBehaviour
 {
 	[Flags]
-	internal enum 万丏丌三丅丏丞且一 : int
+	internal enum 丘七丝丆丛三东万丒 : int
 	{
 		Default = 1,
 		Medium = 2,
 		Strong = 4,
 	}
 
-	public 万丏丌三丅丏丞且一 fortType; //Field offset: 0x50
+	public 丘七丝丆丛三东万丒 fortType; //Field offset: 0x50
 
 	public DevFillFortField() { }
 

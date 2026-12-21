@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WeaponMySkinApplyer.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "WeaponMySkinApplyer"sv, "public class WeaponMySkinApplyer : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WeaponMySkinApplyer"sv, "field"sv, "丂丅七世丕丁丝丑丗"sv, "private string 丂丅七世丕丁丝丑丗; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"WeaponMySkinApplyer"sv, "field"sv, "丗专一七丂丒与丈上"sv, "private WeaponSkinChanger 丗专一七丂丒与丈上; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"WeaponMySkinApplyer"sv, "field"sv, "丛丁丈一世丟丕丆丗"sv, "private string 丛丁丈一世丟丕丆丗; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WeaponMySkinApplyer"sv, "field"sv, "丗专丙且丝丌丂丟丛"sv, "private WeaponSkinChanger 丗专丙且丝丌丂丟丛; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"WeaponMySkinApplyer"sv, "method"sv, "WeaponMySkinApplyer"sv, "public WeaponMySkinApplyer() { }"sv, ""sv, 8, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "Create"sv, "public static WeaponMySkinApplyer Create(string 丂丅七世丕丁丝丑丗, WeaponSkinChanger 丗专一七丂丒与丈上) { }"sv, ""sv, 10, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "Create"sv, "public static WeaponMySkinApplyer Create(string 丛丁丈一世丟丕丆丗, WeaponSkinChanger 丗专丙且丝丌丂丟丛) { }"sv, ""sv, 10, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"WeaponMySkinApplyer"sv, "method"sv, "UpdateCurrentSkin"sv, "public void UpdateCurrentSkin() { }"sv, ""sv, 16, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "万业东丑七世丌专上"sv, "private void 万业东丑七世丌专上(string 丂丅七世丕丁丝丑丗, 七丌丆一丒上一丏丕 世业丞丌丝丈丆丂丕) { }"sv, ""sv, 18, -1},
-    {"WeaponMySkinApplyer"sv, "method"sv, "三丑丏丐丑丗丑丏丒"sv, "private void 三丑丏丐丑丗丑丏丒(string 丂丅七世丕丁丝丑丗) { }"sv, ""sv, 20, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "丂不丑丈不三丙万丁"sv, "private void 丂不丑丈不三丙万丁(string 丛丁丈一世丟丕丆丗) { }"sv, ""sv, 18, -1},
+    {"WeaponMySkinApplyer"sv, "method"sv, "丗丑专丟丐丟专上丞"sv, "private void 丗丑专丟丐丟专上丞(string 丛丁丈一世丟丕丆丗, 七丌万不七丕丌且丈 丗丙与丟丑丙丈丏下) { }"sv, ""sv, 20, -1},
 }};
 }

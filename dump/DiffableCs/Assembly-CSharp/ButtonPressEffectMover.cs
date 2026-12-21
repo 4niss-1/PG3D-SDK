@@ -11,6 +11,6 @@ public class ButtonPressEffectMover
 
 	public ButtonPressEffectMover() { }
 
-	internal void 丈不万丟东专丟业丒(bool 上丝上丏丟丑万丘丂) { }
+	internal void 万下丈丈丈丕丒七与(bool 东丕与丒丅不丟丈上) { }
 
 }

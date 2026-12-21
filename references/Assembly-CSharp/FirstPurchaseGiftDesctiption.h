@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/FirstPurchaseGiftDesctiption.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "FirstPurchaseGiftDesctiption"sv, "internal sealed class FirstPurchaseGiftDesctiption : SPViewComponentBase"sv, ""sv, 3, -1},
-    {"FirstPurchaseGiftDesctiption"sv, "class"sv, "不一丏丅丗上丐丐丏"sv, "private sealed class 不一丏丅丗上丐丐丏"sv, "[CompilerGenerated]"sv, 6, -1},
-    {"FirstPurchaseGiftDesctiption.不一丏丅丗上丐丐丏"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
-    {"FirstPurchaseGiftDesctiption.不一丏丅丗上丐丐丏"sv, "method"sv, "不一丏丅丗上丐丐丏"sv, "public 不一丏丅丗上丐丐丏() { }"sv, ""sv, 10, -1},
-    {"FirstPurchaseGiftDesctiption.不一丏丅丗上丐丐丏"sv, "method"sv, "与丗且丆东丈丏下三"sv, "internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 pr) { }"sv, ""sv, 12, -1},
+    {"FirstPurchaseGiftDesctiption"sv, "class"sv, "丆丛丌三丆丟世一丏"sv, "private sealed class 丆丛丌三丆丟世一丏"sv, "[CompilerGenerated]"sv, 6, -1},
+    {"FirstPurchaseGiftDesctiption.丆丛丌三丆丟世一丏"sv, "field"sv, "promotionIndex"sv, "public int promotionIndex; //Field offset: 0x10"sv, ""sv, 8, 16},
+    {"FirstPurchaseGiftDesctiption.丆丛丌三丆丟世一丏"sv, "method"sv, "丆丛丌三丆丟世一丏"sv, "public 丆丛丌三丆丟世一丏() { }"sv, ""sv, 10, -1},
+    {"FirstPurchaseGiftDesctiption.丆丛丌三丆丟世一丏"sv, "method"sv, "丟专业业丏不三丙七"sv, "internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }"sv, ""sv, 12, -1},
     {"FirstPurchaseGiftDesctiption"sv, "field"sv, "descriptionLabel"sv, "private UILabel descriptionLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 17, 88},
     {"FirstPurchaseGiftDesctiption"sv, "method"sv, "FirstPurchaseGiftDesctiption"sv, "public FirstPurchaseGiftDesctiption() { }"sv, ""sv, 19, -1},
-    {"FirstPurchaseGiftDesctiption"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 21, -1},
+    {"FirstPurchaseGiftDesctiption"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 21, -1},
 }};
 }

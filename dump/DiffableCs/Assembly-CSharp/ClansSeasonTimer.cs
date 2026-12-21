@@ -2,10 +2,10 @@
 
 public class ClansSeasonTimer : MonoBehaviour
 {
-	private const float 与丙丈三丞丑丁丒丘; //Field offset: 0x0
+	private const float 且丟上上丕上丌丟丏; //Field offset: 0x0
 	[SerializeField]
 	private UILabel noInternetConnectionLabel; //Field offset: 0x20
-	private float 丘丙万丒不丐丙下丗; //Field offset: 0x28
+	private float 丂丈上丟三业与丞丞; //Field offset: 0x28
 	[SerializeField]
 	private UILabel timeLeftLabel; //Field offset: 0x30
 
@@ -15,6 +15,6 @@ public class ClansSeasonTimer : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆丁丙下万丛且丟一() { }
+	private void 万丈丘丛丕丞与专丘() { }
 
 }

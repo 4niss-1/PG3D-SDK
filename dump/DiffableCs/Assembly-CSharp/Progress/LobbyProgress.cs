@@ -9,8 +9,8 @@ internal class LobbyProgress : ICloneable
 
 	public override object Clone() { }
 
-	internal static Dictionary<String, Object> 丕丕下丛万丏丛丆丕(LobbyProgress 且上丈不丕丁丟丗一, LobbyProgress 丕下丅丞业丝丐七丁) { }
+	internal static Dictionary<String, Object> 丁丞一丒业三东丅丕(LobbyProgress 丅丒丁且三丑丂东丈, LobbyProgress 丐且丏丟三丕丛东丐) { }
 
-	internal static Dictionary<String, Object> 丘丆丙丐丈七业不丏(LobbyProgress 丘一丅丑丏丗丐万丞) { }
+	internal static Dictionary<String, Object> 三丆丅丘丒丝丗丗丘(LobbyProgress 丝丐丛东丌丈业丂与) { }
 
 }

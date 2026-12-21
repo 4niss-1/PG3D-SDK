@@ -2,19 +2,19 @@
 
 internal class NGUIMaterialPool : MonoBehaviour
 {
-	internal class 丞丛丄丅丟三下一丞
+	internal class 不万上丘丐三丗丝丙
 	{
-		public Material 丑业三丛丞丝丑丈三; //Field offset: 0x10
-		public bool 丆丟三丌上三不下一; //Field offset: 0x18
+		public Material 丏与丆丁世一丅丂丌; //Field offset: 0x10
+		public bool 丅丗丑世丕且业下丐; //Field offset: 0x18
 
-		public 丞丛丄丅丟三下一丞() { }
+		public 不万上丘丐三丗丝丙() { }
 
 	}
 
-	internal static NGUIMaterialPool 上业三三专丝世业世; //Field offset: 0x0
-	internal static Int32[] 一丐丟丆丏万丈丁丏; //Field offset: 0x8
-	public Dictionary<String, List`1<丞丛丄丅丟三下一丞>> _pool; //Field offset: 0x20
-	private Dictionary<String, Shader> 不丛丛丐世不丌丒上; //Field offset: 0x28
+	internal static NGUIMaterialPool 三丄丌丛丏丅与丗丏; //Field offset: 0x0
+	internal static Int32[] 丈丈东世下丆丒业万; //Field offset: 0x8
+	public Dictionary<String, List`1<不万上丘丐三丗丝丙>> _pool; //Field offset: 0x20
+	private Dictionary<String, Shader> 丅世丒丟三七丟丅丌; //Field offset: 0x28
 
 	private static NGUIMaterialPool() { }
 
@@ -22,20 +22,20 @@ internal class NGUIMaterialPool : MonoBehaviour
 
 	private void Awake() { }
 
-	internal Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上, Material 业丌上丒丙世七丒丙) { }
+	internal Material 专下丄三三丏丅专丘(string 上不丘丏丒丑丝丐丌, Material 丆丏丘业一且丝丘丕) { }
 
-	internal Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上, Shader 万专丝丌丙东丅专丌) { }
+	internal Material 专下丄三三丏丅专丘(string 上不丘丏丒丑丝丐丌, Shader 下丛东丂上丑丟丝丅) { }
 
-	private Material 万丟丑丙丒丌世且不(string 丒不丈七东东丑且上) { }
+	private List<不万上丘丐三丗丝丙> 丗丄丂一三丛丌丂丆(string 上不丘丏丒丑丝丐丌) { }
 
-	private List<丞丛丄丅丟三下一丞> 丑东丕丁世丞下丛丞(string 丒不丈七东东丑且上) { }
+	internal bool 且丒丗丆专业上东丟(string 上不丘丏丒丑丝丐丌, Material 丏与丆丁世一丅丂丌) { }
 
-	internal Shader 丙丕丘丈丞丄丒丛丆(string 丒不丈七东东丑且上) { }
+	internal Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌, Material 丒丘丑丈丂丏丘上业) { }
 
-	internal bool 业丆七丁业不丞七丟(string 丒不丈七东东丑且上, Material 丑业三丛丞丝丑丈三) { }
+	internal Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌, Shader 下丛东丂上丑丟丝丅) { }
 
-	internal Material 业业东丐丈丛丒万与(string 丒不丈七东东丑且上, Material 丈丝丁业东一丘丙与) { }
+	private Material 世丄丗丑世丅专世丁(string 上不丘丏丒丑丝丐丌) { }
 
-	internal Material 业业东丐丈丛丒万与(string 丒不丈七东东丑且上, Shader 万专丝丌丙东丅专丌) { }
+	internal Shader 丟丆丘一丟专丗丄一(string 上不丘丏丒丑丝丐丌) { }
 
 }

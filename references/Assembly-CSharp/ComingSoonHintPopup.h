@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ComingSoonHintPopup.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "ComingSoonHintPopup"sv, "internal sealed class ComingSoonHintPopup : HintPopup"sv, ""sv, 3, -1},
-    {"ComingSoonHintPopup"sv, "field"sv, "专丗七专丄下丝丛东"sv, "private GMHModeInfoHint 专丗七专丄下丝丛东; //Field offset: 0x48"sv, ""sv, 5, 72},
+    {"ComingSoonHintPopup"sv, "field"sv, "万丗丂丕丘丙丗丙丂"sv, "private GMHModeInfoHint 万丗丂丕丘丙丗丙丂; //Field offset: 0x48"sv, ""sv, 5, 72},
     {"ComingSoonHintPopup"sv, "method"sv, "ComingSoonHintPopup"sv, "public ComingSoonHintPopup() { }"sv, ""sv, 7, -1},
     {"ComingSoonHintPopup"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"ComingSoonHintPopup"sv, "method"sv, "U_Close"sv, "public void U_Close() { }"sv, ""sv, 11, -1},
     {"ComingSoonHintPopup"sv, "method"sv, "U_ReceiveOnEntity"sv, "public void U_ReceiveOnEntity() { }"sv, ""sv, 13, -1},
-    {"ComingSoonHintPopup"sv, "method"sv, "七一丗上丘一丟丐且"sv, "protected virtual void 七一丗上丘一丟丐且() { }"sv, ""sv, 15, -1},
-    {"ComingSoonHintPopup"sv, "method"sv, "不丟丌丄丒丌丄万丟"sv, "protected virtual void 不丟丌丄丒丌丄万丟() { }"sv, ""sv, 17, -1},
+    {"ComingSoonHintPopup"sv, "method"sv, "三世专丁丐不丝丛丝"sv, "protected virtual void 三世专丁丐不丝丛丝() { }"sv, ""sv, 15, -1},
+    {"ComingSoonHintPopup"sv, "method"sv, "与丟丌丑丂丄下丂与"sv, "protected virtual void 与丟丌丑丂丄下丂与() { }"sv, ""sv, 17, -1},
 }};
 }

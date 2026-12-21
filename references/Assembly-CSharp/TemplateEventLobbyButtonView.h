@@ -7,16 +7,19 @@
 namespace pg3d::sdk_reference::file_eabb40847eecca7e9270 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TemplateEventLobbyButtonView.cs"sv;
-inline constexpr std::array<Declaration, 10> declarations{{
+inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "TemplateEventLobbyButtonView"sv, "internal class TemplateEventLobbyButtonView : TemplateEventView"sv, ""sv, 3, -1},
-    {"TemplateEventLobbyButtonView"sv, "field"sv, "三万丐丞丅上丆下与"sv, "private 不东丄一丑丈丕与世 三万丐丞丅上丆下与; //Field offset: 0xC0"sv, ""sv, 5, 192},
+    {"TemplateEventLobbyButtonView"sv, "field"sv, "丄下世七丘且丕一一"sv, "private 丂七丗与丆丅丒丑下 丄下世七丘且丕一一; //Field offset: 0xC0"sv, ""sv, 5, 192},
     {"TemplateEventLobbyButtonView"sv, "field"sv, "_tagSpecificObject"sv, "private TagSpecificObject _tagSpecificObject; //Field offset: 0xC8"sv, "[SerializeField]"sv, 7, 200},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "TemplateEventLobbyButtonView"sv, "public TemplateEventLobbyButtonView() { }"sv, ""sv, 9, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventBanner"sv, "public void U_OpenEventBanner() { }"sv, ""sv, 11, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventCenter"sv, "public void U_OpenEventCenter() { }"sv, ""sv, 13, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenInfoBanner"sv, "public void U_OpenInfoBanner() { }"sv, ""sv, 15, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "万业丟业丌丄一不丌"sv, "private void 万业丟业丌丄一不丌() { }"sv, ""sv, 17, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "protected virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 19, -1},
-    {"TemplateEventLobbyButtonView"sv, "method"sv, "丛丑下丙世丆丈丙万"sv, "private void 丛丑下丙世丆丈丙万() { }"sv, ""sv, 21, -1},
+    {"TemplateEventLobbyButtonView"sv, "property"sv, "丞丛与丟东与丘专丞"sv, "private 一丄与丒丐丌丆万丅 丞丛与丟东与丘专丞"sv, ""sv, 9, -1},
+    {"TemplateEventLobbyButtonView.丞丛与丟东与丘专丞"sv, "accessor"sv, "get"sv, "private get { } //Length: 8"sv, ""sv, 11, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "TemplateEventLobbyButtonView"sv, "public TemplateEventLobbyButtonView() { }"sv, ""sv, 14, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventBanner"sv, "public void U_OpenEventBanner() { }"sv, ""sv, 16, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenEventCenter"sv, "public void U_OpenEventCenter() { }"sv, ""sv, 18, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "U_OpenInfoBanner"sv, "public void U_OpenInfoBanner() { }"sv, ""sv, 20, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "丆丛丙丈业丘东专三"sv, "private void 丆丛丙丈业丘东专三() { }"sv, ""sv, 22, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "protected virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "专下丅丁且丕一不七"sv, "private 一丄与丒丐丌丆万丅 专下丅丁且丕一不七() { }"sv, ""sv, 26, -1},
+    {"TemplateEventLobbyButtonView"sv, "method"sv, "东不东与丂专丅三丑"sv, "private void 东不东与丂专丅三丑() { }"sv, ""sv, 28, -1},
 }};
 }

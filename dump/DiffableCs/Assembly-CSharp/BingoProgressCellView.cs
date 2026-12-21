@@ -2,39 +2,39 @@
 
 internal sealed class BingoProgressCellView : PGBehaviour
 {
-	private const string 丛丗丄丅一丏丁三丈; //Field offset: 0x0
-	private const float 丕丅世三丘丘丄丗业; //Field offset: 0x0
-	private const string 丛丟东专三一一丝丌; //Field offset: 0x0
-	private const string 丏丆与丝业丆丈三三; //Field offset: 0x0
-	private const string 丕丈丏丌与业丅世世; //Field offset: 0x0
-	private const float 上七三丛丟丞丕丒世; //Field offset: 0x0
-	private const string 丆且丞一丅丞丈丕不; //Field offset: 0x0
-	private const string 一东丞万丒与丑丆丟; //Field offset: 0x0
-	private const string 与丗丟丘丒丁丝丟丆; //Field offset: 0x0
-	private const string 丕丄丅丂丏与丏丝丕; //Field offset: 0x0
+	private const string 下丘丂且丄世丈与丂; //Field offset: 0x0
+	private const float 丄且丈丈世丟上丆丆; //Field offset: 0x0
+	private const string 东丙丛七丟丟丐丑丄; //Field offset: 0x0
+	private const string 丁丛丟丏丘七丒丘专; //Field offset: 0x0
+	private const string 丝丄丞丘丘丝世丐下; //Field offset: 0x0
+	private const float 不世世与丏且东业丐; //Field offset: 0x0
+	private const string 丐七业上丙下丒丕丞; //Field offset: 0x0
+	private const string 丈业丂七业且东丒且; //Field offset: 0x0
+	private const string 丏下丁与且丈丒不七; //Field offset: 0x0
+	private const string 丆丟丑上一三丒丞与; //Field offset: 0x0
 	[SerializeField]
 	private UISprite bg; //Field offset: 0x50
 	[SerializeField]
 	private GameObject dauber; //Field offset: 0x58
 	[SerializeField]
 	private UILabel numberLabel; //Field offset: 0x60
-	private BingoProgressView 丙丂七丄丙丟丙三丌; //Field offset: 0x68
-	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x70
-	private bool 丁七丅丁业丝丛丅丂; //Field offset: 0x78
+	private BingoProgressView 丅丞七丛丞三丆丕丁; //Field offset: 0x68
+	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x70
+	private bool 万东丝且且丟上丕丛; //Field offset: 0x78
 	[CompilerGenerated]
-	private int <万丁丆丙世下世丂丒>k__BackingField; //Field offset: 0x7C
+	private int <一丌丒丝丟丗丞丗三>k__BackingField; //Field offset: 0x7C
 
-	internal int 七丆丐东丂丌丅丈丅
+	internal UIWidget 且丂一丈丐丞丛专丕
+	{
+		internal get { } //Length: 5
+	}
+
+	internal int 且专丐丄丆丈上丙丈
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 4
 		[CompilerGenerated]
 		private set { } //Length: 4
-	}
-
-	internal UIWidget 丟丒下业且丐上丌丂
-	{
-		internal get { } //Length: 5
 	}
 
 	public BingoProgressCellView() { }
@@ -45,20 +45,20 @@ internal sealed class BingoProgressCellView : PGBehaviour
 
 	private void Update() { }
 
-	private static string 万东丘丙丅丗丈丂丞(丅丗丙且与丏丝丝丐 丒丕三丗七且丑丄且) { }
+	internal UIWidget 丅丑丗丁丑上丕丅丈() { }
+
+	private static string 下丄上上丂丕丛丕与(丙丒业七丂丁不业业 且专丆丑与丂丟不与) { }
 
 	[CompilerGenerated]
-	internal int 下丛专东丒丏丆丕上() { }
-
-	internal UIWidget 丌丘丞七专丌东世丅() { }
-
-	internal void 丒丁万丄与丕一专丆(int 丞丐东丙丟丞丙丆不, 丅丗丙且与丏丝丝丐 丒丕三丗七且丑丄且, bool 下丙丕丘三丐万丂丘 = false) { }
-
-	internal void 世丅专与且万丌丗七(BingoProgressView 万丙丕下丏三丐七丘, int 上丁丄东专丅丂丏下) { }
+	internal int 丌一丗丘丈丈上丁丆() { }
 
 	[CompilerGenerated]
-	private void 业上东不东丐丕丌丗(int 丞丟丙丅下万丒丙七) { }
+	private void 不丑七万下丛丈三丟(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 业丌丒丟丌丄三丂丕(bool 下丙丕丘三丐万丂丘) { }
+	internal void 丒丝专下专丐丛丛专(int 一丞专万专东丑业丘, 丙丒业七丂丁不业业 且专丆丑与丂丟不与, bool 业丐一三丂与与丞丐 = false) { }
+
+	internal void 丘丅业丅不丑丟丗丟(BingoProgressView 业不丈丒丏上丌丏业, int 七万丁丞丒丒丘丛万) { }
+
+	private void 丟丒上专一丛下世东(bool 业丐一三丂与与丞丐) { }
 
 }

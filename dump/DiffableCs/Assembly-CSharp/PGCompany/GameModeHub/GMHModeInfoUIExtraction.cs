@@ -3,11 +3,11 @@ namespace PGCompany.GameModeHub;
 internal sealed class GMHModeInfoUIExtraction : GMHModeInfoUI
 {
 	[CompilerGenerated]
-	private static bool <三专丞丑业丒三三七>k__BackingField; //Field offset: 0x0
+	private static bool <万与专下丞丒丑丌上>k__BackingField; //Field offset: 0x0
 	[SerializeField]
 	private ConfrontationEventV2View _confrontationEventV2View; //Field offset: 0x98
 
-	internal static bool 丁不七且丞世一三与
+	internal static bool 丁丏七世丑丝一丕七
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 54
@@ -23,16 +23,16 @@ internal sealed class GMHModeInfoUIExtraction : GMHModeInfoUI
 
 	public void U_ToBattle() { }
 
-	[CompilerGenerated]
-	private static void 丂丌专七丘三不丐丂(bool 丞丟丙丅下万丒丙七) { }
-
-	internal virtual void 丒丁万丄与丕一专丆() { }
-
-	private void 丒万下上丕丒三丙专() { }
+	private void 三下丗且丛东丐丒业() { }
 
 	[CompilerGenerated]
-	internal static bool 且丕丕丈一下业下丅() { }
+	internal static bool 丏丂丐世且东上丅丈() { }
 
-	private void 东丏丒丄七世丁丌业() { }
+	internal virtual void 丒丝专下专丐丛丛专() { }
+
+	private void 丙七丗世下上丏与丏() { }
+
+	[CompilerGenerated]
+	private static void 丟丒专丕丗丂丗且丌(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

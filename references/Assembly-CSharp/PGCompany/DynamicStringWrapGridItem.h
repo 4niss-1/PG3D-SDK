@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/DynamicStringWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany"sv, "class"sv, "DynamicStringWrapGridItem"sv, "public class DynamicStringWrapGridItem : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.DynamicStringWrapGridItem"sv, "field"sv, "wrapIndex"sv, "public int wrapIndex; //Field offset: 0x20"sv, "[丐丂丅东东丂丂丄丆]"sv, 6, 32},
-    {"PGCompany.DynamicStringWrapGridItem"sv, "field"sv, "<丅丙丗丞一丅且丙三>k__BackingField"sv, "private UIWidget <丅丙丗丞一丅且丙三>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
-    {"PGCompany.DynamicStringWrapGridItem"sv, "property"sv, "丟丒下业且丐上丌丂"sv, "public private UIWidget 丟丒下业且丐上丌丂"sv, ""sv, 10, -1},
-    {"PGCompany.DynamicStringWrapGridItem.丟丒下业且丐上丌丂"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"PGCompany.DynamicStringWrapGridItem.丟丒下业且丐上丌丂"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"PGCompany.DynamicStringWrapGridItem"sv, "field"sv, "wrapIndex"sv, "public int wrapIndex; //Field offset: 0x20"sv, "[丟世世三下一七丆丄]"sv, 6, 32},
+    {"PGCompany.DynamicStringWrapGridItem"sv, "field"sv, "<丅丕万丂丂丟丌且丙>k__BackingField"sv, "private UIWidget <丅丕万丂丂丟丌且丙>k__BackingField; //Field offset: 0x28"sv, "[CompilerGenerated]"sv, 8, 40},
+    {"PGCompany.DynamicStringWrapGridItem"sv, "property"sv, "且丂一丈丐丞丛专丕"sv, "public private UIWidget 且丂一丈丐丞丛专丕"sv, ""sv, 10, -1},
+    {"PGCompany.DynamicStringWrapGridItem.且丂一丈丐丞丛专丕"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"PGCompany.DynamicStringWrapGridItem.且丂一丈丐丞丛专丕"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 15, -1},
     {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "DynamicStringWrapGridItem"sv, "public DynamicStringWrapGridItem() { }"sv, ""sv, 18, -1},
     {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "Awake"sv, "protected override void Awake() { }"sv, ""sv, 20, -1},
     {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "get_Widget"sv, "public UIWidget get_Widget() { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public override void UpdateContent(string 丙万七丅与丄一丝丞) { }"sv, ""sv, 25, -1},
-    {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "丟丈三丐丙丅专专丈"sv, "private void 丟丈三丐丙丅专专丈(UIWidget 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public override void UpdateContent(string 且三专不丗不丄下丙) { }"sv, ""sv, 25, -1},
+    {"PGCompany.DynamicStringWrapGridItem"sv, "method"sv, "丝丆下七丙丙丆世丂"sv, "private void 丝丆下七丙丙丆世丂(UIWidget 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

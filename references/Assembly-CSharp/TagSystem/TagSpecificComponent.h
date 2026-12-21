@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_393790362eecf9258ba5 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TagSystem/TagSpecificComponent.cs"sv;
 inline constexpr std::array<Declaration, 21> declarations{{
-    {"TagSystem"sv, "class"sv, "TagSpecificComponent"sv, "public class TagSpecificComponent : MonoBehaviour, 业丞丘丆丆丑东丟丐"sv, ""sv, 3, -1},
+    {"TagSystem"sv, "class"sv, "TagSpecificComponent"sv, "public class TagSpecificComponent : MonoBehaviour, 业丐丘东一丑下世上"sv, ""sv, 3, -1},
     {"TagSystem.TagSpecificComponent"sv, "enum"sv, "ActionType"sv, "internal enum ActionType : int"sv, ""sv, 5, -1},
     {"TagSystem.TagSpecificComponent.ActionType"sv, "enum_value"sv, "None"sv, "None = 0,"sv, ""sv, 7, -1},
     {"TagSystem.TagSpecificComponent.ActionType"sv, "enum_value"sv, "EnabledOnMath"sv, "EnabledOnMath = 1,"sv, ""sv, 8, -1},
@@ -16,18 +16,18 @@ inline constexpr std::array<Declaration, 21> declarations{{
     {"TagSystem.TagSpecificComponent.ActionType"sv, "enum_value"sv, "DisableIfMatch"sv, "DisableIfMatch = 3,"sv, ""sv, 10, -1},
     {"TagSystem.TagSpecificComponent"sv, "struct"sv, "TagAndAction"sv, "internal struct TagAndAction"sv, ""sv, 13, -1},
     {"TagSystem.TagSpecificComponent.TagAndAction"sv, "field"sv, "Tags"sv, "public List<String> Tags; //Field offset: 0x0"sv, "[SerializeField]"sv, 16, 0},
-    {"TagSystem.TagSpecificComponent.TagAndAction"sv, "field"sv, "CompareMethod"sv, "public 三丈不七丂丗东上业 CompareMethod; //Field offset: 0x8"sv, "[SerializeField]"sv, 18, 8},
+    {"TagSystem.TagSpecificComponent.TagAndAction"sv, "field"sv, "CompareMethod"sv, "public 丄万丒丄丝丒丂丁业 CompareMethod; //Field offset: 0x8"sv, "[SerializeField]"sv, 18, 8},
     {"TagSystem.TagSpecificComponent.TagAndAction"sv, "field"sv, "Action"sv, "public ActionType Action; //Field offset: 0xC"sv, "[SerializeField]"sv, 20, 12},
-    {"TagSystem.TagSpecificComponent.TagAndAction"sv, "method"sv, "且与且丛东丘丂丞丝"sv, "public 下丏丘丌丑东丞丅东 且与且丛东丘丂丞丝() { }"sv, ""sv, 22, -1},
+    {"TagSystem.TagSpecificComponent.TagAndAction"sv, "method"sv, "东丕一世丄丒丒七丅"sv, "public 上丛丐不丗三世与丑 东丕一世丄丒丒七丅() { }"sv, ""sv, 22, -1},
     {"TagSystem.TagSpecificComponent"sv, "field"sv, "_actions"sv, "private List<TagAndAction> _actions; //Field offset: 0x20"sv, "[SerializeField]"sv, 27, 32},
     {"TagSystem.TagSpecificComponent"sv, "field"sv, "_stopAtAnyActionPassed"sv, "public bool _stopAtAnyActionPassed; //Field offset: 0x28"sv, "[SerializeField]"sv, 29, 40},
-    {"TagSystem.TagSpecificComponent"sv, "field"sv, "上东丑丁与一丂丐丝"sv, "private 下丏丘丌丑东丞丅东 上东丑丁与一丂丐丝; //Field offset: 0x30"sv, ""sv, 30, 48},
+    {"TagSystem.TagSpecificComponent"sv, "field"sv, "丑万三万东丂丆丅丅"sv, "private 上丛丐不丗三世与丑 丑万三万东丂丆丅丅; //Field offset: 0x30"sv, ""sv, 30, 48},
     {"TagSystem.TagSpecificComponent"sv, "method"sv, "TagSpecificComponent"sv, "public TagSpecificComponent() { }"sv, ""sv, 32, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "SetupTag"sv, "public override void SetupTag(下丏丘丌丑东丞丅东 七东下下丞丁丆上业) { }"sv, ""sv, 34, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "SetupTag"sv, "public override void SetupTag(丌丈丞丝上东丟丁专 世丑丞丄一与丞业专) { }"sv, ""sv, 36, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丆丁丙下万丛且丟一"sv, "private void 丆丁丙下万丛且丟一() { }"sv, ""sv, 38, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "上丗丐丏丘三东东七"sv, "private void 上丗丐丏丘三东东七() { }"sv, ""sv, 40, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丘东东不丅丂与丐丌"sv, "private void 丘东东不丅丂与丐丌(丆一一业丆丙世丞七 丐丙东丞丛丛丘丁丈) { }"sv, ""sv, 42, -1},
-    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丞不丌丗三与丌世丛"sv, "private void 丞不丌丗三与丌世丛() { }"sv, ""sv, 44, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "SetupTag"sv, "public override void SetupTag(上丛丐不丗三世与丑 丄上丆丐东丛与丈丅) { }"sv, ""sv, 34, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "SetupTag"sv, "public override void SetupTag(丌且丅业不且丗丆丄 丘丝丛丌丌七丏东丗) { }"sv, ""sv, 36, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丂一三不丟专下与丗"sv, "private void 丂一三不丟专下与丗(丁世丛七丒丈丝丒丌 丏丝丆丗丈丈专专丈) { }"sv, ""sv, 38, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "万丈丘丛丕丞与专丘"sv, "private void 万丈丘丛丕丞与专丘() { }"sv, ""sv, 40, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丙丌与三丐不且丈丅"sv, "private void 丙丌与三丐不且丈丅() { }"sv, ""sv, 42, -1},
+    {"TagSystem.TagSpecificComponent"sv, "method"sv, "丞丅丑三业东丁丂丘"sv, "private void 丞丅丑三业东丁丂丘() { }"sv, ""sv, 44, -1},
 }};
 }

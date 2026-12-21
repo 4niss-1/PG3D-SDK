@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/FreeUpGuiN
 inline constexpr std::array<Declaration, 3> declarations{{
     {"PGCompany"sv, "class"sv, "FreeUpGuiNotificationSettingsUpdater"sv, "internal class FreeUpGuiNotificationSettingsUpdater : GuiNotificationSettingsUpdater"sv, "[CreateAssetMenu(fileName = \"FreeUpSettingsUpdater\", menuName = \"Notif Settings Updaters/Free Up\")]"sv, 4, -1},
     {"PGCompany.FreeUpGuiNotificationSettingsUpdater"sv, "method"sv, "FreeUpGuiNotificationSettingsUpdater"sv, "public FreeUpGuiNotificationSettingsUpdater() { }"sv, ""sv, 7, -1},
-    {"PGCompany.FreeUpGuiNotificationSettingsUpdater"sv, "method"sv, "丗丈丁下一丕丁三丟"sv, "internal virtual 丝三三丌丞丄且丕七 丗丈丁下一丕丁三丟(丝三三丌丞丄且丕七 丘上世丟万且丙丝万) { }"sv, ""sv, 9, -1},
+    {"PGCompany.FreeUpGuiNotificationSettingsUpdater"sv, "method"sv, "丁世丏东丄七丁丂丌"sv, "internal virtual 丏不丏丘丟与三丛丑 丁世丏东丄七丁丂丌(丏不丏丘丟与三丛丑 三东丄三一且丈专丄) { }"sv, ""sv, 9, -1},
 }};
 }

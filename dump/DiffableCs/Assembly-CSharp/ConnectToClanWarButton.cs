@@ -12,7 +12,7 @@ internal sealed class ConnectToClanWarButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丑丄丏丗与丘丕丙三() { }
+		internal void 不三七专丟万专东丁() { }
 
 	}
 
@@ -22,10 +22,10 @@ internal sealed class ConnectToClanWarButton : MonoBehaviour
 	public UILabel labelNick; //Field offset: 0x38
 	public AchieveBox achieveBox; //Field offset: 0x40
 	public UISprite timeoutProgress; //Field offset: 0x48
-	private UIButton 不丂上三世丕丈丂丟; //Field offset: 0x50
-	private string 下上丏三不世且丑与; //Field offset: 0x58
-	private float 丅丄丗一丅丈业且丕; //Field offset: 0x60
-	private string 丞丘丌专丑上丕下丐; //Field offset: 0x68
+	private UIButton 东业上丕丆丆上不丂; //Field offset: 0x50
+	private string 七且万世东丒丌丂上; //Field offset: 0x58
+	private float 丘丅丟丛丏不丒且丌; //Field offset: 0x60
+	private string 丈下世与丞丆丛丐丈; //Field offset: 0x68
 
 	public ConnectToClanWarButton() { }
 
@@ -35,26 +35,26 @@ internal sealed class ConnectToClanWarButton : MonoBehaviour
 
 	private void Update() { }
 
-	[CompilerGenerated]
-	private void 三丝与丒丝丁丈专丟(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 一丈丝丏丟丆丕丑上() { }
 
-	private void 丌丂下丙丄丄丒专丈() { }
-
-	private void 丌丅三且丆丆东一丂() { }
-
-	internal static bool 不丌丝丅三与下丞丟() { }
+	internal static bool 上丏丈上一不七丅丙() { }
 
 	[CompilerGenerated]
-	private void 与丆丐丑下丘与下丗(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 上丛下丐丒不丒七且(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	private bool 丑丏世世丆丝丒三不() { }
+	private void 下七不丌七丈丝丑丈() { }
 
-	internal void 专业丘下丌专丒上丗(string 万丏不丂丅一丌丄丆, string 丞丘丌专丑上丕下丐) { }
+	[CompilerGenerated]
+	private void 下七丝丗三丄丈丄丘(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 专业丘下丌专丒上丗() { }
+	private bool 不丅与不丐丒丙下丘() { }
 
-	internal static bool 丙一丒丞七上丒世一() { }
+	internal void 丒一丞丘丒丕一丂丌(string 不专丆万丅丂丌三丏, string 丈下世与丞丆丛丐丈) { }
 
-	private void 丞世丌丙三下下下丂() { }
+	internal void 丒一丞丘丒丕一丂丌() { }
+
+	internal static bool 丘丗七丕丙专丆丂丁() { }
+
+	private void 丞丐丞七丅丛丒上上() { }
 
 }

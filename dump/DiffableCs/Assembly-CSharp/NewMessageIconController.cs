@@ -6,28 +6,28 @@ public class NewMessageIconController : MonoBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丛丟丙丏丒业东丐不, Boolean> <>9__10_0; //Field offset: 0x8
+		public static Func<业上丛丝丝业丘不丒, Boolean> <>9__10_0; //Field offset: 0x8
 		public static Func<KeyValuePair`2<String, String>, String> <>9__10_1; //Field offset: 0x10
 		public static Func<String, Boolean> <>9__10_2; //Field offset: 0x18
 		public static Func<KeyValuePair`2<String, String>, String> <>9__10_3; //Field offset: 0x20
 		public static Func<String, Boolean> <>9__10_4; //Field offset: 0x28
-		public static Func<不丅丏万万丘一丅丑, Boolean> <>9__12_0; //Field offset: 0x30
+		public static Func<丂专丏丙丝丈丈丗丈, Boolean> <>9__12_0; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string 丁且一丂丈业下且丅(KeyValuePair<String, String> x) { }
+		internal bool 丂业上丛业丟丏丘丁(丂专丏丙丝丈丈丗丈 x) { }
 
-		internal bool 丅不下一丛丙丁与丒(string x) { }
+		internal string 丅七与七与丗丌丗丆(KeyValuePair<String, String> x) { }
 
-		internal bool 丆丗丘丑三丗不丗一(丛丟丙丏丒业东丐不 item) { }
+		internal bool 万下业丛丝丐丅业丘(string x) { }
 
-		internal string 上东七下丐丏丈世丄(KeyValuePair<String, String> x) { }
+		internal bool 丌专丌丘万不丙丛三(string x) { }
 
-		internal bool 丑世丆丞且七丒东三(string x) { }
+		internal string 丐一丈世上业丁万丗(KeyValuePair<String, String> x) { }
 
-		internal bool 东一且世丘丕丛上丄(不丅丏万万丘一丅丑 x) { }
+		internal bool 丘丆专丅丅丙上丞丁(业上丛丝丝业丘不丒 item) { }
 
 	}
 
@@ -48,8 +48,8 @@ public class NewMessageIconController : MonoBehaviour
 
 	private void Update() { }
 
-	private void 一丆与丄一业上丟上() { }
+	private int 不专丁丄丅七丂万与() { }
 
-	private int 万丌与丂与丂丑且丙() { }
+	private void 丏丈丗与专丏丒丁上() { }
 
 }

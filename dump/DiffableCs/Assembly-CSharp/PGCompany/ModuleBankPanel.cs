@@ -6,7 +6,7 @@ internal class ModuleBankPanel : MonoBehaviour
 	private UIButton _button; //Field offset: 0x20
 	[SerializeField]
 	private BoxCollider _boxCollider; //Field offset: 0x28
-	private ButtonHandler 丂丕与丒与丛丁丑且; //Field offset: 0x30
+	private ButtonHandler 下丁丛丟丛世下三专; //Field offset: 0x30
 
 	public ModuleBankPanel() { }
 
@@ -16,6 +16,6 @@ internal class ModuleBankPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丒丞丐丆丕丛丄丅丞(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 丑丗丑与丝万丗丛丌(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

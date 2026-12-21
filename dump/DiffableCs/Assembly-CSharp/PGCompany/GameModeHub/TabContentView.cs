@@ -3,12 +3,12 @@ namespace PGCompany.GameModeHub;
 internal sealed class TabContentView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丈丌丐万丞丂丌丟专; //Field offset: 0x50
-	private TabView 且丟丐万丑丐丐丈丌; //Field offset: 0x58
+	private Action 丗丁丈丌丞且丕丈世; //Field offset: 0x50
+	private TabView 七丄一丞丌三丘与丌; //Field offset: 0x58
 	[SerializeField]
 	private UILabel nameLabel; //Field offset: 0x60
 
-	internal event Action 丈丌丐万丞丂丌丟专
+	internal event Action 丗丁丈丌丞且丕丈世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -16,21 +16,21 @@ internal sealed class TabContentView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal TabView 不东丑东专丗三丂丕
+	internal TabView 丒三丘不丑专丗丞业
 	{
 		internal get { } //Length: 5
 	}
 
 	public TabContentView() { }
 
-	[CompilerGenerated]
-	internal void 上不与世丛丟三丌丌(Action 丞丟丙丅下万丒丙七) { }
-
-	internal TabView 丌丂三与丅不下丁丞() { }
+	internal TabView 丆下且与上丝丙丘三() { }
 
 	[CompilerGenerated]
-	internal void 与丞丂专不不丞丟丘(Action 丞丟丙丅下万丒丙七) { }
+	internal void 下丕丈丑三丟三丐丘(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 世丅专与且万丌丗七(TabView 万万丁丝丄丕不且一) { }
+	[CompilerGenerated]
+	internal void 丗丆世丗丟丈东丞三(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丘丅业丅不丑丟丗丟(TabView 丅丁丐丘丕上丌丞丌) { }
 
 }

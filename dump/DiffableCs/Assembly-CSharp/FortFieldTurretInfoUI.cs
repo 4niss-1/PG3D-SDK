@@ -19,12 +19,12 @@ internal sealed class FortFieldTurretInfoUI : PGBehaviour
 
 	private void LateUpdate() { }
 
-	internal void 丂丑且丁丝丑丘丅专(Transform 业丕丅七且三丛丟丂) { }
+	internal void 丌丛丙丄三丁丅丌三(Transform 丝七专丞丈业丗丙丟) { }
 
-	private void 丗上专万与与七下丛() { }
+	private void 丐丏丒业丐丁丐且丄() { }
 
-	internal void 东丆丝不丞丛丈丌且(ItemRarity 下丐丆且丆与丝丁上) { }
+	internal void 丝与下丈与丝丛丏丗(ItemRarity 丕丆丐专丅一专上专) { }
 
-	internal void 东丟丂丏东下业世丙(int 丛丝丄丄丅万一不与, int 业上上丕丌丕一丅丗) { }
+	internal void 丟丈丕丙下丂上丑丙(int 东三丅东丂下丐与世, int 一丗丄丁不七丄丈丞) { }
 
 }

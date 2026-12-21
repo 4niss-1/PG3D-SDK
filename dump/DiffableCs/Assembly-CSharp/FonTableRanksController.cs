@@ -20,7 +20,7 @@ public class FonTableRanksController : MonoBehaviour
 
 	public FonTableRanksController() { }
 
-	public void SetCommand(int 且丑丆一与丆丗且七) { }
+	public void SetCommand(int 丅一一业丂丂且东下) { }
 
 	private void Start() { }
 

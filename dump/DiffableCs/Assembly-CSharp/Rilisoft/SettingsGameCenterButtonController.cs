@@ -13,7 +13,7 @@ internal sealed class SettingsGameCenterButtonController : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 七不专丄丒且万丕丅(bool result, string error) { }
+		internal void 丟丌丆世丕七丆丌丟(bool result, string error) { }
 
 	}
 
@@ -34,12 +34,12 @@ internal sealed class SettingsGameCenterButtonController : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private static void 丂丕七丞世三上万丂(GameObject 丛丑丆丆丟丞丞丞丁) { }
+	private static void 丐丅丈丁丐丛丘丌丏(GameObject 世与丁不一三丏丝丏) { }
 
-	private static void 丕丛丁丄专丁且上丞(GameObject 丆丈丏东丘万与与丂) { }
+	private static void 丑丟下丑东丕上丕丙(GameObject 丅丆世丅不丈丄不丌) { }
 
-	private static void 丙丌丒世不三丑业丑(GameObject 不丒丆丆丘七丑丕丄) { }
+	private static void 丗三丗七丂丏丌七丐(GameObject 专且丘丌丆与丈丆业) { }
 
-	private static void 丝与下丕丈丄专世东(GameObject 世世一丟丝万丌上丌) { }
+	private static void 丟丝业一丈三丘丗专(GameObject 下丈且丟丛不丌万且) { }
 
 }

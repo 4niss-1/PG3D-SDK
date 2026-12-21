@@ -39,7 +39,7 @@ inline constexpr std::array<Declaration, 55> declarations{{
     {"UnityEngine.UIElements.TextValueField.formatString"sv, "accessor"sv, "set"sv, "set { } //Length: 583"sv, ""sv, 66, -1},
     {"UnityEngine.UIElements.TextValueField"sv, "property"sv, "supportExpressions"sv, "public bool supportExpressions"sv, "[CreateProperty]"sv, 70, -1},
     {"UnityEngine.UIElements.TextValueField.supportExpressions"sv, "accessor"sv, "get"sv, "get { } //Length: 8"sv, ""sv, 72, -1},
-    {"UnityEngine.UIElements.TextValueField.supportExpressions"sv, "accessor"sv, "set"sv, "set { } //Length: 147"sv, ""sv, 73, -1},
+    {"UnityEngine.UIElements.TextValueField.supportExpressions"sv, "accessor"sv, "set"sv, "set { } //Length: 3356"sv, ""sv, 73, -1},
     {"UnityEngine.UIElements.TextValueField"sv, "property"sv, "textValueInput"sv, "private TextValueInput<TValueType> textValueInput"sv, ""sv, 76, -1},
     {"UnityEngine.UIElements.TextValueField.textValueInput"sv, "accessor"sv, "get"sv, "private get { } //Length: 137"sv, ""sv, 78, -1},
     {"UnityEngine.UIElements.TextValueField"sv, "method"sv, "TextValueField`1"sv, "private static TextValueField`1() { }"sv, ""sv, 81, -1},

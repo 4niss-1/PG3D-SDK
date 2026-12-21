@@ -10,12 +10,12 @@ inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanPromot
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany"sv, "class"sv, "ClanPromotionBanner"sv, "internal sealed class ClanPromotionBanner : BannerWindow"sv, ""sv, 3, -1},
     {"PGCompany.ClanPromotionBanner"sv, "field"sv, "_container"sv, "private GameObject _container; //Field offset: 0x1A0"sv, "[SerializeField]"sv, 6, 416},
-    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "丘丁丁与丟丟丞下三"sv, "private 丁万丟丒丒丕一丂丝 丘丁丁与丟丟丞下三; //Field offset: 0x1A8"sv, ""sv, 7, 424},
-    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "丘丕上丛专丈丏丕丟"sv, "private GameObject 丘丕上丛专丈丏丕丟; //Field offset: 0x1B0"sv, ""sv, 8, 432},
+    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "丂且丂丛丁丟丝丒丂"sv, "private 丗丕一万三丘丏丄丕 丂且丂丛丁丟丝丒丂; //Field offset: 0x1A8"sv, ""sv, 7, 424},
+    {"PGCompany.ClanPromotionBanner"sv, "field"sv, "世丛丙与世丂丟丘且"sv, "private GameObject 世丛丙与世丂丟丘且; //Field offset: 0x1B0"sv, ""sv, 8, 432},
     {"PGCompany.ClanPromotionBanner"sv, "method"sv, "ClanPromotionBanner"sv, "public ClanPromotionBanner() { }"sv, ""sv, 10, -1},
     {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Hide"sv, "public virtual void Hide() { }"sv, ""sv, 12, -1},
     {"PGCompany.ClanPromotionBanner"sv, "method"sv, "Show"sv, "public virtual void Show() { }"sv, ""sv, 14, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "丄丑三丄丌丐丝丌且"sv, "internal static bool 丄丑三丄丌丐丝丌且() { }"sv, ""sv, 16, -1},
-    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "丝世丑丝不丝且一丏"sv, "private void 丝世丑丝不丝且一丏(StorePromotionBannerUIAbstract 丟丛丌丒丞丄丂丐东) { }"sv, ""sv, 18, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄() { }"sv, ""sv, 16, -1},
+    {"PGCompany.ClanPromotionBanner"sv, "method"sv, "东下七丑不一七一丞"sv, "private void 东下七丑不一七一丞(StorePromotionBannerUIAbstract 业丑丗丑不丟三三业) { }"sv, ""sv, 18, -1},
 }};
 }

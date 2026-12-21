@@ -28,10 +28,10 @@ internal class ClanRankView : MonoBehaviour
 	private GameObject rewardNotif; //Field offset: 0x78
 	[SerializeField]
 	private GameObject soundObject; //Field offset: 0x80
-	private string 下世丒丑丟上专丕丁; //Field offset: 0x88
-	private string 丝丁丕丌业下丅东且; //Field offset: 0x90
-	private 上丞丆上且丏下丙丈 丅一万丙丄东丂且丞; //Field offset: 0x98
-	private Coroutine 与一世丛丗丑丂丅丁; //Field offset: 0xA8
+	private string 一下三万丂丞下业万; //Field offset: 0x88
+	private string 专丙丑与丘丆丝丐丄; //Field offset: 0x90
+	private 丈丌丄丆丝东一东丙 丞丈丘丂丞丝丄丆东; //Field offset: 0x98
+	private Coroutine 丑七丗丗不下专丑上; //Field offset: 0xA8
 
 	public ClanRankView() { }
 
@@ -45,12 +45,12 @@ internal class ClanRankView : MonoBehaviour
 
 	public void U_OnClicked() { }
 
-	private void 丁丙丗上丏丝丐不且(int 丄丗丅下丈丘三丛丏, int 万与丛丑且丏丛世上) { }
+	private void 下七与丅丂一七丕丒(int 世与不七丅丑丌与丞) { }
 
-	internal void 七且丏与丐丐丈丞丌(上丞丆上且丏下丙丈 专丟东丆业七丙丂丞) { }
+	private void 丏下丒丆下丐且万丞() { }
 
-	private void 丒东且且丙丐丛专丕() { }
+	internal void 丘七世世丄丒上丂丅(丈丌丄丆丝东一东丙 丂上丟下丛丙丁丌专) { }
 
-	private void 且丆丆丆丅丘东丈丛(int 世丌业丘且万丐丛丗) { }
+	private void 丘丆不丂丐丆丑丘丁(int 丛上丁丟不万不丘丌, int 一丕丑丐丙丐丅一丘) { }
 
 }

@@ -2,59 +2,59 @@ namespace PGCompany;
 
 internal class ModulesContainer
 {
-	public class 且丂丕丕专丁丘丈丏
+	public class 与丞专专丅丅丐与丑
 	{
-		[JsonProperty("l")]
-		internal 丑丑丗丂丝丗丕三专 Level; //Field offset: 0x10
-		[JsonProperty("c")]
-		internal 丑丑丗丂丝丗丕三专 Capacity; //Field offset: 0x18
-		[JsonProperty("w")]
-		internal Dictionary<ItemRarity, List`1<丑丑丗丂丝丗丕三专>> Weights; //Field offset: 0x20
-
-		public 且丂丕丕专丁丘丈丏() { }
-
-	}
-
-	public class 业丕丏万丙且丐世丟
-	{
-		public class 不不东丗且丐上丗丄
+		public class 上东不丄上丂业丘一
 		{
 			[JsonProperty(PropertyName = "t", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 			internal ModuleType Type; //Field offset: 0x10
 			[JsonProperty(PropertyName = "c", DefaultValueHandling = DefaultValueHandling::IgnoreAndPopulate (3))]
 			internal ModuleCategory Category; //Field offset: 0x14
 
-			public 不不东丗且丐上丗丄() { }
+			public 上东不丄上丂业丘一() { }
 
 		}
 
 		[JsonProperty("m")]
-		internal List<不不东丗且丐上丗丄> Modules; //Field offset: 0x10
+		internal List<上东不丄上丂业丘一> Modules; //Field offset: 0x10
 		[JsonProperty("g")]
 		internal string Gadget; //Field offset: 0x18
 
-		internal bool 下丐东丕丐丆丄丏丏
+		internal bool 丆与丟业不与七丟业
 		{
 			internal get { } //Length: 77
 		}
 
-		internal string 且三丄三丐一七丑七
-		{
-			internal get { } //Length: 185
-		}
-
-		internal List<丞丙丄不东丘下丕丆> 丞丌三丝丌三丒丆与
+		internal List<丈丅三丂丙丂丗丕七> 丑且丛三丞专东丏与
 		{
 			internal get { } //Length: 801
 		}
 
-		public 业丕丏万丙且丐世丟() { }
+		internal string 且业丗世丗三下万一
+		{
+			internal get { } //Length: 185
+		}
 
-		internal bool 且丄丈丑丛丈丟丏丂() { }
+		public 与丞专专丅丅丐与丑() { }
 
-		internal string 丕丂丌七不丑万丌丒() { }
+		internal List<丈丅三丂丙丂丗丕七> 七丏丞丌丛丏下东丘() { }
 
-		internal List<丞丙丄不东丘下丕丆> 丙下丄不上丑丝上丂() { }
+		internal string 丗东三丟丗世不丌丞() { }
+
+		internal bool 丞丞丝三与丛丈且丕() { }
+
+	}
+
+	public class 业丐丑丐丌一丐丙丗
+	{
+		[JsonProperty("l")]
+		internal 丅丂丈丄丆丟专丟万 Level; //Field offset: 0x10
+		[JsonProperty("c")]
+		internal 丅丂丈丄丆丟专丟万 Capacity; //Field offset: 0x18
+		[JsonProperty("w")]
+		internal Dictionary<ItemRarity, List`1<丅丂丈丄丆丟专丟万>> Weights; //Field offset: 0x20
+
+		public 业丐丑丐丌一丐丙丗() { }
 
 	}
 
@@ -63,15 +63,15 @@ internal class ModulesContainer
 	[JsonProperty("modules_v2")]
 	internal List<ModuleData> Modules_v2; //Field offset: 0x18
 	[JsonProperty("storage")]
-	internal List<东与丕丕丙丞丌丛且> Storages; //Field offset: 0x20
+	internal List<七丘不丒丌万丝丛与> Storages; //Field offset: 0x20
 	[JsonProperty("energy")]
-	internal List<且丂丕丕专丁丘丈丏> Energyes; //Field offset: 0x28
+	internal List<业丐丑丐丌一丐丙丗> Energyes; //Field offset: 0x28
 	[JsonProperty("common")]
-	internal 专丏一东丁丐丂专丄 CommonSettings; //Field offset: 0x30
+	internal 东丄丘丕丄不一丛丙 CommonSettings; //Field offset: 0x30
 	[JsonProperty("migrate")]
 	internal GenerationPropertyes MigrateProperties; //Field offset: 0x38
 	[JsonProperty("sets")]
-	internal List<业丕丏万丙且丐世丟> Sets; //Field offset: 0x40
+	internal List<与丞专专丅丅丐与丑> Sets; //Field offset: 0x40
 
 	public ModulesContainer() { }
 

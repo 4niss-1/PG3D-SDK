@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"GMEModificatorWidgetNumber"sv, "field"sv, "value"sv, "private UILabel value; //Field offset: 0x40"sv, "[SerializeField]"sv, 6, 64},
     {"GMEModificatorWidgetNumber"sv, "method"sv, "GMEModificatorWidgetNumber"sv, "public GMEModificatorWidgetNumber() { }"sv, ""sv, 8, -1},
     {"GMEModificatorWidgetNumber"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 10, -1},
-    {"GMEModificatorWidgetNumber"sv, "method"sv, "万三丛丛万业丄丂丆"sv, "private void 万三丛丛万业丄丂丆(int 且七一且丟丁一丄上) { }"sv, ""sv, 12, -1},
-    {"GMEModificatorWidgetNumber"sv, "method"sv, "下丞丗业丙丘丌上丗"sv, "protected virtual void 下丞丗业丙丘丌上丗() { }"sv, ""sv, 14, -1},
-    {"GMEModificatorWidgetNumber"sv, "method"sv, "丐丄丌不且丁丛丛世"sv, "protected virtual void 丐丄丌不且丁丛丛世() { }"sv, ""sv, 16, -1},
+    {"GMEModificatorWidgetNumber"sv, "method"sv, "下丕丌丆丌且丛东七"sv, "protected virtual void 下丕丌丆丌且丛东七() { }"sv, ""sv, 12, -1},
+    {"GMEModificatorWidgetNumber"sv, "method"sv, "不下丟丅业丘丐业丑"sv, "private void 不下丟丅业丘丐业丑(int 下丐丝丈丄丌丏丘丏) { }"sv, ""sv, 14, -1},
+    {"GMEModificatorWidgetNumber"sv, "method"sv, "丏丟丕丕丂不七丌丒"sv, "protected virtual void 丏丟丕丕丂不七丌丒() { }"sv, ""sv, 16, -1},
 }};
 }

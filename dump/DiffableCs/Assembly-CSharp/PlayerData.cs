@@ -14,7 +14,7 @@ internal sealed class PlayerData
 
 		internal Accessory() { }
 
-		internal Accessory(int 丐丄丈业丆七丆不丕, string 丞七专万丞丐一三丒 = null, string 世业丞丌丝丈丆丂丕 = null) { }
+		internal Accessory(int 丟丆丆丐丝丙万丑且, string 丆万丘丑七专丆七且 = null, string 丗丙与丟丑丙丈丏下 = null) { }
 
 	}
 

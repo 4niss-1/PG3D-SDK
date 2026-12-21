@@ -11,6 +11,6 @@ inline constexpr std::array<Declaration, 4> declarations{{
     {""sv, "class"sv, "SPViewComponentBonusRewards"sv, "internal sealed class SPViewComponentBonusRewards : SPViewComponentBase"sv, ""sv, 3, -1},
     {"SPViewComponentBonusRewards"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x58"sv, "[SerializeField]"sv, 6, 88},
     {"SPViewComponentBonusRewards"sv, "method"sv, "SPViewComponentBonusRewards"sv, "public SPViewComponentBonusRewards() { }"sv, ""sv, 8, -1},
-    {"SPViewComponentBonusRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 10, -1},
+    {"SPViewComponentBonusRewards"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 10, -1},
 }};
 }

@@ -2,7 +2,20 @@ namespace NJG;
 
 public abstract class UIMapBase : MonoBehaviour
 {
-	internal enum 丄丗丕一丘丟丌丝专 : int
+	internal sealed class 不丟丙一下与丌丘上 : MulticastDelegate
+	{
+
+		public 不丟丙一下与丌丘上(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
+
+		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
+
+		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
+
+		public override void Invoke() { }
+
+	}
+
+	internal enum 丗与丙丏且丌丛丛丅 : int
 	{
 		BottomLeft = 0,
 		Left = 1,
@@ -15,21 +28,8 @@ public abstract class UIMapBase : MonoBehaviour
 		Center = 8,
 	}
 
-	internal sealed class 丆上丅东丄且丒下专 : MulticastDelegate
-	{
-
-		public 丆上丅东丄且丒下专(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
-
-		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
-
-		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
-
-		public override void Invoke() { }
-
-	}
-
 	[CompilerGenerated]
-	private sealed class 三丏丙丅丐下丁且万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 东丌丌丆丂丒七丒丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -48,7 +48,7 @@ public abstract class UIMapBase : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 三丏丙丅丐下丁且万(int <>1__state) { }
+		public 东丌丌丆丂丒七丒丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -66,15 +66,15 @@ public abstract class UIMapBase : MonoBehaviour
 
 	}
 
-	public 丆上丅东丄且丒下专 iconsUpdated; //Field offset: 0x20
-	public 且世丙丝东丆丆丒上 shaderType; //Field offset: 0x28
+	public 不丟丙一下与丌丘上 iconsUpdated; //Field offset: 0x20
+	public 三丌丟丄丛上丛上丁 shaderType; //Field offset: 0x28
 	public Texture maskTexture; //Field offset: 0x30
 	public float mapBorderRadius; //Field offset: 0x38
 	public Vector2 margin; //Field offset: 0x3C
-	public 丄丗丕一丘丟丌丝专 pivot; //Field offset: 0x44
+	public 丗与丙丏且丌丛丛丅 pivot; //Field offset: 0x44
 	[SerializeField]
 	protected float mBaseZoom; //Field offset: 0x48
-	protected float 丌七丟丙三上下丈丅; //Field offset: 0x4C
+	protected float 丘丂丄丕七丙东丛丛; //Field offset: 0x4C
 	public float complexZoom; //Field offset: 0x50
 	[SerializeField]
 	public float scaleOnMovingFactor; //Field offset: 0x54
@@ -103,7 +103,7 @@ public abstract class UIMapBase : MonoBehaviour
 	[SerializeField]
 	public bool panning; //Field offset: 0x8F
 	[SerializeField]
-	public 丛丐丝丏丌丌丟东业 panningEasing; //Field offset: 0x90
+	public 与东丛丏丟丑下下丄 panningEasing; //Field offset: 0x90
 	[SerializeField]
 	public float panningSpeed; //Field offset: 0x94
 	[SerializeField]
@@ -126,9 +126,9 @@ public abstract class UIMapBase : MonoBehaviour
 	public bool calculateBorder; //Field offset: 0xE8
 	[SerializeField]
 	public bool tapOnMap; //Field offset: 0xE9
-	protected bool 丗丛丞下丘丙丝与且; //Field offset: 0xEA
+	protected bool 不丌丏丈上丌丗丞丛; //Field offset: 0xEA
 	[CompilerGenerated]
-	private bool <丞丄丂上一丛万不丂>k__BackingField; //Field offset: 0xEB
+	private bool <上丄丕丈丐丕丞一专>k__BackingField; //Field offset: 0xEB
 	[HideInInspector]
 	[SerializeField]
 	protected Transform mMapTrans; //Field offset: 0xF0
@@ -165,162 +165,162 @@ public abstract class UIMapBase : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	protected int mDepth; //Field offset: 0x1BC
-	protected Vector3 三且丈世与丝丝丏丗; //Field offset: 0x1C0
-	protected Vector3 上丂与三上丑丝丙七; //Field offset: 0x1CC
-	protected int 七业丅丁丞东丄丁丕; //Field offset: 0x1D8
-	private float 上丏且下七丅专丐丅; //Field offset: 0x1DC
-	private float 一丏丂万丈下且丅与; //Field offset: 0x1E0
-	private float 世丅丅且专丞且丛专; //Field offset: 0x1E4
-	protected Texture 三丝下上丅丄丞丅丁; //Field offset: 0x1E8
-	protected List<UIMapIconBase> 丒专下丞下上丞丛丈; //Field offset: 0x1F0
-	protected int 丛丛七丌上丛丛丙丟; //Field offset: 0x1F8
-	protected NJGMapBase 丐且丈丑丏丌专丂不; //Field offset: 0x200
-	protected bool 丑世丝世丏丟丐一一; //Field offset: 0x208
+	protected Vector3 丑丕丞一一丘下丒丏; //Field offset: 0x1C0
+	protected Vector3 丟丟下丙丏丄丆丏丑; //Field offset: 0x1CC
+	protected int 丕丐下丑丒丗丗一丗; //Field offset: 0x1D8
+	private float 丗三七丟丟七东丝丐; //Field offset: 0x1DC
+	private float 上丅丛三丈丙七一丅; //Field offset: 0x1E0
+	private float 丌上丙丕丌丙且东丞; //Field offset: 0x1E4
+	protected Texture 丙丆三下下丄丙丕丛; //Field offset: 0x1E8
+	protected List<UIMapIconBase> 三丌丄万丞上下丘丆; //Field offset: 0x1F0
+	protected int 丙上丞业与丑丄不与; //Field offset: 0x1F8
+	protected NJGMapBase 业上业一丝不丞万且; //Field offset: 0x200
+	protected bool 丈七东专业丏三丗丘; //Field offset: 0x208
 	[SerializeField]
 	protected Renderer mRenderer; //Field offset: 0x210
 	[SerializeField]
 	protected Color mColor; //Field offset: 0x218
-	protected Quaternion 丛丅一丁丅丐丒丁丂; //Field offset: 0x228
-	protected Vector3 丞丙七丛专丆丛丆丐; //Field offset: 0x238
+	protected Quaternion 不一世丑丅与丏丗专; //Field offset: 0x228
+	protected Vector3 丝丅丐三七丙丝丑东; //Field offset: 0x238
 	[SerializeField]
-	private 丛丐丝丏丌丌丟东业 mZoomEasing; //Field offset: 0x244
-	private Vector2 丗三丏丞丞专上与世; //Field offset: 0x248
-	private bool 丙专丄丗三专万丈万; //Field offset: 0x250
-	protected Vector3 万丆东丝丒业一下丏; //Field offset: 0x254
-	private int 七丆丝丝丟三专丑业; //Field offset: 0x260
+	private 与东丛丏丟丑下下丄 mZoomEasing; //Field offset: 0x244
+	private Vector2 丂上丕丟与万丞业万; //Field offset: 0x248
+	private bool 丂丟世丑丌一丟丅丐; //Field offset: 0x250
+	protected Vector3 丝丛丗丘三丛一丄万; //Field offset: 0x254
+	private int 东世丅丘丛丅且与丂; //Field offset: 0x260
 	[SerializeField]
 	private Vector3 mArrScale; //Field offset: 0x264
-	private Camera 业丘丁丞世东三与丈; //Field offset: 0x270
-	private bool 丞丑专丌专丁丝丗与; //Field offset: 0x278
-	private Transform 丝丈丛丞世丁丘丄丟; //Field offset: 0x280
-	private LineRenderer 七丘上专业丞丐丗丘; //Field offset: 0x288
+	private Camera 东三丛三丘丕丏三万; //Field offset: 0x270
+	private bool 丘丗丆丈丏丈丒丌一; //Field offset: 0x278
+	private Transform 丛丂丛三丟丄七丐丅; //Field offset: 0x280
+	private LineRenderer 丈丒丒不丒丆丅丗与; //Field offset: 0x288
 	[SerializeField]
 	protected Vector2 mMapScaleSize; //Field offset: 0x290
-	protected bool 万丙且且万丙三万丈; //Field offset: 0x298
-	protected Vector3 丙丕不丝丘丅丈丈丛; //Field offset: 0x29C
-	private Vector3 万丑丒丆丄丘丝丞丕; //Field offset: 0x2A8
-	protected Vector2 丈丂丄丐丒丛丁七丏; //Field offset: 0x2B4
-	private GameObject 丗一丛丗东丒世丁丏; //Field offset: 0x2C0
-	private Mesh 丁专丄丆三丐丑丘丟; //Field offset: 0x2C8
-	private Material 丟且丆七丞丁丏丄丞; //Field offset: 0x2D0
-	private int 万七且东丙丞一丈业; //Field offset: 0x2D8
-	private int 专丕丁与业丟三丝丗; //Field offset: 0x2DC
-	private Color 且一下世丞且丁丝丂; //Field offset: 0x2E0
-	private float 万业丅丝丗世万丒丗; //Field offset: 0x2F0
-	private Vector3 七丆与上万不丒丘丝; //Field offset: 0x2F4
-	private Vector3 丆丞丗丙上三丒丝业; //Field offset: 0x300
-	private Vector2 丟上丛一丆丌丐丂丝; //Field offset: 0x30C
-	protected Vector2 丌丈与与丌专不丏丐; //Field offset: 0x314
-	protected Transform 万丄丈丕下丅东丆丌; //Field offset: 0x320
-	private Animation 丘丅三万丛上丂下丝; //Field offset: 0x328
-	private bool 丐丄丗丛丄丁丈丘丞; //Field offset: 0x330
-	private bool 万丌丗上一下专丏专; //Field offset: 0x331
+	protected bool 丆且专丌世丟丕丏丑; //Field offset: 0x298
+	protected Vector3 丛丝专万丕七丆下丂; //Field offset: 0x29C
+	private Vector3 丐专丁丅丛丂东丈丛; //Field offset: 0x2A8
+	protected Vector2 丒丁与丐丟业丏丕丂; //Field offset: 0x2B4
+	private GameObject 三丘丁丘丐丈三一一; //Field offset: 0x2C0
+	private Mesh 丏丟丄一不万丐丂丙; //Field offset: 0x2C8
+	private Material 丁一丝丁丑丛下丆不; //Field offset: 0x2D0
+	private int 丐丂七丘丟丗丗丄丒; //Field offset: 0x2D8
+	private int 世万万丗与丝丌东丁; //Field offset: 0x2DC
+	private Color 七世丝一丙丛丈丒丐; //Field offset: 0x2E0
+	private float 丝丌不丑丕东丞丏一; //Field offset: 0x2F0
+	private Vector3 东丏三丅专丌且业丈; //Field offset: 0x2F4
+	private Vector3 丏且丁一且下丑丈世; //Field offset: 0x300
+	private Vector2 与丆丙丆业丑丌一丌; //Field offset: 0x30C
+	protected Vector2 丗东专丘丆下丞万丅; //Field offset: 0x314
+	protected Transform 丁七丒丈丝不丟丁万; //Field offset: 0x320
+	private Animation 丏丄丆下万丑丁丟丗; //Field offset: 0x328
+	private bool 丂丐丙专丏丘世下丅; //Field offset: 0x330
+	private bool 不丑丙丌三丌丂且一; //Field offset: 0x331
 
-	public override bool 丂丙业丑且丁三丘与
-	{
-		[CompilerGenerated]
-		 get { } //Length: 8
-		[CompilerGenerated]
-		 set { } //Length: 7
-	}
-
-	public override Color 丆丟三丈丝丅丞丙丑
-	{
-		 get { } //Length: 14
-		 set { } //Length: 78
-	}
-
-	protected bool 万丅丂丁不丑丕丄丝
-	{
-		 get { } //Length: 8
-		 set { } //Length: 7
-	}
-
-	public float 丈丈上丛专世且不一
-	{
-		 get { } //Length: 6
-		 set { } //Length: 35
-	}
-
-	public float 上与专丟丁万丞专丂
-	{
-		 get { } //Length: 6
-		 set { } //Length: 16
-	}
-
-	public Transform 上专七万丂丅丑七丙
-	{
-		 get { } //Length: 136
-	}
-
-	public override Transform 下丈丘下与东丒七丂
-	{
-		 get { } //Length: 318
-	}
-
-	public bool 丐丑丒下丁丞上上丑
-	{
-		 get { } //Length: 185
-	}
-
-	public override Material 丑业三丛丞丝丑丈三
-	{
-		 get { } //Length: 140
-		 set { } //Length: 57
-	}
-
-	public bool 丒丒丏丅下丏丙丈丕
-	{
-		 get { } //Length: 20
-	}
-
-	public override Renderer 丒丕丌丁丙且丕世丟
-	{
-		 get { } //Length: 286
-		 set { } //Length: 19
-	}
-
-	public override Vector2 专业业丗丄丐丄丏丒
-	{
-		 get { } //Length: 73
-		 set { } //Length: 96
-	}
-
-	public int 丗与东七丂丂不世万
+	public int 一丗与丕丌丙业三丒
 	{
 		 get { } //Length: 73
 		 set { } //Length: 86
 	}
 
-	public 丛丐丝丏丌丌丟东业 世丄丈丁万丌丗丌与
+	public override bool 一丞三且丞一丗三丅
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 7
+	}
+
+	protected override Vector3 三下三丏丘丒东丆世
+	{
+		 get { } //Length: 59
+	}
+
+	public override Color 上七丙世下丘丈丘世
+	{
+		 get { } //Length: 14
+		 set { } //Length: 78
+	}
+
+	public override Renderer 上丟丑丟上丘东七业
+	{
+		 get { } //Length: 286
+		 set { } //Length: 19
+	}
+
+	public override Transform 下丝丟东一丞丛丛丗
+	{
+		 get { } //Length: 318
+	}
+
+	public bool 与丘丙世丛丛丞丂上
+	{
+		 get { } //Length: 185
+	}
+
+	public override Material 丏与丆丁世一丅丂丌
+	{
+		 get { } //Length: 140
+		 set { } //Length: 57
+	}
+
+	public override Vector2 且七丁丒丝丐丘丟下
+	{
+		 get { } //Length: 73
+		 set { } //Length: 96
+	}
+
+	public bool 世丂丑丁与丂丕丑世
+	{
+		 get { } //Length: 111
+	}
+
+	protected bool 世三与专世丗丁丟丏
+	{
+		 get { } //Length: 8
+		 set { } //Length: 7
+	}
+
+	public float 丘与世万丝丑丅丁万
+	{
+		 get { } //Length: 6
+		 set { } //Length: 16
+	}
+
+	public override Vector2 东不丅上不三专且且
+	{
+		 get { } //Length: 123
+	}
+
+	public Transform 东丙七丁一丟丗世丑
+	{
+		 get { } //Length: 136
+	}
+
+	public Transform 丝丈且上丒东丌万丂
+	{
+		 get { } //Length: 192
+	}
+
+	public override Vector3 丞上丝丄上与丙丟丟
+	{
+		 get { } //Length: 108
+	}
+
+	public float 丟丕丆一丂丁专东不
+	{
+		 get { } //Length: 6
+		 set { } //Length: 35
+	}
+
+	public 与东丛丏丟丑下下丄 丟世不丕万下丒三丅
 	{
 		 get { } //Length: 7
 		 set { } //Length: 7
 	}
 
-	protected override Vector3 业丂业不万与丞三丛
+	public bool 丟丘丕丁业万专丆丂
 	{
-		 get { } //Length: 59
-	}
-
-	public Transform 东丄丈三丟丌丅上业
-	{
-		 get { } //Length: 192
-	}
-
-	public override Vector3 丝丂丒丈专七丝丗丝
-	{
-		 get { } //Length: 108
-	}
-
-	public bool 丟丆专丑丙丐丏丒不
-	{
-		 get { } //Length: 111
-	}
-
-	public override Vector2 丟且丅丛丛上丏丌与
-	{
-		 get { } //Length: 123
+		 get { } //Length: 20
 	}
 
 	protected UIMapBase() { }
@@ -362,17 +362,17 @@ public abstract class UIMapBase : MonoBehaviour
 
 	public float get_zoom() { }
 
-	public 丛丐丝丏丌丌丟东业 get_zoomEasing() { }
+	public 与东丛丏丟丑下下丄 get_zoomEasing() { }
 
-	public Vector3 GetDirection(Vector3 上丁丄东专丅丂丏下) { }
+	public Vector3 GetDirection(Vector3 七万丁丞丒丒丘丛万) { }
 
-	public Vector2 GetDirection(Vector2 上丁丄东专丅丂丏下) { }
+	public Vector2 GetDirection(Vector2 七万丁丞丒丒丘丛万) { }
 
-	public override UIMapIconBase GetEntry(NJGMapItem 丒丝丅丏丕丌丑东下) { }
+	public override UIMapIconBase GetEntry(NJGMapItem 丗专不业丅丙丅三丞) { }
 
 	public override void Hide() { }
 
-	public Vector3 MapToWorld(Vector2 丌丅与丙丈三丟不三) { }
+	public Vector3 MapToWorld(Vector2 丈万一丗丕专丌丌丑) { }
 
 	protected override void OnDestroy() { }
 
@@ -382,24 +382,24 @@ public abstract class UIMapBase : MonoBehaviour
 
 	public void ResetPanning() { }
 
-	public void set_depth(int 丞丟丙丅下万丒丙七) { }
+	public void set_depth(int 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override void set_isMouseOver(bool 丞丟丙丅下万丒丙七) { }
+	public override void set_isMouseOver(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_mapColor(Color 丞丟丙丅下万丒丙七) { }
+	public override void set_mapColor(Color 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_mapScale(Vector2 丞丟丙丅下万丒丙七) { }
+	public override void set_mapScale(Vector2 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_material(Material 丞丟丙丅下万丒丙七) { }
+	public override void set_material(Material 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_planeRenderer(Renderer 丞丟丙丅下万丒丙七) { }
+	public override void set_planeRenderer(Renderer 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_scaleOnMoving(float 丞丟丙丅下万丒丙七) { }
+	public void set_scaleOnMoving(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_zoom(float 丞丟丙丅下万丒丙七) { }
+	public void set_zoom(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_zoomEasing(丛丐丝丏丌丌丟东业 丞丟丙丅下万丒丙七) { }
+	public void set_zoomEasing(与东丛丏丟丑下下丄 丒丂丐丘丂三丅丐丕) { }
 
 	public override void Show() { }
 
@@ -409,65 +409,65 @@ public abstract class UIMapBase : MonoBehaviour
 
 	protected override void Update() { }
 
-	public void UpdateScrollPosition(bool 丌丁丑丕与丞丄丐丝 = false) { }
+	public void UpdateScrollPosition(bool 丅丟且丂丞丄丝七丆 = false) { }
 
 	public void WorldScrollPosition() { }
 
-	public Vector2 WorldToMap(Vector3 东丁不丄丆业丟丌丂) { }
+	public Vector2 WorldToMap(Vector3 丘丈下万丕丌丌丌丘) { }
 
-	public void ZoomIn(float 三丗丑下丒丅丌不丕) { }
+	public void ZoomIn(float 一丏万且丕丞且丄丟) { }
 
-	public void ZoomOut(float 三丗丑下丒丅丌不丕) { }
+	public void ZoomOut(float 一丏万且丕丞且丄丟) { }
 
-	protected override void 一丈丕丆丂世丛丆丌() { }
+	protected bool 丁专丏丑丒东一丅丄() { }
 
-	protected override void 一世丈不丕丑下万丑() { }
+	protected override void 丁丕不与丕一丅上丒(NJGMapItem 丂丛且丒且丈上不东) { }
 
-	protected bool 一东丐丛丈丄且丗世() { }
+	protected void 丂丕一丛万七且丁丏(bool 丒丂丐丘丂三丅丐丕) { }
 
-	protected override Vector3 丂丐丝一三丞与万东() { }
+	private void 丅丆三世丝丁与东不(float 丟丕丆一丂丁专东不) { }
 
-	protected void 丆丝与丞丛丅丁丑三(bool 丞丟丙丅下万丒丙七) { }
+	private void 三专不丂且丞业丘且() { }
 
-	private void 万且且万丌三一丐丘() { }
+	[IteratorStateMachine(typeof(东丌丌丆丂丒七丒丄))]
+	private IEnumerator 上万七丂丗丆七丞丌() { }
 
-	private void 万丘丌丕丑丐丒一丟() { }
+	protected override bool 上下丞东丆丒丒丄三() { }
 
-	[IteratorStateMachine(typeof(三丏丙丅丐下丁且万))]
-	private IEnumerator 丈丒丟丆丂丅丝丆丕() { }
+	protected override void 上丞丕丄丈丆丟上三() { }
 
-	private void 下下不丕丂丙下丝丈(float 丈丈上丛专世且不一) { }
+	protected override void 丌丆丛丗业丐七丄丌() { }
 
-	protected override void 丌丌丂丁丒丛丂七丗(UIMapIconBase 且三丛丘一丄业丟丒) { }
+	protected override Vector3 不七丘丆下丕与丅丒() { }
 
-	protected override void 丌丑丒丑丗丗万丘丏() { }
+	protected override void 与丒七下丐丁一上丝() { }
 
-	protected override void 丌丟七丌七一世丈下() { }
+	protected void 丏丁丙专丙丙丙与与() { }
 
-	protected override void 不丟丒丄不下丗东东() { }
+	protected override Transform 丒丆丝丁与丙丟丗丙() { }
 
-	protected void 丐上且丙与丄一与丝() { }
+	private void 丒丌不丅丟丌世丑东(Vector3 东万丝丗东丏七丅丆) { }
 
-	protected override void 丑丕丂万专上丟丌丞() { }
+	protected override void 丒丒丅丝丟丑上且业() { }
 
-	private void 丗丆下丈上专丏丝丏() { }
+	protected bool 丗世丑丛下丁丑丐丌(Vector2 丈万一丗丕专丌丌丑) { }
 
-	protected override void 且丝丘丁丆世丁三下(UIMapIconBase 丌三丅丗丄丒且丁丆) { }
+	private void 丕丑一与丕丙丕专丙() { }
 
-	protected override bool 世丆丑丛丗丒丅丁三() { }
+	protected override void 丙上世且世丆七上丐(UIMapIconBase 专丅丑且丟东世丙丟) { }
 
-	protected override Transform 世丗专丙丄一一丒丁() { }
+	protected override void 丙丑丅且丈世丑丗三() { }
 
-	protected override void 丘七丌丕丞丂且丌专() { }
+	private void 东丑丂丕丐丂且丝且() { }
 
-	private void 业丐丟与丏世丑丅丕(Vector3 丟不丏丐三丈丏不业) { }
+	protected override void 东丗一丑丒丘丟丞丌() { }
 
-	protected override void 东丐且与丙丕一丝下(Vector2 丐丆丟专不专丙丙业) { }
+	protected override void 丝丂丛丐业丏丝丏下() { }
 
-	protected override void 丝且丝丟丌丄万丏丈(NJGMapItem 万丙且丕丑丛丕下下) { }
+	protected override void 丞且世丝丂专世且东() { }
 
-	protected bool 丞丑不丂丝丟丒东七(Vector2 丌丅与丙丈三丟不三) { }
+	protected override void 丞丟丑一丂丂丌七丅(UIMapIconBase 丏上丒丑丈且丛东丘) { }
 
-	protected override void 丞丗丂丆专丛且一且() { }
+	protected override void 丟不下丅丛丙丘丝丘(Vector2 下丈丂专丑丅与丑丁) { }
 
 }

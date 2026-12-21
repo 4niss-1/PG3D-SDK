@@ -2,8 +2,8 @@ namespace PGCompany.GameModeHub;
 
 internal sealed class ArmRaceWeaponSetCell : PGBehaviour
 {
-	private const string 丏三丛丐丈丞丟丐丕; //Field offset: 0x0
-	private const string 丛七丘丐丞业丂世丒; //Field offset: 0x0
+	private const string 且丑丁丏一一丞丞丙; //Field offset: 0x0
+	private const string 专上且丅丄且业丆丙; //Field offset: 0x0
 	[SerializeField]
 	private UITexture _weaponTexture; //Field offset: 0x50
 	[SerializeField]
@@ -19,9 +19,9 @@ internal sealed class ArmRaceWeaponSetCell : PGBehaviour
 	[SerializeField]
 	private UILabel _eventLabel; //Field offset: 0x80
 	[CompilerGenerated]
-	private 且专业丆东丝专丈专 <丁丐一丟丛丑丙丁七>k__BackingField; //Field offset: 0x88
+	private 丑丕丗丌丑上丏丘七 <七丛上世丑万七不丙>k__BackingField; //Field offset: 0x88
 
-	internal 且专业丆东丝专丈专 丘丑丄丞下丙与丒与
+	internal 丑丕丗丌丑上丏丘七 丄万丑丟丘丒七三东
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 8
@@ -34,13 +34,13 @@ internal sealed class ArmRaceWeaponSetCell : PGBehaviour
 	public void U_Click() { }
 
 	[CompilerGenerated]
-	internal 且专业丆东丝专丈专 一丏丁丌东丛丄丘丆() { }
+	private void 丆业丈丞丞不丅丐丗(丑丕丗丌丑上丏丘七 丒丂丐丘丂三丅丐丕) { }
+
+	private static bool 万七丕丕上丂万且丑(且丈丆丕丒丒且丁与 东丁丌丗丙丕三一上) { }
 
 	[CompilerGenerated]
-	private void 七与丌丈与丟丕丗丗(且专业丆东丝专丈专 丞丟丙丅下万丒丙七) { }
+	internal 丑丕丗丌丑上丏丘七 丌一丆丏丌万不与七() { }
 
-	private static bool 专不下不丅世丏丒丑(且七丗丑丒万业丒业 丞丌丐丑丟与丈丟三) { }
-
-	internal void 世丅专与且万丌丗七(int 丅丙不丞不三丙丗不, 且专业丆东丝专丈专 丙一下丒丗万一三丐) { }
+	internal void 丘丅业丅不丑丟丗丟(int 不丞丙七世丌三三丆, 丑丕丗丌丑上丏丘七 三丞丂丆三业专丂丈) { }
 
 }

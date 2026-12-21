@@ -14,11 +14,11 @@ public sealed class TournamentLeaderboard
 
 		public <>c() { }
 
-		internal int 丌丁丞丙七丕万丘一(TournamentPlayer player) { }
+		internal bool 一丕丒上丗丂丟下丆(TournamentPlayer player) { }
 
-		internal bool 专丄丅专丐世丕丙丏(TournamentPlayer player) { }
+		internal int 上七下丅丏与丗丌丗(TournamentPlayer player) { }
 
-		internal bool 丛丒三丒丐七丌丆丑(TournamentPlayer player) { }
+		internal bool 丒万一丐东且不丁上(TournamentPlayer player) { }
 
 	}
 
@@ -31,16 +31,16 @@ public sealed class TournamentLeaderboard
 
 	public TournamentLeaderboard() { }
 
-	internal static TournamentLeaderboard 万上一丅丒丂与丐丗(string 丘丕万与万丈丄丄上) { }
+	public int 丂且丑一丘丒丛万丟() { }
 
-	public void 与丑东丁丛丘丌丟丌(string 下丕丆三丅丁丝丄丘, string 业一上丗万丈丐丛丝, string 丐上丗丞丏丙丗且东) { }
+	internal string 万丞业一丄丝丝丆专() { }
 
-	internal static TournamentLeaderboard 丏丙上丙东丂丕丁丅(string 丘丕万与万丈丄丄上) { }
+	internal static TournamentLeaderboard 与丅世丏专丕丙丝业(string 上专下丙专且丂丟万) { }
 
-	public int 丒东丑业丞七丘万丅() { }
+	public void 丒与专三丅上上世丟(string 与丏丛一不丆七丅丞, int 三丅丝万丅三丄与丄) { }
 
-	internal string 丒丟下丌丕三丈丈业() { }
+	internal static TournamentLeaderboard 丗上丐丑丄丆丝一一(string 上专下丙专且丂丟万) { }
 
-	public void 丟三三丆七世下下且(string 下丕丆三丅丁丝丄丘, int 丁丟丑丝且下丑丗丈) { }
+	public void 丞业三丛丙丞东丝丗(string 与丏丛一不丆七丅丞, string 丛丌不丁三上丄丆七, string 上业七与下丒与丆丘) { }
 
 }

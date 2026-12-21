@@ -12,121 +12,121 @@ public abstract class UIRect : MonoBehaviour
 
 		public AnchorPoint() { }
 
-		public AnchorPoint(float 专万丌丐世丒丞一专) { }
+		public AnchorPoint(float 丕丝丙丕丙丏丝丐三) { }
 
-		public void 丈不万丟东专丟业丒(float 专万丌丐世丒丞一专, float 丂丈万丕专丘三丌专) { }
+		public void 一下丘丑丛七与丆万(Transform 上丈丛丕丙三丆下丙, float 丞丟一丞丘与丒丐丙) { }
 
-		public void 丈不万丟东专丟业丒(Transform 上世业且丁丝且丆丘, float 专万丌丐世丒丞一专, float 丂丈万丕专丘三丌专) { }
+		public void 万下丈丈丈丕丒七与(float 丕丝丙丕丙丏丝丐三, float 丈不丙一丏丝丛世丆) { }
 
-		public void 上丏丏世东专丕不与(Transform 不丘丗世丛丗丈不丏, float 丑丏东丏丐丂与丁丆) { }
+		public void 万下丈丈丈丕丒七与(Transform 丗丛与丝丂丟业上丗, float 丕丝丙丕丙丏丝丐三, float 丈不丙一丏丝丛世丆) { }
 
-		public void 与且东下上丑丂丞丂(float 丏丂丞与东万丕且丐, float 七丂上与三丌丅业丙, float 丛丘丒丐不丛丅丏东) { }
+		public Vector3[] 万丟一不丄业丑丏东(Transform 且丂丙丑七丁丟丏下) { }
 
-		public void 与且东下上丑丂丞丂(float 三丝丙丟且与世丘专, float 丂万且下下丛丛丁下, float 丄专丗丛业丘上丗万, float 丏丂丞与东万丕且丐, float 七丂上与三丌丅业丙, float 丛丘丒丐不丛丅丏东) { }
+		public void 不丄丞丆丈且丁丆专(float 丅丈丙丞丞丐丁丙专, float 业丟丛与丅万三万丌, float 业三专上丒不丌不与) { }
 
-		public Vector3[] 丙不丐丛丝丒三丈丑(Transform 下丕丙专丕丅且丅丝) { }
+		public void 不丄丞丆丈且丁丆专(float 丗业丑丁丁与下丘丗, float 丘丘一丛与丛三丞万, float 世丗丑专丘且丟丕专, float 丅丈丙丞丞丐丁丙专, float 业丟丛与丅万三万丌, float 业三专上丒不丌不与) { }
 
-		public void 东丘丐下丈上一上丅(Transform 不丘丗世丛丗丈不丏, float 丑丏东丏丐丂与丁丆) { }
+		public void 专丌七丟丞丕与丞丛(Transform 上丈丛丕丙三丆下丙, float 丞丟一丞丘与丒丐丙) { }
 
 	}
 
-	internal enum 丌不丁丘且丅丕丁且 : int
+	internal enum 且丙下一丘丈丂业三 : int
 	{
 		OnEnable = 0,
 		OnUpdate = 1,
 		OnStart = 2,
 	}
 
-	protected static Vector3[] 丂上丑丑丒丘七三丝; //Field offset: 0x0
+	protected static Vector3[] 丘丙一丂下丌东丘业; //Field offset: 0x0
 	public AnchorPoint leftAnchor; //Field offset: 0x20
 	public AnchorPoint rightAnchor; //Field offset: 0x28
 	public AnchorPoint bottomAnchor; //Field offset: 0x30
 	public AnchorPoint topAnchor; //Field offset: 0x38
-	public 丌不丁丘且丅丕丁且 updateAnchors; //Field offset: 0x40
-	protected GameObject 丌丆丂丑丟丟丙一与; //Field offset: 0x48
-	protected Transform 七三业专丙丄丝上丈; //Field offset: 0x50
-	protected 专丒三丂丘丞三三丂<UIRect> 上一东丌丛丝三丆丁; //Field offset: 0x58
-	protected bool 一且上丂且与丆上丂; //Field offset: 0x60
-	protected bool 丈丛丒丈与丆丕三丗; //Field offset: 0x61
-	private bool 丂丆丗业丗丕丏专丅; //Field offset: 0x62
-	private int 丘七一与丒丑上一专; //Field offset: 0x64
-	private bool 业丝不丗万东丏七世; //Field offset: 0x68
-	private UIRoot 七丁丗与丟丁丄三三; //Field offset: 0x70
-	private UIRect 一丌丁丟丕与丆丛万; //Field offset: 0x78
-	private bool 万三丄丁丈丙丂三万; //Field offset: 0x80
-	protected Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x88
-	protected bool 丈丅丑万世丘丏与丁; //Field offset: 0x90
+	public 且丙下一丘丈丂业三 updateAnchors; //Field offset: 0x40
+	protected GameObject 丘丝七丑上丌丑丁且; //Field offset: 0x48
+	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x50
+	protected 丆不丆丐丈世丕东丏<UIRect> 世一丂万世丘丕丄丑; //Field offset: 0x58
+	protected bool 丘与上万丑专丅丁丌; //Field offset: 0x60
+	protected bool 且七丝下丈丈丕三丛; //Field offset: 0x61
+	private bool 不丐丘业专丏丑丌丙; //Field offset: 0x62
+	private int 下丙业丞上丄下一丗; //Field offset: 0x64
+	private bool 丙丗不一丈不丐不东; //Field offset: 0x68
+	private UIRoot 丁专丛且丐东三丒丝; //Field offset: 0x70
+	private UIRect 丂上且世丗丗丗与丒; //Field offset: 0x78
+	private bool 万世一七丑丕丕且专; //Field offset: 0x80
+	protected Camera 丅业丂不丄丌丐丞三; //Field offset: 0x88
+	protected bool 丒专丝不世丞业丐万; //Field offset: 0x90
 	public float finalAlpha; //Field offset: 0x94
 
-	public abstract Vector3[] 丁丗一丗业丅且专丟
-	{
-		 get { } //Length: 0
-	}
-
-	public override bool 丂丌丂专东专业丞丝
-	{
-		 get { } //Length: 157
-	}
-
-	public bool 七万业东专丆三万上
+	public bool 丁与丝不丑丆丑丏丐
 	{
 		 get { } //Length: 270
 	}
 
-	public Transform 上专七万丂丅丑七丙
+	protected float 丁丙丟丕丝世丑丕东
 	{
-		 get { } //Length: 124
+		 get { } //Length: 1139
 	}
 
-	public UIRoot 下丑丆丘专丙丌与丆
+	public override bool 丂丌丟丏丟丛丛一万
 	{
-		 get { } //Length: 242
+		 get { } //Length: 157
 	}
 
-	public UIRect 不丘丗世丛丗丈不丏
+	public abstract Vector3[] 万专丆丗且丙丒丙专
+	{
+		 get { } //Length: 0
+	}
+
+	public override bool 万丟万上丐三万七丐
+	{
+		 get { } //Length: 3
+	}
+
+	public UIRect 上丈丛丕丙三丆下丙
 	{
 		 get { } //Length: 164
 	}
 
-	public abstract float 丗丑丝丛不丄业丁万
+	public bool 下七专丛丒丄七丈丟
+	{
+		 get { } //Length: 299
+	}
+
+	public abstract float 丌丌丏丁一下丕丑业
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
 	}
 
-	public override bool 丕丆且万丟丕东丆丅
-	{
-		 get { } //Length: 3
-	}
-
-	protected float 业丁丑丂丒丟业丄丐
-	{
-		 get { } //Length: 1139
-	}
-
-	public override bool 业丏不丕与丐丛丈丄
+	public override bool 丐丆丑丝丛丕丄丏丏
 	{
 		 get { } //Length: 157
 	}
 
-	public GameObject 东丝丂丝丕丟上丗丞
-	{
-		 get { } //Length: 124
-	}
-
-	public abstract Vector3[] 丞丏丐丘不丁丌丏丘
+	public abstract Vector3[] 丒与丝丐丒丛丄丙丌
 	{
 		 get { } //Length: 0
 	}
 
-	public bool 丞丛丘丕丆七丑丅丑
+	public UIRoot 丘与与丌丕一丙丂且
 	{
-		 get { } //Length: 299
+		 get { } //Length: 242
 	}
 
-	public Camera 丞丝丙丕上丕丒丞丒
+	public Camera 丘专丝专丁丏丅且丑
 	{
 		 get { } //Length: 48
+	}
+
+	public GameObject 丛丌与丙业东世一丈
+	{
+		 get { } //Length: 124
+	}
+
+	public Transform 东丙七丁一丟丗世丑
+	{
+		 get { } //Length: 124
 	}
 
 	private static UIRect() { }
@@ -135,7 +135,7 @@ public abstract class UIRect : MonoBehaviour
 
 	protected override void Awake() { }
 
-	public abstract float CalculateFinalAlpha(int 丞丟丌三上三一丏且) { }
+	public abstract float CalculateFinalAlpha(int 上丗丗上丅不不丗且) { }
 
 	public abstract float get_alpha() { }
 
@@ -163,9 +163,9 @@ public abstract class UIRect : MonoBehaviour
 
 	public abstract Vector3[] get_worldCorners() { }
 
-	public override Vector3[] GetSides(Transform 下丕丙专丕丅且丅丝) { }
+	public override Vector3[] GetSides(Transform 且丂丙丑七丁丟丏下) { }
 
-	public override void Invalidate(bool 丝与且万东丄丛丗专) { }
+	public override void Invalidate(bool 丞世丛下万且丅丈丂) { }
 
 	protected override void OnDisable() { }
 
@@ -178,15 +178,15 @@ public abstract class UIRect : MonoBehaviour
 	[ContextMenu("Reset And Update Anchors")]
 	public void ResetAndUpdateAnchors() { }
 
-	public abstract void set_alpha(float 丞丟丙丅下万丒丙七) { }
+	public abstract void set_alpha(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void SetAnchor(GameObject 丂丄丝丂业一丝丆丟, int 丅丄丆且丑丕七丂丞, int 丂丒不下丂丞丗丂一, int 七丅与东与丌与丌丒, int 丘丈专东丕世三丛丅) { }
+	public void SetAnchor(GameObject 东丂东下丂与下丂与, int 丙丘丄三丙丗丁丟丑, int 下丅三丑丅丙丛与世, int 丒丟丂与下丅丒丅丝, int 丂丗丄丝丆丑万丝丘) { }
 
-	public void SetAnchor(GameObject 丂丄丝丂业一丝丆丟) { }
+	public void SetAnchor(GameObject 东丂东下丂与下丂与) { }
 
-	public void SetAnchor(Transform 丝丟丟下七丟三且丞) { }
+	public void SetAnchor(Transform 东世丂丗丄丏丁不丝) { }
 
-	public abstract void SetRect(float 丛丟丆丅丆丞丟丗丁, float 世下业丈东丟万丝丂, float 丗丅不丝万丝丂丁上, float 丟且丗与丙丛七丗万) { }
+	public abstract void SetRect(float 且三业与丅一丐丒丝, float 丞丘丞丒丅三三丞丅, float 业丙丕丒丈东万丙丘, float 丗丕丒丏业丐三丗丟) { }
 
 	protected void Start() { }
 
@@ -194,20 +194,20 @@ public abstract class UIRect : MonoBehaviour
 
 	public void UpdateAnchors() { }
 
-	protected float 一丆三丒丝东丒下业() { }
+	protected void 丁丘丝丁丝丈丄一丗(int 丐丈丙丟东丞与丝丌) { }
 
-	protected void 丁丏丐下丒业且业万(int 丐上与七不丑且下上) { }
+	protected float 丅丅丅丆上丕一下丏() { }
 
-	protected override void 丅丞丒万丛业丟专专() { }
+	protected override void 上下丞东丆丒丒丄三() { }
 
-	protected Vector3 上丅与丄万丑丅一丒(AnchorPoint 世丒世业丂三丑丑丕, Transform 丝丏丗丛专不丅丗丘) { }
+	private void 下丟下丅丁丙丐世三(AnchorPoint 丁丅丝专与万且丘丙) { }
 
-	protected abstract void 下东三丏与专万且丟() { }
+	protected Vector3 世丒世丝东专与丄与(AnchorPoint 丟丐丛丙丆丆一丟丌, Transform 业万丗丞丑业丄丁丕) { }
 
-	protected abstract void 丌丑丒丑丗丗万丘丏() { }
+	protected abstract void 丘专东专东丁丞丐丞() { }
 
-	private void 丑丌丁且丅万丞东丅(AnchorPoint 丄丕丙一丌万且世丞) { }
+	protected abstract void 东丗一丑丒丘丟丞丌() { }
 
-	protected override void 世丆丑丛丗丒丅丁三() { }
+	protected override void 东丙专丕业丆丟丑万() { }
 
 }

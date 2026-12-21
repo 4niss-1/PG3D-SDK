@@ -10,24 +10,24 @@ public class LTSpline
 	private int currPt; //Field offset: 0x34
 	private float totalLength; //Field offset: 0x38
 
-	public LTSpline(Vector3[] 丝东三万丂丅丒丞丙) { }
+	public LTSpline(Vector3[] 专丟丞三丑丅丛下一) { }
 
-	public void 一三且丟丛下不丐下(float 丝丟丟下七丟三且丞 = -1) { }
+	public void 丁三丄业三下世东专(Transform 丌丁丘丁与丞丅上三, float 丆丟丂丄丄世丕丈下) { }
 
-	public Vector3 丁丁丗丝专丘丛七丘(float 丝丟丟下七丟三且丞) { }
+	public void 丁三丄业三下世东专(Transform 丌丁丘丁与丞丅上三, float 丆丟丂丄丄世丕丈下, Vector3 丗丟丗三丒一上七万) { }
 
-	public void 三丗丂丞不丆丄丞一(Transform 丂专丗丏丁丑丁东下, float 七万丙七丐丗丁丛丂) { }
+	public void 丂丗东丗丁三万且一(float 东世丂丗丄丏丁不丝 = -1) { }
 
-	public void 三丗丂丞不丆丄丞一(Transform 丂专丗丏丁丑丁东下, float 七万丙七丐丗丁丛丂, Vector3 丒丑东丛三丘一丕丟) { }
+	public Vector3 七丄三与丐丟丅下下(float 东世丂丗丄丏丁不丝) { }
 
-	public Vector3 上丅丟丂丌东丛下丝(float 七万丙七丐丗丁丛丂) { }
+	public void 丅东下七世丛丞万七(Transform 丌丁丘丁与丞丅上三, float 丆丟丂丄丄世丕丈下) { }
 
-	public void 下丁专七丏东不世世(Transform 丂专丗丏丁丑丁东下, float 七万丙七丐丗丁丛丂) { }
+	public void 丅东下七世丛丞万七(Transform 丌丁丘丁与丞丅上三, float 丆丟丂丄丄世丕丈下, Vector3 丗丟丗三丒一上七万) { }
 
-	public void 下丁专七丏东不世世(Transform 丂专丗丏丁丑丁东下, float 七万丙七丐丗丁丛丂, Vector3 丒丑东丛三丘一丕丟) { }
+	public Vector3 丙下七七业丄丒上万(float 东世丂丗丄丏丁不丝) { }
 
-	public float 丐且丈丑丏丌专丂不(float 丝丟丟下七丟三且丞) { }
+	public float 业上业一丝不丞万且(float 东世丂丗丄丏丁不丝) { }
 
-	public Vector3 丞丁丈丁丝专世丄丟(float 丝丟丟下七丟三且丞) { }
+	public Vector3 丟上下不一业东万上(float 丆丟丂丄丄世丕丈下) { }
 
 }

@@ -6,7 +6,7 @@ public class DeadEnergyController : MonoBehaviour
 	public ParticleSystem myParticle; //Field offset: 0x28
 	public float timeAfteAnim; //Field offset: 0x30
 	public float startTimerAnim; //Field offset: 0x34
-	private Material 丁三丑丙丟丗丛上世; //Field offset: 0x38
+	private Material 七世不东东丅万丁丂; //Field offset: 0x38
 	[SerializeField]
 	private SkinnedMeshRenderer royaleAvatarBodyRenderer; //Field offset: 0x40
 	[SerializeField]
@@ -23,15 +23,15 @@ public class DeadEnergyController : MonoBehaviour
 	private Transform[] royaleAvatarHeadBones; //Field offset: 0x70
 	[SerializeField]
 	private Transform[] royaleAvatarLegsBones; //Field offset: 0x78
-	private Material 丅丙丂丗与世丕万丙; //Field offset: 0x80
-	private string 丑上上七丙丛丟下丆; //Field offset: 0x88
-	private float 丗丕丒丘一丝丏丅不; //Field offset: 0x90
+	private Material 与万三业丁丅业下与; //Field offset: 0x80
+	private string 丒丄一丌世丅与丂且; //Field offset: 0x88
+	private float 与丗丈丏丁丛丂与丞; //Field offset: 0x90
 
 	public DeadEnergyController() { }
 
 	private void Awake() { }
 
-	public void StartAnim(Color 下东丟丁东丑七丅丅, Texture 三丙三与下丄丐丐下, RoyaleAvatar 丞丒一且世丄丈丕与) { }
+	public void StartAnim(Color 与丂一不丟三丌丞丗, Texture 丘三下业丌丑七丌万, RoyaleAvatar 丏专丑万丅一下丈丆) { }
 
 	private void Update() { }
 

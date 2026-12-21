@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MovingDummy.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "MovingDummy"sv, "public class MovingDummy : MonoBehaviour"sv, ""sv, 3, -1},
-    {"MovingDummy"sv, "field"sv, "下丂丝丌丟下三三丗"sv, "private DevDummyController 下丂丝丌丟下三三丗; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"MovingDummy"sv, "field"sv, "丌丘丁丙丁丞上丁丞"sv, "private Vector3 丌丘丁丙丁丞上丁丞; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"MovingDummy"sv, "field"sv, "丛与丈丅丏不丌专东"sv, "private DevDummyController 丛与丈丅丏不丌专东; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"MovingDummy"sv, "field"sv, "丏丛不丂丗丙东且丛"sv, "private Vector3 丏丛不丂丗丙东且丛; //Field offset: 0x28"sv, ""sv, 6, 40},
     {"MovingDummy"sv, "field"sv, "pathPoints"sv, "public Vector3[] pathPoints; //Field offset: 0x38"sv, ""sv, 7, 56},
     {"MovingDummy"sv, "field"sv, "speed"sv, "public float speed; //Field offset: 0x40"sv, ""sv, 8, 64},
     {"MovingDummy"sv, "field"sv, "smooth"sv, "public float smooth; //Field offset: 0x44"sv, ""sv, 9, 68},
-    {"MovingDummy"sv, "field"sv, "七专丄东丑丙丝丅万"sv, "private int 七专丄东丑丙丝丅万; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"MovingDummy"sv, "field"sv, "不上丂丛下丗东上丕"sv, "private Vector3 不上丂丛下丗东上丕; //Field offset: 0x4C"sv, ""sv, 11, 76},
+    {"MovingDummy"sv, "field"sv, "丕丁业丙丌丞丒三丒"sv, "private int 丕丁业丙丌丞丒三丒; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"MovingDummy"sv, "field"sv, "丒且丒不丙不业丅不"sv, "private Vector3 丒且丒不丙不业丅不; //Field offset: 0x4C"sv, ""sv, 11, 76},
     {"MovingDummy"sv, "method"sv, "MovingDummy"sv, "public MovingDummy() { }"sv, ""sv, 13, -1},
     {"MovingDummy"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"MovingDummy"sv, "method"sv, "ResetPath"sv, "public void ResetPath() { }"sv, ""sv, 17, -1},

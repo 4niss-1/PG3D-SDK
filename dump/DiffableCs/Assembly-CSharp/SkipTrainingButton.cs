@@ -3,9 +3,9 @@
 public class SkipTrainingButton : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action 丈丝丞上上丕丙世东; //Field offset: 0x0
+	private static Action 不丘上三且三丗丘丙; //Field offset: 0x0
 
-	internal static event Action 丈丝丞上上丕丙世东
+	internal static event Action 不丘上三且三丗丘丙
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -18,9 +18,9 @@ public class SkipTrainingButton : MonoBehaviour
 	protected override void OnClick() { }
 
 	[CompilerGenerated]
-	internal static void 丑丆丆三万丂丕丑东(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丏不丛丄且丁下不丕(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丝丂丝七丐丑业丄不(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 丟丅丗丅丌丁上业丌(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

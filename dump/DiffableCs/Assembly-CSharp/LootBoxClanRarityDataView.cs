@@ -6,13 +6,13 @@ internal sealed class LootBoxClanRarityDataView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<专丗三丛丗不丟且专> <>9__9_0; //Field offset: 0x8
+		public static Predicate<丙业上丌下丐丌下三> <>9__9_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丕丝丗世丙丁丐丁丐(专丗三丛丗不丟且专 r) { }
+		internal bool 丕丈丁丆一丏下专丂(丙业上丌下丐丌下三 r) { }
 
 	}
 
@@ -28,17 +28,17 @@ internal sealed class LootBoxClanRarityDataView : PGBehaviour
 	private List<WidgetLayout> _widgetLayouts; //Field offset: 0x70
 	[SerializeField]
 	private List<UIWidget> _colorRessivers; //Field offset: 0x78
-	private 丙丛丙丒丗世丝且丗 丅丅丏丆丁与丝上丕; //Field offset: 0x80
+	private 丛一丛丄丞丗东丞与 且丈丏丛丙下七丛丟; //Field offset: 0x80
 
-	internal 丙丛丙丒丗世丝且丗 丈丄丐业一下丝一且
+	internal 丛一丛丄丞丗东丞与 丅世丗丈东丌丏丑丛
 	{
 		internal get { } //Length: 8
 	}
 
 	public LootBoxClanRarityDataView() { }
 
-	internal 丙丛丙丒丗世丝且丗 丆丞东丌丘丅业丅丄() { }
+	internal 丛一丛丄丞丗东丞与 世万业丈丘不业丗东() { }
 
-	internal void 世丅专与且万丌丗七(丙丛丙丒丗世丝且丗 上丗丝万七丅丏万且) { }
+	internal void 丘丅业丅不丑丟丗丟(丛一丛丄丞丗东丞与 业丑丞世丝丟丞丂丕) { }
 
 }

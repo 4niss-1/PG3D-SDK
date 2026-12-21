@@ -12,7 +12,7 @@ internal sealed class SettingsTabMultimedia : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 上业万丐专丄业丁业(MusicItem x) { }
+		internal bool 丂丞丙丏不世丄丄丂(MusicItem x) { }
 
 	}
 
@@ -26,17 +26,17 @@ internal sealed class SettingsTabMultimedia : PGBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丙七业上不丕三万
+	private sealed class 世丛丞丐丐丝丁业丅
 	{
 		public string lobbyBackgroundClipName; //Field offset: 0x10
 
-		public 丟丙七业上不丕三万() { }
+		public 世丛丞丐丐丝丁业丅() { }
 
-		internal bool 上丗丒丌丟丐丝丁丁(MusicItem x) { }
+		internal bool 上丆万丕丄不三丕三(MusicItem x) { }
 
 	}
 
-	private const int 丐专专丙丁丗丁丌丄; //Field offset: 0x0
+	private const int 三丙丌丙丘三上丞丞; //Field offset: 0x0
 	public UISliderCont musicVolumeSlider; //Field offset: 0x50
 	public UISliderCont soundFXVolumeSlider; //Field offset: 0x58
 	public UIButton nextAudio; //Field offset: 0x60
@@ -54,15 +54,15 @@ internal sealed class SettingsTabMultimedia : PGBehaviour
 	public UISliderCont brightnessSlider; //Field offset: 0xC0
 	[SerializeField]
 	private List<MusicItem> musicList; //Field offset: 0xC8
-	private int 不专东世丛丞丏丘业; //Field offset: 0xD0
+	private int 丝世丝七不丆丕东与; //Field offset: 0xD0
 	public UILabel musicName; //Field offset: 0xD8
 	[SerializeField]
 	private UIButton defSettingsBtn; //Field offset: 0xE0
-	private ButtonHandler 丆东丒丕丟丟丅丏丕; //Field offset: 0xE8
-	private bool 丙世东丝丅丙丂丂且; //Field offset: 0xF0
-	private List<MusicItem> 万丐丞且丄且业东丟; //Field offset: 0xF8
+	private ButtonHandler 丌下世万与三丑丈丒; //Field offset: 0xE8
+	private bool 一丄专丛东丗东三专; //Field offset: 0xF0
+	private List<MusicItem> 不丄丄专丈丞下丒三; //Field offset: 0xF8
 
-	private bool 丙丘丛与丝东三业专
+	private bool 东丑业世且上上业丆
 	{
 		private get { } //Length: 132
 	}
@@ -81,54 +81,54 @@ internal sealed class SettingsTabMultimedia : PGBehaviour
 
 	private void Start() { }
 
-	private void 一丌世丞丙丞三丙万(bool 丞丄丌世丛世世丒一) { }
+	private MusicItem 丂东丌万且丄且丕丈() { }
 
-	private void 丁丙丒丘丏丆丂丈丕() { }
+	private void 七丁丐东丅丝世丝丁(string 七丟丈丁丐丅专上与, string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丄一丛丄丑丁丒丗一(bool 下丂上丂三一万下与, Action 丗丕与业丌三丕专丈 = null) { }
+	private void 七万世下丆丁且丅万(float 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丄丂万丄丟丛丕下业(float 丞丟丙丅下万丒丙七) { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private void 丅丝丑七丕丗丞丒丙(float 丞丟丙丅下万丒丙七) { }
+	private void 丅万丌丗且世专丑丕(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 万丆丙丗七世丅世丟(string 丕丆与丙丐丑丄丁且, string 丞丟丙丅下万丒丙七) { }
+	private void 丈丏一三丅丑丕七丈(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
 
-	private void 上丅三丂业世丐丑丌(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁丒丂丒下三丂丘丑) { }
+	private void 丈丙丐丝不丁丄下且(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 下丘丅丁丝丂丝丄七(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丈丛丒万丂丒丈业丁(float 丒专丈东丞丞不丂丁) { }
 
-	private void 丌丌丕丝一丄丅业丏(float 世一丞不丞丏丏丅世) { }
+	private void 下丑丙丘丒东丛与三() { }
 
-	private void 丌丞丅七不七丙且丒(bool 下丂上丂三一万下与, Action 丗丕与业丌三丕专丈 = null) { }
+	private void 不丙丙丒不丑丛世丕(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
 
-	private void 与丂下丐丐丐丛东丘(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁丒丂丒下三丂丘丑) { }
+	private void 与丒上丕丑丙丆丄三() { }
 
-	private bool 与丌丛丛与世丗丒丒() { }
+	private void 与世丐丕世三丟丕专() { }
 
-	private void 与丕丁且丏丕丄万丞() { }
+	private void 丏丟丘丐丁业下下且(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 丏丟丘丞与与丑丞丞() { }
+	private void 丐七丈万丑丆专丁丗(bool 下下世丁丙下丈丝丐, Action 且东不丅一丘丐丕万 = null) { }
 
-	private void 丑丛丂丝世七丁丕万() { }
+	private void 丐丗一丕丂丆丈丂丂() { }
 
-	private void 丗下专不丂丈丒丏丐(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丐丘不七丁不丘不丑(bool 世东丐丒丑且业丐东) { }
 
-	private void 丗不一专七丛丁丒丙(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丑丂丑丂上三三丟丗(bool 下下世丁丙下丈丝丐, Action 且东不丅一丘丐丕万 = null) { }
 
-	private void 且上丑世专丛丑丈丆(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丑丈丏丁与七一东下(bool 世东丐丒丑且业丐东) { }
 
-	private MusicItem 丕七丗丘且七且丁丛() { }
+	private void 丑东且丑丏丟丙下七(float 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丘一上丙丝丈一且七(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁丒丂丒下三丂丘丑) { }
+	private bool 丒丐丄丞丅丛丙丟丕() { }
 
-	private void 业丟丐丆丘丄丝一万(bool 丞丄丌世丛世世丒一) { }
+	private void 丕丝一上且世三丙丅(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 丛且丙且丒七丅三不(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丙丐丟丗丂丛三上丄(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 东丅七业丑丞丒丕东(float 丞丟丙丅下万丒丙七) { }
+	private void 丙世丙七丛丏丈丛丐(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 专丄专丂不丙世丂东) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	private void 丛专下专丝东万丙与(object 丈丌与东不丁丌丏东, 丒丕丗一上丛丂上七 丞丕丘七丄丟丞丘丌) { }
 
-	private void 丟丂丆世丏丅丐丂丈(object 丑丝东不且丂七且丞, 丏不丒丒丕业丝业丟 丁上一与一业丑丗不) { }
+	private void 丞万上丌且丛丌丄专(float 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -13,7 +13,7 @@ internal sealed class SetsConfig : ScriptableObject
 
 		public <>c() { }
 
-		internal float 丗不丁业丂七三且与(SetsSettings x) { }
+		internal float 丂丛丂世丞东一专三(SetsSettings x) { }
 
 	}
 
@@ -32,10 +32,10 @@ internal sealed class SetsConfig : ScriptableObject
 
 	internal static SetsConfig get_Instance() { }
 
-	public void 专丅与丙一丈丝丗东() { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	public void 专丘且下七丈丌万丂() { }
+	public void 三三丆三丐下一丅丝() { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	public void 丙丆丗丐与丆与上丏() { }
 
 }

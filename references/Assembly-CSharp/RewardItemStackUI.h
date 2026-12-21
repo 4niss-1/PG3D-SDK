@@ -13,10 +13,10 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"RewardItemStackUI"sv, "field"sv, "countHolder"sv, "private GameObject countHolder; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"RewardItemStackUI"sv, "field"sv, "countLabel"sv, "private UILabel countLabel; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"RewardItemStackUI"sv, "field"sv, "miniPool"sv, "private MiniPoolMonoBehaviour miniPool; //Field offset: 0x68"sv, "[SerializeField]"sv, 12, 104},
-    {"RewardItemStackUI"sv, "field"sv, "丗丕一丘丏丙丕丛一"sv, "private List<ItemRewardView> 丗丕一丘丏丙丕丛一; //Field offset: 0x70"sv, ""sv, 13, 112},
+    {"RewardItemStackUI"sv, "field"sv, "下丂万业上世丂一丐"sv, "private List<ItemRewardView> 下丂万业上世丂一丐; //Field offset: 0x70"sv, ""sv, 13, 112},
     {"RewardItemStackUI"sv, "method"sv, "RewardItemStackUI"sv, "public RewardItemStackUI() { }"sv, ""sv, 15, -1},
-    {"RewardItemStackUI"sv, "method"sv, "丒丅七三丅专丆业丞"sv, "internal void 丒丅七三丅专丆业丞(不丟丄三丞丑丛丏丘 丌丐丈丅丏丌丆丙丟) { }"sv, ""sv, 17, -1},
-    {"RewardItemStackUI"sv, "method"sv, "专丞丁东与专不丄丏"sv, "internal void 专丞丁东与专不丄丏() { }"sv, ""sv, 19, -1},
-    {"RewardItemStackUI"sv, "method"sv, "丞丄丙东世丐且丞丘"sv, "private void 丞丄丙东世丐且丞丘(int 丗丟世下不不丂丄丁) { }"sv, ""sv, 21, -1},
+    {"RewardItemStackUI"sv, "method"sv, "丌不丁丏丂丟不丌下"sv, "internal void 丌不丁丏丂丟不丌下() { }"sv, ""sv, 17, -1},
+    {"RewardItemStackUI"sv, "method"sv, "丌丏万丏丝丙丁世万"sv, "internal void 丌丏万丏丝丙丁世万(丈丛业一业与丅丘三 丏丛丏丁丂丙丈丗不) { }"sv, ""sv, 19, -1},
+    {"RewardItemStackUI"sv, "method"sv, "世丙丂丆丕丙丕且丑"sv, "private void 世丙丂丆丕丙丕且丑(int 世丟下丝万丆丂且与) { }"sv, ""sv, 21, -1},
 }};
 }

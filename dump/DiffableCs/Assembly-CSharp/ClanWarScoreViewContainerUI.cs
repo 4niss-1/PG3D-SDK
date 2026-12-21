@@ -24,11 +24,11 @@ internal sealed class ClanWarScoreViewContainerUI : PGBehaviour
 	internal UITexture Shield; //Field offset: 0x98
 	[SerializeField]
 	private ItemCurrencyUI _currencyRewardUi; //Field offset: 0xA0
-	internal 丁万丟丒丒丕一丂丝 丅丐丘不世上三丌不; //Field offset: 0xA8
+	internal 丗丕一万三丘丏丄丕 丐丐丕丗不丗丗丟丞; //Field offset: 0xA8
 	[CompilerGenerated]
-	private Action<丁万丟丒丒丕一丂丝> 与丘一丗丆东七丁上; //Field offset: 0xB0
+	private Action<丗丕一万三丘丏丄丕> 七丏丟丘丑一不丐丞; //Field offset: 0xB0
 
-	internal event Action<丁万丟丒丒丕一丂丝> 与丘一丗丆东七丁上
+	internal event Action<丗丕一万三丘丏丄丕> 七丏丟丘丑一不丐丞
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 186
@@ -36,32 +36,32 @@ internal sealed class ClanWarScoreViewContainerUI : PGBehaviour
 		internal remove { } //Length: 186
 	}
 
-	internal UILabel 丁七且与一丏丒丒丘
-	{
-		internal get { } //Length: 5
-	}
-
-	internal UILabel 丂丂业世专七三丟丅
-	{
-		internal get { } //Length: 5
-	}
-
-	internal ItemCurrencyUI 丆丕世丟丄丟丆丑丙
+	internal ItemCurrencyUI 丁下丁丗三丟万丘丆
 	{
 		internal get { } //Length: 8
 	}
 
-	internal UITextureMasked 丏且丏丟丝丟万一丆
+	internal UILabel 丁丙丛不丏三万丙业
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UITexture 专丁丙丁业丗专丟丂
+	internal UITextureMasked 丐专丐丟下丞丈世丘
 	{
 		internal get { } //Length: 5
 	}
 
-	internal UILabel 丞丂业丛上上下且不
+	internal UILabel 丗不上万丐丛丄上七
+	{
+		internal get { } //Length: 5
+	}
+
+	internal UILabel 丕丂上且丑丞丗万丐
+	{
+		internal get { } //Length: 5
+	}
+
+	internal UITexture 丛且丂丅丆丞丕下且
 	{
 		internal get { } //Length: 5
 	}
@@ -70,22 +70,22 @@ internal sealed class ClanWarScoreViewContainerUI : PGBehaviour
 
 	public void U_OnChestButtonClick() { }
 
-	internal UITexture 一一专丌丑丁丙专丟() { }
+	[CompilerGenerated]
+	internal void 丁丅一丛东下下丁丑(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
 
-	internal UILabel 一不世丑丑丑丅丝万() { }
+	internal UILabel 丁东丝丄丅丏一丝不() { }
+
+	internal UILabel 丈丗东丟世丐业与丒() { }
+
+	internal UITexture 丈丛与与丏丈业三不() { }
+
+	internal UILabel 上三丄丂世丑丄东丟() { }
+
+	internal ItemCurrencyUI 丑下丟丗丅丙丒丈丝() { }
+
+	internal UITextureMasked 世与丒丐丘丛不东丂() { }
 
 	[CompilerGenerated]
-	internal void 丂丘丈专且业丝不丅(Action<丁万丟丒丒丕一丂丝> 丞丟丙丅下万丒丙七) { }
-
-	internal ItemCurrencyUI 丏世且丝下三丙丅丒() { }
-
-	internal UITextureMasked 丐业不丙上丒丕丙丕() { }
-
-	internal UILabel 丐丞丈丗丟丐三专下() { }
-
-	internal UILabel 丘丐七丞世丕丕丝丄() { }
-
-	[CompilerGenerated]
-	internal void 丟丞丞丆丌丞丄丟丛(Action<丁万丟丒丒丕一丂丝> 丞丟丙丅下万丒丙七) { }
+	internal void 丙丐不丂丘业丑丂丄(Action<丗丕一万三丘丏丄丕> 丒丂丐丘丂三丅丐丕) { }
 
 }

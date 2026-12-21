@@ -3,15 +3,15 @@
 public sealed class PurchaseMiniGameView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丄上世丙一丝丟丗东
+	private sealed class 丅丗丙丗专丘三下丕
 	{
-		public 丅丂七丝下与世丕业 item; //Field offset: 0x10
+		public 丅下丗丌丑上丄丘丝 item; //Field offset: 0x10
 
-		public 丄上世丙一丝丟丗东() { }
+		public 丅丗丙丗专丘三下丕() { }
 
-		internal void 丁专七上丛不上丌万(UILabel lab) { }
+		internal void 丛丅东丟丙丕丅且丄(UILabel lab) { }
 
-		internal void 与丗且丆东丈丏下三(UILabel lab) { }
+		internal void 丟专业业丏不三丙七(UILabel lab) { }
 
 	}
 
@@ -22,9 +22,9 @@ public sealed class PurchaseMiniGameView : MonoBehaviour
 	public UIButton[] buttons; //Field offset: 0x40
 	public GameObject equipped; //Field offset: 0x48
 	[CompilerGenerated]
-	private 丅丂七丝下与世丕业 <丅且丘丅上丘丏万且>k__BackingField; //Field offset: 0x50
+	private 丅下丗丌丑上丄丘丝 <且万且七丟一丛丂丝>k__BackingField; //Field offset: 0x50
 
-	public private 丅丂七丝下与世丕业 世丄丞万上丞丞丄丆
+	public private 丅下丗丌丑上丄丘丝 与上万丞丒专丟七丘
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -35,11 +35,11 @@ public sealed class PurchaseMiniGameView : MonoBehaviour
 	public PurchaseMiniGameView() { }
 
 	[CompilerGenerated]
-	public 丅丂七丝下与世丕业 get_Item() { }
+	public 丅下丗丌丑上丄丘丝 get_Item() { }
 
-	public void Setup(丅丂七丝下与世丕业 万丙且丕丑丛丕下下) { }
+	public void Setup(丅下丗丌丑上丄丘丝 丂丛且丒且丈上不东) { }
 
 	[CompilerGenerated]
-	private void 丑丌丝万丝上且且丁(丅丂七丝下与世丕业 丞丟丙丅下万丒丙七) { }
+	private void 一丅丄丙三专丂丑丞(丅下丗丌丑上丄丘丝 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class GamepadStateNotify : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世下丗世丈三七丗一 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 不丛丈丗与七丗丁丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal sealed class GamepadStateNotify : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世下丗世丈三七丗一(int <>1__state) { }
+		public 不丛丈丗与七丗丁丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,7 +43,7 @@ internal sealed class GamepadStateNotify : PGBehaviour
 
 	}
 
-	private Coroutine 七丁专丒丐业丛丂且; //Field offset: 0x50
+	private Coroutine 丞丆丄丐下丗下世三; //Field offset: 0x50
 
 	public GamepadStateNotify() { }
 
@@ -51,13 +51,13 @@ internal sealed class GamepadStateNotify : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丄世丈丟丝七丕东丂() { }
+	private void 七丆丈不丁丆万下丝() { }
 
-	private void 丆丒丝丌丒丂丕丁丁() { }
+	[IteratorStateMachine(typeof(不丛丈丗与七丗丁丄))]
+	private IEnumerator 丆且丅丁丁丄专丟与() { }
 
-	private void 不丏丝丁世一世一丂(InputDevice 七业丟丈丐下上不丄, InputDeviceChange 上丈丂丒丒丆丑丝东) { }
+	private void 下业丏丄丐丂丟丆丝(InputDevice 丌丕丌世东丁业不七, InputDeviceChange 世丐丏丛东丈丒与万) { }
 
-	[IteratorStateMachine(typeof(世下丗世丈三七丗一))]
-	private IEnumerator 东丈丏丐丐世丄七丌() { }
+	private void 专丅丛业丝丙业世丈() { }
 
 }

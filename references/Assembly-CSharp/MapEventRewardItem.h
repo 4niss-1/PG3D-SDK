@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"MapEventRewardItem"sv, "field"sv, "rewardValue"sv, "public UILabel rewardValue; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"MapEventRewardItem"sv, "field"sv, "rewardIcons"sv, "public GameObject[] rewardIcons; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"MapEventRewardItem"sv, "field"sv, "eventRewardIcon"sv, "public UITexture eventRewardIcon; //Field offset: 0x40"sv, ""sv, 9, 64},
-    {"MapEventRewardItem"sv, "field"sv, "丘丑丕丘三丛业丄世"sv, "private GameObject 丘丑丕丘三丛业丄世; //Field offset: 0x48"sv, ""sv, 10, 72},
+    {"MapEventRewardItem"sv, "field"sv, "丕丟业丞丁丈上丐与"sv, "private GameObject 丕丟业丞丁丈上丐与; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"MapEventRewardItem"sv, "method"sv, "MapEventRewardItem"sv, "public MapEventRewardItem() { }"sv, ""sv, 12, -1},
-    {"MapEventRewardItem"sv, "method"sv, "丐且世万丏世丘一丌"sv, "internal void 丐且世万丏世丘一丌(丕丈丁丌丌丂东丆世 与丟丒下上世丒丗上) { }"sv, ""sv, 14, -1},
+    {"MapEventRewardItem"sv, "method"sv, "丐三丆丅上世丆丑丛"sv, "internal void 丐三丆丅上世丆丑丛(丏七丞丛下丘丏东丙 不丌丝东业丐不丞丅) { }"sv, ""sv, 14, -1},
 }};
 }

@@ -3,11 +3,11 @@
 [RequireComponent(typeof(MeshRenderer))]
 public class MeshLightmapDataController : MonoBehaviour
 {
-	private static List<MeshLightmapDataController> 丙丆丗丘丗三七一丗; //Field offset: 0x0
-	internal static Dictionary<Int32, Int32> 丅且丝丏万丂丌丐丆; //Field offset: 0x8
+	private static List<MeshLightmapDataController> 丏且业与丄丅丅七东; //Field offset: 0x0
+	internal static Dictionary<Int32, Int32> 丛业世丈专丞一丙丑; //Field offset: 0x8
 	public int groupIndex; //Field offset: 0x20
 	public Vector4 m_lightmapScaleOffset; //Field offset: 0x24
-	private MeshRenderer 三下东丗丘七业丁业; //Field offset: 0x38
+	private MeshRenderer 丌丛丅丄丕世丝世一; //Field offset: 0x38
 	public Texture2D lightmap; //Field offset: 0x40
 
 	private static MeshLightmapDataController() { }
@@ -18,14 +18,14 @@ public class MeshLightmapDataController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 不丛丕一丙丒丅丑丌() { }
+	private void 丁不丆丕业丞三上七() { }
 
-	private bool 与下丝丑上丄一丒丈(int 万丈丆上专世丑上万) { }
+	private void 丄丁一丒一丅业丝丒() { }
 
-	private void 丐丕七一丂业七世万() { }
+	private void 万七不丗上丏丘丄与() { }
 
-	internal static ValueTuple<Boolean, Texture2D> 业不一与丙丑万与丘(int 丘丄丒三不丒丑丞丝, Texture2D 不丆世丝丒丞丒万且) { }
+	private bool 丘下丆丂丅东丁丞丞(int 且丁丗丑丈专丄丙丐) { }
 
-	private void 丝丞丄下丝且丞丙丒() { }
+	internal static ValueTuple<Boolean, Texture2D> 东丛丄丝且世丝一丁(int 丙丁丟丏万专与且丑, Texture2D 上丞丁丝丞上丆世业) { }
 
 }

@@ -17,11 +17,11 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"InGameGUIPart_HoldPositions"sv, "field"sv, "HoldPositions_TimerUI"sv, "public HoldPositions_TimerUI HoldPositions_TimerUI; //Field offset: 0x50"sv, ""sv, 10, 80},
     {"InGameGUIPart_HoldPositions"sv, "field"sv, "NotificationContainer"sv, "public GameObject NotificationContainer; //Field offset: 0x58"sv, ""sv, 11, 88},
     {"InGameGUIPart_HoldPositions"sv, "field"sv, "NotificationLabel"sv, "public UILabel NotificationLabel; //Field offset: 0x60"sv, ""sv, 12, 96},
-    {"InGameGUIPart_HoldPositions"sv, "field"sv, "业七丑丘丗丕丏三丛"sv, "private DisableObjectFromTimer 业七丑丘丗丕丏三丛; //Field offset: 0x68"sv, ""sv, 13, 104},
+    {"InGameGUIPart_HoldPositions"sv, "field"sv, "丈且丁丑丝丗丆三丆"sv, "private DisableObjectFromTimer 丈且丁丑丝丗丆三丆; //Field offset: 0x68"sv, ""sv, 13, 104},
     {"InGameGUIPart_HoldPositions"sv, "method"sv, "InGameGUIPart_HoldPositions"sv, "public InGameGUIPart_HoldPositions() { }"sv, ""sv, 15, -1},
     {"InGameGUIPart_HoldPositions"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 17, -1},
-    {"InGameGUIPart_HoldPositions"sv, "method"sv, "下东丗丐丕世丕丈丌"sv, "private void 下东丗丐丕世丕丈丌() { }"sv, ""sv, 19, -1},
-    {"InGameGUIPart_HoldPositions"sv, "method"sv, "世丟丈万七丂丝上丒"sv, "internal void 世丟丈万七丂丝上丒() { }"sv, ""sv, 21, -1},
-    {"InGameGUIPart_HoldPositions"sv, "method"sv, "丝丗三丅东一丕专业"sv, "internal void 丝丗三丅东一丕专业() { }"sv, ""sv, 23, -1},
+    {"InGameGUIPart_HoldPositions"sv, "method"sv, "丆世东丂丈一丘世丙"sv, "internal void 丆世东丂丈一丘世丙() { }"sv, ""sv, 19, -1},
+    {"InGameGUIPart_HoldPositions"sv, "method"sv, "丕丅东丈下七丙丕丕"sv, "private void 丕丅东丈下七丙丕丕() { }"sv, ""sv, 21, -1},
+    {"InGameGUIPart_HoldPositions"sv, "method"sv, "丕丘丛上万一世不世"sv, "internal void 丕丘丛上万一世不世() { }"sv, ""sv, 23, -1},
 }};
 }

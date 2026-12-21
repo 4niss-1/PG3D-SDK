@@ -4,20 +4,20 @@
 [ExecuteInEditMode]
 public class UIProgressBar : UIWidgetContainer
 {
-	internal sealed class 且丒不不丞丈世丞丄 : MulticastDelegate
+	internal sealed class 丄丆东业东业丑七丕 : MulticastDelegate
 	{
 
-		public 且丒不不丞丈世丞丄(object 万东丕丁不丆丟丌一, IntPtr 丆不丕丝丆丏丄上丟) { }
+		public 丄丆东业东业丑七丕(object 丄丁丆业专世丛三且, IntPtr 万且丝丅丝专与世丕) { }
 
-		public override IAsyncResult BeginInvoke(AsyncCallback 东七下丆且丗东丏丞, object 万东丕丁不丆丟丌一) { }
+		public override IAsyncResult BeginInvoke(AsyncCallback 与丅丞专丆丈丄且丞, object 丄丁丆业专世丛三且) { }
 
-		public override void EndInvoke(IAsyncResult 丛丁丐丈不下丑丈丈) { }
+		public override void EndInvoke(IAsyncResult 丁丆丑丝丟丑丄丞丒) { }
 
 		public override void Invoke() { }
 
 	}
 
-	internal enum 业丈下丂丂丈丟丈丛 : int
+	internal enum 丘一丆世东丝丏万世 : int
 	{
 		LeftToRight = 0,
 		RightToLeft = 1,
@@ -26,7 +26,7 @@ public class UIProgressBar : UIWidgetContainer
 	}
 
 	public static UIProgressBar current; //Field offset: 0x0
-	public 且丒不不丞丈世丞丄 onDragFinished; //Field offset: 0x20
+	public 丄丆东业东业丑七丕 onDragFinished; //Field offset: 0x20
 	public Transform thumb; //Field offset: 0x28
 	[HideInInspector]
 	[SerializeField]
@@ -39,62 +39,62 @@ public class UIProgressBar : UIWidgetContainer
 	protected float mValue; //Field offset: 0x40
 	[HideInInspector]
 	[SerializeField]
-	protected 业丈下丂丂丈丟丈丛 mFill; //Field offset: 0x44
-	protected Transform 七三业专丙丄丝上丈; //Field offset: 0x48
-	protected bool 下丛世且丈丌丘丑丕; //Field offset: 0x50
-	protected Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x58
-	protected float 东东东三下丙丁丄丌; //Field offset: 0x60
+	protected 丘一丆世东丝丏万世 mFill; //Field offset: 0x44
+	protected Transform 业专丑万丘丂丑世七; //Field offset: 0x48
+	protected bool 万丘丞丗专世与丌丆; //Field offset: 0x50
+	protected Camera 丅业丂不丄丌丐丞三; //Field offset: 0x58
+	protected float 丗不丈丟丒与三下丙; //Field offset: 0x60
 	public int numberOfSteps; //Field offset: 0x64
 	public List<EventDelegate> onChange; //Field offset: 0x68
 
-	protected bool 丁丄丆且上丛丗世丘
-	{
-		 get { } //Length: 17
-	}
-
-	public UIWidget 丁丆不丕不丟丐丞丅
+	public UIWidget 一丙下七丟上丞丗万
 	{
 		 get { } //Length: 5
 		 set { } //Length: 128
 	}
 
-	public UIWidget 七丗丗丒丙一丞丅东
+	protected bool 丂丄丐丝丒丁丑丅丄
+	{
+		 get { } //Length: 17
+	}
+
+	public UIWidget 丄万丐专丞与万丑且
 	{
 		 get { } //Length: 5
 		 set { } //Length: 128
 	}
 
-	public Transform 上专七万丂丅丑七丙
-	{
-		 get { } //Length: 124
-	}
-
-	protected bool 不丑万丟丒下三丟丗
-	{
-		 get { } //Length: 17
-	}
-
-	public Camera 专丏世丁丛东丄丒丕
-	{
-		 get { } //Length: 188
-	}
-
-	public float 丗丑丝丛不丄业丁万
+	public float 丌丌丏丁一下丕丑业
 	{
 		 get { } //Length: 194
 		 set { } //Length: 1283
 	}
 
-	public 业丈下丂丂丈丟丈丛 世与丛丛丙丞上万丌
+	public float 丒丂丐丘丂三丅丐丕
+	{
+		 get { } //Length: 70
+		 set { } //Length: 472
+	}
+
+	public 丘一丆世东丝丏万世 专七丝丝丞万丐丏丝
 	{
 		 get { } //Length: 4
 		 set { } //Length: 29
 	}
 
-	public float 丞丟丙丅下万丒丙七
+	public Camera 丘且丂万上丞丂丕丟
 	{
-		 get { } //Length: 70
-		 set { } //Length: 472
+		 get { } //Length: 188
+	}
+
+	protected bool 丙丛丕丐丑丄丘世一
+	{
+		 get { } //Length: 17
+	}
+
+	public Transform 东丙七丁一丟丗世丑
+	{
+		 get { } //Length: 124
 	}
 
 	public UIProgressBar() { }
@@ -109,42 +109,42 @@ public class UIProgressBar : UIWidgetContainer
 
 	public Transform get_cachedTransform() { }
 
-	public 业丈下丂丂丈丟丈丛 get_fillDirection() { }
+	public 丘一丆世东丝丏万世 get_fillDirection() { }
 
 	public UIWidget get_foregroundWidget() { }
 
 	public float get_value() { }
 
-	public override void OnPan(Vector2 一丏上丌丈丈丘万丁) { }
+	public override void OnPan(Vector2 世丙丅丙业丛七丆上) { }
 
 	protected void OnValidate() { }
 
-	public void set_alpha(float 丞丟丙丅下万丒丙七) { }
+	public void set_alpha(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_backgroundWidget(UIWidget 丞丟丙丅下万丒丙七) { }
+	public void set_backgroundWidget(UIWidget 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_fillDirection(业丈下丂丂丈丟丈丛 丞丟丙丅下万丒丙七) { }
+	public void set_fillDirection(丘一丆世东丝丏万世 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_foregroundWidget(UIWidget 丞丟丙丅下万丒丙七) { }
+	public void set_foregroundWidget(UIWidget 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_value(float 丞丟丙丅下万丒丙七) { }
+	public void set_value(float 丒丂丐丘丂三丅丐丕) { }
 
 	protected void Start() { }
 
 	protected void Update() { }
 
-	protected void 七七丁丙丘与不丝丛(Vector3 东丁不丄丆业丟丌丂) { }
+	protected override float 丅下丕丟丏丌下丂丌(Vector2 丞丟一丞丘与丒丐丙) { }
 
-	protected bool 丅万业丛丘丗东万与() { }
+	protected bool 丆丙不丆丄丟丐丂丆() { }
 
-	protected bool 丅与丟丂万七丘与丏() { }
+	protected float 丐丝东丗丕专丗丕丙(Vector2 与七丕丄丆丁丈丁丙) { }
 
-	protected float 丆下丙丂丁且且东丘(Vector2 丏且三丙丘丘一丈丞) { }
+	protected bool 丑丐丌东丐丌丈与专() { }
 
-	protected override void 丌丑丒丑丗丗万丘丏() { }
+	protected void 丙三丝世丑丈丅丟一(Vector3 丘丈下万丕丌丌丌丘) { }
 
-	protected override void 丙东丗丂上上且丅丆() { }
+	protected override void 东专丏且万丛丄丘丌() { }
 
-	protected override float 丙丞丟丑三丅且丅丙(Vector2 丑丏东丏丐丂与丁丆) { }
+	protected override void 东丗一丑丒丘丟丞丌() { }
 
 }

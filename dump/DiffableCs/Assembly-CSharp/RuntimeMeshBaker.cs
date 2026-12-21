@@ -3,13 +3,13 @@
 public class RuntimeMeshBaker : MonoBehaviour
 {
 	public MeshRenderer[] renderers; //Field offset: 0x20
-	private MeshRenderer 丒世丆丌丟且丑且丁; //Field offset: 0x28
-	private MeshFilter 东丈丗丕业丄丟专丂; //Field offset: 0x30
-	private List<Mesh> 万丙丘丈丂丈一丌与; //Field offset: 0x38
-	private Mesh 丈世万丏不上丌与丑; //Field offset: 0x40
-	private List<CombineInstance> 三世丛且丒上东丛三; //Field offset: 0x48
-	private int 丆丌丏丗丛丕与丗丕; //Field offset: 0x50
-	private int 丄丂丂丆世丏丕上丝; //Field offset: 0x54
+	private MeshRenderer 丅丁丁丙七东丙丌东; //Field offset: 0x28
+	private MeshFilter 专丝业万丁丘丗丈丙; //Field offset: 0x30
+	private List<Mesh> 下丞丈丞丁丌丐丌丗; //Field offset: 0x38
+	private Mesh 一丙上丝七丝丒丘且; //Field offset: 0x40
+	private List<CombineInstance> 一东丕且丆丆丘下世; //Field offset: 0x48
+	private int 业世丑丝丂世丁丞下; //Field offset: 0x50
+	private int 丄上七丗不丟丒七不; //Field offset: 0x54
 
 	public RuntimeMeshBaker() { }
 
@@ -17,12 +17,12 @@ public class RuntimeMeshBaker : MonoBehaviour
 
 	private void Start() { }
 
-	private void 丆与丌丌丆专丞业东(Mesh 丌丌上丁丛丛丅丙丄, Vector4 丒下万三丘丙丑丌丐, Transform 下丛丄三丟丐丈一丑) { }
+	private void 丅丛东万丞丅丑丗丟() { }
 
-	internal static Mesh 下不世不世丘丘丞丙(Mesh 丁丄三与丁丈上丑丁, int 且丛丐丈丕丈丕上丟) { }
+	private void 下丈且丞一丂丝丂丗() { }
 
-	private void 专丛丆三丘丁丗下丏() { }
+	private void 丗与丁丛丅万丏丁丈(Mesh 丁业万丏丒且业丟丆, Vector4 丈丈丅专与丁丅丒丈, Transform 业丏丈专丁丆丄丕万) { }
 
-	private void 丞丟丈丟丈丑七东不() { }
+	internal static Mesh 丞丄上丛丕丙世丄世(Mesh 与丏丑丗丒丑七丂东, int 业东与丕丒业丙丙丕) { }
 
 }

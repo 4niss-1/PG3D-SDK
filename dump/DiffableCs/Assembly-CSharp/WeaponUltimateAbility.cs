@@ -3,7 +3,7 @@
 public class WeaponUltimateAbility : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丝丝东丏丛三丗丛丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丝丛不上东且丆丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class WeaponUltimateAbility : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丝丝东丏丛三丗丛丕(int <>1__state) { }
+		public 丌丝丛不上东且丆丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -86,10 +86,10 @@ public class WeaponUltimateAbility : MonoBehaviour
 	internal float delayShoot; //Field offset: 0x94
 	[SerializeField]
 	internal bool saveFullChargeIfMissed; //Field offset: 0x98
-	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 一世七世丘丙丁丗万; //Field offset: 0xA0
-	private bool 万丐丞丒下丂丒丆与; //Field offset: 0xA8
+	private WeaponUltimateAbilityProgressUpdaterWorldSpace[] 上且丒世丟丙专丒丏; //Field offset: 0xA0
+	private bool 丂丆丒丄三一万下丌; //Field offset: 0xA8
 
-	internal int 丄七丂丁丁万七专丅
+	internal int 丄丕三丈丛不东丑丂
 	{
 		internal get { } //Length: 163
 	}
@@ -98,23 +98,23 @@ public class WeaponUltimateAbility : MonoBehaviour
 
 	protected override void Awake() { }
 
-	internal void 丁世丙丌丞丘世世丁() { }
+	internal void 丆丙丌且专业丂丂丏() { }
 
-	internal void 丂丁且丁丞丕且丈丂(WeaponSounds 丈丘丌丕丄丈七丈丙) { }
+	internal void 丈丞东丂丌专丐上且() { }
 
-	[IteratorStateMachine(typeof(丝丝东丏丛三丗丛丕))]
-	private IEnumerator 丅业丌丛专丘丑丗业() { }
+	internal void 下丟丞丗丞万丗不上() { }
 
-	internal bool 三上三丝一丟七上丄() { }
+	internal void 丌丁丑丐丕丙与万丕(WeaponSounds 丞丙丟世万丐丂一专) { }
 
-	internal override void 专丌丑丞丑丒东且上(WeaponSounds 丙一下丒丗万一三丐) { }
+	internal void 丏丅东丂丁丗丁七丏(WeaponSounds 丞丙丟世万丐丂一专) { }
 
-	internal void 丕丂丛万东七丗丕丌() { }
+	[IteratorStateMachine(typeof(丌丝丛不上东且丆丙))]
+	private IEnumerator 专丂东丟丘三丅且东() { }
 
-	internal int 世不丟丈东东丈丏三() { }
+	internal bool 丛丞丆丌丐丝三丘不() { }
 
-	internal void 世丏丏丒上不万丁下() { }
+	internal override void 东丛丅世丝七丞七下(WeaponSounds 三丞丂丆三业专丂丈) { }
 
-	internal void 丛丙丑丙七丛丄世专(WeaponSounds 丈丘丌丕丄丈七丈丙) { }
+	internal int 丟三东与业丐七丐丌() { }
 
 }

@@ -2,14 +2,14 @@
 
 public class NewGameBalance12_5WindowController : MonoBehaviour
 {
-	private const string 专下业丑三丘丟上与; //Field offset: 0x0
-	private const string 丐丘丆丆三上丏丗下; //Field offset: 0x0
-	private const string 一专丒丒世下丁丌丆; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 丝与丅丌三专丏与且; //Field offset: 0x0
-	private const string 东丆丗世上丕丗丒丌; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 丙七丆丕丒业业丘不; //Field offset: 0x8
-	private static 丝世万专不且丑七丕 丈丕下丂丒丝万东丘; //Field offset: 0x10
-	internal static readonly 丑丑丗丂丝丗丕三专 世丞且丅且丛丝世丞; //Field offset: 0x18
+	private const string 丐专丗丒丏丏丝一丁; //Field offset: 0x0
+	private const string 七丗丏三丛上丑东丐; //Field offset: 0x0
+	private const string 东不丕丙丛丅不丗专; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 丙丈业丁丂丕下丌七; //Field offset: 0x0
+	private const string 丞世丏上丆丗丑丏丙; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 世丞丒丙丈丕丆丅丈; //Field offset: 0x8
+	private static 丛丝上丂世丁丒万丝 丝丅丐丟丈下丙三三; //Field offset: 0x10
+	internal static readonly 丅丂丈丄丆丟专丟万 丆业丞下丆丐三丈不; //Field offset: 0x18
 	[SerializeField]
 	private GameObject _v3to4Object; //Field offset: 0x20
 	[SerializeField]
@@ -22,28 +22,28 @@ public class NewGameBalance12_5WindowController : MonoBehaviour
 	private List<NewGameBalancePage> _anyto4_Pages; //Field offset: 0x40
 	[SerializeField]
 	private List<NewGameBalancePage> _v2to4_Pages; //Field offset: 0x48
-	public 七丗丁丘丛丏三丙丄 ContentType; //Field offset: 0x50
-	private readonly Queue<NewGameBalancePage> 丞丆丑与丙丛不下一; //Field offset: 0x58
-	private bool 丁丙丗万万丕丗丒丌; //Field offset: 0x60
+	public 丝东专丑丗世专丐东 ContentType; //Field offset: 0x50
+	private readonly Queue<NewGameBalancePage> 上丘丐丈下丐丙丝丗; //Field offset: 0x58
+	private bool 丛丗丏丂万下业丛丈; //Field offset: 0x60
 
-	internal static int 上业上丛丙丟上丟丅
+	internal static int 三七丕且下丈下丘业
 	{
 		internal get { } //Length: 286
 		internal set { } //Length: 293
 	}
 
-	internal static bool 下丈万丑下丕东丅下
+	internal static int 三丈不丘七东丘万且
+	{
+		internal get { } //Length: 286
+		internal set { } //Length: 293
+	}
+
+	internal static bool 不丑丑丟丛万丁丝东
 	{
 		internal get { } //Length: 149
 	}
 
-	internal static int 丒丄丘不丂丐丞业丕
-	{
-		internal get { } //Length: 286
-		internal set { } //Length: 293
-	}
-
-	internal static int 业丝丅丟丕专丄世七
+	internal static int 与丁丕丄世世专上丒
 	{
 		internal get { } //Length: 279
 		internal set { } //Length: 286
@@ -57,26 +57,26 @@ public class NewGameBalance12_5WindowController : MonoBehaviour
 
 	public void NextPage() { }
 
-	public void Show(bool 丈且不丙下丗丏丑三) { }
+	public void Show(bool 丐丐丏丄东与世丕丗) { }
 
-	internal static bool 一丟与东丞三丂丝丝() { }
+	private NewGameBalancePage 丏丟丐丐三丐丟专业() { }
 
-	private void 丅三丏丂且丘丒丁丘() { }
+	internal static void 丐七丕丅丘世一丁丘(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal static void 丅丒丄上丁丒业丙三(int 丞丟丙丅下万丒丙七) { }
+	internal static void 专丆丐丝丌丟丄丐丂(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丅丗七丕七与且丈丂() { }
+	internal static int 专丕三世丕丅上下专() { }
 
-	internal static void 丑丘丄丄三下丘丑业(int 丞丟丙丅下万丒丙七) { }
+	internal static void 且丘上上丅丕丒丈下(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal static int 丑东丘丛丆丝丂专丒() { }
+	private void 业与丙万丝上东世丌() { }
 
-	internal static void 丘世丒丞不三丌丟丆(int 丞丟丙丅下万丒丙七) { }
+	internal static bool 丛七丗丒丅丑丐丏丑() { }
 
-	internal static void 业丌丌丟与业丟丝丛() { }
+	internal static int 丛下七丄丄专丐丐丗() { }
 
-	internal static int 东丑三丄万丕丏丏丝() { }
+	internal static int 丛丏丌丂下丕丏丒丝() { }
 
-	private NewGameBalancePage 丟丄丕七丙丏丄不丒() { }
+	internal static void 丝丅与上丐世不东丂() { }
 
 }

@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal sealed class TurretController_MusicBox : TurretController, 丌三业丗丞与丕下丅
+internal sealed class TurretController_MusicBox : TurretController, 丂丘东丈三丏专丈专
 {
 	[CompilerGenerated]
-	private sealed class 丁专丟东丏丄东一丈 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丅丑一丛丌丕三且 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal sealed class TurretController_MusicBox : TurretController, 丌三业丗
 		}
 
 		[DebuggerHidden]
-		public 丁专丟东丏丄东一丈(int <>1__state) { }
+		public 丅丅丑一丛丌丕三且(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -41,7 +41,7 @@ internal sealed class TurretController_MusicBox : TurretController, 丌三业丗
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -49,25 +49,25 @@ internal sealed class TurretController_MusicBox : TurretController, 丌三业丗
 	public AudioClip musicDater; //Field offset: 0x1C8
 	public Transform tower; //Field offset: 0x1D0
 	public Transform gun; //Field offset: 0x1D8
-	private bool 丛丒与下丌丗丐丙上; //Field offset: 0x1E0
+	private bool 世丈丝丗丌丅七且丘; //Field offset: 0x1E0
 
 	public TurretController_MusicBox() { }
 
-	public virtual bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }
+	public virtual bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	protected virtual void 七丄一且三丑丘丝三() { }
+	[IteratorStateMachine(typeof(丅丅丑一丛丌丕三且))]
+	protected virtual IEnumerator 丁丘且丐上丟东丒丏() { }
 
-	protected virtual void 三丟丟丄丅专与业丕() { }
+	protected virtual void 丆丁一不专专世丅万() { }
 
-	protected virtual void 上三业丝丙且且丌七(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	protected virtual void 丐上丐丘世丘丄丞丆() { }
 
-	[IteratorStateMachine(typeof(丁专丟东丏丄东一丈))]
-	protected virtual IEnumerator 上丟丂丏丕七七丏七() { }
+	private void 丐丌丛丝与丟且丏丟(bool 丐一世丙丄一丟上丘) { }
 
-	protected virtual void 不丘上不丄不东丘丅() { }
+	protected virtual void 丐丐与丆丏业上丘丘() { }
 
-	protected virtual void 与丗丕三与丏丞七丒() { }
+	protected virtual void 东丕下丛专丄丞丆丏(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	private void 丑丐不丑丞上丁丙且(bool 三丛且丈万丘下丅与) { }
+	protected virtual void 丝丁东万丌丟丄丝丄() { }
 
 }

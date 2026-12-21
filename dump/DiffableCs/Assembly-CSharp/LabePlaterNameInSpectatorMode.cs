@@ -2,7 +2,7 @@
 
 public class LabePlaterNameInSpectatorMode : MonoBehaviour
 {
-	private UILabel 丏丂与下一丏上丑丒; //Field offset: 0x20
+	private UILabel 七万丆东丒丂丐丈丂; //Field offset: 0x20
 	public UILabel clanNameLabel; //Field offset: 0x28
 	public UITexture clanTexture; //Field offset: 0x30
 	public UILabel countKillLabel; //Field offset: 0x38

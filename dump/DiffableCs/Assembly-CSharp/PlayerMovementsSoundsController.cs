@@ -20,13 +20,13 @@ public class PlayerMovementsSoundsController : MonoBehaviour
 	private AudioClip walkMechBearAudioClip; //Field offset: 0x58
 	[SerializeField]
 	private float stepWalkSoundTimeoutModifierBySpeed; //Field offset: 0x60
-	private 丅东专一丗丝丄丈丐 业三上丟丒丈丐不丁; //Field offset: 0x64
-	private 丅东专一丗丝丄丈丐 丆万东丂丐丟丌业与; //Field offset: 0x68
-	private float 丅丏丏丞万业业专丄; //Field offset: 0x6C
-	private int 丝丒下业下与丁七丘; //Field offset: 0x70
-	private bool 丙丂丁七下丞下丘且; //Field offset: 0x74
+	private 丟丐三与万丒丒丁世 丕丌业丏丅且丑丗丙; //Field offset: 0x64
+	private 丟丐三与万丒丒丁世 世丝丅与丏世业丏丌; //Field offset: 0x68
+	private float 丞业丕丛万丄丈专丌; //Field offset: 0x6C
+	private int 七业丒一丏丌三丐丐; //Field offset: 0x70
+	private bool 丄丞丘专业丐丘东丂; //Field offset: 0x74
 
-	public AudioClip 下丐与不丂下丟丏业
+	public AudioClip 世东丐下丌三丄丘丈
 	{
 		 get { } //Length: 223
 	}
@@ -39,8 +39,8 @@ public class PlayerMovementsSoundsController : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丁三丑丝丌丘业丌七() { }
+	internal void 业丞三东丙丂丝丆丒() { }
 
-	private AudioClip 丄与三与上丞丏丒专(AudioClip[] 丅丁不丆丞下丝上丛, ref int 丄丁丐三七专专万丑) { }
+	private AudioClip 东丘丒丒丛丙万上东(AudioClip[] 专丞丐丆东丛丄丛丅, ref int 与丞丙丟丘丅丒丂丅) { }
 
 }

@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/TournamentLooserBannerWindow.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "TournamentLooserBannerWindow"sv, "public class TournamentLooserBannerWindow : BannerWindow"sv, ""sv, 3, -1},
-    {"TournamentLooserBannerWindow"sv, "field"sv, "世丌与丕丞七丂不丈"sv, "private static readonly 丒万专丁丛丈丕丟丈 世丌与丕丞七丂不丈; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"TournamentLooserBannerWindow"sv, "field"sv, "专上业且专丐专一丄"sv, "private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0"sv, ""sv, 6, 416},
-    {"TournamentLooserBannerWindow"sv, "property"sv, "丄丑三丄丌丐丝丌且"sv, "internal static bool 丄丑三丄丌丐丝丌且"sv, ""sv, 8, -1},
-    {"TournamentLooserBannerWindow.丄丑三丄丌丐丝丌且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 111"sv, ""sv, 10, -1},
-    {"TournamentLooserBannerWindow.丄丑三丄丌丐丝丌且"sv, "accessor"sv, "set"sv, "internal set { } //Length: 120"sv, ""sv, 11, -1},
+    {"TournamentLooserBannerWindow"sv, "field"sv, "不丄丞丗丄丏丂丏丟"sv, "private static readonly 丑丞三上丄丌丟专丄 不丄丞丗丄丏丂丏丟; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"TournamentLooserBannerWindow"sv, "field"sv, "业丆丘上丛专一丛丅"sv, "private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0"sv, ""sv, 6, 416},
+    {"TournamentLooserBannerWindow"sv, "property"sv, "业丗上丏丏丑丒丑丄"sv, "internal static bool 业丗上丏丏丑丒丑丄"sv, ""sv, 8, -1},
+    {"TournamentLooserBannerWindow.业丗上丏丏丑丒丑丄"sv, "accessor"sv, "get"sv, "internal get { } //Length: 111"sv, ""sv, 10, -1},
+    {"TournamentLooserBannerWindow.业丗上丏丏丑丒丑丄"sv, "accessor"sv, "set"sv, "internal set { } //Length: 120"sv, ""sv, 11, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "TournamentLooserBannerWindow"sv, "private static TournamentLooserBannerWindow() { }"sv, ""sv, 14, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "TournamentLooserBannerWindow"sv, "public TournamentLooserBannerWindow() { }"sv, ""sv, 16, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "HideButtonAction"sv, "public void HideButtonAction() { }"sv, ""sv, 18, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "OnDestroy"sv, "protected virtual void OnDestroy() { }"sv, ""sv, 20, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 22, -1},
     {"TournamentLooserBannerWindow"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 24, -1},
-    {"TournamentLooserBannerWindow"sv, "method"sv, "丈丙丘万丌东丑丛丝"sv, "internal static bool 丈丙丘万丌东丑丛丝() { }"sv, ""sv, 26, -1},
-    {"TournamentLooserBannerWindow"sv, "method"sv, "丕丛与且万丌丘一世"sv, "internal static void 丕丛与且万丌丘一世(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 28, -1},
+    {"TournamentLooserBannerWindow"sv, "method"sv, "一且丙丐世与且丗丐"sv, "internal static void 一且丙丐世与且丗丐(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 26, -1},
+    {"TournamentLooserBannerWindow"sv, "method"sv, "丙丌丞丌上丐万下世"sv, "internal static bool 丙丌丞丌上丐万下世() { }"sv, ""sv, 28, -1},
 }};
 }

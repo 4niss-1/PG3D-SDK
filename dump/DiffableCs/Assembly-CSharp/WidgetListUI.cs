@@ -10,9 +10,9 @@ internal sealed class WidgetListUI : PGBehaviour
 	private int _count; //Field offset: 0x60
 	[SerializeField]
 	internal bool setupOnEnable; //Field offset: 0x64
-	private List<UIWidget> 丐丈与与与丘丗上世; //Field offset: 0x68
+	private List<UIWidget> 丕丞丅丁丑下一丌丛; //Field offset: 0x68
 
-	internal int 上不丁与下丛丗三丕
+	internal int 丟与万上且上与且丟
 	{
 		internal get { } //Length: 4
 	}
@@ -21,12 +21,12 @@ internal sealed class WidgetListUI : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	internal int 专世上与专丐东丞且() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	internal void 丘丅业丅不丑丟丗丟(int 世丟下丝万丆丂且与) { }
 
-	internal void 世丅专与且万丌丗七(int 丗丟世下不不丂丄丁) { }
+	internal int 东丗丏丗丌丈丒丄丆() { }
 
 }

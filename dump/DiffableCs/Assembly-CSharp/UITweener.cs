@@ -2,7 +2,7 @@
 
 public abstract class UITweener : MonoBehaviour
 {
-	internal enum 上丕丁丈一丟一丑一 : int
+	internal enum 专下万丐丂上丆丗不 : int
 	{
 		Linear = 0,
 		EaseIn = 1,
@@ -12,7 +12,7 @@ public abstract class UITweener : MonoBehaviour
 		BounceOut = 5,
 	}
 
-	internal enum 丑三丁丒东丒丞上不 : int
+	internal enum 丙东一七丐丘与东专 : int
 	{
 		Once = 0,
 		Loop = 1,
@@ -21,9 +21,9 @@ public abstract class UITweener : MonoBehaviour
 
 	public static UITweener current; //Field offset: 0x0
 	[HideInInspector]
-	public 上丕丁丈一丟一丑一 method; //Field offset: 0x20
+	public 专下万丐丂上丆丗不 method; //Field offset: 0x20
 	[HideInInspector]
-	public 丑三丁丒东丒丞上不 style; //Field offset: 0x24
+	public 丙东一七丐丘与东专 style; //Field offset: 0x24
 	[HideInInspector]
 	public AnimationCurve animationCurve; //Field offset: 0x28
 	[HideInInspector]
@@ -42,46 +42,46 @@ public abstract class UITweener : MonoBehaviour
 	public GameObject eventReceiver; //Field offset: 0x50
 	[HideInInspector]
 	public string callWhenFinished; //Field offset: 0x58
-	private bool 丈丅丑万世丘丏与丁; //Field offset: 0x60
-	private float 丑一丆且丏与丛万且; //Field offset: 0x64
-	private float 一丌与丟不丒丐丄丛; //Field offset: 0x68
-	private float 且丟上丑下一丑万东; //Field offset: 0x6C
-	private float 丘三七且丗丛丏不三; //Field offset: 0x70
-	private List<EventDelegate> 丑东丟专丐丄一下七; //Field offset: 0x78
+	private bool 丒专丝不世丞业丐万; //Field offset: 0x60
+	private float 上且上丝专三不丈丌; //Field offset: 0x64
+	private float 七专丘丈丑丐丐丌丄; //Field offset: 0x68
+	private float 东丅丑丈下丌丆丕东; //Field offset: 0x6C
+	private float 丛丂丞上一丒与世业; //Field offset: 0x70
+	private List<EventDelegate> 下丘一丕下与专业专; //Field offset: 0x78
 
-	public float 一丐东东丘业不丅丙
+	public 东丂丁丏专且上丙与 下丅下丘业丞上丆七
 	{
-		 get { } //Length: 101
+		 get { } //Length: 109
 	}
 
-	public float 丗丟上丈三丈丒丅三
+	public float 丛丝东丏三且七丛丕
 	{
 		 get { } //Length: 6
 		 set { } //Length: 33
 	}
 
-	public 上七七丑丂丌下丛丌 东丐丙丌七丄丝世丄
+	public float 丞与专不丆丏丟丝丁
 	{
-		 get { } //Length: 109
+		 get { } //Length: 101
 	}
 
 	protected UITweener() { }
 
-	public void AddOnFinished(EventDelegate 上丞丅丐丒丈丆且丒) { }
+	public void AddOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
 
-	public void AddOnFinished(且丂与三七丕丗丟丘 上丞丅丐丒丈丆且丒) { }
+	public void AddOnFinished(专不业丘万万下丅丕 丛业丏丝东与丟丅丆) { }
 
-	public static T Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗) { }
+	public static T Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七) { }
 
 	public float get_amountPerDelta() { }
 
-	public 上七七丑丂丌下丛丌 get_direction() { }
+	public 东丂丁丏专且上丙与 get_direction() { }
 
 	public float get_tweenFactor() { }
 
 	private void OnDisable() { }
 
-	public void Play(bool 丌丆业丟七丅丐丁专) { }
+	public void Play(bool 上丗丌万一且丘丝丈) { }
 
 	[Obsolete("Use PlayForward() instead")]
 	public void Play() { }
@@ -90,7 +90,7 @@ public abstract class UITweener : MonoBehaviour
 
 	public void PlayReverse() { }
 
-	public void RemoveOnFinished(EventDelegate 上丞丅丐丒丈丆且丒) { }
+	public void RemoveOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
 
 	private void Reset() { }
 
@@ -100,15 +100,15 @@ public abstract class UITweener : MonoBehaviour
 
 	public override void ResetToStert() { }
 
-	public void Sample(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	public void Sample(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
-	public void set_tweenFactor(float 丞丟丙丅下万丒丙七) { }
+	public void set_tweenFactor(float 丒丂丐丘丂三丅丐丕) { }
 
 	public override void SetEndToCurrentValue() { }
 
-	public void SetOnFinished(EventDelegate 上丞丅丐丒丈丆且丒) { }
+	public void SetOnFinished(EventDelegate 丛业丏丝东与丟丅丆) { }
 
-	public void SetOnFinished(且丂与三七丕丗丟丘 上丞丅丐丒丈丆且丒) { }
+	public void SetOnFinished(专不业丘万万下丅丕 丛业丏丝东与丟丅丆) { }
 
 	public override void SetStartToCurrentValue() { }
 
@@ -118,8 +118,8 @@ public abstract class UITweener : MonoBehaviour
 
 	private void Update() { }
 
-	private float 专丐丂万丐丂世世丄(float 丟不丏丐三丈丏不业) { }
+	protected abstract void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
-	protected abstract void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	private float 且丛业丈不丘东东不(float 东万丝丗东丏七丅丆) { }
 
 }

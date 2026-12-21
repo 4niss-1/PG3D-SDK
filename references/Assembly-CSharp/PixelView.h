@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PixelView.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PixelView"sv, "internal sealed class PixelView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PixelView"sv, "field"sv, "世丄与丛丌丑且世业"sv, "private PhotonView 世丄与丛丌丑且世业; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"PixelView"sv, "field"sv, "七丟丏上丗三业丙丁"sv, "private int 七丟丏上丗三业丙丁; //Field offset: 0x28"sv, ""sv, 6, 40},
-    {"PixelView"sv, "property"sv, "七丛丆且丙丟丈丁东"sv, "public int 七丛丆且丙丟丈丁东"sv, ""sv, 8, -1},
-    {"PixelView.七丛丆且丙丟丈丁东"sv, "accessor"sv, "get"sv, "get { } //Length: 158"sv, ""sv, 10, -1},
+    {"PixelView"sv, "field"sv, "丙一丝丑下丑丞丈与"sv, "private PhotonView 丙一丝丑下丑丞丈与; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PixelView"sv, "field"sv, "一丈丅丅丙丐丛丂丗"sv, "private int 一丈丅丅丙丐丛丂丗; //Field offset: 0x28"sv, ""sv, 6, 40},
+    {"PixelView"sv, "property"sv, "丑丂丁七不丛丙丙丑"sv, "public int 丑丂丁七不丛丙丙丑"sv, ""sv, 8, -1},
+    {"PixelView.丑丂丁七不丛丙丙丑"sv, "accessor"sv, "get"sv, "get { } //Length: 158"sv, ""sv, 10, -1},
     {"PixelView"sv, "method"sv, "PixelView"sv, "public PixelView() { }"sv, ""sv, 13, -1},
     {"PixelView"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 15, -1},
     {"PixelView"sv, "method"sv, "get_viewID"sv, "public int get_viewID() { }"sv, ""sv, 17, -1},
-    {"PixelView"sv, "method"sv, "丟丏丒丟丄丅丘丒丗"sv, "private void 丟丏丒丟丄丅丘丒丗(int 三丄丛丛丌丂三丂丏) { }"sv, ""sv, 19, -1},
+    {"PixelView"sv, "method"sv, "上丙一专七丏丆丝丐"sv, "private void 上丙一专七丏丆丝丐(int 丅丐丝与一丌丛丑丒) { }"sv, ""sv, 19, -1},
 }};
 }

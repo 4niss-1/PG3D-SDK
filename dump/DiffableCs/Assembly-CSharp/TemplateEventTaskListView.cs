@@ -6,16 +6,16 @@ internal sealed class TemplateEventTaskListView : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<丐丂丅丝东丙丘丒万, Boolean> <>9__14_0; //Field offset: 0x8
-		public static Func<丐丂丅丝东丙丘丒万, Boolean> <>9__14_1; //Field offset: 0x10
+		public static Func<且不丒丕与丙上丆丙, Boolean> <>9__14_0; //Field offset: 0x8
+		public static Func<且不丒丕与丙上丆丙, Boolean> <>9__14_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丄与丟丅下丛丐丄丌(丐丂丅丝东丙丘丒万 task) { }
+		internal bool 且丏丄丞丄专万丕丁(且不丒丕与丙上丆丙 task) { }
 
-		internal bool 专丒不丝丕丒丌丒丗(丐丂丅丝东丙丘丒万 task) { }
+		internal bool 丛三丗上万丙丁丈丗(且不丒丕与丙上丆丙 task) { }
 
 	}
 
@@ -35,26 +35,26 @@ internal sealed class TemplateEventTaskListView : PGBehaviour
 	private Settings particlesSourceSettings; //Field offset: 0x80
 	[SerializeField]
 	private TemplateEventCompleteTaskWindow _templateEventCompleteTaskWindow; //Field offset: 0x88
-	private 三下丒丞丗丛丒下丘 专七丂丅一丏丗七东; //Field offset: 0x90
-	internal List<TemplateEventTaskView> 丅丞业丕与下且东丐; //Field offset: 0x98
+	private 一丄与丒丐丌丆万丅 业丁丈丅丑七业丙且; //Field offset: 0x90
+	internal List<TemplateEventTaskView> 丘丝丒世上上丒丂下; //Field offset: 0x98
 
-	internal 三下丒丞丗丛丒下丘 丏丌下丆专世上丕业
+	internal 一丄与丒丐丌丆万丅 世丙丄丄丈业不丄丄
 	{
 		internal get { } //Length: 8
 	}
 
 	public TemplateEventTaskListView() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	protected void 丌不丁丏丂丟不丌下() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	protected void 专丞丁东与专不丄丏() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal 三下丒丞丗丛丒下丘 丗不丐不丝与上专丙() { }
+	internal void 丘丅业丅不丑丟丗丟(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }
 
-	internal void 世丅专与且万丌丗七(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }
+	private void 丙丆下东三丝丌丑丁(且不丒丕与丙上丆丙 丗三丞丑丐业与丄丐) { }
 
-	private void 丙万丑万丌三业丛丏(丐丂丅丝东丙丘丒万 丒丘丙丘丏丒丕丒丐) { }
+	internal 一丄与丒丐丌丆万丅 丞丆丝丛丗业丙不丑() { }
 
 }

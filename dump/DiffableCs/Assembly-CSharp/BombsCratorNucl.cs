@@ -3,7 +3,7 @@
 public class BombsCratorNucl : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丌下丑丌丂三不丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 七丛丅丁丕万东丂丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class BombsCratorNucl : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丌下丑丌丂三不丘(int <>1__state) { }
+		public 七丛丅丁丕万东丂丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -47,7 +47,7 @@ public class BombsCratorNucl : MonoBehaviour
 
 	public BombsCratorNucl() { }
 
-	[IteratorStateMachine(typeof(一丌下丑丌丂三不丘))]
+	[IteratorStateMachine(typeof(七丛丅丁丕万东丂丁))]
 	private IEnumerator Start() { }
 
 }

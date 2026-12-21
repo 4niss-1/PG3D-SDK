@@ -3,9 +3,9 @@
 internal sealed class TaskHubMigrationView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丁丛丘丏业丈下丛丛; //Field offset: 0x50
+	private Action 丕专丘上丝丁一与丏; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丞七丆丂下丁丟下丂; //Field offset: 0x58
+	private Action 下七丕业东丁丆丕专; //Field offset: 0x58
 	[SerializeField]
 	private List<GameObject> enableOnShow; //Field offset: 0x60
 	[SerializeField]
@@ -18,9 +18,9 @@ internal sealed class TaskHubMigrationView : PGBehaviour
 	private List<ItemListUI> itemListUI_FirstEnter; //Field offset: 0x80
 	[SerializeField]
 	private List<ItemListUI> itemListUI_Migration; //Field offset: 0x88
-	private IDisposable 丆丆丙丆东丏丑上丗; //Field offset: 0x90
+	private IDisposable 丗万丗丝与丁丗丄丗; //Field offset: 0x90
 
-	internal event Action 丁丛丘丏业丈下丛丛
+	internal event Action 下七丕业东丁丆丕专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -28,7 +28,7 @@ internal sealed class TaskHubMigrationView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丞七丆丂下丁丟下丂
+	internal event Action 丕专丘上丝丁一与丏
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -45,19 +45,19 @@ internal sealed class TaskHubMigrationView : PGBehaviour
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	internal void 丂一丄业丁丆世丄丟(Action 丞丟丙丅下万丒丙七) { }
+	internal void 一三丁丛一不上丞七(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丂三丁丗丘丛与下丁() { }
+	internal void 万七丅丝丗丙丏丏丟(bool 丟丁丈世丒丌上世丄) { }
 
-	[CompilerGenerated]
-	internal void 三丅东不丈丄且专业(Action 丞丟丙丅下万丒丙七) { }
-
-	[CompilerGenerated]
-	internal void 丐与业丐下世下七丅(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 丘世丑三三下丟不与(bool 一丕丝且丌业丕不业) { }
+	internal void 下丘丕万丕丒丁丏三() { }
 
 	[CompilerGenerated]
-	internal void 业丙丆丌丟丏丘丈丕(Action 丞丟丙丅下万丒丙七) { }
+	internal void 下业东下丟丟上不丗(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 不业三丐丙一丏三万(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 丘业丒专万丛丟丆丒(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

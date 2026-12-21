@@ -13,13 +13,13 @@ public class MultButton : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 丕下丙丐丛一丌丏丈(GameObject x) { }
+		internal bool 丅丝丕丄丙丏丘专七(GameObject x) { }
 
-		internal bool 丞丐丂下丒丄专丌丆(GameObject x) { }
+		internal bool 丈丞丝丅世丕丕一丑(GameObject x) { }
 
 	}
 
-	private enum 丙丒丅丒丄丙丏丒丛 : int
+	private enum 丂东丛丐万丕业丟丟 : int
 	{
 		normal = 0,
 		pressed = 1,
@@ -28,9 +28,9 @@ public class MultButton : MonoBehaviour
 
 	[SerializeField]
 	private GameObject[] _objects; //Field offset: 0x20
-	private 丙丒丅丒丄丙丏丒丛 丒丕三丗七且丑丄且; //Field offset: 0x28
-	[Header("normal")]
+	private 丂东丛丐万丕业丟丟 且专丆丑与丂丟不与; //Field offset: 0x28
 	[Header("Colors")]
+	[Header("normal")]
 	public Color normal; //Field offset: 0x2C
 	[Header("pressed")]
 	public Color pressed; //Field offset: 0x3C
@@ -43,19 +43,19 @@ public class MultButton : MonoBehaviour
 	[SerializeField]
 	private string _disabledSpriteName; //Field offset: 0x70
 
-	public string 丁与丙东丅三丟丕丟
+	public string 七丙不且万丄丑世丗
 	{
 		 get { } //Length: 5
 		 set { } //Length: 73
 	}
 
-	public string 世业丆世丏丏丝七丌
+	public string 丘丝丒丞与丅丐万且
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	public string 丞丌丘三丙丒一丏丙
+	public string 丞专下世丌丙丕三七
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
@@ -63,7 +63,7 @@ public class MultButton : MonoBehaviour
 
 	public MultButton() { }
 
-	public void AddTargetObject(GameObject 丂丄丝丂业一丝丆丟) { }
+	public void AddTargetObject(GameObject 东丂东下丂与下丂与) { }
 
 	public string get_disabledSpriteName() { }
 
@@ -71,20 +71,20 @@ public class MultButton : MonoBehaviour
 
 	public string get_pressedSpriteName() { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
-	public void set_disabledSpriteName(string 丞丟丙丅下万丒丙七) { }
+	public void set_disabledSpriteName(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_normalSpriteName(string 丞丟丙丅下万丒丙七) { }
+	public void set_normalSpriteName(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_pressedSpriteName(string 丞丟丙丅下万丒丙七) { }
+	public void set_pressedSpriteName(string 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 
-	private void 丏丆丒丘三丑丙不丑(丙丒丅丒丄丙丏丒丛 丒丕三丗七且丑丄且) { }
+	private void 不业东三丑世丅丘丅(Color 专世丅世且三东丟丏) { }
 
-	private void 丒上丂丑不三丗东丁(string 丕东丟专且丁丒丁丑) { }
+	private void 丘丘丑丐丗丏丆丁丗(丂东丛丐万丕业丟丟 且专丆丑与丂丟不与) { }
 
-	private void 业下丆丈下专丟丞丑(Color 丌丝丅丈丛丑下丕丐) { }
+	private void 丟丗万丛丙下东七丁(string 且七七丏丐丘丂与丕) { }
 
 }

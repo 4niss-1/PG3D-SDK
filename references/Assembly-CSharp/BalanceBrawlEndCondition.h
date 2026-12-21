@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BalanceBrawlEndCondition.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "BalanceBrawlEndCondition"sv, "internal class BalanceBrawlEndCondition : BaseConditionEndRound"sv, ""sv, 3, -1},
-    {"BalanceBrawlEndCondition"sv, "field"sv, "下丄一与与丈丁丅与"sv, "private bool 下丄一与与丈丁丅与; //Field offset: 0x30"sv, ""sv, 5, 48},
-    {"BalanceBrawlEndCondition"sv, "field"sv, "东三且丄业丂丞不与"sv, "private Nullable<Single> 东三且丄业丂丞不与; //Field offset: 0x34"sv, ""sv, 6, 52},
+    {"BalanceBrawlEndCondition"sv, "field"sv, "丈丝世上丝专丈丄且"sv, "private bool 丈丝世上丝专丈丄且; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"BalanceBrawlEndCondition"sv, "field"sv, "丑丗丆丒丗丙专丟且"sv, "private Nullable<Single> 丑丗丆丒丗丙专丟且; //Field offset: 0x34"sv, ""sv, 6, 52},
     {"BalanceBrawlEndCondition"sv, "method"sv, "BalanceBrawlEndCondition"sv, "public BalanceBrawlEndCondition() { }"sv, ""sv, 8, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "丁一丟丛七三丛丒丙"sv, "private void 丁一丟丛七三丛丒丙(Hashtable 上专丙世丏丙丈丟专) { }"sv, ""sv, 10, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "三丛丑丈丘世专丈下"sv, "internal virtual void 三丛丑丈丘世专丈下() { }"sv, ""sv, 12, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "丐丛丑丛丐下丒丟东"sv, "private void 丐丛丑丛丐下丒丟东() { }"sv, ""sv, 14, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "丕丈丈七丁丑一丛丝"sv, "private void 丕丈丈七丁丑一丛丝() { }"sv, ""sv, 16, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "丝丝丙万一丏丛丁世"sv, "internal virtual void 丝丝丙万一丏丛丁世() { }"sv, ""sv, 18, -1},
-    {"BalanceBrawlEndCondition"sv, "method"sv, "丟世丘丏上且丄丈丘"sv, "private void 丟世丘丏上且丄丈丘() { }"sv, ""sv, 20, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "丆丁丂丞丁丂丂丏与"sv, "private void 丆丁丂丞丁丂丂丏与() { }"sv, ""sv, 10, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "不丞丂丈与下丌丕丏"sv, "internal virtual void 不丞丂丈与下丌丕丏() { }"sv, ""sv, 12, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "丏万丟丝丄下专丘丙"sv, "private void 丏万丟丝丄下专丘丙() { }"sv, ""sv, 14, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "专丏上丏业丛丈丅丌"sv, "private void 专丏上丏业丛丈丅丌(Hashtable 丗丁一丞丞丒丐上且) { }"sv, ""sv, 16, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "丙丁万丟丏与丝丞丕"sv, "private void 丙丁万丟丏与丝丞丕() { }"sv, ""sv, 18, -1},
+    {"BalanceBrawlEndCondition"sv, "method"sv, "丟丙七万丟丂丐三丙"sv, "internal virtual void 丟丙七万丟丂丐三丙() { }"sv, ""sv, 20, -1},
 }};
 }

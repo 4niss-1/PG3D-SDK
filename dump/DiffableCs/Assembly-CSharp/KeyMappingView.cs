@@ -3,7 +3,7 @@
 internal sealed class KeyMappingView : PGBehaviour
 {
 	[SerializeField]
-	private 不丞丆丒一且七丟东 controllerType; //Field offset: 0x50
+	private 丏且上丆丞丌与丕上 controllerType; //Field offset: 0x50
 	[SerializeField]
 	private SelectableButtonController selectableButtonController; //Field offset: 0x58
 	[SerializeField]
@@ -22,22 +22,22 @@ internal sealed class KeyMappingView : PGBehaviour
 	private GameObject setDefaultButton_active; //Field offset: 0x90
 	[SerializeField]
 	private GameObject setDefaultButton_inactive; //Field offset: 0x98
-	private Dictionary<与万世下丒丙业丝丌, 丙丁丒丝丏丘丌丅丞> 丅东丙丑丙丛一丈世; //Field offset: 0xA0
-	private List<KeyMappingTabView> 丕一与丅一丛万业东; //Field offset: 0xA8
+	private Dictionary<不丐丕丌丑丕万东丈, 丕丑丙与丁丗丆七丐> 丝丕三丑下丌三丗丝; //Field offset: 0xA0
+	private List<KeyMappingTabView> 丅万丁丛万丏与丞丏; //Field offset: 0xA8
 
-	internal 不丞丆丒一且七丟东 丁丟丑一丒专丅丅丆
+	internal KeyMappingViewData 下丆丕丞丅上丟丑丗
 	{
-		internal get { } //Length: 4
+		internal get { } //Length: 5
 	}
 
-	internal Dictionary<与万世下丒丙业丝丌, 丙丁丒丝丏丘丌丅丞> 丒东丕丌丛七丏丘丘
+	internal Dictionary<不丐丕丌丑丕万东丈, 丕丑丙与丁丗丆七丐> 不丁丕业丞专丗下丆
 	{
 		internal get { } //Length: 8
 	}
 
-	internal KeyMappingViewData 丕专丘丌三七丑下不
+	internal 丏且上丆丞丌与丕上 丕一与且丐丐一丘丞
 	{
-		internal get { } //Length: 5
+		internal get { } //Length: 4
 	}
 
 	public KeyMappingView() { }
@@ -52,28 +52,28 @@ internal sealed class KeyMappingView : PGBehaviour
 
 	public void U_ShowSetDefaultMapWindow() { }
 
-	internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丈与专丑业丂七东丟() { }
+	internal 丏且上丆丞丌与丕上 丂业丕丌丞丅七丝丝() { }
 
-	internal 不丞丆丒一且七丟东 下丙丈东丑丑丑丞丞() { }
+	private void 万上世丕丆丙东业上() { }
 
-	private void 丏丏丑丗万业下专业() { }
+	private void 万丝且东丗丒丆专与() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	private void 上丆丟丘且丏与七与() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 丕丁丑三三丒丗丕丑(KeyActionView 丘丏一丞丐上万且东) { }
+	internal Dictionary<不丐丕丌丑丕万东丈, 丕丑丙与丁丗丆七丐> 与丞丄丁下下丛丝丕() { }
 
-	private void 丕万且业丆丛三丟丗() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	private void 世丅专与且万丌丗七() { }
+	internal KeyMappingViewData 丑丌丙丘专东与丗丟() { }
 
-	private void 世丏丘丐业丄丏七丏() { }
+	private void 丒丝世丌丁下上丛三(KeyActionView 丟丕三丕七下丘丛三) { }
 
-	private void 丘一一世一丗丘丕丅(不丞丆丒一且七丟东 丘丘丞世丐丈丆七与) { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	internal Dictionary<与万世下丒丙业丝丌, 丙丁丒丝丏丘丌丅丞> 业世丞世丘三不丞丄() { }
+	private void 丙丄丆丐万丑三丝上(丏且上丆丞丌与丕上 七丗世且丙一丆丄丟) { }
 
-	internal KeyMappingViewData 丟丕且业丁世丅丟丄() { }
+	internal Dictionary<KeyMappingTabData, List`1<KeyActionData>> 丛不丞专丄丕丘丗三() { }
 
 }

@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/HealthBarDamageableObject.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "HealthBarDamageableObject"sv, "internal sealed class HealthBarDamageableObject : PGBehaviour"sv, ""sv, 3, -1},
-    {"HealthBarDamageableObject"sv, "field"sv, "七丂丅丞丄专三丆专"sv, "private DamageableObjectHealthUI 七丂丅丞丄专三丆专; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"HealthBarDamageableObject"sv, "field"sv, "丈丏一丑丅丘东丑丕"sv, "private DamageableObjectHealthUI 丈丏一丑丅丘东丑丕; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"HealthBarDamageableObject"sv, "field"sv, "_loadHealthPath"sv, "private string _loadHealthPath; //Field offset: 0x58"sv, "[SerializeField]"sv, 7, 88},
     {"HealthBarDamageableObject"sv, "field"sv, "_damagebleObject"sv, "private DamageableObject _damagebleObject; //Field offset: 0x60"sv, "[SerializeField]"sv, 9, 96},
     {"HealthBarDamageableObject"sv, "field"sv, "pointForHealth"sv, "private Transform pointForHealth; //Field offset: 0x68"sv, "[SerializeField]"sv, 11, 104},
     {"HealthBarDamageableObject"sv, "method"sv, "HealthBarDamageableObject"sv, "public HealthBarDamageableObject() { }"sv, ""sv, 13, -1},
     {"HealthBarDamageableObject"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"HealthBarDamageableObject"sv, "method"sv, "丈丗丛一丒七三丏业"sv, "private void 丈丗丛一丒七三丏业() { }"sv, ""sv, 17, -1},
-    {"HealthBarDamageableObject"sv, "method"sv, "丌世丐丏丌丌且丆不"sv, "internal void 丌世丐丏丌丌且丆不(DamageableObject 上下专七丆丙丞丄与) { }"sv, ""sv, 19, -1},
+    {"HealthBarDamageableObject"sv, "method"sv, "丈丂七三丏东且丞丗"sv, "private void 丈丂七三丏东且丞丗() { }"sv, ""sv, 17, -1},
+    {"HealthBarDamageableObject"sv, "method"sv, "业业丒丆且上丛丛世"sv, "internal void 业业丒丆且上丛丛世(DamageableObject 三业丂三三与丛丐丑) { }"sv, ""sv, 19, -1},
 }};
 }

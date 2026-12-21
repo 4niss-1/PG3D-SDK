@@ -2,11 +2,11 @@ namespace PGCompany.AuthorizationScene;
 
 internal class AccountBlockedWindow : PGBehaviour
 {
-	private const string 丏东一丘丅丕丒业丁; //Field offset: 0x0
-	private Action 一世丌三七且东与丅; //Field offset: 0x50
-	private Action 丞丂丂万丙丐丌一丈; //Field offset: 0x58
-	private int 丅丟业专丒丁世丒丁; //Field offset: 0x60
-	private float 丗丗丄丂万不丞丂且; //Field offset: 0x64
+	private const string 丙丌七丙丈七丟丗丏; //Field offset: 0x0
+	private Action 丛丘丄万丐丙专一丆; //Field offset: 0x50
+	private Action 专丆丒丌丐丙丘丏专; //Field offset: 0x58
+	private int 丘丒丑丏丛丞东丗七; //Field offset: 0x60
+	private float 万丙一丛世丙丟丛丄; //Field offset: 0x64
 	[SerializeField]
 	private UIButton _startNewGameButton; //Field offset: 0x68
 	[SerializeField]
@@ -44,10 +44,10 @@ internal class AccountBlockedWindow : PGBehaviour
 
 	private void Update() { }
 
-	private void 丂丛丂丒不不丌丗丟() { }
+	private void 丂万业世丗丐七七业() { }
 
-	internal void 丈不万丟东专丟业丒(int 丏丙丙与丐丈七丙丆, Action 业与丕三不上且且丌, Action 丅与上丕丞业丘丟丙) { }
+	internal void 万下丈丈丈丕丒七与(int 不丙丘丞三丑丑万丐, Action 丈不专不丅上下三丑, Action 丅丌丙丙东丁丛业丑) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

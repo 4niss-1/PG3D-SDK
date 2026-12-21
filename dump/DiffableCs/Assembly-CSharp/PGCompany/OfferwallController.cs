@@ -2,105 +2,81 @@ namespace PGCompany;
 
 internal sealed class OfferwallController : MonoBehaviour
 {
-	public sealed class 丁丈东丆与下与丌东 : 丌丟丕丒专丂且东与
+	public sealed class 一一专业丞丂七丅丅 : 三丅三丌东丌不与丆
 	{
-		private static readonly 丁丈东丆与下与丌东 丘丈丝丘丆专业万丞; //Field offset: 0x0
-		private string 一丞丒丒丘下万三且; //Field offset: 0x10
+		private static readonly 一一专业丞丂七丅丅 丙丛丅丏丟万不不丟; //Field offset: 0x0
 
-		internal static 丁丈东丆与下与丌东 上专万丄丘丌丅与丏
+		internal static 一一专业丞丂七丅丅 丟丂下丐丆丏丞丙丂
 		{
 			internal get { } //Length: 78
 		}
 
-		internal string 丛业丆不丁丁万丟东
+		private static 一一专业丞丂七丅丅() { }
+
+		internal 一一专业丞丂七丅丅() { }
+
+		internal static 一一专业丞丂七丅丅 丒丘丞丑丂丈丒丆不() { }
+
+	}
+
+	public abstract class 三丅三丌东丌不与丆
+	{
+
+		protected 三丅三丌东丌不与丆() { }
+
+	}
+
+	public sealed class 且丒专万业丘与世丛 : 三丅三丌东丌不与丆
+	{
+		private static readonly 且丒专万业丘与世丛 丙丐万丕丂三七丗丗; //Field offset: 0x0
+		private string 七丗七丒丝且丆丗丅; //Field offset: 0x10
+
+		internal static 且丒专万业丘与世丛 下丄业一世业丏丙世
+		{
+			internal get { } //Length: 78
+		}
+
+		internal string 丙专丌与丗丐丁上丁
 		{
 			internal get { } //Length: 5
 		}
 
-		private static 丁丈东丆与下与丌东() { }
+		private static 且丒专万业丘与世丛() { }
 
-		internal 丁丈东丆与下与丌东(string 丁丗丄丂一丗万三一) { }
+		internal 且丒专万业丘与世丛(string 丅丞下下下专下丏丕) { }
 
-		internal string 世丗不丐丈万专丙丈() { }
+		internal string 丑丅丝丅丈丝世不丙() { }
 
-		internal bool 丘三丐东业一丒世丆(string 丁丗丄丂一丗万三一) { }
+		internal static 且丒专万业丘与世丛 丑三丌万三丟丘丘丈() { }
 
-		internal static 丁丈东丆与下与丌东 丞万万不东丒七且丄() { }
-
-	}
-
-	public sealed class 丂丈丂不丁丂丏不一 : 丌丟丕丒专丂且东与
-	{
-		private static readonly 丂丈丂不丁丂丏不一 丒业与东丗七与丗专; //Field offset: 0x0
-
-		internal static 丂丈丂不丁丂丏不一 丟世丙丑丁丝不与丟
-		{
-			internal get { } //Length: 78
-		}
-
-		private static 丂丈丂不丁丂丏不一() { }
-
-		internal 丂丈丂不丁丂丏不一() { }
-
-		internal static 丂丈丂不丁丂丏不一 丐万丁丛丝丕丗业丒() { }
+		internal bool 丙丏不丞丆专丕下且(string 丅丞下下下专下丏丕) { }
 
 	}
 
-	public abstract class 丌丟丕丒专丂且东与
-	{
-
-		protected 丌丟丕丒专丂且东与() { }
-
-	}
-
-	private const int 上丑丆丞不丛业万丒; //Field offset: 0x0
-	private const string 不且丂丙丄上丐丐丞; //Field offset: 0x0
-	private static OfferwallController 丞丞丂丏七丛丝世丘; //Field offset: 0x0
-	internal static Action 丈丁丈与丒丕专丐丟; //Field offset: 0x8
-	private 丌丟丕丒专丂且东与 丄且东业一三且丘丌; //Field offset: 0x20
-	private 丌丟丕丒专丂且东与 丂世丗三丑下丄与丕; //Field offset: 0x28
-	private int 与七丏与且上丏丆丐; //Field offset: 0x30
+	private const int 丙丙丅丌不丛一业三; //Field offset: 0x0
+	private const string 下丝丐不丄丙丟丅丐; //Field offset: 0x0
+	private static OfferwallController 丞世世丟丐下丛丒丌; //Field offset: 0x0
+	internal static Action 丆丝丒丘丗丘丌七丛; //Field offset: 0x8
+	private 三丅三丌东丌不与丆 专丐下一丆丁丆丄丆; //Field offset: 0x20
+	private 三丅三丌东丌不与丆 丏丘丁丁丄且三下且; //Field offset: 0x28
+	private int 丗不丝丈业丁下下丄; //Field offset: 0x30
 	[CompilerGenerated]
-	private bool <世下与丘专丒不不丆>k__BackingField; //Field offset: 0x34
+	private bool <丝三丒丐丆三不下专>k__BackingField; //Field offset: 0x34
 	[CompilerGenerated]
-	private bool <丞丑上丘丝丒与丐专>k__BackingField; //Field offset: 0x35
+	private bool <丟丟世上丁丒丈丄丞>k__BackingField; //Field offset: 0x35
 
-	internal bool 丁丟丆丅上世丟丁万
-	{
-		[CompilerGenerated]
-		internal get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 4
-	}
-
-	private static bool 丄世丒不与丆丂三一
+	private static bool 七丘丒丙丄东与丞丛
 	{
 		private get { } //Length: 64
 	}
 
-	internal static bool 三一七丛丏丏丐世丛
-	{
-		internal get { } //Length: 160
-	}
-
-	private 丌丟丕丒专丂且东与 三丒丞丌丂东不丘东
+	private 三丅三丌东丌不与丆 上下丙丌东丒丞丛下
 	{
 		private get { } //Length: 5
 		private set { } //Length: 122
 	}
 
-	private 丌丟丕丒专丂且东与 三且与丏丑万丙一丘
-	{
-		private get { } //Length: 5
-		private set { } //Length: 122
-	}
-
-	internal static OfferwallController 丑一三丏不丞上丅万
-	{
-		internal get { } //Length: 54
-	}
-
-	internal bool 东且丝丏丙不丅丙丏
+	internal bool 下丈丅丂丝丐且丙丘
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -108,9 +84,33 @@ internal sealed class OfferwallController : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	private static bool 丝丑下丂丆与丏东丐
+	internal static OfferwallController 下专专丆丞下东丂万
+	{
+		internal get { } //Length: 54
+	}
+
+	internal static bool 丐丝一丝万丛丐丒七
+	{
+		internal get { } //Length: 160
+	}
+
+	private static bool 丒专丒下世三丂丗下
 	{
 		private get { } //Length: 3
+	}
+
+	private 三丅三丌东丌不与丆 专业与丏丅上丆丅丝
+	{
+		private get { } //Length: 5
+		private set { } //Length: 122
+	}
+
+	internal bool 丟丞东丑丗丘丏丆丏
+	{
+		[CompilerGenerated]
+		internal get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 4
 	}
 
 	public OfferwallController() { }
@@ -125,74 +125,74 @@ internal sealed class OfferwallController : MonoBehaviour
 
 	public bool TodayShown() { }
 
-	[CompilerGenerated]
-	internal bool 一专丅一丈丒七万丒() { }
+	private bool 一万丙万丗丆丗丌丑(丆上上丟丘丝丙不丅 丏与世丑专丄丏专丝, out string 丅丞下下下专下丏丕) { }
 
-	private void 一且丈丗丁丘万丏一(bool 一丕丝且丌业丕不业) { }
+	private static bool 丁一丆业丈丂丗丒世(丆上上丟丘丝丙不丅 丏与世丑专丄丏专丝) { }
 
-	private void 七丁丙丐上万三丕丞(string 丁丗丄丂一丗万三一) { }
+	private void 丁丘丗专丑丈丒丄丏(三丅三丌东丌不与丆 丒丂丐丘丂三丅丐丕) { }
 
-	private 丌丟丕丒专丂且东与 七下东专丑世丟万专() { }
+	private static bool 丂上丞不丕丑丝与丟(丆上上丟丘丝丙不丅 丏与世丑专丄丏专丝) { }
 
-	private void 丅专一一专专世且丒() { }
+	internal static int 七丁丌丑且专世三丐() { }
 
-	private void 三丟丐丛丁且丛丅不() { }
+	private void 丄丆东下丁业丒丙丄() { }
 
-	private static bool 上丟丄且丑与丂丐下(丘上下丐不上与东丌 不丅丁丂且与下丒丒) { }
+	private void 丅丆不三专专丂丄丝() { }
 
-	private static bool 下世丝丘与丞丁丐丄() { }
-
-	private void 丌丌丂且丅丄丟业丕(丘上下丐不上与东丌 不丅丁丂且与下丒丒) { }
-
-	internal static OfferwallController 丌丗丆丌不丑丝世下() { }
+	private static bool 丅丗一丌丝丅丁与丝() { }
 
 	[CompilerGenerated]
-	internal bool 不丝东不丈丙丙世丂() { }
+	private void 万丏丂丘丘丏业丑丗(bool 丒丂丐丘丂三丅丐丕) { }
 
-	private bool 不丟下与下丘专东丕(丘上下丐不上与东丌 不丅丁丂且与下丒丒, out string 丁丗丄丂一丗万三一) { }
+	private void 三丏丕丈丙一丄上丁(bool 丟丁丈世丒丌上世丄) { }
 
-	[CompilerGenerated]
-	internal static bool 丏丄下不与下业不万(string 七与万丐东且下丆丒, out string 丟东东丟丗丛丝世丐) { }
+	private void 上丄东丅丆丏不丌丂() { }
 
-	private static bool 丏丛东七一丌丂专万() { }
+	private bool 上丌丑世丏万丝世上() { }
 
-	private void 丒丐丘丆丞丗丄丕丅(丌丟丕丒专丂且东与 丞丟丙丅下万丒丙七) { }
+	private static bool 上不世且丆世丟丌丘() { }
 
-	private void 丒丑七丘丏丑上不丟(丌丟丕丒专丂且东与 丞丟丙丅下万丒丙七) { }
+	private void 丑丝丌三下丁丙丏万(string 丅丞下下下专下丏丕) { }
 
-	private static bool 丒丝业下七三丙丘丘(丘上下丐不上与东丌 不丅丁丂且与下丒丒) { }
+	internal static OfferwallController 专丅丈丅丗七一丕丛() { }
 
-	private void 且丅丘一丟业且东丙() { }
-
-	private void 且丐丐七丘丟丒上且(bool 一丕丝且丌业丕不业) { }
-
-	private void 且丝丆丞丅丛丏丄不() { }
+	internal static bool 专专丂丗下丁业丌与() { }
 
 	[CompilerGenerated]
-	private bool 丕万三丗三丗东丆丕(string 丁丗丄丂一丗万三一) { }
+	private void 丗丄七与丑丟下丟丘(bool 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丗丞与丝丒万丌万三(丆上上丟丘丝丙不丅 丏与世丑专丄丏专丝) { }
+
+	private void 且一丗丛丂七不丕丂() { }
+
+	internal static void 丕丒丛丕丐丙丘丞丕(string 七七专万丟与丏丒丛 = "none") { }
+
+	internal static void 世且业一东上万丆丙(string 丘丌丄丁丙东丅业丆) { }
+
+	private void 世丙丛丌丐丙丁一丐(bool 丟丁丈世丒丌上世丄) { }
 
 	[CompilerGenerated]
-	private void 丕万东丂丛丄丈丒丌(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 世业万丙七丛与下不() { }
 
-	internal static bool 丕丗不业丟且丗且丙() { }
+	private 三丅三丌东丌不与丆 丙一丙丞丈且业且专() { }
 
-	private bool 丘丕丆不丝丆不丌一() { }
+	private 三丅三丌东丌不与丆 丙丅东丝丒丄丙丙丞() { }
 
-	internal static int 丙专丐一丟丕万丙世() { }
-
-	private 丌丟丕丒专丂且东与 业一丈三丗丟丛丗丟() { }
+	private void 丙上丐一世丐丙上丙(丆上上丟丘丝丙不丅 丏与世丑专丄丏专丝) { }
 
 	[CompilerGenerated]
-	private void 东东不丈丞与丈丏丙(bool 丞丟丙丅下万丒丙七) { }
+	internal bool 业丒丈一万丗业七业() { }
 
-	internal static void 丝丌丟丆丌一丄业丕(string 丁丌丛业下下丑世业 = "none") { }
+	[CompilerGenerated]
+	internal static bool 丛七丅丞丘丒万三下(string 丙丟丕东丒业丕且三, out string 与丏丂万一丌不万丂) { }
 
-	private void 丝不丅且世丛三下下(string 丁丗丄丂一丗万三一) { }
+	private void 东丑丛与三丑不丝万(string 丅丞下下下专下丏丕) { }
 
-	private void 丝丘下东丙三万丌丌() { }
+	private void 丝下东丟丆丙丑丄丘(三丅三丌东丌不与丆 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丞丈与专丄丐东丂下(丘上下丐不上与东丌 不丅丁丂且与下丒丒) { }
+	private void 丞丂丅丕丏丂专三丌() { }
 
-	internal static void 丞丞丒丏丛上东世下(string 下七丐业丈下丕丙丞) { }
+	[CompilerGenerated]
+	private bool 丟且丂万丐丙不七丁(string 丅丞下下下专下丏丕) { }
 
 }

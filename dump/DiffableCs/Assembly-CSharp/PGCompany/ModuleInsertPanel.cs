@@ -8,47 +8,25 @@ internal class ModuleInsertPanel : MonoBehaviour
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Action<ModuleInStoredView> <>9__53_0; //Field offset: 0x8
 		public static Action<ModuleInStoredView> <>9__68_0; //Field offset: 0x10
-		public static Predicate<丟七世丄一世一丘上> <>9__69_0; //Field offset: 0x18
-		public static Predicate<丟七世丄一世一丘上> <>9__69_3; //Field offset: 0x20
+		public static Predicate<一丟丙与丝丛不丈且> <>9__69_0; //Field offset: 0x18
+		public static Predicate<一丟丙与丝丛不丈且> <>9__69_3; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void 七不丝丄丕丗丑七丛(ModuleInStoredView x) { }
+		internal bool 丅丅丁不丄丈丅三丂(一丟丙与丝丛不丈且 x) { }
 
-		internal bool 丐业丝丅上丏丅丟专(丟七世丄一世一丘上 x) { }
+		internal void 下丌三丗且丆丗丂万(ModuleInStoredView x) { }
 
-		internal void 专丈与上下三丒上丒(ModuleInStoredView x) { }
+		internal bool 不丝丌丐丝丛上七丛(一丟丙与丝丛不丈且 x) { }
 
-		internal bool 丙丈丂专丛与丄丐丂(丟七世丄一世一丘上 x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 三丏东丕丒丐东丞丘
-	{
-		public 丟七世丄一世一丘上 findModule; //Field offset: 0x10
-
-		public 三丏东丕丒丐东丞丘() { }
-
-		internal int 下世丈丅丗丆丛东与(丟七世丄一世一丘上 x) { }
+		internal void 丘丈丘业丝东丆丌世(ModuleInStoredView x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 世丅业丐丟与丒丑丅
-	{
-		public string itemName; //Field offset: 0x10
-
-		public 世丅业丐丟与丒丑丅() { }
-
-		internal void 三丆丝东丛丁丂与七(UILabel x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 东丈丘丏三丑丁丄丘 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 一丅丄专丕世下专七 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -67,7 +45,7 @@ internal class ModuleInsertPanel : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 东丈丘丏三丑丁丄丘(int <>1__state) { }
+		public 一丅丄专丕世下专七(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -86,10 +64,32 @@ internal class ModuleInsertPanel : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private static Action 丕丛丒丛丝丘丆丄丌; //Field offset: 0x0
+	private sealed class 不丂一世专三万丟七
+	{
+		public 一丟丙与丝丛不丈且 findModule; //Field offset: 0x10
+
+		public 不丂一世专三万丟七() { }
+
+		internal int 丛万且丗丏丂一不丛(一丟丙与丝丛不丈且 x) { }
+
+	}
+
 	[CompilerGenerated]
-	private static Action 专丅丗丛业七丒丒丌; //Field offset: 0x8
-	internal static bool 丅丐丛丛丞丟万丆丕; //Field offset: 0x10
+	private sealed class 业丒万东丈一丅丂丘
+	{
+		public string itemName; //Field offset: 0x10
+
+		public 业丒万东丈一丅丂丘() { }
+
+		internal void 丅丅丟丒丌丈业丅丆(UILabel x) { }
+
+	}
+
+	[CompilerGenerated]
+	private static Action 不丈下丕丑一丛丈与; //Field offset: 0x0
+	[CompilerGenerated]
+	private static Action 丛三七下不丄丒丝丕; //Field offset: 0x8
+	internal static bool 世丙丑丆丅丌万丟下; //Field offset: 0x10
 	[SerializeField]
 	private ModuleStorageView _moduleStorageView; //Field offset: 0x20
 	[SerializeField]
@@ -142,27 +142,19 @@ internal class ModuleInsertPanel : MonoBehaviour
 	private GameObject gotGadgetAnimation; //Field offset: 0xE0
 	[SerializeField]
 	private float gotGadgetAnimationDutation; //Field offset: 0xE8
-	private 丄万丈世丄业丂丅与 与丗丈丌丅世丅丙丆; //Field offset: 0xF0
-	private 丐丞丗丕丛丘丐万不 不一下丑东丕丑丁丅; //Field offset: 0xF8
-	private 丞丙丄不东丘下丕丆 丗且丗丂丆与不不三; //Field offset: 0x100
-	private ModuleSlotView 丙丟丞丈丒丁业丛万; //Field offset: 0x108
-	private Action 上丂下丈上丂丗丞与; //Field offset: 0x110
-	private List<ModuleInStoredView> 三丁丕丄一丟丘东丑; //Field offset: 0x118
-	private int 丆丑不万丘丈丌下丑; //Field offset: 0x120
-	private int 丝且专丂业丁万东丛; //Field offset: 0x124
-	private float 丗丅丁丈丅丂丈丄业; //Field offset: 0x128
-	private bool 上东丟业丑丈丝丕业; //Field offset: 0x12C
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x130
+	private 丅丅下不下世丅丁专 不一不丝丟东丏一专; //Field offset: 0xF0
+	private 丒丒丏世丒东万丌专 一七丙三丟三丅下丛; //Field offset: 0xF8
+	private 丈丅三丂丙丂丗丕七 丗专丝丕丈丛丘丆与; //Field offset: 0x100
+	private ModuleSlotView 七丌上丐丂丄丈丙丕; //Field offset: 0x108
+	private Action 丞丘丅丝专一七丕一; //Field offset: 0x110
+	private List<ModuleInStoredView> 下丛丕丐下丅丅丁丌; //Field offset: 0x118
+	private int 丈丑与丐业万丒丞与; //Field offset: 0x120
+	private int 七丒丒下丌丙丙东丒; //Field offset: 0x124
+	private float 专一七丕丈丞丒三丄; //Field offset: 0x128
+	private bool 丑丅不下丂丐丕丂丙; //Field offset: 0x12C
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x130
 
-	internal static event Action 专丅丗丛业七丒丒丌
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 184
-		[CompilerGenerated]
-		internal remove { } //Length: 184
-	}
-
-	internal static event Action 丕丛丒丛丝丘丆丄丌
+	internal static event Action 不丈下丕丑一丛丈与
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -170,7 +162,15 @@ internal class ModuleInsertPanel : MonoBehaviour
 		internal remove { } //Length: 180
 	}
 
-	public bool 丆丝丗丈丑东丝且丌
+	internal static event Action 丛三七下不丄丒丝丕
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 184
+		[CompilerGenerated]
+		internal remove { } //Length: 184
+	}
+
+	public bool 丆丆丙丒丁丈丘丅一
 	{
 		 get { } //Length: 22
 	}
@@ -195,83 +195,83 @@ internal class ModuleInsertPanel : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void Show(Action 东七下丆且丗东丏丞 = null) { }
+	public void Show(Action 与丅丞专丆丈丄且丞 = null) { }
 
 	public void TryRemoveModule() { }
 
 	public void U_GoToClanShopInClanLootbox() { }
 
-	private void 丂丐丄业上不丕丁丅() { }
-
-	private void 七一丑东三丗丞丄世() { }
+	private void 一丑丁丟丆丟一丑丈() { }
 
 	[CompilerGenerated]
-	private void 丄丁丂丂丏丈丈丛丁() { }
+	private int 一丙丅丝万丌不丞业(一丟丙与丝丛不丈且 且三业与丅一丐丒丝) { }
 
-	private void 丄上丘世丑不与丐丝() { }
-
-	[CompilerGenerated]
-	private int 丄丒东七丒丐丒世东(丟七世丄一世一丘上 丛丟丆丅丆丞丟丗丁) { }
+	private void 丂丙丛丒且丆万世不() { }
 
 	[CompilerGenerated]
-	private bool 丅专与丒丕丌丕且丅(ModuleInStoredView 丛丟丆丅丆丞丟丗丁) { }
+	internal static void 七丗丝丟三丕东丕丛(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丅丟且一丌丏丆丆丒() { }
-
-	[CompilerGenerated]
-	private void 万世专丌世丒丄丕丁(ModuleInStoredView 丛丟丆丅丆丞丟丗丁) { }
-
-	internal void 万丟丝东专丅丏专下(ModuleSlotView 丈丘东东丆一丁丑丙) { }
+	private void 丄丁一丒一丅业丝丒() { }
 
 	[CompilerGenerated]
-	private bool 丈丌与丐丐丟丄且与(ModuleSlotView 丛丟丆丅丆丞丟丗丁) { }
+	internal static void 丆丐专不丈丑丏丙三(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 三丈丁丂丆三丛丄丘(ModuleSlotView 业与丕丆丑下业丂丂) { }
+
+	private void 三丞丄丕丕专丝且三() { }
+
+	private List<一丟丙与丝丛不丈且> 上丏丙专世丆丘专上() { }
+
+	private void 丌与丗丛世七丞与丗() { }
 
 	[CompilerGenerated]
-	internal static void 下丝不丟丆业丒一丈(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 与丐丁丛与丙丐万业(Action 丒丂丐丘丂三丅丐丕) { }
 
-	[IteratorStateMachine(typeof(东丈丘丏三丑丁丄丘))]
-	private IEnumerator 丏丂业丟业业丏业丏() { }
+	private void 丐丈三下丏且丟世丑() { }
 
-	[CompilerGenerated]
-	internal static void 丏丗下丞丐丄丁丆丈(Action 丞丟丙丅下万丒丙七) { }
+	private void 丒丏业丟不三丛丂丞() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
-
-	private List<丟七世丄一世一丘上> 丒丈不下上七丑万丘() { }
-
-	private void 专业丁丞丆丐东丅丒(ModuleGadgetRecord 丐丝专世丘丌丗丝东, ModuleGadgetRecord 丞一丞丏丄丌丄丟东) { }
-
-	internal void 丗丏下丁丌丘丝世丙(bool 丌世丏下专下万丑丑) { }
-
-	private void 丗丝丆丗丕丗与三与() { }
-
-	private void 且丂丘业丐丙上专丒() { }
-
-	internal void 世丅专与且万丌丗七(丄万丈世丄业丂丅与 丆万东丈丄丈且丂丕, 丐丞丗丕丛丘丐万不 东世七丁一万三丗丄) { }
+	internal void 丒丝专下专丐丛丛专() { }
 
 	[CompilerGenerated]
-	private bool 世与丂专丂丘丝丐业(ModuleInStoredView 丛丟丆丅丆丞丟丗丁) { }
+	private void 丗三丑下丕丄上丐丁(ModuleSlotView 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	private bool 丘世世丘丘丗东与丑(ModuleSlotView 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丕丂丁与万丂与且丙(ModuleInStoredView 且三业与丅一丐丒丝) { }
+
+	internal void 世丅上丂下万丄一专(bool 丑业一丝不与丙丙丛) { }
+
+	[IteratorStateMachine(typeof(一丅丄专丕世下专七))]
+	private IEnumerator 世与业上且三且丗且() { }
+
+	internal void 丘丅业丅不丑丟丗丟(丅丅下不下世丅丁专 丈丘丁丄丁上丝丒丂, 丒丒丏世丒东万丌专 三丅丕七丛丝丅丐丅) { }
 
 	[CompilerGenerated]
-	internal static void 业三不丂丒丁丌丏丆(Action 丞丟丙丅下万丒丙七) { }
+	private void 丙且上丈丂丞丌不丄() { }
+
+	private void 业丁丐业七丒东七一(ModuleGadgetRecord 丙丂丌七业丐下丕丛, ModuleGadgetRecord 且上上三下业丄丝世) { }
+
+	internal void 业丒丛不且丁下三丌() { }
 
 	[CompilerGenerated]
-	internal static void 业与专不丈丙不丆下(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 业丗世丁不丟七上丏(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 业丒丐七丅丗下丑与(ModuleSlotView 丛丟丆丅丆丞丟丗丁) { }
-
-	internal void 东丑丄不丙丐下丈万() { }
-
-	private void 丝丞丄下丝且丞丙丒() { }
+	private bool 丛专丝与下且丄丈丞(一丟丙与丝丛不丈且 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	private bool 丞上丏与七丟丘丄与(丟七世丄一世一丘上 丛丟丆丅丆丞丟丗丁) { }
+	private bool 东三丅专一丈丄三丌(ModuleInStoredView 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	private int 丞丒丘万上且七丙丗(丟七世丄一世一丘上 丛丟丆丅丆丞丟丗丁) { }
+	private bool 丝丁丁丒丑七下丌东(ModuleSlotView 且三业与丅一丐丒丝) { }
+
+	[CompilerGenerated]
+	private int 丝七下丈丐丗丈不丆(一丟丙与丝丛不丈且 且三业与丅一丐丒丝) { }
+
+	[CompilerGenerated]
+	private bool 丟丄七三丅丕且丏丌(ModuleSlotView 且三业与丅一丐丒丝) { }
+
+	[CompilerGenerated]
+	private void 丟专三丂丆专东丒丆(ModuleInStoredView 且三业与丅一丐丒丝) { }
 
 }

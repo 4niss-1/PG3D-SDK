@@ -7,8 +7,8 @@ public class SkinnedMeshBonesManager : MonoBehaviour
 
 	public SkinnedMeshBonesManager() { }
 
-	public bool UseAnotherBoneHierarchyForAnimateThis(SkinnedMeshRenderer 万丄上业一丂与东丌, bool 不东丝丛丙七丆丗丗) { }
+	public bool UseAnotherBoneHierarchyForAnimateThis(SkinnedMeshRenderer 丙丏三丞世丛丏丐丛, bool 丄丗丛丈丑丛丘丐丂) { }
 
-	private bool 丂丘丅丑万丝丘丙丐(SkinnedMeshRenderer 丐一丆丅丝丙三丅世, bool 丙丟且不丕不丏丘丏) { }
+	private bool 与丞且丏丁丟与丄与(SkinnedMeshRenderer 丂世丆丑下丁丏丅丅, bool 上丌丑且丒丑丙业丅) { }
 
 }

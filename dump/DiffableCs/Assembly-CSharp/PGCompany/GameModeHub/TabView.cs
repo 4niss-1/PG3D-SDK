@@ -3,7 +3,7 @@ namespace PGCompany.GameModeHub;
 internal class TabView : SelectableButton
 {
 	[CompilerGenerated]
-	private Action 丈丌丐万丞丂丌丟专; //Field offset: 0x80
+	private Action 丗丁丈丌丞且丕丈世; //Field offset: 0x80
 	[SerializeField]
 	private UILabel nameLabel; //Field offset: 0x88
 	[SerializeField]
@@ -11,7 +11,7 @@ internal class TabView : SelectableButton
 	[SerializeField]
 	internal string tabContent; //Field offset: 0x98
 
-	internal event Action 丈丌丐万丞丂丌丟专
+	internal event Action 丗丁丈丌丞且丕丈世
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 162
@@ -22,11 +22,11 @@ internal class TabView : SelectableButton
 	public TabView() { }
 
 	[CompilerGenerated]
-	internal void 上不与世丛丟三丌丌(Action 丞丟丙丅下万丒丙七) { }
+	internal void 下丕丈丑三丟三丐丘(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 与丞丂专不不丞丟丘(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丗丆世丗丟丈东丞三(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 世丅专与且万丌丗七(string 世丗丆下丅丌世且丐) { }
+	internal void 丘丅业丅不丑丟丗丟(string 丈丁下丕丂丞丆三丞) { }
 
 }

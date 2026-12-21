@@ -2,7 +2,7 @@
 
 internal sealed class SceneLightReset : MonoBehaviour
 {
-	private static bool 丂业丝且且丈且下丈; //Field offset: 0x0
+	private static bool 七不丂丕丂丘东一丑; //Field offset: 0x0
 	[Header("Target values")]
 	[SerializeField]
 	private bool setFogActive; //Field offset: 0x20
@@ -13,11 +13,11 @@ internal sealed class SceneLightReset : MonoBehaviour
 	private Color newAmbientGroundColorBase; //Field offset: 0x34
 	[SerializeField]
 	private Color newAmbientSkyColorBase; //Field offset: 0x44
-	private Color 丞丐下东下丑丂丟业; //Field offset: 0x54
-	private Color 万下丕丒业丞丈不专; //Field offset: 0x64
-	private Color 七丌东七世丑业一丑; //Field offset: 0x74
-	private bool 七万丈世丁丛上丐东; //Field offset: 0x84
-	private bool 丂丄丌丝三丂丐世且; //Field offset: 0x85
+	private Color 丟丕丌丟一丐丈丏与; //Field offset: 0x54
+	private Color 丅丏不丘丝丈与丛丑; //Field offset: 0x64
+	private Color 丁丌丙专丆丗丟丞不; //Field offset: 0x74
+	private bool 七下丁丕世丁丂业丌; //Field offset: 0x84
+	private bool 东丁丕丟丄丑丂丄与; //Field offset: 0x85
 
 	private static SceneLightReset() { }
 
@@ -29,8 +29,8 @@ internal sealed class SceneLightReset : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 万世专丒丌与丒丑不() { }
+	private void 丁丙东三业专不丄丆() { }
 
-	private void 丞丒丕丟丐世丄一且() { }
+	private void 丛丑下丟丞丘三丙丈() { }
 
 }

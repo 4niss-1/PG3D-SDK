@@ -6,30 +6,30 @@ internal sealed class WearSkinsShopUI : PGBehaviour
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<上丕丂业丈丐七丆上, Int32> <>9__36_1; //Field offset: 0x8
-		public static Func<上丕丂业丈丐七丆上, Int32> <>9__36_2; //Field offset: 0x10
-		public static Func<上丕丂业丈丐七丆上, Int32> <>9__36_3; //Field offset: 0x18
+		public static Func<七丗丛丁丗与三不万, Int32> <>9__36_1; //Field offset: 0x8
+		public static Func<七丗丛丁丗与三不万, Int32> <>9__36_2; //Field offset: 0x10
+		public static Func<七丗丛丁丗与三不万, Int32> <>9__36_3; //Field offset: 0x18
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丁丌丛丁丆世丒丟丄(上丕丂业丈丐七丆上 x) { }
+		internal int 丂丆丈丅与丗丛下丗(七丗丛丁丗与三不万 x) { }
 
-		internal int 丐丟七丞不丞丏不丌(上丕丂业丈丐七丆上 x) { }
+		internal int 七丝万丟丘丅万东丅(七丗丛丁丗与三不万 x) { }
 
-		internal int 丞丅丁东上丂下丐丌(上丕丂业丈丐七丆上 x) { }
+		internal int 与丅东丏丆一丘与丟(七丗丛丁丗与三不万 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丐丞万上丏丐丈不丌
+	private sealed class 丒业七丙丙一丙丟丁
 	{
-		public 上丕丂业丈丐七丆上 equipped; //Field offset: 0x10
+		public 七丗丛丁丗与三不万 equipped; //Field offset: 0x10
 
-		public 丐丞万上丏丐丈不丌() { }
+		public 丒业七丙丙一丙丟丁() { }
 
-		internal bool 与丗且丆东丈丏下三(上丕丂业丈丐七丆上 x) { }
+		internal bool 丟专业业丏不三丙七(七丗丛丁丗与三不万 x) { }
 
 	}
 
@@ -63,30 +63,30 @@ internal sealed class WearSkinsShopUI : PGBehaviour
 	internal GameObject assetBundlesDownloadingContainer; //Field offset: 0xB8
 	[SerializeField]
 	internal AssetBundlesStateMonitorView assetBundlesStateMonitorView; //Field offset: 0xC0
-	private 丝丁丐世上丟下丁丙 万一东业丒丒上与丂; //Field offset: 0xC8
-	private 上丕丂业丈丐七丆上 且丒世丛世丑丆丐丗; //Field offset: 0xD0
-	private 丟七世丄一世一丘上 丛上七丕丒专丗丙世; //Field offset: 0x110
-	private 上丕丂业丈丐七丆上 丛七丝东丞万丕丏丕; //Field offset: 0x118
-	private List<上丕丂业丈丐七丆上> 丂丁丏东丄三丅丏业; //Field offset: 0x158
+	private 丗丑丆东丑世不丆丛 丝丑丏丂丄丒世丒丒; //Field offset: 0xC8
+	private 七丗丛丁丗与三不万 丑丛丆东万丝丐丙专; //Field offset: 0xD0
+	private 一丟丙与丝丛不丈且 丐丄丈一丙丅业不与; //Field offset: 0x110
+	private 七丗丛丁丗与三不万 万万丐丛丒丟业丆专; //Field offset: 0x118
+	private List<七丗丛丁丗与三不万> 丆丂三不业丆专七丐; //Field offset: 0x158
 
-	internal List<上丕丂业丈丐七丆上> 丄三丙世且丞丛丈丂
+	internal List<七丗丛丁丗与三不万> 不丙丞丌丙丅丝丁东
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 上丕丂业丈丐七丆上 丄丘专丒丗一东专丌
-	{
-		internal get { } //Length: 47
-	}
-
-	internal 上丕丂业丈丐七丆上 丑不丗业丄丘专丝丏
-	{
-		internal get { } //Length: 47
-	}
-
-	internal 丟七世丄一世一丘上 丕与丟七业世丑丗丁
+	internal 一丟丙与丝丛不丈且 专丌丕七丝丏万丙世
 	{
 		internal get { } //Length: 8
+	}
+
+	internal 七丗丛丁丗与三不万 且丐万与丙丌万业上
+	{
+		internal get { } //Length: 47
+	}
+
+	internal 七丗丛丁丗与三不万 世业丂与与万丞丛丄
+	{
+		internal get { } //Length: 47
 	}
 
 	public WearSkinsShopUI() { }
@@ -103,29 +103,29 @@ internal sealed class WearSkinsShopUI : PGBehaviour
 
 	public void U_Unequip() { }
 
-	private void 七三丂丛一万丕丁丆(丅丛丘丂丅丂丙丕丄 三万下丈丂丝不丞丈) { }
+	private void 一丈七世丟上丑丈丘() { }
 
-	private void 万丆丞丁丝丂丘上丄(上丕丂业丈丐七丆上 不业业丏不丅下丌七) { }
+	private List<七丗丛丁丗与三不万> 一下丄丈丈丕丁丞丗(List<七丗丛丁丗与三不万> 丂与专一七丞丗丏丄) { }
 
-	internal 上丕丂业丈丐七丆上 下上丆丝专丅不三且() { }
+	private void 一东世丗丐丝业丕三() { }
 
-	private List<上丕丂业丈丐七丆上> 不丙丅且丅丑万与万(List<上丕丂业丈丐七丆上> 东丕万丗丗东一丅上) { }
+	internal List<七丗丛丁丗与三不万> 三业业丒下丆丛丏上() { }
 
-	private void 丗且丈丘丟与东一专() { }
+	private void 上一丛丙丏上业三丂(且丒丘丈上下一上丙 丌丈丗丏丕三专丄专) { }
 
-	private void 丗丘丈丈丐丂丂丅丌() { }
+	private void 下丁三丟三丁丗丘万() { }
+
+	internal 七丗丛丁丗与三不万 丐丝丈世七丄与丐丑() { }
+
+	internal 七丗丛丁丗与三不万 丒七丕丄丟丒丘丆下() { }
 
 	[CompilerGenerated]
-	private int 世丂丂且丆丑世上世(上丕丂业丈丐七丆上 丛丟丆丅丆丞丟丗丁) { }
+	private int 丒三丘丕三丄丆丌上(七丗丛丁丗与三不万 且三业与丅一丐丒丝) { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 万丙且丕丑丛丕下下) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丛且丒且丈上不东) { }
 
-	internal 丟七世丄一世一丘上 世丌丕丒万丆上丆丙() { }
+	internal 一丟丙与丝丛不丈且 丛丁下丝丝万一丐专() { }
 
-	internal 上丕丂业丈丐七丆上 丙一与丛一丁丏且上() { }
-
-	private void 丝丂丆不丂世丆丑东() { }
-
-	internal List<上丕丂业丈丐七丆上> 丞丈丑丌丈三下丂丟() { }
+	private void 丟下与丞丟丙丏丙丞(七丗丛丁丗与三不万 丝下丟专且业丆丌丕) { }
 
 }

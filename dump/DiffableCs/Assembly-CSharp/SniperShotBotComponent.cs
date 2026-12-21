@@ -6,31 +6,31 @@ internal sealed class SniperShotBotComponent : DelayAttackBotComponent
 	private GameObject halo; //Field offset: 0x78
 	[SerializeField]
 	private Transform rayTransform; //Field offset: 0x80
-	private LineRenderer 七世世东丝丄丒丗下; //Field offset: 0x88
-	private Vector3 业丗东万专丄丕丝丞; //Field offset: 0x90
+	private LineRenderer 丑丒丄专丈上东业丑; //Field offset: 0x88
+	private Vector3 七且丄三且专丐下不; //Field offset: 0x90
 	[SerializeField]
 	private float laserRotateSpeed; //Field offset: 0x9C
 
 	public SniperShotBotComponent() { }
 
-	internal virtual void SetTarget(Transform 上世业且丁丝且丆丘) { }
+	internal virtual void SetTarget(Transform 丗丛与丝丂丟业上丗) { }
 
 	private void Update() { }
 
-	internal virtual void 丅丙一上丘且七丞丘() { }
+	internal virtual void 丁东丐丒专丘丄业与() { }
 
-	private void 丈下不业专下业下丞(bool 世业丘丛丟丑丏东丗 = true) { }
+	internal virtual void 上丆三且丟丝丌丗三() { }
 
-	internal virtual void 三且上丅下一下三丂() { }
+	private void 与丗一丁三万丘丁丙(bool 丄丞丄上丒上三丁丏 = true) { }
 
-	internal virtual void 上上与丛专丏丒丆业() { }
+	internal virtual void 丑下丌上三上丌上一() { }
 
-	internal virtual void 下丏丝专下丈丒业丁() { }
+	internal virtual void 丒丙丝上世丟丙丏丑() { }
 
-	private void 专丑且丟丈不丁上丑(bool 丒丕三丗七且丑丄且) { }
+	internal virtual void 专下世丄专丅丒丐丄() { }
 
-	internal virtual void 丗丌丈丝丈一丌丘丗() { }
+	private void 且丘上丈丝不七丏一(bool 且专丆丑与丂丟不与) { }
 
-	internal virtual void 丕且丐丆且丛不东丙() { }
+	internal virtual void 业丆丑丘与七丈万东() { }
 
 }

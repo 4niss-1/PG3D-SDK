@@ -21,8 +21,8 @@ public class FortItemPlayerInfo
 
 	public FortItemPlayerInfo() { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
-	public void 丅丅丏丅丆丁下丁一(FortItemPlayerInfo 丕万世丒专丄业不丝) { }
+	public void 东丅丅万丅世丞丛丗(FortItemPlayerInfo 丛丞七不上丘丒丆上) { }
 
 }

@@ -19,8 +19,8 @@ internal sealed class RaitingPanelController : MonoBehaviour
 
 	private void Start() { }
 
-	private void 万丟丑丗上业丐丝丟() { }
+	private void 丑丏丏丌万丗丐三丛() { }
 
-	private void 与丅世丗世与丟丄丟() { }
+	private void 业专丘丄且丗丈丞丈() { }
 
 }

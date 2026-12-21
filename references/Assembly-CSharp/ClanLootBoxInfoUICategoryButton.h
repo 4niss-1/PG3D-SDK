@@ -9,16 +9,16 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ClanLootBoxInfoUICategoryButton.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "ClanLootBoxInfoUICategoryButton"sv, "internal sealed class ClanLootBoxInfoUICategoryButton : PGBehaviour"sv, ""sv, 3, -1},
-    {"ClanLootBoxInfoUICategoryButton"sv, "field"sv, "丒丞三丘且丗丕丂七"sv, "internal 且丑丙丘与专上丟丘 丒丞三丘且丗丕丂七; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"ClanLootBoxInfoUICategoryButton"sv, "field"sv, "丟丈业一东世上七丐"sv, "internal 业丏专七上不丒丐丑 丟丈业一东世上七丐; //Field offset: 0x50"sv, ""sv, 5, 80},
     {"ClanLootBoxInfoUICategoryButton"sv, "field"sv, "pressed"sv, "public GameObject pressed; //Field offset: 0x58"sv, ""sv, 6, 88},
-    {"ClanLootBoxInfoUICategoryButton"sv, "field"sv, "业丅丞丗丁三丑三丗"sv, "private Action<ClanLootBoxInfoUICategoryButton> 业丅丞丗丁三丑三丗; //Field offset: 0x60"sv, "[CompilerGenerated]"sv, 8, 96},
-    {"ClanLootBoxInfoUICategoryButton"sv, "event"sv, "业丅丞丗丁三丑三丗"sv, "internal event Action<ClanLootBoxInfoUICategoryButton> 业丅丞丗丁三丑三丗"sv, ""sv, 10, -1},
-    {"ClanLootBoxInfoUICategoryButton.业丅丞丗丁三丑三丗"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
-    {"ClanLootBoxInfoUICategoryButton.业丅丞丗丁三丑三丗"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 15, -1},
+    {"ClanLootBoxInfoUICategoryButton"sv, "field"sv, "下丁专业与丂丕丗专"sv, "private Action<ClanLootBoxInfoUICategoryButton> 下丁专业与丂丕丗专; //Field offset: 0x60"sv, "[CompilerGenerated]"sv, 8, 96},
+    {"ClanLootBoxInfoUICategoryButton"sv, "event"sv, "下丁专业与丂丕丗专"sv, "internal event Action<ClanLootBoxInfoUICategoryButton> 下丁专业与丂丕丗专"sv, ""sv, 10, -1},
+    {"ClanLootBoxInfoUICategoryButton.下丁专业与丂丕丗专"sv, "accessor"sv, "add"sv, "internal add { } //Length: 172"sv, "[CompilerGenerated]"sv, 13, -1},
+    {"ClanLootBoxInfoUICategoryButton.下丁专业与丂丕丗专"sv, "accessor"sv, "remove"sv, "internal remove { } //Length: 172"sv, "[CompilerGenerated]"sv, 15, -1},
     {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "ClanLootBoxInfoUICategoryButton"sv, "public ClanLootBoxInfoUICategoryButton() { }"sv, ""sv, 18, -1},
-    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 且不丘丞七丞丐七丛) { }"sv, ""sv, 20, -1},
+    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌业且丟丕业丏丕丏) { }"sv, ""sv, 20, -1},
     {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "U_OnClick"sv, "public void U_OnClick() { }"sv, ""sv, 22, -1},
-    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "万一上丏世丕丑与丆"sv, "internal void 万一上丏世丕丑与丆(Action<ClanLootBoxInfoUICategoryButton> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 25, -1},
-    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "丗万三且专丄丛丄专"sv, "internal void 丗万三且专丄丛丄专(Action<ClanLootBoxInfoUICategoryButton> 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 28, -1},
+    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "丑丝丈专丞丑丈丛丟"sv, "internal void 丑丝丈专丞丑丈丛丟(Action<ClanLootBoxInfoUICategoryButton> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 25, -1},
+    {"ClanLootBoxInfoUICategoryButton"sv, "method"sv, "丟上丌丄不不且丗丆"sv, "internal void 丟上丌丄不不且丗丆(Action<ClanLootBoxInfoUICategoryButton> 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 28, -1},
 }};
 }

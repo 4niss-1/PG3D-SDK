@@ -12,18 +12,18 @@ internal class PhotonHandler : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丗丛丄丁丙丒下上丞(Scene scene, LoadSceneMode loadingMode) { }
+		internal void 专丁丄一世下丛丈丆(Scene scene, LoadSceneMode loadingMode) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万丕丟丌丌丙丐与且 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丙丒丗丙不丐丛且丌 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public bool connectToBest; //Field offset: 0x20
 		private WaitForSeconds <waitForSeconds25>5__2; //Field offset: 0x28
-		private 专丑东丙不丐丑丞业 <pingManager>5__3; //Field offset: 0x30
+		private 丆不丐丙丁丂丐不丗 <pingManager>5__3; //Field offset: 0x30
 		private WaitForSeconds <waitForSeconds1>5__4; //Field offset: 0x38
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -39,7 +39,7 @@ internal class PhotonHandler : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 万丕丟丌丌丙丐与且(int <>1__state) { }
+		public 丙丒丗丙不丐丛且丌(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -58,17 +58,17 @@ internal class PhotonHandler : MonoBehaviour
 	}
 
 	public static PhotonHandler SP; //Field offset: 0x0
-	private const string 万丟丕万丌一丟世三; //Field offset: 0x0
-	private static bool 业丄丙丑丗丕丆丟万; //Field offset: 0x8
-	private static Stopwatch 丒三丅丁丞丁丄丙丕; //Field offset: 0x10
-	protected private static bool 丘一丌丟丝世丑上丆; //Field offset: 0x18
-	protected private static Type 业万丕丞丗东三专丘; //Field offset: 0x20
+	private const string 丈丁且丄丐丈丝三丌; //Field offset: 0x0
+	private static bool 一世东且丘且丏下丝; //Field offset: 0x8
+	private static Stopwatch 丝丌上丘丟不丕丄丒; //Field offset: 0x10
+	protected private static bool 世丕且丂与东且丁丈; //Field offset: 0x18
+	protected private static Type 丄丞丗世丑与东丂丑; //Field offset: 0x20
 	public int updateInterval; //Field offset: 0x20
 	public int updateIntervalOnSerialize; //Field offset: 0x24
-	private int 万七丄东七丘丒丂与; //Field offset: 0x28
-	private int 业丂丝丞下丒丝上下; //Field offset: 0x2C
+	private int 丐丑丒丟丟丄不丗上; //Field offset: 0x28
+	private int 丂上丗丘且丙丂世七; //Field offset: 0x2C
 
-	internal static CloudRegionCode 且丌三丗丟丟丂一丘
+	internal static CloudRegionCode 东丆丞万丟丈下丘丂
 	{
 		internal get { } //Length: 443
 		internal set { } //Length: 131
@@ -80,7 +80,7 @@ internal class PhotonHandler : MonoBehaviour
 
 	public static bool FallbackSendAckThread() { }
 
-	protected void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	protected void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	protected void OnApplicationQuit() { }
 
@@ -98,13 +98,13 @@ internal class PhotonHandler : MonoBehaviour
 
 	protected void Update() { }
 
-	internal static void 丕丙丌丕世上万万专(CloudRegionCode 丞丟丙丅下万丒丙七) { }
+	[IteratorStateMachine(typeof(丙丒丗丙不丐丛且丌))]
+	internal IEnumerator 丆丅世丅丂丙丂丘丈(bool 丟东东且丕上丅一万) { }
 
-	protected private static void 丘世丛丑专丙且七丘() { }
+	protected private static void 与丆专与上丏万专丂() { }
 
-	internal static CloudRegionCode 业丛与丂丘丕丘丑丄() { }
+	internal static CloudRegionCode 且三与专万丛万丅丑() { }
 
-	[IteratorStateMachine(typeof(万丕丟丌丌丙丐与且))]
-	internal IEnumerator 丟丑丘丗丕丟丕丏丆(bool 丞丑万丛丗丏东不不) { }
+	internal static void 东丒丒业丐丗丟丛丗(CloudRegionCode 丒丂丐丘丂三丅丐丕) { }
 
 }

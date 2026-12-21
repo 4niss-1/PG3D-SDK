@@ -9,7 +9,7 @@ internal class InAppBonusLobbyTopView : InAppBonusLobbyViewBase
 	private GameObject _eventSpinAvailableOfferWall; //Field offset: 0x38
 	[SerializeField]
 	private GameObject actionDependingObjectsHolder; //Field offset: 0x40
-	private InAppBonusLobbyButtonDependingObject 丛下专三丂丑丆万上; //Field offset: 0x48
+	private InAppBonusLobbyButtonDependingObject 上丛丅丙丟万业丂丞; //Field offset: 0x48
 	[SerializeField]
 	private MultButton multButton; //Field offset: 0x50
 	[SerializeField]
@@ -26,8 +26,8 @@ internal class InAppBonusLobbyTopView : InAppBonusLobbyViewBase
 
 	private void OnClick() { }
 
-	public virtual void UpdateView(bool 丛丝丄丄丅万一不与 = false) { }
+	public virtual void UpdateView(bool 东三丅东丂下丐与世 = false) { }
 
-	protected virtual void 世业丗丅丙丒与专丕() { }
+	protected virtual void 七丒不丙七丂专丆七() { }
 
 }

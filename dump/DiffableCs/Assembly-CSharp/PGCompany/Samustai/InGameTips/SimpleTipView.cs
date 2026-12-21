@@ -13,8 +13,8 @@ public class SimpleTipView : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 丈且丏专丏东专丒专(bool 丕世上丌丆丌丑丆且) { }
+	private void 七丒丟专丆万丗丘丕(bool 丅丆丏丄七丂丑世七) { }
 
-	private void 丌丘丄一丂丁丌丅与() { }
+	private void 丒三专专丘万三三丟() { }
 
 }

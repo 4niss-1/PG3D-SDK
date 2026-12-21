@@ -12,12 +12,12 @@ internal class BuyCellAnimationRunner : AnimationRunner
 
 		public <>c() { }
 
-		internal void 丁一丞丛丑丆与丏专() { }
+		internal void 丕丏丈丑专三且业丄() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 业丂丟丝丕丞三丆丞 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丅丏丄业丙丑丑三丑 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -36,7 +36,7 @@ internal class BuyCellAnimationRunner : AnimationRunner
 		}
 
 		[DebuggerHidden]
-		public 业丂丟丝丕丞三丆丞(int <>1__state) { }
+		public 丅丏丄业丙丑丑三丑(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -60,19 +60,19 @@ internal class BuyCellAnimationRunner : AnimationRunner
 	private AudioSource sound; //Field offset: 0x28
 	[SerializeField]
 	private float stopDelay; //Field offset: 0x30
-	private Action 上丂下丈上丂丗丞与; //Field offset: 0x38
-	private Coroutine 丘万专一丑下丝东丅; //Field offset: 0x40
-	private IDisposable 丆丏专且专丝丕丆丑; //Field offset: 0x48
+	private Action 丞丘丅丝专一七丕一; //Field offset: 0x38
+	private Coroutine 七三三丐丕丗专丑丗; //Field offset: 0x40
+	private IDisposable 与三丌丅丘丁丗与业; //Field offset: 0x48
 
 	public BuyCellAnimationRunner() { }
 
 	private void OnDisable() { }
 
-	internal virtual void 一丞三丞丘丅丆丐丂(Action 东七下丆且丗东丏丞) { }
+	[IteratorStateMachine(typeof(丅丏丄业丙丑丑三丑))]
+	private IEnumerator 丏业丗丛且世丈丕丙() { }
 
-	[IteratorStateMachine(typeof(业丂丟丝丕丞三丆丞))]
-	private IEnumerator 与业丟丁世业下丁丁() { }
+	private void 东万丝三三丄丒且丒() { }
 
-	private void 丒丈专东丑且丅丌丘() { }
+	internal virtual void 丝万丕七丂丗丑丑丆(Action 与丅丞专丆丈丄且丞) { }
 
 }

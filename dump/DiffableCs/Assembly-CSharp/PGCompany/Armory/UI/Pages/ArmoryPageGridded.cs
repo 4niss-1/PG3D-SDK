@@ -1,6 +1,6 @@
 namespace PGCompany.Armory.UI.Pages;
 
-internal class ArmoryPageGridded : PGBehaviour, 丙丟三丒丘不不丆丝
+internal class ArmoryPageGridded : PGBehaviour, 专丕丏丆上丝与丒丏
 {
 	[SerializeField]
 	private StoreCharacterHelper _character; //Field offset: 0x50
@@ -17,10 +17,10 @@ internal class ArmoryPageGridded : PGBehaviour, 丙丟三丒丘不不丆丝
 
 	private void OnEnable() { }
 
-	public override void Setup(专丛丄七下下上丛东 丐丒丄丄丆丅东丛上) { }
+	public override void Setup(丏丆上丞丛丈世丂东 专七万万丘丑丆丆专) { }
 
-	private void 丆丆丂东下不丄丁且(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	private void 三丈丂三业丕万丅一(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
 
-	private void 丝丐业七丐丁丏业丞(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }
+	private void 丑下丌万丄丑丅三丁(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }
 
 }

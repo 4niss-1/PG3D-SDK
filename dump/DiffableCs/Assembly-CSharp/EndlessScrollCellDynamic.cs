@@ -2,43 +2,43 @@
 
 public class EndlessScrollCellDynamic : MonoBehaviour
 {
-	protected EndlessScrollDynamic 丞丝七世丈七丘世丙; //Field offset: 0x20
+	protected EndlessScrollDynamic 丞丄下丄丐七丁丄丞; //Field offset: 0x20
 	public string id; //Field offset: 0x28
 	[SerializeField]
 	public UIWidget widget; //Field offset: 0x30
 	[SerializeField]
 	public List<UIRect> rectsToUpdate; //Field offset: 0x38
 	public bool selectOnClick; //Field offset: 0x40
-	private int 上丏丄丙丏丏丈与丝; //Field offset: 0x44
+	private int 丗上丌世丗丛丅丈东; //Field offset: 0x44
 
-	public bool 一丑七丕丂丅不丕丆
+	public int 一丞丘上不三专丛七
+	{
+		 get { } //Length: 29
+	}
+
+	public bool 丁丅丙丑上丏丏丛三
 	{
 		 get { } //Length: 35
 	}
 
-	public int 丂与世丌丑上东丆丁
+	public float 丅丝丄丕与世上专丄
+	{
+		 get { } //Length: 42
+	}
+
+	public float 不丛丂丛丄丟丒且世
+	{
+		 get { } //Length: 42
+	}
+
+	public int 丕丁丘丆下丞一丐一
 	{
 		 get { } //Length: 4
 	}
 
-	public int 丄世丆丑不丒丏一丕
+	public int 丞万丕丟东丘丟丝丌
 	{
 		 get { } //Length: 29
-	}
-
-	public int 丆丆业下丌七丝丄丏
-	{
-		 get { } //Length: 29
-	}
-
-	public float 万七丌且丙丈丗东丆
-	{
-		 get { } //Length: 42
-	}
-
-	public float 丗一丑丁专丄丌业三
-	{
-		 get { } //Length: 42
 	}
 
 	public EndlessScrollCellDynamic() { }
@@ -55,15 +55,15 @@ public class EndlessScrollCellDynamic : MonoBehaviour
 
 	public int get_Width() { }
 
-	public void Init(EndlessScrollDynamic 丞丝七世丈七丘世丙) { }
+	public void Init(EndlessScrollDynamic 丞丄下丄丐七丁丄丞) { }
 
 	private void OnClick() { }
 
 	public override void OnSelectStateUpdate() { }
 
-	public void Select(bool 丞丅丏三与三丐丄丕) { }
+	public void Select(bool 丗丑丕业不丂丑丐丂) { }
 
-	public bool SetIndex(int 东三丑丗丟丟丑丘与) { }
+	public bool SetIndex(int 丄三东丂丘丅丅丄一) { }
 
 	public void UpdateRects() { }
 

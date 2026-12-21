@@ -6,15 +6,15 @@ internal class DungeonCheckPointUI : MonoBehaviour
 	private GameObject _registerCheckpoint; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _unregisterCheckpoint; //Field offset: 0x28
-	private DungeonSpawnPoint 丅且世丈丈业丗上丗; //Field offset: 0x30
-	private bool 丝上丏丑丄丛丟业上; //Field offset: 0x38
-	private bool 丟专丗丂丘丂丆丞与; //Field offset: 0x39
+	private DungeonSpawnPoint 不一上丞丛业丘专丅; //Field offset: 0x30
+	private bool 一丏丐丌丕世一七与; //Field offset: 0x38
+	private bool 不丌丐一丏世七且丁; //Field offset: 0x39
 
 	public DungeonCheckPointUI() { }
 
 	private void Awake() { }
 
-	public void InvokeGamepadAction(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
+	public void InvokeGamepadAction(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
 
 	private void OnDestroy() { }
 
@@ -22,6 +22,6 @@ internal class DungeonCheckPointUI : MonoBehaviour
 
 	public void UnregisterPoint() { }
 
-	private void 业上丒不丝万丛丟与(bool 丞丟丙丅下万丒丙七, DungeonSpawnPoint 万丗丛上业不一一丒) { }
+	private void 丌丁丗丈业下一丛丝(bool 丒丂丐丘丂三丅丐丕, DungeonSpawnPoint 丐丑丝上上丛与丟一) { }
 
 }

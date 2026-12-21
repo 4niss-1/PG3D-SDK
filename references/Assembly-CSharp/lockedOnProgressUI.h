@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"lockedOnProgressUI"sv, "field"sv, "removeColor"sv, "private bool removeColor; //Field offset: 0x70"sv, "[SerializeField]"sv, 14, 112},
     {"lockedOnProgressUI"sv, "field"sv, "_xpColor"sv, "private string _xpColor; //Field offset: 0x78"sv, "[SerializeField]"sv, 16, 120},
     {"lockedOnProgressUI"sv, "method"sv, "lockedOnProgressUI"sv, "public lockedOnProgressUI() { }"sv, ""sv, 18, -1},
-    {"lockedOnProgressUI"sv, "method"sv, "三上丞丅不七丑下世"sv, "private string 三上丞丅不七丑下世() { }"sv, ""sv, 20, -1},
-    {"lockedOnProgressUI"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(int 丈丞上万丈丁东专丐) { }"sv, ""sv, 22, -1},
+    {"lockedOnProgressUI"sv, "method"sv, "不不万丐下且丞一丌"sv, "private string 不不万丐下且丞一丌() { }"sv, ""sv, 20, -1},
+    {"lockedOnProgressUI"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(int 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 22, -1},
 }};
 }

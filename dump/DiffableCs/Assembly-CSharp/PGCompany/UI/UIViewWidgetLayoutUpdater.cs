@@ -6,6 +6,6 @@ internal class UIViewWidgetLayoutUpdater : ViewComponent<Object>
 
 	public UIViewWidgetLayoutUpdater() { }
 
-	protected virtual void 丒世丕丞丛丂三丒丆() { }
+	protected virtual void 不万丐业丄丘丁不丝() { }
 
 }

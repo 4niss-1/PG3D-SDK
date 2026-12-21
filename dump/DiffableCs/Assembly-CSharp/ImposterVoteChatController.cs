@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-public class ImposterVoteChatController : PhotonEventBehaviour, 丌三业丗丞与丕下丅
+public class ImposterVoteChatController : PhotonEventBehaviour, 丂丘东丈三丏专丈专
 {
-	private enum 丗专业上丛专且且下 : int
+	private enum 与丞七不丑丌丕丘丂 : int
 	{
 		AddMessageRPC = 0,
 	}
 
-	private List<丁丆下且丐上丛丌上> 丈丞丁与丛丏丏三丞; //Field offset: 0x30
+	private List<且上丙丞丘丑三世专> 丟万上且丟三东下与; //Field offset: 0x30
 	[CompilerGenerated]
-	private Action 丗专丞上三下且东丅; //Field offset: 0x38
+	private Action 业丆丁丁业丞丂上丕; //Field offset: 0x38
 
-	internal event Action 丗专丞上三下且东丅
+	internal event Action 业丆丁丁业丞丂上丕
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -23,20 +23,20 @@ public class ImposterVoteChatController : PhotonEventBehaviour, 丌三业丗丞�
 
 	private void Awake() { }
 
-	public override bool OnEventFired(byte 东三丑丗丟丟丑丘与, Object[] 丐丂丑丁且上一三丟) { }
+	public override bool OnEventFired(byte 丄三东丂丘丅丅丄一, Object[] 丗丐一丕丏丌丕且丐) { }
 
-	internal void 一七丐业与专与丛丟() { }
+	private void 丁下丌上世上丛万丙(万不丝丐丝丘丈且丌 丈丌与东不丁丌丏东, string 丁业丞万丌丄丘丕上, double 丝与东三丛丁上丄丁) { }
 
-	private void 丂与七丈丁专丕不丄(丐下丏丘三丙上三三 丑丝东不且丂七且丞, string 丘业丑丕丕丅丙与不, double 丒上丅丌丛上不一丏) { }
-
-	[CompilerGenerated]
-	internal void 丆丐丅与下且丒丗业(Action 丞丟丙丅下万丒丙七) { }
-
-	internal void 万一三一七丁丛丏七(丐下丏丘三丙上三三 丑丝东不且丂七且丞, string 丘业丑丕丕丅丙与不) { }
-
-	internal List<丁丆下且丐上丛丌上> 世且专丗三丘丁且丅() { }
+	internal void 七丟丛丗丛丐丕七三(万不丝丐丝丘丈且丌 丈丌与东不丁丌丏东, string 丁业丞万丌丄丘丕上) { }
 
 	[CompilerGenerated]
-	internal void 丛与丅东丙丒丑丑东(Action 丞丟丙丅下万丒丙七) { }
+	internal void 专丌上下丅且丙丒丅(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	internal void 丗丏一丈丌丁丗丐丘(Action 丒丂丐丘丂三丅丐丕) { }
+
+	internal List<且上丙丞丘丑三世专> 丕丌丝丅丄丅丅丛丘() { }
+
+	internal void 丟丟丗一丁丈业丘不() { }
 
 }

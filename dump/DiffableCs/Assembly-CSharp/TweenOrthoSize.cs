@@ -6,29 +6,29 @@ public class TweenOrthoSize : UITweener
 {
 	public float from; //Field offset: 0x80
 	public float to; //Field offset: 0x84
-	private Camera 丄丄丌东丝丏丙丄丛; //Field offset: 0x88
+	private Camera 丅业丂不丄丌丐丞三; //Field offset: 0x88
 
-	[Obsolete("Use 'value' instead")]
-	public float 七且专业专丕丂东丞
+	public float 丒丂丐丘丂三丅丐丕
 	{
 		 get { } //Length: 35
 		 set { } //Length: 52
 	}
 
-	public Camera 专丏世丁丛东丄丒丕
+	[Obsolete("Use 'value' instead")]
+	public float 丗丞世万且丞东丑下
+	{
+		 get { } //Length: 35
+		 set { } //Length: 52
+	}
+
+	public Camera 丘且丂万上丞丂丕丟
 	{
 		 get { } //Length: 153
 	}
 
-	public float 丞丟丙丅下万丒丙七
-	{
-		 get { } //Length: 35
-		 set { } //Length: 52
-	}
-
 	public TweenOrthoSize() { }
 
-	public static TweenOrthoSize Begin(GameObject 丂丄丝丂业一丝丆丟, float 丆丒丂上丌万丟丗丗, float 丌丆丆丘丞丁一丘且) { }
+	public static TweenOrthoSize Begin(GameObject 东丂东下丂与下丂与, float 上丆丈丗且丝丙丞七, float 丟丛上丗三丒丗丘丁) { }
 
 	public Camera get_cachedCamera() { }
 
@@ -36,14 +36,14 @@ public class TweenOrthoSize : UITweener
 
 	public float get_value() { }
 
-	public void set_orthoSize(float 丞丟丙丅下万丒丙七) { }
+	public void set_orthoSize(float 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_value(float 丞丟丙丅下万丒丙七) { }
+	public void set_value(float 丒丂丐丘丂三丅丐丕) { }
 
 	public virtual void SetEndToCurrentValue() { }
 
 	public virtual void SetStartToCurrentValue() { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
 }

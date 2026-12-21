@@ -5,17 +5,17 @@ public class ClanTankMainGunPoint : ClanTankGameObjectPoint
 	[SerializeField]
 	private Transform lobbyInstantiateParent; //Field offset: 0xB8
 
-	protected virtual string 七丒丑丞丑丒七不丂
+	protected virtual string 且万丛丒七三丐丌不
 	{
 		 get { } //Length: 44
 	}
 
 	public ClanTankMainGunPoint() { }
 
-	public virtual void Init(ClanTankBuildBase 三东丈丆丌丏专与丂, int 业丂一丛丈不且业丈) { }
+	public virtual void Init(ClanTankBuildBase 丆下丄与丟三世丄业, int 丄丂丞世专上丏业丌) { }
 
-	public virtual bool Setup(PlaceableItemSettings 丏丂丈丂三丑丁丛丆) { }
+	public virtual bool Setup(PlaceableItemSettings 业丏丆丐三七丗丑丌) { }
 
-	protected virtual string 下丘丒丘不且七业丒() { }
+	protected virtual string 丌专丑与不上丟丘一() { }
 
 }

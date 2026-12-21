@@ -7,7 +7,7 @@ public class PlayerDeadStackItem : MonoBehaviour
 		[SerializeField]
 		internal int typeDeadIndex; //Field offset: 0x10
 		[SerializeField]
-		internal 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0x14
+		internal 世丆业三下丟一丙丈 typeDead; //Field offset: 0x14
 		[SerializeField]
 		private PlayerDeadModelController deadModel; //Field offset: 0x18
 		[SerializeField]
@@ -61,26 +61,26 @@ public class PlayerDeadStackItem : MonoBehaviour
 			internal get { } //Length: 144
 		}
 
-		internal DeadTypeSetting(下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐, Color 丆丝丘一不丏丈丘丘) { }
+		internal DeadTypeSetting(世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛, Color 丙丑丛万丅丑丛三丄) { }
 
 		internal PlayerDeadModelController get_DeadModel() { }
 
-		internal float 三丁万一丗丝万丗丛() { }
+		internal float 丛丗一丗丙业丐一丕() { }
 
-		internal float 丕上东丝丞世不丁丅() { }
+		internal float 丞丁与丙下丈丝丁不() { }
 
 	}
 
 	[SerializeField]
 	private DeadTypeSetting[] deathTypeSettings; //Field offset: 0x20
-	private Transform 三一丐丈七丝丑丗东; //Field offset: 0x28
-	private DeadTypeSetting 丈丐专丗丂与丐丟丄; //Field offset: 0x30
+	private Transform 丟丁丒丌不且丝丅丙; //Field offset: 0x28
+	private DeadTypeSetting 丛东丗丆丗不丙丆丂; //Field offset: 0x30
 	[CompilerGenerated]
-	private bool <丑丈七世丘丑一专丂>k__BackingField; //Field offset: 0x38
+	private bool <且丗丆下万下丏丒七>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private RoyaleAvatar <专丞丆业三丑丁上丝>k__BackingField; //Field offset: 0x40
+	private RoyaleAvatar <丄丂丟丝丞丘丑上丐>k__BackingField; //Field offset: 0x40
 
-	internal bool 丒丛丘丅丛丏与丆七
+	internal bool 七丌专下丂下上丞丐
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -88,7 +88,7 @@ public class PlayerDeadStackItem : MonoBehaviour
 		private set { } //Length: 4
 	}
 
-	internal RoyaleAvatar 丛丁丅上一万丙丕丐
+	internal RoyaleAvatar 丛丄丈三且丗与与专
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -102,22 +102,22 @@ public class PlayerDeadStackItem : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 一丄丈且丐东不丅专(bool 丞丟丙丅下万丒丙七) { }
+	[CompilerGenerated]
+	private void 丁世东丄丂一三丆丑(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丂丟丑丝丏东丙丑三(bool 丒丂丐丘丂三丅丐丕) { }
+
+	internal void 丈丕丄丏不专丅专七(Vector3 丈万一丗丕专丌丌丑, Vector3 丗三业丝不丐丐世丄, Vector3 丑丝丑丆丆业丌三丟, Quaternion 丗丈东丟七三丞丟且, int 丙丒丕丕丙丝丅丗丛, bool 专下丕丟专不丙东丌, Texture 丗丙与丟丑丙丈丏下, string 丕丘专丝万丟丂丐丟, RoyaleAvatar 不七不业丘丞业三丗 = null) { }
 
 	[CompilerGenerated]
-	private void 丁一东万丈丝丅丁专(RoyaleAvatar 丞丟丙丅下万丒丙七) { }
+	internal bool 丈丙丘丛丙丑丁世与() { }
+
+	internal Vector3 且丝丝丘丘丞丄丁上() { }
 
 	[CompilerGenerated]
-	internal bool 丌三丕上丕丙丏丕丁() { }
-
-	internal void 与上丒丐丏丟丆且且(Vector3 丌丅与丙丈三丟不三, Vector3 丙丟丙三丁丈七丁丆, Vector3 丘丑七东东世一丞丛, Quaternion 下上丑丝丘丌且丈不, int 丕与丒七万丛下丕丐, bool 丅丞丏丙丅丝丆丌东, Texture 世业丞丌丝丈丆丂丕, string 一丐丅世丑丑丙丞且, RoyaleAvatar 世丁业世与丆丒万专 = null) { }
+	internal RoyaleAvatar 丘七丑专丁丅万与一() { }
 
 	[CompilerGenerated]
-	internal RoyaleAvatar 世丟丕三丁丑丞业丛() { }
-
-	[CompilerGenerated]
-	private void 丘丒世东丙且七丁丅(bool 丞丟丙丅下万丒丙七) { }
-
-	internal Vector3 东丐丘丘丙丑丆丏上() { }
+	private void 丘丙丘丕万丟丟丙丂(RoyaleAvatar 丒丂丐丘丂三丅丐丕) { }
 
 }

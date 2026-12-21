@@ -3,12 +3,12 @@
 internal sealed class LootBoxRewardsViewOneByOne : LootBoxRewardsView
 {
 	[CompilerGenerated]
-	private sealed class 丏丒丌七且丑丙丆万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 专丄丌丂丐丌不丏丏 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public LootBoxRewardsViewOneByOne <>4__this; //Field offset: 0x20
-		private Enumerator<专丗三丛丗不丟且专> <>7__wrap1; //Field offset: 0x28
+		private Enumerator<丙业上丌下丐丌下三> <>7__wrap1; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
@@ -23,7 +23,7 @@ internal sealed class LootBoxRewardsViewOneByOne : LootBoxRewardsView
 		}
 
 		[DebuggerHidden]
-		public 丏丒丌七且丑丙丆万(int <>1__state) { }
+		public 专丄丌丂丐丌不丏丏(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -39,7 +39,7 @@ internal sealed class LootBoxRewardsViewOneByOne : LootBoxRewardsView
 		[DebuggerHidden]
 		private override void System.IDisposable.Dispose() { }
 
-		private void 丞且下七且丒三且专() { }
+		private void 业丝一丆丅丟不东一() { }
 
 	}
 
@@ -52,9 +52,9 @@ internal sealed class LootBoxRewardsViewOneByOne : LootBoxRewardsView
 
 	public LootBoxRewardsViewOneByOne() { }
 
-	internal virtual void 专丞丁东与专不丄丏() { }
+	[IteratorStateMachine(typeof(专丄丌丂丐丌不丏丏))]
+	protected virtual IEnumerator 下丏七丙丟下丘丏世() { }
 
-	[IteratorStateMachine(typeof(丏丒丌七且丑丙丆万))]
-	protected virtual IEnumerator 丟七万丄丏丈丘丗丛() { }
+	internal virtual void 丌不丁丏丂丟不丌下() { }
 
 }

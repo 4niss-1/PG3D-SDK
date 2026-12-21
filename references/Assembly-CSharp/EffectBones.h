@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"EffectBones"sv, "field"sv, "showOnLowDevices"sv, "public bool showOnLowDevices; //Field offset: 0x11"sv, ""sv, 8, 17},
     {"EffectBones"sv, "field"sv, "alwaysShowSkipBones"sv, "public bool alwaysShowSkipBones; //Field offset: 0x12"sv, "[Tooltip(\"Shows the effect regardless of RootBone. Used when disabling the body effect, when you need to show the effect on the lower body.\")]"sv, 10, 18},
     {"EffectBones"sv, "field"sv, "disableThisWithGlider"sv, "public bool disableThisWithGlider; //Field offset: 0x13"sv, ""sv, 11, 19},
-    {"EffectBones"sv, "method"sv, "EffectBones"sv, "public EffectBones(Transform 下丑丆丘专丙丌与丆, Transform 七不与丅丛丌下东三, bool 丛丒丗丈七丙不三丙, bool 丆丂三丐一丝一丝丑 = false) { }"sv, ""sv, 13, -1},
+    {"EffectBones"sv, "method"sv, "EffectBones"sv, "public EffectBones(Transform 丘与与丌丕一丙丂且, Transform 丛丕丏上丄丙丙三丏, bool 丒丘三七丁丂专丐一, bool 丁丐丂丝不丂不丛丟 = false) { }"sv, ""sv, 13, -1},
 }};
 }

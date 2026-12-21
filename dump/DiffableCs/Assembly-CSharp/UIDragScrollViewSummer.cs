@@ -6,30 +6,30 @@ public class UIDragScrollViewSummer : MonoBehaviour
 	[HideInInspector]
 	[SerializeField]
 	private UIScrollView draggablePanel; //Field offset: 0x28
-	private Transform 七三业专丙丄丝上丈; //Field offset: 0x30
-	private UIScrollView 业丅丏丆丝一丝丛丛; //Field offset: 0x38
-	private bool 丙丏丁三丂丅丘世丗; //Field offset: 0x40
-	private bool 丈丅丑万世丘丏与丁; //Field offset: 0x41
+	private Transform 业专丑万丘丂丑世七; //Field offset: 0x30
+	private UIScrollView 丅丌丄不丑丆专七丘; //Field offset: 0x38
+	private bool 丂丗不丌业丂丌丞三; //Field offset: 0x40
+	private bool 丒专丝不世丞业丐万; //Field offset: 0x41
 
 	public UIDragScrollViewSummer() { }
 
 	private void OnDisable() { }
 
-	private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }
+	private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }
 
 	private void OnEnable() { }
 
-	public void OnPan(Vector2 一丏上丌丈丈丘万丁) { }
+	public void OnPan(Vector2 世丙丅丙业丛七丆上) { }
 
-	private void OnPress(bool 上丝上丏丟丑万丘丂) { }
+	private void OnPress(bool 东丕与丒丅不丟丈上) { }
 
-	private void OnScroll(float 一丏上丌丈丈丘万丁) { }
+	private void OnScroll(float 世丙丅丙业丛七丆上) { }
 
 	private void Start() { }
 
-	private void 丆丈丞丝丗丛专丈丆() { }
-
 	[CompilerGenerated]
-	private void 专丆丕且丟丘世丁丆() { }
+	private void 万丄业丗世丘丌丈世() { }
+
+	private void 东业且七专且丙丄丛() { }
 
 }

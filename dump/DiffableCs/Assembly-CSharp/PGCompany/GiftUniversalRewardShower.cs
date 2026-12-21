@@ -15,10 +15,10 @@ internal sealed class GiftUniversalRewardShower : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂万丙一下业与丛丏() { }
+	private void 上丘世丙丈丁丝下丕() { }
 
-	private void 丌丁七丝丟专丝万丘() { }
+	private void 丗丝专丒丘丐丙世丑() { }
 
-	private void 丌丌丞丐与专丌与丆() { }
+	private void 丘丆三丑一专世丙丁() { }
 
 }

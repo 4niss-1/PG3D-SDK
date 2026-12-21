@@ -20,10 +20,10 @@ inline constexpr std::array<Declaration, 17> declarations{{
     {"ConstrainedLayout"sv, "field"sv, "anchorsToUpdate"sv, "private List<UIRect> anchorsToUpdate; //Field offset: 0x78"sv, "[SerializeField]"sv, 22, 120},
     {"ConstrainedLayout"sv, "method"sv, "ConstrainedLayout"sv, "public ConstrainedLayout() { }"sv, ""sv, 24, -1},
     {"ConstrainedLayout"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 26, -1},
-    {"ConstrainedLayout"sv, "method"sv, "专丞丁东与专不丄丏"sv, "internal void 专丞丁东与专不丄丏() { }"sv, ""sv, 28, -1},
-    {"ConstrainedLayout"sv, "method"sv, "且丑三丒万不丌上一"sv, "internal void 且丑三丒万不丌上一() { }"sv, ""sv, 30, -1},
-    {"ConstrainedLayout"sv, "method"sv, "世丈丟万丗丂丁世丒"sv, "internal void 世丈丟万丗丂丁世丒(GameObject 丂丄丝丂业一丝丆丟) { }"sv, ""sv, 32, -1},
-    {"ConstrainedLayout"sv, "method"sv, "世丈丟万丗丂丁世丒"sv, "internal void 世丈丟万丗丂丁世丒(MonoBehaviour 丛且专丞不丏丝丛且) { }"sv, ""sv, 34, -1},
-    {"ConstrainedLayout"sv, "method"sv, "世丈丟万丗丂丁世丒"sv, "internal void 世丈丟万丗丂丁世丒(UIWidget 丘丒业丂丙丆丒丂丝) { }"sv, ""sv, 36, -1},
+    {"ConstrainedLayout"sv, "method"sv, "上丐丏三丘万丗丑三"sv, "internal void 上丐丏三丘万丗丑三() { }"sv, ""sv, 28, -1},
+    {"ConstrainedLayout"sv, "method"sv, "丌不丁丏丂丟不丌下"sv, "internal void 丌不丁丏丂丟不丌下() { }"sv, ""sv, 30, -1},
+    {"ConstrainedLayout"sv, "method"sv, "丟上一丗下丐业下丑"sv, "internal void 丟上一丗下丐业下丑(GameObject 东丂东下丂与下丂与) { }"sv, ""sv, 32, -1},
+    {"ConstrainedLayout"sv, "method"sv, "丟上一丗下丐业下丑"sv, "internal void 丟上一丗下丐业下丑(MonoBehaviour 与丞不专丑专丄三丅) { }"sv, ""sv, 34, -1},
+    {"ConstrainedLayout"sv, "method"sv, "丟上一丗下丐业下丑"sv, "internal void 丟上一丗下丐业下丑(UIWidget 业且丙丕三三下丛丑) { }"sv, ""sv, 36, -1},
 }};
 }

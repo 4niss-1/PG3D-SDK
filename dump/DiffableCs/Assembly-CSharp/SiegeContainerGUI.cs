@@ -12,14 +12,14 @@ public class SiegeContainerGUI : MonoBehaviour
 	public UILabel myTeamScore; //Field offset: 0x58
 	public UILabel enemyTeamScore; //Field offset: 0x60
 	public GameObject checkpointObj; //Field offset: 0x68
-	private UISprite[] 三专丐且世上丄丛丅; //Field offset: 0x70
+	private UISprite[] 丛丅业万下丝丕一丁; //Field offset: 0x70
 	public float barWidth; //Field offset: 0x78
 	public float progressWidth; //Field offset: 0x7C
-	private bool 丝丆下丆丑丘且下丟; //Field offset: 0x80
-	private bool 七丞丌丈不与丆丑丐; //Field offset: 0x81
-	private bool 丂丂丂丄七丁丐且丑; //Field offset: 0x82
-	private Color 专专上业丘业丛丈与; //Field offset: 0x84
-	private Color 丌丘丄丆丏丁丒世丛; //Field offset: 0x94
+	private bool 丈一丝七世丈丝丈丙; //Field offset: 0x80
+	private bool 丙丆丅丌丗丏上丘世; //Field offset: 0x81
+	private bool 丂丑丗专与万上业丕; //Field offset: 0x82
+	private Color 丈丏专丛丌一专丆业; //Field offset: 0x84
+	private Color 丕丑上丞下不且丙丌; //Field offset: 0x94
 	public TweenColor fortHitTween; //Field offset: 0xA8
 	[SerializeField]
 	private UILabel _place; //Field offset: 0xB0
@@ -30,22 +30,22 @@ public class SiegeContainerGUI : MonoBehaviour
 
 	private void Awake() { }
 
-	public void SetCheckpointCount(int 丗丟世下不不丂丄丁) { }
+	public void SetCheckpointCount(int 世丟下丝万丆丂且与) { }
 
-	public void SetTramMoveSpeed(int 丘业七丙丏丙东下三, bool 七上不丕丕丈一万丕) { }
+	public void SetTramMoveSpeed(int 万丆丑丐丐丆丌丐丛, bool 丁丅上丌一三丛七且) { }
 
 	public void ShowFortHit() { }
 
-	public void UpdateProgress(丏丏丒丘丙丞下万下 丈丞上万丈丁东专丐) { }
+	public void UpdateProgress(业东丘且丕一专专丞 丟丁丆丗丆丂丆与丐) { }
 
-	public void UpdateTeam(bool 不七丑丟丞丟丞东七) { }
+	public void UpdateTeam(bool 丑丌丆东丝三万丗丟) { }
 
-	public void UpdateUI(bool 七丕丁丆丑七丙丑丅, int 七万丘丈丛丂丒丑丏, int 下丕丙丁丑且丆下丘, 丏丏丒丘丙丞下万下 丗丄专丐丌专且万丈) { }
+	public void UpdateUI(bool 不与丗丌东丈万上丁, int 丛业丁丗三上东丈丆, int 丂丁东丈丑万丞世三, 业东丘且丕一专专丞 丈下丅丝丞丂一丘业) { }
 
-	internal void 丆丛且上下七丘上丌(bool 丄三与丕丄且丑丐专) { }
+	private void 上丛丁丐业七丑丞丑(bool 与且丕丘丛万丕丁丂, 业东丘且丕一专专丞 丟丁丆丗丆丂丆与丐) { }
 
-	private string 丒丝东丞丂一丁丅丒() { }
+	private string 不三丗丁丘万丒丘丛() { }
 
-	private void 丟与丙下丐万专丏专(bool 丏且一丞下与丙丈丈, 丏丏丒丘丙丞下万下 丈丞上万丈丁东专丐) { }
+	internal void 且丆丘丟丟丅丗丙丝(bool 丈万丛丅丆东万不丘) { }
 
 }

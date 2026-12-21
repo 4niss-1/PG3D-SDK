@@ -4,29 +4,29 @@ public class TouchButton : MonoBehaviour
 {
 	[HideInInspector]
 	public Rect zoneRect; //Field offset: 0x20
-	protected bool 丗三丛丄与丁丆丗丆; //Field offset: 0x30
-	protected bool 一丆上七丘丆业丄不; //Field offset: 0x31
-	protected bool 丕专不丄上丆丒丒万; //Field offset: 0x32
-	protected TouchPadController 业丟且丅丛下与三一; //Field offset: 0x38
+	protected bool 三且丘丆七东一丞一; //Field offset: 0x30
+	protected bool 丌专丈业世丞业一丁; //Field offset: 0x31
+	protected bool 且丆三下不且丘且丝; //Field offset: 0x32
+	protected TouchPadController 丅七且丙丌丄丞丑丐; //Field offset: 0x38
 	public Action<Boolean> onPressed; //Field offset: 0x40
 	public Action onClick; //Field offset: 0x48
-	protected StateHolder 世丛丌丞一丌丅不丛; //Field offset: 0x50
-	protected float 一丞三丆丂丗丏与万; //Field offset: 0x58
-	protected UISprite 丄丂下丙丐万丕不丂; //Field offset: 0x60
-	protected bool 业丘丛东东丌丂丆丞; //Field offset: 0x68
-	protected bool 丐丅下丌丘丂丛丙丑; //Field offset: 0x69
-	private bool 丗丅丅上丆丙且丏丅; //Field offset: 0x6A
-	private Transform 一丞且下七三丄丑丒; //Field offset: 0x70
-	private Vector3 上万丘丈专专丗东万; //Field offset: 0x78
+	protected StateHolder 丄丐七丈下丗上七一; //Field offset: 0x50
+	protected float 丏丘丄丛丁丙丗且且; //Field offset: 0x58
+	protected UISprite 丙丐丅丏一丐且丏丏; //Field offset: 0x60
+	protected bool 丆丌丄丞不丂丘丌业; //Field offset: 0x68
+	protected bool 业一丒业丘丁丂丒丟; //Field offset: 0x69
+	private bool 世七三且丕不东不丒; //Field offset: 0x6A
+	private Transform 世丙一丑丐上上下丑; //Field offset: 0x70
+	private Vector3 丂丟万三丘与丗丈丈; //Field offset: 0x78
 
-	public bool 丁丟丗丏丑丙七丑不
-	{
-		 get { } //Length: 5
-	}
-
-	internal Transform 丅世世丐三万世三三
+	internal Transform 丆丈丟下丏丗下丟下
 	{
 		internal get { } //Length: 138
+	}
+
+	public bool 丘丟七丘一一丏丝业
+	{
+		 get { } //Length: 5
 	}
 
 	public TouchButton() { }
@@ -35,7 +35,7 @@ public class TouchButton : MonoBehaviour
 
 	public override void ButtonUpdate() { }
 
-	public void CalculateButtonRect(Camera 与且万东不丆丈丟丛) { }
+	public void CalculateButtonRect(Camera 丒丌丗不丑丈丟丅丘) { }
 
 	public override bool CanPress() { }
 
@@ -51,32 +51,32 @@ public class TouchButton : MonoBehaviour
 
 	protected override void OnEnable() { }
 
-	public override bool OnPress(bool 丘东丌丌丌万丕丗丝, Vector3 上丁丄东专丅丂丏下) { }
+	public override bool OnPress(bool 丌丁丅专丁丐丏丒丈, Vector3 七万丁丞丒丒丘丛万) { }
 
-	public override void OnPressed(bool 且不丘丞七丞丐七丛) { }
+	public override void OnPressed(bool 丌业且丟丕业丏丕丏) { }
 
 	public override void Reset() { }
 
-	public void SetButtonSize(int 世丞丞一丒不业丁丟) { }
+	public void SetButtonSize(int 上丟下丈丑丛丂下丁) { }
 
-	public override void SetEnabled(bool 一丕丝且丌业丕不业) { }
+	public override void SetEnabled(bool 丟丁丈世丒丌上世丄) { }
 
-	public override void SetGreenBlink(bool 一丕丝且丌业丕不业) { }
+	public override void SetGreenBlink(bool 丟丁丈世丒丌上世丄) { }
 
-	public override void SetPressed(bool 且不丘丞七丞丐七丛) { }
+	public override void SetPressed(bool 丌业且丟丕业丏丕丏) { }
 
-	public override void SetRedBlink(bool 一丕丝且丌业丕不业) { }
+	public override void SetRedBlink(bool 丟丁丈世丒丌上世丄) { }
 
 	private void Update() { }
 
-	internal void 丌丕专丕丐丈丏丕专(丄三丙丌丙丟丞丙丟 丆一丞一万丑三万丟, Transform 丏丙丛且万七丕世且) { }
+	internal void 七世丘丐丛丅上下丘(丞丕丛丛丑不丏丛丘 丝万丆三丝丈丁丂上, Transform 业丑三下丄丂万丂丞) { }
 
-	internal Transform 与丕世且丞丄丝七丗() { }
+	internal void 上丅丐丟世与且且与(float 丑丆且丒丝业丗丁东) { }
 
-	internal void 丗上专万与与七下丛(上丕丕丝丝三专丘丆 业丟不不丄丏丄七丏) { }
+	internal void 丐丏丒业丐丁丐且丄(丙七丞且丘东丒丂一 丘丄丘丙丞万世丐丁) { }
 
-	internal void 丗上专万与与七下丛(丄三丙丌丙丟丞丙丟 丆一丞一万丑三万丟) { }
+	internal void 丐丏丒业丐丁丐且丄(丞丕丛丛丑不丏丛丘 丝万丆三丝丈丁丂上) { }
 
-	internal void 丕且丞丙丗下万丏丕(float 丌丌丘丏丏丘业业丐) { }
+	internal Transform 专丐丈七丅丌且丆丂() { }
 
 }

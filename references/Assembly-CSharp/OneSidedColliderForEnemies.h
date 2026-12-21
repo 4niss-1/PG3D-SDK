@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/OneSidedColliderForE
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "OneSidedColliderForEnemies"sv, "internal sealed class OneSidedColliderForEnemies : PGBehaviour"sv, ""sv, 3, -1},
     {"OneSidedColliderForEnemies"sv, "field"sv, "allowedDirection"sv, "public Vector3 allowedDirection; //Field offset: 0x50"sv, "[Tooltip(\"Направление, с которого разрешено проходить через коллайдер (например, внутренняя сторона портала).\")]"sv, 6, 80},
-    {"OneSidedColliderForEnemies"sv, "field"sv, "丌丝丅丈丛丑下丕丐"sv, "private Collider 丌丝丅丈丛丑下丕丐; //Field offset: 0x60"sv, ""sv, 7, 96},
+    {"OneSidedColliderForEnemies"sv, "field"sv, "专世丅世且三东丟丏"sv, "private Collider 专世丅世且三东丟丏; //Field offset: 0x60"sv, ""sv, 7, 96},
     {"OneSidedColliderForEnemies"sv, "method"sv, "OneSidedColliderForEnemies"sv, "public OneSidedColliderForEnemies() { }"sv, ""sv, 9, -1},
     {"OneSidedColliderForEnemies"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 11, -1},
-    {"OneSidedColliderForEnemies"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丙丁不下下丅东丄三) { }"sv, ""sv, 13, -1},
+    {"OneSidedColliderForEnemies"sv, "method"sv, "OnTriggerEnter"sv, "private void OnTriggerEnter(Collider 丑丙与与万不世丈三) { }"sv, ""sv, 13, -1},
 }};
 }

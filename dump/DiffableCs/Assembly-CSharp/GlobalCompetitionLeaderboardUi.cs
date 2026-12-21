@@ -8,31 +8,31 @@ public sealed class GlobalCompetitionLeaderboardUi : PGBehaviour
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<TournamentPlayer, Int32> <>9__16_0; //Field offset: 0x8
 		public static Func<TournamentPlayer, Int32> <>9__18_0; //Field offset: 0x10
-		public static Func<专上丆丘丟丙丘不三, Boolean> <>9__21_0; //Field offset: 0x18
-		public static Func<专上丆丘丟丙丘不三, Boolean> <>9__21_1; //Field offset: 0x20
+		public static Func<丕丑丟丞丏丅丒丞丂, Boolean> <>9__21_0; //Field offset: 0x18
+		public static Func<丕丑丟丞丏丅丒丞丂, Boolean> <>9__21_1; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丆丂世三丏下万丛不(TournamentPlayer x) { }
+		internal bool 上丙丙与丄丑丂丘丈(丕丑丟丞丏丅丒丞丂 x) { }
 
-		internal bool 与万丘丕专专专丐专(专上丆丘丟丙丘不三 x) { }
+		internal int 且丈丄业丝丗专丆丞(TournamentPlayer x) { }
 
-		internal bool 丑丅丌业三丛丂丆丐(专上丆丘丟丙丘不三 x) { }
+		internal int 丙三丂丆丆世世丝丝(TournamentPlayer x) { }
 
-		internal int 丙丑丘三丑丈丐丑上(TournamentPlayer x) { }
+		internal bool 丝丑专丞丆万上业丑(丕丑丟丞丏丅丒丞丂 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丈丐七丈丁丈丛丅
+	private sealed class 东丕丕丗丗丑三专与
 	{
 		public string id; //Field offset: 0x10
 
-		public 丟丈丐七丈丁丈丛丅() { }
+		public 东丕丕丗丗丑三专与() { }
 
-		internal bool 丄丛丄下丌且丅丂丆(object x) { }
+		internal bool 丁七丁下丘下世丅业(object x) { }
 
 	}
 
@@ -56,8 +56,8 @@ public sealed class GlobalCompetitionLeaderboardUi : PGBehaviour
 	private GameObject _notInTopPlaceContainer; //Field offset: 0x90
 	[SerializeField]
 	private UILabel _headerLabel; //Field offset: 0x98
-	private float 丁丑世丑丑万丏丐万; //Field offset: 0xA0
-	private float 丄丆丕丑上不丌丕丕; //Field offset: 0xA4
+	private float 丆丝万丞丄丆下丁丗; //Field offset: 0xA0
+	private float 丝不丞一七一丘丛丆; //Field offset: 0xA4
 
 	public GlobalCompetitionLeaderboardUi() { }
 
@@ -67,24 +67,24 @@ public sealed class GlobalCompetitionLeaderboardUi : PGBehaviour
 
 	public void Open() { }
 
-	private void 一丏且丒丄丞下丌上(UIPanel 丌丐丆丟三丏一丐丛) { }
+	private void 丂丈七下丏丂丟专丏(UIPanel 丝东三东丄丄丟一丑) { }
 
-	private void 丂一丒丁丈东丘且一(List<专上丆丘丟丙丘不三> 专丞丒万一丟丆且七, bool 三且不丒丑东且东下) { }
+	private void 丂丝上丆丐丛世丛丙(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private void 万且丞东丄丗丟东且() { }
+	private void 丄上丗一不七丘下一(RatingLeague 业丒上丟丕丄丄一丂) { }
 
-	private void 万东丕丟丝丈丝三与() { }
+	private void 丅丅上丏上丂丄丂业(LeagueIconWithBackground 丅丆丏丄七丂丑世七) { }
 
-	private void 下下丆三与不丏丌丛(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 丆丌丘丆丟丘丈东专() { }
 
-	private void 丒丆业丞丟丘丅一丂() { }
+	private void 上不丒七丄丏业上丅(List<丕丑丟丞丏丅丒丞丂> 丗丛丞丄丏丌丙丐世, bool 丏丁东丕业下丟丑丕) { }
 
-	private void 丗万三丐下丝丗一丟(string 三丄丛丛丌丂三丂丏) { }
+	private void 下丈一丂丏丁丈丂丁() { }
 
-	private void 丕且丆下丈丘丂下丙(LeagueIconWithBackground 丕世上丌丆丌丑丆且) { }
+	private void 丒丂丄丑下丂丟丄丌(string 丅丐丝与一丌丛丑丒) { }
 
-	private void 世丁下三且一一丛丝(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 丕丏上丁下三丂丒丗() { }
 
-	private void 丝丗丞与丁丅丈丑丄(RatingLeague 丟丅丄与专上丆丙三) { }
+	private void 丛丘丞丟丟不丈不丛(RatingLeague 业丒上丟丕丄丄一丂) { }
 
 }

@@ -1,9 +1,9 @@
 //Type is in global namespace
 
-internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东丏, 七业丅业丅丞丘丂丈
+internal class TurretControllerScene : FortEquipObject, 专东与丐丛丈丌丏丙, 丑丁丏丝丗丁丛丈丈
 {
 	[CompilerGenerated]
-	private sealed class 丗一七业下丞且且上 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丐丐丗丗下下不丐与 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 		}
 
 		[DebuggerHidden]
-		public 丗一七业下丞且且上(int <>1__state) { }
+		public 丐丐丗丗下下不丐与(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,7 +50,7 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛三丑丙丞上丒三丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世七丁一丟丐丙上丘 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -69,7 +69,7 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 		}
 
 		[DebuggerHidden]
-		public 丛三丑丙丞上丒三丌(int <>1__state) { }
+		public 世七丁一丟丐丙上丘(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -93,9 +93,9 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 	[SerializeField]
 	protected bool isMainGun; //Field offset: 0xDC
 	[SerializeField]
-	protected 下业丏丗丅丁丞丁丂 typeDead; //Field offset: 0xE0
+	protected 世丆业三下丟一丙丈 typeDead; //Field offset: 0xE0
 	[SerializeField]
-	internal 丁不丕三丈下上丏丒 poisonType; //Field offset: 0xE4
+	internal 万丅上丏丈世丙丝丗 poisonType; //Field offset: 0xE4
 	[SerializeField]
 	protected float poisonDamageMultipier; //Field offset: 0xE8
 	[SerializeField]
@@ -127,74 +127,54 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 	public Material[] enemyMaterials; //Field offset: 0x168
 	public GameObject workingSound; //Field offset: 0x170
 	public GameObject workingParticle; //Field offset: 0x178
-	protected bool 丄且专且且丒东丈丈; //Field offset: 0x180
+	protected bool 万一丒丕丌万丞下丒; //Field offset: 0x180
 	[HideInInspector]
 	public bool isEnemyTurret; //Field offset: 0x181
-	protected float 丝三下专上丌丟不世; //Field offset: 0x184
-	protected float 丅丌上丗丅丘业上且; //Field offset: 0x188
-	private int 丟业上东七业万丐下; //Field offset: 0x18C
-	private int 丁丂丆丄丟专丈丄丈; //Field offset: 0x190
-	private int 丘丂专丟丅丝丛丙专; //Field offset: 0x194
-	private int 丒东丂丈且丆丏且七; //Field offset: 0x198
-	private int 且丘丑丗丘东万丘且; //Field offset: 0x19C
-	private bool 丞丝东丏丙东丗丐丂; //Field offset: 0x1A0
-	private BoxCollider 丐三一上东丘丞与丈; //Field offset: 0x1A8
-	private bool 东丏丙丙业三七上丗; //Field offset: 0x1B0
+	protected float 丘丝丝丑丟丈七丆丈; //Field offset: 0x184
+	protected float 东丏丟丁丁丌一东一; //Field offset: 0x188
+	private int 与上丝上丌丑丂丝上; //Field offset: 0x18C
+	private int 下丝丞不且丄丕一上; //Field offset: 0x190
+	private int 丛丟丐东丘不丐丞丄; //Field offset: 0x194
+	private int 丆与丟世丆丆丛下下; //Field offset: 0x198
+	private int 与一且丂丈且丂丅业; //Field offset: 0x19C
+	private bool 世下丂与丑三万丝世; //Field offset: 0x1A0
+	private BoxCollider 万丟丟丑一丆丑丒丑; //Field offset: 0x1A8
+	private bool 丄丌丈下丛丑且丌三; //Field offset: 0x1B0
 	public float destroyTurretTime; //Field offset: 0x1B4
-	protected string 丗丌丒丛丝丏上丘丕; //Field offset: 0x1B8
-	private bool 三一万与丞丗东世丐; //Field offset: 0x1C0
-	protected AudioSource 三上丑丐丝丝丝丁丘; //Field offset: 0x1C8
-	private string 丄世丌丅下丗丒丌下; //Field offset: 0x1D0
+	protected string 丌三丝丂丅丘丗丂丙; //Field offset: 0x1B8
+	private bool 丄丞一丑丘丑丙万丏; //Field offset: 0x1C0
+	protected AudioSource 丅且丁一丗下丟丈丏; //Field offset: 0x1C8
+	private string 七一丏与丈丗且丐丟; //Field offset: 0x1D0
 	[CompilerGenerated]
-	private int <丆丙丒丒丌丝丛丘三>k__BackingField; //Field offset: 0x1D8
-	protected Dictionary<世一世丝三丅丗东丏, Single> 丆三丞丁丞世丐丘丗; //Field offset: 0x1E0
+	private int <丂丏丏丙丆丐丌丐丗>k__BackingField; //Field offset: 0x1D8
+	protected Dictionary<专东与丐丛丈丌丏丙, Single> 丁丙七一丗丞一不丕; //Field offset: 0x1E0
 	[SerializeField]
 	private Material _material; //Field offset: 0x1E8
-	private Material 东三世丛丘一丂丗丆; //Field offset: 0x1F0
+	private Material 下丁下丕不丗七与丅; //Field offset: 0x1F0
 	[SerializeField]
 	private List<Renderer> _renderers; //Field offset: 0x1F8
 
-	public override Transform 丂专丗丏丁丑丁东下
-	{
-		 get { } //Length: 35
-	}
-
-	protected float 丂丕与世丄丟七丄丂
-	{
-		 get { } //Length: 362
-	}
-
-	public float 丂丛丐丑七丂丂专丒
-	{
-		 get { } //Length: 26
-	}
-
-	public override bool 七专业丈丗丏丈三丘
-	{
-		 get { } //Length: 3
-	}
-
-	public override Vector3 丄三丏与与丛丏丁丑
-	{
-		 get { } //Length: 74
-	}
-
-	public override Transform 丆丕丞万丁丗东且丝
-	{
-		 get { } //Length: 35
-	}
-
-	public override bool 丆业丁一丌下且丒专
+	public override bool 丂丑丏丛丟丛丒丄丌
 	{
 		 get { } //Length: 111
 	}
 
-	private float 丌万三不丕丘丗丄丅
+	private float 七丐丈七丏丏丟丑丛
 	{
 		private get { } //Length: 40
 	}
 
-	public override int 丐丏专专三丂丄且万
+	public override Collider 万丆丌上丞丒丟丄业
+	{
+		 get { } //Length: 8
+	}
+
+	public float 丈丒丛丅丟丗丅丆丝
+	{
+		 get { } //Length: 114
+	}
+
+	public override int 上丏丒三且丐丕丄三
 	{
 		[CompilerGenerated]
 		 get { } //Length: 7
@@ -202,58 +182,78 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 		 set { } //Length: 7
 	}
 
-	public float 丗东丅丗丄世丙丅丌
-	{
-		 get { } //Length: 40
-	}
-
-	public override Collider 丕丛丟丑丞七丙东丟
+	public override Collider 下万丝专丁且三世丁
 	{
 		 get { } //Length: 8
 	}
 
-	public override Collider 丙丗丆丐丂专丐丟且
+	public override Transform 丌丁丘丁与丞丅上三
 	{
-		 get { } //Length: 8
+		 get { } //Length: 35
 	}
 
-	public override bool 业下不业丏丐专丂业
-	{
-		 get { } //Length: 3
-	}
-
-	protected float 丛丝东东不与下丐世
-	{
-		 get { } //Length: 7
-	}
-
-	protected float 东七丏三东且东万世
+	protected float 与且丁与东不丙丞不
 	{
 		 get { } //Length: 26
 	}
 
-	public float 丝上东专丐丌丕丅且
+	public override Vector3 丐上丝丅丒世三丕丛
 	{
-		 get { } //Length: 114
+		 get { } //Length: 74
 	}
 
-	public override float 丟丂丞业业下丅东不
+	protected float 丐与丝东东下丛世下
 	{
 		 get { } //Length: 7
 	}
 
-	public override Collider 丟专专丂三万丛与丏
+	public float 丒丌丕丐丙丏丐专丑
+	{
+		 get { } //Length: 40
+	}
+
+	public float 且丄丘丐与丘七丑丅
+	{
+		 get { } //Length: 26
+	}
+
+	public override bool 世且不丏丌万东丁丒
+	{
+		 get { } //Length: 3
+	}
+
+	public override bool 丙七丛丁丕丙丙世不
+	{
+		 get { } //Length: 3
+	}
+
+	public override float 业丘七业专丝东丕丏
+	{
+		 get { } //Length: 7
+	}
+
+	public override Collider 丝丄丌专且一东上且
 	{
 		 get { } //Length: 8
+	}
+
+	public override Transform 丞丈丗下上丕丈七丕
+	{
+		 get { } //Length: 35
+	}
+
+	protected float 丞下丘丄下与丙专专
+	{
+		 get { } //Length: 362
 	}
 
 	public TurretControllerScene() { }
 
 	public virtual void Activate() { }
 
-	public override void ApplyDamage(float 丛东丁业丅一东七丐, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, Collider 且丁丝丌业丁上业世, Vector3 丙下世丙丘丁丌上与, 丆七丂不万万丆与下 丌丞万与丕东万丁丂, 下业丏丗丅丁丞丁丂 丕与丒七万丛下丕丐 = 0, string 一丐丅世丑丑丙丞且 = "", int 丕丂丗七丟七丌丙七 = 0, 丈丞丑丕丄丟专丐丁 丐专丒七丛丆且丗丗 = null) { }
+	public override void ApplyDamage(float 丟丄丒万专丙且丄丙, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, Collider 业丝上丏万丂丙丒上, Vector3 丅丝丒且东一丐丟丐, 丟下丆三丈三丞丆三 丁丏丒业丘丈丛世丛, 世丆业三下丟一丙丈 丙丒丕丕丙丝丅丗丛 = 0, string 丕丘专丝万丟丂丐丟 = "", int 丙丌丛万丏世丄与丁 = 0, 丂万丐丐上丒一丌丈 丐万丁丕丌下丂丗丁 = null) { }
 
-	public virtual void AttackTargetRPC(bool 七专万丒专世丏一不 = false) { }
+	public virtual void AttackTargetRPC(bool 专丗丂丂丐丝丙专下 = false) { }
 
 	protected override void Awake() { }
 
@@ -292,73 +292,73 @@ internal class TurretControllerScene : FortEquipObject, 世一世丝三丅丗东
 
 	public override bool IsDead() { }
 
-	public override bool IsEnemyTo(Player_move_c 一丐丈世丐世丙丙一) { }
+	public override bool IsEnemyTo(Player_move_c 且丈丂下万专丆丅丅) { }
 
 	protected override void LateUpdate() { }
 
-	public void MeKill(string 业一上丗万丈丐丛丝, int 且丑丆一与丆丗且七) { }
+	public void MeKill(string 丛丌不丁三上丄丆七, int 丅一一业丂丂且东下) { }
 
-	public void MeKillRPC(int 且丝下丈丕丁丌丆丙) { }
+	public void MeKillRPC(int 丞丛世世丏丗丙上不) { }
 
 	private void OnDestroy() { }
 
 	private void OnDisable() { }
 
 	[CompilerGenerated]
-	public override void set_moduleResistShownFrame(int 丞丟丙丅下万丒丙七) { }
+	public override void set_moduleResistShownFrame(int 丒丂丐丘丂三丅丐丕) { }
 
 	protected override void Start() { }
 
-	public override void StartDeactivate(bool 上丈丈丐丗不世且世) { }
+	public override void StartDeactivate(bool 丙丛丐且与下丒丐丗) { }
 
-	public void SynchHealth(float 丂丄丌丄丌丁业丟丒) { }
+	public void SynchHealth(float 丌丞丒与丅万丛三丏) { }
 
 	protected override void Update() { }
 
-	protected bool 丁丌丝丘丈丑丑一且(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	private void 丁丈丆丗丂丗丄丙丂() { }
 
-	[IteratorStateMachine(typeof(丗一七业下丞且且上))]
-	private IEnumerable 丂丄丐丈丒丐丙东一(float 丘丗丙上且三丒丏丛) { }
+	protected override void 丁丘且丐上丟东丒丏() { }
 
-	protected float 丆一业丈三丝业三丟() { }
+	[IteratorStateMachine(typeof(丐丐丗丗下下不丐与))]
+	private IEnumerable 丂世与丁丂丅不丅不(float 世专丏丘丌下业与丄) { }
 
-	private float 万业万丙世丛丐丄丘() { }
+	private float 七丙三丑丟丗东丄丁() { }
 
-	protected override void 三丟丟丄丅专与业丕() { }
+	protected float 丅一业丞丂且下不丑() { }
 
-	internal virtual void 上上与丛专丏丒丆业(byte 三丄丛丛丌丂三丂丏, BaseEquipmentController 丘丘丂世丄万丛丏世) { }
+	protected override void 丆丁一不专专世丅万() { }
 
-	protected override void 上丟丂丏丕七七丏七() { }
+	private void 丆丆不丌世丏丝丂丅() { }
 
-	protected float 下专世丈丝且丑丟万() { }
+	protected float 三丒丟丛不世世丗世() { }
 
-	internal virtual void 丌与丒丑丌丐不丟丁(float 丒三丏下丕丆七丙万, int 且丝下丈丕丁丌丆丙 = 0, 丆七丂不万万丆与下 丁下丗丏丛丄万不下 = 0) { }
+	protected bool 丏上丄丒业丑丂丕丒(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
 
-	protected override void 不丘上不丄不东丘丅() { }
+	protected override void 丐上丐丘世丘丄丞丆() { }
 
-	private void 不丝东七不丝丒丛丗() { }
+	protected override void 丒三丘丆丛一东专丐() { }
 
-	protected float 与丂丈丏东丏丌丒万() { }
+	internal virtual void 丒丙丝上世丟丙丏丑(byte 丅丐丝与一丌丛丑丒, BaseEquipmentController 丕丌七丞下丙丞丅丐) { }
 
-	protected override void 与丗丕三与丏丞七丒() { }
+	private void 专业丟丅万世丅丆丕() { }
 
-	private void 且丕丐丕丄上丙丟丈() { }
+	protected override void 专丞世不丐丟丆一丆() { }
 
-	private void 世丁丈三一丒丄丂业() { }
+	protected void 丗业万丑丅七上一丕(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
 
-	protected void 丙业丏丆东丘丟业丗(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	[IteratorStateMachine(typeof(世七丁一丟丐丙上丘))]
+	protected IEnumerator 丙丄一一下下与三丝() { }
 
-	[IteratorStateMachine(typeof(丛三丑丙丞上丒三丌))]
-	protected IEnumerator 业丅与业且丘专丁丁() { }
+	protected override void 丙且丑且丅丒丟七丙() { }
 
-	protected override void 丛丂丆专业丐下且专() { }
+	private void 业七丑丘与丆丝七与() { }
 
-	private void 东东上上丑不丐不丄() { }
+	protected float 东业三丕丐丆丑上上() { }
 
-	protected override void 丝丁世丘世上七丙丑() { }
+	protected override void 丝丁东万丌丟丄丝丄() { }
 
-	private void 丝丙下丛不世丁丁丗() { }
+	private void 丞丘丏丏三丁丁不丞() { }
 
-	protected override void 丟丏丐与丁七七丗东() { }
+	internal virtual void 丞丞丈专东丈丝丕上(float 丝丑丑业不丞丑丌三, int 丞丛世世丏丗丙上不 = 0, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅 = 0) { }
 
 }

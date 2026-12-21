@@ -3,7 +3,7 @@
 public class ExplosionDestroyer : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈丛丝丅下与丑业丑 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丘万丟丘上东与世 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ public class ExplosionDestroyer : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈丛丝丅下与丑业丑(int <>1__state) { }
+		public 丄丘万丟丘上东与世(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,7 +46,7 @@ public class ExplosionDestroyer : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丈丛丝丅下与丑业丑))]
+	[IteratorStateMachine(typeof(丄丘万丟丘上东与世))]
 	private IEnumerator Remove() { }
 
 }

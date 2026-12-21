@@ -2,8 +2,8 @@
 
 public class LODsHolder : MonoBehaviour
 {
-	[Header("уровни детализации [Range 0 - 1]")]
 	[Header("LOW LODS_______________")]
+	[Header("уровни детализации [Range 0 - 1]")]
 	public Single[] lowLodsLevels; //Field offset: 0x20
 	[Header("размер лода по большей стороне")]
 	public float lowLodsTargetSize; //Field offset: 0x28
@@ -17,9 +17,9 @@ public class LODsHolder : MonoBehaviour
 	public float MidLodsTargetSize; //Field offset: 0x40
 	[Header("список лодов")]
 	public GameObject[] MidLODs; //Field offset: 0x48
+	[Header("                      _")]
 	[Header("уровни детализации [Range 0 - 1]")]
 	[Header("BIG LODS_______________")]
-	[Header("                      _")]
 	public Single[] BigLodsLevels; //Field offset: 0x50
 	[Header("размер лода по большей стороне")]
 	public float BigLodsTargetSize; //Field offset: 0x58

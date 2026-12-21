@@ -6,18 +6,18 @@ internal sealed class Vip20OverBanner : BannerWindowWithBack
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<丐世且东丐一丛丂丐> <>9__15_0; //Field offset: 0x8
+		public static Comparison<丛丛三上丙东东三与> <>9__15_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int 丌丒丑七丂七一丑丙(丐世且东丐一丛丂丐 x, 丐世且东丐一丛丂丐 y) { }
+		internal int 且丞丗丝丕丐且不丙(丛丛三上丙东东三与 x, 丛丛三上丙东东三与 y) { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action 丞与丕丙上专不丗丗; //Field offset: 0x0
+	private static Action 上一丅丐丂且丛丑丑; //Field offset: 0x0
 	[SerializeField]
 	internal GameObject state_ToStore; //Field offset: 0x1A8
 	[SerializeField]
@@ -28,9 +28,9 @@ internal sealed class Vip20OverBanner : BannerWindowWithBack
 	private WidgetLayout promoLayout; //Field offset: 0x1C0
 	[SerializeField]
 	private MiniPoolMonoBehaviour promoViewPool; //Field offset: 0x1C8
-	private List<MainStorePromotionView> 丆上丌丌丞丟丞且且; //Field offset: 0x1D0
+	private List<MainStorePromotionView> 丒丛丒三且东丛且一; //Field offset: 0x1D0
 
-	internal static event Action 丞与丕丙上专不丗丗
+	internal static event Action 上一丅丐丂且丛丑丑
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 180
@@ -51,13 +51,13 @@ internal sealed class Vip20OverBanner : BannerWindowWithBack
 	public void U_ToStorePressed() { }
 
 	[CompilerGenerated]
-	internal static void 万且三专丒丂世三三(Action 丞丟丙丅下万丒丙七) { }
+	internal static void 下丟丕丄丛丁丄与万(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
+	private void 专丙丒丗世与丟丁世() { }
 
 	[CompilerGenerated]
-	internal static void 不专三丘上万丑东七(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 且丛丗丐丟丆七丘且() { }
+	internal static void 世丘丐专丛一下东东(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

@@ -12,28 +12,28 @@ internal sealed class SetColorLerped : PGBehaviour
 
 		public <>c() { }
 
-		internal bool 东丘丗丂丛丗下丞丞(UIWidget x) { }
+		internal bool 世与专丙世丛丛丂丗(UIWidget x) { }
 
 	}
 
-	internal enum 丂东丙东丁丐丅三万 : int
+	internal enum 东丆丘不丂丅东丟丘 : int
 	{
 		None = 0,
 		Lerp = 1,
 		MoveTowards = 2,
 	}
 
-	public 丂东丙东丁丐丅三万 lerpType; //Field offset: 0x50
+	public 东丆丘不丂丅东丟丘 lerpType; //Field offset: 0x50
 	public float speed; //Field offset: 0x54
 	public List<UIWidget> recivers; //Field offset: 0x58
 	public List<UIWidget> recivers_1; //Field offset: 0x60
 	public List<UIWidget> recivers_2; //Field offset: 0x68
-	private Nullable<Color> 上丅丌丘丟不一东丈; //Field offset: 0x70
-	private Nullable<Color> 万东与丂东丕丗丁丅; //Field offset: 0x84
-	private Nullable<Color> 丑三丆万丞丒丘丙丁; //Field offset: 0x98
-	private Color 丅丑丂下丐丞且丞丒; //Field offset: 0xAC
-	private Color 不不与丅七世丅七世; //Field offset: 0xBC
-	private Color 丈丞丞丗丛丅丏丛丈; //Field offset: 0xCC
+	private Nullable<Color> 且专专丅与丒丛七业; //Field offset: 0x70
+	private Nullable<Color> 万丐丛丈且七上丝万; //Field offset: 0x84
+	private Nullable<Color> 东丈丗丆丌丏丁丈丛; //Field offset: 0x98
+	private Color 丕丐丛丁不丞万丕专; //Field offset: 0xAC
+	private Color 不丙丑丝丈丛丌世与; //Field offset: 0xBC
+	private Color 丝丏下丒丕不丞世丐; //Field offset: 0xCC
 
 	public SetColorLerped() { }
 
@@ -41,10 +41,10 @@ internal sealed class SetColorLerped : PGBehaviour
 
 	private void Update() { }
 
-	internal void 丈不万丟东专丟业丒(string 不万丐下不丄丟下万, bool 丐丆丗下丙世东业丅) { }
+	private Color 丂不丑丙且丆丅丂东(Color 丙丂与丘丂丁丂丛丈, Nullable<Color> 丗丛与丝丂丟业上丗, float 丄且丙丐上丞丅且丅) { }
 
-	internal void 丈不万丟东专丟业丒(丟七世丄一世一丘上 一丒不万丕丟丞丆丆, bool 丐丆丗下丙世东业丅) { }
+	internal void 万下丈丈丈丕丒七与(string 七丞上丑万丗丘与专, bool 丈丏一丒丑丈丄东丗) { }
 
-	private Color 不业专丆世丄世七七(Color 丑世丌丛丐丝丈且七, Nullable<Color> 上世业且丁丝且丆丘, float 丏一丒上丛丝丏三丌) { }
+	internal void 万下丈丈丈丕丒七与(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业, bool 丈丏一丒丑丈丄东丗) { }
 
 }

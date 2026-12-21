@@ -13,8 +13,8 @@ internal sealed class HoldPositionsPlayerDetector : PlayerDetector
 
 	private void Start() { }
 
-	private void 丐世丑丙丁丅丘丟丝() { }
+	protected virtual void 丈下丑且丂丘丘丛丗() { }
 
-	protected virtual void 丟丝丆一丂丆丑东丈() { }
+	private void 丝丝丐丈七七丂丐丅() { }
 
 }

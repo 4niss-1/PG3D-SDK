@@ -2,13 +2,13 @@
 
 public class GridLayout : PGBehaviour
 {
-	internal enum 丟丘七且丝不丂且丄 : int
+	internal enum 三丗丙丑丆丞丏丂丙 : int
 	{
 		Horizontal = 0,
 		Vertical = 1,
 	}
 
-	public 丟丘七且丝不丂且丄 layoutType; //Field offset: 0x50
+	public 三丗丙丑丆丞丏丂丙 layoutType; //Field offset: 0x50
 	public int cellsInRow; //Field offset: 0x54
 	public int cellWidth; //Field offset: 0x58
 	public int cellHeight; //Field offset: 0x5C
@@ -18,23 +18,23 @@ public class GridLayout : PGBehaviour
 	public UIWidget sizeRessiver; //Field offset: 0x70
 	public bool setSizeX; //Field offset: 0x78
 	public bool setSizeY; //Field offset: 0x79
-	private Vector2 上万丄且丌专丌丘丄; //Field offset: 0x7C
-	private int 上丒且七且丏世丈与; //Field offset: 0x84
-	private int 丑万丒万丄丙丒丆丘; //Field offset: 0x88
+	private Vector2 丞与丌丛东业且丁丄; //Field offset: 0x7C
+	private int 专万丒世不丞与丟丅; //Field offset: 0x84
+	private int 与丕丟丐丅丁不下丟; //Field offset: 0x88
 
-	public int 丅世不三丆丞丞丕一
+	public int 一丘丏丈丄丗丙丕丐
 	{
 		 get { } //Length: 7
 	}
 
-	public Vector2 不丙丝七丅丘丆丞不
+	public int 丆业七与丅丂丂万三
+	{
+		 get { } //Length: 7
+	}
+
+	public Vector2 不七丙上万专丒且万
 	{
 		 get { } //Length: 22
-	}
-
-	public int 业丌丄三丞丄丏且一
-	{
-		 get { } //Length: 7
 	}
 
 	public GridLayout() { }
@@ -48,12 +48,12 @@ public class GridLayout : PGBehaviour
 	[ContextMenu("Reposition")]
 	public void Reposition() { }
 
-	private void 一丘丕世丙丙丌丐丅() { }
+	private void 丆丕丗丄丝丆丐丙丞(Transform 丑丈丗丑万东丒与不, int 丕且丞丄丄下丑专丅, int 丐世一丞专丆丑专丈) { }
 
-	private void 丅七三丙丅丂丕丕丐() { }
+	private void 三丅丌丕丗万三丈丅() { }
 
-	private void 三丟业一七上不与丌() { }
+	private void 专业万三万丌丝不与() { }
 
-	private void 与万丈丑不丕丙丝丌(Transform 业万下与丐丂丏丂丟, int 专业一丐丈丂且丛丅, int 丁丌不上丏丆东万东) { }
+	private void 丟与不丝专丂丂丅丞() { }
 
 }

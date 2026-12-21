@@ -28,14 +28,14 @@ public class GameEventItemScrollRewardGui : GameEventItemGui
 	[SerializeField]
 	public bool HideItemNameIfPossible; //Field offset: 0x98
 	public bool ShowCountWithItemName; //Field offset: 0x99
-	private Vector3 丂丙丗丅丏丏丄丘且; //Field offset: 0x9C
+	private Vector3 丕七与丝丘上与丛七; //Field offset: 0x9C
 
 	public GameEventItemScrollRewardGui() { }
 
-	public virtual void FillItem(GameEventItemData 上丗丝万七丅丏万且) { }
+	public virtual void FillItem(GameEventItemData 业丑丞世丝丟丞丂丕) { }
 
 	private void OnEnable() { }
 
-	private void 丝丙东丏丂丕丟丈丘() { }
+	private void 且丙丏业东丕世丑丂() { }
 
 }

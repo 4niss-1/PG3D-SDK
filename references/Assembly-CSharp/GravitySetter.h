@@ -9,18 +9,18 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/GravitySetter.cs"sv;
 inline constexpr std::array<Declaration, 14> declarations{{
     {""sv, "class"sv, "GravitySetter"sv, "internal sealed class GravitySetter : MonoBehaviour"sv, ""sv, 3, -1},
-    {"GravitySetter"sv, "field"sv, "丝专丆东三丟丕丗万"sv, "internal static readonly float 丝专丆东三丟丕丗万; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"GravitySetter"sv, "field"sv, "七丄丈一七万丝上丟"sv, "internal static readonly float 七丄丈一七万丝上丟; //Field offset: 0x4"sv, ""sv, 6, 4},
-    {"GravitySetter"sv, "field"sv, "丞与丕下专世丐丅三"sv, "internal static readonly float 丞与丕下专世丐丅三; //Field offset: 0x8"sv, ""sv, 7, 8},
+    {"GravitySetter"sv, "field"sv, "丄丒丄七业丁丘丅丘"sv, "internal static readonly float 丄丒丄七业丁丘丅丘; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"GravitySetter"sv, "field"sv, "不丒下且上丟丐丁丘"sv, "internal static readonly float 不丒下且上丟丐丁丘; //Field offset: 0x4"sv, ""sv, 6, 4},
+    {"GravitySetter"sv, "field"sv, "专丑丘下业丐世丄丌"sv, "internal static readonly float 专丑丘下业丐世丄丌; //Field offset: 0x8"sv, ""sv, 7, 8},
     {"GravitySetter"sv, "method"sv, "GravitySetter"sv, "private static GravitySetter() { }"sv, ""sv, 9, -1},
     {"GravitySetter"sv, "method"sv, "GravitySetter"sv, "public GravitySetter() { }"sv, ""sv, 11, -1},
     {"GravitySetter"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"GravitySetter"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
     {"GravitySetter"sv, "method"sv, "SetNormalGravity"sv, "public static void SetNormalGravity() { }"sv, ""sv, 17, -1},
-    {"GravitySetter"sv, "method"sv, "丅世丝丏丙丑业丕不"sv, "internal static float 丅世丝丏丙丑业丕不(float 专三世一上丅丐丑与) { }"sv, ""sv, 19, -1},
-    {"GravitySetter"sv, "method"sv, "丆丌丗下下丑丕不一"sv, "private void 丆丌丗下下丑丕不一(Scene 丐东丕且东丑万丑丆, LoadSceneMode 丗东万丌业东丞丌丌) { }"sv, ""sv, 21, -1},
-    {"GravitySetter"sv, "method"sv, "世七上丐业丏丅丂丗"sv, "private float 世七上丐业丏丅丂丗(float 丁丏丂丝丟丒业东世) { }"sv, ""sv, 23, -1},
-    {"GravitySetter"sv, "method"sv, "丘丆专七丂下下丆三"sv, "private float 丘丆专七丂下下丆三(float 专三世一上丅丐丑与) { }"sv, ""sv, 25, -1},
-    {"GravitySetter"sv, "method"sv, "丘上业丂丒丕丅丆丗"sv, "internal static float 丘上业丂丒丕丅丆丗(float 丁丏丂丝丟丒业东世) { }"sv, ""sv, 27, -1},
+    {"GravitySetter"sv, "method"sv, "丁丌专不万丆丟丘一"sv, "private float 丁丌专不万丆丟丘一(float 丌丆丆丄丞丕丑丒丝) { }"sv, ""sv, 19, -1},
+    {"GravitySetter"sv, "method"sv, "三丝且丅丛丅丟丗丝"sv, "internal static float 三丝且丅丛丅丟丗丝(float 丛一丕丈丗丛丁丒丆) { }"sv, ""sv, 21, -1},
+    {"GravitySetter"sv, "method"sv, "丘东业七丏丕丝丘丘"sv, "private void 丘东业七丏丕丝丘丘(Scene 一世且丅丏丆丒丐丂, LoadSceneMode 上丙一一丛丏上东七) { }"sv, ""sv, 23, -1},
+    {"GravitySetter"sv, "method"sv, "丛丟丄丒丄丛丝丄丂"sv, "private float 丛丟丄丒丄丛丝丄丂(float 丛一丕丈丗丛丁丒丆) { }"sv, ""sv, 25, -1},
+    {"GravitySetter"sv, "method"sv, "丝且七丐三丄不且丟"sv, "internal static float 丝且七丐三丄不且丟(float 丌丆丆丄丞丕丑丒丝) { }"sv, ""sv, 27, -1},
 }};
 }

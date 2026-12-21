@@ -9,18 +9,18 @@ internal sealed class HoldPositions_PointCircleUI : PointCircleUI
 	[SerializeField]
 	private GameObject timerObject; //Field offset: 0x58
 	public BaseHoldPositionsPoint myPoint; //Field offset: 0x60
-	private float 丙丝丟一七世丕三丙; //Field offset: 0x68
-	private int 丗丞丞丏丂丌丐万丅; //Field offset: 0x6C
-	private int 丏丟丕丐丟下一丝丄; //Field offset: 0x70
-	private float 三丞丏东万业东世一; //Field offset: 0x74
-	private float 丑丟丗丏下丝丂丑七; //Field offset: 0x78
-	private float 一与丁丄丞与与万上; //Field offset: 0x7C
-	private HoldPositionsPoint 丁且不业丁不丁丘且; //Field offset: 0x80
+	private float 丒丕东不不丂丒丄丁; //Field offset: 0x68
+	private int 东丈丄丟不丆业七丙; //Field offset: 0x6C
+	private int 丙万丙丈专丟丒丝专; //Field offset: 0x70
+	private float 专东丂丘丌且万丆世; //Field offset: 0x74
+	private float 丈与专丒丕三丈一丑; //Field offset: 0x78
+	private float 丞丑三不丟丐不与丟; //Field offset: 0x7C
+	private HoldPositionsPoint 丗七丅丈丂丐丙业丙; //Field offset: 0x80
 	[SerializeField]
 	private GameObject lockedIcon; //Field offset: 0x88
-	private double 且上丕丟丒万丘丞万; //Field offset: 0x90
+	private double 与丗七丘东丆世不且; //Field offset: 0x90
 
-	public HoldPositionsPoint 丒丈上东丌丕丟丈丘
+	public HoldPositionsPoint 一下业丑丆丒万丕丌
 	{
 		 get { } //Length: 239
 	}
@@ -33,16 +33,16 @@ internal sealed class HoldPositions_PointCircleUI : PointCircleUI
 
 	private void OnDisable() { }
 
-	public void SetPoint(BaseHoldPositionsPoint 丘一丅丑丏丗丐万丞) { }
+	public void SetPoint(BaseHoldPositionsPoint 丝丐丛东丌丈业丂与) { }
 
-	public void ShowMyPointInfo(bool 丝丗与且丗丒万丌下 = false) { }
+	public void ShowMyPointInfo(bool 丄丙上丞下世丒丁丌 = false) { }
 
 	private void Update() { }
 
-	private void 丄丟专业上丙七丄丕() { }
+	private void 丒丅丑丅丐丁且世丌() { }
 
-	private void 丛东世丁丂丑东丞一(double 丏一丒上丛丝丏三丌) { }
+	private void 丒丕世丝丌业不东丛(double 丄且丙丐上丞丅且丅) { }
 
-	private void 东下丝丑与与专业与(bool 丝丗与且丗丒万丌下) { }
+	private void 丙东丈专丏丈丟七三(bool 丄丙上丞下世丒丁丌) { }
 
 }

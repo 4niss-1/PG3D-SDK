@@ -2,9 +2,9 @@
 
 internal class MobChooseNewTarget : PGBehaviour
 {
-	protected BaseBot 不与专丁丒与丈丕下; //Field offset: 0x50
-	protected BotAiController 丕丕七丝上专丕丐丆; //Field offset: 0x58
-	protected 世一世丝三丅丗东丏 上丅丌丘丟不一东丈; //Field offset: 0x60
+	protected BaseBot 丅丟丒且不丂丟丑丟; //Field offset: 0x50
+	protected BotAiController 丁丘丁丄丒专丙与丟; //Field offset: 0x58
+	protected 专东与丐丛丈丌丏丙 且专专丅与丒丛七业; //Field offset: 0x60
 
 	public MobChooseNewTarget() { }
 
@@ -12,12 +12,12 @@ internal class MobChooseNewTarget : PGBehaviour
 
 	private void Start() { }
 
-	private void 七不丙丟丆下丈万上(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐, 丆七丂不万万丆与下 丁下丗丏丛丄万不下) { }
+	private void 万下丁丆丌丅万丗丘(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙, 丟下丆三丈三丞丆三 下一丌丕丑丑丅与丅) { }
 
-	internal 世一世丝三丅丗东丏 丑丒丒丝一业丁丆丌() { }
+	internal 专东与丐丛丈丌丏丙 丑专一丕世丟万下下() { }
 
-	protected override void 丕丝万丙丈丘丞丏丈(BaseBot 丗三丌世一丑丒七三, 世一世丝三丅丗东丏 丌丑丒专且上丙丝丂, float 丛东丁业丅一东七丐) { }
+	protected override void 专丑丑丞丗丑七丈丐(BaseBot 东与丕丙丘丏丕丆丟, 专东与丐丛丈丌丏丙 丕丂丆丝七专丝丑丅, float 丟丄丒万专丙且丄丙) { }
 
-	internal override void 丘丘上东七与丆丂与(BaseBot 丗三丌世一丑丒七三, BotAiController 与丐一丏丌丄业丄一) { }
+	internal override void 业专丗丆且丈不丙丏(BaseBot 东与丕丙丘丏丕丆丟, BotAiController 上丗丞丂万一丞丑丗) { }
 
 }

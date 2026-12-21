@@ -2,9 +2,9 @@
 
 public class ShopBulletStackController : MonoBehaviour
 {
-	internal static ShopBulletStackController 丘下一丐丕丑与东丝; //Field offset: 0x0
+	internal static ShopBulletStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0
 	public List<GameObject>[] bullets; //Field offset: 0x20
-	private Int32[] 丒丂丝三一世东业丏; //Field offset: 0x28
+	private Int32[] 丌万丛丗丐丅丟丕丕; //Field offset: 0x28
 	public Transform for252BulletStack; //Field offset: 0x30
 	public Transform greenBulletStack; //Field offset: 0x38
 	public Transform redBulletStack; //Field offset: 0x40
@@ -14,7 +14,7 @@ public class ShopBulletStackController : MonoBehaviour
 
 	public ShopBulletStackController() { }
 
-	public GameObject GetCurrentBullet(int 丐丄丈业丆七丆不丕 = 0) { }
+	public GameObject GetCurrentBullet(int 丟丆丆丐丝丙万丑且 = 0) { }
 
 	private void OnDestroy() { }
 

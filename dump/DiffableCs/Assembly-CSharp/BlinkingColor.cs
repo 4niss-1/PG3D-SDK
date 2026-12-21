@@ -2,17 +2,17 @@
 
 internal sealed class BlinkingColor : MonoBehaviour
 {
-	private int 业七丏丑丂丙东一上; //Field offset: 0x20
-	private Color 世不不且丘万下丄丑; //Field offset: 0x24
+	private int 丁丏世一与丂七专与; //Field offset: 0x20
+	private Color 业丁与丁丗丘东丁丟; //Field offset: 0x24
 	[HideInInspector]
 	public Color curColor; //Field offset: 0x34
 	public bool IsActive; //Field offset: 0x44
-	private Material 丒且下丙丌丕下丑世; //Field offset: 0x48
+	private Material 世下丆且不下丂世丝; //Field offset: 0x48
 	public string nameColor; //Field offset: 0x50
 	public Color normal; //Field offset: 0x58
 	public Color blink; //Field offset: 0x68
 	public float speed; //Field offset: 0x78
-	private bool 丒丅三丟一与三丙丏; //Field offset: 0x7C
+	private bool 世与万东丘丕且丆丅; //Field offset: 0x7C
 
 	public BlinkingColor() { }
 
@@ -24,10 +24,10 @@ internal sealed class BlinkingColor : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄一七世丁一丗丗丗() { }
+	private void 一丙丟下丝东七丛丈() { }
 
-	private void 不万与且丆丁丟世不() { }
+	private void 丒丂丂专一丈一丘七() { }
 
-	private void 专万万丄丂丒不丅丛() { }
+	private void 东丗丕七丘世不丙丂() { }
 
 }

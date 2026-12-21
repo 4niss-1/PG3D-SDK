@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/LeaderboardNewYear2023/AbstractLeaderboardEndView.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {"PGCompany.LeaderboardNewYear2023"sv, "class"sv, "AbstractLeaderboardEndView"sv, "public abstract class AbstractLeaderboardEndView : MonoBehaviour"sv, ""sv, 3, -1},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "field"sv, "<万业且丆上丑丘丝丈>k__BackingField"sv, "private Action <万业且丆上丑丘丝丈>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "property"sv, "丟丁下上万丛且丈世"sv, "public Action 丟丁下上万丛且丈世"sv, "[CanBeNull]"sv, 9, -1},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView.丟丁下上万丛且丈世"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView.丟丁下上万丛且丈世"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "field"sv, "<不丐世丝丐七万丏丛>k__BackingField"sv, "private Action <不丐世丝丐七万丏丛>k__BackingField; //Field offset: 0x20"sv, "[CompilerGenerated]"sv, 6, 32},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "property"sv, "下丏东丅丅丆三丙且"sv, "public Action 下丏东丅丅丆三丙且"sv, "[CanBeNull]"sv, 9, -1},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView.下丏东丅丅丆三丙且"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 12, -1},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView.下丏东丅丅丆三丙且"sv, "accessor"sv, "set"sv, "set { } //Length: 13"sv, "[CompilerGenerated]"sv, 14, -1},
     {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "AbstractLeaderboardEndView"sv, "protected AbstractLeaderboardEndView() { }"sv, ""sv, 17, -1},
     {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "get_OnRewardItemClick"sv, "public Action get_OnRewardItemClick() { }"sv, "[CompilerGenerated]"sv, 20, -1},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "set_OnRewardItemClick"sv, "public void set_OnRewardItemClick(Action 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 23, -1},
-    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "七专丕丝丅下一丟丆"sv, "internal abstract void 七专丕丝丅下一丟丆(丗丗丒丕丕丑七丁丙 丛丝丁丂丕丈与一丌) { }"sv, ""sv, 25, -1},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "set_OnRewardItemClick"sv, "public void set_OnRewardItemClick(Action 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 23, -1},
+    {"PGCompany.LeaderboardNewYear2023.AbstractLeaderboardEndView"sv, "method"sv, "与东世三与丞丒三东"sv, "internal abstract void 与东世三与丞丒三东(东与不上丑丕专一丛 丂丆与丆与丞世丂丌) { }"sv, ""sv, 25, -1},
 }};
 }

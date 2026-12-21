@@ -11,6 +11,6 @@ internal sealed class NotificationMessageViewDefault : NotificationMessageViewBa
 
 	public NotificationMessageViewDefault() { }
 
-	internal virtual void 世丅专与且万丌丗七() { }
+	internal virtual void 丘丅业丅不丑丟丗丟() { }
 
 }

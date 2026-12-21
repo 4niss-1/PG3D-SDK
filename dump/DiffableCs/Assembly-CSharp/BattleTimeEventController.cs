@@ -3,7 +3,7 @@
 internal sealed class BattleTimeEventController : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁丛丑下丙丛丕丙专 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且一业丈东丕丁丑丗 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class BattleTimeEventController : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丁丛丑下丙丛丕丙专(int <>1__state) { }
+		public 且一业丈东丕丁丑丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class BattleTimeEventController : PGBehaviour
 
 	public List<TimeAction> timeActions; //Field offset: 0x50
 	public TimeAction currentAction; //Field offset: 0x58
-	private Animator 丟一且世丆丕世丟丙; //Field offset: 0x60
+	private Animator 丝丒专东丒丟且上丅; //Field offset: 0x60
 
 	public BattleTimeEventController() { }
 
@@ -60,11 +60,11 @@ internal sealed class BattleTimeEventController : PGBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丁丛丑下丙丛丕丙专))]
-	private IEnumerator 丏丄七丂丙丁丂丈丟(TimeAction 丄丏且丁丒东业丝丂) { }
+	[IteratorStateMachine(typeof(且一业丈东丕丁丑丗))]
+	private IEnumerator 丏丒一东丏丏丛丈丐(TimeAction 丗专下万世上丄万不) { }
 
-	private void 丐丄丞丕上且三丂世() { }
+	private void 丘与三丟专丂丕专下() { }
 
-	internal void 丞丙丟丛下上丆三丆(object 丑丝东不且丂七且丞, 丛丕丟丒专丈丆东丏 丝一丒丙丕丄一丙丙) { }
+	internal void 丛一万东世丗下丕丒(object 丈丌与东不丁丌丏东, 丌丗丘丒丒丗丌七丛 世与丄不丕上世丄丆) { }
 
 }

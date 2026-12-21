@@ -23,13 +23,13 @@ public class CraftDetailsView : MonoBehaviour
 	[SerializeField]
 	private UIBasicSprite footIcon; //Field offset: 0x68
 	[CompilerGenerated]
-	private GameCurrencyData <专丑上丟丝丝丗丝万>k__BackingField; //Field offset: 0x70
+	private GameCurrencyData <丗丞业一丈世丏下丙>k__BackingField; //Field offset: 0x70
 	[CompilerGenerated]
-	private string <上丆丈丆丒业专且与>k__BackingField; //Field offset: 0x78
+	private string <丒丕万三下东丌七一>k__BackingField; //Field offset: 0x78
 	[CompilerGenerated]
-	private Action<CraftDetailsView> 丄专丏万丅丙七七且; //Field offset: 0x80
+	private Action<CraftDetailsView> 丕丑丛一丒丟丞丄业; //Field offset: 0x80
 
-	public event Action<CraftDetailsView> 丄专丏万丅丙七七且
+	public event Action<CraftDetailsView> 丕丑丛一丒丟丞丄业
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -37,31 +37,31 @@ public class CraftDetailsView : MonoBehaviour
 		 remove { } //Length: 186
 	}
 
-	private UIBasicSprite 丌丕丅丄且丙下且一
+	public private string 丁丟丒七丘与上丈且
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	public private GameCurrencyData 丐不丟专丕不世丟丆
+	{
+		[CompilerGenerated]
+		 get { } //Length: 5
+		[CompilerGenerated]
+		private set { } //Length: 13
+	}
+
+	private UIBasicSprite 世丕丁七丞丑丗丐丒
 	{
 		private get { } //Length: 107
-	}
-
-	public private string 丏丆七不丆丁七上不
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
-	}
-
-	public private GameCurrencyData 丏丟丗一丙业丛丁丈
-	{
-		[CompilerGenerated]
-		 get { } //Length: 5
-		[CompilerGenerated]
-		private set { } //Length: 13
 	}
 
 	public CraftDetailsView() { }
 
 	[CompilerGenerated]
-	public void add_Click(Action<CraftDetailsView> 丞丟丙丅下万丒丙七) { }
+	public void add_Click(Action<CraftDetailsView> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Awake() { }
 
@@ -76,24 +76,24 @@ public class CraftDetailsView : MonoBehaviour
 	private void OnDestroy() { }
 
 	[CompilerGenerated]
-	public void remove_Click(Action<CraftDetailsView> 丞丟丙丅下万丒丙七) { }
+	public void remove_Click(Action<CraftDetailsView> 丒丂丐丘丂三丅丐丕) { }
 
-	public void Set(GameCurrencyData 丙丌丟丙且丙下丟丆, string 丂不七丄世万丁丆世) { }
+	public void Set(GameCurrencyData 丁丗三丘丄丅上丌与, string 丅丅丈东三丈且东世) { }
 
 	public void U_Click() { }
 
 	public void UpdateView() { }
 
 	[CompilerGenerated]
-	private void 与丐丐业丝三丂与丏(GameCurrencyData 丞丟丙丅下万丒丙七) { }
+	private void 丄世丑且世与丞丅且(GameCurrencyData 丒丂丐丘丂三丅丐丕) { }
 
-	private UIBasicSprite 丑丁丒专且丐丐三专() { }
+	private void 丄丛不东丐丘丄且与(GameCurrencyData 丁丗三丘丄丅上丌与) { }
 
-	private void 丛三世一下且丘且丏() { }
-
-	private void 丝丂丝专丏丏丕丒丒(GameCurrencyData 丙丌丟丙且丙下丟丆) { }
+	private UIBasicSprite 下专丆丙丟丑丈丁且() { }
 
 	[CompilerGenerated]
-	private void 丝丈丈一万丗丏东丙(string 丞丟丙丅下万丒丙七) { }
+	private void 与丏丈丏丕丛丕东丆(string 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丛丗丌丑业且丄下与() { }
 
 }

@@ -5,9 +5,9 @@ public sealed class CharacterDepthPrepassComponent : MonoBehaviour
 {
 	[SerializeField]
 	private List<Renderer> renderers; //Field offset: 0x20
-	private readonly HashSet<Renderer> 丝丑丞丏丕丕下丕丏; //Field offset: 0x28
+	private readonly HashSet<Renderer> 丞不丘丛丕丌丟丙丗; //Field offset: 0x28
 
-	public IReadOnlyCollection<Renderer> 丅丑丂丏丅业世且世
+	public IReadOnlyCollection<Renderer> 世丅上世丒丙丐丐丐
 	{
 		 get { } //Length: 5
 	}
@@ -24,8 +24,8 @@ public sealed class CharacterDepthPrepassComponent : MonoBehaviour
 
 	private void OnValidate() { }
 
-	public void SetMeshRenderers(IEnumerable<Renderer> 丌下七世丅丙丈专且) { }
+	public void SetMeshRenderers(IEnumerable<Renderer> 丟丈丗不丕丐下三下) { }
 
-	private void 丘七丗万丐丆七丈丞() { }
+	private void 丞且与东三丑丞丅丘() { }
 
 }

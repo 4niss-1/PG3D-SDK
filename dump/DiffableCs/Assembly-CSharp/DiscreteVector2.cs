@@ -29,13 +29,13 @@ internal struct DiscreteVector2
 		internal get { } //Length: 4
 	}
 
-	internal DiscreteVector2(int 丛丟丆丅丆丞丟丗丁, int 世下业丈东丟万丝丂) { }
+	internal DiscreteVector2(int 且三业与丅一丐丒丝, int 丞丘丞丒丅三三丞丅) { }
 
-	internal DiscreteVector2(Vector3 丘丝一上丅世丙上丙) { }
+	internal DiscreteVector2(Vector3 且丙丆丆丗且万丞丐) { }
 
-	internal DiscreteVector2(Vector2 业丟丙丙万三丒专专) { }
+	internal DiscreteVector2(Vector2 丘丁三且丙丂丌世丄) { }
 
-	public virtual bool Equals(object 丕世上丌丆丌丑丆且) { }
+	public virtual bool Equals(object 丅丆丏丄七丂丑世七) { }
 
 	internal HexCoords get_HexCoords() { }
 
@@ -49,14 +49,14 @@ internal struct DiscreteVector2
 
 	public virtual string ToString() { }
 
-	public bool 丌丑丅丛丏丞三丄丌(DiscreteVector2 丙丁不下下丅东丄三) { }
+	public static bool 七丙丌业丑丈七下一(DiscreteVector2 丈一丑上丐丕三丟且, DiscreteVector2 下与与丐且下丞且丞) { }
 
-	public static bool 且东专丈丐万上与丛(DiscreteVector2 三世专丝丁与专世一, DiscreteVector2 丞不丘丙下丕专丝丛) { }
+	internal Vector2 丄七丟不丁丝丘丌三() { }
 
-	internal Vector2 丘丐丝丐丈丞万丟丁() { }
+	public static bool 丑丁三丟世丑与一上(DiscreteVector2 丈一丑上丐丕三丟且, DiscreteVector2 下与与丐且下丞且丞) { }
 
-	public static DiscreteVector2 丙丞丒丝不七丅丒专(DiscreteVector2 上丐东下不丙下丝七, DiscreteVector2 丏世丒专丑丒丞丞下) { }
+	public bool 专下丅丝三七丐丆专(DiscreteVector2 丑丙与与万不世丈三) { }
 
-	public static bool 丝丛东丅业丁上丏三(DiscreteVector2 三世专丝丁与专世一, DiscreteVector2 丞不丘丙下丕专丝丛) { }
+	public static DiscreteVector2 丞专不丁丈丈且专丅(DiscreteVector2 丝专与丒东世丟七上, DiscreteVector2 丕丅下丛丑万丆与丗) { }
 
 }

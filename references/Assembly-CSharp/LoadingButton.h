@@ -8,22 +8,22 @@ namespace pg3d::sdk_reference::file_613ba54aab726bf68268 {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LoadingButton.cs"sv;
 inline constexpr std::array<Declaration, 17> declarations{{
-    {""sv, "class"sv, "LoadingButton"sv, "public class LoadingButton : MonoBehaviour"sv, "[RequireComponent(typeof(UIButton))] [RequireComponent(typeof(ButtonHandler))]"sv, 5, -1},
+    {""sv, "class"sv, "LoadingButton"sv, "public class LoadingButton : MonoBehaviour"sv, "[RequireComponent(typeof(ButtonHandler))] [RequireComponent(typeof(UIButton))]"sv, 5, -1},
     {"LoadingButton"sv, "field"sv, "autoLock"sv, "private bool autoLock; //Field offset: 0x20"sv, "[SerializeField]"sv, 8, 32},
-    {"LoadingButton"sv, "field"sv, "丐丘丂一丈丁丞丈三"sv, "private UIButton 丐丘丂一丈丁丞丈三; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"LoadingButton"sv, "field"sv, "上丟世丐丞且丏丅丏"sv, "private UIButton 上丟世丐丞且丏丅丏; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"LoadingButton"sv, "field"sv, "hideObject"sv, "private GameObject hideObject; //Field offset: 0x30"sv, "[SerializeField]"sv, 11, 48},
     {"LoadingButton"sv, "field"sv, "loadingObject"sv, "private GameObject loadingObject; //Field offset: 0x38"sv, "[SerializeField]"sv, 13, 56},
-    {"LoadingButton"sv, "field"sv, "上丝上丏丟丑万丘丂"sv, "private bool 上丝上丏丟丑万丘丂; //Field offset: 0x40"sv, ""sv, 14, 64},
-    {"LoadingButton"sv, "property"sv, "三世丅丂丝万上丗世"sv, "public bool 三世丅丂丝万上丗世"sv, ""sv, 16, -1},
-    {"LoadingButton.三世丅丂丝万上丗世"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 18, -1},
-    {"LoadingButton.三世丅丂丝万上丗世"sv, "accessor"sv, "set"sv, "set { } //Length: 307"sv, ""sv, 19, -1},
-    {"LoadingButton"sv, "property"sv, "丑丑东且上不丅丛丙"sv, "public UIButton 丑丑东且上不丅丛丙"sv, ""sv, 22, -1},
-    {"LoadingButton.丑丑东且上不丅丛丙"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 24, -1},
+    {"LoadingButton"sv, "field"sv, "东丕与丒丅不丟丈上"sv, "private bool 东丕与丒丅不丟丈上; //Field offset: 0x40"sv, ""sv, 14, 64},
+    {"LoadingButton"sv, "property"sv, "丑丈丈丂丄丟东丁丄"sv, "public UIButton 丑丈丈丂丄丟东丁丄"sv, ""sv, 16, -1},
+    {"LoadingButton.丑丈丈丂丄丟东丁丄"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 18, -1},
+    {"LoadingButton"sv, "property"sv, "丛下丐丈丐不丁丞东"sv, "public bool 丛下丐丈丐不丁丞东"sv, ""sv, 21, -1},
+    {"LoadingButton.丛下丐丈丐不丁丞东"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, ""sv, 23, -1},
+    {"LoadingButton.丛下丐丈丐不丁丞东"sv, "accessor"sv, "set"sv, "set { } //Length: 307"sv, ""sv, 24, -1},
     {"LoadingButton"sv, "method"sv, "LoadingButton"sv, "public LoadingButton() { }"sv, ""sv, 27, -1},
     {"LoadingButton"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 29, -1},
     {"LoadingButton"sv, "method"sv, "get_button"sv, "public UIButton get_button() { }"sv, ""sv, 31, -1},
     {"LoadingButton"sv, "method"sv, "get_Pressed"sv, "public bool get_Pressed() { }"sv, ""sv, 33, -1},
-    {"LoadingButton"sv, "method"sv, "set_Pressed"sv, "public void set_Pressed(bool 丞丟丙丅下万丒丙七) { }"sv, ""sv, 35, -1},
-    {"LoadingButton"sv, "method"sv, "丂丕世丑丐丌丆丙七"sv, "private void 丂丕世丑丐丌丆丙七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }"sv, "[CompilerGenerated]"sv, 38, -1},
+    {"LoadingButton"sv, "method"sv, "set_Pressed"sv, "public void set_Pressed(bool 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 35, -1},
+    {"LoadingButton"sv, "method"sv, "世业丘丆丁下三丘丐"sv, "private void 世业丘丆丁下三丘丐(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }"sv, "[CompilerGenerated]"sv, 38, -1},
 }};
 }

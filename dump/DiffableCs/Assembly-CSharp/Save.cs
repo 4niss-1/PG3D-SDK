@@ -5,12 +5,12 @@ public class Save : MonoBehaviour
 
 	public Save() { }
 
-	internal static void 丂丐丏万七丝丅丌丁(string 丞七专万丞丐一三丒, Vector3[] 三丘万丄丙丛下东上) { }
+	internal static void 七丟万丙下业丐丘丏(string 丆万丘丑七专丆七且, Vector3[] 东丕丐专不丝丗世专) { }
 
-	internal static void 七不丒丁不与丆丝一(string 丞七专万丞丐一三丒, int 三丘万丄丙丛下东上) { }
+	internal static void 与业丕丝丂三业丂丙(string 丆万丘丑七专丆七且, string 东丕丐专不丝丗世专) { }
 
-	internal static void 丈丌丅丛丅丝与丗丛(string 丞七专万丞丐一三丒, string 三丘万丄丙丛下东上) { }
+	internal static void 丒丛丆丛不七丁丄三(string 丆万丘丑七专丆七且, int 东丕丐专不丝丗世专) { }
 
-	internal static void 三业与丟丂丘七与业(string 丞七专万丞丐一三丒, bool 三丘万丄丙丛下东上) { }
+	internal static void 且丝丛与与丆三丞且(string 丆万丘丑七专丆七且, bool 东丕丐专不丝丗世专) { }
 
 }

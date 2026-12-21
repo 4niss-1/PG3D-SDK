@@ -12,7 +12,7 @@ public sealed class AmmoButtonInGamePanel : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 与上业丑丄丅丌丈丌() { }
+		internal void 丝丆与丑丛七丙丆丒() { }
 
 	}
 
@@ -31,6 +31,6 @@ public sealed class AmmoButtonInGamePanel : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丆丁丙下万丛且丟一(bool 一下丏业丁一丁丆上 = true) { }
+	private void 万丈丘丛丕丞与专丘(bool 丆丒丝三丘丌不丈丘 = true) { }
 
 }

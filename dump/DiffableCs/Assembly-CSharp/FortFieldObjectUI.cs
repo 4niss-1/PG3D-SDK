@@ -6,7 +6,7 @@ internal class FortFieldObjectUI : BindedUI
 	private UiEvents uiEvents; //Field offset: 0x78
 	[SerializeField]
 	private UiEvents _cancelDetector; //Field offset: 0x80
-	private SquareFieldSelectableCell 丌一丈丁不万丂丂丘; //Field offset: 0x88
+	private SquareFieldSelectableCell 丛丒丁与丂七世三世; //Field offset: 0x88
 	[SerializeField]
 	private GameObject addButton; //Field offset: 0x90
 	[SerializeField]
@@ -19,7 +19,7 @@ internal class FortFieldObjectUI : BindedUI
 	private UILabel energyLabel; //Field offset: 0xB0
 	[SerializeField]
 	private FortFieldTurretInfoUI temporaryTurretInfo; //Field offset: 0xB8
-	private bool 上丅东丞丄丐丏丘丕; //Field offset: 0xC0
+	private bool 丕上丅丘丅三丞丌丐; //Field offset: 0xC0
 
 	public FortFieldObjectUI() { }
 
@@ -39,18 +39,18 @@ internal class FortFieldObjectUI : BindedUI
 
 	private void Update() { }
 
-	private void 丂三丁丗丘丛与下丁() { }
+	private void 七丙世丆丆丐丈且丂(bool 且专丆丑与丂丟不与) { }
 
-	private void 丅三丏丂且丘丒丁丘() { }
+	private void 下丘丕万丕丒丁丏三() { }
 
-	internal void 丆丌且丌丄丕业三丞() { }
+	internal void 不丆专万丐世丈丙上() { }
 
-	private void 三丞与丘丆丄丂丞万() { }
+	private void 丐万丛且丐七丙丅丐(Vector2 世丙丅丙业丛七丆上) { }
 
-	private void 丌与丒下不三一万丙(bool 丒丕三丗七且丑丄且) { }
+	private void 丑东上丐丗世丐三丈() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	private void 且丅丗丞且丕丝丟万(Vector2 一丏上丌丈丈丘万丁) { }
+	private void 业与丙万丝上东世丌() { }
 
 }

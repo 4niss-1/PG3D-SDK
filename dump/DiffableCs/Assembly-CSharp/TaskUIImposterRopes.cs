@@ -10,7 +10,7 @@ internal class TaskUIImposterRopes : TaskUIImposterModeAbstract
 	private List<Color> _possibleColors; //Field offset: 0x78
 	[SerializeField]
 	private float _minDistanceToSocket; //Field offset: 0x80
-	private RopeTale 丕丅丛丆丙丌丘丒三; //Field offset: 0x88
+	private RopeTale 丅且丂丑丆三丂七下; //Field offset: 0x88
 	public AudioClip ropeConnectedClip; //Field offset: 0x90
 	public AudioSource audioSource; //Field offset: 0x98
 
@@ -20,18 +20,18 @@ internal class TaskUIImposterRopes : TaskUIImposterModeAbstract
 
 	protected virtual void OnEnable() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	private bool 丅丄且上且万下东业(Vector3 丟丛上丗三丒丗丘丁, out RopeSocket 丅丕万丕丄丌丆丛丐, out float 一丘丄一丆三丛丝丏) { }
 
-	private void 丆且专丘丟下丒丂万(RopeTale 丁丅不丐丌业不丕丅) { }
+	private bool 丏不丄丅丟三丛世且() { }
 
-	private bool 万丕丙丛丅上丄与专(Vector3 丌丆丆丘丞丁一丘且, out RopeSocket 上丅丆与丅丟丑丆且, out float 丅不七丛丁丒丗丄丅) { }
+	private void 丐丄丁不七上丏丑丟(RopeTale 世丌丒丑下一丄丝丟, RopeSocket 不与下且不专东丄丂) { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	private void 丗丁丝丞丑丞丟丂丘(RopeTale 世丌丒丑下一丄丝丟) { }
 
-	private void 丐丂丒三世丄丒与丏(RopeTale 丁丅不丐丌业不丕丅, RopeSocket 一丘且丑丁丌万丂丒) { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	private bool 丑丙万丈丂丆丐丅丆() { }
+	private void 丝一业业丁丄丄丟丐(RopeTale 世丌丒丑下一丄丝丟) { }
 
-	private void 世与丐丗与丈丙专丘(RopeTale 丁丅不丐丌业不丕丅) { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

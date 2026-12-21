@@ -9,8 +9,8 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/ClanWarV2LoadingTipsController.cs"sv;
 inline constexpr std::array<Declaration, 4> declarations{{
     {"PGCompany"sv, "class"sv, "ClanWarV2LoadingTipsController"sv, "internal sealed class ClanWarV2LoadingTipsController : Singleton<ClanWarV2LoadingTipsController>"sv, ""sv, 3, -1},
-    {"PGCompany.ClanWarV2LoadingTipsController"sv, "field"sv, "丅丅七丏一一三上与"sv, "private 丆丙丑上丌丛丕丅下 丅丅七丏一一三上与; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"PGCompany.ClanWarV2LoadingTipsController"sv, "field"sv, "丂丘丁世丞丘丁丁下"sv, "private 不专三下与丟专丗丌 丂丘丁世丞丘丁丁下; //Field offset: 0x20"sv, ""sv, 5, 32},
     {"PGCompany.ClanWarV2LoadingTipsController"sv, "method"sv, "ClanWarV2LoadingTipsController"sv, "public ClanWarV2LoadingTipsController() { }"sv, ""sv, 7, -1},
-    {"PGCompany.ClanWarV2LoadingTipsController"sv, "method"sv, "万丆丌世丌丛丌且丁"sv, "internal void 万丆丌世丌丛丌且丁(LoadingTipsView 丁东丝丏东丁丐上丑, bool 丘丟三丂与丛丟丂丕 = false) { }"sv, ""sv, 9, -1},
+    {"PGCompany.ClanWarV2LoadingTipsController"sv, "method"sv, "丟业丏丁丛丅丆丂专"sv, "internal void 丟业丏丁丛丅丆丂专(LoadingTipsView 丒丘丑丑丅丌丂东东, bool 丙丆丝丒世丌丆丕业 = false) { }"sv, ""sv, 9, -1},
 }};
 }

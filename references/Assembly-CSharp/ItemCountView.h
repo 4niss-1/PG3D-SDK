@@ -22,11 +22,11 @@ inline constexpr std::array<Declaration, 20> declarations{{
     {"ItemCountView"sv, "field"sv, "ShowZeroAsFree"sv, "public bool ShowZeroAsFree; //Field offset: 0xDA"sv, ""sv, 15, 218},
     {"ItemCountView"sv, "field"sv, "ShowOnlyPartsIcon"sv, "public bool ShowOnlyPartsIcon; //Field offset: 0xDB"sv, ""sv, 16, 219},
     {"ItemCountView"sv, "method"sv, "ItemCountView"sv, "public ItemCountView() { }"sv, ""sv, 18, -1},
-    {"ItemCountView"sv, "method"sv, "一丑下世丕世业专丘"sv, "private void 一丑下世丕世业专丘() { }"sv, ""sv, 20, -1},
-    {"ItemCountView"sv, "method"sv, "丅万丘万丐丟丁丐下"sv, "private bool 丅万丘万丐丟丁丐下() { }"sv, ""sv, 22, -1},
-    {"ItemCountView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
-    {"ItemCountView"sv, "method"sv, "专上丙丆丐上丛上丏"sv, "private void 专上丙丆丐上丛上丏() { }"sv, ""sv, 26, -1},
-    {"ItemCountView"sv, "method"sv, "专上丙丆丐上丛上丏"sv, "internal void 专上丙丆丐上丛上丏(string 丘业丑丕丕丅丙与不) { }"sv, ""sv, 28, -1},
-    {"ItemCountView"sv, "method"sv, "且丑三丒万不丌上一"sv, "private void 且丑三丒万不丌上一() { }"sv, ""sv, 30, -1},
+    {"ItemCountView"sv, "method"sv, "万丙下丆东丈丁三一"sv, "private void 万丙下丆东丈丁三一() { }"sv, ""sv, 20, -1},
+    {"ItemCountView"sv, "method"sv, "万丙下丆东丈丁三一"sv, "internal void 万丙下丆东丈丁三一(string 丁业丞万丌丄丘丕上) { }"sv, ""sv, 22, -1},
+    {"ItemCountView"sv, "method"sv, "上丐丏三丘万丗丑三"sv, "private void 上丐丏三丘万丗丑三() { }"sv, ""sv, 24, -1},
+    {"ItemCountView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 26, -1},
+    {"ItemCountView"sv, "method"sv, "丝丑与丐且三三丕丒"sv, "private bool 丝丑与丐且三三丕丒() { }"sv, ""sv, 28, -1},
+    {"ItemCountView"sv, "method"sv, "丟丆丆丁丒下丞且一"sv, "private void 丟丆丆丁丒下丞且一() { }"sv, ""sv, 30, -1},
 }};
 }

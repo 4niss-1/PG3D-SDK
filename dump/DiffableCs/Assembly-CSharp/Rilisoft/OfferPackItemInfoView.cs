@@ -12,16 +12,16 @@ internal class OfferPackItemInfoView : MonoBehaviour
 
 		public <>c() { }
 
-		internal void 丘上丞丙丕丟丄丒不(UIPanel p) { }
+		internal void 丐丑下东丏丞七丙七(UIPanel p) { }
 
 	}
 
-	private Color 丞丐下东下丑丂丟业; //Field offset: 0x20
-	private Color 万下丕丒业丞丈不专; //Field offset: 0x30
-	private Color 七丌东七世丑业一丑; //Field offset: 0x40
-	private ArmoryInfoScreenController 丏丄丕丛丙一丐与丕; //Field offset: 0x50
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x58
-	private OfferItem 七丒上丅丅丑丁与东; //Field offset: 0x60
+	private Color 丟丕丌丟一丐丈丏与; //Field offset: 0x20
+	private Color 丅丏不丘丝丈与丛丑; //Field offset: 0x30
+	private Color 丁丌丙专丆丗丟丞不; //Field offset: 0x40
+	private ArmoryInfoScreenController 丝丁专丞丑丕丕丟丂; //Field offset: 0x50
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x58
+	private OfferItem 万丞丟丕丁丞丛丂东; //Field offset: 0x60
 	[SerializeField]
 	private GameObject _baseWindow; //Field offset: 0x68
 	[SerializeField]
@@ -37,7 +37,7 @@ internal class OfferPackItemInfoView : MonoBehaviour
 	[SerializeField]
 	private UILabel _partsCountLabel; //Field offset: 0x98
 
-	private UIBasicSprite 丄丄丑丄丟丌丗丛丙
+	private UIBasicSprite 丗三丟丗丞丕丝丛上
 	{
 		private get { } //Length: 107
 	}
@@ -46,14 +46,14 @@ internal class OfferPackItemInfoView : MonoBehaviour
 
 	public void Hide() { }
 
-	private void OnApplicationPause(bool 丐丂上丁丂万且且不) { }
+	private void OnApplicationPause(bool 七丟丄一三丆与丏不) { }
 
 	protected void OnDisable() { }
 
 	protected void OnEnable() { }
 
-	public void Show(OfferItem 丏丅丙丐丐丗业上丐) { }
+	public void Show(OfferItem 与且一丞丌丞丗且万) { }
 
-	private UIBasicSprite 丘下丛丕下丒丐丗丏() { }
+	private UIBasicSprite 下上丑且丗丟上上丆() { }
 
 }

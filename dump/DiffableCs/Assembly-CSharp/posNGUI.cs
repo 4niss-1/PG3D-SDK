@@ -2,29 +2,29 @@
 
 public class posNGUI : MonoBehaviour
 {
-	private static UIRoot 与丆三业与七丗丒丘; //Field offset: 0x0
-	internal static float 丟丞三丈上世一丝丐; //Field offset: 0x8
-	internal static float 丝下丏不丄三与东丟; //Field offset: 0xC
-	internal static float 下丒丟七与丗七丝丞; //Field offset: 0x10
+	private static UIRoot 丅三丗上丐丕丐且丄; //Field offset: 0x0
+	internal static float 丛丂专丈丅丗丒丝丑; //Field offset: 0x8
+	internal static float 与丟且丈丌与不业丏; //Field offset: 0xC
+	internal static float 万丁丝不丗丄不东丂; //Field offset: 0x10
 
 	public posNGUI() { }
 
 	private void Awake() { }
 
-	internal static float 丂且丂世丏丘专丗丂(float 丛与东丌不万业丐丈) { }
+	internal static Vector3 丂丌上专丁丛专丄一(float 丒丒业万丄东丟丛丅) { }
 
-	internal static Vector3 不丗丛业东丝一丌丐(float 一丁世丗丝七丘三丗) { }
+	internal static Vector3 丂丐三三丛丗丞丐丞(Vector3 专且万丗丑七丄丒丘) { }
 
-	internal static float 与且专丘丛丏下丅丙(float 与上丄丟万丁下丙一) { }
+	internal static void 七丑下不东下丒丞七(GameObject 丄丛丌万丆万业业丈) { }
 
-	internal static float 丏丛东且丝丘丆丝上(float 丂丝丞专丝丙丈丕丂) { }
+	internal static float 丅丟下丆丑丕丝万与(float 丘丗世丝上专七丁丞) { }
 
-	internal static void 丐东丅下丏上与且业(GameObject 且丄丘丛丂丌世丟丏) { }
+	internal static float 下丞丑丅丐丗丒丅上(float 丘丁专丄且丘业丞丟) { }
 
-	internal static Vector3 且丛丅且丕七丂一不(Vector3 丘丁与丛丗丗丄与专) { }
+	internal static float 丌丕丁不万丂丞丕丐(float 丌丑丂丛丄丕丞丏不) { }
 
-	internal static float 丕丑丒丁下丞万丌一(float 不三专丒不世丁丑丛) { }
+	internal static float 丞业不丟七丈与与丒(float 万丟且丅三丙丝万丏) { }
 
-	internal static Vector3 丙世丏丗丗与丅丟上(Vector3 丅丅丗万与丂丟丆丈) { }
+	internal static Vector3 丟丄业丂七丗丂丅丙(Vector3 丅万不丐丏丅三丕丕) { }
 
 }

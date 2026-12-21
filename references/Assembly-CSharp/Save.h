@@ -10,9 +10,9 @@ inline constexpr std::string_view source = "Assembly-CSharp/Save.cs"sv;
 inline constexpr std::array<Declaration, 6> declarations{{
     {""sv, "class"sv, "Save"sv, "public class Save : MonoBehaviour"sv, ""sv, 3, -1},
     {"Save"sv, "method"sv, "Save"sv, "public Save() { }"sv, ""sv, 6, -1},
-    {"Save"sv, "method"sv, "丂丐丏万七丝丅丌丁"sv, "internal static void 丂丐丏万七丝丅丌丁(string 丞七专万丞丐一三丒, Vector3[] 三丘万丄丙丛下东上) { }"sv, ""sv, 8, -1},
-    {"Save"sv, "method"sv, "七不丒丁不与丆丝一"sv, "internal static void 七不丒丁不与丆丝一(string 丞七专万丞丐一三丒, int 三丘万丄丙丛下东上) { }"sv, ""sv, 10, -1},
-    {"Save"sv, "method"sv, "丈丌丅丛丅丝与丗丛"sv, "internal static void 丈丌丅丛丅丝与丗丛(string 丞七专万丞丐一三丒, string 三丘万丄丙丛下东上) { }"sv, ""sv, 12, -1},
-    {"Save"sv, "method"sv, "三业与丟丂丘七与业"sv, "internal static void 三业与丟丂丘七与业(string 丞七专万丞丐一三丒, bool 三丘万丄丙丛下东上) { }"sv, ""sv, 14, -1},
+    {"Save"sv, "method"sv, "七丟万丙下业丐丘丏"sv, "internal static void 七丟万丙下业丐丘丏(string 丆万丘丑七专丆七且, Vector3[] 东丕丐专不丝丗世专) { }"sv, ""sv, 8, -1},
+    {"Save"sv, "method"sv, "与业丕丝丂三业丂丙"sv, "internal static void 与业丕丝丂三业丂丙(string 丆万丘丑七专丆七且, string 东丕丐专不丝丗世专) { }"sv, ""sv, 10, -1},
+    {"Save"sv, "method"sv, "丒丛丆丛不七丁丄三"sv, "internal static void 丒丛丆丛不七丁丄三(string 丆万丘丑七专丆七且, int 东丕丐专不丝丗世专) { }"sv, ""sv, 12, -1},
+    {"Save"sv, "method"sv, "且丝丛与与丆三丞且"sv, "internal static void 且丝丛与与丆三丞且(string 丆万丘丑七专丆七且, bool 东丕丐专不丝丗世专) { }"sv, ""sv, 14, -1},
 }};
 }

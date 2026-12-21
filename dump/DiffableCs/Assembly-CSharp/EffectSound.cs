@@ -2,7 +2,7 @@
 
 public class EffectSound
 {
-	public 丑不七丐万三业七丟 Effect; //Field offset: 0x10
+	public 丟丐丐东三丙丏丛丗 Effect; //Field offset: 0x10
 	public AudioClip Sound; //Field offset: 0x18
 
 	public EffectSound() { }

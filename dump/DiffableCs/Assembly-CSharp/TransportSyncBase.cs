@@ -2,11 +2,11 @@
 
 internal abstract class TransportSyncBase : VTableHolder
 {
-	internal static bool 丁丟丕丝丞丅丘丞东; //Field offset: 0x0
-	protected bool 丘与丂丙下一丘丟丝; //Field offset: 0x30
-	protected NetworkChunkAgent 丗丐丝丅与丗且七丒; //Field offset: 0x38
+	internal static bool 丘丗三丈丙丐丈业丄; //Field offset: 0x0
+	protected bool 丏丁上丑丒丕丗丐丟; //Field offset: 0x30
+	protected NetworkChunkAgent 丒丐丛业东丙丒丐不; //Field offset: 0x38
 
-	internal abstract PhotonView 丞万丙业丄丂丕丄三
+	internal abstract PhotonView 丕丏丁上丝三丆丞且
 	{
 		internal get { } //Length: 0
 	}
@@ -19,10 +19,10 @@ internal abstract class TransportSyncBase : VTableHolder
 
 	protected override void OnDestroy() { }
 
-	protected override void 丈丆丁下专丘且丈丛(int 丄东上丄丏东丟下丑) { }
+	internal abstract PhotonView 与丟一丆下丑丆专上() { }
 
-	internal abstract void 不丑上三东丝一一丈(丐下丏丘三丙上三三 一丐丈世丐世丙丙一 = null) { }
+	internal abstract void 专丕丂万丆丘丘丌上(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅 = null) { }
 
-	internal abstract PhotonView 丑丝丕丅业丞丈七丟() { }
+	protected override void 丞丅丏丙与丙丁丂东(int 丒不丐丗丞丕丝丞三) { }
 
 }

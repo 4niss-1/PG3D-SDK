@@ -28,23 +28,23 @@ internal class EventCenterEntryBaseView : PGBehaviour
 	protected GameObject _notificationSign; //Field offset: 0xA8
 	[SerializeField]
 	protected UILabel _notificationText; //Field offset: 0xB0
-	private List<GameObject> 且且世丕不丆丗丙专; //Field offset: 0xB8
-	private 丝丁丐世上丟下丁丙 丆一丟不丛丗丟丙丁; //Field offset: 0xC0
-	private 丑丛丏三丏丅丁丏丑 丛丞不丟丈丗专丆丛; //Field offset: 0xC8
-	private List<EventCenterEntryViewComponentBase> 丟丄上丕三一丝下丛; //Field offset: 0xD0
-	private 丁丂丌世丆丆丞专丈 丁一万上业丗丈世下; //Field offset: 0xD8
+	private List<GameObject> 专丟丛七上东东丑丆; //Field offset: 0xB8
+	private 丗丑丆东丑世不丆丛 丗且丄丛上丂丌一下; //Field offset: 0xC0
+	private 丟三丂业与业东丁丟 丒七丅丝世丙丕且下; //Field offset: 0xC8
+	private List<EventCenterEntryViewComponentBase> 东三与不丒下丁下丒; //Field offset: 0xD0
+	private 丟丛万丏三丞丄丌丅 丒丘丆世丄且业下不; //Field offset: 0xD8
 
-	internal 丁丂丌世丆丆丞专丈 丁丂丌世丆丆丞专丈
-	{
-		internal get { } //Length: 8
-	}
-
-	internal UIWidget 丏三丈丅丙丝下丂丕
+	internal UIWidget 上丄丘丘丟丐丈不丛
 	{
 		internal get { } //Length: 5
 	}
 
-	internal List<EventCenterEntryViewComponentBase> 业丒丝丙七不七丏丈
+	internal List<EventCenterEntryViewComponentBase> 丐与丄丆世七丄丝丂
+	{
+		internal get { } //Length: 8
+	}
+
+	internal 丟丛万丏三丞丄丌丅 丟丛万丏三丞丄丌丅
 	{
 		internal get { } //Length: 8
 	}
@@ -57,26 +57,28 @@ internal class EventCenterEntryBaseView : PGBehaviour
 
 	public override void U_ToEventCenter() { }
 
-	private void 丂下一丆丗且丁业丛() { }
+	private void 丁丙万且丌世丐专丝() { }
 
-	internal UIWidget 丂丌丏丁丞且丝丑丏() { }
+	internal static void 不丅东丛丕丂七丒且(List<GameObject> 业丌下丏一专业丝丁, GameObject 丐丒丂丈上丆丒专专, bool 下丑东且东丞下丂丒) { }
 
-	internal 丁丂丌世丆丆丞专丈 七上丈丄业丒丙世丈() { }
+	private void 丏丕丘丌丕丆丒且丝(GameObject 丐丒丂丈上丆丒专专) { }
 
-	internal List<EventCenterEntryViewComponentBase> 丏丅三丒东上世一丌() { }
+	private void 丐丅东世丑七且丁丈() { }
 
-	internal override void 丒丁万丄与丕一专丆() { }
+	private void 丐丐一专丄世三丒万() { }
 
-	private void 丗丝世丞丌且丙丗丆() { }
+	private void 丒三丅丂一上丌万丄() { }
 
-	private void 且丄丑丝丙丒一不丙() { }
+	internal override void 丒丝专下专丐丛丛专() { }
 
-	internal override void 世丅专与且万丌丗七(丁丂丌世丆丆丞专丈 丗业丄业世丈丙世七) { }
+	internal 丟丛万丏三丞丄丌丅 丕丛业丟丆丟丄东且() { }
 
-	private void 丘与丒丝丗丐东东丒(GameObject 丗丞丑丒一丁丁不下) { }
+	internal override void 丘丅业丅不丑丟丗丟(丟丛万丏三丞丄丌丅 丐丟丑丈丆丕丄业三) { }
 
-	private void 丙丑丑与丄且东丄不() { }
+	private void 业丅万专丌专下且丛() { }
 
-	private void 东不且万丄丟东世丛() { }
+	internal List<EventCenterEntryViewComponentBase> 东丘专东丅三丙一一() { }
+
+	internal UIWidget 丟丟上丐一丆丟万三() { }
 
 }

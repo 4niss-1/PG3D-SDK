@@ -9,7 +9,7 @@ internal sealed class ArsenalNestButton : PGBehaviour
 	[SerializeField]
 	private TimerUI timerUi; //Field offset: 0x60
 
-	private bool 丅丐丛丛丞丟万丆丕
+	private bool 世丙丑丆丅丌万丟下
 	{
 		private get { } //Length: 290
 	}
@@ -20,8 +20,8 @@ internal sealed class ArsenalNestButton : PGBehaviour
 
 	public void U_OnPress() { }
 
-	private bool 上丘丞丝下丝且丏丌() { }
+	private bool 万丈业不丄且专且丟() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

@@ -3,7 +3,7 @@
 internal sealed class NotificationController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈不丘丁丟丞与丂丅 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丌不丘万丘丟业专 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class NotificationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丈不丘丁丟丞与丂丅(int <>1__state) { }
+		public 丌丌不丘万丘丟业专(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class NotificationController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丗下丄丅专丕丛丛上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丕下丁丐丏万丕丟 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -60,7 +60,7 @@ internal sealed class NotificationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丗下丄丅专丕丛丛上(int <>1__state) { }
+		public 世丕下丁丐丏万丕丟(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -78,31 +78,29 @@ internal sealed class NotificationController : MonoBehaviour
 
 	}
 
-	private const string 不丘丙丁丂丗一丁丘; //Field offset: 0x0
-	internal static bool 丞丟丈丛一下丁专丟; //Field offset: 0x0
-	internal static float 丐丕与丑万丒丌丆丞; //Field offset: 0x4
-	internal static NotificationController 上业三三专丝世业世; //Field offset: 0x8
-	private static bool 丙专业丈丌三丌丆丗; //Field offset: 0x10
-	private readonly List<Int32> 东丑三丌丁下且东丌; //Field offset: 0x20
-	public bool pauserTemp; //Field offset: 0x28
-	private float 且与丆一丒丌业丒业; //Field offset: 0x2C
-	private float 世丆东丌与且世丞丄; //Field offset: 0x30
-	public float savedPlayTime; //Field offset: 0x34
-	public float savedPlayTimeInMatch; //Field offset: 0x38
+	internal static bool 丞三丂丆丏世且丝丑; //Field offset: 0x0
+	internal static float 丈丅世丟丐丘丞丟世; //Field offset: 0x4
+	internal static NotificationController 三丄丌丛丏丅与丗丏; //Field offset: 0x8
+	private static bool 丅丄丅七东东与万丐; //Field offset: 0x10
+	public bool pauserTemp; //Field offset: 0x20
+	private float 丅丈丄一万业丟丆丁; //Field offset: 0x24
+	private float 丝丑不丅东专丆丄世; //Field offset: 0x28
+	public float savedPlayTime; //Field offset: 0x2C
+	public float savedPlayTimeInMatch; //Field offset: 0x30
 
-	public float 与丌东且丈丕下与丗
-	{
-		 get { } //Length: 11
-	}
-
-	public float 与丒东专丄且丏丛万
-	{
-		 get { } //Length: 11
-	}
-
-	internal static bool 丒与丕丑丑东丁丁丐
+	internal static bool 上丙丐丒业不丕丅丝
 	{
 		internal get { } //Length: 55
+	}
+
+	public float 丒丐且丕丅丟且业丐
+	{
+		 get { } //Length: 11
+	}
+
+	public float 丒丛丘丄业下丝丕且
+	{
+		 get { } //Length: 11
 	}
 
 	public NotificationController() { }
@@ -111,8 +109,7 @@ internal sealed class NotificationController : MonoBehaviour
 
 	public float get_currentPlayTimeMatch() { }
 
-	[IteratorStateMachine(typeof(丈不丘丁丟丞与丂丅))]
-	private IEnumerator OnApplicationPause(bool 丐与丄丏丑不丐业与) { }
+	private void OnDestroy() { }
 
 	public void SaveTimeValues() { }
 
@@ -120,13 +117,18 @@ internal sealed class NotificationController : MonoBehaviour
 
 	private void Update() { }
 
-	internal static bool 丅丄丅业丂丕丌丝丌() { }
+	private void 丆七上且不上丏世丟() { }
 
-	private void 丅世丑丞与丗丌丗一() { }
+	private void 丆三丙东上丘丗万丗(bool 丆丕一丕丗不且丟三) { }
 
-	[IteratorStateMachine(typeof(丗下丄丅专丕丛丛上))]
-	private IEnumerator 且丑丒丁丙丕三丙丑() { }
+	[IteratorStateMachine(typeof(世丕下丁丐丏万丕丟))]
+	private IEnumerator 丏三世丙三丈丑丈丑() { }
 
-	internal static void 丝丏下七丛丆东丗丗() { }
+	internal static bool 世上不丂丑丙东万东() { }
+
+	[IteratorStateMachine(typeof(丌丌不丘万丘丟业专))]
+	private IEnumerator 丙丐丄不丁丅丒专丛(bool 丆丕一丕丗不且丟三) { }
+
+	internal static void 业上丆丘丝丛丒丐七() { }
 
 }

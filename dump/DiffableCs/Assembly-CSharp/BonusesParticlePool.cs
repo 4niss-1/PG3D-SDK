@@ -5,7 +5,7 @@ internal class BonusesParticlePool : MonoBehaviour
 	private class BonusesParticlePoolItem
 	{
 		[SerializeField]
-		internal 丈丆上丟三丘上丁不 typeBonus; //Field offset: 0x10
+		internal 三三丈丄专丁丌丅丐 typeBonus; //Field offset: 0x10
 		[SerializeField]
 		internal ParticleBonuse[] particles; //Field offset: 0x18
 
@@ -13,15 +13,15 @@ internal class BonusesParticlePool : MonoBehaviour
 
 	}
 
-	private static BonusesParticlePool 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
+	private static BonusesParticlePool 丏世丑丌且丂业丒世; //Field offset: 0x0
 	[SerializeField]
 	private BonusesParticlePoolItem[] pool; //Field offset: 0x20
 	[SerializeField]
 	[Tooltip("0 - Ammo, 1 - Health, 2 - Armor")]
 	private ParticleBonuse[] prefabs; //Field offset: 0x28
-	private Int32[] 东三丑丗丟丟丑丘与; //Field offset: 0x30
+	private Int32[] 丄三东丂丘丅丅丄一; //Field offset: 0x30
 
-	internal static BonusesParticlePool 丑一三丏不丞上丅万
+	internal static BonusesParticlePool 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 286
 	}
@@ -32,10 +32,10 @@ internal class BonusesParticlePool : MonoBehaviour
 
 	private void Awake() { }
 
-	internal void 上丟业丂丙丆丞丄下(int 丐丄丈业丆七丆不丕, Player_move_c 一丐丈世丐世丙丙一) { }
+	internal static BonusesParticlePool 专丅丈丅丗七一丕丛() { }
 
-	internal static BonusesParticlePool 丌丗丆丌不丑丝世下() { }
+	internal void 丕丆与丗下且下且丅(int 丟丆丆丐丝丙万丑且, Player_move_c 且丈丂下万专丆丅丅) { }
 
-	private void 且丆丅业丒丙专世丙(int 丐丄丈业丆七丆不丕, out ParticleBonuse 业东丈三丑丒丗丟丏) { }
+	private void 丙丆丝东丂丌丑且世(int 丟丆丆丐丝丙万丑且, out ParticleBonuse 且丑上一三丐丌丏七) { }
 
 }

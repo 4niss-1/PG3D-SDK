@@ -10,8 +10,8 @@ inline constexpr std::string_view source = "Assembly-CSharp/GEGuiObjectApplyer.c
 inline constexpr std::array<Declaration, 5> declarations{{
     {""sv, "class"sv, "GEGuiObjectApplyer"sv, "public class GEGuiObjectApplyer : GEGuiApplyer"sv, ""sv, 3, -1},
     {"GEGuiObjectApplyer"sv, "field"sv, "loadDefault"sv, "public bool loadDefault; //Field offset: 0x68"sv, ""sv, 5, 104},
-    {"GEGuiObjectApplyer"sv, "field"sv, "与丟丕三丈三丙与丆"sv, "internal GameObject 与丟丕三丈三丙与丆; //Field offset: 0x70"sv, ""sv, 6, 112},
+    {"GEGuiObjectApplyer"sv, "field"sv, "三丏不丈丐不丙丅丘"sv, "internal GameObject 三丏不丈丐不丙丅丘; //Field offset: 0x70"sv, ""sv, 6, 112},
     {"GEGuiObjectApplyer"sv, "method"sv, "GEGuiObjectApplyer"sv, "public GEGuiObjectApplyer() { }"sv, ""sv, 8, -1},
-    {"GEGuiObjectApplyer"sv, "method"sv, "世且不丕丟万世丐三"sv, "internal virtual bool 世且不丕丟万世丐三() { }"sv, ""sv, 10, -1},
+    {"GEGuiObjectApplyer"sv, "method"sv, "丆丗丛上丝丆丞下丅"sv, "internal virtual bool 丆丗丛上丝丆丞下丅() { }"sv, ""sv, 10, -1},
 }};
 }

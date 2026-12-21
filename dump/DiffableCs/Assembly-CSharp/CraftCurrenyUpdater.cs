@@ -11,6 +11,6 @@ public class CraftCurrenyUpdater : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 业三丞丕丛丆东下下() { }
+	private void 丈丗丆丈下丛丙丙业() { }
 
 }

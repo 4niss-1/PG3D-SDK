@@ -6,16 +6,16 @@ internal class ThirdPersonAnimationWrapper : MonoBehaviour
 	public Renderer[] playerRenderers; //Field offset: 0x28
 	[SerializeField]
 	internal visibleObjPhoton visObj; //Field offset: 0x30
-	private bool 丕丁丞丄业与丞万且; //Field offset: 0x38
-	private bool 世丑丞专万丘丕万三; //Field offset: 0x39
+	private bool 且上丌丛上丘丗丂与; //Field offset: 0x38
+	private bool 丞丁丄丝丐丏东专上; //Field offset: 0x39
 
-	public float 丕丞丂三专世丌丘不
+	public float 丙与丟丒且丞三丒丛
 	{
 		 get { } //Length: 71
 		 set { } //Length: 87
 	}
 
-	public bool 业丞丑且丁一丄与万
+	public bool 丞丌丒丈丑一丕丛丌
 	{
 		 get { } //Length: 5
 		 set { } //Length: 91
@@ -29,9 +29,9 @@ internal class ThirdPersonAnimationWrapper : MonoBehaviour
 
 	public void Revive() { }
 
-	public void set_isGrounded(bool 丞丟丙丅下万丒丙七) { }
+	public void set_isGrounded(bool 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_VelocityMagnitude(float 丞丟丙丅下万丒丙七) { }
+	public void set_VelocityMagnitude(float 丒丂丐丘丂三丅丐丕) { }
 
 	private void Start() { }
 

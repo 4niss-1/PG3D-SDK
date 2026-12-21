@@ -14,8 +14,8 @@ inline constexpr std::array<Declaration, 9> declarations{{
     {"SetChatLabelController"sv, "field"sv, "reasonSprite"sv, "public UITexture reasonSprite; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"SetChatLabelController"sv, "field"sv, "reasonSprite2"sv, "public UISprite reasonSprite2; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"SetChatLabelController"sv, "method"sv, "SetChatLabelController"sv, "public SetChatLabelController() { }"sv, ""sv, 10, -1},
-    {"SetChatLabelController"sv, "method"sv, "SetChatLabelText"sv, "public void SetChatLabelText(string 丄丗万丛丙丈业丘丄, int 与丕丂且丁与七三丄, string 上一丒丌下丗丏万丘, string 且丛上不丛丐三丛世, int 丞丐世丟三一一与丈, string 丐丏丐丏丈业三丛与, Color 丘东专丑七丗丌业世) { }"sv, ""sv, 12, -1},
-    {"SetChatLabelController"sv, "method"sv, "丑上丟业丅丏上下且"sv, "internal void 丑上丟业丅丏上下且(专丂丛丈七丆丅三丘 丟东东丟丗丛丝世丐) { }"sv, ""sv, 14, -1},
-    {"SetChatLabelController"sv, "method"sv, "丕与业丂与丌丌丗上"sv, "private string 丕与业丂与丌丌丗上(string 丕万世丒专丄业不丝) { }"sv, ""sv, 16, -1},
+    {"SetChatLabelController"sv, "method"sv, "SetChatLabelText"sv, "public void SetChatLabelText(string 七丐丕丏丛丁丙丏万, int 丕万丝丞丙丆与专不, string 丗业丐七三丞丈丅丆, string 丝丄丂丕丂七丕下与, int 三业不丝丞且丅丂世, string 万丅丞与丟上专丄一, Color 丌丆丗丙专丄东与丕) { }"sv, ""sv, 12, -1},
+    {"SetChatLabelController"sv, "method"sv, "丏不业丌丈下专丈丛"sv, "private string 丏不业丌丈下专丈丛(string 丛丞七不上丘丒丆上) { }"sv, ""sv, 14, -1},
+    {"SetChatLabelController"sv, "method"sv, "世上丗业丆丌丛丅上"sv, "internal void 世上丗业丆丌丛丅上(丕三东且丝丂三上专 与丏丂万一丌不万丂) { }"sv, ""sv, 16, -1},
 }};
 }

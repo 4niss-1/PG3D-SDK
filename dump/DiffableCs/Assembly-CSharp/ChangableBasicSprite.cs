@@ -21,6 +21,6 @@ public class ChangableBasicSprite
 
 	private bool get_isSprite() { }
 
-	public void 丒上丂丑不三丗东丁() { }
+	public void 丟丗万丛丙下东七丁() { }
 
 }

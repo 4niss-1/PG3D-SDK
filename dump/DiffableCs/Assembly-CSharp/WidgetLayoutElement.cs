@@ -4,9 +4,9 @@ internal sealed class WidgetLayoutElement : MonoBehaviour
 {
 	[SerializeField]
 	private WidgetLayout widgetLayout; //Field offset: 0x20
-	private Vector2 一丐丛万一丛东与丞; //Field offset: 0x28
-	private bool 三丟专丌丟丆一丆丄; //Field offset: 0x30
-	private UIWidget 丛且丞七丈丑七东业; //Field offset: 0x38
+	private Vector2 丟上一丗丙丆丆丒业; //Field offset: 0x28
+	private bool 丘丕丌世七万丌下丐; //Field offset: 0x30
+	private UIWidget 丆世丂丐一上丌丛丐; //Field offset: 0x38
 
 	public WidgetLayoutElement() { }
 
@@ -18,6 +18,6 @@ internal sealed class WidgetLayoutElement : MonoBehaviour
 
 	private void Update() { }
 
-	internal void 丐丛丑专上丗丐丟丘() { }
+	internal void 丟丞一七七下与丙与() { }
 
 }

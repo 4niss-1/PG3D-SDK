@@ -15,6 +15,6 @@ internal sealed class ActivateOrActivateOnKillDamageableObject : PGBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丂丏丂丙丟丒丈丟丐() { }
+	private void 且与丟上七丗万丈且() { }
 
 }

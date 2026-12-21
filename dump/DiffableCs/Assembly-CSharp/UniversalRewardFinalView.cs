@@ -3,9 +3,9 @@
 internal sealed class UniversalRewardFinalView : PGBehaviour
 {
 	[CompilerGenerated]
-	private Action 丈丆丛下下丞丅下且; //Field offset: 0x50
+	private Action 下三丐丄七万丞丘丆; //Field offset: 0x50
 	[CompilerGenerated]
-	private Action 丗丗丐丈丗丅业上一; //Field offset: 0x58
+	private Action 丆丄业世丐三七丅丅; //Field offset: 0x58
 	[SerializeField]
 	private ItemRewardListViewScrolled rewardListView; //Field offset: 0x60
 	[SerializeField]
@@ -23,7 +23,7 @@ internal sealed class UniversalRewardFinalView : PGBehaviour
 	[SerializeField]
 	private GameObject state_Finished; //Field offset: 0x98
 
-	internal event Action 丈丆丛下下丞丅下且
+	internal event Action 丆丄业世丐三七丅丅
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -31,7 +31,7 @@ internal sealed class UniversalRewardFinalView : PGBehaviour
 		internal remove { } //Length: 158
 	}
 
-	internal event Action 丗丗丐丈丗丅业上一
+	internal event Action 下三丐丄七万丞丘丆
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -45,24 +45,24 @@ internal sealed class UniversalRewardFinalView : PGBehaviour
 
 	private void OnEnable() { }
 
-	public void Setup(下丒丏丘东万专丙且 丛丁丐与与丞丏丄东) { }
+	public void Setup(丂万丏上三丕东东丗 丒丝世丘丐上丝丕丂) { }
+
+	private void 七丏丈丐三丟丞丝丅(丈丛业一业与丅丘三 不丌丝东业丐不丞丅) { }
 
 	[CompilerGenerated]
-	internal void 丂上不丕丛不上丅丐(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丄与丂丏丄万与丐丈(Action 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丄世丏且上丏丛丐丄(不丟丄三丞丑丛丏丘 三丕丝丈丞丟丞丂与) { }
-
-	private void 丆丑丏丑丄丁丗东丌(不丟丄三丞丑丛丏丘 与丟丒下上世丒丗上) { }
+	private void 丅丕万丟丞丆丐丕丈() { }
 
 	[CompilerGenerated]
-	internal void 与丁不丛丙丆一万丁(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 且与下三丒丞业丏且() { }
+	internal void 丌丄专下丏且丘与丆(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丞丂业不丒丆丗与丛(Action 丞丟丙丅下万丒丙七) { }
+	internal void 不不下丑丞七不丞万(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丟丐丒丘丄丝丆丟丟(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丗丄专丛丘丄三丒下(Action 丒丂丐丘丂三丅丐丕) { }
+
+	private void 业专不丄下丝与丆丛(丈丛业一业与丅丘三 丙七丛七丞一业万丄) { }
 
 }

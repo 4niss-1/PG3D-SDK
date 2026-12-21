@@ -2,8 +2,8 @@
 
 internal sealed class DevelopTildeCheck : PGBehaviour
 {
-	private GameObject 三万丞丟丕丗与丂丁; //Field offset: 0x50
-	private GameObject 丝丝丆丅丅一丄下丞; //Field offset: 0x58
+	private GameObject 丂丝丞业万丈不专丅; //Field offset: 0x50
+	private GameObject 丝丅七丁丂不丗丐丁; //Field offset: 0x58
 
 	public DevelopTildeCheck() { }
 

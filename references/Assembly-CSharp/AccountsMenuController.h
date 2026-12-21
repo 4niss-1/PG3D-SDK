@@ -14,9 +14,9 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"AccountsMenuController"sv, "field"sv, "_amazonAccountItem"sv, "private GameObject _amazonAccountItem; //Field offset: 0x30"sv, "[SerializeField]"sv, 10, 48},
     {"AccountsMenuController"sv, "field"sv, "_huaweiAccountItem"sv, "private GameObject _huaweiAccountItem; //Field offset: 0x38"sv, "[SerializeField]"sv, 12, 56},
     {"AccountsMenuController"sv, "field"sv, "_steamAccountItem"sv, "private GameObject _steamAccountItem; //Field offset: 0x40"sv, "[SerializeField]"sv, 14, 64},
-    {"AccountsMenuController"sv, "field"sv, "专丕三丈丕丒丐丏丛"sv, "private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x48"sv, ""sv, 15, 72},
+    {"AccountsMenuController"sv, "field"sv, "一东世丑下丈丑丐丁"sv, "private bool 一东世丑下丈丑丐丁; //Field offset: 0x48"sv, ""sv, 15, 72},
     {"AccountsMenuController"sv, "method"sv, "AccountsMenuController"sv, "public AccountsMenuController() { }"sv, ""sv, 17, -1},
     {"AccountsMenuController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 19, -1},
-    {"AccountsMenuController"sv, "method"sv, "丗丁丟上丞丞丞丁丕"sv, "private void 丗丁丟上丞丞丞丁丕() { }"sv, ""sv, 21, -1},
+    {"AccountsMenuController"sv, "method"sv, "三丄万且与七七丞专"sv, "private void 三丄万且与七七丞专() { }"sv, ""sv, 21, -1},
 }};
 }

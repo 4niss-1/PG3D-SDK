@@ -5,7 +5,7 @@ public class GuiElement : GuiElementBase
 	[SerializeField]
 	private string _showOnScene; //Field offset: 0x30
 
-	public virtual bool 丞丑不丂丝丟丒东七
+	public virtual bool 丗世丑丛下丁丑丐丌
 	{
 		 get { } //Length: 35
 	}
@@ -18,12 +18,12 @@ public class GuiElement : GuiElementBase
 
 	protected virtual void Start() { }
 
-	private void 一丏丈丟东三丌丌丐(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }
+	private void 丏丄丛丄丕丕万世丂(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
 
-	protected virtual void 丁丌丌且万丅丁丏丆() { }
+	private void 丏上丝世专丂丆下丟(丅上且丆业不丅丛东 一东丝三丂丞丟东七) { }
 
-	protected virtual void 丂丟丐业七丏丟丆不() { }
+	protected virtual void 且与丏丞丏与丗丈丕() { }
 
-	private void 丛丗丄丂丗丒丌丈与(上丕丞丒丄丈专专丏 丕与七丝且丞丒三丟) { }
+	protected virtual void 丝业丒与丗业世世丄() { }
 
 }

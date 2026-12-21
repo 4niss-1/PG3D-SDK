@@ -13,6 +13,6 @@ inline constexpr std::array<Declaration, 6> declarations{{
     {"PGCompany.MainStore.MainStoreABTestSection"sv, "field"sv, "_headerBackgroundsTagSpecificObject"sv, "private TagSpecificObject _headerBackgroundsTagSpecificObject; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.MainStore.MainStoreABTestSection"sv, "field"sv, "_timer"sv, "private TimerUI _timer; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
     {"PGCompany.MainStore.MainStoreABTestSection"sv, "method"sv, "MainStoreABTestSection"sv, "public MainStoreABTestSection() { }"sv, ""sv, 12, -1},
-    {"PGCompany.MainStore.MainStoreABTestSection"sv, "method"sv, "世丅专与且万丌丗七"sv, "internal void 世丅专与且万丌丗七(万丐东丗下世丅丗丄 丁丝丞万与七东下不) { }"sv, ""sv, 14, -1},
+    {"PGCompany.MainStore.MainStoreABTestSection"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "internal void 丘丅业丅不丑丟丗丟(下丐东丄丝上丄丅丌 丆专丝丒丞丙丄下丌) { }"sv, ""sv, 14, -1},
 }};
 }

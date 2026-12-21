@@ -9,7 +9,7 @@ public class BannerBalanceChange090818 : MonoBehaviour
 	public GameObject tapAnywhereToClose; //Field offset: 0x40
 	public GameObject button; //Field offset: 0x48
 	public GameObject rewardContainer; //Field offset: 0x50
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x58
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x58
 
 	public BannerBalanceChange090818() { }
 
@@ -19,8 +19,8 @@ public class BannerBalanceChange090818 : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	private void 丄丂与丅一丁万丈丞() { }
+	private void 业与丙万丝上东世丌() { }
 
-	private void 丅三丏丂且丘丒丁丘() { }
+	private void 东下不与丌丛世丗下() { }
 
 }

@@ -6,24 +6,24 @@ internal sealed class USPViewComponentConstructableAds : SPViewComponentBase
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<丒丗不且世丈不丒丛> <>9__11_0; //Field offset: 0x8
+		public static Predicate<丒专丈一丑不丛丐丅> <>9__11_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool 丙丆丅丑上丝丆丛丄(丒丗不且世丈不丒丛 x) { }
+		internal bool 丙与七东丗上上丝世(丒专丈一丑不丛丐丅 x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丒与丟丝丕世丏丕与
+	private sealed class 七丁一下三丑丐丆丅
 	{
 		public int promotionIndex; //Field offset: 0x10
 
-		public 丒与丟丝丕世丏丕与() { }
+		public 七丁一下三丑丐丆丅() { }
 
-		internal bool 与丗且丆东丈丏下三(上丈丏丁丗三丑世丑 pr) { }
+		internal bool 丟专业业丏不三丙七(上东下丑三丂丈丗三 pr) { }
 
 	}
 
@@ -39,7 +39,7 @@ internal sealed class USPViewComponentConstructableAds : SPViewComponentBase
 	private WidgetLayout adsCountLayout; //Field offset: 0x78
 	[SerializeField]
 	private UIProgressBar adsCountProgressBar; //Field offset: 0x80
-	private 丏丝丅专丆丕丆专丄 丟上世丒丅七专丏丙; //Field offset: 0x88
+	private 丑世丆七丁丕丕丁不 世一丒丆丒三丐丝七; //Field offset: 0x88
 
 	public USPViewComponentConstructableAds() { }
 
@@ -47,10 +47,10 @@ internal sealed class USPViewComponentConstructableAds : SPViewComponentBase
 
 	private void OnEnable() { }
 
-	public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }
+	public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }
 
-	private void 一丛丘不与不丒与丁(丏丝丅专丆丕丆专丄 上业三三专丝世业世) { }
+	private void 丏丒上且上不不丌专(丑世丆七丁丕丕丁不 三丄丌丛丏丅与丗丏) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丒丝专下专丐丛丛专() { }
 
 }

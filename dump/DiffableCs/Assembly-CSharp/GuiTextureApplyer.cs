@@ -5,24 +5,24 @@ public class GuiTextureApplyer : GuiApplyer
 	[HideInInspector]
 	[SerializeField]
 	private UIBasicSprite ressiver; //Field offset: 0x30
-	private Texture 不丏一世七一丂丐丁; //Field offset: 0x38
-	private bool 不丘丂丏丑丅丒丌一; //Field offset: 0x40
-	private string 丛丞丘丞三且丘世丝; //Field offset: 0x48
+	private Texture 业丈一丛丏丏丞丐丂; //Field offset: 0x38
+	private bool 东三丕丁万且丝丙与; //Field offset: 0x40
+	private string 丞丕丅丆且丆丙丅丟; //Field offset: 0x48
 
 	public GuiTextureApplyer() { }
 
-	protected virtual void 丁一丟丁不丙丙七丗() { }
+	internal virtual bool 丆丗丛上丝丆丞下丅() { }
 
-	internal string 丆且丐丑丛丙丏丏专() { }
+	internal string 丈一丆丆丁一世丄三() { }
 
-	internal Texture 与与世丘丙万丟丄一() { }
+	internal void 三丘一与丞丅丕丄丄(Texture 三不世丛丟丄丘专丙) { }
 
-	internal virtual bool 丗丆丅且不下东丛丞() { }
+	internal Texture 与下丙丆与且与丆东() { }
 
-	internal void 且不不丙专上丆丁丈(Texture 丈丐丑业丘东丆不丒) { }
+	protected virtual void 且七丗丄丆丆专丐丏() { }
 
-	internal virtual void 世丅专与且万丌丗七(GuiApplyersGroup 丌下三丟丁三丕丛丌) { }
+	internal virtual void 丘丅业丅不丑丟丗丟(GuiApplyersGroup 下丝不丗丄丈丄七三) { }
 
-	internal virtual bool 世且不丕丟万世丐三() { }
+	internal virtual bool 丞丐业丒万且丐上丄() { }
 
 }

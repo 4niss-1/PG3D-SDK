@@ -1,27 +1,27 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(UIButton))]
 [RequireComponent(typeof(ButtonHandler))]
+[RequireComponent(typeof(UIButton))]
 public class LoadingButton : MonoBehaviour
 {
 	[SerializeField]
 	private bool autoLock; //Field offset: 0x20
-	private UIButton 丐丘丂一丈丁丞丈三; //Field offset: 0x28
+	private UIButton 上丟世丐丞且丏丅丏; //Field offset: 0x28
 	[SerializeField]
 	private GameObject hideObject; //Field offset: 0x30
 	[SerializeField]
 	private GameObject loadingObject; //Field offset: 0x38
-	private bool 上丝上丏丟丑万丘丂; //Field offset: 0x40
+	private bool 东丕与丒丅不丟丈上; //Field offset: 0x40
 
-	public bool 三世丅丂丝万上丗世
+	public UIButton 丑丈丈丂丄丟东丁丄
+	{
+		 get { } //Length: 141
+	}
+
+	public bool 丛下丐丈丐不丁丞东
 	{
 		 get { } //Length: 5
 		 set { } //Length: 307
-	}
-
-	public UIButton 丑丑东且上不丅丛丙
-	{
-		 get { } //Length: 141
 	}
 
 	public LoadingButton() { }
@@ -32,9 +32,9 @@ public class LoadingButton : MonoBehaviour
 
 	public bool get_Pressed() { }
 
-	public void set_Pressed(bool 丞丟丙丅下万丒丙七) { }
+	public void set_Pressed(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丂丕世丑丐丌丆丙七(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	private void 世业丘丆丁下三丘丐(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 }

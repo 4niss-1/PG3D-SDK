@@ -20,8 +20,8 @@ public sealed class PanelWithLeagueButtons : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 三丌丙丗万下丂丒东() { }
+	private void 三且业丗东丁丈世丅() { }
 
-	private void 丌业丒丌丄丂上七丂() { }
+	private void 丟丏一丐业丞且业东() { }
 
 }

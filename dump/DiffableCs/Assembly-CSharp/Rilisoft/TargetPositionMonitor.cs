@@ -2,27 +2,27 @@ namespace Rilisoft;
 
 public class TargetPositionMonitor : MonoBehaviour
 {
-	private readonly List<Vector3> 丕丑丆丝丞世丞丕丞; //Field offset: 0x20
-	private float 丗专丂且七世与七丒; //Field offset: 0x28
-	private int 丘丑下不丒三丆世丘; //Field offset: 0x2C
+	private readonly List<Vector3> 且丂一丄世丂丏下万; //Field offset: 0x20
+	private float 丗丑丅七丂丁与丛丑; //Field offset: 0x28
+	private int 丁丈业丟万丁下下丘; //Field offset: 0x2C
 	[CompilerGenerated]
-	private float <丌丟万丁业丏丌丁业>k__BackingField; //Field offset: 0x30
+	private float <丟东世与业丈东丘丁>k__BackingField; //Field offset: 0x30
 	[CompilerGenerated]
-	private float <三丗丒丏丒丒且世丌>k__BackingField; //Field offset: 0x34
+	private float <业业下丈丝丛丆丞三>k__BackingField; //Field offset: 0x34
 	[CompilerGenerated]
-	private bool <不丄三丂不丌丏丌三>k__BackingField; //Field offset: 0x38
+	private bool <丛七丟业丛东世与与>k__BackingField; //Field offset: 0x38
 	[CompilerGenerated]
-	private Func<Vector3> <上丘下丛丂丁丏丕丕>k__BackingField; //Field offset: 0x40
+	private Func<Vector3> <专丝丄与丂丒且世丗>k__BackingField; //Field offset: 0x40
 
-	public private float 丆上丛丂且丙丄丙丄
+	public private bool 万丗丐丞丗东丝丈万
 	{
 		[CompilerGenerated]
-		 get { } //Length: 6
+		 get { } //Length: 5
 		[CompilerGenerated]
-		private set { } //Length: 6
+		private set { } //Length: 4
 	}
 
-	public private Func<Vector3> 丈丂且上丈丐上丟丗
+	public private Func<Vector3> 下一丐与丁丞丛丛丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -30,7 +30,7 @@ public class TargetPositionMonitor : MonoBehaviour
 		private set { } //Length: 13
 	}
 
-	public private float 下丂丁丞下与七丐专
+	public private float 丏丌丑丛万丏上一丙
 	{
 		[CompilerGenerated]
 		 get { } //Length: 6
@@ -38,12 +38,12 @@ public class TargetPositionMonitor : MonoBehaviour
 		private set { } //Length: 6
 	}
 
-	public private bool 丌丏不上丐世丅丏丝
+	public private float 丛丘丘下业下丝丙丝
 	{
 		[CompilerGenerated]
-		 get { } //Length: 5
+		 get { } //Length: 6
 		[CompilerGenerated]
-		private set { } //Length: 4
+		private set { } //Length: 6
 	}
 
 	public TargetPositionMonitor() { }
@@ -68,22 +68,22 @@ public class TargetPositionMonitor : MonoBehaviour
 
 	public void Reset() { }
 
-	public void StartMonitoring(Func<Vector3> 业专丑丏丞丙专丝丏, float 丙丄业丁丐丛丐丄丒 = 0.1, float 三一世业丐专丒专丙 = 0.1) { }
+	public void StartMonitoring(Func<Vector3> 三丂专丙业业丘业世, float 丆丙丑丄东不上丈丅 = 0.1, float 与丗丟七丌丝世与丕 = 0.1) { }
 
 	public void StopMonitoring() { }
 
 	private void Update() { }
 
 	[CompilerGenerated]
-	private void 一世不丘丆丑丙丕丘(Func<Vector3> 丞丟丙丅下万丒丙七) { }
+	private void 丁七丟丒专丁丈万丐(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 七不上业丙丅下下上(float 丞丟丙丅下万丒丙七) { }
+	private void 丏丆上下丘不丙一一(Func<Vector3> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丄丞丄一专丄丐丏专(float 丞丟丙丅下万丒丙七) { }
+	private void 丏不七丙丞不丈丛业(bool 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 三丐上丗丝丗丅一丏(bool 丞丟丙丅下万丒丙七) { }
+	private void 专丟丐丕世丐下一丆(float 丒丂丐丘丂三丅丐丕) { }
 
 }

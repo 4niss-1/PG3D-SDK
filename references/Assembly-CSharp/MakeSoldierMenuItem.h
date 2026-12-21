@@ -9,15 +9,15 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/MakeSoldierMenuItem.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
     {""sv, "class"sv, "MakeSoldierMenuItem"sv, "public class MakeSoldierMenuItem : ContextMenuItemBase"sv, ""sv, 3, -1},
-    {"MakeSoldierMenuItem"sv, "field"sv, "丁丝万丏万东丗丑世"sv, "private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28"sv, ""sv, 5, 40},
+    {"MakeSoldierMenuItem"sv, "field"sv, "丂丈下丅丅下丛丕万"sv, "private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28"sv, ""sv, 5, 40},
     {"MakeSoldierMenuItem"sv, "method"sv, "MakeSoldierMenuItem"sv, "public MakeSoldierMenuItem() { }"sv, ""sv, 7, -1},
     {"MakeSoldierMenuItem"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 9, -1},
     {"MakeSoldierMenuItem"sv, "method"sv, "Interact"sv, "public virtual void Interact() { }"sv, ""sv, 11, -1},
     {"MakeSoldierMenuItem"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 13, -1},
     {"MakeSoldierMenuItem"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 15, -1},
     {"MakeSoldierMenuItem"sv, "method"sv, "UpdateSelf"sv, "public virtual void UpdateSelf() { }"sv, ""sv, 17, -1},
-    {"MakeSoldierMenuItem"sv, "method"sv, "丏丆丒丘三丑丙不丑"sv, "private void 丏丆丒丘三丑丙不丑(且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }"sv, ""sv, 19, -1},
-    {"MakeSoldierMenuItem"sv, "method"sv, "丏丆丒丘三丑丙不丑"sv, "private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }"sv, ""sv, 21, -1},
-    {"MakeSoldierMenuItem"sv, "method"sv, "丝三业丟丛丘丏丗七"sv, "private void 丝三业丟丛丘丏丗七(int 丙丟丆丕丅丐丛七丈, 且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }"sv, ""sv, 23, -1},
+    {"MakeSoldierMenuItem"sv, "method"sv, "丐丏丒一丅东东一世"sv, "private void 丐丏丒一丅东东一世(int 世七丟丄丟丈丕丏丝, 丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 19, -1},
+    {"MakeSoldierMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 21, -1},
+    {"MakeSoldierMenuItem"sv, "method"sv, "丘丘丑丐丗丏丆丁丗"sv, "private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }"sv, ""sv, 23, -1},
 }};
 }

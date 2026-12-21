@@ -19,6 +19,6 @@ internal sealed class ShowItemInfoScreenOnClick : PGBehaviour
 
 	private void OnClick() { }
 
-	internal void 丅丆一七丁丙三不丕(Transform 丆丕丞万丁丗东且丝) { }
+	internal void 丒业丙丞丄不丂东万(Transform 丞丈丗下上丕丈七丕) { }
 
 }

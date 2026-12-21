@@ -10,6 +10,6 @@ inline constexpr std::string_view source = "Assembly-CSharp/ClassicArenaCurrentA
 inline constexpr std::array<Declaration, 3> declarations{{
     {""sv, "class"sv, "ClassicArenaCurrentAiState"sv, "internal class ClassicArenaCurrentAiState : CurrentAiState"sv, ""sv, 3, -1},
     {"ClassicArenaCurrentAiState"sv, "method"sv, "ClassicArenaCurrentAiState"sv, "public ClassicArenaCurrentAiState() { }"sv, ""sv, 6, -1},
-    {"ClassicArenaCurrentAiState"sv, "method"sv, "丙丁与专且丙丂上丏"sv, "internal virtual 与丐东七丂丅丈丆下 丙丁与专且丙丂上丏(与丐东七丂丅丈丆下 不不丅丟丅不东丒不) { }"sv, ""sv, 8, -1},
+    {"ClassicArenaCurrentAiState"sv, "method"sv, "万七三上业丞丏丒下"sv, "internal virtual 丑万丌业丁上业丆丅 万七三上业丞丏丒下(丑万丌业丁上业丆丅 丈三七业丏丘丆一且) { }"sv, ""sv, 8, -1},
 }};
 }

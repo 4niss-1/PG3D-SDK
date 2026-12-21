@@ -12,10 +12,10 @@ internal sealed class TaskUIImposterModeAlignThruster : TaskUIImposterModeAbstra
 	private GameObject _successIndicator; //Field offset: 0x80
 	[SerializeField]
 	private UIWidget[] _thrusterSprites; //Field offset: 0x88
-	private Color 三七丕丏世丏万一下; //Field offset: 0x90
-	private Color 丅丝丞丁万丅下上三; //Field offset: 0xA0
-	private Random 丏三丂不丕不丕且丕; //Field offset: 0xB0
-	private float 上丆丈丙不丕七专且; //Field offset: 0xB8
+	private Color 丕丌七万丏丙一七丐; //Field offset: 0x90
+	private Color 丒丛一与丄与下丕与; //Field offset: 0xA0
+	private Random 上丁丛一丌三世丞一; //Field offset: 0xB0
+	private float 东且上丒丘丞专且丂; //Field offset: 0xB8
 	[SerializeField]
 	private float _linesThreshold; //Field offset: 0xBC
 
@@ -31,14 +31,14 @@ internal sealed class TaskUIImposterModeAlignThruster : TaskUIImposterModeAbstra
 
 	public void UpdateThrusterRotation() { }
 
-	protected virtual void 一丅世丏丛丆丌丈且() { }
+	private void 丄丆东业东业丑七丕() { }
 
-	private void 丂一丕丞丆丂世丆丞() { }
+	private void 丑丕丏丈万且丗丂丗() { }
 
-	private bool 万不丕丁万三专丏与() { }
+	private bool 且丈不丌丞业丟丑丏() { }
 
-	protected virtual void 丈丕丆丏丁丈丛丕丈() { }
+	protected virtual void 丙丑丆万丁丂丈下与() { }
 
-	private void 且丒不不丞丈世丞丄() { }
+	protected virtual void 丞丂专丞世丛七与丑() { }
 
 }

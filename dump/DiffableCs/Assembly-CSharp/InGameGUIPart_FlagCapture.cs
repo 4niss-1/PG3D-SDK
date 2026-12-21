@@ -13,6 +13,6 @@ public class InGameGUIPart_FlagCapture : InGameGUIPartContainer
 
 	private void Awake() { }
 
-	internal void 丅丈丁一丐三丗丘业(bool 三丛丒丑丁且下丘丙) { }
+	internal void 丐丘丅万丞东丟丂丟(bool 下丄丄丞丛下丟丏丏) { }
 
 }

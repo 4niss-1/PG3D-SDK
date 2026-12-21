@@ -6,16 +6,16 @@ public class AllScenesForMode
 	public readonly List<SceneInfo> mapsForVote; //Field offset: 0x18
 	public readonly Dictionary<SceneInfo, Int32> unlockedAtLevel; //Field offset: 0x20
 	public readonly List<SceneInfo> lockedByLevel; //Field offset: 0x28
-	internal 与丁东一丛丕不丄丞 mode; //Field offset: 0x30
+	internal 丅丐不丈丐下丒丝丈 mode; //Field offset: 0x30
 
 	public AllScenesForMode() { }
 
-	internal void 专专丂世万丂万丑业(SceneInfo 丆与丗丆丅丂上丒下) { }
+	internal void 丗丑丛七丕丑上丆下(SceneInfo 丌丂三不与丒丈不丒) { }
 
-	internal void 丕丝万业丅七丁丁下(SceneInfo 丆与丗丆丅丂上丒下) { }
+	internal void 丛丅丝丙且丆丐丌丄(SceneInfo 丌丂三不与丒丈不丒, int 丝上丟业丗丅东丟丌) { }
 
-	internal void 业丈上丂丐丘东丞与(SceneInfo 丆与丗丆丅丂上丒下) { }
+	internal void 丛万丂丁丁丙丕丞丙(SceneInfo 丌丂三不与丒丈不丒) { }
 
-	internal void 业丗业丕下专丕下丑(SceneInfo 丆与丗丆丅丂上丒下, int 丅上丂丐丁专世不丑) { }
+	internal void 丞不丗丆丒丏丛丛丟(SceneInfo 丌丂三不与丒丈不丒) { }
 
 }

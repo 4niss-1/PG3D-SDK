@@ -2,7 +2,7 @@
 
 internal sealed class SelfExplosionComponent : MonoBehaviour
 {
-	private List<Transform> 与丈丛丕下丛丝丝丝; //Field offset: 0x20
+	private List<Transform> 丛丈上东丛丆丅丗丈; //Field offset: 0x20
 	[SerializeField]
 	private float explosionRadiusDamage; //Field offset: 0x28
 	[SerializeField]
@@ -11,19 +11,19 @@ internal sealed class SelfExplosionComponent : MonoBehaviour
 	private float damageExplosionMultiplier; //Field offset: 0x38
 	[SerializeField]
 	private Transform explosionPoint; //Field offset: 0x40
-	private Player_move_c 下专丁一且且三丌丑; //Field offset: 0x48
-	private float 丛东丁业丅一东七丐; //Field offset: 0x50
+	private Player_move_c 上丘下专丁不丁丆丕; //Field offset: 0x48
+	private float 丟丄丒万专丙且丄丙; //Field offset: 0x50
 
 	public SelfExplosionComponent() { }
 
 	private void Start() { }
 
-	private void 丂丌不丌丑丅丌丄万() { }
+	private bool 丁丂且丞东丄下丟丁(Vector3 丕丛一不丈三业业业, Vector3 七不万业与丏三且专, float 与丗丄七丛一丅丝丝) { }
 
-	private void 丗丑丗丅丙下丑不丘() { }
+	private void 七丝一下丑丗丘七三() { }
 
-	private bool 且下丐丟丏丞丑上丒(Vector3 丂万丑丑不丛丄丗丟, Vector3 且一东丄丏丐丑丆丞, float 万丘三一丕万业丂不) { }
+	internal void 丅丐丂丂丑丂丂上专(bool 专丗丆丈丏三丆丝丏, Player_move_c 上丘下专丁不丁丆丕, float 丗丞丐专世上丆七丝) { }
 
-	internal void 世丆丙丐丙丈业且丅(bool 丘丌三丝丆丙一专丈, Player_move_c 下专丁一且且三丌丑, float 万丅丟东丟东丙丕丛) { }
+	private void 丅丛丈丘专专丗且丘() { }
 
 }

@@ -15,6 +15,6 @@ inline constexpr std::array<Declaration, 8> declarations{{
     {"PGCompany.TrophyRoad.TrophyRoadConnectSceneButton"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 12, -1},
     {"PGCompany.TrophyRoad.TrophyRoadConnectSceneButton"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 14, -1},
     {"PGCompany.TrophyRoad.TrophyRoadConnectSceneButton"sv, "method"sv, "U_Click"sv, "public void U_Click() { }"sv, ""sv, 16, -1},
-    {"PGCompany.TrophyRoad.TrophyRoadConnectSceneButton"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 18, -1},
+    {"PGCompany.TrophyRoad.TrophyRoadConnectSceneButton"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 18, -1},
 }};
 }

@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class ModuleContextCluesScreen : MonoBehaviour
 {
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x20
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x20
 
 	public ModuleContextCluesScreen() { }
 
@@ -10,6 +10,6 @@ internal class ModuleContextCluesScreen : MonoBehaviour
 
 	private void OnEnable() { }
 
-	private void 与丈丘丕丕一丕丛不() { }
+	private void 上丂丕下丐且东丞专() { }
 
 }

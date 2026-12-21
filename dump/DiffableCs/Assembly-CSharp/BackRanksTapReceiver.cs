@@ -4,7 +4,7 @@ public sealed class BackRanksTapReceiver : MonoBehaviour
 {
 	[SerializeField]
 	internal NetworkStartTableNGUIController networkStartTableNGUIController; //Field offset: 0x20
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x28
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x28
 
 	public BackRanksTapReceiver() { }
 

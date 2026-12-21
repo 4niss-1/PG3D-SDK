@@ -2,66 +2,66 @@ namespace Rilisoft;
 
 public class AnimationHandler : MonoBehaviour
 {
-	internal enum 丆丛丒丒丂上丕下丆 : int
+	[CompilerGenerated]
+	private sealed class 一丆丞丁业丗丈丆专
+	{
+		public string clipName; //Field offset: 0x10
+
+		public 一丆丞丁业丗丈丆专() { }
+
+		internal bool 丑万专且与且丘丒上(AnimationClip x) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丅业丈丞丁丗丗万丅
+	{
+		public string animName; //Field offset: 0x10
+
+		public 丅业丈丞丁丗丗万丅() { }
+
+		internal bool 世丐业万丞丄丞丒丏(AnimationClip c) { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 三一丟丗业丐丑丒丐
+	{
+		public string animationName; //Field offset: 0x10
+		public 世且丕丕与丕下且丂 toState; //Field offset: 0x18
+		public Action callback; //Field offset: 0x20
+
+		public 三一丟丗业丐丑丒丐() { }
+
+		internal bool 与丙丄丈万丙丒三丆(丏丁丛东丄丁业丌丁 s) { }
+
+	}
+
+	private class 丏丁丛东丄丁业丌丁
+	{
+		public string 丘丄丈丌丁与丗丈丛; //Field offset: 0x10
+		public Action 专不业丘万万下丅丕; //Field offset: 0x18
+		public bool 丈且丌东下七一丂一; //Field offset: 0x20
+		public 世且丕丕与丕下且丂 丙丈丗丁丁丌专丑丝; //Field offset: 0x24
+
+		public 丏丁丛东丄丁业丌丁() { }
+
+	}
+
+	internal enum 世且丕丕与丕下且丂 : int
 	{
 		Started = 0,
 		Finished = 1,
 		Custom1 = 2,
 	}
 
+	private List<丏丁丛东丄丁业丌丁> 世东业三世丝世专丂; //Field offset: 0x20
+	private List<丏丁丛东丄丁业丌丁> 且丁与丗丒丏丏丞丕; //Field offset: 0x28
+	private List<AnimationClip> 与不丕丅且不丈丑与; //Field offset: 0x30
 	[CompilerGenerated]
-	private sealed class 万不世丏业不丆丕上
-	{
-		public string animName; //Field offset: 0x10
+	private Action<String, 世且丕丕与丕下且丂> 一丙且丛丝丒不下且; //Field offset: 0x38
 
-		public 万不世丏业不丆丕上() { }
-
-		internal bool 丟丏丕丟丁万丛丌丟(AnimationClip c) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不丁丟上专丄与丈丞
-	{
-		public string clipName; //Field offset: 0x10
-
-		public 不丁丟上专丄与丈丞() { }
-
-		internal bool 丌丄丗七业丟业与一(AnimationClip x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 不丞丆丗丞丒丂专丟
-	{
-		public string animationName; //Field offset: 0x10
-		public 丆丛丒丒丂上丕下丆 toState; //Field offset: 0x18
-		public Action callback; //Field offset: 0x20
-
-		public 不丞丆丗丞丒丂专丟() { }
-
-		internal bool 丞且丛东东不丘且业(与丕丌上丌下不上丈 s) { }
-
-	}
-
-	private class 与丕丌上丌下不上丈
-	{
-		public string 业丂丘丝丄不丛丛一; //Field offset: 0x10
-		public Action 且丂与三七丕丗丟丘; //Field offset: 0x18
-		public bool 业下丘丆丞丐丌业东; //Field offset: 0x20
-		public 丆丛丒丒丂上丕下丆 业丐丈丂丆上丑丙且; //Field offset: 0x24
-
-		public 与丕丌上丌下不上丈() { }
-
-	}
-
-	private List<与丕丌上丌下不上丈> 上丝与一丂专丒丌丌; //Field offset: 0x20
-	private List<与丕丌上丌下不上丈> 丆一上万丆世业丒丛; //Field offset: 0x28
-	private List<AnimationClip> 与丕丝世一丑丛丂三; //Field offset: 0x30
-	[CompilerGenerated]
-	private Action<String, 丆丛丒丒丂上丕下丆> 且丈丗丐丆一丞丑丆; //Field offset: 0x38
-
-	public event Action<String, 丆丛丒丒丂上丕下丆> 且丈丗丐丆一丞丑丆
+	public event Action<String, 世且丕丕与丕下且丂> 一丙且丛丝丒不下且
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -72,11 +72,11 @@ public class AnimationHandler : MonoBehaviour
 	public AnimationHandler() { }
 
 	[CompilerGenerated]
-	public void add_OnAnimationEvent(Action<String, 丆丛丒丒丂上丕下丆> 丞丟丙丅下万丒丙七) { }
+	public void add_OnAnimationEvent(Action<String, 世且丕丕与丕下且丂> 丒丂丐丘丂三丅丐丕) { }
 
-	public void AddEventToClip(string 丅东东万丄三丝丌丞, float 丄丝且丄丐丅世丐万, string 不与七七东丄丗丈丝, string 丁丘丙丏丙丏万丝世) { }
+	public void AddEventToClip(string 丌丕丁丒不丁一丕上, float 丈丛与丑丕万丌丐丏, string 丗丛下一七丛丏东丐, string 上丅丒丏一不丈不不) { }
 
-	public bool AnimationIsExists(string 丙东丛丅丙世且丄七) { }
+	public bool AnimationIsExists(string 业丆丂丐丐丁丂丙专) { }
 
 	private void Awake() { }
 
@@ -85,14 +85,14 @@ public class AnimationHandler : MonoBehaviour
 	private void Finished(string animationName) { }
 
 	[CompilerGenerated]
-	public void remove_OnAnimationEvent(Action<String, 丆丛丒丒丂上丕下丆> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnAnimationEvent(Action<String, 世且丕丕与丕下且丂> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Started(string animationName) { }
 
-	public void SubscribeTo(string 丕七东丅丁丙丐丛丗, 丆丛丒丒丂上丕下丆 丅丈丝丕丌丆丌丌丏, bool 一七三三丈丈丟万丟, Action 东七下丆且丗东丏丞) { }
+	public void SubscribeTo(string 一丈丈丘三三丅丁丑, 世且丕丕与丕下且丂 七丁丟丄专万丆上万, bool 丕三丈不丏丈丆丘丙, Action 与丅丞专丆丈丄且丞) { }
 
-	public void Unsubscribe(string 丕七东丅丁丙丐丛丗, 丆丛丒丒丂上丕下丆 丅丈丝丕丌丆丌丌丏, Action 东七下丆且丗东丏丞) { }
+	public void Unsubscribe(string 一丈丈丘三三丅丁丑, 世且丕丕与丕下且丂 七丁丟丄专万丆上万, Action 与丅丞专丆丈丄且丞) { }
 
-	private void 丈业丙与丒世东下丒(string 丕七东丅丁丙丐丛丗, 丆丛丒丒丂上丕下丆 丒丕三丗七且丑丄且) { }
+	private void 丝丈世丞丂丙东丞上(string 一丈丈丘三三丅丁丑, 世且丕丕与丕下且丂 且专丆丑与丂丟不与) { }
 
 }

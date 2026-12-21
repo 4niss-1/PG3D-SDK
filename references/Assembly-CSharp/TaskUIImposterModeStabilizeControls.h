@@ -19,9 +19,9 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "TaskUIImposterModeStabilizeControls"sv, "public TaskUIImposterModeStabilizeControls() { }"sv, ""sv, 20, -1},
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 22, -1},
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 24, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnPointerDown"sv, "public void OnPointerDown(bool 丂万丐丝丒不且与丐) { }"sv, ""sv, 26, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "OnPointerDown"sv, "public void OnPointerDown(bool 不一丞丘丄丘丐丑丏) { }"sv, ""sv, 26, -1},
     {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 28, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "一丅世丏丛丆丌丈且"sv, "protected virtual void 一丅世丏丛丆丌丈且() { }"sv, ""sv, 30, -1},
-    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丈丕丆丏丁丈丛丕丈"sv, "protected virtual void 丈丕丆丏丁丈丛丕丈() { }"sv, ""sv, 32, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丙丑丆万丁丂丈下与"sv, "protected virtual void 丙丑丆万丁丂丈下与() { }"sv, ""sv, 30, -1},
+    {"TaskUIImposterModeStabilizeControls"sv, "method"sv, "丞丂专丞世丛七与丑"sv, "protected virtual void 丞丂专丞世丛七与丑() { }"sv, ""sv, 32, -1},
 }};
 }

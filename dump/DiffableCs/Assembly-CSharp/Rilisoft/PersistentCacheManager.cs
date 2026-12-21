@@ -13,9 +13,9 @@ internal sealed class PersistentCacheManager : MonoBehaviour
 
 		public <>c() { }
 
-		internal bool 上且丌丟丂上且丗与(string s, int i) { }
+		internal bool 丒丛丈丌丑丌丙七专(string s, int i) { }
 
-		internal bool 丑三丆一丂世丝且丑(string s, int i) { }
+		internal bool 丞丆丕丄三三丈丁丒(string s, int i) { }
 
 	}
 
@@ -26,63 +26,63 @@ internal sealed class PersistentCacheManager : MonoBehaviour
 
 	}
 
-	private static readonly 丅专丈万七丝下东专<PersistentCacheManager> 丛丗丝丌丒专丘丏丂; //Field offset: 0x0
-	private readonly 丅专丈万七丝下东专<丑专丕丈万丟丑世丈> 丄不丁上七万丛丒丘; //Field offset: 0x20
-	private readonly TaskCompletionSource<Dictionary`2<String, String>> 东丒丝丈不丈丟丗丗; //Field offset: 0x28
-	private readonly Dictionary<String, String> 丂东与与丁丘丌丈丐; //Field offset: 0x30
+	private static readonly 丈一七七丂三丐东丆<PersistentCacheManager> 丏世丑丌且丂业丒世; //Field offset: 0x0
+	private readonly 丈一七七丂三丐东丆<丞丗丑一七丛丏丛丁> 丂丄丁万丝三业不丌; //Field offset: 0x20
+	private readonly TaskCompletionSource<Dictionary`2<String, String>> 丌丄三东世丄不丌七; //Field offset: 0x28
+	private readonly Dictionary<String, String> 世丌丑与丝丄与丏丒; //Field offset: 0x30
 
-	internal bool 丂世丅丂丈丕丝丐七
+	internal bool 一万七且与丅丅丅且
 	{
 		internal get { } //Length: 22
 	}
 
-	internal static PersistentCacheManager 丑一三丏不丞上丅万
+	internal Task 丄七且丟世丙不丕业
+	{
+		internal get { } //Length: 61
+	}
+
+	internal static PersistentCacheManager 下专专丆丞下东丂万
 	{
 		internal get { } //Length: 111
 	}
 
-	private 丑专丕丈万丟丑世丈 丑专丕丈万丟丑世丈
+	private 丞丗丑一七丛丏丛丁 丞丗丑一七丛丏丛丁
 	{
 		private get { } //Length: 68
-	}
-
-	internal Task 丕三专下丆丙丂万丐
-	{
-		internal get { } //Length: 61
 	}
 
 	private static PersistentCacheManager() { }
 
 	private PersistentCacheManager() { }
 
-	internal static void 丄丏业丈上丈丐丏丙(string 丙丘东丗丄三丁且丟) { }
+	private static string 一丝一丝丄七丗且丗(string 专丒上丆丅丈丕丝丛) { }
 
-	private static string 万世丆丈丒业且丗下(string 丙丘东丗丄三丁且丟) { }
+	internal Task 丁丘业丛丕丄丛丒丝() { }
 
-	internal string 三七丛与丙丙丈丛七(string 且丄丞三丏丝丟丑丒) { }
+	internal string 七万丄丏丏丌与丛丏(string 且且丈东丕下丘万东) { }
 
-	private static string 三专一丞上丈业世丆(string 丙丘东丗丄三丁且丟) { }
+	internal static void 丄丆丟且专业丗一丆(string 专丒上丆丅丈丕丝丛) { }
 
-	private 丑专丕丈万丟丑世丈 丌丈一世万丈专与三() { }
+	internal bool 万丏丝丌世丕丆业丑() { }
 
-	private static PersistentCacheManager 丌不七丈丞丐丈丞三() { }
+	private 丞丗丑一七丛丏丛丁 丌且丙下丆丙丗丐丘() { }
 
-	internal static PersistentCacheManager 丌丗丆丌不丑丝世下() { }
+	private 丞丗丑一七丛丏丛丁 丐丙丗三丑且下丟世() { }
 
-	internal static void 不东业七专丐下三不(string 丙丘东丗丄三丁且丟) { }
+	private static string 专丁丑东丌且丙世丞(string 专丒上丆丅丈丕丝丛) { }
 
-	internal bool 与七丛丗丌丏上丒不(string 且丄丞三丏丝丟丑丒, string 丞丟丙丅下万丒丙七) { }
+	internal static PersistentCacheManager 专丅丈丅丗七一丕丛() { }
 
-	private static string 丑丙丈丐丑丈丆专万(string 丙丘东丗丄三丁且丟) { }
+	private static string 丗七丏万丟下一丅丅(string 与丝不不专丗丞上丑) { }
 
-	internal Task 专丂丅丟不丁丆下丝() { }
+	internal Task 世丟丏上世丅与三专() { }
 
-	internal Task 丕丐业丝丅丐丅丒不() { }
+	internal bool 丘专丗丘且丏丙下丑(string 且且丈东丕下丘万东, string 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丕丟与一丗下丅丐丂() { }
+	private static string 业丒丐丘丅丈专丆专(string 专丒上丆丅丈丕丝丛) { }
 
-	private 丑专丕丈万丟丑世丈 世丕且丈丑业丛丕丗() { }
+	internal static void 丞世丞东与丌丈丐世(string 专丒上丆丅丈丕丝丛) { }
 
-	private static string 丛丂丏不丄丗丐丗三(string 丛丄丁丕丕丗丝丑丈) { }
+	private static PersistentCacheManager 丟丄丗丑不三丏丄万() { }
 
 }

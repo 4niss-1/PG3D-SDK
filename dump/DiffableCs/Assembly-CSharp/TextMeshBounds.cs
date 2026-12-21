@@ -3,76 +3,76 @@
 [ExecuteInEditMode]
 public class TextMeshBounds : MonoBehaviour
 {
-	internal enum 丒七丝世丁丑丑丅专 : int
+	internal enum 丑丂丑一上丛下丕丟 : int
 	{
 		Left = 0,
 		Right = 1,
 	}
 
-	internal static GameObject 七丏丞丙丑世不下丆; //Field offset: 0x0
-	internal static GameObject 丒三丑与丏丝丑一东; //Field offset: 0x8
-	private static StringBuilder 丛丌丝专丄且丂与丌; //Field offset: 0x10
-	private readonly string 丄丞丅丁万丗丘丑丂; //Field offset: 0x20
+	internal static GameObject 丗丐丕东上丄下丄东; //Field offset: 0x0
+	internal static GameObject 丒丒东不丟业与丑丂; //Field offset: 0x8
+	private static StringBuilder 丞业业世东丏丟丁上; //Field offset: 0x10
+	private readonly string 丈上不丙业丄且丑丈; //Field offset: 0x20
 	[Multiline]
 	[SerializeField]
 	private string _text; //Field offset: 0x28
 	[SerializeField]
 	private string _localizationKey; //Field offset: 0x30
 	public Vector2 textBound; //Field offset: 0x38
-	private Vector2 丝丞丙不三丟三世一; //Field offset: 0x40
+	private Vector2 东丒丂丕丑不丄上丗; //Field offset: 0x40
 	public float fontSize; //Field offset: 0x48
-	private float 丗丆且七丌且丐丁丒; //Field offset: 0x4C
-	private Vector3 丘丆丏业丐三丙丛丝; //Field offset: 0x50
-	private string 丘业丑丕丕丅丙与不; //Field offset: 0x60
-	private string 丕丗不业不七不丏万; //Field offset: 0x68
-	[丐丂丅东东丂丂丄丆]
+	private float 专丛一丂丏丂丞专世; //Field offset: 0x4C
+	private Vector3 丝丆丞丐三丄东丕七; //Field offset: 0x50
+	private string 丁业丞万丌丄丘丕上; //Field offset: 0x60
+	private string 上丞三不下丂丛专东; //Field offset: 0x68
+	[丟世世三下一七丆丄]
 	public float finalWidth; //Field offset: 0x70
 	[Header("Attached image settings")]
 	public Transform clanImaje; //Field offset: 0x78
 	public Vector2 imageOffset; //Field offset: 0x80
-	public 丒七丝世丁丑丑丅专 imageAlignment; //Field offset: 0x88
-	private Vector2 且丟丞七下且丙丆三; //Field offset: 0x8C
-	private TextMesh 丅与丆上丛与万丄下; //Field offset: 0x98
+	public 丑丂丑一上丛下丕丟 imageAlignment; //Field offset: 0x88
+	private Vector2 且一三丒且业丙丛丁; //Field offset: 0x8C
+	private TextMesh 上丛丒丄丏丌丒七丆; //Field offset: 0x98
 	[Space(10)]
 	public bool outlined; //Field offset: 0xA0
 	[Range(0, 5)]
 	public float outlineSize; //Field offset: 0xA4
 	public bool ThrueWalls; //Field offset: 0xA8
-	private bool 丈丌上丐丐丂丐七七; //Field offset: 0xA9
-	private float 下丞丈不丐丞丗七丐; //Field offset: 0xAC
+	private bool 丒丌丗三丆丙不且三; //Field offset: 0xA9
+	private float 丞三丄丞下丐丁上不; //Field offset: 0xAC
 	public Color outlineColor; //Field offset: 0xB0
-	private Color 丐丈丏丝丑丌丞丑丐; //Field offset: 0xC0
+	private Color 丘丕且万不丟丘丙七; //Field offset: 0xC0
 	public bool oneLine; //Field offset: 0xD0
-	private List<TextMesh> 丛丘丈丅丁上丙丕丄; //Field offset: 0xD8
-	private bool 下万丕丒丈丝丐丐丁; //Field offset: 0xE0
+	private List<TextMesh> 世上且且七丙丒一下; //Field offset: 0xD8
+	private bool 丌上三业一丌上丈丟; //Field offset: 0xE0
 
-	public Color 一丄丘丕世上丆丌丛
-	{
-		 get { } //Length: 14
-		 set { } //Length: 194
-	}
-
-	public string 一丝丁丅丕丗丑且丄
+	public string 万七世万丈业丂丑一
 	{
 		 get { } //Length: 5
 		 set { } //Length: 13
 	}
 
-	private TextMesh 丒丂丏丐丂丈丆丕专
+	public string 三专丒丟不丟丗丟丌
 	{
-		private get { } //Length: 225
+		 get { } //Length: 5
+		 set { } //Length: 256
 	}
 
-	public Color 丗丛万与与丏不丞与
+	public Color 丐世世万世丑丐与专
 	{
 		 get { } //Length: 63
 		 set { } //Length: 56
 	}
 
-	public string 世下且丘业不丂丗丆
+	public Color 丒丂丁业一一不丗业
 	{
-		 get { } //Length: 5
-		 set { } //Length: 256
+		 get { } //Length: 14
+		 set { } //Length: 194
+	}
+
+	private TextMesh 丙一丘不丙三上不丛
+	{
+		private get { } //Length: 225
 	}
 
 	private static TextMeshBounds() { }
@@ -93,28 +93,28 @@ public class TextMeshBounds : MonoBehaviour
 
 	private void OnEnable() { }
 
-	public void set_Color(Color 丞丟丙丅下万丒丙七) { }
+	public void set_Color(Color 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_LocalizationKey(string 丞丟丙丅下万丒丙七) { }
+	public void set_LocalizationKey(string 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_OutlineColor(Color 丞丟丙丅下万丒丙七) { }
+	public void set_OutlineColor(Color 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_Text(string 丞丟丙丅下万丒丙七) { }
+	public void set_Text(string 丒丂丐丘丂三丅丐丕) { }
 
-	private void 七不万下上丒丛七丘() { }
+	private TextMesh 七丂丝与丑丘世丁万() { }
 
-	private void 丅下一下丈业丌万与() { }
+	private void 七丙丌丐东世万丝世() { }
 
-	private TextMesh 万万万世上丘世丙丛() { }
+	private void 上丞丈丛丈丙与丈丛() { }
 
-	private void 丈丟万丝丑丗上业丗() { }
+	private void 与丁丅丄丕丌丗丝丄() { }
 
-	private void 上丛丟且丝业丗七世() { }
+	private void 专七丈丘丑丟丒专上() { }
 
-	private void 丒丏三丂丄丆丄丈丙() { }
+	private void 丕丄业下丘丌丆丙丝() { }
 
-	private void 世丙下丝丙丞丐世万() { }
+	private void 丘丟丑丌丗丞专丙丄() { }
 
-	private void 丝下丄丌一丛不丅上() { }
+	private void 丛丗丈万丈丕丏丕丙() { }
 
 }

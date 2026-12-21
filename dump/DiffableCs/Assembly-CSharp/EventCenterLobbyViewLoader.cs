@@ -3,12 +3,12 @@
 internal sealed class EventCenterLobbyViewLoader : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 世丁世丞丕丗三丒丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 三三下丐世丈丙丐丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public string viewPath; //Field offset: 0x20
-		public 丁丂丌世丆丆丞专丈 entry; //Field offset: 0x28
+		public 丟丛万丏三丞丄丌丅 entry; //Field offset: 0x28
 		public int generation; //Field offset: 0x30
 		public EventCenterLobbyViewLoader <>4__this; //Field offset: 0x38
 		public string viewName; //Field offset: 0x40
@@ -27,7 +27,7 @@ internal sealed class EventCenterLobbyViewLoader : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 世丁世丞丕丗三丒丌(int <>1__state) { }
+		public 三三下丐世丈丙丐丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -46,20 +46,20 @@ internal sealed class EventCenterLobbyViewLoader : PGBehaviour
 	}
 
 	[SerializeField]
-	private 专丈丅业丁丙丌丝上 viewType; //Field offset: 0x50
+	private 且丂丒丄丕丛且东丏 viewType; //Field offset: 0x50
 	[SerializeField]
 	private Transform holder; //Field offset: 0x58
-	private 丁丂丌世丆丆丞专丈 丕下不丑丙三与丙且; //Field offset: 0x60
-	private EventCenterEntryBaseView 与丏东丛七丑三一下; //Field offset: 0x68
-	private string 丌丂丈丐丘丘丅不丙; //Field offset: 0x70
-	private int 丝丑一丂丞世丏业下; //Field offset: 0x78
+	private 丟丛万丏三丞丄丌丅 丐万丂丗世丟丘且万; //Field offset: 0x60
+	private EventCenterEntryBaseView 丝丌丝丏丈丑丑丁丘; //Field offset: 0x68
+	private string 东上丅万三丙丏丏丌; //Field offset: 0x70
+	private int 丂世丆下丆丟世丟与; //Field offset: 0x78
 
-	internal EventCenterEntryBaseView 万专世丌世下且不且
+	internal EventCenterEntryBaseView 丅丞万世丑丏与三丟
 	{
 		internal get { } //Length: 5
 	}
 
-	internal 丁丂丌世丆丆丞专丈 丐丕丂丞丒且丟丘世
+	internal 丟丛万丏三丞丄丌丅 丝丛丒业不世丛丌丐
 	{
 		internal get { } //Length: 5
 	}
@@ -70,27 +70,27 @@ internal sealed class EventCenterLobbyViewLoader : PGBehaviour
 
 	private void OnEnable() { }
 
-	private void 丂三丁丗丘丛与下丁(string 上东七丂与下丌三丌, string 丈丞与三业丑不丐丕) { }
+	internal 丟丛万丏三丞丄丌丅 丁且丝丁丗下丌丁七() { }
 
-	internal EventCenterEntryBaseView 三丏丙丕丏不丐丑丐() { }
+	internal EventCenterEntryBaseView 丈丅丞业丄丅丕丐丞() { }
 
-	internal 丁丂丌世丆丆丞专丈 与丈丒万下与丅丏丅() { }
+	private static bool 丈与丆丙丐丏丙丅不(string 丈七专世专丂东丒丌, 丟丛万丏三丞丄丌丅 丅丈丒丗三上丗丝万) { }
 
-	private void 丐丐丄丑丟世丈七丅() { }
+	private void 上丙丑且三丏且万丟(丗丑丆东丑世不丆丛 丌七丂丑专一专且东) { }
 
-	private void 丑丝专丝丛丝三一丙() { }
+	private void 下丘丕万丕丒丁丏三(string 且丒下专丏丝丘七七, string 丈七专世专丂东丒丌) { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丒东不且丕丌与丘丅() { }
 
-	private static bool 且丘丙丗丁丌一丝丑(string 丈丞与三业丑不丐丕, 丁丂丌世丆丆丞专丈 且下丗丟丅丐丘丐万) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	[IteratorStateMachine(typeof(世丁世丞丕丗三丒丌))]
-	private IEnumerator 丕丘丞且丛丞万丁丑(string 上东七丂与下丌三丌, string 丈丞与三业丑不丐丕, 丁丂丌世丆丆丞专丈 且下丗丟丅丐丘丐万, int 专东东丛丄丗业丈一) { }
+	private void 丘丅业丅不丑丟丗丟() { }
 
-	private void 世丅专与且万丌丗七() { }
+	[IteratorStateMachine(typeof(三三下丐世丈丙丐丈))]
+	private IEnumerator 丛七丁上专丌丄东丞(string 且丒下专丏丝丘七七, string 丈七专世专丂东丒丌, 丟丛万丏三丞丄丌丅 丅丈丒丗三上丗丝万, int 东丘丙下一丂丒丙一) { }
 
-	private void 丝丙与丛丈万丕丗丐(丝丁丐世上丟下丁丙 专一专一丒专丟业丕) { }
+	private void 丟下不业丈东七一丕() { }
 
 }

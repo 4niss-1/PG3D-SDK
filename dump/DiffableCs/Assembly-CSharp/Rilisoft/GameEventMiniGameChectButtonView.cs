@@ -1,19 +1,19 @@
 namespace Rilisoft;
 
-public class GameEventMiniGameChectButtonView : MonoBehaviour, 且丂世万丕业世丒丏<业东业且丅丆三世丛, 七丑丘丅丘丌业上丆>, 丙丁丟东丛丝丗丗丒<GameEventMiniGameChectButtonView>
+public class GameEventMiniGameChectButtonView : MonoBehaviour, 丁丗丝丄丈业丟不上<不下东丂三丅专丑下, 丝三丄世丁不丗丐丅>, 丅丆上与丘丒丈下丆<GameEventMiniGameChectButtonView>
 {
-	internal enum 七丑丘丅丘丌业上丆 : int
+	internal enum 丝三丄世丁不丗丐丅 : int
 	{
 		Default = 0,
 		Ready = 1,
 		Done = 2,
 	}
 
-	private 七丑丘丅丘丌业上丆 丆丅丕丞丅丏丗不丅; //Field offset: 0x20
+	private 丝三丄世丁不丗丐丅 万丐丛丁世丁下丗丗; //Field offset: 0x20
 	[CompilerGenerated]
-	private 业东业且丅丆三世丛 <三丛上万丗丆专与七>k__BackingField; //Field offset: 0x28
+	private 不下东丂三丅专丑下 <丏丐丙专丘丂上丒万>k__BackingField; //Field offset: 0x28
 	[CompilerGenerated]
-	private Action<GameEventMiniGameChectButtonView> 丑丌七丅丝上万下东; //Field offset: 0x30
+	private Action<GameEventMiniGameChectButtonView> 业丑丄东丄不丞丅丕; //Field offset: 0x30
 	[SerializeField]
 	private UIBasicSprite _texture; //Field offset: 0x38
 	[SerializeField]
@@ -31,7 +31,7 @@ public class GameEventMiniGameChectButtonView : MonoBehaviour, 且丂世万丕�
 	[SerializeField]
 	private GameObject _spinAvailable; //Field offset: 0x70
 
-	public override event Action<GameEventMiniGameChectButtonView> 丑丌七丅丝上万下东
+	public override event Action<GameEventMiniGameChectButtonView> 业丑丄东丄不丞丅丕
 	{
 		[CompilerGenerated]
 		 add { } //Length: 172
@@ -39,13 +39,13 @@ public class GameEventMiniGameChectButtonView : MonoBehaviour, 且丂世万丕�
 		 remove { } //Length: 172
 	}
 
-	public override 七丑丘丅丘丌业上丆 丗丁丞丛丑丗丛丙丂
+	public override 丝三丄世丁不丗丐丅 一丒丕丁丝世丘丒丝
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
 	}
 
-	public private override 业东业且丅丆三世丛 东三丕东丟万世专丆
+	public private override 不下东丂三丅专丑下 业三下丁不丌丏且东
 	{
 		[CompilerGenerated]
 		 get { } //Length: 5
@@ -56,33 +56,33 @@ public class GameEventMiniGameChectButtonView : MonoBehaviour, 且丂世万丕�
 	public GameEventMiniGameChectButtonView() { }
 
 	[CompilerGenerated]
-	public override void add_Clicked(Action<GameEventMiniGameChectButtonView> 丞丟丙丅下万丒丙七) { }
+	public override void add_Clicked(Action<GameEventMiniGameChectButtonView> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public override 业东业且丅丆三世丛 get_Context() { }
+	public override 不下东丂三丅专丑下 get_Context() { }
 
-	public override 七丑丘丅丘丌业上丆 get_Parameter() { }
+	public override 丝三丄世丁不丗丐丅 get_Parameter() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
 	[CompilerGenerated]
-	public override void remove_Clicked(Action<GameEventMiniGameChectButtonView> 丞丟丙丅下万丒丙七) { }
+	public override void remove_Clicked(Action<GameEventMiniGameChectButtonView> 丒丂丐丘丂三丅丐丕) { }
 
-	public override void set_Parameter(七丑丘丅丘丌业上丆 丞丟丙丅下万丒丙七) { }
+	public override void set_Parameter(丝三丄世丁不丗丐丅 丒丂丐丘丂三丅丐丕) { }
 
-	public override void Setup(业东业且丅丆三世丛 丁丝七丟丅丑丁丛丌, 七丑丘丅丘丌业上丆 丁丘丙丏丙丏万丝世) { }
+	public override void Setup(不下东丂三丅专丑下 丅且下丛一丏世丗不, 丝三丄世丁不丗丐丅 上丅丒丏一不丈不不) { }
 
 	public void U_Click() { }
 
 	public void U_ShowInfo() { }
 
+	private void 丁世下世上业下丞丘(int 丅丆丏丄七丂丑世七) { }
+
+	private void 丒丝专下专丐丛丛专() { }
+
 	[CompilerGenerated]
-	private void 丁丘丈丝丐丗下七丕(业东业且丅丆三世丛 丞丟丙丅下万丒丙七) { }
-
-	private void 丒丁万丄与丕一专丆() { }
-
-	private void 丗丟丘丛丅丌丑万丛(int 丕世上丌丆丌丑丆且) { }
+	private void 丝丛万一一专丛丐一(不下东丂三丅专丑下 丒丂丐丘丂三丅丐丕) { }
 
 }

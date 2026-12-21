@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/RotatorKillCam.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "RotatorKillCam"sv, "public class RotatorKillCam : MonoBehaviour"sv, ""sv, 3, -1},
-    {"RotatorKillCam"sv, "field"sv, "万丟丒丅丐与丅丟专"sv, "internal static bool 万丟丒丅丐与丅丟专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"RotatorKillCam"sv, "field"sv, "不业丅丌与丏与丑丅"sv, "internal static bool 不业丅丌与丏与丑丅; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"RotatorKillCam"sv, "method"sv, "RotatorKillCam"sv, "public RotatorKillCam() { }"sv, ""sv, 7, -1},
-    {"RotatorKillCam"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 一丏上丌丈丈丘万丁) { }"sv, ""sv, 9, -1},
+    {"RotatorKillCam"sv, "method"sv, "OnDrag"sv, "private void OnDrag(Vector2 世丙丅丙业丛七丆上) { }"sv, ""sv, 9, -1},
     {"RotatorKillCam"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 11, -1},
-    {"RotatorKillCam"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丘东丌丌丌万丕丗丝) { }"sv, ""sv, 13, -1},
+    {"RotatorKillCam"sv, "method"sv, "OnPress"sv, "private void OnPress(bool 丌丁丅专丁丐丏丒丈) { }"sv, ""sv, 13, -1},
     {"RotatorKillCam"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
-    {"RotatorKillCam"sv, "method"sv, "丂丗万丂丅丄下丙业"sv, "private void 丂丗万丂丅丄下丙业() { }"sv, ""sv, 17, -1},
+    {"RotatorKillCam"sv, "method"sv, "丞丘丂世不一与上丆"sv, "private void 丞丘丂世不一与上丆() { }"sv, ""sv, 17, -1},
 }};
 }

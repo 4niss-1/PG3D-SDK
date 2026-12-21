@@ -3,14 +3,14 @@
 internal sealed class DebugButtonListComponent : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 七一万不丁丐与丕三
+	private sealed class 丝丗丒丏丛三业丛丒
 	{
 		public DebugButtonListComponent <>4__this; //Field offset: 0x10
-		public 丂上七下丟不丟丑丙 parent; //Field offset: 0x18
+		public 丌不丙丄七丅丅业下 parent; //Field offset: 0x18
 
-		public 七一万不丁丐与丕三() { }
+		public 丝丗丒丏丛三业丛丒() { }
 
-		internal void 与丗且丆东丈丏下三(object sender, EventArgs e) { }
+		internal void 丟专业业丏不三丙七(object sender, EventArgs e) { }
 
 	}
 
@@ -26,11 +26,11 @@ internal sealed class DebugButtonListComponent : MonoBehaviour
 	internal UIDragScrollView dragScollView; //Field offset: 0x40
 	[SerializeField]
 	internal UIButton buttonForColors; //Field offset: 0x48
-	private Action<Boolean> 七丏与七丆丐丞丞下; //Field offset: 0x50
-	internal bool 三丂丆丐丌丛东丆与; //Field offset: 0x58
-	private 丂上七下丟不丟丑丙 不丘丗世丛丗丈不丏; //Field offset: 0x60
+	private Action<Boolean> 丌且丁丘丈丗丅丒丅; //Field offset: 0x50
+	internal bool 丝丅丂丟与且丆丗丐; //Field offset: 0x58
+	private 丌不丙丄七丅丅业下 上丈丛丕丙三丆下丙; //Field offset: 0x60
 
-	internal bool 万丘七丂下丁丒丁丒
+	internal bool 业丘丗不丟丘丐丞一
 	{
 		internal get { } //Length: 5
 		internal set { } //Length: 149
@@ -38,10 +38,10 @@ internal sealed class DebugButtonListComponent : MonoBehaviour
 
 	public DebugButtonListComponent() { }
 
-	internal void 丏丟世与丘三丗丂丁(bool 丞丟丙丅下万丒丙七) { }
+	internal void 丅丗世上丑丆丂丂万(bool 丒丂丐丘丂三丅丐丕) { }
 
-	internal bool 丐东丙上丄丘丛丁专() { }
+	internal DebugButtonListComponent 丘丅业丅不丑丟丗丟(string 丁业丞万丌丄丘丕上, Action<Boolean> 下丈业专丂丏丝业丟, 丌不丙丄七丅丅业下 上丈丛丕丙三丆下丙, UIScrollView 三下丈丟一丁丘丕丌, Color 丌丆丗丙专丄东与丕 = null) { }
 
-	internal DebugButtonListComponent 世丅专与且万丌丗七(string 丘业丑丕丕丅丙与不, Action<Boolean> 丅丄东丟丆东专业丐, 丂上七下丟不丟丑丙 不丘丗世丛丗丈不丏, UIScrollView 丘丁丌丟专丝业丙丒, Color 丘东专丑七丗丌业世 = null) { }
+	internal bool 东丌丑丛丕丙丈丝丒() { }
 
 }

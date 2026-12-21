@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/BlinkShootButton.cs"sv;
 inline constexpr std::array<Declaration, 12> declarations{{
     {""sv, "class"sv, "BlinkShootButton"sv, "internal sealed class BlinkShootButton : MonoBehaviour"sv, ""sv, 3, -1},
-    {"BlinkShootButton"sv, "field"sv, "丞丁且一丗三万七丆"sv, "internal static bool 丞丁且一丗三万七丆; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"BlinkShootButton"sv, "field"sv, "下丁世丐专丁丄丐丆"sv, "internal static bool 下丁世丐专丁丄丐丆; //Field offset: 0x1"sv, ""sv, 6, 1},
+    {"BlinkShootButton"sv, "field"sv, "专世专丆丐丏丌丙丑"sv, "internal static bool 专世专丆丐丏丌丙丑; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"BlinkShootButton"sv, "field"sv, "丏不丕东丝下丟丘丄"sv, "internal static bool 丏不丕东丝下丟丘丄; //Field offset: 0x1"sv, ""sv, 6, 1},
     {"BlinkShootButton"sv, "field"sv, "maxTimerBlink"sv, "public float maxTimerBlink; //Field offset: 0x20"sv, ""sv, 7, 32},
     {"BlinkShootButton"sv, "field"sv, "blinkColor"sv, "public Color blinkColor; //Field offset: 0x24"sv, ""sv, 8, 36},
     {"BlinkShootButton"sv, "field"sv, "unBlinkColor"sv, "public Color unBlinkColor; //Field offset: 0x34"sv, ""sv, 9, 52},
     {"BlinkShootButton"sv, "field"sv, "blinkObjs"sv, "public UISprite[] blinkObjs; //Field offset: 0x48"sv, ""sv, 10, 72},
-    {"BlinkShootButton"sv, "field"sv, "且丘丁丟丕专上丗丘"sv, "private bool 且丘丁丟丕专上丗丘; //Field offset: 0x50"sv, ""sv, 11, 80},
-    {"BlinkShootButton"sv, "field"sv, "丆丛丈丆丐丛三万丆"sv, "private float 丆丛丈丆丐丛三万丆; //Field offset: 0x54"sv, ""sv, 12, 84},
+    {"BlinkShootButton"sv, "field"sv, "世丗丑下丛丆丄丛下"sv, "private bool 世丗丑下丛丆丄丛下; //Field offset: 0x50"sv, ""sv, 11, 80},
+    {"BlinkShootButton"sv, "field"sv, "丐丏万丏丄七一与丙"sv, "private float 丐丏万丏丄七一与丙; //Field offset: 0x54"sv, ""sv, 12, 84},
     {"BlinkShootButton"sv, "method"sv, "BlinkShootButton"sv, "public BlinkShootButton() { }"sv, ""sv, 14, -1},
     {"BlinkShootButton"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 16, -1},
     {"BlinkShootButton"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 18, -1},

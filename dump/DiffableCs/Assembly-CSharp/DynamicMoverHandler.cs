@@ -2,15 +2,15 @@
 
 internal sealed class DynamicMoverHandler : UIDragDropItem
 {
-	private Transform 且丗下不与东丙世万; //Field offset: 0x98
-	private Transform 万一业业七丛丕一丑; //Field offset: 0xA0
+	private Transform 不丟丕丗丌万丈丈一; //Field offset: 0x98
+	private Transform 丕丈丏且丒三丐丑三; //Field offset: 0xA0
 	[CompilerGenerated]
-	private Action 世丛七与与丈丕下丈; //Field offset: 0xA8
+	private Action 丌丛丟丁丟丁不丝丞; //Field offset: 0xA8
 	[CompilerGenerated]
-	private Action<Vector2> 且丁不专且下东七专; //Field offset: 0xB0
-	private bool 一丒丞丑丒丈丙丐且; //Field offset: 0xB8
+	private Action<Vector2> 七下丌专丏业万丙丙; //Field offset: 0xB0
+	private bool 且丑一丒丞丏专丒丝; //Field offset: 0xB8
 
-	public event Action<Vector2> 且丁不专且下东七专
+	public event Action<Vector2> 七下丌专丏业万丙丙
 	{
 		[CompilerGenerated]
 		 add { } //Length: 186
@@ -18,7 +18,7 @@ internal sealed class DynamicMoverHandler : UIDragDropItem
 		 remove { } //Length: 186
 	}
 
-	public event Action 世丛七与与丈丕下丈
+	public event Action 丌丛丟丁丟丁不丝丞
 	{
 		[CompilerGenerated]
 		 add { } //Length: 162
@@ -29,27 +29,27 @@ internal sealed class DynamicMoverHandler : UIDragDropItem
 	public DynamicMoverHandler() { }
 
 	[CompilerGenerated]
-	public void add_OnDragEnd(Action 丞丟丙丅下万丒丙七) { }
+	public void add_OnDragEnd(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	public void add_OnDragMove(Action<Vector2> 丞丟丙丅下万丒丙七) { }
+	public void add_OnDragMove(Action<Vector2> 丒丂丐丘丂三丅丐丕) { }
 
-	private void OnApplicationFocus(bool 万世丏专丆丟三不丌) { }
-
-	[CompilerGenerated]
-	public void remove_OnDragEnd(Action 丞丟丙丅下万丒丙七) { }
+	private void OnApplicationFocus(bool 不丒丙一与丌与丅下) { }
 
 	[CompilerGenerated]
-	public void remove_OnDragMove(Action<Vector2> 丞丟丙丅下万丒丙七) { }
+	public void remove_OnDragEnd(Action 丒丂丐丘丂三丅丐丕) { }
+
+	[CompilerGenerated]
+	public void remove_OnDragMove(Action<Vector2> 丒丂丐丘丂三丅丐丕) { }
 
 	private void Update() { }
 
-	protected virtual void 与丏世丁下丐丈丕丅(Vector2 一丏上丌丈丈丘万丁) { }
+	internal void 丄丁一丒一丅业丝丒(Transform 世万丝三三一专东上, Transform 丁七丙东丈业东丈丆) { }
 
-	internal Vector3 与丛专丏丙上一业七(Vector3 上丁丄东专丅丂丏下) { }
+	internal Vector3 丌丏世与七丕丛万丂(Vector3 七万丁丞丒丒丘丛万) { }
 
-	protected virtual void 丙丄丗丙上业丐丐丝() { }
+	protected virtual void 不下丞丂丝丑业一丅(Vector2 世丙丅丙业丛七丆上) { }
 
-	internal void 丝丞丄下丝且丞丙丒(Transform 丛七丂业丑下丈丈丁, Transform 专下下且丑与丄一丝) { }
+	protected virtual void 丕世丏丙下东且丈万() { }
 
 }

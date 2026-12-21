@@ -2,130 +2,130 @@ namespace Rilisoft;
 
 internal class GameEventDropChanceData
 {
-	public class 上丏丛上丅丟丕丘下
+	public class 万东业七下丛丐丑丂
+	{
+		[JsonConverter(typeof(丄丘丆丅丈业下三不))]
+		[JsonProperty("ct")]
+		internal 世丑专丞丆世与东且 Category; //Field offset: 0x10
+		[JsonProperty("bc")]
+		internal 丅丂丈丄丆丟专丟万 _baseChance; //Field offset: 0x14
+		[JsonProperty("mc")]
+		internal 丅丂丈丄丆丟专丟万 _maxChance; //Field offset: 0x1C
+		[JsonProperty("su")]
+		internal 丅丂丈丄丆丟专丟万 _stepUp; //Field offset: 0x24
+		[JsonProperty("sd")]
+		internal 丅丂丈丄丆丟专丟万 _stepDown; //Field offset: 0x2C
+		[JsonProperty("pc")]
+		internal 丅丂丈丄丆丟专丟万 _paymentChance; //Field offset: 0x34
+
+		[JsonIgnore]
+		internal int 七丆丒与丙丏一不丈
+		{
+			internal get { } //Length: 11
+		}
+
+		[JsonIgnore]
+		internal int 丈丏丄丅七丙丆丗丂
+		{
+			internal get { } //Length: 11
+		}
+
+		[JsonIgnore]
+		internal int 丏丆万三业丕丄丐丗
+		{
+			internal get { } //Length: 11
+		}
+
+		[JsonIgnore]
+		internal int 丗丘丛与丄七丌业丌
+		{
+			internal get { } //Length: 11
+		}
+
+		[JsonIgnore]
+		internal int 丟七丗丒专丞业东业
+		{
+			internal get { } //Length: 11
+		}
+
+		public 万东业七下丛丐丑丂() { }
+
+		internal int 丄丘世专三万丝丆且() { }
+
+		internal int 不丆不丟丙丗一丌丘() { }
+
+		internal int 与丞一丟丂丒专丕七() { }
+
+		internal int 丗三世丑一丗东丒丁() { }
+
+		internal int 且丈丂丗丒丘丛丘不() { }
+
+	}
+
+	public class 上丑丈丌丝一专丌与
 	{
 		[JsonProperty("ia")]
-		internal 丑丑丗丂丝丗丕三专 _inapp; //Field offset: 0x10
+		internal 丅丂丈丄丆丟专丟万 _inapp; //Field offset: 0x10
 		[JsonProperty("ss")]
-		internal 丑丑丗丂丝丗丕三专 _superSpinCount; //Field offset: 0x18
+		internal 丅丂丈丄丆丟专丟万 _superSpinCount; //Field offset: 0x18
 
 		[JsonIgnore]
-		internal int 下东一丘七丆一一丙
+		internal int 丈且丂丗业专不上丂
 		{
 			internal get { } //Length: 11
 		}
 
 		[JsonIgnore]
-		internal int 丞丄丕丘丟且丛下丟
+		internal int 世丘丘丆丘专三下丒
 		{
 			internal get { } //Length: 11
 		}
 
-		public 上丏丛上丅丟丕丘下() { }
+		public 上丑丈丌丝一专丌与() { }
 
-		internal int 丁丕丄且丝丆丁丆业() { }
+		internal int 丅一与丑丙不专丞丆() { }
 
-		internal int 丑丌三丑丌与丒丝丕() { }
+		internal int 丛七丆丝丗丆与一丌() { }
 
 	}
 
-	public class 且丝丐丅丒七丆万不
+	public class 丒丄丆东丘丁丅丈丈
 	{
 		[JsonProperty("cid")]
-		internal 丑丑丗丂丝丗丕三专 _chestId; //Field offset: 0x10
+		internal 丅丂丈丄丆丟专丟万 _chestId; //Field offset: 0x10
 		[JsonProperty("cd")]
-		internal List<东丕下丏上丂丌丅丅> ChanceDatas; //Field offset: 0x18
+		internal List<万东业七下丛丐丑丂> ChanceDatas; //Field offset: 0x18
 
 		[JsonIgnore]
-		internal int 丙一丈丕丛一且不丁
+		internal int 三丅丏东丆丏上与不
 		{
 			internal get { } //Length: 11
 		}
 
-		public 且丝丐丅丒七丆万不() { }
+		public 丒丄丆东丘丁丅丈丈() { }
 
-		internal int 万丗丌与东不丏丁丑() { }
-
-	}
-
-	public class 东丕下丏上丂丌丅丅
-	{
-		[JsonConverter(typeof(专丙丄丕丆万丕专丟))]
-		[JsonProperty("ct")]
-		internal 丙七丞七丈上丗世专 Category; //Field offset: 0x10
-		[JsonProperty("bc")]
-		internal 丑丑丗丂丝丗丕三专 _baseChance; //Field offset: 0x14
-		[JsonProperty("mc")]
-		internal 丑丑丗丂丝丗丕三专 _maxChance; //Field offset: 0x1C
-		[JsonProperty("su")]
-		internal 丑丑丗丂丝丗丕三专 _stepUp; //Field offset: 0x24
-		[JsonProperty("sd")]
-		internal 丑丑丗丂丝丗丕三专 _stepDown; //Field offset: 0x2C
-		[JsonProperty("pc")]
-		internal 丑丑丗丂丝丗丕三专 _paymentChance; //Field offset: 0x34
-
-		[JsonIgnore]
-		internal int 丈与丕丕丘丈上丛丆
-		{
-			internal get { } //Length: 11
-		}
-
-		[JsonIgnore]
-		internal int 丕丐专丁丌万不丈东
-		{
-			internal get { } //Length: 11
-		}
-
-		[JsonIgnore]
-		internal int 丘下丏丂丑丝丛丙丛
-		{
-			internal get { } //Length: 11
-		}
-
-		[JsonIgnore]
-		internal int 丛丒世丌丑丗丂东丗
-		{
-			internal get { } //Length: 11
-		}
-
-		[JsonIgnore]
-		internal int 东专丙丙丂丐丏丅丏
-		{
-			internal get { } //Length: 11
-		}
-
-		public 东丕下丏上丂丌丅丅() { }
-
-		internal int 丁丒丝专万与丌专丞() { }
-
-		internal int 三丑丛丕丝丛丛丄丘() { }
-
-		internal int 下丟与丝丂一且丙丂() { }
-
-		internal int 与丟丝万丘丞丂世丟() { }
-
-		internal int 丙丌一东丞丙专丅丙() { }
+		internal int 丟丁东丛丏一丘不丕() { }
 
 	}
 
 	[JsonProperty("r")]
-	internal 丑丑丗丂丝丗丕三专 _roulettePrice; //Field offset: 0x10
+	internal 丅丂丈丄丆丟专丟万 _roulettePrice; //Field offset: 0x10
 	[JsonProperty("sc")]
-	internal 丑丑丗丂丝丗丕三专 _smallChestPrice; //Field offset: 0x18
+	internal 丅丂丈丄丆丟专丟万 _smallChestPrice; //Field offset: 0x18
 	[JsonProperty("mc")]
-	internal 丑丑丗丂丝丗丕三专 _mediumChestPrice; //Field offset: 0x20
+	internal 丅丂丈丄丆丟专丟万 _mediumChestPrice; //Field offset: 0x20
 	[JsonProperty("bc")]
-	internal 丑丑丗丂丝丗丕三专 _bigChestPrice; //Field offset: 0x28
+	internal 丅丂丈丄丆丟专丟万 _bigChestPrice; //Field offset: 0x28
 	[JsonProperty("suc")]
-	internal 丑丑丗丂丝丗丕三专 _superChestPrice; //Field offset: 0x30
+	internal 丅丂丈丄丆丟专丟万 _superChestPrice; //Field offset: 0x30
 	[JsonProperty("rp")]
-	internal List<上丏丛上丅丟丕丘下> RoulettePaymentData; //Field offset: 0x38
+	internal List<上丑丈丌丝一专丌与> RoulettePaymentData; //Field offset: 0x38
 	[JsonProperty("cp")]
-	internal List<上丏丛上丅丟丕丘下> ChestPaymentData; //Field offset: 0x40
+	internal List<上丑丈丌丝一专丌与> ChestPaymentData; //Field offset: 0x40
 	[JsonProperty("rd")]
-	internal List<且丝丐丅丒七丆万不> RouletteDatas; //Field offset: 0x48
+	internal List<丒丄丆东丘丁丅丈丈> RouletteDatas; //Field offset: 0x48
 	[JsonProperty("cd")]
-	internal List<且丝丐丅丒七丆万不> ChestsDatas; //Field offset: 0x50
+	internal List<丒丄丆东丘丁丅丈丈> ChestsDatas; //Field offset: 0x50
 
 	[JsonIgnore]
 	internal int BigChestPrice

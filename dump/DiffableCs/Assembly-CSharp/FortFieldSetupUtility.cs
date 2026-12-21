@@ -2,7 +2,7 @@
 
 internal sealed class FortFieldSetupUtility : PGBehaviour
 {
-	internal static FortFieldSetupUtility 上业三三专丝世业世; //Field offset: 0x0
+	internal static FortFieldSetupUtility 三丄丌丛丏丅与丗丏; //Field offset: 0x0
 	[SerializeField]
 	private Transform fieldCameraTransform; //Field offset: 0x50
 	[SerializeField]
@@ -20,8 +20,8 @@ internal sealed class FortFieldSetupUtility : PGBehaviour
 
 	private void Update() { }
 
-	internal void 业丄丅丛东与世上且(Transform 丂三下丗丝且与丝且) { }
+	internal void 一万丏万东专丒万丐(Transform 丂丛丙丁专丞丑丞丒) { }
 
-	internal void 业世丂与下丘丂上不() { }
+	internal void 丞丂丐丙东丌且业且() { }
 
 }

@@ -15,6 +15,6 @@ internal sealed class ClanWarV2StartBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 业丅丄与世世丝丗一() { }
+	private void 万丌专下丝丞丒丟丕() { }
 
 }

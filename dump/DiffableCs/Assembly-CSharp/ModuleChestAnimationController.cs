@@ -3,7 +3,7 @@
 public class ModuleChestAnimationController : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 一丄丈丈丁丆下三丕 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且七丅丙七业丟丆丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class ModuleChestAnimationController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 一丄丈丈丁丆下三丕(int <>1__state) { }
+		public 且七丅丙七业丟丆丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,14 +42,14 @@ public class ModuleChestAnimationController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
+	private sealed class 丝七与与丟丟丝丕丟
 	{
 		public ModuleChestAnimationController <>4__this; //Field offset: 0x10
 		public string iconPath; //Field offset: 0x18
 
-		public 丁上丁丆不世丌且丄() { }
+		public 丝七与与丟丟丝丕丟() { }
 
-		internal void 万万且丘丞上丁不丐(Texture loaded) { }
+		internal void 东丞丙丑丕丒丞丟一(Texture loaded) { }
 
 	}
 
@@ -65,35 +65,35 @@ public class ModuleChestAnimationController : MonoBehaviour
 	private float openAndCloseAnimLenght; //Field offset: 0x34
 	[SerializeField]
 	private Renderer lootBoxPrefabIcon; //Field offset: 0x38
-	internal float 丐丝世万丏丁丆上丄; //Field offset: 0x40
-	private 七丆丅东丟丅丛丈丒 万丌丒丙丏丄且丄东; //Field offset: 0x48
-	private Coroutine 万下丈专丕一三丘上; //Field offset: 0x50
+	internal float 丏丏七世丏三下丈丕; //Field offset: 0x40
+	private 丄下丞丟业丆下丑一 丆丗丄丘一丕与万丗; //Field offset: 0x48
+	private Coroutine 丆丞丌与万三丂世丏; //Field offset: 0x50
 
 	public ModuleChestAnimationController() { }
 
 	private void Awake() { }
 
-	internal void 一下丛丙丝上三丁与() { }
+	internal void 丁丁丑丁丒丐丟三丄() { }
 
-	internal void 丂三丁丗丘丛与下丁(Action 丂丘业专丕上丕丐丌 = null) { }
+	internal void 万一不丅丆下与丌丌(丄下丞丟业丆下丑一 丂丛且丒且丈上不东) { }
 
-	internal void 丈不丆不丑东不丕丁(Action 丂丘业专丕上丕丐丌 = null) { }
+	internal void 丈与且丅丏丘丆丟丙(Action 丂丌丐万丗丛丛世下 = null) { }
 
-	internal float 丏七丘丙不丟丆丐一() { }
+	internal void 下丘丕万丕丒丁丏三(Action 丂丌丐万丗丛丛世下 = null) { }
 
-	internal void 丑丐万丕丟专丄丐丈(Action 丂丘业专丕上丕丐丌 = null) { }
+	private void 不丑上丁丒上专且丞(float 与业业丛丙三丏七丟, Action 丂丌丐万丗丛丛世下) { }
 
-	[IteratorStateMachine(typeof(一丄丈丈丁丆下三丕))]
-	private IEnumerator 且丒丞东丐丒不东不(float 丝三丘丂丛丙专丛丏, Action 丂丘业专丕上丕丐丌) { }
+	internal void 与丁丌专不世丂丞丅(float 东万丝丗东丏七丅丆) { }
 
-	internal void 丕与丈且丂丅丝丝丅(七丆丅东丟丅丛丈丒 万丙且丕丑丛丕下下) { }
+	internal void 专一丅丑东丏丝丘丑(Action 丂丌丐万丗丛丛世下 = null) { }
 
-	private void 丕且丏丌丙世丈丁丅(float 丝三丘丂丛丙专丛丏, Action 丂丘业专丕上丕丐丌) { }
+	internal float 丕丟丒上丅上丌业丐() { }
 
-	internal void 业丏丅七丟一丅世丝(Action 丂丘业专丕上丕丐丌 = null) { }
+	private void 世一世丝丗丒三丟丗(string 专与丈专丘丈丂丙丟, Texture 丏上丒丑丈且丛东丘) { }
 
-	private void 丝下丁丘专下丙丝丁(string 且丈丆丐丙丝与丆丈, Texture 且三丛丘一丄业丟丒) { }
+	internal void 丛丄丏不丘丘业丛丁(Action 丂丌丐万丗丛丛世下 = null) { }
 
-	internal void 丝丐丑丞丐丂下业丕(float 丟不丏丐三丈丏不业) { }
+	[IteratorStateMachine(typeof(且七丅丙七业丟丆丁))]
+	private IEnumerator 东丂三丌且下丕丟丌(float 与业业丛丙三丏七丟, Action 丂丌丐万丗丛丛世下) { }
 
 }

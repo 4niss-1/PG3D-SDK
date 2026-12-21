@@ -18,15 +18,15 @@ internal sealed class ItemMeshView : PGBehaviour
 	private Transform itemPrefabHolder; //Field offset: 0x80
 	[SerializeField]
 	private bool skinOnly; //Field offset: 0x88
-	private ItemPrefabViewSettings 丅丗东丛丞与丛一丏; //Field offset: 0x90
-	private 丟七世丄一世一丘上 丑业丙丁丐一丑丈丟; //Field offset: 0x98
+	private ItemPrefabViewSettings 丅丈下丄专丑丟丗上; //Field offset: 0x90
+	private 一丟丙与丝丛不丈且 业丕不不与业下丞丌; //Field offset: 0x98
 
 	public ItemMeshView() { }
 
 	private void LateUpdate() { }
 
-	internal void 世丅专与且万丌丗七(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	internal void 丘丅业丅不丑丟丗丟(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	internal void 世丅专与且万丌丗七(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+	internal void 丘丅业丅不丑丟丗丟(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
 
 }

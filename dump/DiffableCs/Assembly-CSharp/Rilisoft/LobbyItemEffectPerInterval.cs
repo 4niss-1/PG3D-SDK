@@ -3,18 +3,18 @@ namespace Rilisoft;
 internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 {
 	[CompilerGenerated]
-	private sealed class 不丞丆丗丞丒丂专丟
+	private sealed class 三一丟丗业丐丑丒丐
 	{
 		public string rewardedItemId; //Field offset: 0x10
 
-		public 不丞丆丗丞丒丂专丟() { }
+		public 三一丟丗业丐丑丒丐() { }
 
-		internal void 丕丝丗三丕丐专丂世(上世与与丅丝世丞丛 _) { }
+		internal void 丆世丅丝丙丈丙且丄(丞上一一丅丑不丄丒 _) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丘不丙丄丑丌丟上丂 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 且不丈上丐丝七业丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -34,7 +34,7 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 		}
 
 		[DebuggerHidden]
-		public 丘不丙丄丑丌丟上丂(int <>1__state) { }
+		public 且不丈上丐丝七业丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -52,10 +52,10 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 
 	}
 
-	internal static readonly 丄与三丈三丟下丟丞 七丒丑丝丌丒丕一业; //Field offset: 0x0
-	private Coroutine 业丕丟七三不丅丛丘; //Field offset: 0x30
+	internal static readonly 且一丏丘丟丒丗丁丑 丟丅丟丁东一丌丟与; //Field offset: 0x0
+	private Coroutine 丛丕不与丐丅下世上; //Field offset: 0x30
 
-	protected abstract 丟与丌丘与丑丐丒丞 丐丗专东七且丈三丝
+	protected abstract 丙丑一万丕一丟丂丐 丅丁丅一且丗丁丆丁
 	{
 		 get { } //Length: 0
 	}
@@ -68,15 +68,15 @@ internal abstract class LobbyItemEffectPerInterval : LobbyItemEffectHandler
 
 	public virtual void Remove() { }
 
-	protected abstract bool 七下丘专丐丕上丒上(int 丄上丄丄三丛丕三丗) { }
+	protected abstract bool 丅万丆三下一三丆丞(int 丑丈丂丏丅丛丗与世) { }
 
-	[IteratorStateMachine(typeof(丘不丙丄丑丌丟上丂))]
-	private IEnumerator 丅万丞丂东七与丂丌() { }
+	internal void 丐丌且丕下丗丌不丑() { }
 
-	internal void 丆丂业丈丑丌不丗一() { }
+	protected abstract 丙丑一万丕一丟丂丐 专且业丆丙丙丒丒丙() { }
 
-	protected abstract 丟与丌丘与丑丐丒丞 三丘东丛与丁三不丕() { }
+	protected virtual void 丘丅业丅不丑丟丗丟() { }
 
-	protected virtual void 世丅专与且万丌丗七() { }
+	[IteratorStateMachine(typeof(且不丈上丐丝七业丂))]
+	private IEnumerator 东丅丐丄丞丛且丏丅() { }
 
 }

@@ -4,7 +4,7 @@ namespace PGCompany.NewWeaponSystem.Components;
 public sealed class CurseWeaponComponent : WeaponComponent
 {
 	[CompilerGenerated]
-	private sealed class 丅丄上下丆且丛丗丌 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丘丂三丏丐东丘丝丕 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -24,7 +24,7 @@ public sealed class CurseWeaponComponent : WeaponComponent
 		}
 
 		[DebuggerHidden]
-		public 丅丄上下丆且丛丗丌(int <>1__state) { }
+		public 丘丂三丏丐东丘丝丕(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -53,15 +53,20 @@ public sealed class CurseWeaponComponent : WeaponComponent
 	[Tooltip("Index of the visual mark inside PlayerDamageable.cursedMark[] / BaseBot.curseIcon[] / DevDummyController.curseIcon[].")]
 	private int curseMarkId; //Field offset: 0x60
 	[CompilerGenerated]
-	private 世一世丝三丅丗东丏 <七丏丞丁丝丐丟东丛>k__BackingField; //Field offset: 0x68
-	private Coroutine 丁丙丗业丈世上丑丑; //Field offset: 0x70
+	private 专东与丐丛丈丌丏丙 <下与丛丅与丆丏丈丑>k__BackingField; //Field offset: 0x68
+	private Coroutine 丑丕丑丅丕丞与专七; //Field offset: 0x70
 
-	public float 丁丝丄丞与上丈丆丟
+	public float 一丟一下七东世专业
 	{
 		 get { } //Length: 6
 	}
 
-	internal 世一世丝三丅丗东丏 专丕丄丒丒丄丟丙七
+	public int 不丁丐丄丛丒丅丒万
+	{
+		 get { } //Length: 4
+	}
+
+	internal 专东与丐丛丈丌丏丙 不丛丗东丝丛丝一丗
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 5
@@ -69,12 +74,7 @@ public sealed class CurseWeaponComponent : WeaponComponent
 		private set { } //Length: 13
 	}
 
-	public int 且丄丂下丁丄丁与业
-	{
-		 get { } //Length: 4
-	}
-
-	public float 丞上一丁丑世且三一
+	public float 专丏丞专世丆丞丛丒
 	{
 		 get { } //Length: 6
 	}
@@ -87,21 +87,21 @@ public sealed class CurseWeaponComponent : WeaponComponent
 
 	public float get_CurseTime() { }
 
+	[IteratorStateMachine(typeof(丘丂三丏丐东丘丝丕))]
+	private IEnumerator 七丟丘丙世万丏下丆() { }
+
+	internal float 下东万丗七丈且不丛(专东与丐丛丈丌丏丙 丈丑丙业上丘丗七万) { }
+
+	private void 丐与丕丅丝丂丆丝丈(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗, bool 丙丆万一丁且丕丆丌) { }
+
+	internal void 丛三丈丂丛一上丘专(专东与丐丛丈丌丏丙 丗丛与丝丂丟业上丗) { }
+
 	[CompilerGenerated]
-	internal 世一世丝三丅丗东丏 丂丛丛丙丞丘丒丆丁() { }
+	private void 东丘丒丘不且一丐东(专东与丐丛丈丌丏丙 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丅丄且业丝丙七且专() { }
+	internal void 丞丄丑丞丗丛丈丏东() { }
 
 	[CompilerGenerated]
-	private void 丅东丙丐丏丛与丄丏(世一世丝三丅丗东丏 丞丟丙丅下万丒丙七) { }
-
-	private void 丌丗丐世丐丅三丕丌(世一世丝三丅丗东丏 上世业且丁丝且丆丘, bool 丂东丛丂上业一丘丛) { }
-
-	internal void 丘丒丈丐下且丞丈丞(世一世丝三丅丗东丏 上世业且丁丝且丆丘) { }
-
-	[IteratorStateMachine(typeof(丅丄上下丆且丛丗丌))]
-	private IEnumerator 丛丕丐丒与丅丅上丁() { }
-
-	internal float 东一丛丆与丛丂丏不(世一世丝三丅丗东丏 丈丟丝丙上丒丙丅丏) { }
+	internal 专东与丐丛丈丌丏丙 丟丈丑丒丙丁专七与() { }
 
 }

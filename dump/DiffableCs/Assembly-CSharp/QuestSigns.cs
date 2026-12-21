@@ -2,7 +2,7 @@
 
 public class QuestSigns
 {
-	public 丒万七丂且丆下丐丐 SignType; //Field offset: 0x10
+	public 丘丏丕丒三上三且万 SignType; //Field offset: 0x10
 	public GameObject WrongVfxPrefab; //Field offset: 0x18
 	public GameObject CurrentVfxPrefab; //Field offset: 0x20
 	public GameObject PassedVfxPrefab; //Field offset: 0x28
@@ -11,16 +11,16 @@ public class QuestSigns
 
 	public QuestSigns() { }
 
-	public void 丁丒业丈丂丆上丂东() { }
+	private void 一三与丅丘且东世丏(GameObject 上丆丞丕丘不万丞三) { }
 
-	public void 三业丐世七丗且丒丛() { }
+	public void 丈万丞且世一上丂上() { }
 
-	public void 丛业丐丘丂业三丗丌(MeshRenderer 东一七东丛丆丏丒丛) { }
+	public void 下三丏丏丝一丅丂丂(MeshRenderer 丞上丅丞专丟丏丌丒) { }
 
-	private void 东丐世丞丏专丛万丄() { }
+	public void 专丂丘不丌与丘丑丏() { }
 
-	public void 丝丙世专业丛丆东不() { }
+	public void 丗丛且丐丛丘七三丒() { }
 
-	private void 丞业丁不不丅东东上(GameObject 与七东三上专丈丐万) { }
+	private void 业七丝丙丆一一丘万() { }
 
 }

@@ -13,13 +13,13 @@ inline constexpr std::array<Declaration, 13> declarations{{
     {"ConstructableOfferStorePromotionView"sv, "field"sv, "state_CantBuy"sv, "private GameObject state_CantBuy; //Field offset: 0x118"sv, "[SerializeField]"sv, 9, 280},
     {"ConstructableOfferStorePromotionView"sv, "field"sv, "itemListUI"sv, "private ItemListUI itemListUI; //Field offset: 0x120"sv, "[SerializeField]"sv, 11, 288},
     {"ConstructableOfferStorePromotionView"sv, "field"sv, "timerUI"sv, "private TimerUI timerUI; //Field offset: 0x128"sv, "[SerializeField]"sv, 13, 296},
-    {"ConstructableOfferStorePromotionView"sv, "field"sv, "一东不业一万丐万下"sv, "private 东丈丕丕一下丐丕三 一东不业一万丐万下; //Field offset: 0x130"sv, ""sv, 14, 304},
+    {"ConstructableOfferStorePromotionView"sv, "field"sv, "三丁丈专丆丄丗东七"sv, "private 丗世丞下丁丌东东丟 三丁丈专丆丄丗东七; //Field offset: 0x130"sv, ""sv, 14, 304},
     {"ConstructableOfferStorePromotionView"sv, "method"sv, "ConstructableOfferStorePromotionView"sv, "public ConstructableOfferStorePromotionView() { }"sv, ""sv, 16, -1},
     {"ConstructableOfferStorePromotionView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 18, -1},
     {"ConstructableOfferStorePromotionView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 20, -1},
-    {"ConstructableOfferStorePromotionView"sv, "method"sv, "Setup"sv, "public virtual void Setup(丁万丟丒丒丕一丂丝 丙丁丝丛且丄世丑不) { }"sv, ""sv, 22, -1},
-    {"ConstructableOfferStorePromotionView"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual bool 丒丁万丄与丕一专丆() { }"sv, ""sv, 24, -1},
-    {"ConstructableOfferStorePromotionView"sv, "method"sv, "丘丈丟丒世业下丏丙"sv, "private void 丘丈丟丒世业下丏丙() { }"sv, ""sv, 26, -1},
-    {"ConstructableOfferStorePromotionView"sv, "method"sv, "业丂丝丑丕业丑东一"sv, "private void 业丂丝丑丕业丑东一(丂丒七与丑丑丏丂东 丗丞丏与万业丘专业, 上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }"sv, ""sv, 28, -1},
+    {"ConstructableOfferStorePromotionView"sv, "method"sv, "Setup"sv, "public virtual void Setup(丗丕一万三丘丏丄丕 丐不丝东丟七且不业) { }"sv, ""sv, 22, -1},
+    {"ConstructableOfferStorePromotionView"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual bool 丒丝专下专丐丛丛专() { }"sv, ""sv, 24, -1},
+    {"ConstructableOfferStorePromotionView"sv, "method"sv, "专丐上丙下世丄丆丒"sv, "private void 专丐上丙下世丄丆丒() { }"sv, ""sv, 26, -1},
+    {"ConstructableOfferStorePromotionView"sv, "method"sv, "世三丌丕世且丁丄丗"sv, "private void 世三丌丕世且丁丄丗(且与丛丒专丆世丒下 世上丑丅丛七丏七丂, 七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }"sv, ""sv, 28, -1},
 }};
 }

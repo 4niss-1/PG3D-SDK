@@ -11,8 +11,8 @@ internal sealed class FortFieldItemInfo
 
 	internal FortFieldItemInfo() { }
 
-	internal FortFieldItemInfo(string 丞七专万丞丐一三丒, string 丝丗一万东三与丟万) { }
+	internal FortFieldItemInfo(string 丆万丘丑七专丆七且, string 三丁丙丛丝丐不下丂) { }
 
-	internal void 世丞东丟不下东丛丁(string 丞七专万丞丐一三丒, string 丝丗一万东三与丟万) { }
+	internal void 丆丛丁丂东丕丑与丄(string 丆万丘丑七专丆七且, string 三丁丙丛丝丐不下丂) { }
 
 }

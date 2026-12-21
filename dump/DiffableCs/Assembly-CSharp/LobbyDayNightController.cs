@@ -23,7 +23,7 @@ public class LobbyDayNightController : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丏丒丛不一丌丂丝东 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世丗专七丟丟与万丂 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -43,7 +43,7 @@ public class LobbyDayNightController : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丏丒丛不一丌丂丝东(int <>1__state) { }
+		public 世丗专七丟丟与万丂(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -62,9 +62,9 @@ public class LobbyDayNightController : MonoBehaviour
 	}
 
 	public MaterialToChange[] matToChange; //Field offset: 0x20
-	private float 丁七丐丛丙丄业丆七; //Field offset: 0x28
-	private float 丛丒一丞丂丂丟丑下; //Field offset: 0x2C
-	private float 不万丁世业丐丝丈丒; //Field offset: 0x30
+	private float 与专丂丘丆丐丗东七; //Field offset: 0x28
+	private float 且不万东丆丒丝下丛; //Field offset: 0x2C
+	private float 丆丘丈丆东丞丑丛丌; //Field offset: 0x30
 
 	public LobbyDayNightController() { }
 
@@ -72,9 +72,9 @@ public class LobbyDayNightController : MonoBehaviour
 
 	private void Update() { }
 
-	[IteratorStateMachine(typeof(丏丒丛不一丌丂丝东))]
-	private IEnumerator 下万丗丐丑业丘丞丞() { }
+	[IteratorStateMachine(typeof(世丗专七丟丟与万丂))]
+	private IEnumerator 三业丆且丆上丙上丒() { }
 
-	private void 丐丌一丘丅一三丂丒(GameObject[] 丂丄丝丂业一丝丆丟, bool 一丕丝且丌业丕不业) { }
+	private void 专丂丁丄七丘东且丁(GameObject[] 东丂东下丂与下丂与, bool 丟丁丈世丒丌上世丄) { }
 
 }

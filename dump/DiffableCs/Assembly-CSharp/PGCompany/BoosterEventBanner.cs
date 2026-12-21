@@ -17,8 +17,8 @@ internal sealed class BoosterEventBanner : BannerWindowWithBack
 
 	public virtual void Show() { }
 
-	private void 丅上丗丏万下丐丐丐() { }
+	private void 七丕不七丝丘丒万丝() { }
 
-	private void 万业上丆三丕丂一丝() { }
+	private void 丌丈丈丕丟丛业专丞() { }
 
 }

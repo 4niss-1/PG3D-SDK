@@ -2,7 +2,7 @@ namespace Rilisoft;
 
 public class LobbyCraftBundleBanner : MonoBehaviour
 {
-	private LobbyItemsBundle 下丌下与与丅丑丟丄; //Field offset: 0x20
+	private LobbyItemsBundle 丟三三丌七东丄七下; //Field offset: 0x20
 	[SerializeField]
 	private GameObject _rootObject; //Field offset: 0x28
 	[SerializeField]
@@ -34,8 +34,8 @@ public class LobbyCraftBundleBanner : MonoBehaviour
 
 	private void Update() { }
 
-	private void 丄七丑业丄且一与丑(丁下丝丕丞丈不丘与 万丙且丕丑丛丕下下) { }
+	private void 丒丝专下专丐丛丛专() { }
 
-	private void 丒丁万丄与丕一专丆() { }
+	private void 东丆与丆且丑上丘丘(丈丌丗丟万丄丐丛丗 丂丛且丒且丈上不东) { }
 
 }

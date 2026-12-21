@@ -7,8 +7,8 @@ internal sealed class GMEModificatorWidgetEnum : GMEModificatorWidget
 
 	public GMEModificatorWidgetEnum() { }
 
-	protected virtual void 下丞丗业丙丘丌上丗() { }
+	protected virtual void 下丕丌丆丌且丛东七() { }
 
-	protected virtual void 丐丄丌不且丁丛丛世() { }
+	protected virtual void 丏丟丕丕丂不七丌丒() { }
 
 }

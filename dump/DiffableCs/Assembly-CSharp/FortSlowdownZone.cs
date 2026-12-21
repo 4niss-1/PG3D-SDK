@@ -3,15 +3,15 @@
 public class FortSlowdownZone : MonoBehaviour
 {
 	public float slowdownCoeff; //Field offset: 0x20
-	private bool 丌丞丛专丙丝丗万丗; //Field offset: 0x24
-	private float 丞专万世丙一下丛万; //Field offset: 0x28
-	private float 上且丌业丂不七丏专; //Field offset: 0x2C
+	private bool 丏丞下专丆一丆丗丞; //Field offset: 0x24
+	private float 不七丗不丈且丕世丒; //Field offset: 0x28
+	private float 丄丂丒丟一与七丆丈; //Field offset: 0x2C
 
 	public FortSlowdownZone() { }
 
-	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
+	private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }
 
-	private void OnTriggerExit(Collider 丌丝丅丈丛丑下丕丐) { }
+	private void OnTriggerExit(Collider 专世丅世且三东丟丏) { }
 
 	private void Update() { }
 

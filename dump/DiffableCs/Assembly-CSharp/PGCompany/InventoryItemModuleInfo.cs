@@ -2,7 +2,7 @@ namespace PGCompany;
 
 internal class InventoryItemModuleInfo : InventoryItemInfo
 {
-	private 丞丙丄不东丘下丕丆 丝丄丒东丕东丐丈丙; //Field offset: 0x50
+	private 丈丅三丂丙丂丗丕七 东丛与丆世丈一丌丒; //Field offset: 0x50
 	[SerializeField]
 	private PropertiesLayout propertiesLayout; //Field offset: 0x58
 	[SerializeField]
@@ -18,7 +18,7 @@ internal class InventoryItemModuleInfo : InventoryItemInfo
 
 	public InventoryItemModuleInfo() { }
 
-	public virtual void Setup(丟七世丄一世一丘上 丁丝七丟丅丑丁丛丌) { }
+	public virtual void Setup(一丟丙与丝丛不丈且 丅且下丛一丏世丗不) { }
 
 	protected virtual void UpdateView() { }
 

@@ -2,20 +2,20 @@
 
 internal sealed class CardRouletteEndingBanner : SimpleBunner
 {
-	private const int 不丁丝丘丘丑丘业世; //Field offset: 0x0
-	private const int 丏三世不丗丁丆丕丆; //Field offset: 0x0
+	private const int 丒一丑丞丁七丅专专; //Field offset: 0x0
+	private const int 丌丒丆丑上一世丝丐; //Field offset: 0x0
 	[SerializeField]
 	private TimerUI timerUi; //Field offset: 0x60
-	private 丙世丂丏丈丒业丘丌 丏丈丁丕丌上丟专一; //Field offset: 0x68
+	private 丏业丑万丞业丙丒丕 丛不上丞丙丕丝不丅; //Field offset: 0x68
 
 	public CardRouletteEndingBanner() { }
 
 	public virtual void Hide() { }
 
-	internal void 世丅专与且万丌丗七(丙世丂丏丈丒业丘丌 专丅丐丑丆丕三丅丐) { }
+	internal static bool 一世七丌东丙丑三不(int 丅丑丈丅丆丝丐丕丁) { }
 
-	internal static bool 世东丐丕丟丘丟丘丝(int 丈丂丅丘丒丆丗丌三) { }
+	private void 专丐上丙下世丄丆丒() { }
 
-	private void 丘丈丟丒世业下丏丙() { }
+	internal void 丘丅业丅不丑丟丗丟(丏业丑万丞业丙丒丕 丅丁丄且且一丞丕丗) { }
 
 }

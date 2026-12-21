@@ -7,10 +7,10 @@ internal sealed class LootBoxInfo : PGBehaviour
 	[SerializeField]
 	private LootBoxRewardsView lootBoxRewardsView; //Field offset: 0x58
 	[CompilerGenerated]
-	private Action 丅世丅万丟丕丟专丞; //Field offset: 0x60
-	private 丟七世丄一世一丘上 丑业丙丁丐一丑丈丟; //Field offset: 0x68
+	private Action 丗不业丗丕丟丅丈专; //Field offset: 0x60
+	private 一丟丙与丝丛不丈且 业丕不不与业下丞丌; //Field offset: 0x68
 
-	internal event Action 丅世丅万丟丕丟专丞
+	internal event Action 丗不业丗丕丟丅丈专
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 158
@@ -20,16 +20,16 @@ internal sealed class LootBoxInfo : PGBehaviour
 
 	public LootBoxInfo() { }
 
-	public void Setup(上丕丂业丈丐七丆上 丗下一东丒丟丙七东) { }
+	public void Setup(七丗丛丁丗与三不万 丂丐与丑下丒丁世丆) { }
 
-	public void Setup(丟七世丄一世一丘上 一丒不万丕丟丞丆丆) { }
+	public void Setup(一丟丙与丝丛不丈且 丙丑三丅丅专丕丒业) { }
 
 	public void U_Hide() { }
 
 	[CompilerGenerated]
-	internal void 丕上丐万一专丘万世(Action 丞丟丙丅下万丒丙七) { }
+	internal void 丐丛与世丌丒丘丅下(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal void 丛丌丛丂丅丟丅且丕(Action 丞丟丙丅下万丒丙七) { }
+	internal void 且丙丘业丒丕不丗丂(Action 丒丂丐丘丂三丅丐丕) { }
 
 }

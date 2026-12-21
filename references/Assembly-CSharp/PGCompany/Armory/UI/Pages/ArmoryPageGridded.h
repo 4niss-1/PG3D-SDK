@@ -8,7 +8,7 @@ namespace pg3d::sdk_reference::file_0288f19ec1a9a8c78a8e {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/Armory/UI/Pages/ArmoryPageGridded.cs"sv;
 inline constexpr std::array<Declaration, 11> declarations{{
-    {"PGCompany.Armory.UI.Pages"sv, "class"sv, "ArmoryPageGridded"sv, "internal class ArmoryPageGridded : PGBehaviour, 丙丟三丒丘不不丆丝"sv, ""sv, 3, -1},
+    {"PGCompany.Armory.UI.Pages"sv, "class"sv, "ArmoryPageGridded"sv, "internal class ArmoryPageGridded : PGBehaviour, 专丕丏丆上丝与丒丏"sv, ""sv, 3, -1},
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "field"sv, "_character"sv, "private StoreCharacterHelper _character; //Field offset: 0x50"sv, "[SerializeField]"sv, 6, 80},
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "field"sv, "_collectionView"sv, "private ArmoryGridCollectionView _collectionView; //Field offset: 0x58"sv, "[SerializeField]"sv, 8, 88},
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "field"sv, "_properties"sv, "private ArmorySelectedPositionProperties _properties; //Field offset: 0x60"sv, "[SerializeField]"sv, 10, 96},
@@ -16,8 +16,8 @@ inline constexpr std::array<Declaration, 11> declarations{{
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "ArmoryPageGridded"sv, "public ArmoryPageGridded() { }"sv, ""sv, 14, -1},
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 16, -1},
     {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "Setup"sv, "public override void Setup(专丛丄七下下上丛东 丐丒丄丄丆丅东丛上) { }"sv, ""sv, 20, -1},
-    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "丆丆丂东下不丄丁且"sv, "private void 丆丆丂东下不丄丁且(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }"sv, ""sv, 22, -1},
-    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "丝丐业七丐丁丏业丞"sv, "private void 丝丐业七丐丁丏业丞(丌丗丝丏上下下与丕 与东且丛丕与丁一丛) { }"sv, ""sv, 24, -1},
+    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "Setup"sv, "public override void Setup(丏丆上丞丛丈世丂东 专七万万丘丑丆丆专) { }"sv, ""sv, 20, -1},
+    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "三丈丂三业丕万丅一"sv, "private void 三丈丂三业丕万丅一(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }"sv, ""sv, 22, -1},
+    {"PGCompany.Armory.UI.Pages.ArmoryPageGridded"sv, "method"sv, "丑下丌万丄丑丅三丁"sv, "private void 丑下丌万丄丑丅三丁(七丛专丕丙且丌业丂 且丅丛丟且业丕丄丆) { }"sv, ""sv, 24, -1},
 }};
 }

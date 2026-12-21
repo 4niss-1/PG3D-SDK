@@ -9,17 +9,17 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/ControlFireSettings.cs"sv;
 inline constexpr std::array<Declaration, 13> declarations{{
     {""sv, "class"sv, "ControlFireSettings"sv, "public class ControlFireSettings : ISerializable"sv, ""sv, 3, -1},
-    {"ControlFireSettings"sv, "field"sv, "Type"sv, "internal 丄上丂丛东不且丙七 Type; //Field offset: 0x10"sv, ""sv, 5, 16},
-    {"ControlFireSettings"sv, "field"sv, "Style"sv, "internal 丗世丙丞一业丝丟丛 Style; //Field offset: 0x14"sv, ""sv, 6, 20},
+    {"ControlFireSettings"sv, "field"sv, "Type"sv, "internal 不丙丕下不丙七丏丛 Type; //Field offset: 0x10"sv, ""sv, 5, 16},
+    {"ControlFireSettings"sv, "field"sv, "Style"sv, "internal 丁丝业下丄丙丈丝丟 Style; //Field offset: 0x14"sv, ""sv, 6, 20},
     {"ControlFireSettings"sv, "field"sv, "IsSelected"sv, "internal bool IsSelected; //Field offset: 0x18"sv, ""sv, 7, 24},
     {"ControlFireSettings"sv, "field"sv, "IsAiming"sv, "internal bool IsAiming; //Field offset: 0x19"sv, ""sv, 8, 25},
     {"ControlFireSettings"sv, "field"sv, "IsAutoShooting"sv, "internal bool IsAutoShooting; //Field offset: 0x1A"sv, ""sv, 9, 26},
-    {"ControlFireSettings"sv, "field"sv, "GameSecondFireButtonMode"sv, "internal 上上三丟丑丏专丈丕 GameSecondFireButtonMode; //Field offset: 0x1C"sv, ""sv, 10, 28},
+    {"ControlFireSettings"sv, "field"sv, "GameSecondFireButtonMode"sv, "internal 丌且丛丒丌丟丄丑不 GameSecondFireButtonMode; //Field offset: 0x1C"sv, ""sv, 10, 28},
     {"ControlFireSettings"sv, "field"sv, "IsLeftHanded"sv, "internal bool IsLeftHanded; //Field offset: 0x20"sv, ""sv, 11, 32},
     {"ControlFireSettings"sv, "method"sv, "ControlFireSettings"sv, "internal ControlFireSettings() { }"sv, ""sv, 13, -1},
-    {"ControlFireSettings"sv, "method"sv, "ControlFireSettings"sv, "internal ControlFireSettings(SerializationInfo 丄丞专且世丞丗丘万, StreamingContext 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 15, -1},
-    {"ControlFireSettings"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo 丄丞专且世丞丗丘万, StreamingContext 丁丝七丟丅丑丁丛丌) { }"sv, ""sv, 17, -1},
-    {"ControlFireSettings"sv, "method"sv, "三世丟丏丁下丌上丟"sv, "internal static ControlFireSettings 三世丟丏丁下丌上丟(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕) { }"sv, ""sv, 19, -1},
-    {"ControlFireSettings"sv, "method"sv, "与丏丛丁丟万丛下丟"sv, "internal static ControlFireSettings 与丏丛丁丟万丛下丟(丄上丂丛东不且丙七 丐丄丈业丆七丆不丕, 丗世丙丞一业丝丟丛 丗丅世丕世且丏世不 = 0) { }"sv, ""sv, 21, -1},
+    {"ControlFireSettings"sv, "method"sv, "ControlFireSettings"sv, "internal ControlFireSettings(SerializationInfo 丏丟丈不下一丏三丘, StreamingContext 丅且下丛一丏世丗不) { }"sv, ""sv, 15, -1},
+    {"ControlFireSettings"sv, "method"sv, "GetObjectData"sv, "public override void GetObjectData(SerializationInfo 丏丟丈不下一丏三丘, StreamingContext 丅且下丛一丏世丗不) { }"sv, ""sv, 17, -1},
+    {"ControlFireSettings"sv, "method"sv, "三丌三丟丞与专丘东"sv, "internal static ControlFireSettings 三丌三丟丞与专丘东(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且) { }"sv, ""sv, 19, -1},
+    {"ControlFireSettings"sv, "method"sv, "东上丛丘丛丐丅丑万"sv, "internal static ControlFireSettings 东上丛丘丛丐丅丑万(不丙丕下不丙七丏丛 丟丆丆丐丝丙万丑且, 丁丝业下丄丙丈丝丟 丕丄丅不丁一七丂下 = 0) { }"sv, ""sv, 21, -1},
 }};
 }

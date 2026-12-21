@@ -9,10 +9,10 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Rilisoft/LeaderboardsMiniGameCell.cs"sv;
 inline constexpr std::array<Declaration, 22> declarations{{
     {"Rilisoft"sv, "class"sv, "LeaderboardsMiniGameCell"sv, "internal class LeaderboardsMiniGameCell : MonoBehaviour"sv, ""sv, 3, -1},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "丝丛丞丗丁丞丕与东"sv, "private 与丁东一丛丕不丄丞 丝丛丞丗丁丞丕与东; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "丐丌与与不丁三丄丘"sv, "private bool 丐丌与与不丁三丄丘; //Field offset: 0x24"sv, ""sv, 6, 36},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "丘丁三丅丐丄且丟上"sv, "private Action<LeaderboardsMiniGameCell> 丘丁三丅丐丄且丟上; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "<丄丏丂丕丛丒一不丄>k__BackingField"sv, "private LeaderboardsMiniGameDataRow <丄丏丂丕丛丒一不丄>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 9, 48},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "丗一丆丕丂丂丁丏丄"sv, "private 丅丐不丈丐下丒丝丈 丗一丆丕丂丂丁丏丄; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "业与丗专且丟丞丁丝"sv, "private bool 业与丗专且丟丞丁丝; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "丙丟下丙业丞业上上"sv, "private Action<LeaderboardsMiniGameCell> 丙丟下丙业丞业上上; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "<与丟丆丟下丑且丂丛>k__BackingField"sv, "private LeaderboardsMiniGameDataRow <与丟丆丟下丑且丂丛>k__BackingField; //Field offset: 0x30"sv, "[CompilerGenerated]"sv, 9, 48},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_firstPlaceObj"sv, "private GameObject _firstPlaceObj; //Field offset: 0x38"sv, "[SerializeField]"sv, 11, 56},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_secondPlaceObj"sv, "private GameObject _secondPlaceObj; //Field offset: 0x40"sv, "[SerializeField]"sv, 13, 64},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_thirdPlaceObj"sv, "private GameObject _thirdPlaceObj; //Field offset: 0x48"sv, "[SerializeField]"sv, 15, 72},
@@ -22,13 +22,13 @@ inline constexpr std::array<Declaration, 22> declarations{{
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_playerNameLabel"sv, "private UILabel _playerNameLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 23, 104},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_ratingLabel"sv, "private UILabel _ratingLabel; //Field offset: 0x70"sv, "[SerializeField]"sv, 25, 112},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "field"sv, "_gameModeIcon"sv, "private UISprite _gameModeIcon; //Field offset: 0x78"sv, "[SerializeField]"sv, 27, 120},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "property"sv, "丈丄丐业一下丝一且"sv, "public private LeaderboardsMiniGameDataRow 丈丄丐业一下丝一且"sv, ""sv, 29, -1},
-    {"Rilisoft.LeaderboardsMiniGameCell.丈丄丐业一下丝一且"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 32, -1},
-    {"Rilisoft.LeaderboardsMiniGameCell.丈丄丐业一下丝一且"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 34, -1},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "property"sv, "丅世丗丈东丌丏丑丛"sv, "public private LeaderboardsMiniGameDataRow 丅世丗丈东丌丏丑丛"sv, ""sv, 29, -1},
+    {"Rilisoft.LeaderboardsMiniGameCell.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "get"sv, "get { } //Length: 5"sv, "[CompilerGenerated]"sv, 32, -1},
+    {"Rilisoft.LeaderboardsMiniGameCell.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "set"sv, "private set { } //Length: 13"sv, "[CompilerGenerated]"sv, 34, -1},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "LeaderboardsMiniGameCell"sv, "public LeaderboardsMiniGameCell() { }"sv, ""sv, 37, -1},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "get_Data"sv, "public LeaderboardsMiniGameDataRow get_Data() { }"sv, "[CompilerGenerated]"sv, 40, -1},
     {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "OnClick"sv, "private void OnClick() { }"sv, ""sv, 42, -1},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "SetData"sv, "public void SetData(LeaderboardsMiniGameDataRow 上丗丝万七丅丏万且, 与丁东一丛丕不丄丞 丞丒丄丗丘丐丝不丑, bool 丗丅下丏与丄丕丒丑, Action<LeaderboardsMiniGameCell> 丄一丘丙丛丄丏丘丗) { }"sv, ""sv, 44, -1},
-    {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "丛东上丘一上丕丕丏"sv, "private void 丛东上丘一上丕丕丏(LeaderboardsMiniGameDataRow 丞丟丙丅下万丒丙七) { }"sv, "[CompilerGenerated]"sv, 47, -1},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "SetData"sv, "public void SetData(LeaderboardsMiniGameDataRow 业丑丞世丝丟丞丂丕, 丅丐不丈丐下丒丝丈 七丌专且丌业与丒万, bool 丆丞丙万丙七东丆丆, Action<LeaderboardsMiniGameCell> 丝丒与丞下丕丂丑且) { }"sv, ""sv, 44, -1},
+    {"Rilisoft.LeaderboardsMiniGameCell"sv, "method"sv, "丂七丆丕丛丞且丘一"sv, "private void 丂七丆丕丛丞且丘一(LeaderboardsMiniGameDataRow 丒丂丐丘丂三丅丐丕) { }"sv, "[CompilerGenerated]"sv, 47, -1},
 }};
 }

@@ -1,14 +1,14 @@
 //Type is in global namespace
 
-internal sealed class FriendsWindowGUI : MonoBehaviour, 丞且世东丟世万丒东
+internal sealed class FriendsWindowGUI : MonoBehaviour, 一丙丘七东丂世专丒
 {
-	internal static FriendsWindowGUI 丑一三丏不丞上丅万; //Field offset: 0x0
+	internal static FriendsWindowGUI 下专专丆丞下东丂万; //Field offset: 0x0
 	public GameObject cameraObject; //Field offset: 0x20
-	internal Action 世丑丂丗上且七上与; //Field offset: 0x28
+	internal Action 一且不与三东业与与; //Field offset: 0x28
 	public FriendsWindowController friendsWindow; //Field offset: 0x30
-	private IDisposable 丗业且东东丆丒七丅; //Field offset: 0x38
+	private IDisposable 一丑下丒丆丅丘丄丈; //Field offset: 0x38
 
-	internal bool 丙丌丟丑不与丁上丐
+	internal bool 丅丞丟丈丕丒不三丏
 	{
 		internal get { } //Length: 29
 		private set { } //Length: 285
@@ -30,22 +30,22 @@ internal sealed class FriendsWindowGUI : MonoBehaviour, 丞且世东丟世万丒
 
 	public override void TurnOn() { }
 
-	internal void 丁与丗丌丗万上丛丏(Action 丕丅一一与业且业一 = null) { }
+	internal void 丄不东丒丛丄丛下一() { }
 
-	private void 丅三丏丂且丘丒丁丘() { }
+	private void 丆丝七丏业丝丄万丈() { }
 
-	internal void 三丕万万丙与万业万(string 三丄丛丛丌丂三丂丏, Action 丕丅一一与业且业一 = null) { }
+	internal bool 三上一一丄业丌一丐() { }
 
-	internal void 下丘丆万丏丏丘世且() { }
+	internal void 三下丗且丛东丐丒业() { }
 
-	internal bool 丒丁丄丄一丄丙丂丙() { }
+	internal void 不丄丙丟丗七东下七(Action 丆且丌丑业丈一东丛 = null) { }
 
-	internal void 丒万下上丕丒三丙专() { }
+	internal void 丏一业三丞不丙丘东() { }
 
-	private void 丒丈不且东丅下丐丂() { }
+	internal void 丗东丌下业丘丐丂丂(string 丅丐丝与一丌丛丑丒, Action 丆且丌丑业丈一东丛 = null) { }
 
-	private void 丘丘丆万丁丝丝丐且(bool 丞丟丙丅下万丒丙七) { }
+	private void 业与丙万丝上东世丌() { }
 
-	internal void 丞丐不丁与世丐丟且() { }
+	private void 丞丑三丈丕万且与东(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

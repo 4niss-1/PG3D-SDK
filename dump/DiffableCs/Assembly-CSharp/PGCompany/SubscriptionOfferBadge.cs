@@ -3,7 +3,7 @@ namespace PGCompany;
 internal class SubscriptionOfferBadge : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丌丞丝丕专丕业丘丙 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丄丒丂丌丌丈丗丘丅 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal class SubscriptionOfferBadge : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丌丞丝丕专丕业丘丙(int <>1__state) { }
+		public 丄丒丂丌丌丈丗丘丅(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -40,12 +40,12 @@ internal class SubscriptionOfferBadge : PGBehaviour
 
 	}
 
-	private static readonly List<SubscriptionOfferBadge> 丝丌丐丆丟丆丑丒丕; //Field offset: 0x0
+	private static readonly List<SubscriptionOfferBadge> 丌丑丑万丕丅且丌丆; //Field offset: 0x0
 	[SerializeField]
 	private GameObject _badgeBody; //Field offset: 0x50
 	[SerializeField]
 	private bool _autoUpdate; //Field offset: 0x58
-	private WaitForSeconds 东丝丟丅丟丌丑丌与; //Field offset: 0x60
+	private WaitForSeconds 丕七下丄万三丐丂丁; //Field offset: 0x60
 
 	private static SubscriptionOfferBadge() { }
 
@@ -57,11 +57,11 @@ internal class SubscriptionOfferBadge : PGBehaviour
 
 	private void OnEnable() { }
 
-	[IteratorStateMachine(typeof(丌丞丝丕专丕业丘丙))]
-	private IEnumerator 丁丘丗专专丒东世专() { }
+	[IteratorStateMachine(typeof(丄丒丂丌丌丈丗丘丅))]
+	private IEnumerator 下丁丕丞丘丟一丈丝() { }
 
-	internal static void 丄业丁丑丈上丏且业() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal static void 丛丙与丌与丅丗丙丏() { }
 
 }

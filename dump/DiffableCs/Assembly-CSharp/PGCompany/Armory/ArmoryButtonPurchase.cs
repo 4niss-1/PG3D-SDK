@@ -5,6 +5,6 @@ internal sealed class ArmoryButtonPurchase : ArmoryButtonAbstract
 
 	public ArmoryButtonPurchase() { }
 
-	protected virtual void 丈不丁丘丕丐丈世下() { }
+	protected virtual void 一丟丄丂丅丘丈世丌() { }
 
 }

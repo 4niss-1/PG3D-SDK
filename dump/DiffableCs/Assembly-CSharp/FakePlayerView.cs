@@ -10,13 +10,13 @@ internal sealed class FakePlayerView : PGBehaviour
 	private WidgetLayout widgetLayout; //Field offset: 0x60
 	[SerializeField]
 	private float liveTime; //Field offset: 0x68
-	private Action<FakePlayerView> 丝丌丕世丗丘丄丆丝; //Field offset: 0x70
-	private float 业世丗丆丛丄丂丞东; //Field offset: 0x78
+	private Action<FakePlayerView> 万一下丟丝七丁且七; //Field offset: 0x70
+	private float 丒丂与专丁丆专万丙; //Field offset: 0x78
 
 	public FakePlayerView() { }
 
 	private void Update() { }
 
-	internal void 世丅专与且万丌丗七(int 丗丟世下不不丂丄丁, string 万丏不丂丅一丌丄丆, Action<FakePlayerView> 一丝丙一丅三不丒丞) { }
+	internal void 丘丅业丅不丑丟丗丟(int 世丟下丝万丆丂且与, string 不专丆万丅丂丌三丏, Action<FakePlayerView> 七且丏丁专世三丕丕) { }
 
 }

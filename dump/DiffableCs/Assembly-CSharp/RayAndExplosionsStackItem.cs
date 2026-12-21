@@ -3,7 +3,7 @@
 public class RayAndExplosionsStackItem : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丂丐且丆丆丄万东上 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丆一丟丞与丗世丈丈 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ public class RayAndExplosionsStackItem : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丂丐且丆丆丄万东上(int <>1__state) { }
+		public 丆一丟丞与丗世丈丈(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -43,13 +43,13 @@ public class RayAndExplosionsStackItem : MonoBehaviour
 
 	public string myName; //Field offset: 0x20
 	public float timeDeactivate; //Field offset: 0x28
-	private bool 丈丟与丘丅丝丐丁丂; //Field offset: 0x2C
-	private AudioSource 丝与与三丂丛丈丟丛; //Field offset: 0x30
-	private FreezerRay 丗丆丈丁丒丞丕丗丑; //Field offset: 0x38
+	private bool 万世不丌丅且丘丟与; //Field offset: 0x2C
+	private AudioSource 且丁丐丄丏丁下上丙; //Field offset: 0x30
+	private FreezerRay 丛东丟下丄丒丝丗丝; //Field offset: 0x38
 	[SerializeField]
 	private AudioSource specialAudio; //Field offset: 0x40
-	private bool 丗丘丈三万与丆丏丟; //Field offset: 0x48
-	private Coroutine 丝一三业丂丂丟丌丌; //Field offset: 0x50
+	private bool 专下业丄丏丙世三丟; //Field offset: 0x48
+	private Coroutine 丂丙丒上丛丆且世世; //Field offset: 0x50
 
 	public RayAndExplosionsStackItem() { }
 
@@ -59,11 +59,11 @@ public class RayAndExplosionsStackItem : MonoBehaviour
 
 	private void OnEnable() { }
 
-	internal void 丅丗丁业万不且不万() { }
+	internal void 七丄丛丑七丞三一七() { }
 
-	private void 且丄万七丕丁丁专丘() { }
+	private void 与不东丂丌专专下且() { }
 
-	[IteratorStateMachine(typeof(丂丐且丆丆丄万东上))]
-	private IEnumerator 丙丗丈与丆丙上丒万() { }
+	[IteratorStateMachine(typeof(丆一丟丞与丗世丈丈))]
+	private IEnumerator 丘丞丐丒且业万丏丁() { }
 
 }

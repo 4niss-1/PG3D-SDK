@@ -12,22 +12,22 @@ internal sealed class RefundSlideView : PGBehaviour
 	private WidgetLayout layout; //Field offset: 0x68
 	[SerializeField]
 	private Transform _showItemInfoScreenTargetTransform; //Field offset: 0x70
-	private List<RefundTileView> 七丞且与丞丑丄万丅; //Field offset: 0x78
-	private 下丄与丛七上丝万一 丏世丘东万专业万丙; //Field offset: 0x80
+	private List<RefundTileView> 东丙世丂丄丈丕七丒; //Field offset: 0x78
+	private 丐业丑上丗业丛丑一 丐丒丛业丑丐东丑丝; //Field offset: 0x80
 
-	internal 下丄与丛七上丝万一 下丄与丛七上丝万一
+	internal 丐业丑上丗业丛丑一 丐业丑上丗业丛丑一
 	{
 		internal get { } //Length: 8
 	}
 
 	public RefundSlideView() { }
 
-	private void 丐且世万丏世丘一丌() { }
+	internal 丐业丑上丗业丛丑一 一丙且与丑丕丞万下() { }
 
-	internal 下丄与丛七上丝万一 专丌七丄上丈上丟丞() { }
+	private void 丌不丁丏丂丟不丌下() { }
 
-	private void 专丞丁东与专不丄丏() { }
+	private void 丐三丆丅上世丆丑丛() { }
 
-	internal void 世丅专与且万丌丗七(下丄与丛七上丝万一 丝丗丝上东丏丝丗丂) { }
+	internal void 丘丅业丅不丑丟丗丟(丐业丑上丗业丛丑一 丝丑业不丈丌丂丈业) { }
 
 }

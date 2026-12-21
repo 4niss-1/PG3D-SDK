@@ -8,21 +8,21 @@ namespace pg3d::sdk_reference::file_a08e4999e5080206e68f {
 using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/SpleefBlockItemsController.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
-    {""sv, "class"sv, "SpleefBlockItemsController"sv, "internal sealed class SpleefBlockItemsController : VTableHolder, 丌三业丗丞与丕下丅"sv, "[ExecuteInEditMode]"sv, 4, -1},
-    {"SpleefBlockItemsController"sv, "field"sv, "上业三三专丝世业世"sv, "internal static SpleefBlockItemsController 上业三三专丝世业世; //Field offset: 0x0"sv, ""sv, 6, 0},
+    {""sv, "class"sv, "SpleefBlockItemsController"sv, "internal sealed class SpleefBlockItemsController : VTableHolder, 丂丘东丈三丏专丈专"sv, "[ExecuteInEditMode]"sv, 4, -1},
+    {"SpleefBlockItemsController"sv, "field"sv, "三丄丌丛丏丅与丗丏"sv, "internal static SpleefBlockItemsController 三丄丌丛丏丅与丗丏; //Field offset: 0x0"sv, ""sv, 6, 0},
     {"SpleefBlockItemsController"sv, "field"sv, "items"sv, "public SpleefBlockItem[] items; //Field offset: 0x30"sv, ""sv, 7, 48},
     {"SpleefBlockItemsController"sv, "field"sv, "stageMaterials"sv, "public Material[] stageMaterials; //Field offset: 0x38"sv, ""sv, 8, 56},
     {"SpleefBlockItemsController"sv, "field"sv, "hitSound"sv, "public AudioClip hitSound; //Field offset: 0x40"sv, ""sv, 9, 64},
     {"SpleefBlockItemsController"sv, "field"sv, "deadSound"sv, "public AudioClip deadSound; //Field offset: 0x48"sv, ""sv, 10, 72},
     {"SpleefBlockItemsController"sv, "method"sv, "SpleefBlockItemsController"sv, "internal SpleefBlockItemsController() { }"sv, ""sv, 12, -1},
-    {"SpleefBlockItemsController"sv, "method"sv, "GetDamage"sv, "public void GetDamage(short 东三丑丗丟丟丑丘与, float 丛东丁业丅一东七丐) { }"sv, ""sv, 14, -1},
+    {"SpleefBlockItemsController"sv, "method"sv, "GetDamage"sv, "public void GetDamage(short 丄三东丂丘丅丅丄一, float 丟丄丒万专丙且丄丙) { }"sv, ""sv, 14, -1},
     {"SpleefBlockItemsController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
     {"SpleefBlockItemsController"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"SpleefBlockItemsController"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 丌世七业丅丏丞丄丘, Object[] 丐丂丑丁且上一三丟) { }"sv, ""sv, 20, -1},
-    {"SpleefBlockItemsController"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }"sv, ""sv, 22, -1},
+    {"SpleefBlockItemsController"sv, "method"sv, "OnEventFired"sv, "public override bool OnEventFired(byte 且丗丈丌丕丆与不丘, Object[] 丗丐一丕丏丌丕且丐) { }"sv, ""sv, 20, -1},
+    {"SpleefBlockItemsController"sv, "method"sv, "OnPhotonPlayerConnected"sv, "public void OnPhotonPlayerConnected(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }"sv, ""sv, 22, -1},
     {"SpleefBlockItemsController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 24, -1},
     {"SpleefBlockItemsController"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 26, -1},
-    {"SpleefBlockItemsController"sv, "method"sv, "丌与丒丑丌丐不丟丁"sv, "private void 丌与丒丑丌丐不丟丁(short 东三丑丗丟丟丑丘与, float 丞丘丒丕专业丅丒丅) { }"sv, ""sv, 28, -1},
-    {"SpleefBlockItemsController"sv, "method"sv, "丐丟丗丄丂丘丏丗丌"sv, "private void 丐丟丗丄丂丘丏丗丌(Int16[] 上丏丄丙丏丏丈与丝, Byte[] 与丏丆一丆丆丁万世) { }"sv, ""sv, 30, -1},
+    {"SpleefBlockItemsController"sv, "method"sv, "丌丗丐丂丁业专丘丗"sv, "private void 丌丗丐丂丁业专丘丗(Int16[] 丗上丌世丗丛丅丈东, Byte[] 与丈丙七下丅丞专丗) { }"sv, ""sv, 28, -1},
+    {"SpleefBlockItemsController"sv, "method"sv, "丞丞丈专东丈丝丕上"sv, "private void 丞丞丈专东丈丝丕上(short 丄三东丂丘丅丅丄一, float 丈万丝丕丄下丟丞上) { }"sv, ""sv, 30, -1},
 }};
 }

@@ -8,9 +8,9 @@ internal sealed class ConstructableAdsOfferSlotView : SelectableButton
 	private GameObject itemNotSelected_state; //Field offset: 0x88
 	[SerializeField]
 	private ConstructableAdsOfferView constructableAdsOfferView; //Field offset: 0x90
-	private 丒丗不且世丈不丒丛 一世丗丑业丌丟丕丆; //Field offset: 0x98
+	private 丒专丈一丑不丛丐丅 丂世丟丅丝一丆业丐; //Field offset: 0x98
 
-	internal 丒丗不且世丈不丒丛 不丙丗丑丞丘丙丒丟
+	internal 丒专丈一丑不丛丐丅 丅丘三丅丙与丌丑且
 	{
 		internal get { } //Length: 8
 	}
@@ -19,10 +19,10 @@ internal sealed class ConstructableAdsOfferSlotView : SelectableButton
 
 	public void ShowSlotItemSelector() { }
 
-	internal 丒丗不且世丈不丒丛 与业丅丛不专下七丈() { }
+	internal 丒专丈一丑不丛丐丅 丑万丒七世丒且丕不() { }
 
-	internal void 丒丁万丄与丕一专丆() { }
+	internal void 丒丝专下专丐丛丛专() { }
 
-	internal void 世丅专与且万丌丗七(丒丗不且世丈不丒丛 丒丞三丘且丗丕丂七) { }
+	internal void 丘丅业丅不丑丟丗丟(丒专丈一丑不丛丐丅 丟丈业一东世上七丐) { }
 
 }

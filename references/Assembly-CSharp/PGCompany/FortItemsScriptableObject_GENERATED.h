@@ -9,9 +9,9 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PGCompany/FortItemsScriptableObject_GENERATED.cs"sv;
 inline constexpr std::array<Declaration, 5> declarations{{
     {"PGCompany"sv, "class"sv, "FortItemsScriptableObject_GENERATED"sv, "public sealed class FortItemsScriptableObject_GENERATED : ScriptableObject"sv, ""sv, 3, -1},
-    {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<String, 丙万丑专丁且业丏丐> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
+    {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "field"sv, "Info"sv, "public Dictionary<String, 下丂丂丞丟东丟丂东> Info; //Field offset: 0x18"sv, ""sv, 5, 24},
     {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "field"sv, "InfoJson"sv, "public string InfoJson; //Field offset: 0x20"sv, "[HideInInspector] [SerializeField]"sv, 8, 32},
     {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "method"sv, "FortItemsScriptableObject_GENERATED"sv, "public FortItemsScriptableObject_GENERATED() { }"sv, ""sv, 10, -1},
-    {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "method"sv, "丕丂丛一丐丄丘丆世"sv, "public void 丕丂丛一丐丄丘丆世() { }"sv, ""sv, 12, -1},
+    {"PGCompany.FortItemsScriptableObject_GENERATED"sv, "method"sv, "丙丝不丑丄东丁丒一"sv, "public void 丙丝不丑丄东丁丒一() { }"sv, ""sv, 12, -1},
 }};
 }

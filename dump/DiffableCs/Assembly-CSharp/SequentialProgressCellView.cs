@@ -2,11 +2,11 @@
 
 internal sealed class SequentialProgressCellView : BaseProgressCellView
 {
-	private const int 下专丏丏丄不丕丞丄; //Field offset: 0x0
+	private const int 丐丄丆丒一丙下不丙; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<SequentialProgressCellView> 丄三万三丆丙丞不业; //Field offset: 0x0
+	private static Action<SequentialProgressCellView> 丄三丒业丒丛丄与丁; //Field offset: 0x0
 	[CompilerGenerated]
-	private static Action<SequentialProgressCellView> 丄丐丌丈丏丒专丟丛; //Field offset: 0x8
+	private static Action<SequentialProgressCellView> 一丘丘丒一丅与三丛; //Field offset: 0x8
 	[SerializeField]
 	private List<InventoryItemView> itemViews; //Field offset: 0x88
 	[SerializeField]
@@ -51,18 +51,10 @@ internal sealed class SequentialProgressCellView : BaseProgressCellView
 	private List<UIRect> rectsToUpdate; //Field offset: 0x128
 	[SerializeField]
 	private float priceToSizeRatio; //Field offset: 0x130
-	private SequentialProgressView 丘丄专世丗丒丑丑丕; //Field offset: 0x138
-	private 丐专丅且丞丞世丗与 丐上丆丗丈下丙丞丛; //Field offset: 0x140
+	private SequentialProgressView 丞下业丌丞丗丞丂丕; //Field offset: 0x138
+	private 三丛丝丆丁下丁丕丏 丏业专上丕丙万丒且; //Field offset: 0x140
 
-	internal static event Action<SequentialProgressCellView> 丄三万三丆丙丞不业
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	internal static event Action<SequentialProgressCellView> 丄丐丌丈丏丒专丟丛
+	internal static event Action<SequentialProgressCellView> 一丘丘丒一丅与三丛
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 223
@@ -70,12 +62,20 @@ internal sealed class SequentialProgressCellView : BaseProgressCellView
 		internal remove { } //Length: 223
 	}
 
-	internal SequentialProgressView 一丙下丛上万丐丙丞
+	internal static event Action<SequentialProgressCellView> 丄三丒业丒丛丄与丁
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
+	}
+
+	internal SequentialProgressView 与三丐丁丟专下七业
 	{
 		internal get { } //Length: 8
 	}
 
-	internal 丐专丅且丞丞世丗与 丙不一丄丁丑丐丝与
+	internal 三丛丝丆丁下丁丕丏 丑丆不丆丁万专丕且
 	{
 		internal get { } //Length: 8
 	}
@@ -89,28 +89,28 @@ internal sealed class SequentialProgressCellView : BaseProgressCellView
 	public void U_Buy() { }
 
 	[CompilerGenerated]
-	internal static void 一一丗丄丕且下丌万(Action<SequentialProgressCellView> 丞丟丙丅下万丒丙七) { }
-
-	internal void 一业丐丞下且丐丂丑() { }
+	internal static void 一丛丛丂上万丄丂丐(Action<SequentialProgressCellView> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丁丌丒七丆下丁丗丙(InventoryItemView 丛丟丆丅丆丞丟丗丁) { }
-
-	internal SequentialProgressView 丅三丌丂一丙丒丌万() { }
-
-	internal virtual void 丒丁万丄与丕一专丆() { }
+	private void 上一丈丌丅丏万三丙(InventoryItemView 且三业与丅一丐丒丝) { }
 
 	[CompilerGenerated]
-	internal static void 丗丝丆丏丆丞丟与丂(Action<SequentialProgressCellView> 丞丟丙丅下万丒丙七) { }
-
-	internal virtual void 世丅专与且万丌丗七(与丙丐丄丟万丏专东 丗丞丏与万业丘专业, BaseProgressView 丟丏业三专丆七业丌) { }
+	internal static void 下丁丘不丛专业专丂(Action<SequentialProgressCellView> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 世丘丟丒丕且丄丘丕(Action<SequentialProgressCellView> 丞丟丙丅下万丒丙七) { }
+	internal static void 丌丄丅丛丙丝丝丟且(Action<SequentialProgressCellView> 丒丂丐丘丂三丅丐丕) { }
 
-	internal 丐专丅且丞丞世丗与 丘丗不丌丐丒且世丏() { }
+	internal 三丛丝丆丁下丁丕丏 丐丕丟东丗丌丏丑且() { }
+
+	internal virtual void 丒丝专下专丐丛丛专() { }
+
+	internal void 丕丐与丘丘丝丏丈不() { }
+
+	internal virtual void 丘丅业丅不丑丟丗丟(万丒万丁丙七丅上丐 世上丑丅丛七丏七丂, BaseProgressView 七丒丗丆丞一丑丆丆) { }
 
 	[CompilerGenerated]
-	internal static void 丞且丟万三丅丗丞丙(Action<SequentialProgressCellView> 丞丟丙丅下万丒丙七) { }
+	internal static void 丙丑世丝丄丈七丅丌(Action<SequentialProgressCellView> 丒丂丐丘丂三丅丐丕) { }
+
+	internal SequentialProgressView 丛丆丞丞世不不丄丆() { }
 
 }

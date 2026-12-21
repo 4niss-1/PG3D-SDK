@@ -14,11 +14,11 @@ inline constexpr std::array<Declaration, 12> declarations{{
     {"SlowdownInRadius"sv, "field"sv, "slowdownTime"sv, "private float slowdownTime; //Field offset: 0x58"sv, "[SerializeField]"sv, 10, 88},
     {"SlowdownInRadius"sv, "field"sv, "_ownerPlayerMoveC"sv, "private Player_move_c _ownerPlayerMoveC; //Field offset: 0x60"sv, "[SerializeField]"sv, 12, 96},
     {"SlowdownInRadius"sv, "field"sv, "activated"sv, "private bool activated; //Field offset: 0x68"sv, "[SerializeField]"sv, 14, 104},
-    {"SlowdownInRadius"sv, "field"sv, "三丑丟丁丑七丝丗丗"sv, "private Dictionary<世一世丝三丅丗东丏, Single> 三丑丟丁丑七丝丗丗; //Field offset: 0x70"sv, ""sv, 15, 112},
+    {"SlowdownInRadius"sv, "field"sv, "丐丐世与上七丈七下"sv, "private Dictionary<专东与丐丛丈丌丏丙, Single> 丐丐世与上七丈七下; //Field offset: 0x70"sv, ""sv, 15, 112},
     {"SlowdownInRadius"sv, "method"sv, "SlowdownInRadius"sv, "public SlowdownInRadius() { }"sv, ""sv, 17, -1},
-    {"SlowdownInRadius"sv, "method"sv, "ActivateEffect"sv, "public void ActivateEffect(Player_move_c 万丙丕下丏三丐七丘) { }"sv, ""sv, 19, -1},
+    {"SlowdownInRadius"sv, "method"sv, "ActivateEffect"sv, "public void ActivateEffect(Player_move_c 业不丈丒丏上丌丏业) { }"sv, ""sv, 19, -1},
     {"SlowdownInRadius"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 21, -1},
     {"SlowdownInRadius"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 23, -1},
-    {"SlowdownInRadius"sv, "method"sv, "丕一三丆丝世不丘丅"sv, "private void 丕一三丆丝世不丘丅() { }"sv, ""sv, 25, -1},
+    {"SlowdownInRadius"sv, "method"sv, "丈丗且专一专业丑丌"sv, "private void 丈丗且专一专业丑丌() { }"sv, ""sv, 25, -1},
 }};
 }

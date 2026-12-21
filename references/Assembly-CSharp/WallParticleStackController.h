@@ -9,11 +9,11 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WallParticleStackController.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {""sv, "class"sv, "WallParticleStackController"sv, "public class WallParticleStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WallParticleStackController"sv, "field"sv, "丘下一丐丕丑与东丝"sv, "internal static WallParticleStackController 丘下一丐丕丑与东丝; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"WallParticleStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static WallParticleStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
     {"WallParticleStackController"sv, "field"sv, "particles"sv, "public WallBloodParticle[] particles; //Field offset: 0x20"sv, ""sv, 6, 32},
-    {"WallParticleStackController"sv, "field"sv, "专丑下丒一丆丑丈丏"sv, "private int 专丑下丒一丆丑丈丏; //Field offset: 0x28"sv, ""sv, 7, 40},
+    {"WallParticleStackController"sv, "field"sv, "丈丛丅一不丕丅三下"sv, "private int 丈丛丅一不丕丅三下; //Field offset: 0x28"sv, ""sv, 7, 40},
     {"WallParticleStackController"sv, "method"sv, "WallParticleStackController"sv, "public WallParticleStackController() { }"sv, ""sv, 9, -1},
-    {"WallParticleStackController"sv, "method"sv, "GetCurrentParticle"sv, "public WallBloodParticle GetCurrentParticle(bool 丏万不丙丕丈不丅三) { }"sv, ""sv, 11, -1},
+    {"WallParticleStackController"sv, "method"sv, "GetCurrentParticle"sv, "public WallBloodParticle GetCurrentParticle(bool 与丟世业三丘丘丄且) { }"sv, ""sv, 11, -1},
     {"WallParticleStackController"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 13, -1},
     {"WallParticleStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 15, -1},
 }};

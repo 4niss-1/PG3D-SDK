@@ -4,20 +4,20 @@ internal sealed class ConnectScenePanelEventHint : PGBehaviour
 {
 	public ButtonHandler mapEventHintBlockBtn; //Field offset: 0x50
 	public MapEventWindowUI mapEventWindow; //Field offset: 0x58
-	private Dictionary<丆专丑万丈丝业丁丈, MapEventWindowUI> 丐丏丙丑丐丑丄丘下; //Field offset: 0x60
+	private Dictionary<上丗丟丛丗世万与丈, MapEventWindowUI> 上世东丈丙丛丕丞专; //Field offset: 0x60
 
 	public ConnectScenePanelEventHint() { }
 
-	private void 丅丑丌丈世且丅丙七(世不上丒丈丅三丄丛 丒丛丛丆丆丄丒七业, bool 丟世专七丗丁丁且丙) { }
+	internal void 丆下丛专业万且丑一(一且下丅丙丂一丒丕 丁丑下世丏业丙丑一, bool 丁丏丑万三丅丘丄三) { }
 
-	private MapEventWindowUI 丗七丑专与丏业丘丘(丆专丑万丈丝业丁丈 丘丂万丞丁上丌上丑) { }
+	internal bool 丈丈丅丌丁与丕下丟() { }
 
-	internal void 且丟丅丕万世万三丐() { }
+	private void 丌东丞与丕丙万丏丆(一且下丅丙丂一丒丕 丁丑下世丏业丙丑一, bool 丁丏丑万三丅丘丄三) { }
 
-	private MapEventWindowUI 丕丟丝世丟丞不丐丈(丆专丑万丈丝业丁丈 丙丐丗与与与丛下与) { }
+	private MapEventWindowUI 丑丟专丕上丑丏丗丞(上丗丟丛丗世万与丈 丞丒东丆下丁丞丅丟) { }
 
-	internal bool 丘业东上丙且丞丑丈() { }
+	private MapEventWindowUI 且丕丝丆丞丛且且丟(上丗丟丛丗世万与丈 世丛丕丁下七丆丅下) { }
 
-	internal void 业丌上丛三丁一丑丄(世不上丒丈丅三丄丛 丒丛丛丆丆丄丒七业, bool 丟世专七丗丁丁且丙) { }
+	internal void 丟与丘丈东一丞丌丙() { }
 
 }

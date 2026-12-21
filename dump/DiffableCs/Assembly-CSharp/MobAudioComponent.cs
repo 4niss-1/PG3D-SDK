@@ -3,7 +3,7 @@
 internal sealed class MobAudioComponent : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丑三专丒丑丈丗丘丄 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丒丝丘丐业万丏丒上 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -22,7 +22,7 @@ internal sealed class MobAudioComponent : PGBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丑三专丒丑丈丗丘丄(int <>1__state) { }
+		public 丒丝丘丐业万丏丒上(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -50,8 +50,8 @@ internal sealed class MobAudioComponent : PGBehaviour
 	private float minTimePause; //Field offset: 0x64
 	[SerializeField]
 	private float maxTimePause; //Field offset: 0x68
-	private float 丘丏丄丟业丏丒七丙; //Field offset: 0x6C
-	private float 丐丁丕丏丛七与业丙; //Field offset: 0x70
+	private float 丛丏丐三下与丞丌与; //Field offset: 0x6C
+	private float 与七与丁业丗丏丝与; //Field offset: 0x70
 	[SerializeField]
 	private bool idleSoundIsStepSound; //Field offset: 0x74
 	[SerializeField]
@@ -64,8 +64,8 @@ internal sealed class MobAudioComponent : PGBehaviour
 	private AudioClip deathSound; //Field offset: 0x90
 	[SerializeField]
 	private AudioClip voiceSound; //Field offset: 0x98
-	private bool 丞丏丄与且不丟专丞; //Field offset: 0xA0
-	private float 丛丒一丞丂丂丟丑下; //Field offset: 0xA4
+	private bool 丈丆业上丗丌丄丌业; //Field offset: 0xA0
+	private float 且不万东丆丒丝下丛; //Field offset: 0xA4
 
 	public MobAudioComponent() { }
 
@@ -73,21 +73,21 @@ internal sealed class MobAudioComponent : PGBehaviour
 
 	private void Start() { }
 
-	private void 丅一丗丂三不丝丄丏() { }
+	private void 丁世丒不业丞一丑丛() { }
 
-	private void 三丂一丕三丏丅丒丛(AudioClip 一丏七下丈万丟丅业) { }
+	[IteratorStateMachine(typeof(丒丝丘丐业万丏丒上))]
+	private IEnumerator 丁丝东一万丁丐一与() { }
 
-	internal void 与丅丈东不丕万上丏() { }
+	private void 丄丛下丆丙业业与丆(AudioClip 与下丂丅丛世丒丝丆) { }
 
-	private void 世世丗丌下丛下丙一(AudioClip 一丏七下丈万丟丅业) { }
+	private void 与丐专丅世丟丂且世(AudioClip 与下丂丅丛世丒丝丆) { }
 
-	internal void 丙下下丕三三丙丞上() { }
+	internal void 与丟丕丛上丕丙丛丕() { }
 
-	[IteratorStateMachine(typeof(丑三专丒丑丈丗丘丄))]
-	private IEnumerator 东万丟东丟一丛七丐() { }
+	private bool 世专东丗丛万且世东() { }
 
-	private bool 丞丝丑丆丘丞丏丌丙() { }
+	internal void 业丑三丆七丂丞专丌() { }
 
-	internal void 丟东与三丆丒且上丞() { }
+	internal void 丝丙上丕丞业丁且丗() { }
 
 }

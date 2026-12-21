@@ -2,8 +2,8 @@
 
 internal sealed class InGameGUIPart_PixelLegends : InGameGUIPartContainer
 {
-	private const int 丘与丟世丒丟丛丑丏; //Field offset: 0x0
-	private const int 丗不丁三不业丈丈与; //Field offset: 0x0
+	private const int 丞丆丂丑世丟且业丟; //Field offset: 0x0
+	private const int 七与专东不业丙丑万; //Field offset: 0x0
 	[Header("Content")]
 	[SerializeField]
 	private ButtonHandler changeClassButton; //Field offset: 0x28
@@ -15,13 +15,13 @@ internal sealed class InGameGUIPart_PixelLegends : InGameGUIPartContainer
 	private GameObject timeoutSelectingInfo; //Field offset: 0x40
 	[SerializeField]
 	private UILabel timeoutSelectingLabel; //Field offset: 0x48
-	private float 三丗与世丑丟专下丕; //Field offset: 0x50
+	private float 丁丂三丄世丐丕丘世; //Field offset: 0x50
 
 	public InGameGUIPart_PixelLegends() { }
 
 	private void Awake() { }
 
-	public void InvokeGamepadAction(与万世下丒丙业丝丌 七丏与七丆丐丞丞下, 与丐东丏上与丟与丞 丑丑东且上不丅丛丙) { }
+	public void InvokeGamepadAction(不丐丕丌丑丕万东丈 丌且丁丘丈丗丅丒丅, 丘且丄丗三万丘丑丗 丑丈丈丂丄丟东丁丄) { }
 
 	private void OnDisable() { }
 
@@ -29,12 +29,12 @@ internal sealed class InGameGUIPart_PixelLegends : InGameGUIPartContainer
 
 	private void Update() { }
 
-	internal void 七丅丁丁且丏丞业丅() { }
+	private void 丏丒丕丅丌专一丁丗(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	internal void 不丑下丝且东万业丙(int 丞丟丙丅下万丒丙七) { }
+	internal void 丗东上七丝不丏丟丁() { }
 
-	private void 与丑丂丏丏丑丆专丑(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	internal void 世上与与丏下丗上丞(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 世丑专丘一丕业丛丏() { }
+	private void 丞万丐世丈丄丙一一() { }
 
 }

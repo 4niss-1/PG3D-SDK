@@ -2,19 +2,19 @@ namespace Modes.PumpkinHunting;
 
 internal sealed class PumpkinHuntingPatrolModifer : PatrolModifierController
 {
-	private const float 世万丟丛丗专丌丑丁; //Field offset: 0x0
-	private Vector3 且专世丂丌丏丆丐丞; //Field offset: 0x50
+	private const float 三丗丗丒一丈丁丈丛; //Field offset: 0x0
+	private Vector3 上丂东丗与丐丂丆且; //Field offset: 0x50
 
 	public PumpkinHuntingPatrolModifer() { }
 
-	internal virtual bool 丁丒上下且丒丆三丈(Vector3 丟丞丐丘万丘丟丒丅) { }
+	internal virtual void 丂丕丏七丐丁丕下一() { }
 
-	internal virtual void 丅丙丒下世一一丙丏() { }
+	internal void 丄丒丑丙丛丈丕丌丂(Vector3 与七丄且丒丌丐万与) { }
 
-	internal virtual Vector3 与一丟丂业丅丁丆专() { }
+	internal virtual bool 丈丄专丟丗业且不丘() { }
 
-	internal virtual bool 丕丟丘丞专丅丆丘丈() { }
+	internal virtual Vector3 丌丅世丗丆七丏东业() { }
 
-	internal void 丟丁上下一且三丕专(Vector3 丂三万丞上世世丒丞) { }
+	internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }
 
 }

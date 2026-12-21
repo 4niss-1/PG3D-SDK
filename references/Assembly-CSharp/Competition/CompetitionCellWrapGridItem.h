@@ -9,12 +9,12 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/Competition/CompetitionCellWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 8> declarations{{
     {"Competition"sv, "class"sv, "CompetitionCellWrapGridItem"sv, "internal sealed class CompetitionCellWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "上丅丌丘丟不一东丈"sv, "private 专上丆丘丟丙丘不三 上丅丌丘丟不一东丈; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "且专专丅与丒丛七业"sv, "private 丕丑丟丞丏丅丒丞丂 且专专丅与丒丛七业; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"Competition.CompetitionCellWrapGridItem"sv, "field"sv, "_cellUi"sv, "private CompetitionCell _cellUi; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
-    {"Competition.CompetitionCellWrapGridItem"sv, "property"sv, "丈丄丐业一下丝一且"sv, "internal 专上丆丘丟丙丘不三 丈丄丐业一下丝一且"sv, ""sv, 9, -1},
-    {"Competition.CompetitionCellWrapGridItem.丈丄丐业一下丝一且"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "property"sv, "丅世丗丈东丌丏丑丛"sv, "internal 丕丑丟丞丏丅丒丞丂 丅世丗丈东丌丏丑丛"sv, ""sv, 9, -1},
+    {"Competition.CompetitionCellWrapGridItem.丅世丗丈东丌丏丑丛"sv, "accessor"sv, "get"sv, "internal get { } //Length: 5"sv, ""sv, 11, -1},
     {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "CompetitionCellWrapGridItem"sv, "public CompetitionCellWrapGridItem() { }"sv, ""sv, 14, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 16, -1},
-    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "丆丞东丌丘丅业丅丄"sv, "internal 专上丆丘丟丙丘不三 丆丞东丌丘丅业丅丄() { }"sv, ""sv, 18, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且三专不丗不丄下丙) { }"sv, ""sv, 16, -1},
+    {"Competition.CompetitionCellWrapGridItem"sv, "method"sv, "世万业丈丘不业丗东"sv, "internal 丕丑丟丞丏丅丒丞丂 世万业丈丘不业丗东() { }"sv, ""sv, 18, -1},
 }};
 }

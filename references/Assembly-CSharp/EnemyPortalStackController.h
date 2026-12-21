@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/EnemyPortalStackController.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "EnemyPortalStackController"sv, "public class EnemyPortalStackController : MonoBehaviour"sv, ""sv, 3, -1},
-    {"EnemyPortalStackController"sv, "field"sv, "丘下一丐丕丑与东丝"sv, "internal static EnemyPortalStackController 丘下一丐丕丑与东丝; //Field offset: 0x0"sv, ""sv, 5, 0},
-    {"EnemyPortalStackController"sv, "field"sv, "_portals"sv, "private EnemyPortal[] _portals; //Field offset: 0x20"sv, "[SerializeField] [丐丂丅东东丂丂丄丆]"sv, 8, 32},
-    {"EnemyPortalStackController"sv, "field"sv, "七三世丑东丗丞三丐"sv, "private int 七三世丑东丗丞三丐; //Field offset: 0x28"sv, ""sv, 9, 40},
+    {"EnemyPortalStackController"sv, "field"sv, "业丈丌丄丗丄丆丏专"sv, "internal static EnemyPortalStackController 业丈丌丄丗丄丆丏专; //Field offset: 0x0"sv, ""sv, 5, 0},
+    {"EnemyPortalStackController"sv, "field"sv, "_portals"sv, "private EnemyPortal[] _portals; //Field offset: 0x20"sv, "[SerializeField] [丟世世三下一七丆丄]"sv, 8, 32},
+    {"EnemyPortalStackController"sv, "field"sv, "丁丂丏丙且丘丘业丑"sv, "private int 丁丂丏丙且丘丘业丑; //Field offset: 0x28"sv, ""sv, 9, 40},
     {"EnemyPortalStackController"sv, "method"sv, "EnemyPortalStackController"sv, "public EnemyPortalStackController() { }"sv, ""sv, 11, -1},
     {"EnemyPortalStackController"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 13, -1},
     {"EnemyPortalStackController"sv, "method"sv, "GetPortal"sv, "public EnemyPortal GetPortal() { }"sv, ""sv, 15, -1},
     {"EnemyPortalStackController"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 17, -1},
-    {"EnemyPortalStackController"sv, "method"sv, "丝丄丐丗丆丝丅丞丏"sv, "private void 丝丄丐丗丆丝丅丞丏() { }"sv, ""sv, 19, -1},
+    {"EnemyPortalStackController"sv, "method"sv, "丐丂丈三一与丐丂下"sv, "private void 丐丂丈三一与丐丂下() { }"sv, ""sv, 19, -1},
 }};
 }

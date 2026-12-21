@@ -9,20 +9,20 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/LeaderboardsPlayerTrophiesWrapGridItem.cs"sv;
 inline constexpr std::array<Declaration, 16> declarations{{
     {""sv, "class"sv, "LeaderboardsPlayerTrophiesWrapGridItem"sv, "public class LeaderboardsPlayerTrophiesWrapGridItem : DynamicWrapGridItem"sv, ""sv, 3, -1},
-    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "丙丁丗万丄专丒丌上"sv, "private ButtonHandler 丙丁丗万丄专丒丌上; //Field offset: 0x30"sv, ""sv, 5, 48},
+    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "丅上丘且丗丛丅丂上"sv, "private ButtonHandler 丅上丘且丗丛丅丂上; //Field offset: 0x30"sv, ""sv, 5, 48},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "firstPlaceObj"sv, "private GameObject firstPlaceObj; //Field offset: 0x38"sv, "[SerializeField]"sv, 7, 56},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "myPlayerHightlightObj"sv, "private GameObject myPlayerHightlightObj; //Field offset: 0x40"sv, "[SerializeField]"sv, 9, 64},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "nameLabel"sv, "private UILabel nameLabel; //Field offset: 0x48"sv, "[SerializeField]"sv, 11, 72},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "parentWindowObj"sv, "private GameObject parentWindowObj; //Field offset: 0x50"sv, "[SerializeField]"sv, 13, 80},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "placeLabel"sv, "private UILabel placeLabel; //Field offset: 0x58"sv, "[SerializeField]"sv, 15, 88},
-    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "一丐丈世丐世丙丙一"sv, "private 丛不一丁丆丟丛万丛 一丐丈世丐世丙丙一; //Field offset: 0x60"sv, ""sv, 16, 96},
+    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "且丈丂下万专丆丅丅"sv, "private 三丅丁不丞不丏丒下 且丈丂下万专丆丅丅; //Field offset: 0x60"sv, ""sv, 16, 96},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "ratingLabel"sv, "private UILabel ratingLabel; //Field offset: 0x68"sv, "[SerializeField]"sv, 18, 104},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "secondPlaceObj"sv, "private GameObject secondPlaceObj; //Field offset: 0x70"sv, "[SerializeField]"sv, 20, 112},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "field"sv, "thirdPlaceObj"sv, "private GameObject thirdPlaceObj; //Field offset: 0x78"sv, "[SerializeField]"sv, 22, 120},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "LeaderboardsPlayerTrophiesWrapGridItem"sv, "public LeaderboardsPlayerTrophiesWrapGridItem() { }"sv, ""sv, 24, -1},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "Awake"sv, "protected virtual void Awake() { }"sv, ""sv, 26, -1},
     {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "U_SelfClick"sv, "public void U_SelfClick() { }"sv, ""sv, 28, -1},
-    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 丙万七丅与丄一丝丞) { }"sv, ""sv, 30, -1},
-    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "业丛丒七丂且丈不丛"sv, "private void 业丛丒七丂且丈不丛(bool 一东丏不丗下丛专世) { }"sv, "[CompilerGenerated]"sv, 33, -1},
+    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "UpdateContent"sv, "public virtual void UpdateContent(object 且三专不丗不丄下丙) { }"sv, ""sv, 30, -1},
+    {"LeaderboardsPlayerTrophiesWrapGridItem"sv, "method"sv, "不丄三万丝丐丘丆丆"sv, "private void 不丄三万丝丐丘丆丆(bool 丏一丒专丗专丘丒七) { }"sv, "[CompilerGenerated]"sv, 33, -1},
 }};
 }

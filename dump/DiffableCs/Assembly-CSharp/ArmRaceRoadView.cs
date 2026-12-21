@@ -3,25 +3,25 @@
 internal sealed class ArmRaceRoadView : PGBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丈万丒丅与一不专业
+	private sealed class 丟丞丏丟丘一丙三丐
 	{
 		public int currentIndex; //Field offset: 0x10
 
-		public 丈万丒丅与一不专业() { }
+		public 丟丞丏丟丘一丙三丐() { }
 
-		internal bool 丐丝丝丅世丗与丌一(EndlessScrollCellDynamic x) { }
+		internal bool 丙丁且丌上业丐丛丐(EndlessScrollCellDynamic x) { }
 
 	}
 
-	private const string 丈丗丅丆丗与丑一丒; //Field offset: 0x0
-	private const string 丑下丅一丂下丂丂三; //Field offset: 0x0
-	private const string 丏丆丁丁丌丝丅世丅; //Field offset: 0x0
-	private const string 丏丈丄丌丟七丄丁一; //Field offset: 0x0
-	private const string 不丏业丂业不丈且下; //Field offset: 0x0
-	private const string 与丄丙丛丆丑丂丝世; //Field offset: 0x0
-	private const string 七丟丑丂丑专丅三不; //Field offset: 0x0
-	private const string 不丐业世与三丐丛与; //Field offset: 0x0
-	private const int 丛七上业丙世丒丛东; //Field offset: 0x0
+	private const string 丄丄东丟三世东丛丆; //Field offset: 0x0
+	private const string 上且丆东丏与丄上东; //Field offset: 0x0
+	private const string 丙上丌万丒丟丗丒与; //Field offset: 0x0
+	private const string 丛与下丙与丄丐丁东; //Field offset: 0x0
+	private const string 万且东丕丞万专专下; //Field offset: 0x0
+	private const string 丂丗丞丒丈丑三不丙; //Field offset: 0x0
+	private const string 一丂丛丈丌丂三与丆; //Field offset: 0x0
+	private const string 丛丛丙万三三丝万且; //Field offset: 0x0
+	private const int 一万业万丝丙与丂丛; //Field offset: 0x0
 	[SerializeField]
 	private EndlessScrollDynamic _roadScroll; //Field offset: 0x50
 	[SerializeField]
@@ -42,10 +42,10 @@ internal sealed class ArmRaceRoadView : PGBehaviour
 	private UILabel[] _headerLabels; //Field offset: 0x90
 	[SerializeField]
 	private UILabel[] _toCurrentLabels; //Field offset: 0x98
-	private IDisposable 丟且与丛丞东世丂丌; //Field offset: 0xA0
-	private Vector2Int 与一一不丏丙丙丄丂; //Field offset: 0xA8
+	private IDisposable 与不丛业丂且与丈丄; //Field offset: 0xA0
+	private Vector2Int 丟万丁上丆三下专万; //Field offset: 0xA8
 
-	internal UIWidget 丆丟丗不丏东且丄上
+	internal UIWidget 丟丏世三丞丂专丙丘
 	{
 		internal get { } //Length: 5
 	}
@@ -68,16 +68,16 @@ internal sealed class ArmRaceRoadView : PGBehaviour
 
 	private void UpdateAnchors() { }
 
-	private void 万一丅上丘丗下丟丟() { }
+	internal static void 丅丅丏丞丟东丄丝丘(UIWidget 丏上丒丑丈且丛东丘, UILabel 七万丆东丒丂丐丈丂, int 丅不丝丞下丑丕丟丗) { }
 
-	internal UIWidget 不丈丂万丂世丛丒丟() { }
+	private void 万专一丞与丕丗三丆(EndlessScrollCellDynamic 世上丑丅丛七丏七丂) { }
 
-	private void 丐一且丕丅丏专且与() { }
+	private void 丐丈与东东丙万上下() { }
 
-	private void 丗丛丁与丙丁不上且(EndlessScrollCellDynamic 丗丞丏与万业丘专业) { }
+	internal UIWidget 且丄东丁东丞东丅万() { }
 
-	internal static void 世丄丅丌丏下且丁丒(UIWidget 且三丛丘一丄业丟丒, UILabel 丏丂与下一丏上丑丒, int 与丑七丞丆不丐一下) { }
+	private void 丘专丟丆丆丗世丂丁() { }
 
-	private void 丝三丅丌且三丛丕与() { }
+	private void 丙与丏丆丝与丁丆一() { }
 
 }

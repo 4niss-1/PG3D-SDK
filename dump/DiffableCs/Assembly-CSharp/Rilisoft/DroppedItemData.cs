@@ -13,7 +13,7 @@ public class DroppedItemData
 	[SerializeField]
 	public GameEventItemData ItemData; //Field offset: 0x28
 	[SerializeField]
-	public 丙七丞七丈上丗世专 DropCategory; //Field offset: 0x30
+	public 世丑专丞丆世与东且 DropCategory; //Field offset: 0x30
 	[JsonProperty("g")]
 	[SerializeField]
 	public bool IsGuaranteed; //Field offset: 0x34
@@ -22,24 +22,24 @@ public class DroppedItemData
 
 	public virtual string ToString() { }
 
-	[CompilerGenerated]
-	private bool 七丝下丕专丞且世丞(GameEventItemContainer 不丆上东丆东丘丆丒) { }
+	public GameEventItem 丆丈东万丘与不丂与() { }
+
+	public void 万下丈丈丈丕丒七与(GameEventItemData 丝丑丙与上不万丈七, 丑一丞丏丁万丁一丟 丕七丏丞丕丏业丗万, GameEventItemContainer 丈专丂七专丑业与丈, 业丕丆三丁丏丒且丒 丒丐一世丁不与专万, bool 丏七七与专三丕丞业) { }
+
+	public 业丕丆三丁丏丒且丒 丌且丏丌丝不丆丅上() { }
+
+	public GameEventItemContainer 丑东三丞且丝丛丑七() { }
 
 	[CompilerGenerated]
-	private bool 万丒七丐丐丄丞三东(丙丁丁丗丌丗丁丘丝 不丆上东丆东丘丆丒) { }
-
-	public void 丈不万丟东专丟业丒(GameEventItemData 下三一丞丐且下丁丝, 丙丁丁丗丌丗丁丘丝 丑且丁世丙下七丏丝, GameEventItemContainer 丌丝丗三与丕丈丐丄, 丝丒七不丟丄丕下丄 丆丞丝丙丗丆丐丕丟, bool 丟丈丞世且一下上丘) { }
+	private bool 丒丆丁丈与丗七七下(GameEventItem 一丌万丈丝丗不丕丞) { }
 
 	[CompilerGenerated]
-	private bool 上三专丐丛与丈与世(GameEventItem 丐丅丙丗与业丌上丅) { }
-
-	public GameEventItem 下下三丂丕一丒三业() { }
-
-	public 丝丒七不丟丄丕下丄 与丈上丅丗丑上且丙() { }
-
-	public GameEventItemContainer 丒专丙丁丒业丝专丘() { }
+	private bool 丒丒丑与丗丈丛不与(GameEventItemContainer 丏丝业丗东下丁且七) { }
 
 	[CompilerGenerated]
-	private bool 专丂一上丏一丙不专(GameEventItem 丐丅丙丗与业丌上丅) { }
+	private bool 丙下东下不丛丘万丛(丑一丞丏丁万丁一丟 丏丝业丗东下丁且七) { }
+
+	[CompilerGenerated]
+	private bool 业三一下与世万丞丒(GameEventItem 一丌万丈丝丗不丕丞) { }
 
 }

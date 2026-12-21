@@ -12,8 +12,8 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"TeamDuelEmojiController"sv, "field"sv, "teamDuelUI"sv, "public TeamDuelUI teamDuelUI; //Field offset: 0x38"sv, ""sv, 5, 56},
     {"TeamDuelEmojiController"sv, "method"sv, "TeamDuelEmojiController"sv, "public TeamDuelEmojiController() { }"sv, ""sv, 7, -1},
     {"TeamDuelEmojiController"sv, "method"sv, "Update"sv, "protected virtual void Update() { }"sv, ""sv, 9, -1},
-    {"TeamDuelEmojiController"sv, "method"sv, "三丆且万丝七万丑业"sv, "private bool 三丆且万丝七万丑业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }"sv, ""sv, 11, -1},
-    {"TeamDuelEmojiController"sv, "method"sv, "下丏七丏一丁丆专丞"sv, "protected virtual void 下丏七丏一丁丆专丞(EmojiChat 世与丑丑丐下丕下与) { }"sv, ""sv, 13, -1},
-    {"TeamDuelEmojiController"sv, "method"sv, "丏丛丆丈丌丆丁丗业"sv, "internal virtual bool 丏丛丆丈丌丆丁丗业(NetworkStartTable 丅丙丅丑上丂东丑丝) { }"sv, ""sv, 15, -1},
+    {"TeamDuelEmojiController"sv, "method"sv, "一丈丙下下丆丞丆丌"sv, "private bool 一丈丙下下丆丞丆丌(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 11, -1},
+    {"TeamDuelEmojiController"sv, "method"sv, "丙丕丁下三丑丆丂专"sv, "protected virtual void 丙丕丁下三丑丆丂专(EmojiChat 且丙业业与丝丛丝丐) { }"sv, ""sv, 13, -1},
+    {"TeamDuelEmojiController"sv, "method"sv, "丞且业上丈东上丟丄"sv, "internal virtual bool 丞且业上丈东上丟丄(NetworkStartTable 丂下与丞丏丟三且业) { }"sv, ""sv, 15, -1},
 }};
 }

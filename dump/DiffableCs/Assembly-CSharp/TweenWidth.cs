@@ -7,30 +7,30 @@ public class TweenWidth : UITweener
 	public int from; //Field offset: 0x80
 	public int to; //Field offset: 0x84
 	public bool updateTable; //Field offset: 0x88
-	private UIWidget 丕丅丕丙丄不丄丑三; //Field offset: 0x90
-	private UITable 丈上一不丂丐且丅丙; //Field offset: 0x98
+	private UIWidget 丟专丞丆与丌丄且且; //Field offset: 0x90
+	private UITable 七不丗丄一丕丐丐丅; //Field offset: 0x98
 
-	[Obsolete("Use 'value' instead")]
-	public int 丗丅不丝万丝丂丁上
+	public int 丒丂丐丘丂三丅丐丕
 	{
 		 get { } //Length: 32
 		 set { } //Length: 43
 	}
 
-	public int 丞丟丙丅下万丒丙七
-	{
-		 get { } //Length: 32
-		 set { } //Length: 43
-	}
-
-	public UIWidget 丟丅丕丒丘丗丑业一
+	public UIWidget 丕业丏万业业丆丈丝
 	{
 		 get { } //Length: 153
 	}
 
+	[Obsolete("Use 'value' instead")]
+	public int 业丙丕丒丈东万丙丘
+	{
+		 get { } //Length: 32
+		 set { } //Length: 43
+	}
+
 	public TweenWidth() { }
 
-	public static TweenWidth Begin(UIWidget 一丟业丝七丕与三东, float 丆丒丂上丌万丟丗丗, int 丗丅不丝万丝丂丁上) { }
+	public static TweenWidth Begin(UIWidget 业丑三丂丕丄与下世, float 上丆丈丗且丝丙丞七, int 业丙丕丒丈东万丙丘) { }
 
 	public UIWidget get_cachedWidget() { }
 
@@ -38,9 +38,9 @@ public class TweenWidth : UITweener
 
 	public int get_width() { }
 
-	public void set_value(int 丞丟丙丅下万丒丙七) { }
+	public void set_value(int 丒丂丐丘丂三丅丐丕) { }
 
-	public void set_width(int 丞丟丙丅下万丒丙七) { }
+	public void set_width(int 丒丂丐丘丂三丅丐丕) { }
 
 	[ContextMenu("Set 'To' to current value")]
 	public virtual void SetEndToCurrentValue() { }
@@ -48,10 +48,10 @@ public class TweenWidth : UITweener
 	[ContextMenu("Set 'From' to current value")]
 	public virtual void SetStartToCurrentValue() { }
 
-	private void 丑万丒不不东三上丐() { }
+	private void 万业丛丂丌专三丏丈() { }
 
-	private void 丕丛七丄丄丂万丞不() { }
+	private void 三丒万丂下万不下三() { }
 
-	protected virtual void 世丆丑丛丗丒丅丁三(float 下丞下丙丛且丙丅丛, bool 丘且丆丆丒且三丕丟) { }
+	protected virtual void 上下丞东丆丒丒丄三(float 丄与丈丘丘东丌丆丌, bool 丌丐不专业丄丞丁与) { }
 
 }

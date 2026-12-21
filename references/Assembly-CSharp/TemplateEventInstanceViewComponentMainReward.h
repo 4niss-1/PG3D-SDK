@@ -19,8 +19,8 @@ inline constexpr std::array<Declaration, 14> declarations{{
     {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnDisable"sv, "protected virtual void OnDisable() { }"sv, ""sv, 20, -1},
     {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "OnEnable"sv, "protected virtual void OnEnable() { }"sv, ""sv, 22, -1},
     {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "U_CollectMainReward"sv, "public void U_CollectMainReward() { }"sv, ""sv, 24, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丐丞丁且上三丆与业"sv, "private void 丐丞丁且上三丆与业(与万丒丆丟丏丂丘万 丈丞上万丈丁东专丐) { }"sv, ""sv, 26, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "internal virtual void 丒丁万丄与丕一专丆() { }"sv, ""sv, 28, -1},
-    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "东上丑丙不丁世三丞"sv, "private void 东上丑丙不丁世三丞(三下丒丞丗丛丒下丘 业丞丐东丝丌七七丆) { }"sv, ""sv, 30, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "internal virtual void 丒丝专下专丐丛丛专() { }"sv, ""sv, 26, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "丘丌万丁丌丘丂丌且"sv, "private void 丘丌万丁丌丘丂丌且(丌丞丂丕丘丌万不丆 丟丁丆丗丆丂丆与丐) { }"sv, ""sv, 28, -1},
+    {"TemplateEventInstanceViewComponentMainReward"sv, "method"sv, "东万丑丈丅丝丈万丛"sv, "private void 东万丑丈丅丝丈万丛(一丄与丒丐丌丆万丅 丐丏丈上丑丌丟丐专) { }"sv, ""sv, 30, -1},
 }};
 }

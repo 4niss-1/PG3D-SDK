@@ -13,6 +13,6 @@ internal sealed class GamepadDisconnectIndicator : PGBehaviour
 
 	public GamepadDisconnectIndicator() { }
 
-	internal void 丞东且三丑丌东丈且(bool 丞丟丙丅下万丒丙七) { }
+	internal void 与且丟丝丆专丗丒丘(bool 丒丂丐丘丂三丅丐丕) { }
 
 }

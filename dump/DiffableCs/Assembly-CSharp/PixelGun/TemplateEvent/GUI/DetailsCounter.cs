@@ -11,6 +11,6 @@ internal class DetailsCounter : MonoBehaviour
 
 	public DetailsCounter() { }
 
-	internal void 专丆丝丛与上且丌一(int 丘三万丕丈丁三与丂, int 丗丟世下不不丂丄丁) { }
+	internal void 丌丟丆万丅丁一丒不(int 上丁丞丐丟丆世丞丌, int 世丟下丝万丆丂且与) { }
 
 }

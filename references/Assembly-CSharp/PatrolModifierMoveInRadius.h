@@ -9,13 +9,13 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/PatrolModifierMoveInRadius.cs"sv;
 inline constexpr std::array<Declaration, 9> declarations{{
     {""sv, "class"sv, "PatrolModifierMoveInRadius"sv, "internal sealed class PatrolModifierMoveInRadius : PatrolModifierController"sv, ""sv, 3, -1},
-    {"PatrolModifierMoveInRadius"sv, "field"sv, "丛且一且丙丕丗丐丛"sv, "private float 丛且一且丙丕丗丐丛; //Field offset: 0x50"sv, ""sv, 5, 80},
-    {"PatrolModifierMoveInRadius"sv, "field"sv, "东丂专丟专丒丐丟专"sv, "private Vector3 东丂专丟专丒丐丟专; //Field offset: 0x54"sv, ""sv, 6, 84},
+    {"PatrolModifierMoveInRadius"sv, "field"sv, "丁东业世丕万世丙丙"sv, "private float 丁东业世丕万世丙丙; //Field offset: 0x50"sv, ""sv, 5, 80},
+    {"PatrolModifierMoveInRadius"sv, "field"sv, "且丁下丗万丏世下业"sv, "private Vector3 且丁下丗万丏世下业; //Field offset: 0x54"sv, ""sv, 6, 84},
     {"PatrolModifierMoveInRadius"sv, "method"sv, "PatrolModifierMoveInRadius"sv, "public PatrolModifierMoveInRadius() { }"sv, ""sv, 8, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丁丒上下且丒丆三丈"sv, "internal virtual bool 丁丒上下且丒丆三丈(Vector3 丟丞丐丘万丘丟丒丅) { }"sv, ""sv, 10, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丅丙丒下世一一丙丏"sv, "internal virtual void 丅丙丒下世一一丙丏() { }"sv, ""sv, 12, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "与一丟丂业丅丁丆专"sv, "internal virtual Vector3 与一丟丂业丅丁丆专() { }"sv, ""sv, 14, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丕丟丘丞专丅丆丘丈"sv, "internal virtual bool 丕丟丘丞专丅丆丘丈() { }"sv, ""sv, 16, -1},
-    {"PatrolModifierMoveInRadius"sv, "method"sv, "丘丗丅丆丛丁一丙丝"sv, "internal void 丘丗丅丆丛丁一丙丝(float 万丘三一丕万业丂不, Vector3 上丁丄东专丅丂丏下) { }"sv, ""sv, 18, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丂丕丏七丐丁丕下一"sv, "internal virtual void 丂丕丏七丐丁丕下一() { }"sv, ""sv, 10, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丈丄专丟丗业且不丘"sv, "internal virtual bool 丈丄专丟丗业且不丘() { }"sv, ""sv, 12, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丌丅世丗丆七丏东业"sv, "internal virtual Vector3 丌丅世丗丆七丏东业() { }"sv, ""sv, 14, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丘上东世丗丘丞丁且"sv, "internal virtual bool 丘上东世丗丘丞丁且(Vector3 丟丛丕业丆丈三丏丘) { }"sv, ""sv, 16, -1},
+    {"PatrolModifierMoveInRadius"sv, "method"sv, "丝丆丅丆丕丝丝丆万"sv, "internal void 丝丆丅丆丕丝丝丆万(float 与丗丄七丛一丅丝丝, Vector3 七万丁丞丒丒丘丛万) { }"sv, ""sv, 18, -1},
 }};
 }

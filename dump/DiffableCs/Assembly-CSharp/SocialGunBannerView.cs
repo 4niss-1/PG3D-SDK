@@ -12,17 +12,17 @@ public sealed class SocialGunBannerView : BannerWindow
 
 		public <>c() { }
 
-		internal void 丏三万丌丗一丒丄世() { }
+		internal void 丁万丞上丟丙丈丈下() { }
 
 	}
 
 	[CompilerGenerated]
-	private static Action<Boolean> 业丒丌三丕丞不丂丆; //Field offset: 0x0
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x1A0
+	private static Action<Boolean> 丆不且丛且丅与七万; //Field offset: 0x0
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x1A0
 	public bool freePanelBanner; //Field offset: 0x1A8
 	public List<UILabel> rewardLabels; //Field offset: 0x1B0
 
-	internal static event Action<Boolean> 业丒丌三丕丞不丂丆
+	internal static event Action<Boolean> 丆不且丛且丅与七万
 	{
 		[CompilerGenerated]
 		internal add { } //Length: 215
@@ -44,27 +44,27 @@ public sealed class SocialGunBannerView : BannerWindow
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
-	private void 丄丐丞丏且七三东世() { }
-
-	private void 上丏丛丆丈上七丕丗() { }
-
-	private void 与丕丁且丏丕丄万丞() { }
+	private void 丆丝七丏业丝丄万丈() { }
 
 	[CompilerGenerated]
-	internal static void 丐丝与不上丏丈丑万(Action<Boolean> 丞丟丙丅下万丒丙七) { }
-
-	private void 丒丈不且东丅下丐丂() { }
-
-	private void 丘丝丁丘丐丆丅丒丆(bool 丟不丏丐三丈丏不业) { }
+	internal static void 上丝丙不丙且丄丑七(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 丙丆业丏一且丞丐丅() { }
+	private void 与不丙丅专不丐与丅() { }
+
+	private void 与世丐丕世三丟丕专() { }
 
 	[CompilerGenerated]
-	internal static void 丛与丂且上三丏丒东(Action<Boolean> 丞丟丙丅下万丒丙七) { }
+	private void 丏七丛丘不丗丁七丅() { }
 
 	[CompilerGenerated]
-	private void 东丑丁世丌丄丝一丒() { }
+	private void 丙丆丐万三三七丗丞() { }
+
+	private void 东丈丕下世丌三丆丂(bool 东万丝丗东丏七丅丆) { }
+
+	[CompilerGenerated]
+	internal static void 东下不丈不三丙丛丘(Action<Boolean> 丒丂丐丘丂三丅丐丕) { }
+
+	private void 丞丆世丕东丌丒丟丆() { }
 
 }

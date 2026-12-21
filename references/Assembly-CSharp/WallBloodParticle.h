@@ -9,14 +9,14 @@ using namespace std::literals::string_view_literals;
 inline constexpr std::string_view source = "Assembly-CSharp/WallBloodParticle.cs"sv;
 inline constexpr std::array<Declaration, 10> declarations{{
     {""sv, "class"sv, "WallBloodParticle"sv, "public class WallBloodParticle : MonoBehaviour"sv, ""sv, 3, -1},
-    {"WallBloodParticle"sv, "field"sv, "丏东一丒丒丗东且世"sv, "private float 丏东一丒丒丗东且世; //Field offset: 0x20"sv, ""sv, 5, 32},
-    {"WallBloodParticle"sv, "field"sv, "东丄丞丏专不世且丄"sv, "private float 东丄丞丏专不世且丄; //Field offset: 0x24"sv, ""sv, 6, 36},
+    {"WallBloodParticle"sv, "field"sv, "丑不丛业不与三丂不"sv, "private float 丑不丛业不与三丂不; //Field offset: 0x20"sv, ""sv, 5, 32},
+    {"WallBloodParticle"sv, "field"sv, "丏丝丐丁丁丑专与丑"sv, "private float 丏丝丐丁丁丑专与丑; //Field offset: 0x24"sv, ""sv, 6, 36},
     {"WallBloodParticle"sv, "field"sv, "isUseMine"sv, "public bool isUseMine; //Field offset: 0x28"sv, ""sv, 7, 40},
-    {"WallBloodParticle"sv, "field"sv, "丙业丝业专丂且与一"sv, "private Transform 丙业丝业专丂且与一; //Field offset: 0x30"sv, ""sv, 8, 48},
+    {"WallBloodParticle"sv, "field"sv, "丟丞世专上丆七丑丟"sv, "private Transform 丟丞世专上丆七丑丟; //Field offset: 0x30"sv, ""sv, 8, 48},
     {"WallBloodParticle"sv, "field"sv, "myParticleSystem"sv, "public ParticleSystem myParticleSystem; //Field offset: 0x38"sv, ""sv, 9, 56},
     {"WallBloodParticle"sv, "method"sv, "WallBloodParticle"sv, "public WallBloodParticle() { }"sv, ""sv, 11, -1},
     {"WallBloodParticle"sv, "method"sv, "Start"sv, "private void Start() { }"sv, ""sv, 13, -1},
-    {"WallBloodParticle"sv, "method"sv, "StartShowParticle"sv, "public void StartShowParticle(Vector3 丌丅与丙丈三丟不三, Quaternion 下上丑丝丘丌且丈不, bool 丏万不丙丕丈不丅三) { }"sv, ""sv, 15, -1},
+    {"WallBloodParticle"sv, "method"sv, "StartShowParticle"sv, "public void StartShowParticle(Vector3 丈万一丗丕专丌丌丑, Quaternion 丗丈东丟七三丞丟且, bool 与丟世业三丘丘丄且) { }"sv, ""sv, 15, -1},
     {"WallBloodParticle"sv, "method"sv, "Update"sv, "private void Update() { }"sv, ""sv, 17, -1},
 }};
 }

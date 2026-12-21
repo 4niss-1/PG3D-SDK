@@ -2,25 +2,58 @@ namespace PGCompany.AddressablesSystem.Delivery;
 
 internal static class BundleCache
 {
-	private sealed class 丐丆丅丕丕七东专下
+	[IsReadOnly]
+	private struct 万丏丈下丄丒丗一丈
 	{
-		internal readonly List<丞丒东业丝丐丆丗七> 丒万丕丌丘丏七与丗; //Field offset: 0x10
-		internal int 丕东丌丘专丌上丆万; //Field offset: 0x18
+		[CompilerGenerated]
+		private readonly string <上万丈丛丅丞丑丑专>k__BackingField; //Field offset: 0x0
+		[CompilerGenerated]
+		private readonly string <不一丒三丝丟专丟专>k__BackingField; //Field offset: 0x8
 
-		public 丐丆丅丕丕七东专下() { }
+		internal string 丁丙丛不丏三万丙业
+		{
+			[CompilerGenerated]
+			internal get { } //Length: 4
+		}
+
+		internal string 丐丕丁丆丐丑专丂三
+		{
+			[CompilerGenerated]
+			internal get { } //Length: 5
+		}
+
+		internal 万丏丈下丄丒丗一丈(string 丆万丘丑七专丆七且, string 丑丈丈万丞丑丟上下) { }
+
+		[CompilerGenerated]
+		internal string 丈丗东丟世丐业与丒() { }
+
+		[CompilerGenerated]
+		internal string 丗丌丙与世丙丗丛专() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丑上丕东丒丛业丝丐 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丗且业东丐世且东
+	{
+		public List<String> cachePaths; //Field offset: 0x10
+		public Dictionary<String, String> versions; //Field offset: 0x18
+
+		public 丌丗且业东丐世且东() { }
+
+		internal 东丄上丌下丏丙丁专 不七丟丕丄且丕七丟() { }
+
+	}
+
+	[CompilerGenerated]
+	private sealed class 丑丕丘丌丞丄丂世丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public Task<丐丆丅丕丕七东专下> task; //Field offset: 0x20
+		public Task<东丄上丌下丏丙丁专> task; //Field offset: 0x20
 		public Stopwatch stopwatch; //Field offset: 0x28
 		public long collectMs; //Field offset: 0x30
 		public int catalogBundles; //Field offset: 0x38
-		private 丐丆丅丕丕七东专下 <scan>5__2; //Field offset: 0x40
+		private 东丄上丌下丏丙丁专 <scan>5__2; //Field offset: 0x40
 		private HashSet<String> <held>5__3; //Field offset: 0x48
 		private int <removed>5__4; //Field offset: 0x50
 		private int <trimmed>5__5; //Field offset: 0x54
@@ -45,7 +78,7 @@ internal static class BundleCache
 		}
 
 		[DebuggerHidden]
-		public 丑上丕东丒丛业丝丐(int <>1__state) { }
+		public 丑丕丘丌丞丄丂世丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -63,67 +96,34 @@ internal static class BundleCache
 
 	}
 
-	[CompilerGenerated]
-	private sealed class 丕与东世丒丆丑一丄
+	private sealed class 东丄上丌下丏丙丁专
 	{
-		public List<String> cachePaths; //Field offset: 0x10
-		public Dictionary<String, String> versions; //Field offset: 0x18
+		internal readonly List<万丏丈下丄丒丗一丈> 上丈一丝丗与丄业丛; //Field offset: 0x10
+		internal int 丟丘丛丑丈丌东东上; //Field offset: 0x18
 
-		public 丕与东世丒丆丑一丄() { }
-
-		internal 丐丆丅丕丕七东专下 三丑丘不丂丛与上丑() { }
+		public 东丄上丌下丏丙丁专() { }
 
 	}
 
-	[IsReadOnly]
-	private struct 丞丒东业丝丐丆丗七
-	{
-		[CompilerGenerated]
-		private readonly string <丙丄丅丈丙三丞丕丗>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		private readonly string <丞与世丂东丌丌下丏>k__BackingField; //Field offset: 0x8
+	internal const string 丑丆丈万丒丂丑三丂; //Field offset: 0x0
+	private const int 专丟丄上且丗丛上丑; //Field offset: 0x0
+	private const long 丟丌丐丂不三且丄丌; //Field offset: 0x0
+	private static string 丛万丅世丄丅万丐丟; //Field offset: 0x0
+	private static string 丑下丗万三丄丅不丟; //Field offset: 0x8
+	private static bool 丕七丘不丅丈丆丏丆; //Field offset: 0x10
+	private static string 丕丝下丅丕东下丈丞; //Field offset: 0x18
+	private static bool 且丙丟丝丙业丞丏丙; //Field offset: 0x20
+	private static readonly List<KeyValuePair`2<String, Hash128>> 万下七与万不丛专与; //Field offset: 0x28
+	private static readonly HashSet<String> 丈三业且丈上丌三三; //Field offset: 0x30
+	private static readonly HashSet<String> 丑丏不七业丁丝丙东; //Field offset: 0x38
+	private static bool 丟丅丘一专一一万东; //Field offset: 0x40
 
-		internal string 丁七且与一丏丒丒丘
-		{
-			[CompilerGenerated]
-			internal get { } //Length: 4
-		}
-
-		internal string 丄丕不下与丗专三七
-		{
-			[CompilerGenerated]
-			internal get { } //Length: 5
-		}
-
-		internal 丞丒东业丝丐丆丗七(string 丞七专万丞丐一三丒, string 丙丞丆丁丅丐世丄不) { }
-
-		[CompilerGenerated]
-		internal string 专与丆与业丆丂不丕() { }
-
-		[CompilerGenerated]
-		internal string 丘丐七丞世丕丕丝丄() { }
-
-	}
-
-	internal const string 丟丕世丄世丒与丙丘; //Field offset: 0x0
-	private const int 丞东万业丕东下且东; //Field offset: 0x0
-	private const long 丗上丏丙丗专万丝与; //Field offset: 0x0
-	private static string 丂丂丝专丛丐丏不丞; //Field offset: 0x0
-	private static string 丌七与丕世丘专丒丏; //Field offset: 0x8
-	private static bool 世丟丘丌且丌丙丙下; //Field offset: 0x10
-	private static string 丂万上丄丄丂丑万东; //Field offset: 0x18
-	private static bool 七丑丘且业丝东与丅; //Field offset: 0x20
-	private static readonly List<KeyValuePair`2<String, Hash128>> 丗且丗下丁万丒丑且; //Field offset: 0x28
-	private static readonly HashSet<String> 丟且丒丁丑丆丈丐丅; //Field offset: 0x30
-	private static readonly HashSet<String> 丞丙与丙丟专丌丁丂; //Field offset: 0x38
-	private static bool 丗丂业且下一丒丛专; //Field offset: 0x40
-
-	internal static int 丄东业世丞一世丒丞
+	internal static int 丄丟专丄七且下丌丒
 	{
 		internal get { } //Length: 104
 	}
 
-	internal static string 万丄与且专业丐不丂
+	internal static string 业丕丗三丝丛且丈世
 	{
 		internal get { } //Length: 78
 	}
@@ -133,39 +133,39 @@ internal static class BundleCache
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType::BeforeSceneLoad (1))]
 	private static void Install() { }
 
-	internal static void 丂万丕三丄丆东丄丕(string 丞七专万丞丐一三丒, Hash128 丘上丏丆丒丝丅丗丁) { }
+	internal static void 七丌丞丑且专丈七丙() { }
 
-	private static 丐丆丅丕丕七东专下 七不丄一丟与丄下丘(List<String> 专丛三丒专一一丌丈, Dictionary<String, String> 丟丝万丂丒丕上丞丘) { }
+	internal static bool 丄世丁丁丙丕丕世丒(int 丅丘专丐丁世丘丁丂, long 且丟丈丒丗丒丒东丕) { }
 
-	internal static bool 丄世七万丟丈丟与丕(int 业丐丌七丒东丆不上, long 万专丛且丕东丛丑丅) { }
+	internal static string 丅丐丙万丝上丐丒丑() { }
 
-	private static void 丅一丙东丝丟业丕不() { }
+	[IteratorStateMachine(typeof(丑丕丘丌丞丄丂世丄))]
+	private static IEnumerator 丆丗丛上丝丆丞下丅(Task<东丄上丌下丏丙丁专> 丗三丞丑丐业与丄丐, Stopwatch 丑专丄丁且丄丙与丌, int 丗且丌丟丗丁与丛业, long 丘专丙丘三丕丛丌丄) { }
 
-	internal static int 丅丟丌东丙上下丞丅() { }
+	internal static int 万世丘丏丞与丕不丑() { }
 
-	internal static string 丈丄丛业世世丞丏下() { }
+	internal static bool 三不丁世丅丘不丙丒(string 丆万丘丑七专丆七且, string 丑丈丈万丞丑丟上下, HashSet<String> 不丌下一丏丌下丑丌) { }
 
-	internal static string 丈丆丁丆专丏七一丗() { }
+	private static void 不不丂业丞丒丛不三(string 业丑业丅丂且专丗丈) { }
 
-	internal static bool 下丆丑一丒丂丏丛丑(string 丞七专万丞丐一三丒, string 丙丞丆丁丅丐世丄不, HashSet<String> 丒丝丝丛丝下七丆丗) { }
+	private static void 丏丐丂东与丑丈三七() { }
 
-	private static void 丌三丝丛丞丆专丞丁(string 丞七专万丞丐一三丒, Hash128 丘上丏丆丒丝丅丗丁) { }
+	private static Dictionary<String, String> 丐丅三丞专丕丘丒丕() { }
 
-	private static Dictionary<String, String> 与丏丆丌丞丒丗丑丂() { }
+	private static void 丐丏上三下不东丛东(string 丆万丘丑七专丆七且, Hash128 丟不丘丟上丌世丈丘) { }
 
-	internal static void 丐丘丏东且丘与丙七() { }
+	private static void 丑丕丑丏丏丏世三世() { }
 
-	private static void 专上丗丆七丙专七丑() { }
+	private static void 专丌丆业丏丛丐一丝() { }
 
-	private static void 且丌丑丆七丁丐丆上() { }
+	internal static void 丗丒丁丞世丈丄丙七() { }
 
-	internal static void 世一业丁丙丙下丄丈() { }
+	private static 东丄上丌下丏丙丁专 丗丕丗丒丐丈不且丛(List<String> 丄丟丅与丁丗丟一丐, Dictionary<String, String> 万丟东世丕丙丐丂丟) { }
 
-	[IteratorStateMachine(typeof(丑上丕东丒丛业丝丐))]
-	private static IEnumerator 世且不丕丟万世丐三(Task<丐丆丅丕丕七东专下> 丒丘丙丘丏丒丕丒丐, Stopwatch 业且丛丑丑丁世丛丞, int 业丛丆丘丆专丐丑丒, long 业丙三世不丑七丗下) { }
+	internal static void 世万丌丆丟丐丁万一() { }
 
-	private static void 世丟一下与丞丐丆且(string 一丁丆丒丂丕丏丞专) { }
+	internal static void 丘丒专丘丞丂丏东丆(string 丆万丘丑七专丆七且, Hash128 丟不丘丟上丌世丈丘) { }
 
-	internal static void 业丏东丗与丌丛丄丙() { }
+	internal static string 丙丘上世一丅丅东业() { }
 
 }

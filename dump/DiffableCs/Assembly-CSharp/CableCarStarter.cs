@@ -2,15 +2,15 @@
 
 public class CableCarStarter : PGBehaviour
 {
-	private Vector3 万丏丐丒七丁丙丈丕; //Field offset: 0x50
-	private CableCar 丅七丏丄上且一丄丞; //Field offset: 0x60
+	private Vector3 丅丑丌专丙专丞下丈; //Field offset: 0x50
+	private CableCar 丏万丗丄一丅下上丝; //Field offset: 0x60
 
-	internal Vector3 三业东丕丙一丛丂丙
+	internal Vector3 丒丘与丟丘上丛下且
 	{
 		internal get { } //Length: 365
 	}
 
-	internal Vector3 世东丌与丕丕三下万
+	internal Vector3 世丄丈丄丅且专丅丗
 	{
 		internal get { } //Length: 117
 	}
@@ -19,14 +19,14 @@ public class CableCarStarter : PGBehaviour
 
 	private void Awake() { }
 
-	private void OnTriggerEnter(Collider 丌丝丅丈丛丑下丕丐) { }
+	private void OnTriggerEnter(Collider 专世丅世且三东丟丏) { }
 
 	private void Start() { }
 
 	private void Update() { }
 
-	internal Vector3 丂丄三丞七丞丝丞丞() { }
+	internal Vector3 下丄丈一世丒上丈丘() { }
 
-	internal Vector3 丑万万三丒三上丛万() { }
+	internal Vector3 世丌专丂丟丟东丅丕() { }
 
 }

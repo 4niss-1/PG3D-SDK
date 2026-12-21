@@ -2,7 +2,7 @@
 
 public class MakeOfficerMenuItem : ContextMenuItemBase
 {
-	private UIButton 丁丝万丏万东丗丑世; //Field offset: 0x28
+	private UIButton 丂丈下丅丅下丛丕万; //Field offset: 0x28
 
 	public MakeOfficerMenuItem() { }
 
@@ -16,10 +16,10 @@ public class MakeOfficerMenuItem : ContextMenuItemBase
 
 	public virtual void UpdateSelf() { }
 
-	private void 丏丆丒丘三丑丙不丑(且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }
+	private void 丐丏丒一丅东东一世(int 世七丟丄丟丈丕丏丝, 丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }
 
-	private void 丏丆丒丘三丑丙不丑(bool 东七七丙世不丙丑丗) { }
+	private void 丘丘丑丐丗丏丆丁丗(丄丑七丁业丕丘专丙 丗丐一丕丏丌丕且丐) { }
 
-	private void 丝三业丟丛丘丏丗七(int 丙丟丆丕丅丐丛七丈, 且七丂不丟与丑丐万 丐丂丑丁且上一三丟) { }
+	private void 丘丘丑丐丗丏丆丁丗(bool 丂丟丞丑与丁丘丟一) { }
 
 }

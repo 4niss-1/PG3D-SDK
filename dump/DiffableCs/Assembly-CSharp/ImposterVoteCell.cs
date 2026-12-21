@@ -18,34 +18,34 @@ public sealed class ImposterVoteCell : MonoBehaviour
 	public Color defaulNameColor; //Field offset: 0x88
 	public Color imposterNameColor; //Field offset: 0x98
 	public Color mineNameColor; //Field offset: 0xA8
-	internal 丆不一专万丒下上丅 丘丒丑丆业丆丑丌丆; //Field offset: 0xB8
-	internal List<ImposterVotedIconCell> 与丁丁三一丄丗丐丒; //Field offset: 0xC0
-	private ImposterVoteUI 丒一丑丟丄丞丁丅丛; //Field offset: 0xC8
-	private string 丞丟丙与丛丙世丗三; //Field offset: 0xD0
-	private bool 丝丆下丆丑丘且下丟; //Field offset: 0xD8
-	private 丆不一专万丒下上丅 丛丏三不丆丄且世丌; //Field offset: 0xE0
-	private bool 丝丘不上且上业万世; //Field offset: 0xE8
+	internal 丅一三丝丅丗丅不三 丛丄一丐三上丐七丅; //Field offset: 0xB8
+	internal List<ImposterVotedIconCell> 七上丕丗丒丂上丅业; //Field offset: 0xC0
+	private ImposterVoteUI 丒丂三丏丗丐丙上丗; //Field offset: 0xC8
+	private string 丕丆下万七丌丏丛且; //Field offset: 0xD0
+	private bool 丈一丝七世丈丝丈丙; //Field offset: 0xD8
+	private 丅一三丝丅丗丅不三 且业丁下万一丟丝丘; //Field offset: 0xE0
+	private bool 与丌丙世丛且业丒丈; //Field offset: 0xE8
 
 	public ImposterVoteCell() { }
 
-	public void HandleCancelVoteButtonClick(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleCancelVoteButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void HandleConfirmVoteButtonClick(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleConfirmVoteButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
-	public void HandleVoteButtonClick(object 丑丝东不且丂七且丞, EventArgs 丝一丒丙丕丄一丙丙) { }
+	public void HandleVoteButtonClick(object 丈丌与东不丁丌丏东, EventArgs 世与丄不丕上世丄丆) { }
 
 	private void LateUpdate() { }
 
 	private void Start() { }
 
-	internal void 丁丁万丕丞丁丑丅丐(丆不一专万丒下上丅 一丐丈世丐世丙丙一) { }
+	internal void 丐丗七万丝丄丒丅业() { }
 
-	internal void 丆一且丝丕丞专且且() { }
+	private void 丒丙丝上世丟丙丏丑() { }
 
-	internal void 丆且七丝东丒丂丄丑() { }
+	internal void 且与三丁丆不丗七丐() { }
 
-	private void 上上与丛专丏丒丆业() { }
+	internal void 且世丘世且丄下丟丝(List<万不丝丐丝丘丈且丌> 丗丛丞丄丏丌丙丐世) { }
 
-	internal void 东丙丆丌丝丂丒丗与(List<丐下丏丘三丙上三三> 专丞丒万一丟丆且七) { }
+	internal void 丘下专丏丐丑与丁世(丅一三丝丅丗丅不三 且丈丂下万专丆丅丅) { }
 
 }

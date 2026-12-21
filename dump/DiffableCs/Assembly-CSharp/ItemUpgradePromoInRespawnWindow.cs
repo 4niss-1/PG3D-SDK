@@ -17,16 +17,16 @@ internal class ItemUpgradePromoInRespawnWindow : MonoBehaviour
 
 	public ItemUpgradePromoInRespawnWindow() { }
 
-	private bool 七丘东丑丄与世业不(丟七世丄一世一丘上 万丙且丕丑丛丕下下) { }
+	internal void 丌丑东丄丝万丟世丗(bool 丙丆万一丁且丕丆丌) { }
 
-	private int 丆上丑丈世丈万丁丝(ItemRecord 万丙且丕丑丛丕下下) { }
+	private bool 丐与丐万丂丘三丂上(一丟丙与丝丛不丈且 丂丛且丒且丈上不东) { }
 
-	internal void 丈丁七七丐丝专丆丟(bool 丂东丛丂上业一丘丛) { }
+	internal void 丒万三世丛丅与与东(bool 丙丆万一丁且丕丆丌) { }
 
-	internal 丟七世丄一世一丘上 上丘且丄丌丆丑丕丁() { }
+	private int 东丞丂丐丏三丝万上(ItemRecord 丂丛且丒且丈上不东) { }
 
-	internal void 丌三三不丒丒业一丁(丟七世丄一世一丘上 万丙且丕丑丛丕下下, bool 丛丄东世一专丁万丐) { }
+	internal 一丟丙与丝丛不丈且 东丞不丒丁丏丘一丝() { }
 
-	internal void 丒且丕不下与丏丐不(bool 丂东丛丂上业一丘丛) { }
+	internal void 丝下与不丂丑三丒丅(一丟丙与丝丛不丈且 丂丛且丒且丈上不东, bool 丘丑下丕丑丗丗上丝) { }
 
 }

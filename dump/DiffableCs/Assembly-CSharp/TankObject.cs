@@ -3,32 +3,32 @@
 public class TankObject : TrainObject
 {
 	[CompilerGenerated]
-	private sealed class 丏下不与与丝丄丌万
+	private sealed class 丒丐世东专丆业丘丛
 	{
 		public int placeId; //Field offset: 0x10
 
-		public 丏下不与与丝丄丌万() { }
+		public 丒丐世东专丆业丘丛() { }
 
-		internal bool 丏丝丌业丙丁丕万丈(ClanTankTurretPoint x) { }
+		internal bool 三丝丁丐世丟专万七(ClanTankTurretPoint x) { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 丟丙七业上不丕三万
+	private sealed class 世丛丞丐丐丝丁业丅
 	{
 		public int placeId; //Field offset: 0x10
 
-		public 丟丙七业上不丕三万() { }
+		public 世丛丞丐丐丝丁业丅() { }
 
-		internal bool 一丛一七世丂七业丒(ClanTankMaterialChangePoint x) { }
+		internal bool 丑三丐三丛丂丙丑下(ClanTankMaterialChangePoint x) { }
 
 	}
 
 	[SerializeField]
 	internal Transform healthPoint; //Field offset: 0xB8
-	private bool 上丌丂且世丞七丙丛; //Field offset: 0xC0
-	private float 一丛丞三丑万上万丐; //Field offset: 0xC4
-	private float 业丘一丏业丄丏丐丄; //Field offset: 0xC8
+	private bool 专丟丟丛丟专丂不七; //Field offset: 0xC0
+	private float 丑且丐专丒丈丂丝专; //Field offset: 0xC4
+	private float 三丂丕丒与万一万丟; //Field offset: 0xC8
 	public GameObject explosionObject; //Field offset: 0xD0
 	public GameObject radiusIndication; //Field offset: 0xD8
 	[SerializeField]
@@ -43,38 +43,38 @@ public class TankObject : TrainObject
 	internal List<ClanTankMaterialChangePoint> materialPoints; //Field offset: 0x100
 	public Material trackMaterial; //Field offset: 0x108
 	public float trackSpeed; //Field offset: 0x110
-	private bool 七丈丅丝丈丞专丙丕; //Field offset: 0x114
-	private float 上三且丛丙丑丐丅七; //Field offset: 0x118
-	private bool 丏丑世与丈丝丝丞丕; //Field offset: 0x11C
+	private bool 丘丝下不且一上丌丆; //Field offset: 0x114
+	private float 丛丒专上丈专丑丆丐; //Field offset: 0x118
+	private bool 丏与专东不专三丙丗; //Field offset: 0x11C
 
 	public TankObject() { }
 
-	public ClanTankMaterialChangePoint GetMaterialChangePointByPlaceId(int 业丂一丛丈不且业丈) { }
+	public ClanTankMaterialChangePoint GetMaterialChangePointByPlaceId(int 丄丂丞世专上丏业丌) { }
 
 	private void OnDestroy() { }
 
-	public void SetRadiusIndicatorColor(Color 丕三丂丒业丙丆不丑) { }
+	public void SetRadiusIndicatorColor(Color 专且丑万丒丞丘丕下) { }
 
-	private void 丁丄七丑丁丒丗与丐(string 丘业丑丕丕丅丙与不, float 丏一丒上丛丝丏三丌) { }
+	private void 一丂丘丁与丁且三丝(string 丁业丞万丌丄丘丕上, float 丄且丙丐上丞丅且丅) { }
 
-	internal void 七三万丒丐三一上专() { }
+	protected virtual void 一不丟丝三丕丌丄不(TramPath 丟上下不一业东万上) { }
 
-	protected virtual void 丄三丆丟七丅丅丂丅() { }
+	protected virtual void 丅丞且丅世七丐上丁() { }
 
-	protected virtual void 与丄与丁丒七丏上东(TramPath 上丅丟丂丌东丛下丝) { }
+	private void 丈下丑且丂丘丘丛丗() { }
 
-	protected virtual void 丕丄业丆丘丟三丌万() { }
+	internal ClanTankTurretPoint 丈丙丈丆丆三一丟丌(int 丄丂丞世专上丏业丌) { }
 
-	protected virtual void 丘丅丝业丅丆丈万丏(TramPath 上丅丟丂丌东丛下丝) { }
+	private void 三与丅与与世丆丌业() { }
 
-	internal ClanTankTurretPoint 丙丒业不丆丁丏丑丆(int 业丂一丛丈不且业丈) { }
+	protected virtual void 三丕丏丄下丞丅一丌(TramPath 丟上下不一业东万上) { }
 
-	protected virtual void 业丑丕丕丂下丕丅丄(float 丅丙不丞不三丙丗不) { }
+	protected virtual void 专一丟万东世万丆万(float 不丞丙七世丌三三丆) { }
 
-	protected virtual void 业丗丝且不丗东丁丞() { }
+	internal void 丗且丘丁丌丕丛丂丟() { }
 
-	private void 丞与丄丙专丆专丄万() { }
+	protected virtual void 丘一世七丘东丑丂专() { }
 
-	private void 丟丝丆一丂丆丑东丈() { }
+	protected virtual void 丘业世万丌丙丅世专() { }
 
 }

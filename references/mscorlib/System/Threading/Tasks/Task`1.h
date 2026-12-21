@@ -12,7 +12,7 @@ inline constexpr std::array<Declaration, 36> declarations{{
     {"System.Threading.Tasks.Task"sv, "field"sv, "s_defaultFactory"sv, "private static TaskFactory<TResult> s_defaultFactory; //Field offset: 0x0"sv, ""sv, 7, 0},
     {"System.Threading.Tasks.Task"sv, "field"sv, "m_result"sv, "internal TResult m_result; //Field offset: 0x0"sv, ""sv, 8, 0},
     {"System.Threading.Tasks.Task"sv, "property"sv, "Factory"sv, "public static TaskFactory<TResult> Factory"sv, ""sv, 10, -1},
-    {"System.Threading.Tasks.Task.Factory"sv, "accessor"sv, "get"sv, "get { } //Length: 388"sv, ""sv, 12, -1},
+    {"System.Threading.Tasks.Task.Factory"sv, "accessor"sv, "get"sv, "get { } //Length: 336"sv, ""sv, 12, -1},
     {"System.Threading.Tasks.Task"sv, "property"sv, "Result"sv, "public TResult Result"sv, "[DebuggerBrowsable(DebuggerBrowsableState::Never (0))]"sv, 16, -1},
     {"System.Threading.Tasks.Task.Result"sv, "accessor"sv, "get"sv, "get { } //Length: 149"sv, ""sv, 18, -1},
     {"System.Threading.Tasks.Task"sv, "property"sv, "ResultOnSuccess"sv, "internal TResult ResultOnSuccess"sv, ""sv, 21, -1},

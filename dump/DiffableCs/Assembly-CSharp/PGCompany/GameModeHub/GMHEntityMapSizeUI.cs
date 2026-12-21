@@ -10,10 +10,10 @@ internal sealed class GMHEntityMapSizeUI : ViewComponentGMHEntityBase
 	private GameObject sizeBig; //Field offset: 0x68
 	[SerializeField]
 	private GameObject sizeVeryBig; //Field offset: 0x70
-	private 丒下一世丗丕与丅万 丞丄丆丌且丂下丞万; //Field offset: 0x78
+	private 三丙丐万丁丅且丌丄 三丈东丈一丙万东丅; //Field offset: 0x78
 
 	public GMHEntityMapSizeUI() { }
 
-	public virtual void Setup(万丌丘丂三与丒不丂 丂丑三下万三世丟世) { }
+	public virtual void Setup(不世业丑不丂与不丈 三丁丛丁丂不下上丝) { }
 
 }

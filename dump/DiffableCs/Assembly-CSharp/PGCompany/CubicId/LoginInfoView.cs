@@ -3,33 +3,22 @@ namespace PGCompany.CubicId;
 public class LoginInfoView : MonoBehaviour
 {
 	[CompilerGenerated]
-	private sealed class 丁上丁丆不世丌且丄
+	private sealed class 丅业丈丞丁丗丗万丅
 	{
 		public TaskAwaiter<Boolean> awaiter; //Field offset: 0x10
 
-		public 丁上丁丆不世丌且丄() { }
+		public 丅业丈丞丁丗丗万丅() { }
 
-		internal bool 丛丙丛七与七上丟丏() { }
+		internal bool 丘三万世不丗丗丐下() { }
 
 	}
 
 	[CompilerGenerated]
-	private sealed class 万不世丏业不丆丕上
-	{
-		public TaskAwaiter<Boolean> awaiter; //Field offset: 0x10
-
-		public 万不世丏业不丆丕上() { }
-
-		internal bool 丂丕丗丌丗不三丞丘() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class 丒下丘一专丞丐丛万 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丌丄丞丆丝丞丑丙丄 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		private 万不世丏业不丆丕上 <>8__1; //Field offset: 0x20
+		private 丅业丈丞丁丗丗万丅 <>8__1; //Field offset: 0x20
 		public LoginInfoView <>4__this; //Field offset: 0x28
 
 		private override object System.Collections.Generic.IEnumerator<System.Object>.Current
@@ -45,7 +34,7 @@ public class LoginInfoView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丒下丘一专丞丐丛万(int <>1__state) { }
+		public 丌丄丞丆丝丞丑丙丄(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -64,7 +53,7 @@ public class LoginInfoView : MonoBehaviour
 	}
 
 	[CompilerGenerated]
-	private sealed class 丛东丐七丗丆丕上不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丑万丞丅专丐丑与丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -83,7 +72,7 @@ public class LoginInfoView : MonoBehaviour
 		}
 
 		[DebuggerHidden]
-		public 丛东丐七丗丆丕上不(int <>1__state) { }
+		public 丑万丞丅专丐丑与丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -101,6 +90,17 @@ public class LoginInfoView : MonoBehaviour
 
 	}
 
+	[CompilerGenerated]
+	private sealed class 丝七与与丟丟丝丕丟
+	{
+		public TaskAwaiter<Boolean> awaiter; //Field offset: 0x10
+
+		public 丝七与与丟丟丝丕丟() { }
+
+		internal bool 三上丆且不丘丁丂丅() { }
+
+	}
+
 	[SerializeField]
 	private UILabel _cubicId; //Field offset: 0x20
 	[SerializeField]
@@ -113,22 +113,22 @@ public class LoginInfoView : MonoBehaviour
 	private Transform _portraitPrefabParent; //Field offset: 0x40
 	[SerializeField]
 	private UIToggle _newsSubscription; //Field offset: 0x48
-	private bool 丞丟丄丙丘与与丗业; //Field offset: 0x50
+	private bool 丕丘三上丒业丞丛东; //Field offset: 0x50
 
 	public LoginInfoView() { }
 
 	public void OnEnable() { }
 
-	public void OnToggleChanged(UIToggle 三与丘丛丙丟上下丄) { }
+	public void OnToggleChanged(UIToggle 七与上丆与丄且丞专) { }
 
 	public void UpdateView() { }
 
-	[IteratorStateMachine(typeof(丒下丘一专丞丐丛万))]
-	private IEnumerator 丆下上与东一丘万丅() { }
+	[IteratorStateMachine(typeof(丌丄丞丆丝丞丑丙丄))]
+	private IEnumerator 丅且下东丐与丞丅丙() { }
 
-	private void 丈上丟丗业丒专上丐() { }
+	[IteratorStateMachine(typeof(丑万丞丅专丐丑与丙))]
+	private IEnumerator 丈丕业丟丑丕丌下丝(bool 丕丁丑不丘与丛万丟) { }
 
-	[IteratorStateMachine(typeof(丛东丐七丗丆丕上不))]
-	private IEnumerator 丘丛一丛丐东下丝丕(bool 业上万丅丅一丙与丐) { }
+	private void 业丛上丑丞丑上业丌() { }
 
 }

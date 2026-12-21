@@ -16,7 +16,7 @@ inline constexpr std::array<Declaration, 10> declarations{{
     {"FriendBtnContainer"sv, "method"sv, "Awake"sv, "private void Awake() { }"sv, ""sv, 14, -1},
     {"FriendBtnContainer"sv, "method"sv, "OnDestroy"sv, "private void OnDestroy() { }"sv, ""sv, 16, -1},
     {"FriendBtnContainer"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 18, -1},
-    {"FriendBtnContainer"sv, "method"sv, "丅下世丄丟丘与丐丑"sv, "private void 丅下世丄丟丘与丐丑() { }"sv, ""sv, 20, -1},
-    {"FriendBtnContainer"sv, "method"sv, "丒丁万丄与丕一专丆"sv, "private void 丒丁万丄与丕一专丆() { }"sv, ""sv, 22, -1},
+    {"FriendBtnContainer"sv, "method"sv, "丒丝专下专丐丛丛专"sv, "private void 丒丝专下专丐丛丛专() { }"sv, ""sv, 20, -1},
+    {"FriendBtnContainer"sv, "method"sv, "东丆不上丘丆丝七丒"sv, "private void 东丆不上丘丆丝七丒() { }"sv, ""sv, 22, -1},
 }};
 }

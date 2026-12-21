@@ -2,9 +2,9 @@
 
 public class EventRewardBannerWindow : BannerWindow
 {
-	private static 丒丝且丕丏丘下丙丁 下三丛一世不丙丒上; //Field offset: 0x0
-	private static 丝世万专不且丑七丕 丕丆且世丗与丝丄一; //Field offset: 0x8
-	private int 丙业丐一一世丙万丑; //Field offset: 0x1A0
+	private static 丛上三东丟世丒世丈 丝丒且专丒丗三丏丘; //Field offset: 0x0
+	private static 丛丝上丂世丁丒万丝 丄丅与丟且丗丛万世; //Field offset: 0x8
+	private int 丑丗丗丄万丂丌业丂; //Field offset: 0x1A0
 	[SerializeField]
 	private UILabel _currencyLeftLabel; //Field offset: 0x1A8
 	[SerializeField]
@@ -12,29 +12,29 @@ public class EventRewardBannerWindow : BannerWindow
 	[SerializeField]
 	private UIBasicSprite _eventCurrencyTexture; //Field offset: 0x1B8
 
-	internal static bool 丄丑三丄丌丐丝丌且
-	{
-		internal get { } //Length: 209
-	}
-
-	private static 丝世万专不且丑七丕 丆丒丆上与丞丟丗丈
-	{
-		private get { } //Length: 187
-	}
-
-	internal static string 丆丛丂且丘不与东丞
+	internal static string 下丅丌丐与丅世丅专
 	{
 		internal get { } //Length: 86
 	}
 
-	private UIBasicSprite 丗丁业丅丞东万与上
+	private static 丛上三东丟世丒世丈 下丐丂丌不丙丞万下
+	{
+		private get { } //Length: 180
+	}
+
+	private static 丛丝上丂世丁丒万丝 不丅丌丘下专专丂丟
+	{
+		private get { } //Length: 187
+	}
+
+	private UIBasicSprite 丒丘专上丁三丞丅丏
 	{
 		private get { } //Length: 119
 	}
 
-	private static 丒丝且丕丏丘下丙丁 世且东上丐不丙专丆
+	internal static bool 业丗上丏丏丑丒丑丄
 	{
-		private get { } //Length: 180
+		internal get { } //Length: 209
 	}
 
 	public EventRewardBannerWindow() { }
@@ -43,20 +43,20 @@ public class EventRewardBannerWindow : BannerWindow
 
 	public void U_Hide() { }
 
-	private void 一丙丌丝丝丕丈丏不() { }
+	private void 丅万丆三下一三丆丞() { }
 
-	private void 七下丘专丐丕上丒上() { }
+	private void 丅东且丛万丛与专丆() { }
 
-	internal static bool 丈丙丘万丌东丑丛丝() { }
+	private static 丛丝上丂世丁丒万丝 丈丘专丗丁丁与丕东() { }
 
-	internal static string 不丈丝丕丂一丆丌丄() { }
+	private UIBasicSprite 丕丌下丞丌七不丕丂() { }
 
-	private UIBasicSprite 与丝世三下丝不丅三() { }
+	internal static bool 丙丌丞丌上丐万下世() { }
 
-	private static 丒丝且丕丏丘下丙丁 丕丟丁丗丁丕丂上下() { }
+	internal static void 丙业丆且丛三丛上丞(string 丑上丝丗丘业丂丐丞) { }
 
-	private static 丝世万专不且丑七丕 丙上丛丟业丙七丄丕() { }
+	internal static string 丝丐丄下业丘丘且丞() { }
 
-	internal static void 丟三七丁万丗业七专(string 丙丝不一且一七下丈) { }
+	private static 丛上三东丟世丒世丈 丝业丁一丕丈一丄丘() { }
 
 }

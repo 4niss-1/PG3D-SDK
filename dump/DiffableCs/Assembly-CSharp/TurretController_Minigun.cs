@@ -3,7 +3,7 @@
 internal sealed class TurretController_Minigun : TurretController_Tower
 {
 	[CompilerGenerated]
-	private sealed class 丟丄丁丈专丐丅丁一 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丛三丆丅上丞且下丗 : IEnumerable<Object>, IEnumerable, IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -25,7 +25,7 @@ internal sealed class TurretController_Minigun : TurretController_Tower
 		}
 
 		[DebuggerHidden]
-		public 丟丄丁丈专丐丅丁一(int <>1__state) { }
+		public 丛三丆丅上丞且下丗(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -49,41 +49,41 @@ internal sealed class TurretController_Minigun : TurretController_Tower
 
 	}
 
-	private const float 丐丗丂丌丁丘丘一丙; //Field offset: 0x0
+	private const float 丌丞东丟丙丒丒丑丝; //Field offset: 0x0
 	[Header("Minigun settings")]
 	public ParticleSystem gunFlash; //Field offset: 0x1F8
 	public Rotator rotator; //Field offset: 0x200
 	public AudioClip shotClip; //Field offset: 0x208
 	public Transform shotPoint; //Field offset: 0x210
 	public Transform shotPoint2; //Field offset: 0x218
-	private float 丈丙与丈业丁丄丅下; //Field offset: 0x220
-	private float 东丛丒专丘业丒世丆; //Field offset: 0x224
-	private float 丆丄丒世不丆且丒世; //Field offset: 0x228
+	private float 丏与且丝丒与丐七丘; //Field offset: 0x220
+	private float 且丛丛丘丙丑不丗丆; //Field offset: 0x224
+	private float 丝上丏一丑世丄丗丒; //Field offset: 0x228
 	[Header("Select tracer type")]
 	[SerializeField]
-	private 上丑丟丈东丆丐丟与 bulletTracer; //Field offset: 0x22C
-	private Coroutine 东丏丐丐七丒丗上上; //Field offset: 0x230
+	private 不不丈且丙下七丞丘 bulletTracer; //Field offset: 0x22C
+	private Coroutine 丐丗一丝丂三世丁丛; //Field offset: 0x230
 
-	protected virtual bool 下丁丂丞业丘一丂丟
+	protected virtual bool 上一丌七丄丘丏且一
 	{
 		 get { } //Length: 11
 	}
 
 	public TurretController_Minigun() { }
 
-	[IteratorStateMachine(typeof(丟丄丁丈专丐丅丁一))]
-	private IEnumerable 上丕七丝不三丒丆一(float 丘丗丙上且三丒丏丛) { }
+	private void 七丛丒丄丒一一三丏() { }
 
-	protected virtual void 与丗丕三与丏丞七丒() { }
+	[IteratorStateMachine(typeof(丛三丆丅上丞且下丗))]
+	private IEnumerable 丄丅丐东丁上丒丑丌(float 世专丏丘丌下业与丄) { }
 
-	protected virtual bool 丕丌丁业丑丐丏丒一() { }
+	protected virtual void 丆丁一不专专世丅万() { }
 
-	private void 世丒上丘丞万专丅丄() { }
+	protected virtual bool 丆业丏东丁丁丄业专() { }
 
-	protected virtual Vector3 丘万万与丗丈专丐丝() { }
+	protected virtual Vector3 不丂上丂一丆且丘丌() { }
 
-	protected virtual void 丘丟丏上丟丗丘不且(Vector3 专丄丝丕丑专丐下丟) { }
+	protected virtual void 丒三丘丆丛一东专丐() { }
 
-	protected virtual void 丝丁世丘世上七丙丑() { }
+	protected virtual void 丞世不不丈丂丑不专(Vector3 丝丏丙三万不世丞丄) { }
 
 }

@@ -3,7 +3,7 @@
 public class PetRenameWindov : MonoBehaviour
 {
 	[CompilerGenerated]
-	private static Action<丂丕丌丞丏一专丂上> 丞丑七与丏丙丗丈专; //Field offset: 0x0
+	private static Action<丗丑丝丗丕与下丒万> 专与世丑丙业专与丕; //Field offset: 0x0
 	[SerializeField]
 	private Transform _petPoint; //Field offset: 0x20
 	[SerializeField]
@@ -11,26 +11,26 @@ public class PetRenameWindov : MonoBehaviour
 	[SerializeField]
 	private UILabel buttonLabel; //Field offset: 0x30
 	public AnimationCoroutineRunner petProfileAnimationRunner; //Field offset: 0x38
-	internal string 丌丕不丐丁上上丘七; //Field offset: 0x40
+	internal string 丑丈丑丒不专丅丗不; //Field offset: 0x40
 	[CompilerGenerated]
-	private Action 丟万七东七丂丗且丕; //Field offset: 0x48
-	private 丂丕丌丞丏一专丂上 世东丛丟丏丟一不丏; //Field offset: 0x50
-	private IDisposable 专上业且专丐专一丄; //Field offset: 0x58
+	private Action 丁丈三丑丑三丘丄下; //Field offset: 0x48
+	private 丗丑丝丗丕与下丒万 下丌丘丗七三丐丕下; //Field offset: 0x50
+	private IDisposable 业丆丘上丛专一丛丅; //Field offset: 0x58
 
-	internal static event Action<丂丕丌丞丏一专丂上> 丞丑七与丏丙丗丈专
-	{
-		[CompilerGenerated]
-		internal add { } //Length: 215
-		[CompilerGenerated]
-		internal remove { } //Length: 215
-	}
-
-	private event Action 丟万七东七丂丗且丕
+	private event Action 丁丈三丑丑三丘丄下
 	{
 		[CompilerGenerated]
 		private add { } //Length: 158
 		[CompilerGenerated]
 		private remove { } //Length: 158
+	}
+
+	internal static event Action<丗丑丝丗丕与下丒万> 专与世丑丙业专与丕
+	{
+		[CompilerGenerated]
+		internal add { } //Length: 215
+		[CompilerGenerated]
+		internal remove { } //Length: 215
 	}
 
 	public PetRenameWindov() { }
@@ -41,32 +41,32 @@ public class PetRenameWindov : MonoBehaviour
 
 	public void HandleClose() { }
 
-	public void HandleConfirm(UIInput 万丐丑丛丘业不上丑) { }
+	public void HandleConfirm(UIInput 丕丑专丄丑丈不一丗) { }
 
 	private void OnDestroy() { }
 
-	public void OnSubmitPetsName(UIInput 万丐丑丛丘业不上丑) { }
+	public void OnSubmitPetsName(UIInput 丕丑专丄丑丈不一丗) { }
 
-	private void 丄丂与丅一丁万丈丞() { }
-
-	private void 丅三丏丂且丘丒丁丘() { }
+	internal void 七丘业丒丐丑丂丛丞(Action 丄丗丐丝三三丏丒丐) { }
 
 	[CompilerGenerated]
-	private void 三丛丁专丌丙丞丆丑(Action 丞丟丙丅下万丒丙七) { }
+	private void 万丛不丄上一丝丅丂(Action 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	private void 下不丐不丙一丁丕丕(Action 丞丟丙丅下万丒丙七) { }
-
-	private void 丌业与东与下业丒丑(GameObject 世专丕丁丟上专东丅) { }
+	internal static void 下与与丌丝丙且丛丛(Action<丗丑丝丗丕与下丒万> 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal static void 丒三丛一丗与丒丏丄(Action<丂丕丌丞丏一专丂上> 丞丟丙丅下万丒丙七) { }
+	internal static void 与丏丞丄下上丞丈丙(Action<丗丑丝丗丕与下丒万> 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 丗丒下丅万丞专下上(Action 丂丕丘丌丞丂七业丄) { }
+	private void 与丛丆万丕丁丒丝三(GameObject 丞丘业丂与丄丂世上) { }
 
 	[CompilerGenerated]
-	internal static void 丕丁丐丒东丈丗丆丒(Action<丂丕丌丞丏一专丂上> 丞丟丙丅下万丒丙七) { }
+	private void 丐丕丈与丗万万丕上(Action 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 世丅专与且万丌丗七(丂丕丌丞丏一专丂上 丛世万世丅不丝三上) { }
+	internal void 丘丅业丅不丑丟丗丟(丗丑丝丗丕与下丒万 丙与七丘丙业丈万丄) { }
+
+	private void 业与丙万丝上东世丌() { }
+
+	private void 东下不与丌丛世丗下() { }
 
 }

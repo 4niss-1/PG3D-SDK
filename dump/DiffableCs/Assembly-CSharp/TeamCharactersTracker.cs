@@ -2,9 +2,9 @@
 
 internal sealed class TeamCharactersTracker : CharactersTracker
 {
-	private 丌丄丕专丏丘丛丞丐 东下万丗丆丘不且业; //Field offset: 0x58
+	private 下万丝丐丑且丌丅丟 丐丈七丛丈一丁东丑; //Field offset: 0x58
 
-	public bool 丆丂不丁且丙丙丙丛
+	public bool 丛一丕丒专丛专丕万
 	{
 		 get { } //Length: 22
 	}
@@ -13,18 +13,18 @@ internal sealed class TeamCharactersTracker : CharactersTracker
 
 	public bool get_HasTeamIndex() { }
 
-	internal virtual string 一丟上丌与丄丛丂万() { }
+	protected virtual void 七丝丕与丞下下专七(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	internal void 三丁不且丏丞丏丏丟(int 丞丟丙丅下万丒丙七) { }
+	internal virtual Dictionary<String, Int32> 丄丐丌丟丌丙专丑东(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	protected virtual bool 下一世世上业且且丌(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	private static int 万丈丟七丐业世且丘(万不丝丐丝丘丈且丌 丌且三不不丒且丒万) { }
 
-	internal void 丌丕丘丁丂丟丐丌下(丟万丈丁丁丛丛丕东 专丂一与丁丈专不业, 丟万丈丁丁丛丛丕东 业丕丙且专丛丈丟丄) { }
+	internal void 万专与与下丕丗七丕(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal virtual Dictionary<String, Int32> 丒万丈且不丟丏丕丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	protected virtual bool 不丏丏下丑丞丙业丛(万不丝丐丝丘丈且丌 且丈丂下万专丆丅丅) { }
 
-	private static int 业且一丗丅且丞丛丟(丐下丏丘三丙上三三 丁万丏丌东丒丝三且) { }
+	internal void 丙丌世上丑丕丆丈与(下丁丆丕丘丑东丙且 丘万丁丂不专丄丘三, 下丁丆丕丘丑东丙且 丟丁一不万世丌丐丑) { }
 
-	protected virtual void 东且丟一丈一东丒丐(丐下丏丘三丙上三三 一丐丈世丐世丙丙一) { }
+	internal virtual string 业丅丘三一丘不丛不() { }
 
 }

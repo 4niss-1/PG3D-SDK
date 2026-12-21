@@ -13,7 +13,7 @@ inline constexpr std::array<Declaration, 7> declarations{{
     {"CurrentProgressView"sv, "method"sv, "CurrentProgressView"sv, "public CurrentProgressView() { }"sv, ""sv, 8, -1},
     {"CurrentProgressView"sv, "method"sv, "OnDisable"sv, "private void OnDisable() { }"sv, ""sv, 10, -1},
     {"CurrentProgressView"sv, "method"sv, "OnEnable"sv, "private void OnEnable() { }"sv, ""sv, 12, -1},
-    {"CurrentProgressView"sv, "method"sv, "丕丟一丟七不丗丑一"sv, "private void 丕丟一丟七不丗丑一(一东丌丆丆一上万丄 丕世上丌丆丌丑丆且) { }"sv, ""sv, 14, -1},
-    {"CurrentProgressView"sv, "method"sv, "世丅专与且万丌丗七"sv, "private void 世丅专与且万丌丗七() { }"sv, ""sv, 16, -1},
+    {"CurrentProgressView"sv, "method"sv, "丆丒世不丐丆丒丌一"sv, "private void 丆丒世不丐丆丒丌一(业丂丐三丆丐万上丗 丅丆丏丄七丂丑世七) { }"sv, ""sv, 14, -1},
+    {"CurrentProgressView"sv, "method"sv, "丘丅业丅不丑丟丗丟"sv, "private void 丘丅业丅不丑丟丗丟() { }"sv, ""sv, 16, -1},
 }};
 }

@@ -3,7 +3,7 @@
 internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 {
 	[CompilerGenerated]
-	private sealed class 一丑丝丑丌东与与不 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 丏丂丈丐丅丌专丟丙 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -23,7 +23,7 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 一丑丝丑丌东与与不(int <>1__state) { }
+		public 丏丂丈丐丅丌专丟丙(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -42,7 +42,7 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 	}
 
 	[CompilerGenerated]
-	private sealed class 丙丟不与丞下丆丅丆 : IEnumerator<Object>, IEnumerator, IDisposable
+	private sealed class 世世丆丑丝与丁下丁 : IEnumerator<Object>, IEnumerator, IDisposable
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -62,7 +62,7 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 		}
 
 		[DebuggerHidden]
-		public 丙丟不与丞下丆丅丆(int <>1__state) { }
+		public 世世丆丑丝与丁下丁(int <>1__state) { }
 
 		private override bool MoveNext() { }
 
@@ -102,14 +102,14 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 	private AudioClip _countdownSound; //Field offset: 0x70
 	[SerializeField]
 	private AudioClip _startMatchSound; //Field offset: 0x78
-	private bool 专丕三丈丕丒丐丏丛; //Field offset: 0x80
-	private int 丞与丁万丐三丏丕丞; //Field offset: 0x84
-	private Coroutine 上丟专丗丗三万丈丌; //Field offset: 0x88
-	private Color 丏丞专丄下业丙丞丙; //Field offset: 0x90
-	private Color 丛丟丆丛业丅东业丗; //Field offset: 0xA0
-	private bool 丄七上上丏丅丗丕与; //Field offset: 0xB0
+	private bool 一东世丑下丈丑丐丁; //Field offset: 0x80
+	private int 丈丌丐上七丟丙业且; //Field offset: 0x84
+	private Coroutine 丕丏丅东丆三丞丂专; //Field offset: 0x88
+	private Color 业三丁丈丑丈专丟丈; //Field offset: 0x90
+	private Color 下丂与丝下丄丘丌丑; //Field offset: 0xA0
+	private bool 下万丆丅下丂东一上; //Field offset: 0xB0
 
-	internal PumpkinHuntingNotifications 一丏世七丐丐丂丅下
+	internal PumpkinHuntingNotifications 丙专与丗上丅三丈专
 	{
 		internal get { } //Length: 5
 	}
@@ -120,36 +120,36 @@ internal sealed class InGameGUIPart_PumpkinHunting : InGameGUIPartContainer
 
 	private void OnDestroy() { }
 
-	private void 丂丙丁丟与丝上丂世(int 丘丘丛丂丅丈丐业丕) { }
+	internal void 丁不丆丆丟丙丆丛不() { }
 
-	[IteratorStateMachine(typeof(一丑丝丑丌东与与不))]
-	private IEnumerator 七丟且丝下丁丆丁丈(float 上丆丂丒丙丌七丒七) { }
+	private void 丁丏丄与业丕与丁丘(int 丒丂丐丘丂三丅丐丕) { }
 
-	internal void 三丗不丝东上丂丌丆() { }
+	private void 丆专丌世丗丆不七上(BaseBot 丂不丒丆东丝丝丙一) { }
 
-	internal void 上上与丛专丏丒丆业() { }
+	private void 三下业与丞丏一丄丞(string 专七丗丌丂下丅专七, int 世丙丅丙业丛七丆上, int 三业丅丟丁东丌丗丏) { }
 
-	private void 上丗丐丏丘三东东七() { }
+	[IteratorStateMachine(typeof(丏丂丈丐丅丌专丟丙))]
+	private IEnumerator 上丘万丌丂且丌下丄(float 三下与三下专世丂世) { }
 
-	private void 不丒七丙不且上下丕(int 丞丟丙丅下万丒丙七) { }
+	private void 丏一丁丒丙丈丕丆丐(int 三业丅丟丁东丌丗丏) { }
 
-	internal void 丐丕丛丘与万上且丐() { }
+	internal PumpkinHuntingNotifications 丏丁丂上丅丒专丅丂() { }
 
-	[IteratorStateMachine(typeof(丙丟不与丞下丆丅丆))]
-	internal IEnumerator 专丁丏不丈一不上丌(float 丏一丒上丛丝丏三丌) { }
+	[IteratorStateMachine(typeof(世世丆丑丝与丁下丁))]
+	internal IEnumerator 丒不丏专下丘上丝丌(float 丄且丙丐上丞丅且丅) { }
 
-	private void 专丈上一下且丒丏业(string 丐世丘丙与丂三丅丄, int 一丏上丌丈丈丘万丁, int 丘丘丛丂丅丈丐业丕) { }
+	internal void 丒丙丝上世丟丙丏丑() { }
 
-	private void 丗与丌丝下丕丙丒丕(int 丞丟丙丅下万丒丙七) { }
+	private void 世上丁丁丟世丟东下(int 丒丂丐丘丂三丅丐丕) { }
 
-	private void 丗丟丙世专丙上丗丟() { }
+	private void 丘上上丕三丒专丛丁() { }
 
-	internal PumpkinHuntingNotifications 丕万丛丑七一世丕丟() { }
+	private void 丙丌与三丐不且丈丅() { }
 
-	private void 世丆丟世丑丆丅与下(int 丞丟丙丅下万丒丙七) { }
+	internal void 业丗丂与丐下丙东丟() { }
 
-	internal void 丘丙上万东上丄下丟() { }
+	internal void 业丙世与丏三丒丑丈() { }
 
-	private void 丟丄丁丂丆丟与丙专(BaseBot 丆三丞下丌丙丑丞丌) { }
+	private void 丟丙丗上丌丞专业丈(int 丒丂丐丘丂三丅丐丕) { }
 
 }

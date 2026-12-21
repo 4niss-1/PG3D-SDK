@@ -16,12 +16,12 @@ inline constexpr std::array<Declaration, 15> declarations{{
     {"SimpleTweenTextureUV"sv, "field"sv, "toUV_WH"sv, "public Vector2 toUV_WH; //Field offset: 0x70"sv, ""sv, 9, 112},
     {"SimpleTweenTextureUV"sv, "field"sv, "initialUV_XY"sv, "public Vector2 initialUV_XY; //Field offset: 0x78"sv, "[HideInInspector]"sv, 11, 120},
     {"SimpleTweenTextureUV"sv, "field"sv, "initialUV_WH"sv, "public Vector2 initialUV_WH; //Field offset: 0x80"sv, "[HideInInspector]"sv, 13, 128},
-    {"SimpleTweenTextureUV"sv, "property"sv, "丙丒丒丗与万且万丌"sv, "public UITexture 丙丒丒丗与万且万丌"sv, ""sv, 15, -1},
-    {"SimpleTweenTextureUV.丙丒丒丗与万且万丌"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 17, -1},
+    {"SimpleTweenTextureUV"sv, "property"sv, "业丅丌丝东丕丈丗丙"sv, "public UITexture 业丅丌丝东丕丈丗丙"sv, ""sv, 15, -1},
+    {"SimpleTweenTextureUV.业丅丌丝东丕丈丗丙"sv, "accessor"sv, "get"sv, "get { } //Length: 141"sv, ""sv, 17, -1},
     {"SimpleTweenTextureUV"sv, "method"sv, "SimpleTweenTextureUV"sv, "public SimpleTweenTextureUV() { }"sv, ""sv, 20, -1},
     {"SimpleTweenTextureUV"sv, "method"sv, "get_Target"sv, "public UITexture get_Target() { }"sv, ""sv, 22, -1},
     {"SimpleTweenTextureUV"sv, "method"sv, "GetInitial"sv, "public virtual void GetInitial() { }"sv, ""sv, 24, -1},
     {"SimpleTweenTextureUV"sv, "method"sv, "SetInitial"sv, "public virtual void SetInitial() { }"sv, ""sv, 26, -1},
-    {"SimpleTweenTextureUV"sv, "method"sv, "世丆丑丛丗丒丅丁三"sv, "protected virtual void 世丆丑丛丗丒丅丁三(float 丞丟丙丅下万丒丙七) { }"sv, ""sv, 28, -1},
+    {"SimpleTweenTextureUV"sv, "method"sv, "上下丞东丆丒丒丄三"sv, "protected virtual void 上下丞东丆丒丒丄三(float 丒丂丐丘丂三丅丐丕) { }"sv, ""sv, 28, -1},
 }};
 }

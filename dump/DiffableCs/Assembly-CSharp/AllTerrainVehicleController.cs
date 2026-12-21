@@ -3,19 +3,14 @@
 internal class AllTerrainVehicleController : VehicleController
 {
 	[CompilerGenerated]
-	private float <七丂丏与与万丄丑丙>k__BackingField; //Field offset: 0x228
+	private float <丌丆丅丆业丕丞丞且>k__BackingField; //Field offset: 0x228
 
-	internal virtual string 下丗丙专世七丂且丗
-	{
-		internal get { } //Length: 44
-	}
-
-	internal virtual 下丞丂丒丂业上丒万 下丞丂丒丂业上丒万
+	internal virtual 丂不丌丐丙丙一丂专 丂不丌丐丙丙一丂专
 	{
 		internal get { } //Length: 6
 	}
 
-	internal virtual float 丙上丟丁东丝且丝专
+	internal virtual float 丆丕丅丛三东不万上
 	{
 		[CompilerGenerated]
 		internal get { } //Length: 9
@@ -23,16 +18,21 @@ internal class AllTerrainVehicleController : VehicleController
 		internal set { } //Length: 9
 	}
 
+	internal virtual string 丞业丕丟三丂东丛丌
+	{
+		internal get { } //Length: 44
+	}
+
 	public AllTerrainVehicleController() { }
 
 	[CompilerGenerated]
-	internal virtual float 丗与三丕丑一一丒丐() { }
+	internal virtual void 三丞丞丘丑业世且丂(float 丒丂丐丘丂三丅丐丕) { }
 
 	[CompilerGenerated]
-	internal virtual void 丘丑丌东丄丟专丂下(float 丞丟丙丅下万丒丙七) { }
+	internal virtual float 上且与三丂上不丒丏() { }
 
-	internal virtual string 业业丛丒不业三丘丒() { }
+	internal virtual 丂不丌丐丙丙一丂专 丌丁丆丝丑丆丂世丏() { }
 
-	internal virtual 下丞丂丒丂业上丒万 东七丒与七丑丁一业() { }
+	internal virtual string 丕丛丗专丅万三下一() { }
 
 }

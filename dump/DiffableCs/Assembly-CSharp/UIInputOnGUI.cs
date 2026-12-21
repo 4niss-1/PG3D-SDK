@@ -3,7 +3,7 @@
 [RequireComponent(typeof(UIInput))]
 public class UIInputOnGUI : MonoBehaviour
 {
-	private UIInput 与丅世万丏丒七丞丒; //Field offset: 0x20
+	private UIInput 丕三不一丑丘丐丂丑; //Field offset: 0x20
 
 	public UIInputOnGUI() { }
 

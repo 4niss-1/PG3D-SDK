@@ -2,10 +2,10 @@
 
 public class TrailSpeedLimitForParticles : MonoBehaviour
 {
-	private float 不业丅与丂丕一业丗; //Field offset: 0x20
-	private float 丑一丄世丐丂丈丗丘; //Field offset: 0x24
-	private float 丅万丑丏丂上丘丒一; //Field offset: 0x28
-	private Vector3 且七丒丏丛三业丘专; //Field offset: 0x2C
+	private float 下下万丆丟业不万下; //Field offset: 0x20
+	private float 上丛丄丁丅三三业且; //Field offset: 0x24
+	private float 业丑丆丄一丆丈丘世; //Field offset: 0x28
+	private Vector3 三丐丅丅且下丂丆丏; //Field offset: 0x2C
 	public float max_speed; //Field offset: 0x38
 	public float lifetime; //Field offset: 0x3C
 	public ParticleSystem ps; //Field offset: 0x40
