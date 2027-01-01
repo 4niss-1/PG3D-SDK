@@ -16,7 +16,7 @@ def sanitize_source(source):
     rva_brace_depth = 0
 
     for line in source.splitlines(keepends=True):
-        newline = '\\n' if line.endswith('\\n') else ''
+        newline = '\n' if line.endswith('\n') else ''
         code = line.split('//', 1)[0]
 
         # Cpp2IL emits RVA-backed static arrays as a field declaration followed
@@ -44,10 +44,10 @@ def sanitize_source(source):
             # resume normal processing rather than swallowing the next member.
             awaiting_rva_body = False
 
-        match = OFFSET.search(line.rstrip('\\r\\n'))
+        match = OFFSET.search(line.rstrip('\r\n'))
         if match:
             has_rva = 'Has Field RVA' in line
-            indent = re.match(r'\\s*', line)[0]
+            indent = re.match(r'\s*', line)[0]
             line = indent + declaration_without_initializer(
                 line.strip(), int(match[1], 16)
             ) + newline
@@ -55,9 +55,8 @@ def sanitize_source(source):
             if has_rva:
                 # Normally the opening brace is on the next line. Also handle
                 # an opening brace emitted on the declaration line itself.
-                initializer_code = code
                 rva_brace_depth = (
-                    initializer_code.count('{') - initializer_code.count('}')
+                    code.count('{') - code.count('}')
                 )
                 if rva_brace_depth > 0:
                     skipping_rva_body = True
@@ -68,4 +67,4 @@ def sanitize_source(source):
             line = newline
         lines.append(line)
 
-    return ''.join(lines).rstrip() + '\\n'
+    return ''.join(lines).rstrip() + '\n'
