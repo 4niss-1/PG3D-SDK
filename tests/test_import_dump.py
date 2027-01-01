@@ -51,15 +51,15 @@ class DumpImportTests(unittest.TestCase):
 
 
     def test_rva_array_initializer_payload_is_removed(self):
-        source = ('internal sealed class <PrivateImplementationDetails>\\n'
-                  '{\\n'
+        source = ('internal sealed class <PrivateImplementationDetails>\n'
+                  '{\n'
                   '    private static readonly __StaticArrayInitTypeSize=16 data = new byte[] '
-                  '//Field offset: 0x0 || Has Field RVA (address hidden for diffability)\\n'
-                  '    {\\n'
-                  '        0x41, 0x42, 0x43\\n'
-                  '    };\\n'
-                  '    private int following; //Field offset: 0x10\\n'
-                  '}\\n')
+                  '//Field offset: 0x0 || Has Field RVA (address hidden for diffability)\n'
+                  '    {\n'
+                  '        0x41, 0x42, 0x43\n'
+                  '    };\n'
+                  '    private int following; //Field offset: 0x10\n'
+                  '}\n')
         cleaned = sanitize_source(source)
 
         self.assertIn('__StaticArrayInitTypeSize=16 data; //Field offset: 0x0', cleaned)
